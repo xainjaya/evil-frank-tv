@@ -1,6 +1,6 @@
 # Evil Frank TV
 
-44 live cable channels of forgotten VHS tapes and recorded TV, streamed from the Internet Archive.
+110 live cable channels of forgotten VHS tapes and recorded TV, streamed from the Internet Archive.
 The schedule runs on the clock like real cable: everyone sees the same show at the same moment.
 Prime time plays Frank's picks (the most-watched tapes), there are programming blocks (Thunder Hour, Night Ghouls,
 Cereal Killer Saturday…) and dated events (Frankmas Eve Takeover, New Year's Evil), and
@@ -106,7 +106,7 @@ If a rights holder removes a tape from the Internet Archive, the next weekly ref
 
 ## Where the newer channels come from
 
-Most of the 170+ channels use whole Internet Archive collections, which are cleaner than keyword searches: `gorelicktv` (US TV 1986-2014), `vhstvshows`, `vhsmovies`, `televisionmovies`, `classic_tv_1950s` to `classic_tv_1990s`, `gameshow_jeopardy`, `gameshow_tpir`, `flemishdog` (Australian/Japanese off-air), `louisbbcvhs`, `cliffhangers`, `Comedy_Films` and more. Nirvanna the Band the Show and Matt Johnson are small (about 20-60 tapes), so those two channels repeat sooner than the rest.
+Most of the 110 channels use whole Internet Archive collections, which are cleaner than keyword searches: `gorelicktv` (US TV 1986-2014), `vhstvshows`, `vhsmovies`, `televisionmovies`, `classic_tv_1950s` to `classic_tv_1990s`, `gameshow_jeopardy`, `gameshow_tpir`, `flemishdog` (Australian/Japanese off-air), `louisbbcvhs`, `cliffhangers`, `Comedy_Films` and more. Nirvanna the Band the Show and Matt Johnson are small (about 20-60 tapes), so those two channels repeat sooner than the rest.
 
 Also wired in: `musicvideobin` + `artsandmusicvideos` (Music Video Vault), `nasa` (NASA TV), `anime-series`, `tvprograms`, `worldTV`, `quebec-tele`, `southkoreantv`, `411vm`, `professionaldartscorporation`, `georgesretrochannel`. Left out on purpose: political ads, US news-station captures (`TV-*`), classroom films and lectures (not broadcasts), and the G4 website clip dump (74,000 tiny clips).
 
@@ -135,3 +135,13 @@ Every tape must pass these before it joins a channel:
 - Everything the checks throw out is listed in `reports/filtered-out.md` after each build, so you can see what was dropped and why.
 
 `npm run check` also runs `tools/lint-lineup.mjs`: duplicate numbers/keys, unbalanced search queries, bad regexes, unknown channels in blocks, and the Favorites section. The GitHub workflow runs it before every build.
+
+## Sections in the channel list
+
+Above the full numbered list, the sidebar has collapsible sections (set in `sections` in `public/lineup.json`): **Evil Frank's Favorites** (open by default: Favorite Movies, Nirvanna, Matt Johnson, Valve, Classic Sesame Street, SpongeBob, Kojima), **Movie Genres**, **Video Games**, **Cartoon Corner**, **Random Countries** and **War & History**. Channels in the favorites section can set `"share": true` so they may reuse tapes that other channels already have, and skip the duplicate-title filter.
+
+## Fewer, bigger channels
+
+The lineup is about 110 channels. Related channels are merged into one (all sports on ESPN Classic & Sports, all music on MTV & Music TV, anime split into categories (shonen, mecha, magical girl, classic, dark, comedy & sports), regional World TV channels, merged movie genres, etc.). The merges are listed in `tools/lineup-merges.txt`. Channel numbers run 1 to 111 in sidebar order.
+
+Why: the catalog build checks each channel's tapes one at a time, so fewer channels means a full catalog in a couple of chunks instead of many. The build is also faster now: it checks each tape's title, tags and collection from the search results before fetching its file list (most off-topic tapes are skipped that way), and it checks 10 tapes at a time.

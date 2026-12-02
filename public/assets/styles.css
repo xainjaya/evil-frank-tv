@@ -471,3 +471,5 @@ button.ic.txt{width:auto;padding:6px 8px;font-size:17px;letter-spacing:.08em}
 .sect>summary::-webkit-details-marker{display:none}
 .sect>summary::after{content:"▸";float:right}.sect[open]>summary::after{content:"▾"}
 .sect.fav>summary{color:var(--red)}.sect>summary small{opacity:.6;font-weight:400}
+
+.favsep{height:2px;margin:18px 8px 10px;background:var(--red,#c33);opacity:.55;border-radius:2px}

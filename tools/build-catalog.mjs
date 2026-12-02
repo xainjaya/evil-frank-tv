@@ -17,7 +17,7 @@
 //   npm run catalog -- --recheck 14            # re-check tapes older than 14 days (default 30)
 //   npm run report                             # just redo the reports
 //
-// Without --per it works in two passes: first every channel gets its 300 most-viewed tapes (so the
+// Without --per it works in two passes: first every channel gets its 150 most-viewed tapes (so the
 // whole site works early), then every channel gets everything. When it stops early (--budget) it
 // leaves a .catalog-more file; the GitHub workflow sees that and starts the next chunk.
 // Needs Node 18+. Progress is cached in .catalog-cache.json, so an interrupted run picks up where it stopped.
@@ -27,7 +27,7 @@ import { existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map(a => { const [k, ...v] = a.trim().split(/\s+/); return [k, v.join(' ') || true]; }));
-const PER = args.per ? +args.per : Infinity, SEARCH = Math.min(10000, +(args.search || 10000)), MAX_EPS = +(args.eps || 25), CONC = +(args.conc || 4);
+const PER = args.per ? +args.per : Infinity, SEARCH = Math.min(10000, +(args.search || 3000)), MAX_EPS = +(args.eps || 25), CONC = +(args.conc || 10);
 const RECHECK = +(args.recheck || 30) * 864e5, BUDGET = args.budget ? +args.budget * 6e4 : Infinity, T0 = Date.now();
 const over = () => Date.now() - T0 > BUDGET;
 const ONLY = args.only ? String(args.only).split(',') : null;
@@ -73,8 +73,8 @@ function subjectGroups(q) {
   return groups;
 }
 const hits = (hay, term) => hay.includes(term.startsWith(' ') ? term : ' ' + term.trimStart());
-function relevance(p, info) {
-  const strong = squash(info.h), desc = squash(info.d), all = strong + desc;
+function relevance(p, info, strongOnly) {
+  const strong = squash(info.h), desc = strongOnly ? ' ' : squash(info.d), all = strong + desc;
   if (BAN && BAN.test(info.h + ' ' + info.d)) return 'banned';
   if (WARBAN && !p.war && WARBAN.test(info.h + ' ' + info.d)) return 'banned';
   if (p.must && !new RegExp(p.must, 'i').test(info.h)) return 'off-topic';
@@ -103,14 +103,14 @@ async function get(url, tries = 6) {
   }
 }
 async function search(q) {                                              // cached for a day so chunked runs don't re-search
-  const ck = '__search:' + q, hit = cache[ck]; if (hit && Date.now() - hit.at < 864e5) return hit.v;
+  const ck = '__search2:' + q, hit = cache[ck]; if (hit && Date.now() - hit.at < 864e5) return hit.v;
   const out = [], rows = 500;
   for (let page = 1; out.length < SEARCH && page <= SEARCH / rows; page++) {
-    const r = await get(BASE + '/advancedsearch.php?q=' + encodeURIComponent(q) + '&fl[]=identifier&fl[]=title&fl[]=downloads&sort[]=downloads+desc&rows=' + rows + '&page=' + page + '&output=json');
+    const r = await get(BASE + '/advancedsearch.php?q=' + encodeURIComponent(q) + '&fl[]=identifier&fl[]=title&fl[]=downloads&fl[]=subject&fl[]=creator&fl[]=collection&sort[]=downloads+desc&rows=' + rows + '&page=' + page + '&output=json');
     const docs = r?.response?.docs || [];
-    for (const d of docs) out.push([d.identifier, String(Array.isArray(d.title) ? d.title[0] : d.title || d.identifier).slice(0, 90), +d.downloads || 0]);
+    for (const d of docs) { const a = x => [].concat(x || []).join(' '), ti = String(Array.isArray(d.title) ? d.title[0] : d.title || d.identifier); out.push([d.identifier, ti.slice(0, 90), +d.downloads || 0, (d.identifier + ' ' + ti + ' ' + a(d.subject) + ' ' + a(d.creator) + ' ' + a(d.collection)).slice(0, 500)]); }
     if (docs.length < rows) break;
-    await sleep(800);
+    await sleep(250);
   }
   const v = out.filter(([id, t]) => !JUNK.test(id + ' ' + t)); cache[ck] = { at: Date.now(), v }; return v;
 }
@@ -160,7 +160,7 @@ for (const f of await readdir(here('public/catalog')).catch(() => [])) if (f.end
 let finished = true;
 if (!args.report) {
   let saved = Date.now();
-  const passes = isFinite(PER) ? [PER] : [300, Infinity];
+  const passes = isFinite(PER) ? [PER] : [150, Infinity];
   passLoop: for (const cap of passes) {
     console.log(`\n=== Pass: ${isFinite(cap) ? 'top ' + cap + ' tapes per channel' : 'every tape'} ===`);
     const seen = new Set(), dupKeys = new Set();
@@ -178,18 +178,20 @@ if (!args.report) {
       const minViews = p.minViews ?? CFG.minViews ?? 0, minLen = p.minLen ?? CFG.minLen ?? 0;
       ids = ids.filter(([, , views]) => views >= minViews);
       process.stdout.write(`${ids.length} found, checking `);
+      const capP = isFinite(cap) ? Math.round(cap * (p.cap || 1)) : Infinity;
       const rows = []; let kept = 0, i = 0, done = 0, stopped = false;
       async function worker() {
-        while (kept < cap && i < ids.length) {
+        while (kept < capP && i < ids.length) {
           if (over()) { stopped = true; return; }
-          const [id, title, views] = ids[i++];
+          const [id, title, views, hh] = ids[i++];
+          if (hh) { const pre = relevance(p, { h: hh, d: '' }, true); if (pre) { if (pre === 'banned') stats.banned++; else stats.offTopic++; const R = (rejected[p.k] ||= []); if (R.length < 60) R.push([id, title, pre]); continue; } }   // cheap check on the search results first: saves fetching tapes that would be thrown out
           let v, info; try { info = await videos(id); v = info.v; } catch { continue; }
           if (info.why) { if (info.why === 'low quality') stats.lowQuality++; else stats.junkTitle++; }
           if (++done % 100 === 0) process.stdout.write('.');
           v = v.filter(([, len]) => len >= minLen);
           if (!v.length) continue;
           const bad = relevance(p, info);
-          if (bad) { if (bad === 'banned') stats.banned++; else stats.offTopic++; (rejected[p.k] ||= []).push([id, title, bad]); continue; }
+          if (bad) { if (bad === 'banned') stats.banned++; else stats.offTopic++; { const R = (rejected[p.k] ||= []); if (R.length < 60) R.push([id, title, bad]); } continue; }
           const key = norm(title) + '|' + Math.round(v.reduce((a, x) => a + x[1], 0) / 120);
           if (!p.share && norm(title).length > 6 && dupKeys.has(key)) { stats.dupes++; continue; }
           if (!p.share) dupKeys.add(key);

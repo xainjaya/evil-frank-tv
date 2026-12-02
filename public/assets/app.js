@@ -570,10 +570,12 @@ function renderSide(){
     return '<button class="chan'+(on?' cur':'')+'" data-i="'+i+'" title="'+esc(c.desc||nm(c))+'"><span class="n">'+esc(chNum(c))+'</span><span class="nm"><b>'+esc(nm(c))+'</b><small>'+esc(p?(p.block?p.block+' · ':'')+p.title:'Adjusting antenna…')+'</small></span>'+
       (on?'<span class="live-dot" aria-label="Watching"></span>':'')+'<span class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" role="button" aria-label="Favorite '+esc(nm(c))+'">★</span></button>'};
   const sorted=[...CH].sort((x,y)=>x.n-y.n),vis=c=>!(favOnly&&favs.size&&!favs.has(c.k));
-  (CFG.sections||[]).forEach((g,gi)=>{const pick=sorted.filter(c=>c.group===g&&vis(c));if(!pick.length)return;
-    h+='<details class="sect'+(gi?'':' fav')+'" data-sect="'+esc(g)+'"'+(openSect.has(g)||(favOnly&&favs.size)?' open':'')+'><summary>'+(gi?'':'★ ')+esc(g)+' <small>'+pick.length+'</small></summary>'+pick.map(row).join('')+'</details>'});
+  const sect=(g,gi)=>{const pick=sorted.filter(c=>c.group===g&&vis(c));if(!pick.length)return'';
+    return '<details class="sect'+(gi?'':' fav')+'" data-sect="'+esc(g)+'"'+(openSect.has(g)||(favOnly&&favs.size)?' open':'')+'><summary>'+(gi?'':'★ ')+esc(g)+' <small>'+pick.length+'</small></summary>'+pick.map(row).join('')+'</details>'};
+  (CFG.sections||[]).forEach((g,gi)=>{if(gi)h+=sect(g,gi)});
   h+='<div class="grp">All channels</div>';
   for(const c of sorted)if(vis(c))h+=row(c);
+  const fv=sect((CFG.sections||[])[0],0);if(fv)h+='<div class="favsep"></div>'+fv;
   $('chlist').innerHTML=h;
 }
 $('chlist').addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.sect){d.open?openSect.add(d.dataset.sect):openSect.delete(d.dataset.sect)}},true);

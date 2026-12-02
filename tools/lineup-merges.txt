@@ -1,0 +1,134 @@
+# ---- consolidation: fewer, bigger channels ----
+import re as _re
+MAP={}   # removed key -> target key
+def _strip(q): return _re.sub(r' AND mediatype:movies','',q)
+def merge(tk,srcs,name=None,fx=None,desc=None,group=None):
+    byk={c['k']:c for c in C}
+    t=byk[tk]; S=[byk[s] for s in srcs]
+    qs=[_strip(t['q'])]+[_strip(s['q']) for s in S]
+    t['q']='('+' OR '.join('('+q+')' for q in qs)+')'
+    t['war']=any(x.get('war') for x in [t]+S) or None
+    if not t['war']: del t['war']
+    if any(x.get('gate')==False for x in [t]+S): t['gate']=False
+    t.pop('must',None)
+    for key in ('minViews','minLen'):
+        vals=[x[key] for x in [t]+S if key in x]
+        if vals: t[key]=min(vals)
+    t['max']=max(x.get('max',150) for x in [t]+S); t['slot']=min(x.get('slot',60) for x in [t]+S)
+    if not all(x.get('generic') for x in [t]+S): t.pop('generic',None)
+    t['cap']=min(3,1+0.25*len(S))
+    if name: t['name']=name
+    if fx: t['fx']=fx
+    if desc: t['desc']=desc
+    if group: t['group']=group
+    for s in srcs: MAP[s]=tk
+    C[:]=[c for c in C if c['k'] not in srcs]
+def regroup(keys,group):
+    for c in C:
+        if c['k'] in keys: c['group']=group
+MO='Movies'; WT='World TV'; AN='Anime & Japan'
+# Frankmas
+merge('xmas',['xtv','xmus'])
+# Cartoons & Kids
+merge('nick',['nicktoons'],'Nickelodeon','Nickelodeath','Nickelodeon, Nicktoons and the whole slimy lineup.')
+merge('disney',['toondis'],'Disney Channel','Disney Dread Channel','Disney Channel and Toon Disney, tape by tape.')
+merge('sat',['fox','kwb','splat'],'Saturday Morning Cartoons','Saturday Morning Mayhem','Fox Kids, Kids\' WB, The Splat and every Saturday morning block.')
+merge('boom',['toon'],'Boomerang & Classic Cartoons','Boomerangutan','Boomerang plus the classic cartoons from the vault.')
+merge('pbs',['vhskids','kidses'],'PBS Kids & Kids VHS Vault','PBS Kids Frightmare','PBS Kids plus every kids tape in the vault.')
+# Cartoon Corner
+merge('adultan',['simpsons'],'The Simpsons & Adult Animation','Simpsons & Sick Animation','The Simpsons, Family Guy, Futurama, King of the Hill and more.')
+merge('toytoon',['heman','eightytoon'],'80s Toy Cartoons','Toy Story of Terror','He-Man, Transformers, G.I. Joe and the 80s Saturday lineup.')
+merge('hanna',['scooby'],'Hanna-Barbera & Scooby-Doo','Hanna-Barberror','Flintstones, Jetsons, Scooby-Doo and the whole HB universe.')
+merge('pokemon',['pokedigi'],'Pokemon, Digimon & Monster Toons','Poke-Doom','Monster-collecting cartoons and 90s imports.')
+merge('herotoon',['comics'],'Superhero & Comic Cartoons','Superhero Scream Toons','Batman, Spider-Man, X-Men and comic-strip cartoons.')
+merge('cartcart',['ninetytoon'],'Cartoon Cartoons & 90s Hits','Cartoon Cartoons of Doom','Dexter, Powerpuff, Rugrats, Animaniacs and the golden 90s.')
+# Japan: TV and live-action together, anime split by category
+merge('jtv',['jvar','jdrama','jmusic'],'Japanese TV','Tokyo Terror TV','NHK, Fuji TV, variety, dramas and J-pop shows.',AN)
+merge('tokusatsu',['kaiju'],'Tokusatsu & Kaiju','Power Frankers & Godzilla','Super Sentai, Kamen Rider, Ultraman, Godzilla and Japanese monster cinema.',AN)
+merge('animemov',['ghibli'],'Anime Movies & Ghibli','Anime Movie Abyss','Feature-length anime and Studio Ghibli.',AN)
+regroup(['anime','shonen','fansub'],AN)
+def anime(k,name,fx,desc,terms,**kw):
+    ch(900+len(C),k,name,fx,AN,desc,OR(*terms)+' AND '+V,**kw)
+anime('mecha','Mecha Anime','Mecha Mayhem','Giant robots: Gundam, Macross, Robotech, Evangelion and more.',['gundam','macross','robotech','evangelion','mazinger','code geass','gurren lagann','patlabor','mecha','votoms','zoids','getter robo','escaflowne'])
+anime('shojo','Magical Girl & Shojo','Magical Girl Misery','Sailor Moon, Cardcaptor Sakura, Utena and shojo classics.',['sailor moon','cardcaptor sakura','magical girl','shojo','fruits basket','ouran','revolutionary girl utena','pretty cure','magic knight rayearth','tokyo mew mew','creamy mami','kodocha'])
+anime('oldanime','Classic Anime (70s & 80s)','Retro Anime Rot','Astro Boy, Speed Racer, Battle of the Planets, Star Blazers and old dubs.',['astro boy','speed racer','kimba','gatchaman','battle of the planets','star blazers','lupin','ulysses 31','mazinger','space adventure cobra','captain harlock','ninja scroll','tezuka','mach go go go'])
+anime('darkanime','Dark & Seinen Anime','Anime After Dark','Cowboy Bebop, Akira, Ghost in the Shell, Berserk and mature anime.',['cowboy bebop','ghost in the shell','akira','berserk','serial experiments lain','death note','hellsing','trigun','samurai champloo','paranoia agent','ergo proxy','vampire hunter d','ninja scroll','perfect blue','monster'])
+anime('animecom','Anime Comedy & Sports','Anime Chaos Cafe','Ranma, Slayers, Inuyasha, Slam Dunk and slice-of-life.',['ranma','slayers','inuyasha','slam dunk','azumanga','k-on','lucky star','haruhi','initial d','prince of tennis','urusei yatsura','hajime no ippo','yu yu hakusho','kenichi','great teacher onizuka','gto'])
+# Music: one channel
+merge('mtv',['mtv2','vh1','much','hb','soul','totp','concert','cmt','rap','karaoke','opera','jazz','mvbin','dance','latin','reggae','kpop','punk','rave','blues','newwave','classicrock','pop'],'MTV & Music TV','Empty TV','MTV, VH1, MuchMusic, concerts, music videos and every music genre on one channel.')
+# Sports: one channel
+merge('espnc',['weird','euro','dd','para','oly','wres','hnic','nfl','mlb','nba','soccer','box','race','skate','golf','outdoor','cricket','darts','winter','horse','deportes','bowling','poker','monster','mma','tennis','rugby','cycling','strong','gladiator','skating'],'ESPN Classic & Sports','ESPN Classic-ally Evil','Every sport, old broadcasts and weird ones: football, wrestling, hockey, Paralympics, European water polo and more.')
+# True crime & docs
+merge('id',['court','unsolved','cops','cop'],'True Crime & Investigation','Crime Time Frank','Investigation Discovery, Court TV, Unsolved Mysteries and COPS.')
+merge('sight',['ufo'],'Paranormal & Sightings','Sightings of Doom','Sightings, UFOs, Bigfoot and the paranormal.')
+merge('disc',['natgeo','nature','science'],'Discovery, NatGeo & Science','Discovery of Doom','Discovery, National Geographic, nature and science TV.')
+merge('hist',['ae'],'History & Biography','History of Frank','The History Channel and A&E biographies.')
+merge('space',['aviation'],'NASA & Aviation','NASA TV (Evil Edition)','NASA, spaceflight, airshows and aviation.')
+# TV
+merge('dw',['trek','cult','anthol'],'Doctor Who & Cult Sci-Fi TV','Doctor Who? Doctor Frank','Doctor Who, Star Trek and cult sci-fi and anthology TV.')
+merge('med',['drdr'],'Medical TV','Surgery Frank','Medical dramas and doctor shows.')
+merge('sitcom',['tv50','tv60','tv70','tv80','tv90','tvprog','tv','teen'],'TV Land & Classic TV','TV Landfill','Classic TV from every decade: 1950s to 1990s.','Classic TV')
+merge('late',['talk','daytime','snl'],'Late Night & Talk Shows','Late Night Frank','Late night, daytime talk and SNL.')
+merge('comedy',['var','sketch'],'Comedy & Variety','Comedy Cemetery','Stand-up, sketch comedy and variety shows.')
+merge('prize',['jeop','tpir'],'Game Show Network','Game Show Network (Evil Edition)','Jeopardy, The Price Is Right and every game show.')
+# Movies
+merge('mov',['tvmov','vhsmov','laser','colorized'],'Movies','Movie Night of the Living Dead','Features, TV movies, laserdiscs and VHS rips.',MO)
+merge('horror',['slasher','zombie','vampire','giallo'],'Horror Movies','Horror Show Frank','Slashers, zombies, vampires, giallo and every horror.',MO)
+merge('scifi',['creature','apoc'],'Sci-Fi & Creature Features','Sci-Fi Scream','Sci-fi, creature features and post-apocalypse.',MO)
+merge('west',['spag','westtv'],'Westerns','Western Wreck','Westerns, spaghetti westerns and TV westerns.',MO)
+merge('silent',['early'],'Silent & Early Film','Silent Frank','Silent film and the earliest cinema.',MO)
+merge('cultcin',['grind','botw','3am','blax'],'Cult, Grindhouse & Midnight Movies','Midnight Movie Mayhem','Grindhouse, blaxploitation, cult and midnight movies.',MO)
+merge('foreign',['gercin','subbed','cancin'],'Foreign Movies','Foreign Frank Films','Subbed, dubbed and foreign cinema from everywhere.',MO)
+merge('comedymov',['slap','buddy'],'Comedy Movies','Killer Comedy Cinema','Comedies, slapstick and buddy movies.',MO)
+merge('serial',['shorts'],'Serials & Short Films','Cliffhanger Cemetery','Matinee serials and short films.',MO)
+merge('gangster',['crime','legal','thriller','myst'],'Crime, Thriller & Mystery Movies','Mob Frank','Gangsters, heists, thrillers, mysteries and courtroom dramas.',MO)
+merge('romance',['musical'],'Romance & Musicals','Romance Is Dead','Love stories and musicals.',MO)
+merge('action',['disaster','hero','spy'],'Action, Spy & Disaster Movies','Action Frank','Action, spies, superheroes and disaster movies.',MO)
+merge('fantasy',['epic'],'Fantasy & Epics','Frankasy','Sword-and-sorcery, sandals and epics.',MO)
+merge('docmov',['techdoc','musdoc'],'Documentary Films','Docu-Mental','Feature documentaries, tech docs and music docs.',MO)
+merge('teenmov',['sportsmov'],'Teen & Sports Movies','Teen Movie Terror','High school, prom and underdog sports movies.',MO)
+regroup(['noir','kungfu','war','animov','family','biopic','dvdx'],MO)
+# World TV: regional channels
+merge('bbc',['itv','ireland'],'BBC, ITV & Irish TV','BBC (Evil Edition)','British and Irish television.',WT)
+merge('aus',['nz','sa','can','quebec'],'Australia, NZ, Canada & South Africa','Down Under Dread','Commonwealth TV: Australia, New Zealand, Canada, Quebec and South Africa.',WT)
+merge('india',['bolly','hindi','tamil','pak'],'Indian & Pakistani TV','Indi-Evil TV','Doordarshan, Bollywood, Hindi, Tamil and Pakistani TV.',WT)
+merge('korea',['hk','china','sea','viet','thai','phil'],'East & Southeast Asia TV','Asia-Evil TV','Korea, Hong Kong, China, Thailand, Vietnam and the Philippines.',WT)
+merge('fr',['de','it','spain','portugal','greece','poland','east','czech','nordic','dutch','ru','turk'],'European TV','Euro-Evil TV','France, Germany, Italy, Spain, Poland, Russia, Turkey and the rest of Europe.',WT)
+merge('latam',['mex','arg','cuba','brazil'],'Latin American TV','Latin Lunacy TV','Mexico, Brazil, Argentina, Cuba and Latin America.',WT)
+merge('arab',['africa','iran','israel','nolly'],'Middle East & Africa TV','Arab-Evil TV','Arabic, Persian, Israeli and African TV and Nollywood.',WT)
+regroup(['worldtv'],WT)
+# Home & hobbies
+merge('hgtv',['craft','paint','garden','style','shop'],'HGTV & Crafts','HGTV (Evil Edition)','Home, garden, crafts, painting, fashion and shopping channels.')
+merge('travel',['wx'],'Travel & Weather','Travel Terror','Travel shows and the Weather Channel.')
+merge('motor',['train','wings'],'Wheels, Wings & Rails','Motor Mayhem','Cars, trains and planes.')
+# Games: documentaries only
+regroup(['tech'],H)
+_vg={'ps','xbox','n64','snes','sega','arcade','atari','game','pcgame','gamemag','esports','gamedoc','g4'}
+C[:]=[c for c in C if c['k'] not in _vg]
+for _k in _vg: MAP[_k]='gamedoc'
+VGD=OR('documentary','documentaries','making of','history of','behind the scenes','interview','retrospective','story of')
+def vgdoc(k,name,fx,desc,terms,**kw):
+    ch(900+len(C),k,name,fx,"Video Games",desc,OR(*terms)+' AND '+VGD+' AND mediatype:movies',minLen=900,slot=60,max=180,**kw)
+vgdoc('gamedoc','Video Game Documentaries','Pixel Documentaries','Documentaries about video games, gaming culture and the games industry.',['video game','video games','videogame','gaming','esports','speedrunning','history of video games','game industry'])
+vgdoc('psdoc','PlayStation & Xbox Documentaries','PlayStationary Docs','Documentaries about PlayStation, Xbox and the console wars.',['playstation','ps1','ps2','xbox','sony playstation','console wars','halo','metal gear','final fantasy'])
+vgdoc('nindoc','Nintendo Documentaries','Nintendo Docu-Terror','Documentaries about Nintendo, Mario, Zelda and Pokemon.',['nintendo','mario','zelda','pokemon','game boy','n64','super nintendo','miyamoto','donkey kong'])
+vgdoc('segadoc','Sega, Atari & Arcade Documentaries','Sega Docu-Doom','Documentaries about Sega, Atari, arcades and the golden age.',['sega','atari','arcade','pinball','sonic the hedgehog','pac-man','king of kong','intellivision','video game crash','commodore','amiga'])
+vgdoc('pcdoc','PC Gaming Documentaries','PC Gaming Docs','Documentaries about PC gaming: Doom, Quake, Half-Life, Warcraft and mods.',['pc gaming','doom','quake','half-life','warcraft','starcraft','id software','blizzard','carmack','lan party','mods','modding'])
+vgdoc('devdoc','Game Developers & Indie Docs','Game Dev Dread','Making-of films about game design, developers and indie games.',['indie game','game developer','game developers','game design','game development','making of','dev diary','game jam','molyneux','kojima','miyamoto'])
+# War & history
+merge('warfoot',['vietnam','ww1','gulf','mil','ww2doc'],'War Footage','War Footage Of Frank','Combat film, wartime footage and war documentaries from every era.')
+merge('newsreel',['civil','coldwar'],'Newsreels & Cold War','Newsreel Nightmares','Newsreels, civil defense, Cold War and 1960s America.')
+merge('prelinger',['driver'],'Classroom & Safety Films','Detention Hall Films',"Classroom films, driver's ed and safety films.")
+# Random
+merge('rand',['vhstv','magic'],'Random TV','Random Frank','Whatever fell out of the tape bin.','Random')
+merge('retro',['gorelick'],"George's Retro Channel","George's Retro Hell",'Retro TV on tape.')
+merge('news',['pa'],'Local News & Public Access','Local Nightmare News','Local newscasts and public access.')
+merge('reality',['awards'],'Reality & Awards Shows','Reality Rot','Reality TV and awards nights.')
+# removed channels
+for _k in ('valve','yule','kojima'): MAP[_k]=None
+C[:]=[c for c in C if c['k'] not in ('valve','yule','kojima')]
+# renumber channels in group order
+ORDER=[FAV,F,K,CC,AN,M,S,T,D,'Classic TV',MO,WT,'War & History',H,"Video Games",G,R]
+def _gi(c): return ORDER.index(c['group']) if c['group'] in ORDER else 99
+C.sort(key=lambda c:(_gi(c),c['n']))
+for i,c in enumerate(C): c['n']=i+1

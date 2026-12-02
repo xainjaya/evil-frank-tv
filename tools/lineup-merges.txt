@@ -155,6 +155,11 @@ for c in C:
     if c['k']=='sci': c['group']='True Crime & Docs'; c['n']=0.2
     if c['k'] in ('newsreel','ancient'): c['group']='History'
     c.pop('od',None)
+# ---- lineup tidy: fold thin channels into their siblings ----
+merge('cn',['cartcart'])
+merge('xmov',['xtoon'],'Christmas Movies & Cartoons')
+merge('tt',['ytv'],'Teletoon & YTV')
+merge('mecha',['oldanime'],'Mecha & Classic Anime')
 # ---- review round 1: tighten channels after reading the real tape lists ----
 def _neg(*w): return '^(?!.*(?:'+'|'.join(w)+'))'
 _B=r'\b'
@@ -176,6 +181,71 @@ for c in C:
     elif k=='as': c['must']=_neg('stupid morning','last stream','starplanet','stream on the left','wiggles')
     elif k=='aus': c['must']=_neg(*[_B+x+_B for x in ('wgn','wls','wor','mtv','ads')],'whdh','wmaq','magnum','bozo','stooges','sesame','ads-\\d','with ads','demento')
     elif k=='modern': c['must']=_neg('seasons? \\d','complete series','ancient aliens','subtitle','dublado','dual lat','cinecalidad','hevc','x ?26[45]','hdtvrip','dual audio','\\bep \\d+','[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]')
+
+def _addneg(k,words):
+    for c in C:
+        if c['k']!=k: continue
+        mu=c.get('must','')
+        if mu.startswith('^(?!.*(?:'): c['must']='^(?!.*(?:'+words+'|'+mu[len('^(?!.*(?:'):]
+        elif mu: c['must']=_neg(words)+'.*(?:'+mu+')'
+        else: c['must']=_neg(words)
+_WORLD='nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke'
+for _k in ('korea','jtv','india','latam','bbc','fr','aus'): _addneg(_k,_WORLD)
+_addneg('arab','juke ?box|\\bsongs\\b|uncensored|bondage|karaoke')
+_addneg('retro','^tape #?\\d+( full rip)?$|unknown tapes?')
+for c in C:
+    if c['k']=='retro': c['lj']=False
+_addneg('korea','[a-z]{2,6}( [a-z]+)? \\d{1,3}([ -]?sp)?( \\w+)?$|[a-z]+\\d{5,}\\w*$')
+_addneg('fr','teckenspr|propaganda|asselineau|mafia')
+_addneg('sitcom','commodore|mac update|computer|herr doktor|granny.s garden|arabic|odyssey|new chairs')
+_addneg('reality','big data|nineteen eighty|broken wings|delordmt|dmt\\d|real world tag|dismissed')
+_addneg('prize','\\bvts\\b|mud wrestling|a team')
+_addneg('comedy','get up, stand up|filmstrip|infantino|fast forward scenes|black worms')
+_addneg('mtv','1990s vhs')
+_addneg('espnc','yeah right|foxy')
+_addneg('tt','mark of cain|big teeth')
+_addneg('tt','now that.s what i call|aflevering|\\bita\\b|recreation')
+_addneg('toonami','youtube collection|tgwtvhs')
+_addneg('nye',"dave.?s gone by|mind control|interview|vietnam")
+_addneg('news','adobe|premiere pro|tutorial|art tv gallery|plunder|happy valley')
+_addneg('lost','smuggler')
+_addneg('rand','nitro girls|hot couples')
+_addneg('late','sexual|blue review|x certificate|too hot for tv|beach babes|encounters')
+_addneg('id','rusty lake|warner bros \\d{4}x|bugs sam|too hot for tv')
+_addneg('sponge','suicide|nasty patty|animated atrocities|flash warning')
+_addneg('hist','urdu translation')
+_addneg('ancient','army of darkness|kicking it|digital tipping|usurped|parkettes|cruise movie|braveheart')
+_addneg('sci','pandemic|propaganda masterpiece')
+_addneg('hgtv','object:vault|pawpaw|new wave|rivington|monttu')
+_addneg('food','^l c episode')
+
+_addneg('eurotoon','family law|plastic surgery|zuckerman|knbc|kbvc|nightside|some prefer cake|sports illustrated|koons|\\bnews\\b')
+_addneg('adultan','japanese toilets|deleted and alternate|suspiria|family guy unaired')
+_addneg('garf','raw news|grp video|chicago buildings')
+_addneg('toytoon','nes |fan est|reviews? episode|countrockula')
+_addneg('shojo','kiosk|doug walker|garbage|frosty|cavaleiros|masked belle')
+_addneg('mecha','central park media in store|bomfunk|spiral zone|johnny destiny|2000s')
+_addneg('looney','demolition man|vrillon|hijack|comic toons')
+_addneg('silent','janey reynolds|tanned legs|operation teapot')
+_addneg('dvdx','casper|pokémon diamond')
+_addneg('med','santa claus|torrance|duckboy|we will rock|wsav|eenet|radioactive')
+_addneg('xmov','george michael|adverts|fashion horses|pikachu|kazuyoshi|manitoba')
+for c in C:
+    if c['k']=='fansub': c['must']=_neg('\\bbd\\b','\\bhd\\b','ver anime','\\bcap \\d','papa datte','yarichin')
+    if c['k']=='gamedoc': c['must']=_neg('guardie e ladri','borghese','longplay','monicelli','fan translation','warrior cats','super mario bros. movie','fantastic four')
+
+# English-language channels: keep out foreign-language dubs and non-Latin titles
+_LANG='\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]'
+_NOLANG=set('korea jtv india latam arab fr foreign eurotoon lost anime fansub animemov oldanime shonen mecha shojo tokusatsu darkanime animecom kungfu bbc aus'.split())
+for _c in list(C):
+    if _c['k'] not in _NOLANG: _addneg(_c['k'],_LANG)
+
+_addneg('hgtv','\\bqvc\\b|shop at home|weather channel|fool time')
+_addneg('warfoot','democracy now|staff film report')
+_addneg('xmas','bruce show')
+_addneg('sight','flea market|furjana|intuitive body')
+_addneg('reality','bam margera|full measure|our town live')
+_addneg('space','jsc20|rnasa|measurement')
 ORDER=['Cartoons & Kids',MO,AN,'Classic TV',F,'Music','Sports','True Crime & Docs','War','History','Home & Hobbies','Video Games',WT,R]
 for c in C:
     if c['group'] not in ORDER: print('UNGROUPED',c['k'],c['group'])

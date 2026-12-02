@@ -14,6 +14,8 @@ const CH=ALL.filter(c=>!c.od);                       // live cable = broadcasts 
 const POOLS={};for(const c of ALL)POOLS[c.k]=c;for(const p of CFG.pools)POOLS[p.k]={slot:30,...p,q:fixQ(p.q)};
 const E=EFEngine.create(CFG),EPOCH=E.EPOCH;
 const JUNK=new RegExp(CFG.junk,'i');
+const LIVEJUNK=CFG.liveJunk?new RegExp(CFG.liveJunk,'i'):null;   // live TV = broadcasts only; On Demand may show series sets, DVDs and rips
+const RAWITEMS={},ODDATA={};
 const adKey=()=>null;                                   // no commercial breaks: broadcasts only
 const MIN_FILL=4*60e3;
 
@@ -67,7 +69,10 @@ function loadPool(k){
   return poolState[k]=(async()=>{
     if(!INDEX||!INDEX.pools[k])return null;
     for(let i=0;i<3;i++){try{const r=await fetch('catalog/'+encodeURIComponent(k)+'.json');if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();
-      POOLDATA[k]=EFEngine.prepPool(j.items.filter(x=>!JUNK.test(x[0]+' '+x[1])).map(x=>({id:x[0],title:x[1],file:x[2],len:x[3],dl:x[4]||0})),maxSecFor(k));return POOLDATA[k]}
+      const raw=j.items.filter(x=>!JUNK.test(x[0]+' '+x[1])).map(x=>({id:x[0],title:x[1],file:x[2],len:x[3],dl:x[4]||0}));RAWITEMS[k]=raw;
+      const strict=LIVEJUNK&&!(POOLS[k]&&POOLS[k].lj===false);
+      // live = real broadcasts: no series sets / rips by title, and nothing longer than 3 hours or shorter than 4 minutes (those are compilations, promos and bumpers)
+      POOLDATA[k]=EFEngine.prepPool(strict?raw.filter(x=>!LIVEJUNK.test(x.id+' '+x.title)&&x.len<=10800&&x.len>=240):raw,maxSecFor(k));return POOLDATA[k]}
       catch(e){diag.add('catalog/'+k+'.json',e);await sleep(1500*(i+1))}}
     return null})().finally(()=>{poolState[k].done=true});
 }
@@ -77,6 +82,7 @@ const loadChannel=c=>Promise.all(poolsFor(c).map(loadPool));
 const asked=new Set();let redrawT=0;
 function wantChannel(c){if(asked.has(c.k))return;asked.add(c.k);loadChannel(c).then(()=>{clearTimeout(redrawT);redrawT=setTimeout(()=>{renderGuide();renderSide();renderOnNow();renderNow()},120)})}
 const getPool=k=>POOLDATA[k]||null;
+const getOdPool=k=>{if(!RAWITEMS[k])return null;return ODDATA[k]||(ODDATA[k]=EFEngine.prepPool(RAWITEMS[k],maxSecFor(k)))};
 
 const cats={};
 function liveCat(k){
@@ -187,17 +193,28 @@ function applyMono(){
   if(mono){mixer.channelCount=1;mixer.channelCountMode='explicit';mixer.channelInterpretation='speakers';mixer.gain.value=1.4;mixer.connect(limiter);limiter.connect(actx.destination)}
   else{mixer.channelCountMode='max';mixer.channelInterpretation='speakers';mixer.gain.value=1;mixer.connect(actx.destination)}
   if(actx.state==='suspended')actx.resume().catch(()=>{})}
-function toggleMono(){
-  mono=!mono;store.set('mono',mono);
-  if(mono&&!actx){
-    // the audio mixer needs a CORS-enabled video; reload the tape with it switched on
+let monoBusy=false;
+// The mono mixer needs a video the browser may read (CORS). Check that first, so a server that says no can never leave the player silent or broken.
+async function monoAllowed(url){
+  if(!url)return true;const ac=new AbortController(),t=setTimeout(()=>ac.abort(),8000);
+  try{const r=await fetch(url,{headers:{Range:'bytes=0-0'},mode:'cors',signal:ac.signal});ac.abort();return r.ok||r.status===206}catch{return false}finally{clearTimeout(t)}}
+async function toggleMono(){
+  if(monoBusy)return;
+  if(mono){mono=false;store.set('mono',false);applyMono();toast('Stereo audio');return}
+  if(!actx){
+    monoBusy=true;const url=vod?vod.url:(cur&&cur.kind!=='card'&&cur.url)||null;
+    const ok=await monoAllowed(url);monoBusy=false;
+    if(!ok){toast('Mono can\'t be used here: the tape server did not allow it. Nothing changed.');return}
     vid.crossOrigin='anonymous';
-    if(!monoGraph()){mono=false;store.set('mono',false);vid.removeAttribute('crossorigin');applyMono();toast('Mono isn\'t supported in this browser');return}
+    if(!monoGraph()){vid.removeAttribute('crossorigin');toast('Mono isn\'t supported in this browser');return}
+    mono=true;store.set('mono',true);applyMono();toast('Mono audio on: left and right are mixed together');
+    // reload the current tape with the mixer attached
     if(vod){const t=vid.currentTime;vid.src=vod.url;vid.onloadedmetadata=()=>{vid.currentTime=t;vid.play().catch(()=>{})}}
-    else if(cur&&cur.kind!=='card')load(cur)}
-  applyMono();toast(mono?'Mono audio on: left and right are mixed together':'Stereo audio')}
+    else if(cur&&cur.kind!=='card')load(cur);
+    return}
+  mono=true;store.set('mono',true);applyMono();toast('Mono audio on: left and right are mixed together')}
 vid.addEventListener('playing',()=>{monoOk=true;if(actx&&actx.state==='suspended')actx.resume().catch(()=>{})});
-if(mono){vid.crossOrigin='anonymous';if(!monoGraph())mono=false}
+mono=false;store.set('mono',false);   // mono starts off each visit so a server without CORS can never break loading
 
 // ================= static =================
 const nctx=$('noise').getContext('2d');
@@ -263,7 +280,6 @@ function load(seg){
   vid.onloadedmetadata=()=>{clearTimeout(fail);if(tok!==loadTok)return;const exp=(viewTime()-seg.t0)/1000+(seg.off||0);
     if(exp>1&&exp<vid.duration-1)vid.currentTime=exp;lastSeek=Date.now();if(!pausedAt)vid.play().catch(()=>{})};
   vid.onerror=()=>{clearTimeout(fail);if(tok!==loadTok)return;
-    if(mono&&!monoOk){store.set('mono',false);toast('Mono audio isn\'t available from this server; switching it off');setTimeout(()=>location.reload(),1800);return}
     markBad(seg,'video error '+(vid.error&&vid.error.code))};
   renderNow();
 }
@@ -517,7 +533,7 @@ function showHome(){
 async function fillRow(sec){
   const k=sec.dataset.k,tr=sec.querySelector('.odtrack');await ready;let rows;
   try{rows=await libRows(k)}catch{tr.innerHTML='<p class="muted">No signal right now.</p>';return}
-  if(exact){await loadPool(k);const seen=new Set();rows=((getPool(k)||{items:[]}).items).filter(a=>{const u=a.id+'|'+a.file;if(seen.has(u))return false;seen.add(u);return !a.off}).map(a=>({id:a.id,t:cleanT(a.title),len:a.len,dl:a.dl,file:a.file}))}
+  if(exact){await loadPool(k);const seen=new Set();rows=((getOdPool(k)||{items:[]}).items).filter(a=>{const u=a.id+'|'+a.file;if(seen.has(u))return false;seen.add(u);return !a.off}).map(a=>({id:a.id,t:cleanT(a.title),len:a.len,dl:a.dl,file:a.file}))}
   rows=rows.filter(r=>!bad.has(r.id)).sort((a,b)=>b.dl-a.dl);odRowData[k]=rows;
   if(!rows.length){sec.remove();return}
   tr.innerHTML=rows.slice(0,24).map((r,i)=>cardHtml(r,k,i)).join('');
@@ -573,7 +589,7 @@ async function playDemand(it){
   if(!power){power=true;$('power').hidden=true}
   loadTok++;hideCard();noise();vid.src=vod.url;vid.muted=muted;
   vid.onloadedmetadata=()=>{vid.play().catch(()=>{})};
-  vid.onerror=()=>{if(!vod)return;if(mono&&!monoOk){store.set('mono',false);toast('Mono audio isn\'t available from this server; switching it off');setTimeout(()=>location.reload(),1800);return}toast('That tape would not play. Back to live TV.');exitDemand()};
+  vid.onerror=()=>{if(!vod)return;toast('That tape would not play. Back to live TV.');exitDemand()};
   $('odBar').hidden=false;$('odTitle').textContent=it.t;$('bug').textContent='ON DEMAND';document.title=it.t+' · On Demand · Evil Frank TV';
   $('osd').innerHTML='ON DEMAND<small>'+esc(it.t)+'</small>';$('osd').classList.add('show');clearTimeout(osdT);osdT=setTimeout(()=>$('osd').classList.remove('show'),4500);
   renderNow();renderSide();$('box').scrollIntoView({behavior:'smooth',block:'center'})}

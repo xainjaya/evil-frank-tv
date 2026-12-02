@@ -136,6 +136,10 @@ Every tape must pass these before it joins a channel:
 
 `npm run check` also runs `tools/lint-lineup.mjs`: duplicate numbers/keys, unbalanced search queries, bad regexes, unknown channels in blocks, and the Favorites section. The GitHub workflow runs it before every build.
 
+## Live vs On Demand tapes
+
+Live channels only air broadcast-style tapes. Titles that look like complete series, season sets, multi-episode packs, compilations, DVD or video rips (`liveJunk` in `lineup.json`) and commercial compilations (`junk`) are skipped on live TV. Live TV also skips anything longer than 3 hours or shorter than 4 minutes (marathon uploads, promos, bumpers). Movie channels and DVD Extras are exempt from the DVD/rip and length filters. On Demand still shows full series, DVDs and rips, but never commercial compilations. Both filters run in the browser, so changing them in `lineup.json` takes effect without a rebuild.
+
 ## Channel list
 
 Live cable order: Cartoons & Kids (2-29), Movies (30-51), Anime & Japan, Classic TV, Frankmas, Music, Sports, True Crime & Docs (including Science TV, which replaced Doctor Who), War, History, Home & Hobbies, Video Games, World TV, Random. Each category starts at the next multiple of 10, with no category bars in the sidebar. **Evil Frank's Favorites** (channels with `"fav": true`: Nirvanna, Classic Sesame Street, SpongeBob) sits at the bottom.

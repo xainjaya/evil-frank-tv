@@ -298,7 +298,8 @@
    "minViews": 800,
    "minLen": 4200,
    "slot": 120,
-   "max": 200
+   "max": 200,
+   "lj": false
   },
   {
    "n": 31,
@@ -311,7 +312,8 @@
    "slot": 120,
    "max": 240,
    "minLen": 2400,
-   "cap": 2.0
+   "cap": 2.0,
+   "lj": false
   },
   {
    "n": 32,
@@ -324,7 +326,8 @@
    "slot": 120,
    "max": 200,
    "minLen": 3000,
-   "cap": 2.0
+   "cap": 2.0,
+   "lj": false
   },
   {
    "n": 33,
@@ -335,7 +338,8 @@
    "desc": "Detectives, dames and cigarette smoke.",
    "q": "collection:Film_Noir",
    "slot": 120,
-   "max": 200
+   "max": 200,
+   "lj": false
   },
   {
    "n": 34,
@@ -346,7 +350,8 @@
    "desc": "Shaolin, drunken masters and five deadly venoms.",
    "q": "title:(\"kung fu\" OR shaolin OR \"drunken master\" OR \"martial arts\" OR \"five deadly\" OR karate OR ninja) AND mediatype:movies",
    "slot": 120,
-   "max": 200
+   "max": 200,
+   "lj": false
   },
   {
    "n": 35,
@@ -358,7 +363,8 @@
    "q": "((collection:feature_films AND (western OR cowboy OR westerns)) OR ((\"spaghetti western\" OR \"giallo\" OR \"sergio leone\" OR \"euro crime\" OR \"poliziotteschi\" OR \"italian horror\" OR \"eurospy\" OR \"italian western\")) OR ((gunsmoke OR bonanza OR \"wagon train\" OR rawhide OR \"lone ranger\" OR \"have gun will travel\" OR \"the virginian\" OR \"high chaparral\" OR \"big valley\")))",
    "slot": 60,
    "max": 200,
-   "cap": 1.5
+   "cap": 1.5,
+   "lj": false
   },
   {
    "n": 36,
@@ -371,7 +377,8 @@
    "minLen": 3000,
    "max": 200,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "lj": false
   },
   {
    "n": 37,
@@ -384,7 +391,8 @@
    "slot": 30,
    "max": 200,
    "minLen": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "lj": false
   },
   {
    "n": 38,
@@ -396,7 +404,8 @@
    "q": "((collection:feature_films AND (subtitled OR \"foreign film\" OR \"world cinema\" OR \"nouvelle vague\" OR \"italian film\" OR \"french film\" OR \"german film\" OR \"spanish film\" OR \"russian film\" OR \"swedish film\" OR \"polish film\" OR \"czech film\")) OR ((collection:german_cinema OR collection:mid-century-german-film)) OR (collection:subtitled_movies) OR ((\"national film board\" OR nfb OR \"canadian film\" OR \"canadian movie\" OR cronenberg OR \"canadian cinema\")))",
    "slot": 90,
    "max": 200,
-   "cap": 1.75
+   "cap": 1.75,
+   "lj": false
   },
   {
    "n": 39,
@@ -409,7 +418,8 @@
    "slot": 120,
    "max": 200,
    "minLen": 3000,
-   "cap": 1.25
+   "cap": 1.25,
+   "lj": false
   },
   {
    "n": 40,
@@ -421,7 +431,8 @@
    "q": "collection:feature_films AND (war OR wwii OR \"world war\" OR battle OR army OR navy OR soldier)",
    "slot": 120,
    "max": 200,
-   "war": true
+   "war": true,
+   "lj": false
   },
   {
    "n": 41,
@@ -432,7 +443,8 @@
    "desc": "Feature-length cartoons.",
    "q": "(\"animated feature\" OR \"feature cartoon\" OR \"animated movie\" OR \"animated film\" OR \"cartoon feature\") AND mediatype:movies",
    "slot": 90,
-   "max": 200
+   "max": 200,
+   "lj": false
   },
   {
    "n": 42,
@@ -445,7 +457,8 @@
    "slot": 120,
    "max": 200,
    "minLen": 3000,
-   "cap": 1.75
+   "cap": 1.75,
+   "lj": false
   },
   {
    "n": 43,
@@ -459,7 +472,8 @@
    "max": 200,
    "war": true,
    "minLen": 1200,
-   "cap": 1.5
+   "cap": 1.5,
+   "lj": false
   },
   {
    "n": 44,
@@ -470,7 +484,8 @@
    "desc": "Movies for the whole family.",
    "q": "collection:feature_films AND (family OR children OR \"fairy tale\" OR kids OR animal OR holiday)",
    "slot": 120,
-   "max": 200
+   "max": 200,
+   "lj": false
   },
   {
    "n": 45,
@@ -483,7 +498,8 @@
    "slot": 120,
    "max": 200,
    "minLen": 3000,
-   "cap": 1.25
+   "cap": 1.25,
+   "lj": false
   },
   {
    "n": 46,
@@ -495,7 +511,8 @@
    "q": "(\"biopic\" OR \"biography\" OR \"life story\" OR \"true story\" OR \"based on a true story\" OR \"the story of\") AND mediatype:movies",
    "slot": 120,
    "max": 200,
-   "minLen": 3000
+   "minLen": 3000,
+   "lj": false
   },
   {
    "n": 47,
@@ -508,7 +525,8 @@
    "slot": 90,
    "max": 200,
    "minLen": 3000,
-   "cap": 2.0
+   "cap": 2.0,
+   "lj": false
   },
   {
    "n": 48,
@@ -521,7 +539,8 @@
    "slot": 120,
    "max": 200,
    "minLen": 3000,
-   "cap": 2.0
+   "cap": 2.0,
+   "lj": false
   },
   {
    "n": 49,
@@ -533,7 +552,8 @@
    "q": "(\"behind the scenes\" OR \"making of\" OR \"special features\" OR \"dvd extras\" OR \"bonus features\" OR \"featurette\" OR \"bonus disc\" OR \"audio commentary\" OR \"deleted scenes\") AND mediatype:movies",
    "minLen": 300,
    "slot": 30,
-   "max": 90
+   "max": 90,
+   "lj": false
   },
   {
    "n": 50,
@@ -1261,10 +1281,11 @@
    "mode": "best"
   }
  ],
- "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
+ "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
  "minViews": 20,
  "minLen": 240,
  "ban": "\\b(porn\\w*|xxx|hentai|nsfw|snuff|beheading\\w*|gore ?fest|neo-?nazi\\w*|white (power|supremac\\w*|nationalis\\w*)|ku klux|kkk|isis|jihad\\w*|terrorist training|erotic\\w*|nude|nudity|adult (film|video|only))\\b",
  "warBan": "\\b(hitler\\w*|nazi\\w*|third reich|swastika|holocaust|auschwitz|wehrmacht|waffen|gestapo|concentration camps?|mein kampf|goebbels|mussolini|fascis\\w*|ss troops|wwii|ww2|world war (ii|2|two))\\b",
- "sections": []
+ "sections": [],
+ "liveJunk": "complete (series|season|seasons|collection)|full (series|season|seasons)|entire (series|season)|all (episodes|seasons)|every episode|series (collection|compilation|box)|season (collection|compilation)|seasons? \\d+ ?(-|to|thru|through|&|and) ?\\d+|\\bs\\d+ ?(-|to) ?s\\d+|episodes? \\d+ ?(-|to|thru|through|&) ?\\d+|s\\d+ ?e\\d+ ?(-|to|&) ?e?\\d+|\\be\\d+ ?(-|to) ?e?\\d+\\b|box ?set|dvd ?rip|dvdrip|bd ?rip|blu-?ray|web-?dl|web ?rip|1080p|720p|480p|x264|x265|h\\.?264|hevc|\\bcompilations?\\b|dvd (rip|collection|set|menu|edition)|\\bdvd\\b|\\bmega[- ]?pack\\b"
 }

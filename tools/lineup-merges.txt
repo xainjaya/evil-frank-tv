@@ -150,6 +150,7 @@ for c in C:
     if c['k']=='modern': c['n']=0
     if c['k']=='ntbts': c['n']=0.5
 for c in C:
+    if c['group']==MO or c['k']=='dvdx': c['lj']=False   # movies and DVD extras may use DVD/rip tapes
     if c['k']=='warfoot': c['group']='War'
     if c['k']=='sci': c['group']='True Crime & Docs'; c['n']=0.2
     if c['k'] in ('newsreel','ancient'): c['group']='History'

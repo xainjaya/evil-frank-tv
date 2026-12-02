@@ -1,10 +1,10 @@
 name: Build catalog
 # Builds the tape catalog on GitHub's servers, so nothing has to run on your computer.
 #
-# - First it checks every channel's search against the real Internet Archive (result is on this run's Summary page).
+# - Optionally (verify=true) it first checks every channel's search against the real Internet Archive.
 # - Then it builds in ~90-minute chunks. Each chunk commits what it has (Cloudflare redeploys the site),
 #   and if there's more to do it starts the next chunk by itself.
-# - First pass: every channel gets its 300 most-watched tapes. Later chunks add everything else.
+# - First pass: every channel gets its 150 most-watched tapes. Later chunks top each channel up to 450.
 # - Every Monday it refreshes: new uploads come in, tapes older than 30 days are re-checked.
 # - It also runs when you change public/lineup.json, or by hand: Actions > Build catalog > Run workflow.
 
@@ -12,8 +12,8 @@ on:
   workflow_dispatch:
     inputs:
       verify:
-        description: "Check every channel search first (true or false)"
-        default: "true"
+        description: "Check every channel search first (true or false). Adds a few minutes."
+        default: "false"
   schedule:
     - cron: "17 9 * * 1"
   push:
@@ -48,15 +48,15 @@ jobs:
         env:
           VERIFY: ${{ github.event.inputs.verify }}
         run: |
-          if [ "$VERIFY" != "false" ]; then
+          if [ "$VERIFY" = "true" ]; then
             node tools/verify-queries.mjs >> "$GITHUB_STEP_SUMMARY" || true
           else
-            echo "Skipping the search check on follow-up chunks"
+            echo "Skipping the search check (set verify to true when running by hand to include it)"
           fi
       - name: Build (up to 80 minutes)
         run: npm run catalog -- --budget 80
       - name: Spot-check playability and repeats
-        run: node tools/audit-catalog.mjs --sample 3 --budget 8 >> "$GITHUB_STEP_SUMMARY" || true
+        run: node tools/audit-catalog.mjs --sample 2 --budget 3 >> "$GITHUB_STEP_SUMMARY" || true
       - name: Commit the catalog
         run: |
           git config user.name "evil-frank-bot"

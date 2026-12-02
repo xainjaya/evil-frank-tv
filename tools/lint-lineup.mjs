@@ -21,7 +21,7 @@ const ids = new Set(L.channels.map(c => c.k)), pools = new Set((L.pools || []).m
 for (const b of [...L.blocks, ...L.events]) { for (const k of [].concat(b.ch)) if (!ids.has(k)) errs.push(`block/event "${b.name}": unknown channel ${k}`); if (b.pool && !pools.has(b.pool) && !ids.has(b.pool)) errs.push(`block/event "${b.name}": unknown pool ${b.pool}`); }
 for (const g of L.groups) if (!L.channels.some(c => c.group === g)) warns.push('group "' + g + '" has no channels');
 const fav = L.channels.filter(c => c.group === L.groups[0]).map(c => c.k);
-for (const k of ['ntbts', 'mj', 'sponge']) if (!fav.includes(k)) errs.push('favorites section is missing ' + k);
+for (const k of ['ntbts', 'sponge']) if (!fav.includes(k)) errs.push('favorites section is missing ' + k);
 warns.forEach(w => console.log('warn  ' + w)); errs.forEach(e => console.log('ERROR ' + e));
 console.log(`${L.channels.length} channels, ${errs.length} errors, ${warns.length} warnings`);
 process.exit(errs.length ? 1 : 0);

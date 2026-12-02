@@ -140,6 +140,10 @@ Every tape must pass these before it joins a channel:
 
 Live channels only air broadcast-style tapes. Titles that look like complete series, season sets, multi-episode packs, compilations, DVD or video rips (`liveJunk` in `lineup.json`) and commercial compilations (`junk`) are skipped on live TV. Live TV also skips anything longer than 3 hours or shorter than 4 minutes (marathon uploads, promos, bumpers). Movie channels and DVD Extras are exempt from the DVD/rip and length filters. On Demand still shows full series, DVDs and rips, but never commercial compilations. Both filters run in the browser, so changing them in `lineup.json` takes effect without a rebuild.
 
+## Full tape lists
+
+Each build writes `reports/all-tapes/<channel>.txt` (every tape, most-watched first, with flags for what live TV skips) and `reports/all-tapes/_index.md`. Use them to spot tapes that don't belong, then add a rule to `junk` or the channel's `must` in `lineup.json`.
+
 ## Channel list
 
 Live cable order: Cartoons & Kids (2-29), Movies (30-51), Anime & Japan, Classic TV, Frankmas, Music, Sports, True Crime & Docs (including Science TV, which replaced Doctor Who), War, History, Home & Hobbies, Video Games, World TV, Random. Each category starts at the next multiple of 10, with no category bars in the sidebar. **Evil Frank's Favorites** (channels with `"fav": true`: Nirvanna, Classic Sesame Street, SpongeBob) sits at the bottom.

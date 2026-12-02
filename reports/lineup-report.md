@@ -1,8 +1,8 @@
 # Evil Frank TV lineup report
 
-Built 2026-12-02T08:36 UTC. Schedule times are UTC-6.
+Built 2026-12-02T09:25 UTC. Schedule times are UTC-6.
 
-**92 channels · 147,931 videos · 111,464h of footage = 4644 days of non-stop TV.**
+**92 channels · 147,627 videos · 111,229h of footage = 4635 days of non-stop TV.**
 
 "Fresh days" = how long a channel runs before its main shuffle comes back round (then it reshuffles, so the order is never the same twice).
 
@@ -23,82 +23,82 @@ Built 2026-12-02T08:36 UTC. Schedule times are UTC-6.
 | 13 | Saturday Morning Cartoons | 2,688 | 1,898h | 79.1 | 76 |
 | 14 | Treehouse TV | 1,278 | 741h | 30.9 | 26 |
 | 15 | PBS Kids & Kids VHS Vault | 6,730 | 3,846h | 160.2 | 139 |
-| 16 | CBBC & CITV | 1,856 | 873h | 36.4 | 36 |
-| 17 | Pokemon, Digimon & Monster Toons | 3,766 | 1,819h | 75.8 | 70 |
+| 16 | CBBC & CITV | 1,855 | 873h | 36.4 | 36 |
+| 17 | Pokemon, Digimon & Monster Toons | 3,764 | 1,817h | 75.7 | 70 |
 | 18 | The Muppets | 1,083 | 637h | 26.5 | 25 |
 | 19 | Looney Tunes & Merrie Melodies | 663 | 408h | 17.0 | 15 |
 | 20 | Hanna-Barbera & Scooby-Doo | 1,634 | 941h | 39.2 | 35 |
-| 21 | Cartoon Cartoons & 90s Hits | 404 | 254h | 10.6 | 10 |
+| 21 | Cartoon Cartoons & 90s Hits | 403 | 253h | 10.6 | 10 |
 | 22 | Adult & Primetime Animation | 1,646 | 932h | 38.8 | 36 |
 | 23 | 80s Toy & Superhero Cartoons | 3,852 | 2,025h | 84.4 | 77 |
 | 24 | Stop-Motion & Claymation | 1,289 | 665h | 27.7 | 27 |
 | 25 | European & Soviet Cartoons | 563 | 336h | 14.0 | 13 |
 | 26 | Garfield, Peanuts & Comic-Strip Toons | 1,065 | 582h | 24.2 | 23 |
-| 30 | Modern Movies | 1,618 | 3,100h | 129.2 | 111 |
-| 31 | Movies | 1,231 | 1,698h | 70.7 | 61 |
-| 32 | Horror Movies | 1,364 | 2,076h | 86.5 | 82 |
-| 33 | Film Noir | 572 | 814h | 33.9 | 30 |
-| 34 | Kung Fu Theater | 1,994 | 1,318h | 54.9 | 51 |
-| 35 | Westerns | 1,502 | 1,376h | 57.3 | 53 |
+| 30 | Modern Movies | 1,617 | 3,099h | 129.1 | 111 |
+| 31 | Movies | 1,225 | 1,691h | 70.5 | 61 |
+| 32 | Horror Movies | 1,353 | 2,059h | 85.8 | 81 |
+| 33 | Film Noir | 568 | 808h | 33.7 | 29 |
+| 34 | Kung Fu Theater | 1,992 | 1,318h | 54.9 | 51 |
+| 35 | Westerns | 1,501 | 1,375h | 57.3 | 53 |
 | 36 | Sci-Fi, Fantasy & Creature Features | 750 | 1,075h | 44.8 | 38 |
-| 37 | Silent Film, Serials & Shorts | 911 | 297h | 12.4 | 12 |
-| 38 | Foreign Movies | 1,313 | 1,033h | 43.0 | 37 |
-| 39 | Comedy & Teen Movies | 496 | 670h | 27.9 | 24 |
-| 40 | War Movies | 565 | 723h | 30.1 | 26 |
+| 37 | Silent Film, Serials & Shorts | 871 | 293h | 12.2 | 12 |
+| 38 | Foreign Movies | 1,309 | 1,031h | 42.9 | 37 |
+| 39 | Comedy & Teen Movies | 491 | 662h | 27.6 | 24 |
+| 40 | War Movies | 564 | 721h | 30.1 | 26 |
 | 41 | Animated Features | 830 | 583h | 24.3 | 22 |
 | 42 | Action, Spy & Disaster Movies | 1,008 | 1,375h | 57.3 | 51 |
-| 43 | Documentary Films | 562 | 586h | 24.4 | 21 |
-| 44 | Family Movies | 620 | 711h | 29.6 | 28 |
-| 45 | Romance & Musicals | 891 | 1,340h | 55.8 | 49 |
+| 43 | Documentary Films | 561 | 584h | 24.3 | 21 |
+| 44 | Family Movies | 615 | 700h | 29.2 | 27 |
+| 45 | Romance & Musicals | 884 | 1,329h | 55.4 | 48 |
 | 46 | Biopics & True Stories | 385 | 578h | 24.1 | 21 |
 | 47 | Crime, Thriller & Mystery Movies | 718 | 1,073h | 44.7 | 38 |
-| 48 | Cult, Grindhouse & Midnight Movies | 1,123 | 1,702h | 70.9 | 61 |
-| 49 | DVD Extras & Behind the Scenes | 1,934 | 823h | 34.3 | 31 |
+| 48 | Cult, Grindhouse & Midnight Movies | 1,116 | 1,694h | 70.6 | 61 |
+| 49 | DVD Extras & Behind the Scenes | 1,924 | 820h | 34.2 | 31 |
 | 50 | Anime Network | 4,247 | 1,790h | 74.6 | 69 |
-| 51 | Tokusatsu & Kaiju | 2,103 | 1,776h | 74.0 | 65 |
-| 52 | Japanese TV | 2,845 | 2,137h | 89.0 | 83 |
-| 53 | Anime Movies & Ghibli | 2,183 | 1,695h | 70.6 | 64 |
+| 51 | Tokusatsu & Kaiju | 2,101 | 1,775h | 73.9 | 65 |
+| 52 | Japanese TV | 2,842 | 2,132h | 88.9 | 82 |
+| 53 | Anime Movies & Ghibli | 2,180 | 1,693h | 70.5 | 63 |
 | 54 | Anime on VHS | 3,719 | 1,685h | 70.2 | 64 |
-| 55 | Shonen Anime | 1,994 | 883h | 36.8 | 33 |
+| 55 | Shonen Anime | 1,956 | 868h | 36.2 | 33 |
 | 56 | Mecha Anime | 1,157 | 603h | 25.1 | 22 |
 | 57 | Magical Girl & Shojo | 705 | 394h | 16.4 | 14 |
 | 58 | Classic Anime (70s & 80s) | 392 | 223h | 9.3 | 9 |
 | 59 | Dark & Seinen Anime | 1,225 | 901h | 37.6 | 34 |
 | 60 | Anime on TV: Dubs & Broadcasts | 758 | 622h | 25.9 | 24 |
-| 70 | Medical TV | 689 | 527h | 22.0 | 21 |
-| 71 | Soap Operas | 1,231 | 782h | 32.6 | 31 |
-| 72 | TV Land & Classic TV | 7,900 | 4,394h | 183.1 | 173 |
-| 73 | Late Night & Talk Shows | 1,908 | 1,891h | 78.8 | 70 |
-| 74 | Game Show Network | 3,183 | 1,526h | 63.6 | 60 |
-| 75 | Comedy & Variety | 1,750 | 1,600h | 66.7 | 64 |
+| 70 | Medical TV | 688 | 526h | 21.9 | 21 |
+| 71 | Soap Operas | 1,231 | 781h | 32.6 | 31 |
+| 72 | TV Land & Classic TV | 7,875 | 4,383h | 182.6 | 173 |
+| 73 | Late Night & Talk Shows | 1,904 | 1,883h | 78.5 | 69 |
+| 74 | Game Show Network | 3,182 | 1,526h | 63.6 | 60 |
+| 75 | Comedy & Variety | 1,749 | 1,600h | 66.7 | 64 |
 | 80 | The Christmas Channel | 1,207 | 914h | 38.1 | 33 |
 | 81 | Christmas Cartoons | 57 | 37h | 1.6 | 1 |
 | 82 | Christmas Movies | 215 | 164h | 6.8 | 6 |
-| 90 | MTV & Music TV | 1,248 | 928h | 38.7 | 37 |
-| 100 | ESPN Classic & Sports | 3,811 | 3,489h | 145.4 | 119 |
-| 110 | Science TV | 3,812 | 2,435h | 101.4 | 96 |
-| 111 | True Crime & Investigation | 761 | 753h | 31.4 | 30 |
+| 90 | MTV & Music TV | 1,246 | 924h | 38.5 | 37 |
+| 100 | ESPN Classic & Sports | 3,761 | 3,444h | 143.5 | 118 |
+| 110 | Science TV | 3,811 | 2,435h | 101.4 | 96 |
+| 111 | True Crime & Investigation | 760 | 753h | 31.4 | 30 |
 | 112 | Paranormal & Sightings | 980 | 787h | 32.8 | 30 |
-| 113 | Discovery, NatGeo & Science | 1,498 | 1,260h | 52.5 | 47 |
+| 113 | Discovery, NatGeo & Science | 1,495 | 1,255h | 52.3 | 47 |
 | 114 | History & Biography | 615 | 490h | 20.4 | 18 |
-| 115 | NASA & Aviation | 1,633 | 825h | 34.4 | 34 |
-| 120 | War Footage | 3,331 | 2,218h | 92.4 | 81 |
-| 130 | Newsreels, Cold War & Classroom Films | 1,045 | 263h | 11.0 | 11 |
-| 131 | Ancient & Medieval History | 1,949 | 1,214h | 50.6 | 46 |
-| 140 | Home, Garden & Travel | 849 | 769h | 32.1 | 28 |
+| 115 | NASA & Aviation | 1,634 | 826h | 34.4 | 34 |
+| 120 | War Footage | 3,328 | 2,215h | 92.3 | 80 |
+| 130 | Newsreels, Cold War & Classroom Films | 1,038 | 262h | 10.9 | 11 |
+| 131 | Ancient & Medieval History | 1,950 | 1,214h | 50.6 | 46 |
+| 140 | Home, Garden & Travel | 840 | 766h | 31.9 | 28 |
 | 141 | Food Network | 522 | 309h | 12.9 | 12 |
 | 150 | Video Game Documentaries | 201 | 130h | 5.4 | 5 |
-| 160 | BBC, ITV & Irish TV | 3,047 | 2,204h | 91.9 | 83 |
-| 161 | Australia, NZ, Canada & South Africa | 2,807 | 1,917h | 79.9 | 71 |
+| 160 | BBC, ITV & Irish TV | 3,040 | 2,197h | 91.5 | 82 |
+| 161 | Australia, NZ, Canada & South Africa | 2,806 | 1,916h | 79.9 | 71 |
 | 162 | Indian & Pakistani TV | 2,823 | 4,121h | 171.7 | 147 |
-| 163 | East & Southeast Asia TV | 1,331 | 1,604h | 66.8 | 57 |
-| 164 | Latin American TV | 1,482 | 1,777h | 74.0 | 65 |
-| 165 | European TV | 2,427 | 1,705h | 71.0 | 62 |
-| 166 | Middle East & Africa TV | 1,110 | 1,575h | 65.6 | 58 |
-| 170 | Reality & Awards Shows | 731 | 609h | 25.4 | 24 |
-| 171 | Random TV | 2,588 | 2,179h | 90.8 | 85 |
+| 163 | East & Southeast Asia TV | 1,330 | 1,602h | 66.7 | 57 |
+| 164 | Latin American TV | 1,481 | 1,775h | 74.0 | 65 |
+| 165 | European TV | 2,417 | 1,698h | 70.7 | 62 |
+| 166 | Middle East & Africa TV | 1,099 | 1,559h | 64.9 | 57 |
+| 170 | Reality & Awards Shows | 729 | 607h | 25.3 | 24 |
+| 171 | Random TV | 2,580 | 2,171h | 90.5 | 84 |
 | 172 | Lost Media | 1,857 | 877h | 36.5 | 33 |
-| 173 | Local News & Public Access | 1,003 | 789h | 32.9 | 30 |
+| 173 | Local News & Public Access | 1,001 | 788h | 32.8 | 30 |
 | 174 | George's Retro Channel | 1,298 | 2,299h | 95.8 | 85 |
 
 ## Block pools
@@ -161,7 +161,7 @@ Built 2026-12-02T08:36 UTC. Schedule times are UTC-6.
 - **25 European & Soviet Cartoons**: The Adventures of Tintin (1991, Standard Broadcast Version) (95,093 views); The Adventures of Tintin (1991, Standard Broadcast Version) (95,093 views); The Adventures of Tintin (1991, Standard Broadcast Version) (95,093 views); The Adventures of Tintin (1991, Standard Broadcast Version) (95,093 views); The Adventures of Tintin (1991, Standard Broadcast Version) (95,093 views)
 - **26 Garfield, Peanuts & Comic-Strip Toons**: Popeye Colorized Collection (incomplete) (59,514 views); Popeye Colorized Collection (incomplete) (59,514 views); Popeye Colorized Collection (incomplete) (59,514 views); Popeye Colorized Collection (incomplete) (59,514 views); Popeye Colorized Collection (incomplete) (59,514 views)
 - **30 Modern Movies**: 케이 중대발표 (1,183,746 views); Sita Sings the Blues (947,991 views); Sita Sings the Blues (947,991 views); Sita Sings the Blues (947,991 views); Sita Sings the Blues (947,991 views)
-- **31 Movies**: Sex Madness (3,732,593 views); Charlie Chaplin Festival (1,516,701 views); The Fast And The Furious (1,480,254 views); His Girl Friday (1,333,835 views); Voyage to the Planet of Prehistoric Women (1,169,335 views)
+- **31 Movies**: Charlie Chaplin Festival (1,516,701 views); The Fast And The Furious (1,480,254 views); His Girl Friday (1,333,835 views); Voyage to the Planet of Prehistoric Women (1,169,335 views); House on Haunted Hill (1,056,245 views)
 - **32 Horror Movies**: A Nightmare on Elm Street (Full Franchise + TV Series) (244,405 views); A Nightmare on Elm Street (Full Franchise + TV Series) (244,405 views); A Nightmare on Elm Street (Full Franchise + TV Series) (244,405 views); A Nightmare on Elm Street (Full Franchise + TV Series) (244,405 views); A Nightmare on Elm Street (Full Franchise + TV Series) (244,405 views)
 - **33 Film Noir**: The Strange Love of Martha Ivers (82,264 views); The Strange Love of Martha Ivers (82,264 views); The Strange Love of Martha Ivers (82,264 views); The Strange Love of Martha Ivers (82,264 views); The Strange Love of Martha Ivers (82,264 views)
 - **34 Kung Fu Theater**: 1st WKB World Open Championship Karate Kyokushin (208,052 views); 1st WKB World Open Championship Karate Kyokushin (208,052 views); 1st WKB World Open Championship Karate Kyokushin (208,052 views); 1st WKB World Open Championship Karate Kyokushin (208,052 views); 1st WKB World Open Championship Karate Kyokushin (208,052 views)
@@ -178,7 +178,7 @@ Built 2026-12-02T08:36 UTC. Schedule times are UTC-6.
 - **45 Romance & Musicals**: The Heiress (1949) (107,725 views); Cold. Mountain. 2003.720p. Br Rip.x 264. YIFY (106,281 views); Tadap ( 2021) Hindi 480p HQ Pre DVDRip (94,391 views); Shiddat ( 2021) Hindi. Untouched. WEB. DL. 720p. AVCx 264. AAC.( Superhit Bollywood Comedy (92,391 views); Guilty of Romance (2011) (82,056 views)
 - **46 Biopics & True Stories**: The Story of the Weeping Camel (111,261 views); 216. Tribute and Times of Sheikh Amed Deedat (69,773 views); The Rise of Catherine the Great (68,874 views); The Nine Lives of Nestor Makhno (2006 tv series) (EN subtitles) (63,969 views); The Nine Lives of Nestor Makhno (2006 tv series) (EN subtitles) (63,969 views)
 - **47 Crime, Thriller & Mystery Movies**: BBC Sherlock (2010) (466,898 views); BBC Sherlock (2010) (466,898 views); BBC Sherlock (2010) (466,898 views); BBC Sherlock (2010) (466,898 views); BBC Sherlock (2010) (466,898 views)
-- **48 Cult, Grindhouse & Midnight Movies**: Tomb Of Trash Volume 06 (103,233 views); Big Boobs Buster 巨乳ハンター (78,067 views); ( 1971). Shaft. 720p (74,300 views); Zontar the Thing from Venus (Restored) (72,963 views); First Spaceship on Venus, The (Schweigende Stern, Der) (69,456 views)
+- **48 Cult, Grindhouse & Midnight Movies**: Tomb Of Trash Volume 06 (103,233 views); ( 1971). Shaft. 720p (74,300 views); Zontar the Thing from Venus (Restored) (72,963 views); First Spaceship on Venus, The (Schweigende Stern, Der) (69,456 views); First Spaceship on Venus, The (Schweigende Stern, Der) (69,456 views)
 - **49 DVD Extras & Behind the Scenes**: Cosmos: A Personal Voyage ★ Collected PBS Science Series with Bonus Features - and MKV (116,622 views); Cosmos: A Personal Voyage ★ Collected PBS Science Series with Bonus Features - and MKV (116,622 views); Cosmos: A Personal Voyage ★ Collected PBS Science Series with Bonus Features - and MKV (116,622 views); Cosmos: A Personal Voyage ★ Collected PBS Science Series with Bonus Features - and MKV (116,622 views); Cosmos: A Personal Voyage ★ Collected PBS Science Series with Bonus Features - and MKV (116,622 views)
 - **50 Anime Network**: Ghost Stories (2000) [Dual Audio DVDRip 960x720 10bit HEVC][MeGaTroN] (211,901 views); Ghost Stories (2000) [Dual Audio DVDRip 960x720 10bit HEVC][MeGaTroN] (211,901 views); Ghost Stories (2000) [Dual Audio DVDRip 960x720 10bit HEVC][MeGaTroN] (211,901 views); Ghost Stories (2000) [Dual Audio DVDRip 960x720 10bit HEVC][MeGaTroN] (211,901 views); Ghost Stories (2000) [Dual Audio DVDRip 960x720 10bit HEVC][MeGaTroN] (211,901 views)
 - **51 Tokusatsu & Kaiju**: Godzilla Vs Biollante 1989 (120,019 views); Godzilla 1954 (106,954 views); Godzilla Japon Bajo El Terror Del Monstruo -1954- español (78,233 views); Godzilla 1985 (HD reconstruction) (65,280 views); The Return Of Godzilla - Servanov EOST HD Reconstruction (64,922 views)
@@ -218,9 +218,9 @@ Built 2026-12-02T08:36 UTC. Schedule times are UTC-6.
 - **161 Australia, NZ, Canada & South Africa**: Radio Enfer S01-S06 1995-2001 Complete FRENCH DVDRiP x264 AAC LCDS Intégrale canal famille (72,810 views); Radio Enfer S01-S06 1995-2001 Complete FRENCH DVDRiP x264 AAC LCDS Intégrale canal famille (72,810 views); Radio Enfer S01-S06 1995-2001 Complete FRENCH DVDRiP x264 AAC LCDS Intégrale canal famille (72,810 views); Radio Enfer S01-S06 1995-2001 Complete FRENCH DVDRiP x264 AAC LCDS Intégrale canal famille (72,810 views); Radio Enfer S01-S06 1995-2001 Complete FRENCH DVDRiP x264 AAC LCDS Intégrale canal famille (72,810 views)
 - **162 Indian & Pakistani TV**: Animal V 2 ( 2023) Hindi Bollywood HQ 720p (325,040 views); Aashiqui 2 (2013) (720p) Bollywood HD MP4 Music Videos (147,948 views); Aashiqui 2 (2013) (720p) Bollywood HD MP4 Music Videos (147,948 views); Aashiqui 2 (2013) (720p) Bollywood HD MP4 Music Videos (147,948 views); Aashiqui 2 (2013) (720p) Bollywood HD MP4 Music Videos (147,948 views)
 - **163 East & Southeast Asia TV**: MKKM 01 SP (147,041 views); Omar (سلسلة عمر الفاروق) with English Subtitles (128,275 views); Omar (سلسلة عمر الفاروق) with English Subtitles (128,275 views); Omar (سلسلة عمر الفاروق) with English Subtitles (128,275 views); Omar (سلسلة عمر الفاروق) with English Subtitles (128,275 views)
-- **164 Latin American TV**: La Ley De Atracción Pelicula Completa en Español (141,663 views); Idiocracia ( 2006) (131,400 views); Devil Inside Her 1977 Annie Sprinkle, Jodi Maxwell, Nancy Dare (128,391 views); Destinos ★ "Lost" Annenberg Language Series with Subtitles (121,174 views); Destinos ★ "Lost" Annenberg Language Series with Subtitles (121,174 views)
+- **164 Latin American TV**: La Ley De Atracción Pelicula Completa en Español (141,663 views); Idiocracia ( 2006) (131,400 views); Destinos ★ "Lost" Annenberg Language Series with Subtitles (121,174 views); Destinos ★ "Lost" Annenberg Language Series with Subtitles (121,174 views); Destinos ★ "Lost" Annenberg Language Series with Subtitles (121,174 views)
 - **165 European TV**: Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p (109,628 views); Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p (109,628 views); Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p (109,628 views); Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p (109,628 views); Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p (109,628 views)
-- **166 Middle East & Africa TV**: Forbidden Garden of Lesbians 1 - Nigerian Movies Latest Full Movies | Nollywood Movie| Afr (65,715 views); PRINCESS OLANMA THE DANCER nigerian movies - Nollywood Latest Movies 2016 | Latest Nigeria (55,453 views); ROYAL PALACE 1 nigerian movies - Nollywood Latest Movies 2016 | Latest Nigerian Movies (35,843 views); Big Booty Babes 1 - Nigerian Movies Latest Full Movies | Nollywood Movies | African Movies (28,010 views); HOUSE ON FIRE nigerian movies - Latest Nollywood Movies 2016 | Latest Nigerian Movies (Part 1 of 2) (23,165 views)
+- **166 Middle East & Africa TV**: PRINCESS OLANMA THE DANCER nigerian movies - Nollywood Latest Movies 2016 | Latest Nigeria (55,453 views); ROYAL PALACE 1 nigerian movies - Nollywood Latest Movies 2016 | Latest Nigerian Movies (35,843 views); HOUSE ON FIRE nigerian movies - Latest Nollywood Movies 2016 | Latest Nigerian Movies (Part 1 of 2) (23,165 views); HOUSE ON FIRE nigerian movies - Latest Nollywood Movies 2016 | Latest Nigerian Movies (Part 2 of 2) (23,165 views); Mr Ibu and His Son 1 - |Nigerian Comedy Movies| Latest Full Movies |Nollywood Movies |Afri (21,525 views)
 - **170 Reality & Awards Shows**: Big Brother (UK) (206,431 views); Big Brother (UK) (206,431 views); Big Brother (UK) (206,431 views); Big Brother (UK) (206,431 views); Big Brother (UK) (206,431 views)
 - **171 Random TV**: Xxam Maxximized (1995) (141,577 views); Xxam Maxximized (1995) (141,577 views); Xxam Maxximized (1995) (141,577 views); Xxam Maxximized (1995) (141,577 views); Xxam Maxximized (1995) (141,577 views)
 - **172 Lost Media**: The X's (75,887 views); The X's (75,887 views); The X's (75,887 views); The X's (75,887 views); The X's (75,887 views)

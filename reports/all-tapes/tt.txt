@@ -1,0 +1,122 @@
+# Ch 8 Teletoon (tt): 120 tapes
+# [flags] views | length | archive id | title
+[LONG] 31538 | 6h02 | teletoon-recorded-vhs-tape-1-25-10 | Teletoon - Recorded VHS Tape (January 25th, 2010)
+12010 | 2h03 | LegacyTeletoonVHSWithAudio | Legacy Teletoon VHS With Audio
+[LONG] 8259 | 6h10 | vts-01-1_20250808_0319 | Cartoon Network's Cartoon Cartoon Friday (January 5, 1999)
+[LONG] 5958 | 5h10 | kids-wb-teletoon-ytv-2005-woc | Kids' WB, Teletoon & YTV (2005, WOC) [Slonkweed]
+[LONG] 5376 | 9h05 | cardcaptors-the-edited-nelvana-collection | Cardcaptors: The Edited Nelvana Collection
+5326 | 1h56 | teletoon-ninja-scroll-woc | VHS TV - TELETOON NINJA SCROLL WOC - DEC 31 1999 (NYE BROADCAST)
+[LONG] 5162 | 3h59 | vts-01-1_20250717_0338 | Cartoon Network's Cartoon Cartoon Friday (2000)
+[LONG] 5034 | 7h43 | Lifes-a-Zoo-tv-uncensored | Life's a Zoo.TV [Original Uncensored Version]
+[SERIES,LONG] 4973 | 4h55 | undergrads-complete-freshman-season-01-2001-dvd-rip | Undergrads - The Complete Freshman Season (2001, DVD RIP)
+4176 | 1h35 | teletoon-detour-recorded-vhs-tape-3-2-07 | Teletoon Detour - Recorded VHS Tape (March 2nd, 2007)
+[LONG] 3892 | 15h06 | teletoon-journey-to-the-west | VHS TV - TELETOON - JOURNEY TO THE WEST - WOC - 2000 (Mar - May)
+[LONG] 3285 | 4h34 | BlastersUniverse | Blaster's Universe (English with Russian voices) (FIXED AUDIO)
+[LONG] 3278 | 3h29 | vts-01-1_20250613_0455 | Cartoon Network's Cartoon Cartoon Friday (October 2000)
+3035 | 2h00 | vts-01-1_20250711_1156 | Cartoon Network's Cartoon Cartoon Friday (February 16, 2001) 1/2
+[LONG] 2898 | 4h14 | teletoon-2002-woc-no2 | Teletoon (2002, WOC) [Slonkweed] #2
+2431 | 1h58 | vts-01-1_20250704 | Cartoon Cartoon Network's Cartoon Cartoon Friday (May 11, 2001) 1/2
+[LONG] 2195 | 6h10 | 20250404_20250404_0259 | Cartoon Network's Cartoon Cartoon Friday (Janurary 5, 2001)
+1896 | 31m | UBSquirrelSafariChocolateBunnyPsychiatristAirplaneRide | The Untalkative Bunny - Squirrel Safari / Chocolate Bunny / Psychiatrist / Airplane Ride /
+1779 | 2h07 | vts-01-1_20250411 | Cartoon Network's Cartoon Cartoon Friday (March 2, 2001
+1751 | 2h00 | vts-01-1_20250725 | Cartoon Network's Cartoon Cartoon Friday (June 29, 2001) 1/2
+[SERIES,LONG] 1734 | 9h21 | megas-xlr-complete-series | Megas XLR (2004) - Complete Series + Extras
+1701 | 1h06 | pkm-18-hoopa-and-the-clash-of-ages | Pokemon Movie - Hoopa And The Clash Of Ages (Teletoon 2015 TVRip)
+[LONG] 1671 | 3h58 | vts-01-1_20250516_0359 | Cartoon Network's Cartoon Cartoon Friday 2000
+1380 | 2h00 | cartoon-cartoon-networks-cartoon-cartoon-friday-may-25-2001-disc-12 | VTS 01 1
+[LONG] 1369 | 4h02 | vts-01-1_20250328 | Cartoon Network's Cartoon Cartoon Friday 2000 Miguzi Hosts!
+1210 | 2h10 | 20240430-124147 | Toonheads 2005 Boomerang My Home Recording WC 1st Gen
+[LONG] 1187 | 9h18 | Sons_of_Butcher_2005_complete_series | Sons Of Butcher (2005) Complete Animated Series
+[SERIES,LONG] 1094 | 9h19 | carl2_2005_series | Carl Squared: The Complete Series
+[LONG] 1067 | 6h03 | 20250606_20250606_1720 | Cartoon Network's Cartoon Cartoon Friday (February 2001) 1/29
+1019 | 1h30 | vts-01-1_20240906 | Cartoon Network's Cartoon Cartoon Network (March 16, 2001) 1/2
+986 | 2h00 | vts-01-1_20250418 | Cartoon Network's Cartoon Cartoon Fridays (April 27, 2001) 1/2
+971 | 1h08 | copy_A235187A-5116-447A-83FF-2541A22958F5 | Cartoon Cartoon Top 5 May 5, 2002 (RECREATION
+925 | 2h05 | vts-01-1_20250509_0423 | Cartoon Network's Cartoon Cartoon Friday (June 22, 2001) 1/2
+903 | 2h00 | vts-01-1_20250110 | Cartoon Network's Cartoon Cartoon Friday (June 8, 2001) Disc 1/2
+[SERIES,LONG] 883 | 9h40 | neds-newt-1x-05_202107 | Ned's Newt Complete Series (Seasons 1-3)
+849 | 2h01 | vts-01-1_20250110_1427 | Cartoon Network's Cartoon Cartoon Friday (June 8, 2001) Disc 2/2
+836 | 1h30 | vts-01-1_20240920 | Cartoon Network's Cartoon Cartoon Friday (May 4, 2001) Disc 1/2.
+833 | 2h00 | vts-01-1_20250711_1335 | Cartoon Network's Cartoon Cartoon Friday (February 16, 2001) 2/2
+809 | 2h07 | vts-01-1_20240823 | Cartoon Network's Cartoon Cartoon Friday (March 2, 2001) Disc 1/2
+778 | 2h55 | x-duckx_2001_ita | X-DuckX (2001) ITA
+765 | 1h57 | vts-01-1_20250418_0226 | Cartoon Network's Cartoon Cartoon Friday (April 27, 2001) 2/2
+717 | 1h58 | vts-01-1_20250502 | Cartoon Network's Cartoon Cartoon Friday (May 4, 2001)1/2
+686 | 2h00 | vts-01-1_20250131_1943 | 2 Bubble hostsVTS 01Cartoon Network's Cartoon Cartoon Friday (June 15, 2002) 1
+659 | 2h09 | vts-01-1_20250131_2357 | Cartoon Network's Cartoon Cartoon Friday (June 15, 2201 2/2
+630 | 2h00 | vts-01-1_20250530 | Cartoon Network's Cartoon Cartoon Friday (May 25, 2001) 1/2
+629 | 1h55 | vts-01-1_20250704_0322 | Cartoon Network's Cartoon Cartoon Friday (May 11, 2001) 2/2
+623 | 2h02 | vts-01-1_20240823_2216 | Cartoon Network's Cartoon Cartoon Friday (March 2, 2001) Disc 2/2
+[SERIES,LONG] 608 | 4h18 | 6teen-deck-the-mall-2009-dvd-rip | 6teen - Deck The Mall (DVD, 2009)
+[SERIES] 599 | 49m | untalkative-bunny-friends-are-better-than-cable-dvd | Untalkative Bunny: Friends Are Better Than Cable (DVD ISO)
+543 | 1h56 | vts-01-1_20250502_2142 | Cartoon Network's Cartoon Cartoon Friday (May 4, 2001) 2/2
+535 | 2h10 | vts-01-1_20250509_0429 | Cartoon Network's Cartoon Cartoon Friday (June 22, 2001) 2/2
+504 | 2h02 | vts-01-1_20240906_0407 | Cartoon Networks Cartoon Cartoon Friday (March 16, 2001)
+502 | 1h57 | vts-01-1_20250620_0505 | Cartoon Network's Cartoon Cartoon Friday (June 29, 2001) 2/2
+[SERIES,LONG] 454 | 12h02 | 075-3718 | Eckhart (Reader's Digest CA DVD-ISO)
+446 | 1h56 | vts-01-1_20240920_1810 | Cartoon Network's Cartoon Cartoon Friday (May 4, 2001) Disc 2/2
+[SERIES,LONG] 437 | 19h41 | 156-2 | Eckhart: Special Edition Box Set (US DVD-ISO)
+[SERIES,LONG] 401 | 3h28 | 6teen_DVD | 6 TEEN Teletoon DVD "Take this Job And Squeeze It!" / "La Tete De L'emplois"
+355 | 2h00 | vts-01-1_20240913 | Carton Network's Cartoon Cartoon Friday's (April 27, 2001) Disk 1/2
+[LONG] 343 | 4h40 | ChopChopNinjaFrenchDub | Chop Chop Ninja (2018) [French dub] [Ici TOU.TV]
+327 | 1h56 | vts-01-1_20250425 | Cartoon Network's Cartoon Cartoon Fridday (May 4, 2001) 2/2
+[SERIES,LONG] 296 | 43h45 | total-drama-island-s1-dvd-isos | Total Drama Island: The Complete First Season DVD ISOs (R1, NTSC)
+[SERIES] 249 | 22m | pete-le-voeu-13-club-rigolunmax-noel-puissance-maximale-1080p-tvrip-dani-6071-a-7-cb | Pète le voeu (Wishfart in French) S01E13 - Club Rigolunmax; Noël puissance maximale
+[SERIES] 246 | 22m | winston-et-dudley-ding-dong-09-la-moustache-des-motards-dans-lespace-1080p-tvrip-dani-144-ccf-8-c | Winston et Dudley Ding Dong S01E09 - La moustache; Des motards dans l'espace
+[SERIES] 243 | 8m | ATreasureInMyGardenEnglish | A Treasure in My Garden DVD rips - 2003 Canadian music videos for kids
+230 | 1h59 | teletoon-broadcast-11-22-25-part-1 | Teletoon Broadcast 11-22-25 (Part 1)
+[JUNK] 214 | 8m | my-movievnq-2 | YTV DBZ Chocolate Treats 60 Minutes Commercials July 1 & November, 24, 2024 Mixture ID 25
+[JUNK] 184 | 15m | 1758328991441427 | CityTV Edmonton & YTV Bionix One Piece Naruto Film DBZ Commercial Breaks 2025
+182 | 2h30 | teletoon-broadcast-11-22-25-part-2 | Teletoon Broadcast 11-22-25 (Part 2)
+154 | 24m | toad-patrol-episode-22-the-lost-symphony | Toad Patrol S2E9 The Lost Symphony
+137 | 1h12 | cartoon-cartoon-fridays-full-block-from-february-12-2001 | Cartoon Cartoon Fridays Full Block From February 12, 2001
+116 | 37m | youtube-cIHU-9KllmQ | RDTV (CHCA Red Deer) and CTV ads, July 1997
+[JUNK] 105 | 6m | my-movieuw-58 | Mediactive Nexcare Band Aid YTV DBZ Chocolate Food Treats 60 Commercials September, 13, 20
+[JUNK] 95 | 4m | 1758676891461720 | YTV 2002 Dragon Ball Z Commercial Break #51
+[SERIES,LONG] 94 | 3h28 | toad-patrol-dvd-3 | Toad Patrol - DVD 3: Toadlets to the Rescue
+88 | 23m | toad-patrol-episode-25-the-bridge | Toad Patrol S2E12 The Bridge
+[JUNK] 85 | 15m | 1759013858569369 | YTV 2002 Unknown Film Commercial Break #38
+79 | 24m | toad-patrol-s2e11-the-sacrifice | Toad Patrol S2E11 - The Sacrifice
+[JUNK] 72 | 4m | 1774914000919431 | YTV 2005 The Fresh Prince Of Bel Air Commercial Break Vocalmix March, 30, 2026
+[LONG] 71 | 4h50 | vegeta-94s-recordings-tape-36 | Vegeta 94's Recordings Tape 36
+[JUNK] 69 | 15m | 1758329354179393 | YTV Animé Nia 3 Yu Gi Oh Pokèmon Bionix Film & DBZ Commercial Breaks 2025
+[JUNK] 61 | 15m | 1759098656306000 | Alexandria McDonough YTV Bionix Commercial Breaks September, 28, 2025
+[JUNK] 61 | 5m | my-movievnv-24 | YTV DBZ Contest Time 60 Second Chocolate Food Treats Commercials August, 11, 2024 & May, 2
+52 | 4m | 1776634515754858 | PBS Demo 1989 Vocalmix April, 19, 2026
+[JUNK] 49 | 7m | 1758677209239964 | YTV 2002 Breaker High Commercial Break #30
+48 | 4m | 1776075906586976 | McDonald's Real Doms Pred YTV DBZ Come April, 13, 2026
+[LONG] 47 | 3h00 | teletoon-broadcast-07-20-26 | Teletoon Broadcast Recording 07-20-26 (Part 1)
+[JUNK] 46 | 15m | 1775433402436953 | YTV 2005 Bionix Hack Sign Commercial Breaks Vocalmix April, 5, 2026
+[JUNK] 44 | 15m | 1758677719814538 | YTV 2002 Unknown Film Commercial Break #37
+[JUNK] 43 | 14m | 1758837847656972 | YTV 2024 Unknown Film Commercial Break #3
+43 | 2h00 | teletoon-broadcast-06-23-26 | Teletoon Broadcast 06-23-26
+42 | 21m | carl-2-aflevering-dokter-carl | Carl 2 Aflevering Dokter Carl
+[JUNK] 41 | 14m | 1759014181794207 | YTV 2002 Unknown Film Commercial Break #40
+[JUNK] 40 | 14m | 1758497444742562 | YTV 2002 Unknown Film Commercial Break #34
+40 | 18m | record-it-1781642966 | Record It 1781642966 SongPop June 16 2026
+40 | 16m | splat-1997-animation-vhs | SPLAT! (1997) - Rhythm & Hues (Coca-Cola Bears) & Bill Plympton Profile [Discovery Channel
+[JUNK] 39 | 15m | 1758837969622683 | YTV 2024 Unknown Film Commercial Break #4
+[JUNK] 38 | 14m | 1758838115566922 | YTV 2024 Unknown Film Commercial Break #5
+[JUNK] 38 | 15m | 1775433162746975 | YTV 2005 Bionix ReBoot & Grave Commercial Breaks Vocalmix April, 5, 2026
+38 | 21m | scuola-media-rinoceronte-volante-1-stagione-episodio-4-solar-flexus | Scuola Media Rinoceronte Volante | 1° Stagione - Episodio 4 "Solar Flexus"
+[JUNK] 37 | 15m | 1759013993876798 | YTV 2002 Unknown Film Commercial Break #39
+[JUNK] 36 | 15m | 1758677438145099 | YTV 2002 Unknown Film Commercial Break #35
+[JUNK] 36 | 15m | 1758677575108805 | YTV 2002 Unknown Film Commercial Break #36
+[JUNK] 35 | 15m | 1758677307466575 | YTV 2024 Unknown Film Commercial Break #2
+[JUNK] 34 | 14m | 1758497052970595 | YTV 2002 Unknown Film Commercial Break #31
+[JUNK] 34 | 15m | 1758497319124108 | YTV 2002 Unknown Film Commercial Break #33
+34 | 24m | toad-patrol-episode-23-good-day | Toad Patrol S2E10 Good Day
+[JUNK] 31 | 15m | 1758497205875459 | YTV 2002 Unknown Film Commercial Break #32
+[JUNK] 30 | 14m | 1758586853631896 | YTV 2024 Unknown Film Commercial Break #1
+[JUNK] 30 | 15m | my-movieuw-1 | YTV DBZ Contest Time 60 Second Chocolate Food Treats Commercials August, 6, 2025
+29 | 8m | 1759060063605182 | My Song 2sqsq 125 GarageBand Audio September, 28, 2025
+[JUNK] 29 | 13m | my-movieuw-3 | YTV DBZ Contest Time 60 Second Chocolate Food Treats Commercials August, 6, 2025 & Time Co
+28 | 5m | 1775474778446346 | Now That's What I Call Music Albums Vocalmix April, 6, 2026
+[JUNK] 27 | 7m | 1776208229617911 | Alexandria McDonough YTV Unknown Commercials April, 14, 2026
+26 | 14m | 1759024033841996 | My Song 2sqsq GarageBand Audio September, 28, 2025 #4
+25 | 7m | 1759023812929645 | My Song 2sqsq GarageBand Audio September, 28, 2025 #2
+[JUNK] 25 | 10m | my-movieuw-2 | YTV DBZ Contest Time 60 Second Chocolate Food Treats Commercials August, 6, 2025 #2
+24 | 10m | 1759023733880957 | My Song 2sqsq GarageBand Audio September, 28, 2025 #1
+23 | 7m | 1776511349061029 | My Song 2sqsq 49 GarageBand Audio
+[SERIES,LONG] 23 | 3h28 | toad-patrol-dvd-2 | Toad Patrol - DVD 2: The Crystal Caverns
+[JUNK] 22 | 4m | 1774913825323590 | YTV Bionix Coming Up Next Part Commercial Break Vocalmix March, 30, 2026

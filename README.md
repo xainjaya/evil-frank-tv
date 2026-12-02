@@ -1,1 +1,98 @@
-# evil-frank-tv
+# Evil Frank TV
+
+44 live cable channels of forgotten VHS tapes and recorded TV, streamed from the Internet Archive.
+The schedule runs on the clock like real cable: everyone sees the same show at the same moment.
+Prime time plays Frank's picks (the most-watched tapes), there are programming blocks (Thunder Hour, Night Ghouls,
+Cereal Killer Saturday…) and dated events (Frankmas Eve Takeover, New Year's Evil), and
+the schedule can run for years: every day is worked out on its own, and each channel plays its
+whole pool before anything comes back round (then it reshuffles). Channel names are our own.
+
+## Layout
+
+```
+public/                  ← the website (this is what Cloudflare Pages serves)
+  index.html             page markup
+  lineup.json            channels, blocks, events: edit this to change programming
+  catalog/               index.json + one file per channel: every tape, video file, runtime, views
+                         (made by npm run catalog; the site loads each channel's file when needed)
+  assets/styles.css      Netflix/Discord layout with a 90s VHS/CRT skin
+  assets/fonts/          self-hosted VT323, Anton and Inter (SIL Open Font License)
+  assets/app.js          the intro, player, channel list, guide, schedule, reminders
+  assets/engine.js       the scheduler (shared with the catalog builder)
+  icons/                 favicon, app icons, og.png share image
+  404.html  robots.txt  sitemap.xml  manifest.webmanifest
+  _headers               security + cache headers for Cloudflare Pages
+tools/
+  build-catalog.mjs      builds public/catalog/ and the reports (GitHub runs this for you)
+  dev-server.mjs         local test server (applies the same headers as production)
+reports/                 lineup-report.md and schedule-december.csv (not committed)
+.github/workflows/       builds the catalog in chunks + weekly refresh
+```
+
+No dependencies. Needs Node 18 or newer.
+
+## Launch (nothing to run on your computer)
+
+GitHub builds the tape catalog for you, and Cloudflare publishes the site every time it changes.
+
+1. **Put the folder on GitHub.** Easiest: GitHub Desktop → File → Add local repository → pick this
+   folder → Publish repository (e.g. `samappl/evil-frank-tv`). If you upload through the GitHub
+   website instead, check that `.github/workflows/catalog.yml` made it up (some browsers skip
+   folders starting with a dot); if not, use Add file → Create new file with that exact name and
+   paste the file's contents in.
+2. **Let the robot commit**: repo → Settings → Actions → General → Workflow permissions →
+   *Read and write permissions* → Save.
+3. **Start the first build**: repo → Actions → *Build catalog* → Run workflow. It works in
+   ~90-minute chunks and starts the next chunk by itself. After the first chunk every channel has
+   its 300 most-watched tapes; later chunks add everything else. Each chunk commits, so the site
+   fills up as it goes. Every Monday it refreshes on its own.
+4. **Cloudflare Pages**: Workers & Pages → Create → Pages → Connect to Git → pick the repo.
+   Framework preset *None*, build command *empty*, **build output directory `public`**. Deploy.
+5. **Domain**: in the Pages project → Custom domains → add `evilfrank.com` (this replaces whatever
+   is on evilfrank.com now).
+
+The site works straight away: until the first chunk lands it searches archive.org live, which is
+slower but fine. To see what you've got, open the latest *Build catalog* run in the Actions tab:
+its log ends with the total days of footage. Settings → Signal check on the site shows the same.
+
+### Optional: build on your own computer
+
+`npm run catalog` (Node 18+) does the same build locally and also writes `reports/lineup-report.md`
+(footage and "fresh days" per channel, most-watched tapes, channels that need attention) and
+`reports/schedule-december.csv` (every program of the month). `npm run dev` serves the site at
+http://localhost:8080 with the same security headers as Cloudflare.
+
+## Changing the programming
+
+Everything is in `public/lineup.json` (times are UTC-6, days 0 = Sunday):
+
+- **channels**: number `n`, key `k`, `name` (shown on the site), `group` (sidebar section), `desc`,
+  Internet Archive search `q` (`$VHS` adds the "taped off TV" words), optional `max` (tapes longer
+  than this many minutes are split into parts), `slot` (block length when there's no catalog) and
+  `generic: true` for catch-all channels that should only get tapes no other channel claimed.
+- **pools**: extra tape pools used only by blocks (Nick at Nite, SNICK, horror hosts…).
+- **blocks**: recurring programming, e.g. Thunder Hour on Toon Inferno weekdays 5–7 PM. `days` or
+  `dates` limit when it runs; `pool` swaps in other tapes; `mode` is `best` (most-watched first)
+  or `marathon` (episodes in order).
+- **events**: one-off takeovers with exact start and end times.
+- **primetime**: when every channel plays its most-watched tapes first.
+- **junk**: filter for screen recordings, Minecraft videos and similar uploads.
+
+After changing a search: `npm run catalog -- --only <key>`. After changing blocks or events only:
+`npm run report` to check the new schedule, then push.
+
+## When something's wrong
+
+Open **Settings → Signal check**. It tests each step and says which one fails.
+
+- **Search failed** but the catalog loaded: fine, the catalog means search isn't needed.
+- **Video failed**: some school/work networks block archive.org, or that tape is broken. Broken
+  tapes are skipped automatically for that viewer and dropped from the catalog by the weekly refresh.
+- **Couldn't load the channel lineup**: the site was opened as a file. Use `npm run dev`.
+- **No catalog** on the live site: the site still works by searching archive.org live, but it's
+  slower and can get rate-limited. Build and commit the catalog.
+
+## Content policy
+
+The site hosts no video. Every tape streams from archive.org and links back to its source page.
+If a rights holder removes a tape from the Internet Archive, the next weekly refresh drops it.

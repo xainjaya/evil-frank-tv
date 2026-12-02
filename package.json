@@ -1,0 +1,13 @@
+{
+  "name": "evil-frank-tv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "24/7 cable channels of forgotten VHS tapes from the Internet Archive.",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "catalog": "node tools/build-catalog.mjs",
+    "report": "node tools/build-catalog.mjs --report",
+    "check": "node --check public/assets/app.js && node --check public/assets/engine.js && node -e \"JSON.parse(require('fs').readFileSync('public/lineup.json','utf8'));console.log('lineup.json ok')\""
+  },
+  "engines": { "node": ">=18" }
+}

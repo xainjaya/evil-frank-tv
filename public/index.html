@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evil Frank TV · 24/7 cable from forgotten VHS tapes</title>
+<meta name="description" content="Evil Frank TV: 44 live cable channels of old VHS tapes and recorded TV from the Internet Archive. Cartoons, anime, commercials, game shows, B-movies, Christmas specials and more.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://evilfrank.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evil Frank TV">
+<meta property="og:title" content="Evil Frank TV">
+<meta property="og:description" content="44 live cable channels of forgotten VHS tapes. Cartoons, anime, commercials, game shows, B-movies and more.">
+<meta property="og:url" content="https://evilfrank.com/">
+<meta property="og:image" content="https://evilfrank.com/icons/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://evilfrank.com/icons/og.png">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css?v=7">
+<script src="assets/engine.js?v=7" defer></script>
+<script src="assets/app.js?v=7" defer></script>
+</head>
+<body>
+<noscript><p style="padding:20px;text-align:center">Evil Frank TV needs JavaScript turned on to tune in.</p></noscript>
+
+<div class="intro" id="intro" hidden>
+  <div class="ribbons" id="ribbons" aria-hidden="true"></div>
+  <canvas class="intro-noise" id="introNoise" width="160" height="90" aria-hidden="true"></canvas>
+  <div class="track" aria-hidden="true"></div>
+  <div class="vcr-c tl" aria-hidden="true">PLAY ▶</div>
+  <div class="vcr-c br" id="introCounter" aria-hidden="true">SP 0:00:00</div>
+  <div class="intro-in">
+    <svg class="mark big" viewBox="0 0 64 64" aria-hidden="true"><path d="M17 21C12 17 9 11 10 4c4 6 9 9 15 12z" fill="#e50914"/><path d="M47 21c5-4 8-10 7-17-4 6-9 9-15 12z" fill="#e50914"/><rect x="7" y="18" width="50" height="39" rx="8" fill="#e50914"/><rect x="13" y="24" width="38" height="27" rx="4" fill="#0e0e11"/><path d="M18 31l10 4-10 2z" fill="#fff"/><path d="M46 31l-10 4 10 2z" fill="#fff"/><path d="M21 42c6 5 16 5 22 0l-2 4c-5 3-13 3-18 0z" fill="#fff"/></svg>
+    <div class="intro-logo" id="introLogo" aria-label="Evil Frank">EVIL FRANK</div>
+    <div class="intro-tv">TV</div>
+    <div class="intro-tag">Basement cable · est. 1987</div>
+    <button class="cta" id="introGo">Press play ▶</button>
+    <button class="skip" id="introSkip">Skip intro</button>
+  </div>
+</div>
+
+<svg class="lights l" id="lightsL" viewBox="0 0 300 64" aria-hidden="true"></svg>
+<svg class="lights r" id="lightsR" viewBox="0 0 300 64" aria-hidden="true"></svg>
+
+<header class="nav">
+  <button class="ic menuBtn" id="menuBtn" aria-label="Channels" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <div class="brand"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M17 21C12 17 9 11 10 4c4 6 9 9 15 12z" fill="#e50914"/><path d="M47 21c5-4 8-10 7-17-4 6-9 9-15 12z" fill="#e50914"/><rect x="7" y="18" width="50" height="39" rx="8" fill="#e50914"/><rect x="13" y="24" width="38" height="27" rx="4" fill="#0e0e11"/><path d="M18 31l10 4-10 2z" fill="#fff"/><path d="M46 31l-10 4 10 2z" fill="#fff"/><path d="M21 42c6 5 16 5 22 0l-2 4c-5 3-13 3-18 0z" fill="#fff"/></svg>EVIL FRANK<span>TV</span></div>
+  <button class="pill" id="liveBtn" title="Return to live"><span class="orb"></span><span id="liveTxt">LIVE</span></button>
+  <span class="sp"></span>
+  <span class="xc" id="xc"></span>
+  <span class="clock" id="clock"></span>
+  <button class="ic" id="helpBtn" title="Keyboard shortcuts" aria-label="Keyboard shortcuts"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg></button>
+</header>
+
+<div class="layout">
+  <aside class="side" id="side" aria-label="Channels">
+    <div class="side-h"><span>Frank's cable box</span><button id="sideFav" title="Show favorites only" aria-label="Show favorites only">★</button></div>
+    <div id="chlist"></div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main class="main">
+    <div class="player">
+      <div class="box" id="box">
+        <video id="vid" playsinline preload="auto"></video>
+        <canvas id="noise" width="160" height="120"></canvas>
+        <div class="ov card" id="card"><div><h2 id="cardH">EVIL FRANK TV</h2><p id="cardP1"></p><p id="cardP2"></p></div></div>
+        <div class="ov osd" id="osd"></div>
+        <div class="ov upnext" id="upnext"></div>
+        <div class="ov vcr" id="vcr"></div>
+        <div class="ov bug" id="bug"></div>
+        <div class="power" id="power"><div><strong>EVIL FRANK<b>TV</b></strong><span class="pbtn">▶ Press play</span><p>44 channels of forgotten tapes. Frank already pressed record.</p></div></div>
+      </div>
+      <div class="bar" id="bar">
+        <button class="ic" id="chDown" title="Channel down (↓)" aria-label="Channel down"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="chlbl" id="chLbl" title="Channel guide">CH --</button>
+        <button class="ic" id="chUp" title="Channel up (↑)" aria-label="Channel up"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+        <span class="sep"></span>
+        <button class="ic" id="pauseBtn" title="Pause (Space)" aria-label="Pause"><svg viewBox="0 0 24 24" id="pauseIc"><path d="M8 5v14M16 5v14"/></svg></button>
+        <div class="vol">
+          <button class="ic" id="muteBtn" title="Mute (M)" aria-label="Mute"><svg viewBox="0 0 24 24" id="muteIc"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button>
+          <input type="range" id="vol" min="0" max="1" step="0.05" aria-label="Volume">
+        </div>
+        <span class="grow"></span>
+        <button class="ic" id="surpriseBtn" title="Surprise me: random channel (R)" aria-label="Random channel"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></button>
+        <button class="ic" id="pipBtn" title="Picture in picture (P)" aria-label="Picture in picture"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><rect x="12" y="11" width="7" height="6"/></svg></button>
+        <div class="more">
+          <button class="ic" id="moreBtn" aria-haspopup="true" aria-expanded="false" title="More options" aria-label="More options"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+          <div class="menu" id="menu" hidden>
+            <button id="favBtn">☆ Favorite channel</button>
+            <button id="lastBtn">↩ Last channel</button>
+            <button id="back10">◀◀ Rewind 10 seconds</button>
+            <button id="fwd10">▶▶ Forward 10 seconds</button>
+            <button id="scanBtn">Scan channels</button>
+            <button id="sleepBtn">Sleep timer: off</button>
+            <button id="sizeBtn">Player size: L</button>
+            <button id="wideBtn">Box shape: 4:3</button>
+            <button id="crtBtn">CRT effect</button>
+            <button id="infoBtn">What's playing</button>
+            <button id="copyLinkBtn">Copy link to channel</button>
+            <button id="skipBtn">Skip broken tape</button>
+          </div>
+        </div>
+        <button class="ic" id="fullBtn" title="Fullscreen (F)" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+    </div>
+
+    <div id="now"></div>
+
+    <section class="row"><h2>On now in Frank's basement</h2><div class="cards" id="onnow"></div></section>
+
+    <div class="panelwrap">
+      <div class="tabs" role="tablist">
+        <button id="tGuide" class="on" role="tab">Guide</button>
+        <button id="tSched" role="tab">Schedule</button>
+        <button id="tLib" role="tab">Tapes</button>
+        <button id="tSet" role="tab">Settings</button>
+      </div>
+<section id="sGuide">
+          <div id="strip" hidden><h3 class="sub">Coming up on Evil Frank</h3><div class="chips" id="chips"></div></div>
+          <div class="tools">
+            <div class="seg"><button id="gPrev">◀ 3h</button><button id="gNow">Now</button><button id="gNext">3h ▶</button></div>
+            <button id="favOnly">★ Favorites</button>
+            <input type="search" class="grow" id="search" placeholder="Search channels and shows" aria-label="Search">
+          </div>
+          <div class="results" id="results"></div>
+          <div class="gscroll"><div class="grid" id="grid"></div></div>
+        </section>
+
+        <section id="sSched" hidden>
+          <div class="tools">
+            <select id="schCh" aria-label="Channel"></select>
+            <select id="schDay" aria-label="Day"></select>
+            <span class="grow muted" id="schInfo"></span>
+            <button id="schCopy">Copy schedule</button>
+            <button id="icsBtn" title="Your reminders as calendar events">Reminders → calendar</button>
+          </div>
+          <div class="tablebox"><table><thead><tr><th class="n">Time</th><th>Program</th><th class="n">Runtime</th></tr></thead><tbody id="schBody"></tbody></table></div>
+        </section>
+
+        <section id="sLib" hidden>
+          <div class="tools">
+            <select id="libCh" aria-label="Channel"></select>
+            <input type="search" class="grow" id="libFilter" placeholder="Filter tapes" aria-label="Filter tapes">
+            <button id="libMeasure">Measure runtimes</button>
+            <button id="libCsv">Copy CSV</button>
+          </div>
+          <p class="muted" id="libInfo"></p>
+          <div class="tablebox"><table><thead><tr><th class="n">#</th><th>Tape</th><th class="n">Views</th><th class="n">Runtime</th></tr></thead><tbody id="libBody"></tbody></table></div>
+        </section>
+
+        <section id="sSet" hidden>
+          <div class="set">
+            <fieldset><legend>Theme</legend><div class="seg" id="themeSeg"><button data-theme="auto">Auto</button><button data-theme="default">Default</button><button data-theme="xmas">Frankmas</button></div>
+              <p class="muted">Auto turns on the Frankmas lights for all of December.</p></fieldset>
+            <fieldset><legend>Signal check</legend><p class="muted">Can't get a picture? This tests each step between you and the Internet Archive.</p>
+              <button id="diagBtn">Run signal check</button><ul class="checks" id="checks"></ul></fieldset>
+            <fieldset><legend>Lineup</legend><p id="srcInfo" class="muted"></p>
+              <button id="exportBtn" hidden>Copy catalog from measured tapes</button>
+              <button id="clearBtn">Clear saved data</button></fieldset>
+            <fieldset><legend>About</legend><p>Evil Frank TV doesn't host any video. Every tape streams straight from the <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive</a>, where its community uploaded them. Use What's playing to open the source tape. Rights holders can ask the Internet Archive to remove an item; once it's gone it drops out of the lineup on the next refresh.</p></fieldset>
+          </div>
+        </section>
+          </div>
+  </main>
+</div>
+
+<footer><span id="stats">Evil Frank TV</span> · basement cable since 1987 · every video streams from the <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive</a> · <button class="linkish" id="aboutBtn">About</button></footer>
+
+<div class="help" id="help"><div class="dlg" role="dialog" aria-label="About Evil Frank TV">
+  <div class="dlg-h"><h3>Welcome to Frank's basement</h3><button class="ic" id="helpX" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <p>Evil Frank found a box of tapes nobody wanted and wired them into a cable box. It's cable TV made from forgotten recordings. Every channel runs 24/7 on a real schedule: everyone sees the same show at the same moment, like the old days. Prime time (7–11 PM) plays each channel's most-watched tapes as Frank's picks, blocks like Thunder Hour, Night Ghouls and Cereal Killer Saturday, and specials like New Year's Evil show up in the guide. Tap any upcoming show to get a reminder.</p>
+  <p class="muted">Every video streams straight from the Internet Archive, where people uploaded their old recordings. Evil Frank TV doesn't host any of it; use What's playing to open the source tape. Channel names are our own.</p>
+  <h4>Remote</h4>
+  <p><kbd>↑</kbd> <kbd>↓</kbd> channel · <kbd>0-9</kbd> tune by number · <kbd>Backspace</kbd> last channel</p>
+  <p><kbd>Space</kbd> pause · <kbd>←</kbd> <kbd>→</kbd> 10 seconds · <kbd>L</kbd> back to live</p>
+  <p><kbd>+</kbd> <kbd>−</kbd> volume · <kbd>M</kbd> mute · <kbd>F</kbd> fullscreen · <kbd>I</kbd> what's playing</p>
+  <p><kbd>G</kbd> guide · <kbd>S</kbd> scan · <kbd>R</kbd> random channel · <kbd>P</kbd> picture in picture · <kbd>*</kbd> favorite · <kbd>Shift</kbd>+<kbd>1</kbd>–<kbd>4</kbd> player size</p>
+    <div class="ok"><button id="helpClose">Got it</button></div>
+</div></div>
+<div class="toastbox" id="toasts" aria-live="polite"></div>
+</body>
+</html>

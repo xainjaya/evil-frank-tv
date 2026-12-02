@@ -27,46 +27,19 @@
  "channels": [
   {
    "n": 1,
-   "k": "favmov",
-   "name": "Frank's Favorite Movies",
-   "fx": "Evil Frank's Favorite Movies",
-   "group": "Evil Frank's Favorites",
-   "desc": "Frank's all-time favorites, straight from his Letterboxd: The Dirties, Nirvanna, Get Out, Spider-Verse, Nosferatu and more. Plays whichever of them the archive has.",
-   "q": "(identifier:the-dirties* OR identifier:thedirties* OR title:\"the dirties\" OR title:\"nirvanna the band the show the movie\" OR title:\"nirvanna the movie\" OR (title:\"The Dirties\" AND year:2013) OR (title:\"Nirvanna the Band the Show the Movie\" AND year:2025) OR (title:\"Lilo & Stitch\" AND year:2002) OR (title:\"Oppenheimer\" AND year:2023) OR (title:\"Patch Adams\" AND year:1998) OR (title:\"Nathan for You: Finding Frances\" AND year:2017) OR (title:\"Dead Poets Society\" AND year:1989) OR (title:\"The Odyssey\" AND year:2026) OR (title:\"Scary Movie\" AND year:2026) OR (title:\"Get Out\" AND year:2017) OR (title:\"The SpongeBob SquarePants Movie\" AND year:2004) OR (title:\"Mr. Bean: Funeral\" AND year:2015) OR (title:\"Bean\" AND year:1997) OR (title:\"Weapons\" AND year:2025) OR (title:\"Mr. Bean's Holiday\" AND year:2007) OR (title:\"Mickey 17\" AND year:2025) OR (title:\"Sonic the Hedgehog 3\" AND year:2024) OR (title:\"Spider-Man: Across the Spider-Verse\" AND year:2023) OR (title:\"Hundreds of Beavers\" AND year:2022) OR (title:\"Coraline\" AND year:2009) OR (title:\"Spider-Man: Into the Spider-Verse\" AND year:2018) OR (title:\"Ponyo\" AND year:2008) OR (title:\"Baby Driver\" AND year:2017) OR (title:\"Nightcrawler\" AND year:2014) OR (title:\"The Dark Knight\" AND year:2008) OR (title:\"Nope\" AND year:2022) OR (title:\"The Matrix\" AND year:1999) OR (title:\"The Batman\" AND year:2022) OR (title:\"Austin Powers: International Man of Mystery\" AND year:1997) OR (title:\"The Super Mario Bros. Movie\" AND year:2023) OR (title:\"Joker\" AND year:2019) OR (title:\"WALL-E\" AND year:2008) OR (title:\"Edward Scissorhands\" AND year:1990) OR (title:\"Drive\" AND year:2011) OR (title:\"Donnie Darko\" AND year:2001) OR (title:\"Eternal Sunshine of the Spotless Mind\" AND year:2004) OR (title:\"Sonic the Hedgehog 2\" AND year:2022) OR (title:\"Scott Pilgrim vs. the World\" AND year:2010) OR (title:\"Backrooms\" AND year:2026) OR (title:\"Resident Evil\" AND year:2026) OR (title:\"The Amazing Digital Circus: The Last Act\" AND year:2026) OR (title:\"The SpongeBob Movie: Search for SquarePants\" AND year:2025) OR (title:\"Wallace & Gromit: The Curse of the Were-Rabbit\" AND year:2005) OR (title:\"Pearl\" AND year:2022) OR (title:\"Interstellar\" AND year:2014) OR (title:\"Good Time\" AND year:2017) OR (title:\"Deadpool\" AND year:2016) OR (title:\"Good Burger\" AND year:1997) OR (title:\"Good Burger 2\" AND year:2023) OR (title:\"Toy Story 2\" AND year:1999) OR (title:\"Big Hero 6\" AND year:2014) OR (title:\"Minions\" AND year:2015) OR (title:\"Requiem for a Dream\" AND year:2000) OR (title:\"Forrest Gump\" AND year:1994) OR (title:\"Minions: The Rise of Gru\" AND year:2022) OR (title:\"Dumb and Dumber\" AND year:1994) OR (title:\"The French Dispatch of the Liberty, Kansas Evening Sun\" AND year:2021) OR (title:\"American Psycho\" AND year:2000) OR (title:\"Willy's Wonderland\" AND year:2021) OR (title:\"Keanu\" AND year:2016) OR (title:\"Porco Rosso\" AND year:1992) OR (title:\"Parasite\" AND year:2019) OR (title:\"Blade Runner 2049\" AND year:2017) OR (title:\"Finding Nemo\" AND year:2003) OR (title:\"Bullet Train\" AND year:2022) OR (title:\"Uncut Gems\" AND year:2019) OR (title:\"Pizza Movie\" AND year:2026) OR (title:\"Bring Her Back\" AND year:2025) OR (title:\"Alien\" AND year:1979) OR (title:\"The Long Walk\" AND year:2025) OR (title:\"A Matter of Loaf and Death\" AND year:2008))",
-   "slot": 120,
-   "max": 240,
-   "minLen": 3000,
-   "minViews": 0,
-   "generic": true,
-   "share": true
-  },
-  {
-   "n": 2,
    "k": "ntbts",
    "name": "Nirvanna the Band the Show",
    "fx": "Nirvanna the Band the Frank Show",
    "group": "Evil Frank's Favorites",
-   "desc": "Matt and Jay's quest to play the Rivoli: episodes, the original web series, extras and Q&As.",
-   "q": "(identifier:ntbts* OR identifier:nirvanna* OR identifier:nirvana-the-band* OR title:\"nirvanna the band\" OR title:\"nirvana the band\" OR identifier:matt-and-jay* OR identifier:no-apologies-nirvanna*)",
+   "desc": "Nirvanna the Band the Show, plus Matt Johnson's films: The Dirties, Operation Avalanche and BlackBerry.",
+   "q": "(identifier:ntbts* OR identifier:nirvanna* OR identifier:nirvana-the-band* OR title:\"nirvanna the band\" OR title:\"nirvana the band\" OR identifier:matt-and-jay* OR identifier:no-apologies-nirvanna* OR identifier:the-dirties* OR identifier:operation-avalanche* OR (title:\"the dirties\" AND year:2013) OR (title:\"operation avalanche\" AND year:2016) OR (title:\"blackberry\" AND year:2023 AND (movie OR film OR \"jay baruchel\" OR \"matt johnson\" OR \"glenn howerton\")))",
    "minViews": 0,
    "minLen": 60,
-   "slot": 30
+   "slot": 30,
+   "must": "ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry"
   },
   {
-   "n": 3,
-   "k": "mj",
-   "name": "Matt Johnson Presents",
-   "fx": "Matt Johnson Presents (Frank Cut)",
-   "group": "Evil Frank's Favorites",
-   "desc": "Matt Johnson, the director: The Dirties, Operation Avalanche, BlackBerry, interviews, plus mockumentaries and found footage in his spirit.",
-   "q": "(identifier:the-dirties* OR identifier:operation-avalanche* OR identifier:black-berry* OR identifier:blackberry* OR identifier:jay-baruchel* OR identifier:matt-johnson-you-made-it-weird* OR (title:\"matt johnson\" AND (blackberry OR dirties OR avalanche OR director OR nirvanna)) OR ((mockumentary OR \"found footage\" OR \"faux documentary\") AND collection:feature_films))",
-   "minViews": 0,
-   "minLen": 60,
-   "slot": 60,
-   "max": 200
-  },
-  {
-   "n": 4,
+   "n": 2,
    "k": "sesame",
    "name": "Classic Sesame Street",
    "fx": "Classic Sesame Streetwise",
@@ -80,7 +53,7 @@
    "share": true
   },
   {
-   "n": 5,
+   "n": 3,
    "k": "sponge",
    "name": "SpongeBob SquarePants",
    "fx": "SpongeBob SquareFrank",
@@ -89,7 +62,7 @@
    "q": "(spongebob OR \"sponge bob\") AND (episode OR season OR \"tv rip\" OR nickelodeon OR vhs OR broadcast OR \"full episode\")"
   },
   {
-   "n": 6,
+   "n": 4,
    "k": "xmas",
    "name": "The Christmas Channel",
    "fx": "The Frankmas Channel",
@@ -101,7 +74,7 @@
    "cap": 1.5
   },
   {
-   "n": 7,
+   "n": 5,
    "k": "xtoon",
    "name": "Christmas Cartoons",
    "fx": "Frankmas Toons",
@@ -110,7 +83,7 @@
    "q": "(\"christmas\" OR \"xmas\" OR \"holiday\") AND (\"cartoon\" OR \"animated\" OR \"rankin bass\" OR \"charlie brown\" OR \"grinch\" OR \"frosty\" OR \"garfield\" OR \"peanuts\" OR \"muppet\" OR \"simpsons\" OR \"looney tunes\") AND $VHS"
   },
   {
-   "n": 8,
+   "n": 6,
    "k": "xmov",
    "name": "Christmas Movies",
    "fx": "Frankmas Movies",
@@ -121,7 +94,7 @@
    "max": 200
   },
   {
-   "n": 9,
+   "n": 7,
    "k": "cn",
    "name": "Cartoon Network",
    "fx": "Cartoon Frankwork",
@@ -130,7 +103,7 @@
    "q": "(\"cartoon network\" OR \"cartoon cartoons\" OR \"cartoon cartoon fridays\" OR \"powerhouse\") AND $VHS"
   },
   {
-   "n": 10,
+   "n": 8,
    "k": "as",
    "name": "Adult Swim",
    "fx": "Adult Scream",
@@ -139,7 +112,7 @@
    "q": "(\"adult swim\" OR \"adultswim\" OR \"[adult swim]\") AND $VHS"
   },
   {
-   "n": 11,
+   "n": 9,
    "k": "nick",
    "name": "Nickelodeon",
    "fx": "Nickelodeath",
@@ -151,7 +124,7 @@
    "cap": 1.25
   },
   {
-   "n": 12,
+   "n": 10,
    "k": "nickjr",
    "name": "Nick Jr.",
    "fx": "Frank Jr.",
@@ -160,7 +133,7 @@
    "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS"
   },
   {
-   "n": 13,
+   "n": 11,
    "k": "tt",
    "name": "Teletoon",
    "fx": "Teletoon of Terror",
@@ -169,7 +142,7 @@
    "q": "(\"teletoon\" OR \"teletoon retro\" OR \"teletoon at night\" OR \"cartoon cartoon\") AND $VHS"
   },
   {
-   "n": 14,
+   "n": 12,
    "k": "ytv",
    "name": "YTV",
    "fx": "Why-TV",
@@ -178,7 +151,7 @@
    "q": "(\"ytv\" OR \"ytv hit list\" OR \"the zone\") AND $VHS"
   },
   {
-   "n": 15,
+   "n": 13,
    "k": "disney",
    "name": "Disney Channel",
    "fx": "Disney Dread Channel",
@@ -190,7 +163,7 @@
    "cap": 1.25
   },
   {
-   "n": 16,
+   "n": 14,
    "k": "toonami",
    "name": "Toonami",
    "fx": "Toon-Frank-mi",
@@ -199,7 +172,7 @@
    "q": "(\"toonami\" OR \"midnight run\" OR \"tom the host\") AND $VHS"
   },
   {
-   "n": 17,
+   "n": 15,
    "k": "boom",
    "name": "Boomerang & Classic Cartoons",
    "fx": "Boomerangutan",
@@ -212,7 +185,7 @@
    "cap": 1.25
   },
   {
-   "n": 18,
+   "n": 16,
    "k": "sat",
    "name": "Saturday Morning Cartoons",
    "fx": "Saturday Morning Mayhem",
@@ -224,7 +197,7 @@
    "cap": 1.75
   },
   {
-   "n": 19,
+   "n": 17,
    "k": "treehouse",
    "name": "Treehouse TV",
    "fx": "Treehouse of Frank",
@@ -233,7 +206,7 @@
    "q": "(\"treehouse tv\" OR \"treehouse\" OR \"caillou\" OR \"arthur\" OR \"max and ruby\" OR \"little bear\" OR \"franklin\") AND $VHS"
   },
   {
-   "n": 20,
+   "n": 18,
    "k": "pbs",
    "name": "PBS Kids & Kids VHS Vault",
    "fx": "PBS Kids Frightmare",
@@ -246,7 +219,7 @@
    "cap": 1.5
   },
   {
-   "n": 21,
+   "n": 19,
    "k": "cbbc",
    "name": "CBBC & CITV",
    "fx": "Creepy BBC",
@@ -255,7 +228,7 @@
    "q": "(\"cbbc\" OR \"citv\" OR \"childrens bbc\" OR \"blue peter\" OR \"grange hill\" OR \"live and kicking\" OR \"going live\" OR \"tiswas\" OR \"trapdoor\" OR \"art attack\") AND $VHS"
   },
   {
-   "n": 22,
+   "n": 20,
    "k": "primeanim",
    "name": "Primetime Animation",
    "fx": "Primetime Toon Terror",
@@ -264,7 +237,7 @@
    "q": "(\"family guy\" OR \"south park\" OR futurama OR \"king of the hill\" OR \"beavis and butt-head\" OR daria OR \"aeon flux\" OR \"the critic\" OR \"dr katz\" OR \"mission hill\") AND (episode OR season OR \"tv rip\" OR vhs OR broadcast)"
   },
   {
-   "n": 23,
+   "n": 21,
    "k": "pokemon",
    "name": "Pokemon, Digimon & Monster Toons",
    "fx": "Poke-Doom",
@@ -276,7 +249,7 @@
    "cap": 1.25
   },
   {
-   "n": 24,
+   "n": 22,
    "k": "muppet",
    "name": "The Muppets",
    "fx": "The Muppet Massacre",
@@ -285,7 +258,7 @@
    "q": "(muppet OR muppets OR \"fraggle rock\" OR \"jim henson\" OR \"dark crystal\" OR \"the storyteller\") AND $VHS"
   },
   {
-   "n": 25,
+   "n": 23,
    "k": "looney",
    "name": "Looney Tunes & Merrie Melodies",
    "fx": "Loony Tombs",
@@ -294,7 +267,7 @@
    "q": "(\"looney tunes\" OR \"merrie melodies\" OR \"bugs bunny\" OR \"daffy duck\" OR \"porky pig\" OR \"road runner\" OR \"tweety\" OR \"sylvester\" OR \"warner bros cartoon\" OR \"foghorn leghorn\") AND $VHS"
   },
   {
-   "n": 26,
+   "n": 24,
    "k": "hanna",
    "name": "Hanna-Barbera & Scooby-Doo",
    "fx": "Hanna-Barberror",
@@ -306,7 +279,7 @@
    "cap": 1.25
   },
   {
-   "n": 27,
+   "n": 25,
    "k": "cartcart",
    "name": "Cartoon Cartoons & 90s Hits",
    "fx": "Cartoon Cartoons of Doom",
@@ -318,7 +291,7 @@
    "cap": 1.25
   },
   {
-   "n": 28,
+   "n": 26,
    "k": "adultan",
    "name": "The Simpsons & Adult Animation",
    "fx": "Simpsons & Sick Animation",
@@ -330,7 +303,7 @@
    "cap": 1.25
   },
   {
-   "n": 29,
+   "n": 27,
    "k": "toytoon",
    "name": "80s Toy Cartoons",
    "fx": "Toy Story of Terror",
@@ -342,7 +315,7 @@
    "cap": 1.5
   },
   {
-   "n": 30,
+   "n": 28,
    "k": "disneytoon",
    "name": "Disney Shorts & Classics",
    "fx": "Dismay Shorts",
@@ -351,7 +324,7 @@
    "q": "(\"mickey mouse\" OR \"donald duck\" OR \"goofy\" OR \"silly symphony\" OR \"disney short\" OR \"pluto\" OR \"disney cartoon\" OR \"walt disney presents\" OR \"disneyland\" OR \"mickey mouse club\") AND $VHS"
   },
   {
-   "n": 31,
+   "n": 29,
    "k": "herotoon",
    "name": "Superhero & Comic Cartoons",
    "fx": "Superhero Scream Toons",
@@ -363,7 +336,7 @@
    "cap": 1.25
   },
   {
-   "n": 32,
+   "n": 30,
    "k": "stopmo",
    "name": "Stop-Motion & Claymation",
    "fx": "Clay Crypt",
@@ -372,7 +345,7 @@
    "q": "(\"claymation\" OR \"stop motion\" OR \"stop-motion\" OR \"rankin bass\" OR \"wallace and gromit\" OR \"gumby\" OR \"pingu\" OR \"davey and goliath\" OR \"morph\" OR \"fireman sam\" OR \"postman pat\" OR \"celebrity deathmatch\" OR \"the california raisins\") AND $VHS"
   },
   {
-   "n": 33,
+   "n": 31,
    "k": "eurotoon",
    "name": "European & Soviet Cartoons",
    "fx": "Euro-Toon Terror",
@@ -381,7 +354,7 @@
    "q": "(\"asterix\" OR \"tintin\" OR \"moomin\" OR \"barbapapa\" OR \"pat et mat\" OR \"soyuzmultfilm\" OR \"soviet cartoon\" OR \"nu pogodi\" OR \"czech animation\" OR \"french animation\" OR \"heidi\" OR \"maya the bee\" OR \"vicky the viking\" OR \"dogtanian\" OR \"wickie\") AND $VHS"
   },
   {
-   "n": 34,
+   "n": 32,
    "k": "garf",
    "name": "Garfield, Peanuts & Comic-Strip Toons",
    "fx": "Comic-Strip Chaos",
@@ -390,7 +363,7 @@
    "q": "(\"garfield\" OR \"peanuts\" OR \"charlie brown\" OR \"heathcliff\" OR \"snoopy\" OR \"the family circus\" OR \"dennis the menace\" OR \"archie\" OR \"blondie\" OR \"popeye\" OR \"mr magoo\") AND $VHS"
   },
   {
-   "n": 35,
+   "n": 33,
    "k": "anime",
    "name": "Anime Network",
    "fx": "Anime Abyss",
@@ -399,7 +372,7 @@
    "q": "(collection:anime-series OR ((\"anime\") AND (\"tv rip\" OR \"toonami\" OR \"broadcast\" OR \"anime network\" OR \"adult swim\" OR \"cartoon network\" OR \"fox kids\" OR \"sci fi channel\") AND $VHS))"
   },
   {
-   "n": 36,
+   "n": 34,
    "k": "tokusatsu",
    "name": "Tokusatsu & Kaiju",
    "fx": "Power Frankers & Godzilla",
@@ -411,7 +384,7 @@
    "cap": 1.25
   },
   {
-   "n": 37,
+   "n": 35,
    "k": "jtv",
    "name": "Japanese TV",
    "fx": "Tokyo Terror TV",
@@ -423,7 +396,7 @@
    "cap": 1.75
   },
   {
-   "n": 38,
+   "n": 36,
    "k": "animemov",
    "name": "Anime Movies & Ghibli",
    "fx": "Anime Movie Abyss",
@@ -435,7 +408,7 @@
    "cap": 1.25
   },
   {
-   "n": 39,
+   "n": 37,
    "k": "fansub",
    "name": "Anime on VHS",
    "fx": "Fansub Frank",
@@ -444,7 +417,7 @@
    "q": "(collection:anime_miscellaneous OR ((\"anime\" OR \"manga\") AND (\"vhs\" OR \"fansub\" OR \"laserdisc\") AND (\"1980s\" OR \"1990s\" OR \"80s\" OR \"90s\" OR \"tape\" OR \"tv rip\")))"
   },
   {
-   "n": 40,
+   "n": 38,
    "k": "shonen",
    "name": "Shonen Anime",
    "fx": "Shonen Slaughter",
@@ -453,7 +426,7 @@
    "q": "(\"dragon ball\" OR naruto OR bleach OR \"one piece\" OR \"yu yu hakusho\" OR \"rurouni kenshin\" OR \"hunter x hunter\" OR \"fullmetal alchemist\") AND (episode OR \"tv rip\" OR vhs OR broadcast OR toonami)"
   },
   {
-   "n": 41,
+   "n": 39,
    "k": "mecha",
    "name": "Mecha Anime",
    "fx": "Mecha Mayhem",
@@ -462,7 +435,7 @@
    "q": "(\"gundam\" OR \"macross\" OR \"robotech\" OR \"evangelion\" OR \"mazinger\" OR \"code geass\" OR \"gurren lagann\" OR \"patlabor\" OR \"mecha\" OR \"votoms\" OR \"zoids\" OR \"getter robo\" OR \"escaflowne\") AND $VHS"
   },
   {
-   "n": 42,
+   "n": 40,
    "k": "shojo",
    "name": "Magical Girl & Shojo",
    "fx": "Magical Girl Misery",
@@ -471,7 +444,7 @@
    "q": "(\"sailor moon\" OR \"cardcaptor sakura\" OR \"magical girl\" OR \"shojo\" OR \"fruits basket\" OR \"ouran\" OR \"revolutionary girl utena\" OR \"pretty cure\" OR \"magic knight rayearth\" OR \"tokyo mew mew\" OR \"creamy mami\" OR \"kodocha\") AND $VHS"
   },
   {
-   "n": 43,
+   "n": 41,
    "k": "oldanime",
    "name": "Classic Anime (70s & 80s)",
    "fx": "Retro Anime Rot",
@@ -480,7 +453,7 @@
    "q": "(\"astro boy\" OR \"speed racer\" OR \"kimba\" OR \"gatchaman\" OR \"battle of the planets\" OR \"star blazers\" OR \"lupin\" OR \"ulysses 31\" OR \"mazinger\" OR \"space adventure cobra\" OR \"captain harlock\" OR \"ninja scroll\" OR \"tezuka\" OR \"mach go go go\") AND $VHS"
   },
   {
-   "n": 44,
+   "n": 42,
    "k": "darkanime",
    "name": "Dark & Seinen Anime",
    "fx": "Anime After Dark",
@@ -489,7 +462,7 @@
    "q": "(\"cowboy bebop\" OR \"ghost in the shell\" OR \"akira\" OR \"berserk\" OR \"serial experiments lain\" OR \"death note\" OR \"hellsing\" OR \"trigun\" OR \"samurai champloo\" OR \"paranoia agent\" OR \"ergo proxy\" OR \"vampire hunter d\" OR \"ninja scroll\" OR \"perfect blue\" OR \"monster\") AND $VHS"
   },
   {
-   "n": 45,
+   "n": 43,
    "k": "animecom",
    "name": "Anime Comedy & Sports",
    "fx": "Anime Chaos Cafe",
@@ -498,7 +471,7 @@
    "q": "(\"ranma\" OR \"slayers\" OR \"inuyasha\" OR \"slam dunk\" OR \"azumanga\" OR \"k-on\" OR \"lucky star\" OR \"haruhi\" OR \"initial d\" OR \"prince of tennis\" OR \"urusei yatsura\" OR \"hajime no ippo\" OR \"yu yu hakusho\" OR \"kenichi\" OR \"great teacher onizuka\" OR \"gto\") AND $VHS"
   },
   {
-   "n": 46,
+   "n": 44,
    "k": "mtv",
    "name": "MTV & Music TV",
    "fx": "Empty TV",
@@ -512,7 +485,7 @@
    "cap": 3
   },
   {
-   "n": 47,
+   "n": 45,
    "k": "espnc",
    "name": "ESPN Classic & Sports",
    "fx": "ESPN Classic-ally Evil",
@@ -524,7 +497,7 @@
    "cap": 3
   },
   {
-   "n": 48,
+   "n": 46,
    "k": "id",
    "name": "True Crime & Investigation",
    "fx": "Crime Time Frank",
@@ -537,7 +510,7 @@
    "cap": 2.0
   },
   {
-   "n": 49,
+   "n": 47,
    "k": "sight",
    "name": "Paranormal & Sightings",
    "fx": "Sightings of Doom",
@@ -549,7 +522,7 @@
    "cap": 1.25
   },
   {
-   "n": 50,
+   "n": 48,
    "k": "disc",
    "name": "Discovery, NatGeo & Science",
    "fx": "Discovery of Doom",
@@ -562,7 +535,7 @@
    "cap": 1.75
   },
   {
-   "n": 51,
+   "n": 49,
    "k": "hist",
    "name": "History & Biography",
    "fx": "History of Frank",
@@ -575,7 +548,7 @@
    "cap": 1.25
   },
   {
-   "n": 52,
+   "n": 50,
    "k": "space",
    "name": "NASA & Aviation",
    "fx": "NASA TV (Evil Edition)",
@@ -588,7 +561,7 @@
    "cap": 1.25
   },
   {
-   "n": 53,
+   "n": 51,
    "k": "dw",
    "name": "Doctor Who & Cult Sci-Fi TV",
    "fx": "Doctor Who? Doctor Frank",
@@ -600,7 +573,7 @@
    "cap": 1.75
   },
   {
-   "n": 54,
+   "n": 52,
    "k": "med",
    "name": "Medical TV",
    "fx": "Surgery Frank",
@@ -612,7 +585,7 @@
    "cap": 1.25
   },
   {
-   "n": 55,
+   "n": 53,
    "k": "soap",
    "name": "Soap Operas",
    "fx": "Soap Scum",
@@ -621,7 +594,7 @@
    "q": "(\"general hospital\" OR \"days of our lives\" OR \"all my children\" OR \"one life to live\" OR \"guiding light\" OR \"young and the restless\" OR \"as the world turns\" OR \"dark shadows\" OR \"santa barbara\" OR \"soap opera\" OR \"bold and the beautiful\" OR \"another world\") AND $VHS"
   },
   {
-   "n": 56,
+   "n": 54,
    "k": "late",
    "name": "Late Night & Talk Shows",
    "fx": "Late Night Frank",
@@ -633,7 +606,7 @@
    "cap": 1.75
   },
   {
-   "n": 57,
+   "n": 55,
    "k": "prize",
    "name": "Game Show Network",
    "fx": "Game Show Network (Evil Edition)",
@@ -645,7 +618,7 @@
    "cap": 1.5
   },
   {
-   "n": 58,
+   "n": 56,
    "k": "comedy",
    "name": "Comedy & Variety",
    "fx": "Comedy Cemetery",
@@ -657,7 +630,7 @@
    "cap": 1.5
   },
   {
-   "n": 59,
+   "n": 57,
    "k": "sitcom",
    "name": "TV Land & Classic TV",
    "fx": "TV Landfill",
@@ -669,7 +642,7 @@
    "cap": 3
   },
   {
-   "n": 60,
+   "n": 58,
    "k": "mov",
    "name": "Movies",
    "fx": "Movie Night of the Living Dead",
@@ -682,7 +655,7 @@
    "cap": 2.0
   },
   {
-   "n": 61,
+   "n": 59,
    "k": "horror",
    "name": "Horror Movies",
    "fx": "Horror Show Frank",
@@ -695,7 +668,7 @@
    "cap": 2.0
   },
   {
-   "n": 62,
+   "n": 60,
    "k": "noir",
    "name": "Film Noir",
    "fx": "Smoke & Shadows",
@@ -706,7 +679,7 @@
    "max": 200
   },
   {
-   "n": 63,
+   "n": 61,
    "k": "kungfu",
    "name": "Kung Fu Theater",
    "fx": "Fists of Frank",
@@ -717,7 +690,7 @@
    "max": 200
   },
   {
-   "n": 64,
+   "n": 62,
    "k": "west",
    "name": "Westerns",
    "fx": "Western Wreck",
@@ -729,7 +702,7 @@
    "cap": 1.5
   },
   {
-   "n": 65,
+   "n": 63,
    "k": "scifi",
    "name": "Sci-Fi & Creature Features",
    "fx": "Sci-Fi Scream",
@@ -742,7 +715,7 @@
    "cap": 1.5
   },
   {
-   "n": 66,
+   "n": 64,
    "k": "silent",
    "name": "Silent & Early Film",
    "fx": "Silent Frank",
@@ -755,7 +728,7 @@
    "cap": 1.25
   },
   {
-   "n": 67,
+   "n": 65,
    "k": "foreign",
    "name": "Foreign Movies",
    "fx": "Foreign Frank Films",
@@ -767,7 +740,7 @@
    "cap": 1.75
   },
   {
-   "n": 68,
+   "n": 66,
    "k": "comedymov",
    "name": "Comedy Movies",
    "fx": "Killer Comedy Cinema",
@@ -780,7 +753,7 @@
    "cap": 1.5
   },
   {
-   "n": 69,
+   "n": 67,
    "k": "serial",
    "name": "Serials & Short Films",
    "fx": "Cliffhanger Cemetery",
@@ -793,7 +766,7 @@
    "cap": 1.25
   },
   {
-   "n": 70,
+   "n": 68,
    "k": "war",
    "name": "War Movies",
    "fx": "War Is Frank",
@@ -805,7 +778,7 @@
    "war": true
   },
   {
-   "n": 71,
+   "n": 69,
    "k": "animov",
    "name": "Animated Features",
    "fx": "Toon Theater",
@@ -816,7 +789,7 @@
    "max": 200
   },
   {
-   "n": 72,
+   "n": 70,
    "k": "action",
    "name": "Action, Spy & Disaster Movies",
    "fx": "Action Frank",
@@ -829,7 +802,7 @@
    "cap": 1.75
   },
   {
-   "n": 73,
+   "n": 71,
    "k": "docmov",
    "name": "Documentary Films",
    "fx": "Docu-Mental",
@@ -843,7 +816,7 @@
    "cap": 1.5
   },
   {
-   "n": 74,
+   "n": 72,
    "k": "family",
    "name": "Family Movies",
    "fx": "Family Fright Night",
@@ -854,7 +827,7 @@
    "max": 200
   },
   {
-   "n": 75,
+   "n": 73,
    "k": "romance",
    "name": "Romance & Musicals",
    "fx": "Romance Is Dead",
@@ -867,7 +840,7 @@
    "cap": 1.25
   },
   {
-   "n": 76,
+   "n": 74,
    "k": "fantasy",
    "name": "Fantasy & Epics",
    "fx": "Frankasy",
@@ -880,7 +853,7 @@
    "cap": 1.25
   },
   {
-   "n": 77,
+   "n": 75,
    "k": "teenmov",
    "name": "Teen & Sports Movies",
    "fx": "Teen Movie Terror",
@@ -893,7 +866,7 @@
    "cap": 1.25
   },
   {
-   "n": 78,
+   "n": 76,
    "k": "biopic",
    "name": "Biopics & True Stories",
    "fx": "True Story Theater",
@@ -905,7 +878,7 @@
    "minLen": 3000
   },
   {
-   "n": 79,
+   "n": 77,
    "k": "gangster",
    "name": "Crime, Thriller & Mystery Movies",
    "fx": "Mob Frank",
@@ -918,7 +891,7 @@
    "cap": 2.0
   },
   {
-   "n": 80,
+   "n": 78,
    "k": "cultcin",
    "name": "Cult, Grindhouse & Midnight Movies",
    "fx": "Midnight Movie Mayhem",
@@ -931,7 +904,7 @@
    "cap": 2.0
   },
   {
-   "n": 81,
+   "n": 79,
    "k": "dvdx",
    "name": "DVD Extras & Behind the Scenes",
    "fx": "Bonus Disc Brain",
@@ -943,7 +916,7 @@
    "max": 90
   },
   {
-   "n": 82,
+   "n": 80,
    "k": "bbc",
    "name": "BBC, ITV & Irish TV",
    "fx": "BBC (Evil Edition)",
@@ -955,7 +928,7 @@
    "cap": 1.5
   },
   {
-   "n": 83,
+   "n": 81,
    "k": "aus",
    "name": "Australia, NZ, Canada & South Africa",
    "fx": "Down Under Dread",
@@ -967,7 +940,7 @@
    "cap": 2.0
   },
   {
-   "n": 84,
+   "n": 82,
    "k": "india",
    "name": "Indian & Pakistani TV",
    "fx": "Indi-Evil TV",
@@ -979,7 +952,7 @@
    "cap": 2.0
   },
   {
-   "n": 85,
+   "n": 83,
    "k": "korea",
    "name": "East & Southeast Asia TV",
    "fx": "Asia-Evil TV",
@@ -991,7 +964,7 @@
    "cap": 2.5
   },
   {
-   "n": 86,
+   "n": 84,
    "k": "latam",
    "name": "Latin American TV",
    "fx": "Latin Lunacy TV",
@@ -1003,7 +976,7 @@
    "cap": 2.0
   },
   {
-   "n": 87,
+   "n": 85,
    "k": "fr",
    "name": "European TV",
    "fx": "Euro-Evil TV",
@@ -1015,7 +988,7 @@
    "cap": 3
   },
   {
-   "n": 88,
+   "n": 86,
    "k": "arab",
    "name": "Middle East & Africa TV",
    "fx": "Arab-Evil TV",
@@ -1027,7 +1000,7 @@
    "cap": 2.0
   },
   {
-   "n": 89,
+   "n": 87,
    "k": "worldtv",
    "name": "World TV",
    "fx": "World Tv of Frank",
@@ -1037,7 +1010,7 @@
    "generic": true
   },
   {
-   "n": 90,
+   "n": 88,
    "k": "warfoot",
    "name": "War Footage",
    "fx": "War Footage Of Frank",
@@ -1050,7 +1023,7 @@
    "cap": 2.25
   },
   {
-   "n": 91,
+   "n": 89,
    "k": "newsreel",
    "name": "Newsreels & Cold War",
    "fx": "Newsreel Nightmares",
@@ -1063,7 +1036,7 @@
    "cap": 1.5
   },
   {
-   "n": 92,
+   "n": 90,
    "k": "ancient",
    "name": "Ancient & Medieval History",
    "fx": "Ye Olde Misery Channel",
@@ -1073,7 +1046,7 @@
    "war": true
   },
   {
-   "n": 93,
+   "n": 91,
    "k": "prelinger",
    "name": "Classroom & Safety Films",
    "fx": "Detention Hall Films",
@@ -1086,7 +1059,7 @@
    "cap": 1.25
   },
   {
-   "n": 94,
+   "n": 92,
    "k": "hgtv",
    "name": "HGTV & Crafts",
    "fx": "HGTV (Evil Edition)",
@@ -1098,7 +1071,7 @@
    "cap": 2.25
   },
   {
-   "n": 95,
+   "n": 93,
    "k": "food",
    "name": "Food Network",
    "fx": "Food Nightmare Network",
@@ -1107,7 +1080,7 @@
    "q": "(\"food network\" OR \"emeril\" OR \"iron chef\" OR \"great chefs\" OR \"two fat ladies\" OR \"naked chef\" OR \"yan can cook\" OR \"julia child\" OR \"galloping gourmet\" OR \"cooking show\" OR \"frugal gourmet\") AND $VHS"
   },
   {
-   "n": 96,
+   "n": 94,
    "k": "aero",
    "name": "Aerobics Channel",
    "fx": "Sweat Dungeon",
@@ -1117,7 +1090,7 @@
    "slot": 60
   },
   {
-   "n": 97,
+   "n": 95,
    "k": "travel",
    "name": "Travel & Weather",
    "fx": "Travel Terror",
@@ -1129,7 +1102,7 @@
    "cap": 1.25
   },
   {
-   "n": 98,
+   "n": 96,
    "k": "motor",
    "name": "Wheels, Wings & Rails",
    "fx": "Motor Mayhem",
@@ -1141,7 +1114,7 @@
    "cap": 1.5
   },
   {
-   "n": 99,
+   "n": 97,
    "k": "howto",
    "name": "How-To Channel",
    "fx": "How-To Hell",
@@ -1151,7 +1124,7 @@
    "slot": 60
   },
   {
-   "n": 100,
+   "n": 98,
    "k": "tech",
    "name": "The Computer Chronicles",
    "fx": "Dial-Up Demon",
@@ -1160,7 +1133,7 @@
    "q": "(collection:computerchronicles OR \"screen savers\" OR techtv OR \"call for help\")"
   },
   {
-   "n": 101,
+   "n": 99,
    "k": "pets",
    "name": "Pets & Dog Shows",
    "fx": "Pet Peeves TV",
@@ -1169,7 +1142,7 @@
    "q": "(\"dog show\" OR \"westminster\" OR \"cat show\" OR \"animal rescue\" OR \"pet show\" OR \"dog training\" OR \"cesar millan\" OR \"puppy bowl\" OR \"dog tv\") AND $VHS"
   },
   {
-   "n": 102,
+   "n": 100,
    "k": "gamedoc",
    "name": "Video Game Documentaries",
    "fx": "Pixel Documentaries",
@@ -1181,7 +1154,7 @@
    "max": 180
   },
   {
-   "n": 103,
+   "n": 101,
    "k": "psdoc",
    "name": "PlayStation & Xbox Documentaries",
    "fx": "PlayStationary Docs",
@@ -1193,7 +1166,7 @@
    "max": 180
   },
   {
-   "n": 104,
+   "n": 102,
    "k": "nindoc",
    "name": "Nintendo Documentaries",
    "fx": "Nintendo Docu-Terror",
@@ -1205,7 +1178,7 @@
    "max": 180
   },
   {
-   "n": 105,
+   "n": 103,
    "k": "segadoc",
    "name": "Sega, Atari & Arcade Documentaries",
    "fx": "Sega Docu-Doom",
@@ -1217,7 +1190,7 @@
    "max": 180
   },
   {
-   "n": 106,
+   "n": 104,
    "k": "pcdoc",
    "name": "PC Gaming Documentaries",
    "fx": "PC Gaming Docs",
@@ -1229,7 +1202,7 @@
    "max": 180
   },
   {
-   "n": 107,
+   "n": 105,
    "k": "devdoc",
    "name": "Game Developers & Indie Docs",
    "fx": "Game Dev Dread",
@@ -1241,7 +1214,7 @@
    "max": 180
   },
   {
-   "n": 108,
+   "n": 106,
    "k": "reality",
    "name": "Reality & Awards Shows",
    "fx": "Reality Rot",
@@ -1253,7 +1226,7 @@
    "cap": 1.25
   },
   {
-   "n": 109,
+   "n": 107,
    "k": "rand",
    "name": "Random TV",
    "fx": "Random Frank",
@@ -1265,7 +1238,7 @@
    "cap": 1.5
   },
   {
-   "n": 110,
+   "n": 108,
    "k": "lost",
    "name": "Lost Media",
    "fx": "Lost Media Mayhem",
@@ -1274,7 +1247,7 @@
    "q": "(\"lost media\" OR \"found tape\" OR \"rare broadcast\" OR \"lost tv\" OR \"lost episode\" OR \"surviving recording\") AND $VHS"
   },
   {
-   "n": 111,
+   "n": 109,
    "k": "news",
    "name": "Local News & Public Access",
    "fx": "Local Nightmare News",
@@ -1286,7 +1259,7 @@
    "cap": 1.25
   },
   {
-   "n": 112,
+   "n": 110,
    "k": "flem",
    "name": "Off-Air Australia & Japan",
    "fx": "Flemishdog Frequency",
@@ -1295,7 +1268,7 @@
    "q": "collection:flemishdog"
   },
   {
-   "n": 113,
+   "n": 111,
    "k": "retro",
    "name": "George's Retro Channel",
    "fx": "George's Retro Hell",
@@ -1551,362 +1524,5 @@
   "Cartoon Corner",
   "World TV",
   "War & History"
- ],
- "favMovies": [
-  {
-   "title": "The Dirties",
-   "year": 2013,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Nirvanna the Band the Show the Movie",
-   "year": 2025,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Lilo & Stitch",
-   "year": 2002,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Oppenheimer",
-   "year": 2023,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Patch Adams",
-   "year": 1998,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Nathan for You: Finding Frances",
-   "year": 2017,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Dead Poets Society",
-   "year": 1989,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "The Odyssey",
-   "year": 2026,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Scary Movie",
-   "year": 2026,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Get Out",
-   "year": 2017,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "The SpongeBob SquarePants Movie",
-   "year": 2004,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Mr. Bean: Funeral",
-   "year": 2015,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Bean",
-   "year": 1997,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Weapons",
-   "year": 2025,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Mr. Bean's Holiday",
-   "year": 2007,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Mickey 17",
-   "year": 2025,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Sonic the Hedgehog 3",
-   "year": 2024,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Spider-Man: Across the Spider-Verse",
-   "year": 2023,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Hundreds of Beavers",
-   "year": 2022,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Coraline",
-   "year": 2009,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Spider-Man: Into the Spider-Verse",
-   "year": 2018,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Ponyo",
-   "year": 2008,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Baby Driver",
-   "year": 2017,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Nightcrawler",
-   "year": 2014,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "The Dark Knight",
-   "year": 2008,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Nope",
-   "year": 2022,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "The Matrix",
-   "year": 1999,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "The Batman",
-   "year": 2022,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Austin Powers: International Man of Mystery",
-   "year": 1997,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "The Super Mario Bros. Movie",
-   "year": 2023,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Joker",
-   "year": 2019,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "WALL·E",
-   "year": 2008,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Edward Scissorhands",
-   "year": 1990,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Drive",
-   "year": 2011,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Donnie Darko",
-   "year": 2001,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Eternal Sunshine of the Spotless Mind",
-   "year": 2004,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Sonic the Hedgehog 2",
-   "year": 2022,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Scott Pilgrim vs. the World",
-   "year": 2010,
-   "stars": "★★★★★"
-  },
-  {
-   "title": "Backrooms",
-   "year": 2026,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Resident Evil",
-   "year": 2026,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "The Amazing Digital Circus: The Last Act",
-   "year": 2026,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "The SpongeBob Movie: Search for SquarePants",
-   "year": 2025,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
-   "year": 2005,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Pearl",
-   "year": 2022,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Interstellar",
-   "year": 2014,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Good Time",
-   "year": 2017,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Deadpool",
-   "year": 2016,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Good Burger",
-   "year": 1997,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Good Burger 2",
-   "year": 2023,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Toy Story 2",
-   "year": 1999,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Big Hero 6",
-   "year": 2014,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Minions",
-   "year": 2015,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Requiem for a Dream",
-   "year": 2000,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Forrest Gump",
-   "year": 1994,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Minions: The Rise of Gru",
-   "year": 2022,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Dumb and Dumber",
-   "year": 1994,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "The French Dispatch of the Liberty, Kansas Evening Sun",
-   "year": 2021,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "American Psycho",
-   "year": 2000,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Willy's Wonderland",
-   "year": 2021,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Keanu",
-   "year": 2016,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Porco Rosso",
-   "year": 1992,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Parasite",
-   "year": 2019,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Blade Runner 2049",
-   "year": 2017,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Finding Nemo",
-   "year": 2003,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Bullet Train",
-   "year": 2022,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Uncut Gems",
-   "year": 2019,
-   "stars": "★★★★½"
-  },
-  {
-   "title": "Pizza Movie",
-   "year": 2026,
-   "stars": "★★★★"
-  },
-  {
-   "title": "Bring Her Back",
-   "year": 2025,
-   "stars": "★★★★"
-  },
-  {
-   "title": "Alien",
-   "year": 1979,
-   "stars": "★★★★"
-  },
-  {
-   "title": "The Long Walk",
-   "year": 2025,
-   "stars": "★★★★"
-  },
-  {
-   "title": "A Matter of Loaf and Death",
-   "year": 2008,
-   "stars": "★★★★"
-  }
  ]
 }

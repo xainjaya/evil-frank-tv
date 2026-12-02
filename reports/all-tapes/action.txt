@@ -1,6 +1,5 @@
-# Ch 42 Action, Spy & Disaster Movies (action): 431 tapes
+# Ch 42 Action, Spy & Disaster Movies (action): 421 tapes
 # [flags] views | length | archive id | title
-234650 | 22h31 | pbsnovadocs | PBS Nova Documentaries
 110805 | 21h27 | secret.agent.aka.danger.man.complete.series | Secret Agent aka Danger Man Complete Series
 106237 | 12h01 | the.-amazing.-spider.-man.-2.2014 | The. Amazing. Spider. Man. 2.2014
 92482 | 1h27 | agent.-69.in.the.-sign.of.-scorpio.-1977 | Agent. 69.in.the. Sign.of. Scorpio. 1977
@@ -24,15 +23,12 @@
 66711 | 2h13 | pilot_x | Death in the Air
 66246 | 1h08 | GamblingwithSouls | Gambling with Souls
 65806 | 1h02 | DangerousLady | Dangerous Lady.
-65767 | 1h04 | dick_tracy_meets_gruesome | Dick Tracy Meets Gruesome
 64999 | 1h33 | quatermass-and-the-pit | Quatermass and the Pit
-64556 | 1h02 | DickTracyVsCueball720p1946 | Dick Tracy vs. Cueball
 64106 | 1h05 | HELLSHIPMUTINY1957JRJonHallPeterLorreSaltytheChimp2 | Hell Ship Mutiny
 63805 | 1h18 | The_Triumph_of_Sherlock_Holmes | The Triumph of Sherlock Holmes
 63122 | 1h18 | ElephantBoy | Elephant Boy
 62992 | 1h01 | night_alarm | Night Alarm
 62953 | 38h42 | SupermanAnthology197820061080pBluRayMultiHDSpace_20170807 | Superman Anthology 1978
-62329 | 10h09 | the-rapeman-3 | The Rapeman 1-7 (+ OVA)ＴＨＥ レイプマン
 62094 | 1h39 | TheChineseRoom | The Chinese Room
 62056 | 1h08 | Lost_Jungle | The Lost Jungle
 62046 | 1h06 | red_lights_ahead | Red Lights Ahead
@@ -53,6 +49,7 @@
 53786 | 1h12 | TheDevilBat720p1940 | The Devil Bat 720p 1940
 53706 | 1h10 | StreamlineExpress1935 | Streamline Express
 53082 | 7h01 | 007-James-bond | Complete James Bond 007
+52369 | 2h21 | the-shadows-edge-2025-720p | The Shadows Edge 捕风追影☯ (720p)
 51422 | 1h22 | TheBlackPirate1926DouglasFairbanksSRAndy | The Black Pirate
 50045 | 1h10 | Mr.WongDetective720p1938 | Mr. Wong, Detective
 49650 | 1h40 | batman-1966_202112 | Batman (1966) : Movie
@@ -89,6 +86,7 @@
 36072 | 1h29 | fruit-is-ripe-the-griechische-feigen-1977-olivia-pascal-betty-verges-jessica-dub | The Fruit Is Ripe, Griechische Feigen, 1977
 35964 | 1h19 | Supermanfeature-lengthAnimatiom | SUPERMAN (feature-length animation)
 35703 | 1h32 | TheAdventuresOfPinocchio1978EnglishVersion | The Adventures Of Pinocchio 1978 ( English Version)
+35537 | 8h53 | dragon-ball-z-1989-2018-the-complete-uncut-series-16-dbz-movies-4-ovas-8-tv-spec | Batman the animated series
 34648 | 1h10 | The_Shadow_1933 | The Shadow
 34065 | 52m | telephone_operator | Telephone Operator
 33169 | 58m | PictureBrides-1934 | Picture Brides-1934
@@ -127,7 +125,6 @@
 25985 | 1h21 | 1091-mujeres-salvajes-1984-tvrip-lat-mx-v.mkv | Mujeres Salvajes ( 1984)
 25957 | 3h01 | ABoyAndHisDog1975FullHD | A Boy And His Dog (1975) Full HD version
 25946 | 1h14 | TheSpanishCapeMystery1935 | The Spanish Cape Mystery
-25878 | 59h25 | spy-1 | Motto! Haramase! Honoo no Oppai Isekai Oppai Spy Gakuen!
 25811 | 1h02 | TheSphinx1933 | The Sphinx
 25635 | 1h02 | Desperate_Cargo | Desperate Cargo
 25570 | 1h06 | MurderInTheRedBarn1935 | Murder in the Red Barn (1935)
@@ -138,7 +135,6 @@
 25079 | 1h33 | the-flash-1990-complete-tv-series-thegoodone | The Flash Complete TV Series (1990)
 25043 | 1h24 | le-grand-blond-avec-une-chaussure-noire-1972 | Le Grand Blond Avec Une Chaussure Noire (1972)
 25022 | 1h31 | assault-on-precinct-13-1976-a-film-by-john-carpenter-1080p | Assault on Precinct 13
-24954 | 1h15 | batman-under-the-red-hood-hd | Under The Red Hood
 24475 | 1h07 | THENINTHGUESTVideoQualityUpgrade | THE NINTH GUEST video quality upgrade
 24414 | 4h01 | 1000000024097820592710261079320865070875279n | Dave’s Gone By VIDEO #721 (11/23/19): SUNSHINE SUPERMAN
 24355 | 1h29 | lady-snowblood-love-song-of-vengeance | Lady Snowblood: Love Song of Vengeance
@@ -151,7 +147,6 @@
 22839 | 56m | BulldogDrummondComesBack | Bulldog Drummond Comes Back
 22679 | 1h35 | lazytown-superhero | LazyTown New Superhero
 22629 | 1h24 | Persona_931 | Persona
-22439 | 6h39 | spider-man-3.1-the-hybrid-cut_202402 | Spider-Man 3.1 and Spider-Man 2.2 and Spider-Man 2002
 22087 | 2h01 | spider-man-2002720p-bdrip-tamil | Spider Man 2002 720p BDRip Tamil +
 22051 | 1h33 | shinsengumi-chronicles-1963 | Shinsengumi Chronicles (1963) [eng sub]
 22011 | 2h51 | CarryOnCabby1963 | Carry On Cabby (1963)
@@ -216,7 +211,6 @@
 15433 | 1h15 | EastOfBorneoVideoQualityUpgrade | EAST OF BORNEO video quality upgrade
 15379 | 21h05 | department-s-jason-king | Department S (1969 - 70) & Jason King (1971 - 72) Complete Series HD
 15345 | 1h10 | roulette-Film | 'Roulette' - film
-15306 | 1h01 | DickTracy720p1937 | Dick Tracy
 15297 | 6h29 | the-poseidon-adventure-2005_202406 | The Movie Collection
 15293 | 2h00 | emperor.-of.-the.-north.-1973.720p. | Emperor of the North (1973)
 15291 | 1h56 | Popcornarchive-spider-manIntoTheSpiderVerse2018 | Spider-Man: Into The Spider Verse (2018)
@@ -243,7 +237,6 @@
 13616 | 2h55 | FilmNoirNightAtTheBijoudoubleFeature | FILM NOIR NIGHT AT THE BIJOU (double feature)
 13596 | 2h36 | DoubleFratureHell3itsAJungleOutThere | DOUBLE FEATURE HELL 3 (it's a jungle out there)
 13414 | 22h25 | spider-man-2002_202508 | The Four Spider-Men
-13356 | 50m | africa_speaks_ipod | Africa Speaks iPod version
 13144 | 1h31 | acapulco.-gold.-1976.1080p.-blu-ray.-h-264.-aac-rarbg | Acapulco Gold(1976)
 13133 | 1h59 | ultragoji_yahoo_Ichi | Ichi
 13098 | 1h13 | TheBlondeCaptive | The Blonde Captive
@@ -258,15 +251,14 @@
 12606 | 1h30 | spider-man-the-animated-series-the-venom-saga | Spider-Man [ The Animated Series] The Venom Saga
 12549 | 3h24 | DarnaVsThePlanetWomenEnglishSubs | Darna Vs The Planet Women ( English Subs)
 12521 | 37h05 | james-bond-collection | James Bond Collection (DVD)
-12468 | 1h28 | 1983-prisoners-of-the-lost-universe-hd-widescreen | Prisoners Of The Lost Universe
 12446 | 1h35 | austin-powers-the-spy-who-shagged-me-720p_202210 | Austin Powers The Spy Who Shagged Me
 12288 | 2h17 | MESATRANSPARENMAN | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MESA OF LOST WOMEN & THE AMAZING TRANSPARENT MAN
 12287 | 1h25 | blackmail_1929 | Blackmail
+12282 | 1h31 | ninja-scroll-dual-audio-dvd-rip-iarg-faraz | Ninja Scroll Dual Audio DVD Rip ( IARG Faraz)
 12246 | 1h21 | sanshiro-sugata-part-two | Sanshiro Sugata Part Two
 12245 | 16h17 | the-sandbaggers-1978-80 | The Sandbaggers (1978 - 80) Complete Series
 12088 | 15h28 | rog56_mail_501 | 501
 12021 | 2h45 | koi-mil-gaya-2003-untouched-eros-dvd-9-captain-america-dus-ic-tv-2 | Koi Mil Gaya (2003) Untouched { EROS} DVD9
-11984 | 57m | Jacare_ipod | Jacare
 11960 | 1h10 | The_Civil_War_Episode_6_Valley_of_the_Shadow_of_Death_1864_PBS_1990_Tape | The Civil War Episode 6 Valley of the Shadow of Death 1864 PBS 1990 Tape
 11960 | 55m | vaccine-dna-mind-control-technology-dr-charles-morgan-west-point-2018 | Vaccine DNA Mind Control Technology: Dr Charles Morgan, West Point, 2018
 11949 | 4h36 | the-amazing-spider-man-complete-series-1977 | The Amazing Spider-Man - Complete Series 1977
@@ -287,7 +279,6 @@
 11188 | 1h27 | CarryOnColumbus1992 | Carry On Columbus ( 1992)
 11089 | 1h02 | AugustWeekend | August Weekend
 11053 | 3h51 | dvd-transfer-56 | DVD Transfer 56 (2009 NFC Championship Game)
-10916 | 1h26 | the-last-kungfu-monk-full-hd-movie-films-kungfu-fights-ufc-mma | " The Last Kungfu Monk" Full HD Movie #films #kungfu #fights # UFC # MMA
 10891 | 1h41 | spymp4 | spymp4
 10888 | 1h37 | mitchell-1975_202208 | Mitchell ( 1975)
 10886 | 1h06 | PanamaPatrol | Panama Patrol
@@ -427,7 +418,6 @@
 6673 | 1h19 | faceofterror | Face of Terror
 6668 | 1h33 | crying-freeman-killers-romance-1990-480p-dvdrip | Killer's Romance ( 1990) 480p DVDRip
 6597 | 56m | YukonFlight1940 | Yukon Flight 1940
-6553 | 58m | AnatomyOfAVolcano | Anatomy of a Volcano
 6520 | 1h12 | SaloonBar | Saloon Bar
 6509 | 1h33 | CaptainFutureAndTheSpaceEmperor | Captain Future and the Space Emperor
 6486 | 1h52 | themancalledflintstonewoc8232003 | The Man Called Flintstone (1966) (Cartoon Network, WOC 8 23 2003)

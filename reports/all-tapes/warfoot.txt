@@ -90,7 +90,6 @@
 26004 | 19m | FURY.IN.THE.PACIFIC | Fury in the Pacific
 [LONG] 25827 | 100h45 | random-miniseries-vol-1 | Random Collection of Miniseries (check back for new uploads)
 25681 | 25m | CarrierLandingMishaps | AIRCRAFT CARRIER LANDING MISHAPS, ACCIDENTS & CRASHES 1970s U.S. NAVY TRAINING FILM 9002
-[LONG] 25203 | 4h52 | PEARLHARBOURFULL | September 11 - The New Pearl Harbor (FULL DOCUMENTARY) 5 HOURS
 25077 | 26m | Dividean1943_4 | Divide and Conquer (Part IV)
 25014 | 58m | scm-410032-c4iforjune3kevinannettstewand | C4I for June 3, Kevin Annett, Stew and Patricia
 24976 | 32m | AmericaG1918_2 | America Goes Over (Part II)
@@ -155,7 +154,7 @@
 16568 | 10m | SoTheyTe1916 | So They Tell Me
 16473 | 2h48 | a-bridge-too-far-dirk-bogarde-1977 | A Bridge Too Far [Dirk Bogarde] [1977]
 16432 | 21m | PossiblyToda | Spain in Revolt (Part III)
-16409 | 2h25 | TheMalteseFalcon1941HumphreyBogartPeterLorrie | The Rape of Nanking
+[JUNK] 16409 | 2h25 | TheMalteseFalcon1941HumphreyBogartPeterLorrie | The Rape of Nanking
 16396 | 41m | gov.archives.arc.36068 | The Nazis Strike
 16382 | 2h38 | asfarasmyfeetwillcarrymegermanww2filmenglishsubs | As Far As My Feet Will Carry Me (German WW 2 Film) English Subs
 16225 | 59m | dn2008-0228_vid | Democracy Now! Thursday, February 28, 2008
@@ -751,7 +750,7 @@
 2838 | 8m | HealthForTheAmericasInsectsAsCarriersOfDisease | Health For The Americas: Insects As Carriers of Disease
 2837 | 1h54 | WhatAdolfHitlerSaidAboutTheBoers1 | What Adolf Hitler said about the Boers
 2828 | 9m | FB44CloseCombatFiring1Partial | War Dept Film Bulletin 44: Close Combat Firing
-2808 | 17m | xd-40755-us-navy-training-film-hygiene-for-women-vwr | "HYGIENE FOR WOMEN" 1964 U.S. NAVY MENSTRUAL CYCLE, OVULATION & SANITARY PRACTICES XD40755
+[JUNK] 2808 | 17m | xd-40755-us-navy-training-film-hygiene-for-women-vwr | "HYGIENE FOR WOMEN" 1964 U.S. NAVY MENSTRUAL CYCLE, OVULATION & SANITARY PRACTICES XD40755
 2807 | 2h04 | j-accuse.-1938 | J' Accuse 1938
 [LONG] 2802 | 26h23 | holocaust-part-1-the-gathering-darkness-1978-tv-mini-series-360p | Holocaust Film
 2795 | 7m | hitler-addresses-the-reich-labor-service-1934 | Hitler Addresses the Reich Labor Service 1934
@@ -911,6 +910,7 @@
 2285 | 19m | fighting_pollution_at_sea_2 | Safety at Sea - Dangerous Goods at Seas Part two
 [LONG] 2281 | 3h29 | WarAgainstTheUBoats | German Films of WW2 (Deutsche Filme des Zweiten Weltkriegs)
 2280 | 26m | betweenthewarsthegreatdepressionandforeignaffairs_201505 | The Great Depression and foreign affairs.
+2265 | 10m | SatanicWarPigs | Satanic War Pigs
 [LONG] 2263 | 4h25 | civ-div-archive | Civ Div Archive
 2262 | 44m | ImperialMarinesInShanghai | Imperial Japanese Marines In Shanghai 1943
 2257 | 1h01 | 21154TheFightingLady | "THE FIGHTING LADY" *RESTORED VERSION* USS YORKTOWN IN WWII EDWARD STEICHEN DOCUMENTARY 21

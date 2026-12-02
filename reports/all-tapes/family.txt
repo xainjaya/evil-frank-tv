@@ -1,15 +1,9 @@
 # Ch 44 Family Movies (family): 457 tapes
 # [flags] views | length | archive id | title
-753298 | 1h05 | 3stooges | Three Stooges Episodes
-232593 | 1h20 | Fed_Up_Genetic_Engineering | Fed Up! Genetic Engineering, Industrial Agriculture, and Sustainable Alternatives
 200740 | 8m | TomAndJerryWotANight | Tom and Jerry: Wot A Night
 200036 | 26m | The_Wonderful_Wizard_of_Oz | The Wonderful Wizard of Oz
 84416 | 17m | StampDayForSUPERMAN | Stamp Day For Superman
-73022 | 1h06 | Forgotten_1933 | Forgotten (1933)
 71585 | 56m | what_becomes_of_the_children | What Becomes Of The Children?
-70386 | 1h01 | high_gear | High Gear
-69416 | 56m | TheViolentYears | The Violent Years
-68246 | 1h15 | KeptHusbands | Kept Husbands
 67698 | 1h19 | breaking_the_ice | Breaking the Ice
 66319 | 58m | tough_to_handle | Tough To Handle
 65794 | 24m | Ellery_Queen_DuMont | The Adventures of Ellery Queen - The Hanging Acrobat - DuMont Network
@@ -47,7 +41,6 @@
 30134 | 1h16 | TheCreepingTerror | The Creeping Terror
 28968 | 1h21 | Spellbound_1941 | Spellbound
 28962 | 1h24 | BruceLeeFightsBackFromTheGrave | Bruce Lee Fights Back From the Grave
-27417 | 1h00 | EastSideKids1940 | EAST SIDE KIDS (1940)
 27273 | 7m | SlickSleuths | Slick Sleuths
 27096 | 56m | DanceHallRacket | Dance Hall Racket
 26662 | 17m | ThePharmacist | The Pharmacist
@@ -58,7 +51,6 @@
 23411 | 1h08 | swing-1938 | Swing!
 22804 | 52m | Damaged_Lives | Damaged Lives
 22663 | 3h09 | mad-bull-34-full-movie-all-4-ova | Mad Bull 34 Full Movie ( All 4 OVA's)
-22476 | 1h42 | if-cats-disappeared-from-the-world-2016-1080p-blu-ray | If Cats Disappeared From The World (2016)
 22285 | 1h35 | Sunny_ | Sunny
 22135 | 3h23 | LittleLordFauntleroy1936JohnCromwellfullMovieHD | Little Lord Fauntleroy (1936) HD quality print
 21984 | 1h29 | Wild_Guitar_1962 | Wild Guitar
@@ -155,13 +147,12 @@
 7222 | 1h12 | the.-old.-dark.-house.-1932 | The Old Dark House (1932)
 7213 | 1h30 | i-was-born-but | I Was Born But,...
 7041 | 55m | Politiquerias-chickensComeHomeInSpanish1931-laurelNHardy | Politiquerias-chickens come home in spanish1931-laurel n hardy
-6908 | 10m | som45345435 | The Story of Menstruation
+[JUNK] 6908 | 10m | som45345435 | The Story of Menstruation
 6628 | 1h18 | gamma-people-1956-colorized | The Gamma People 1956 colorized (Paul Douglas)
 6616 | 1h52 | life-with-father-1947-film | Life With Father 1947
 6536 | 1h04 | o-saci-1953 | O Saci (1953)
 6486 | 3h52 | rog561b_netzero_718 | 718
 6420 | 1h25 | the-animal-kingdom-1932-colorized-movie-720p-hd | The Animal Kingdom (restored, colorized) (1932, pre-code controversial drama, imdb score: 
-6409 | 3h42 | ShockerInternetDriveIn-Week55belaClausTripleFeature | Shocker Internet Drive In - Week 55: "Bela Claus" Triple Feature
 6258 | 59m | the-spider-woman | The Spider Woman
 6235 | 3h06 | ShockerInternetDriveIn-Week54t.g.i.a.DoubleFeature | Shocker Internet Drive In - Week 54: "T.G.I.A." Double Feature
 6181 | 1h28 | the-last-laugh-restored-720p-hd | The Last Laugh (restored) (1924, German Expressionism, imdb score: 5.6)
@@ -186,6 +177,7 @@
 5124 | 1h40 | captive-wild-woman-1943_202602 | Captive Wild Woman (1943)
 5062 | 1h30 | cry-of-the-banshee-1970 | Cry Of The Banshee 1970
 5052 | 10m | MyUncleNapoleon-DaeiJanNapoleon1976-1977 | My Uncle Napoleon - Daei Jan Napoleon (1976-1977)
+4951 | 1h24 | IWillBeSeeingYou | I'll Be Seeing You
 4893 | 1h52 | diary-of-a-lost-girl-1929-1527085599333 | Diary Of A Lost Girl (1929) ENG sub
 4889 | 3h26 | ShockerInternetDriveIn-Week40teenTerrorsDoubleFeature | Shocker Internet Drive In - Week 40: "Teen Terrors" Double Feature
 4862 | 3h54 | MissingCorpse-WeirdnessBadMovie | Missing Corpse - Weirdness Bad Movie
@@ -233,14 +225,12 @@
 3535 | 1h12 | 1951-the-big-night-la-larga-noche-joseph-losey-vose | 1951 - The Big Night - La larga noche - Joseph Losey - VOSE
 3500 | 2h13 | Kismet_201903 | Kismet
 3474 | 10m | mountain-of-dinosaurs-masters-of-russian-animation | Mountain of Dinosaurs (Masters of Russian Animation)
-3468 | 1h00 | CopyOf1942NeathBrooklynBridgeEastSideKidsAnnGillisDaveOBrien.3gp | 1942 ' Neath Brooklyn Bridge ( East Side Kids, Ann Gillis)
 3450 | 1h30 | tokyo-chorus | Tokyo Chorus
 3423 | 1h28 | blast-of-silence-1961-restored-movie-720p-hd | Blast of Silence (restored, with intro and outro) (1961, neo-noir, imdb score: 7.4)
 3410 | 4m | my-movie_202008 | "The Arab" (1924) starring Ramon Novarro
 3385 | 3h35 | MidnightManhunt-WeirdnessBadMovie | Midnight Manhunt - Weirdness Bad Movie
 3364 | 1h03 | silent-why-worry | Why Worry?
 3355 | 1h26 | Pitfalls3648 | Pitfall
-3333 | 1h36 | blood-on-satans-claw-1971 | Blood On Satan's Claw 1971
 3290 | 1h26 | the-hound-of-the-baskevilles-1959 | The Hound Of The Baskeгvilles 1959
 3267 | 1h28 | TheHorribleHouseOnTheHill | The Horrible House on the Hill
 3239 | 1h19 | the.-hound.-of.-the.-baskervilles.-1939 | The Hound of the Baskervilles (1939)
@@ -250,7 +240,6 @@
 3156 | 1h05 | HouseOfDnager345 | House of Danger
 3151 | 1h43 | spring-dreams | Spring Dreams
 3112 | 1h28 | 1944christmasholidayluzenelalmarobertsiodmak | 1944 - Christmas Holiday - Luz en el alma - Robert Siodmak
-3101 | 1h00 | ThatGangOfMine1940THEEASTSIDEKIDS.3gp | 1940: That Gang Of Mine - East Side Kids
 3094 | 3h55 | PrisonMutiny-WeirdnessBadMovie | Prison Mutiny - Weirdness Bad movie
 3045 | 1h19 | davy_20210618 | Davy
 3005 | 4m | Mah-eAsal-Honeymoon1976 | Mah-e asal - Honeymoon (1976)
@@ -261,7 +250,6 @@
 2833 | 1h59 | twice-told-tales-1963 | Twice Told Tales (1963)
 2820 | 1h40 | the-tattered-wings | The Tattered Wings
 2788 | 1h27 | KnifeofIce1972 | Il coltello di ghiaccio
-2779 | 1h26 | TheSystem | The Girl-Getters
 2766 | 1h19 | house.of.-usher-1960 | House of Usher (1960)
 2760 | 7m | bip44458221 | Bosko in Person
 2697 | 1h45 | venus-tuzagi_movie | Venüs Tuzağı, Turkish Movie
@@ -323,7 +311,6 @@
 2024 | 1h25 | Scamp5785 | Strange Affection
 2020 | 1h32 | animal-crackers_1930 | Animal Crackers
 1997 | 1h22 | the-kid-brother_1927 | The Kid Brother
-1991 | 1h03 | 1941-gunman-from-bodie-buck-jones-tim-mc-coy-full-movie | THE GUNMAN FROM BODIE Buck Jones, Tim Mc Coy
 1990 | 1h07 | the-house-of-the-spaniard | The House Of The Spaniard
 1980 | 1h33 | trader-horn-1973 | Trader Horn - Anne Heywood, Rod Taylor
 1973 | 34m | a-dogs-life-1918-directed-by-charlie-chaplin | A Dog’s Life (1918) Directed By Charlie Chaplin
@@ -368,11 +355,11 @@
 1596 | 1h36 | nobodys-children | Nobody's Children
 1585 | 1h35 | tyb05596 | The Years Between
 1584 | 1h29 | THETRESPASSER | The Trespasser
-1583 | 1h55 | death.-rides.a.-horse.-1967 | Death Rides a Horse (1967)
 1580 | 6m | sobf423234667 | Sittin' on a Backyard Fence
 1567 | 1h06 | TendernessToRoaringAnimal2 | Tenderness to roaring animal 2
 1556 | 8m | santas-surprise-1947-christmas-cartoon-hd | Santa's Surprise ( 1947) Christmas
 1535 | 1h22 | rage-at-dawn-action-western-randolph-scott-adventure-film | Rage At Dawn Randolph Scott
+1529 | 1h32 | the-little-dragons-karate-kids-usa-1979-family-action-comedy | The Little Dragons ( Karate Kids USA) 1979 Family Action Comedy
 1516 | 46m | MudAndSand720p1922 | Mud and Sand
 1516 | 1h34 | the-green-promise-with-marguerite-chapman-1949-1080p-hd-film | The Green Promise Marguerite Chapman 1949
 1513 | 9h24 | the-street-fighter-trilogy_ | The Street Fighter Trilogy (with The Cinema Snob's review)
@@ -439,7 +426,6 @@
 1034 | 2h08 | a-tree-grows-in-brooklyn-1945 | A Tree Grows in Brooklyn (1945)
 1033 | 1h48 | uncle-boonme-2010 | Uncle Boonmee Who Can Recall His Past Lives (2010)
 1028 | 1h33 | monkey-business-1952_202507 | Monkey Business (1952)
-1019 | 1h21 | raymond-chandler-22-the-unseen-22-noir-murder-drama-joel-mc-crea-gail-russell-herbert-marshall | Raymond Chandler's THE UNSEEN
 1017 | 1h29 | house-by-the-river-1950 | House by the River (1950)
 1000 | 1h56 | dear-mr.-wonderful-1982 | Dear Mr. Wonderful (1982)
 1000 | 1h19 | silent-the-signal-tower | The Signal Tower
@@ -457,3 +443,17 @@
 932 | 1h01 | gas-house-kids-in-hollywood-1947-_202109 | Gas House Kids In Hollywood (1947)
 919 | 1h12 | twl094353454312 | Those We Love
 913 | 1h14 | momotaro-umi-no-shinpei-1945 | Momotarô: Umi no shinpei (1945)
+912 | 5h17 | a-city-of-sadness-1989 | A City of Sadness (1989)
+908 | 2h54 | cobra-against-ninja-only-a-ninja-can-survive | Cobra Against Ninja (Only A Ninja Can Survive)
+900 | 19m | wiggle-your-ears_1929 | Wiggle Your Ears
+886 | 1h28 | m-1951 | M (1951)
+883 | 1h28 | golgo-13-assignment-kowloon-1977_viva-chiba | Golgo 13 Assignment Kowloon ゴルゴ13 九竜の首 (1977)
+882 | 1h06 | old-spanish-customers | Old Spanish Customers
+880 | 3h20 | double-feature-drive-in-the-creeping-flesh-nothing-but-the-night | Double Feature Drive In The Creeping Flesh & Nothing But The Night
+875 | 26m | easy-street-1917-directed-by-charlie-chaplin | Easy Street (1917) Directed By Charlie Chaplin
+868 | 1h57 | gods-little-acre-1958 | God's Little Acre (1958)
+865 | 20m | brats_1930 | Brats
+862 | 1h37 | my-boyfriend-in-orange-2022-1080p-webrip | My Boyfriend In Orange (2022)
+862 | 8m | silent-cops | Cops
+858 | 1h27 | monster.-mutt.-2011.-dvdrip | Monster. Mutt. 2011. DVDRip
+856 | 2h12 | silent-robin-hood | Robin Hood

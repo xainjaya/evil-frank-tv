@@ -1,8 +1,8 @@
-# Ch 26 Garfield, Peanuts & Comic-Strip Toons (garf): 376 tapes
+# Ch 26 Garfield, Peanuts & Comic-Strip Toons (garf): 377 tapes
 # [flags] views | length | archive id | title
 59514 | 2h43 | popeye-colorized-collection | Popeye Colorized Collection (incomplete)
-56559 | 1h17 | race-for-your-life-charlie-brown-1982-laserdisc | Race For Your Life Charlie Brown! ( 1982) Laserdisc
-45331 | 1h14 | LV83730 | You're a Good Man, Charlie Brown (Laserdisc)
+[SERIES] 56559 | 1h17 | race-for-your-life-charlie-brown-1982-laserdisc | Race For Your Life Charlie Brown! ( 1982) Laserdisc
+[SERIES] 45331 | 1h14 | LV83730 | You're a Good Man, Charlie Brown (Laserdisc)
 [LONG] 44158 | 10h21 | garfield-s-01-e-09-the-binky-show-keeping-cool-dont-move | Garfield & Friends + TV Specials
 [SERIES,LONG] 41994 | 9h47 | 036mysticmanorflopgoestheweaselthelegendoflongjondvdripxvidphz | Garfield and Friends Season 2 (1989)
 39657 | 25m | you-cut-20231030-080602598 | A Charlie Brown Christmas 1965 (Original Print) color corrected
@@ -80,10 +80,11 @@
 [SERIES] 2043 | 7m | img-7479_202305 | Opening to Garfield the Movie 2004 DVD
 1994 | 27m | screen-original-the-popeye-show | Screen Original - The Popeye Show
 1950 | 5m | SmokesVHSTape436 | Tape #436
+[SERIES] 1873 | 7m | opening-to-snoopy-come-home-2001-vhs-2002-reprint | Opening To Snoopy, Come Home 2001 VHS (2002 Reprint)
 1872 | 49m | garfeild-his-nine-lives | Garfield - His 9 Lives UK VHS
 1849 | 1h12 | lauf-um-dein-leben-charlie-brown-sat-1 | Lauf' Um Dein Leben, Charlie Brown ( SAT. 1 14.04.1995)
 1804 | 4m | luckyv_de_venturetube_video_01433 | Snoopy - Queen of the Dancefloor
-1694 | 7m | opening-to-snoopy-come-home-2001-vhs | Opening To Snoopy Come Home 2001 VHS [True HQ]
+[SERIES] 1694 | 7m | opening-to-snoopy-come-home-2001-vhs | Opening To Snoopy Come Home 2001 VHS [True HQ]
 1674 | 2h01 | BillSpragueCollectionPopeyeCartoonsTapedOffOfTelevision | Bill Sprague Collection Popeye Cartoons taped off of television
 1622 | 1h35 | cartoon-madness-fleischer | Cartoon Madness: The Fantastic Max Fleischer Cartoons
 1583 | 21m | popeye-der-seemann-vhs-film-deutsch | Popeye Der Seemann Vhs Film Deutsch
@@ -123,9 +124,9 @@
 866 | 53m | wbbm-channel-2-cbs-special-happy-anniversary-charlie-brown-1976 | WBBM Channel 2 - CBS Special - Happy Anniversary, Charlie Brown (1976)
 864 | 5m | WantedWadeFOXFamily | U.S. Acres: Wanted Wade (FOX Family Broadcast; 2001)
 828 | 1h24 | r-a-charlie-brown-thanksgiving-1973 | Thanksgiving Retro Turkey Day 1 of 3
-825 | 10m | opening-and-closing-to-garfield-the-movie-2004-vhs | Opening and Closing to Garfield: The Movie 2004 VHS
-823 | 7m | img-7740_202305 | Opening to It's the Great Pumpkin, Charlie Brown 1997 VHS (2000 & 2001 Reprints)
-819 | 4m | img-4635 | Opening to It's the Easter Beagle, Charlie Brown 1994 VHS
+[SERIES] 825 | 10m | opening-and-closing-to-garfield-the-movie-2004-vhs | Opening and Closing to Garfield: The Movie 2004 VHS
+[SERIES] 823 | 7m | img-7740_202305 | Opening to It's the Great Pumpkin, Charlie Brown 1997 VHS (2000 & 2001 Reprints)
+[SERIES] 819 | 4m | img-4635 | Opening to It's the Easter Beagle, Charlie Brown 1994 VHS
 [JUNK] 809 | 26m | April11991CommercialsFinal | April 1 1991 Commercials Final
 805 | 50m | grp-video-collection-the-1990 | The GRP Video Collection (1990) VHS
 804 | 25m | popeye-meets-sinbad-nippon-vhsrip | SUPERSTAR CARTOON VIDEO: POPEYE MEETS SINBAD
@@ -136,8 +137,8 @@
 756 | 57m | SeaTurtlesAncientNomads | Sea Turtles : Ancient Nomads
 741 | 15m | june23or301990nbcsportsshowcase15greatestroundspartial | June 23 or 30, 1990 NBC Sports Showcase (15 Greatest Rounds - Partial)
 725 | 6m | blondie-rapture-jenniferversion-tributetolillianrandolph | Blondie - Rapture - Jennifer Version - Tribute To Lillian Randolph
-707 | 13m | opening-to-dennis-the-menace-strikes-again-1998-demo-vhs-warner-bros-family-entertainment | Opening to Dennis the Menace Strikes Again 1998 Demo VHS [Warner Bros. Family Entertainmen
-697 | 6m | opening-closing-to-bon-voyage-charlie-brown-and-dont-come-back-1980-vhs-paramount-home-video | Opening & Closing to Bon Voyage, Charlie Brown (and Don't Come Back) 1980 VHS [Paramount H
+[SERIES] 707 | 13m | opening-to-dennis-the-menace-strikes-again-1998-demo-vhs-warner-bros-family-entertainment | Opening to Dennis the Menace Strikes Again 1998 Demo VHS [Warner Bros. Family Entertainmen
+[SERIES] 697 | 6m | opening-closing-to-bon-voyage-charlie-brown-and-dont-come-back-1980-vhs-paramount-home-video | Opening & Closing to Bon Voyage, Charlie Brown (and Don't Come Back) 1980 VHS [Paramount H
 687 | 2h00 | 040123-0723 | Archie: To Riverdale and Back Again (1990) NorCal Broadcast
 686 | 6m | FOXFamilyOrsonInWonderland | U.S. Acres: Orson In Wonderland (Fox Family Broadcast, 2001)
 668 | 47m | pinklady4 | Krofft's "Pink Lady" Ep4 (1980)
@@ -150,16 +151,16 @@
 595 | 18m | daniel-el-travieso-1996-mexicano-full-vhs | Daniel El Travieso 1996 Mexicano Full VHS
 [SERIES] 592 | 19m | youtube_7EdlTA5n2h8_1280x720_h264 | A Charlie Brown Christmas [Complete TV Soundtrack v2] - Vince Guaraldi Trio (1965,66)
 585 | 1h29 | how-to-make-a-slime-tutorial-1 | Garfield 2 Korean VHS Sub (2006)
-581 | 6m | img-4819_202304 | Opening to The Charlie Brown and Snoopy Show Vol 4 1994 VHS (1995 Reprint)
+[SERIES] 581 | 6m | img-4819_202304 | Opening to The Charlie Brown and Snoopy Show Vol 4 1994 VHS (1995 Reprint)
 579 | 22m | a-garfield-christmas-special | A Garfield Christmas Special (CBS December 14th, 2000 Broadcast)
-564 | 5m | img-7979 | Opening to A Charlie Brown Thanksgiving 1996 VHS (2000 & 2001 Reprints)
+[SERIES] 564 | 5m | img-7979 | Opening to A Charlie Brown Thanksgiving 1996 VHS (2000 & 2001 Reprints)
 563 | 28m | a-charlie-brown-christmas.-paramount.-1965.1994 | A Charlie Brown Christmas.Paramount.1965.1994
 [JUNK] 561 | 17m | youtube-BNYAhqW7sl0 | KTLA Commercial Breaks - July 10, 1982 (Blondie in Concert)
-557 | 7m | img-5472 | Opening to It's a Mystery, Charlie Brown 1996 VHS (2001 Reprint)
+[SERIES] 557 | 7m | img-5472 | Opening to It's a Mystery, Charlie Brown 1996 VHS (2001 Reprint)
 548 | 29m | VWFromTheVault057MiscCartoons | Vast Wasteland From The Vault 057 - Misc Cartoons
 530 | 49m | mrmagoo-threemusketeers-chinese | The Famous Adventures of Mr. Magoo: The Three Musketeers (Semi-Chinese Dub with Subtittles
 [LONG] 525 | 9h25 | garfield-goes-hollywood-1990-vhs_202511 | House of Mouse (2001-2003)
-524 | 4m | img-2653_202402 | Opening to Be My Valentine, Charlie Brown 1996 VHS (2000 & 2001 reprints)
+[SERIES] 524 | 4m | img-2653_202402 | Opening to Be My Valentine, Charlie Brown 1996 VHS (2000 & 2001 reprints)
 521 | 2h51 | 3-hour-of-casper-2000-diamond-entertainment-vhs | 3 HOUR OF CASPER 2000 DIAMOND ENTERTAINMENT VHS
 520 | 30m | as-aventuras-de-popeye | [VHS] As Aventuras De Popeye [1996] [Trisan Video] [1323/96]
 518 | 31m | hi-tops-video-all-star-review | Hi-Tops Video: All-Star Review - 1988 VHS
@@ -169,7 +170,7 @@
 490 | 23m | the-romance-of-betty-boop | The Romance Of Betty Boop (1985)
 483 | 20m | archie_202403 | Archie: To Riverdale and Back (MylesShorter™ Edition)
 472 | 12m | tape-853d-home-format | Tape #853 (4 of 7): Home Format: subversive takes on Winnie the Pooh, Archie, and Peanuts 
-471 | 5m | img-5454_202304 | Opening to Snoopy the Musical 1995 VHS (2003 Reprint)
+[SERIES] 471 | 5m | img-5454_202304 | Opening to Snoopy the Musical 1995 VHS (2003 Reprint)
 [LONG] 469 | 4h21 | garfields-thanksgiving-1992-vhs_202511 | Garfield VHS Collection
 [SERIES,LONG] 459 | 9h24 | sherlock-holmes-ten-vhs-boxset | Sherlock Holmes Collection - 10 VHS Box Set
 458 | 57m | classic-toons-no.-3-herman-the-mouse-popeye-the-sailor-1990-spanish-dub | Classic Toons No. 3: Herman the Mouse & Popeye the Sailor (1990, Spanish dub)
@@ -178,12 +179,12 @@
 452 | 53m | snoopys-home-video-library-its-flashbeagle-also-shes-a-good-skate-vhs | Snoopy's Home Video Library: It's Flashbeagle, Charlie Brown - Also She's a Good Skate, Ch
 443 | 25m | 1222_20251223 | A Charlie Brown Christmas 1965 (Original Print) (better color correction)
 442 | 35m | great-pumpkin-the-tvexperience | Great Pumpkin Charlie B. - The 1984 TV Experience
-442 | 5m | opening-to-snoopy-come-home-1995-vhs_202503 | Opening to Snoopy, Come Home 1995 VHS
+[SERIES] 442 | 5m | opening-to-snoopy-come-home-1995-vhs_202503 | Opening to Snoopy, Come Home 1995 VHS
 438 | 28m | charlie-brown-woc-20004 | Charlie Brown WOC 20004
 [SERIES] 431 | 4m | pov-its-christmas-in-the-2000s-nostalgia-720p | pov: It's Christmas in the 2000s | *NOSTALGIA*
 430 | 25m | comic-toons-popeye-the-sailor | Comic Toons Presents - Popeye the Sailor
 428 | 1h28 | peanuts-home-video-snoopy-come-home-2001-vhs-60fps | Peanuts Home Video: Snoopy, Come Home (2001 VHS - 60fps)
-426 | 5m | img-5463 | Opening to Snoopy Double Feature: What a Nightmare, Charlie Brown! & It's Magic, Charlie B
+[SERIES] 426 | 5m | img-5463 | Opening to Snoopy Double Feature: What a Nightmare, Charlie Brown! & It's Magic, Charlie B
 421 | 1h01 | good-grief-charlie-brown-a-tribute-to-charles-schulz-cbs-broadcast-2-11-2000 | Good Grief Charlie Brown A Tribute To Charles Schulz CBS Broadcast 2 11 2000
 421 | 24m | its-magic-charlie-brown-1981-04-28-slight-edit | It's Magic, Charlie Brown! April 28, 1981 TV Special
 418 | 2h05 | BlondeAndDagwoodNancyTheGoodTheBadTheUgly | Blondie and Dagwood, Nancy, The Good The Bad The Ugly
@@ -196,7 +197,7 @@
 399 | 11m | 4-home-video-openings-and-or-closings-playing-at-once-15-minute-edition-1 | 4 Home Video Openings and/or Closings Playing at Once - 15-Minute Edition #1
 398 | 35m | charlie-thanksgiving-the-tvexperience-final | Thanksgiving Charlie B. - The 1984 TV Experience
 396 | 2h26 | race-for-your-life-cb-th-vhscap | Race for Your Life, Charlie Brown (1977) (1998 Thai VHS Capture)
-393 | 8m | img-1458_20240816 | Opening To Archie’s Weird Mysteries: Archie & The Riverdale Vampires 2000 VHS
+[SERIES] 393 | 8m | img-1458_20240816 | Opening To Archie’s Weird Mysteries: Archie & The Riverdale Vampires 2000 VHS
 392 | 28m | its-the-great-pumpkin-charlie-brown-pbs-airing-vhs | It's The Great Pumpkin, Charlie Brown! (PBS Airing, VHS)
 [LONG] 388 | 4h58 | 20240822_20240822_0227 | WTBS ( Mid August 1998) Hook ( 1991) Peter Pan ( 1998) Air Bud ( 1997) No Woc Disney Chann
 387 | 5m | ray-parker-jr-ghostbusters-garfield-odie-version-tribute-to-lorenzo-music | Ray Parker Jr - Ghostbusters - Garfield & Odie Version - Tribute to Lorenzo Music
@@ -224,7 +225,7 @@
 298 | 1h27 | a-praia-dos-desejos-1992-dublado | 150 ✿ A Praia Dos Desejos (1992) ✿ Dublado ✿
 [LONG] 292 | 3h19 | 1978.05.26-mutual-of-omahas-wild-kingdom-wjkw-what-a-nightmare-charlie-b | 1978.05.26 - Mutual of Omaha's Wild Kingdom - WJKW - What a Nightmare, Charlie Brown, A Co
 292 | 29m | a-garfield-christmas-1987-wfmy-cbs-2000-airing | A Garfield Christmas (1987) (WFMY-TV CBS 2000 Airing)
-292 | 4m | opening-to-its-christmastime-again-charlie-brown-1992-vhs-true-hq_202508 | Opening to It's Christmastime Again, Charlie Brown 1992 VHS [True HQ]
+[SERIES] 292 | 4m | opening-to-its-christmastime-again-charlie-brown-1992-vhs-true-hq_202508 | Opening to It's Christmastime Again, Charlie Brown 1992 VHS [True HQ]
 290 | 27m | a-charlie-brown-christmas-1989-vhs-fhe | A Charlie Brown Christmas 1989 VHS (FHE)
 [SERIES] 290 | 1h42 | dvd-6856-continental-divide | DVD-6856 - Continental Divide
 286 | 1h15 | popeye_tvrip | Popeye (TV-Rip)
@@ -236,20 +237,20 @@
 275 | 13m | abc-saturday-comedy-special-archie-tlah-7mw-0-hbu-360p-1655348983524 | ABC Archie Saturday Comedy Special
 271 | 29m | garfield-goes-holywood-1993 | BVHV Garfield Goes Hollywood VHS📼1993
 268 | 25m | lv-0-20251226073328 | "You're Not Elected, Charlie Brown" | #AVerySpecialPresentations
-267 | 10m | screen-20251127-205609 | Opening to It's the Pied Piper, Charlie Brown 2000 VHS (25th Anniversary Edition)
+[SERIES] 267 | 10m | screen-20251127-205609 | Opening to It's the Pied Piper, Charlie Brown 2000 VHS (25th Anniversary Edition)
 265 | 8m | this-morning-east-enders-who-killed-archie-segment | ITV1: This Morning - EastEnders 25 Who Killed Archie? Segment
-264 | 14m | screen-20251127-211403 | Closing to It's the Pied Piper, Charlie Brown 2000 VHS (25th Anniversary Edition)
+[SERIES] 264 | 14m | screen-20251127-211403 | Closing to It's the Pied Piper, Charlie Brown 2000 VHS (25th Anniversary Edition)
 264 | 1h00 | skipper-skraek-star-til-sos-vhs-dansk-tale-elap-video-5708574980005 | Skipper Skræk Står Til Søs VHS(Dansk Tale)(Elap Video 5708574980005)
 257 | 13m | youtube-euZCvds6QcA | This Lost Movie Revolutionized Computer Animation
 256 | 57m | garfield-and-his-nine-lives-original-broadcast | Garfield: His Nine Lives (original Broadcast)
 251 | 29m | volume-11_202309 | Cartoon Story : Volume 11 (France)
 249 | 11m | 240404-2312 | Dennis the Menace (Valencian dub, 1994)
 [LONG] 247 | 5h10 | garfield-specials_1982-1991 | Garfield Specials (1982-1991)
-247 | 18m | opening-and-closing-to-a-charlie-brown-christmas-1994-vhs-walt-disney-masterpiece-collection | Opening and Closing to A Charlie Brown Christmas 1994 VHS (Walt Disney Masterpiece Collect
+[SERIES] 247 | 18m | opening-and-closing-to-a-charlie-brown-christmas-1994-vhs-walt-disney-masterpiece-collection | Opening and Closing to A Charlie Brown Christmas 1994 VHS (Walt Disney Masterpiece Collect
 [LONG] 241 | 6h11 | midnight-special-1979-01-19 | Midnight Special January 19 1979
 241 | 1h50 | popeie-valencia | The All New Popeye Hour (Valencian dub, 1989)
 [SERIES] 240 | 33m | heathcliff-heathcliffs-mom-original-1987-golden-book-video-vhs-release-1080p-60fps | Heathcliff: Heathcliff's Mom (Original 1987 Golden Book Video VHS Release) (1080p, 60fps)
-239 | 48m | opening-and-closing-to-a-charlie-brown-christmas-1995-vhs-walt-disney-masterpiece-collection | Opening And Closing To A Charlie Brown Christmas 1995 VHS ( Walt Disney Masterpiece Collec
+[SERIES] 239 | 48m | opening-and-closing-to-a-charlie-brown-christmas-1995-vhs-walt-disney-masterpiece-collection | Opening And Closing To A Charlie Brown Christmas 1995 VHS ( Walt Disney Masterpiece Collec
 [LONG] 237 | 7h45 | january-2000-kcbs-winning-lines-x8-kttv-greed-the-series-x3-good-grief | January 2000 - KCBS - Winning Lines x8 - KTTV - Greed The Series x3 - Good Grief, Charlie 
 234 | 1h18 | anton-fig-in-the-groove | Anton Fig In The Groove (1994)
 234 | 26m | popeye-for-sure-vhs-burbank-video | Popeye For Sure VHS Burbank Video
@@ -261,20 +262,20 @@
 217 | 26m | popeye-friends-vhs-3-g-home-video | Popeye & Friends VHS 3-G Home Video
 215 | 59m | braccio-di-ferro-vhs | Le avventure di Braccio Di Ferro Vhs Rip
 [SERIES] 215 | 1h56 | dvd-transfer-216 | DVD Transfer 216 (Miscellaneous Pluto TV Recordings from August 2025)
-207 | 7m | opening-to-snoopy-come-home-1984-vhs_202508 | Opening To Snoopy Come Home 1984 VHS and Opening to Snoopy, Come Home 1987 VHS
+[SERIES] 207 | 7m | opening-to-snoopy-come-home-1984-vhs_202508 | Opening To Snoopy Come Home 1984 VHS and Opening to Snoopy, Come Home 1987 VHS
 [SERIES] 204 | 1h18 | funny-toons-popeye-friends-2003-full-dvd | Funny Toons: Popeye & Friends (2003, Full DVD)
-203 | 6m | img-6118 | Opening to You're in the Super Bowl, Charlie Brown 1994 VHS
+[SERIES] 203 | 6m | img-6118 | Opening to You're in the Super Bowl, Charlie Brown 1994 VHS
 203 | 7m | popeye-1948x-08-robin-hood-winked | Popeye 1948x 08 Robin Hood Winked
 202 | 58m | popeye-friends-in-the-wild-west-1989-full-vhs | Popeye & Friends in the Wild West (1989, Full VHS)
 199 | 1h53 | covacheando-137-archi-y-los-adolecentes-calenturientos-de-riverdale-y-otras-historias-teen | Covacheando 137 Archi Y Los Adolecentes Calenturientos De Riverdale (y Otras Historias Tee
 182 | 5m | music-movies-shorty-its-flashbeagle-charlie-brown | Music Movies Shorty - It's Flashbeagle, Charlie Brown
-177 | 9m | 20260612-131524 | Opening to It's the Pied Piper Charlie Brown 2000 VHS
+[SERIES] 177 | 9m | 20260612-131524 | Opening to It's the Pied Piper Charlie Brown 2000 VHS
 177 | 23m | garfields-thanksgiving_202511 | Garfields Thanksgiving ( 1989)
 176 | 24m | 462390115-mp-4-h-264-aac-hq | Here Comes Garfield (1986 UK VHS)
 175 | 28m | hollywood-cartoon-superstars-vol.-4-the-best-of-popeye-2026 | Hollywood Cartoon Superstars: Vol. 4 - The Best of Popeye (2026)
 171 | 53m | paramounts-snoopy-double-feature-vol.-9-vhs-1996 | Snoopy Double Feature Vol.9 VHS 1996💍🎪📼
 169 | 31m | heathcliff-the-cat-and-the-pauper | Heathcliff The Cat And The Pauper
-167 | 9m | screen-20250826-211158 | Opening to I Want a Dog for Christmas, Charlie Brown! 2004 VHS
+[SERIES] 167 | 9m | screen-20250826-211158 | Opening to I Want a Dog for Christmas, Charlie Brown! 2004 VHS
 164 | 29m | screen-original-presents-cartoon-show-no.-6-the-popeye-show | Screen Original Presents - Cartoon Show No. 6 - The Popeye Show
 164 | 48m | the-best-of-blondie-1993-uk-vhs | The Best Of Blondie (1993 UK VHS)
 163 | 1h00 | A_Contracorriente_-2_de_Julio_2015-_C_mic_y_cine_-_matrimonio_por_conveniencia | A Contracorriente -2 de Julio 2015- Cómic y cine: matrimonio por conveniencia
@@ -286,7 +287,7 @@
 [LONG] 151 | 10h22 | complete-peanuts | Peanuts television specials with Charlie Brown and the gang!
 151 | 30m | its_magic_charlie_brown_cbs_wtaj_1988_05_24 | It's Magic Charlie Brown | broadcast 1988-05-24
 151 | 51m | youre-in-the-super-bowl-charlie-brown-1994-vhsrip-2026 | You're in the Super Bowl, Charlie Brown! (1994 VHS) - 2026 rip
-147 | 5m | screen-20250826-205736 | Opening to A Charlie Brown Christmas 1996 VHS (2000 Reprint)
+[SERIES] 147 | 5m | screen-20250826-205736 | Opening to A Charlie Brown Christmas 1996 VHS (2000 Reprint)
 144 | 4m | Santos_Comics_-_Popeye_el_marino_soy_-_25_04_2018 | Santos Cómics - Popeye el marino soy - 25/04/2018
 [LONG] 142 | 5h56 | garfield-and-friends-volume-8-episodes-107-121_202602 | Garfield And Friends: Volume 8 (1994)
 140 | 4m | Blondie_NoExitMV | Blondie Ft. Coolio & Loud Allstars ( Inspectah Deck, U God And Mobb Deep) No Exit
@@ -307,7 +308,7 @@
 119 | 4m | youtube-E9UZYsD39nQ | WSNS Channel 44 - Popeye with Steve Hart - "Farkus Melby, M.D., D.D.S., Ph.D." (1975)
 [LONG] 118 | 6h00 | garfield-snoopy-bikinis-houston | Garfield Snoopy Bikinis Houston
 115 | 32m | video-output-648B8873-219A-4CAD-8DAA-E009C5240EEB-1 | A Charlie Brown Christmas 2000 VHS
-113 | 6m | screen-20250828-222043 | Opening to It's the Easter Beagle, Charlie Brown 1994 VHS
+[SERIES] 113 | 6m | screen-20250828-222043 | Opening to It's the Easter Beagle, Charlie Brown 1994 VHS
 111 | 34m | DICDennisTheMenaceJAPVOL3VHS | わんぱくデニス (1986 DIC Dennis The Menace Japanese Dub VHS)
 111 | 28m | VWFromTheVault028BooksToTV | VW From The Vault 028 Books To TV
 [LONG] 109 | 3h31 | saturday-morning-cartoons-vhs-nickelodeon-charlie-brown-garfield-ahh-real-monster-angry-beavers-etc | Saturday Morning Cartoons VHS Nickelodeon ( Charlie Brown, Garfield, Ahh Real Monster, Ang
@@ -329,8 +330,8 @@
 70 | 10m | inside-garfield-refining-the-video-tour-full-vhs | Inside Garfield Refining: The Video Tour [Full VHS]
 65 | 29m | grtvco-Nick_s_Journal-_The_Mammoth_of_Burning_Man_part_2 | Nick's Journal-'The Mammoth of Burning Man part 2'
 65 | 27m | grtvco-Nick_s_Journal_-_Burning_Man_part_3 | Nick's Journal - Burning Man (part 3)
-64 | 6m | screen-20250828-183241 | Opening to Be My Valentine, Charlie Brown 1996 VHS (2000 & 2001 reprints)
-63 | 11m | videoplayback_20261022_2354 | Opening & Closing to Snoopy, Come Home 2001 VHS
+[SERIES] 64 | 6m | screen-20250828-183241 | Opening to Be My Valentine, Charlie Brown 1996 VHS (2000 & 2001 reprints)
+[SERIES] 63 | 11m | videoplayback_20261022_2354 | Opening & Closing to Snoopy, Come Home 2001 VHS
 63 | 11m | youtube-lI5ZN8xubtw | Garfield: In Search of the Suite Life VHS
 [LONG] 62 | 8h00 | joanne-collins-batch-01-vhs-tape-march-24-1994 | Joanne Collins Batch 01 VHS Tape March 24 1994
 62 | 51m | paramounts-snoopy-double-feature-vol.-1-vhs-1994 | Snoopy Double Feature Vol.1 VHS 1994👨🏼‍🦲📼
@@ -369,8 +370,8 @@
 25 | 29m | grtvco-Come_To_Think_Of_It_Media_Reliability_with_USAFACTS.ORG_s_Jessica_Piha | Come To Think Of It, Media Reliability, with USAFACTS.ORG's Jessica Piha
 24 | 2h05 | grtvco-Roaring_Fork_Varsity_Baseball_vs._Cedaredge_Bruins_-_Ron_Patch_Memorial_Field_-_Pushing_fo | Roaring Fork Varsity Baseball vs. Cedaredge Bruins - Ron Patch Memorial Field - Pushing fo
 23 | 2h22 | grtvco-Roaring_Fork_Varsity_Baseball_vs._Aspen_Skiers_-_Ron_Patch_Memorial_Field | Roaring Fork Varsity Baseball vs. Aspen Skiers - Ron Patch Memorial Field
-23 | 10m | opening-closing-to-garfield-the-movie-2004-vhs | Opening & Closing To Garfield The Movie 2004 VHS
-23 | 5m | youtube-Ptgf2fdKlzo | Opening to Popeye: A Date to Skate 1938 VHS
+[SERIES] 23 | 10m | opening-closing-to-garfield-the-movie-2004-vhs | Opening & Closing To Garfield The Movie 2004 VHS
+[SERIES] 23 | 5m | youtube-Ptgf2fdKlzo | Opening to Popeye: A Date to Skate 1938 VHS
 22 | 27m | 116_VT_22_1_0001 | Rev. Garfield Hughes at First Baptist Church
 22 | 54m | youtube-h4CinKapuZY | Live Free FM (11-15-2015) Popeye of DTRH - The Paris Attacks & Fear Based Control
 21 | 28m | siytdc-World_War_One_-_How_the_Great_War_Still_Influences_Today_-_STEM_in_30 | World War One: How the Great War Still Influences Today - STEM in 30

@@ -1,4 +1,4 @@
-# Ch 71 Soap Operas (soap): 457 tapes
+# Ch 71 Soap Operas (soap): 456 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 278373 | 8h47 | dark-shadows_202210 | Dark Shadows(The Complete Series)
 [LONG] 27378 | 17h26 | AllMyChildren1988JanThruMay10gb | All My Children 1988 Jan thru April (Ty St. Nick)
@@ -23,6 +23,7 @@
 [LONG] 7965 | 4h24 | AIDS90NOVREDHOTBLUEVideos | AIDS 90 NOV RED HOT BLUE Videos
 7771 | 15m | Search_for_Tomorrow | Classic 1960s Drama: ''Search for Tomorrow'' 5th/September/1960
 [LONG] 7740 | 6h46 | AllMyChildren1986Jan-dec | ALL MY CHILDREN 1986 Jan-Dec
+7088 | 2h00 | the-thing-from-another-world-tbs-turner-colorized-version | The Thing From Another World (TBS Turner Colorized Version) And Inside Detroit (Partial)
 [LONG] 6507 | 5h55 | AllMyChildren1984Jan-Jun | ALL MY CHILDREN 1984 #1 (Jan thru May)
 [LONG] 6023 | 3h49 | AllMyChildren1984remove | ALL MY CHILDREN 1984 #2 (May thru Nov)
 5356 | 14m | PortiaFacesLife | Portia Faces Life
@@ -341,6 +342,7 @@
 354 | 2h03 | erandothershows | ER & Guiding Light
 352 | 15m | general-hospital-partial-12-17-1993-part-1-2 | General Hospital (partial), 12/17/1993 part 1/2
 351 | 13m | general-hospital-12-2-2004-part-4-4 | General Hospital, 12/2/2004 part 4/4
+350 | 1h27 | monster-hospital-1988-frankenstein-general-hospital-vhs-film-deutsch | Monster Hospital 1988 Frankenstein General Hospital VHS Film Deutsch
 349 | 1h08 | midday-at-sea-world-days-of-our-lives-partial-nws-9-30-10-92 | Midday At Sea World (NWS-9, 30/10/92)
 349 | 5m | youtube-HBdEYqONN8E | San Diego's News 8 visits the set of top soap opera "The Young and the Restless" in 1990
 348 | 42m | general-hospital-june-26-1989-convert-video-online.com | General Hospital (June 26, 1989)
@@ -410,7 +412,7 @@
 296 | 21m | GONovember91983DaysOfOurLivesVs.AnotherWorldPt.3 | GO- November 9, 1983 (Days Of Our Lives vs. Another World, pt. 3)
 296 | 23m | capture-a-3076 | As the World Turns (partial), 6/3/1994
 296 | 12m | one-life-to-live-8-13-2004-part-4-4 | One Life To Live, 8/13/2004 part 4/4
-[LONG] 294 | 6h09 | 2024-09-23-14-00-32 | Unlabeled VHS Tape
+[SERIES,LONG] 294 | 6h09 | 2024-09-23-14-00-32 | Unlabeled VHS Tape
 294 | 42m | SantaBarbaraDecember11989 | Santa Barbara (December 1, 1989)
 294 | 14m | general-hospital-5-22-1987-part-2-4 | General Hospital, 5/22/1987 part 2/4
 291 | 14m | all-my-children-2-15-1999-part-1-4 | All My Children, 2/15/1999 part 1/4
@@ -454,6 +456,3 @@
 260 | 42m | all-my-children-may-14-1992 | All My Children (May 14, 1992)
 259 | 2h58 | ABC-daytime-11-13-88 | ABC Daytime (November 13, 1988)
 257 | 14m | one-life-to-live-partial-12-2-2004-part-3-3 | One Life To Live (partial), 12/2/2004 part 3/3
-256 | 14m | all-my-children-2-12-1999-part-2-4 | All My Children, 2/12/1999 part 2/4
-255 | 15m | all-my-children-2-11-1999-part-3-4 | All My Children, 2/11/1999 part 3/4
-254 | 25m | 7th-soap-opera-digest-awards-1991 | The 7th Annual Soap Opera Digest Awards - Robin Mattson, Kevin Dobson

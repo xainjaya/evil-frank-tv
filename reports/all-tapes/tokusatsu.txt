@@ -1,4 +1,4 @@
-# Ch 51 Tokusatsu & Kaiju (tokusatsu): 571 tapes
+# Ch 51 Tokusatsu & Kaiju (tokusatsu): 569 tapes
 # [flags] views | length | archive id | title
 [SERIES] 120019 | 1h44 | 1989gojirataibiorante.720p.ac3.cg | Godzilla Vs Biollante 1989
 106954 | 1h36 | 1954-godzilla-2021 | Godzilla 1954
@@ -53,7 +53,6 @@
 23733 | 1h38 | kekko-kamen-3-1993 | Kekko Kamen 3 けっこう仮面３
 23032 | 1h40 | video.guru20200327223921241 | GUNHED (1989) Export English Dub
 [SERIES] 22318 | 1h59 | survive-style-5-dvd-hq_202105 | Survive Style 5+
-[SERIES] 22219 | 2h05 | 3f-80563061f-3bd-91d-9d-0ab-77d-95672bc-720p | Godzilla: Final Wars (2004)
 [LONG] 22139 | 12h23 | bbaf-10-22-2022 | Gregory's DVR Recording Collection
 [LONG] 21693 | 4h40 | 57-godzilla-king-of-the-monsters-2019 | Toho Kaiju Movies 2
 [SERIES] 21673 | 1h37 | king-kong-vs.-godzilla_202203 | King Kong Vs. Godzilla (1962) - 4K BDrip 1080p
@@ -61,7 +60,6 @@
 21400 | 1h52 | shin-ultraman-2022_20221024 | Shin Ultraman ( 2022)
 [LONG] 21375 | 11h07 | mst3k-ktma-episodes-from-vhs | MST3K KTMA Episodes from VHS
 [SERIES] 21258 | 1h42 | godzilla-and-mothra-the-battle-for-earth-1992-1080p | Godzilla And Mothra The Battle For Earth aka Godzilla Vs. Mothra (1992)
-21225 | 1h59 | tokyo-sonata-2008 | Tokyo Sonata (2008)
 21186 | 59m | the-men-who-tread-on-tigers-tails | The Men Who Tread on the Tiger's Tail
 21184 | 1h27 | GhidrahRedMenace | Ghidrah the Three-Headed Monster (HD reconstruction)
 21104 | 1h47 | subsdopperugenga.2003.jpn.ntsc.dvd9.remux.dts.5.1-t00 | Doppelganger Kiyoshi Kurosawa 2003 ( Eng Subs)
@@ -321,7 +319,7 @@
 [SERIES] 4930 | 1h32 | doraemon-movie-01 | Doraemon Movie 1: Nobita's Dinosaur (Japanese DVD)
 [LONG] 4878 | 4h10 | godzilla-final-wars-full-movie-2004 | Godzilla Final Wars Full Movie (2004)
 4874 | 1h47 | 5-godzilla-vs-mechagodzilla-2 | Godzilla vs. Mechagodzilla II (Doblaje Latino/Mexican Spanish Dub)
-4835 | 53m | LVD9202 | The Rocketship Reel (Laserdisc)
+[SERIES] 4835 | 53m | LVD9202 | The Rocketship Reel (Laserdisc)
 4833 | 1h12 | MomentMacotoTezuka1981 | MOMENT (1981)
 4813 | 48m | youtube-E-B8RZdxDjY | Youtube: E-B8RZdxDjY - Great Monster Yongary - South Korean Version (48-minute fragment)
 [LONG] 4807 | 10h36 | ultra-series-2-ultraman-1966 | Ultra Series 2 - Ultraman 1966
@@ -524,7 +522,6 @@
 2665 | 1h40 | you-can-succeed-too-1964 | You Can Succeed, Too! (1964)
 [SERIES] 2664 | 1h33 | 4-k-ultra-hd-blu-ray_202312 | Ghidorah, the Three-Headed Monster (1964) 4K UHD Remux
 2659 | 2h08 | godzilla-man-cant-rule-forever | Godzilla (1998) - US Theatrical Cut (VCD Rip)
-2642 | 1h13 | brush-god | Brush of the God
 2642 | 1h00 | ultraman-tiga-4kids-dub-episode-3-the-false-prophet-vhs-rip-fox-bo-x | Ultraman Tiga 4kids Dub (ZetaReticuli1 Files)
 2641 | 59m | SpookShowEpisode4GojirasIsland | SPOOK SHOW EPISODE 4 Gojira's Island
 [LONG] 2637 | 6h55 | crazy-cats-5-crazy-golden-strategy-1967 | Crazy Golden Strategy (クレージー黄金作戦) (1967)
@@ -548,7 +545,7 @@
 2555 | 9m | godzilla-vs-gigan-2022-short-film_202211 | Godzilla VS Gigan (2022 Short Film)
 2549 | 26m | thebirthofultraman | The Birth of Ultraman (w/ English subtitles)
 2547 | 1h21 | yogmonsterfromspaceremastered2 | Yog Monster From Space Remastered
-2543 | 18m | where-is-my-heart | A Horny Boy & A Forest Full of Critters | Where Is My Heart?
+[JUNK] 2543 | 18m | where-is-my-heart | A Horny Boy & A Forest Full of Critters | Where Is My Heart?
 2536 | 2h34 | rodan-giant-monster-from-the-sky-subtitled | Rodan Giant Monster From The Sky Subtitled
 [SERIES] 2528 | 1h29 | atragon1080p | Atragon (1080p Restoration)
 2527 | 1h40 | a-1-t-00-1_202506 | Conflagration English Subtitled (HD)
@@ -571,3 +568,4 @@
 2427 | 1h30 | destroy-all-monsters-1969 | DESTROY ALL MONSTERS (1969)
 2423 | 1h17 | gorath-us-version-but-maguma-is-added-back-in | Gorath English Version but Maguma Is Added Back In
 2423 | 49m | psychic-vision-jaganrei-1988-hardcoded-english | Psychic Vision Jaganrei (1988) Hardcoded English Subtitles
+[SERIES] 2422 | 1h25 | godzilla-vs-hedorah-1080p | godzilla vs hedorah 1971 Film Japanese Version With No Subtitles HD

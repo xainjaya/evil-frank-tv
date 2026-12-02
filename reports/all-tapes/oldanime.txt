@@ -1,11 +1,13 @@
-# Ch 58 Classic Anime (70s & 80s) (oldanime): 101 tapes
+# Ch 58 Classic Anime (70s & 80s) (oldanime): 103 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 19986 | 8h37 | speed-racer-x-english-dub | Speed Racer X English Dub Collection (Episodes 1-13)
 [LONG] 18744 | 9h36 | star-blazers-1.07-remaster-agk | Star Blazers: Perfect Collection (series 1 & 2)
 [LONG] 14712 | 10h10 | captain-harlock-and-the-queen-of-a-thousand-years | Captain Harlock And The Queen Of A Thousand Years
 8041 | 1h24 | ziv-harlock | Space Pirate Captain Harlock (ZIV Dub)
+5756 | 1h31 | ninja-scrioll-vhs-rip | Ninja Scroll (Español) [VHS RIP]
 [LONG] 5707 | 6h14 | astroboycanada | Astro Boy 1980 (Canadian Dub)
 [LONG] 5358 | 11h10 | 1963-034 | [Leopard-Raws] Tetsuwan Atom (1963)
+4500 | 1h43 | ninja-scroll-vhs-rip-espanol | Ninja Scroll (VHS Rip) (Español)
 3987 | 2h12 | captain-harlock-and-the-queen-of-a-thousand-years-the-rest-of-it | Captain Harlock and the Queen of a Thousand Years - The Rest of It
 3776 | 1h52 | farewell-to-space-battleship-yamato-in-the-name-of-love-dub | Farewell To Space Battleship Yamato: In The Name Of Love [Dub]
 [LONG] 2936 | 10h02 | ulysses-31-1981 | Ulysses 31 (1981)
@@ -69,7 +71,7 @@
 366 | 2h30 | yup-another-astro-boy-tape-again | Astro Boy: Volume 4 (2002 Manga Entertainment VHS)
 343 | 20m | KimbaEpisode7 | Kimba Episode 7
 312 | 1h30 | tezuka-hiroshima-1 | Hiroshima Animation Festival 1985
-309 | 7m | opening-to-ninja-scroll-australian-vhs-1995 | Opening To Ninja Scroll Australian VHS 1995
+[SERIES] 309 | 7m | opening-to-ninja-scroll-australian-vhs-1995 | Opening To Ninja Scroll Australian VHS 1995
 297 | 37m | anime-america-cosplay | Anime America 1993 Cosplay Contest
 291 | 2h26 | hardtofindastroboyvolume | Astro Boy: Volume 9 (2002 Manga Entertainment VHS)
 [LONG] 271 | 6h09 | 20250608_20250608_1603 | Cartoon Network Aquateen Hunger Force (first 4 Hours Lupin Mixed In The Last 2 Hours Some 
@@ -96,7 +98,7 @@
 105 | 29m | speed-racer-1x-42-the-desperate-racer | Speed Racer 1x 42 The Desperate Racer
 92 | 41m | take-2-plus-choppy-the-princess-the-three-wishes | Choppy & the Princess: The Three Wishes (1989, Full VHS)
 87 | 40m | take-2-plus-choppy-the-princess-the-poison-dart | Choppy & the Princess: The Poison Dart (1989, Full VHS)
-70 | 5m | screen-20251011-141435 | Opening to Kimba The Lion Prince 1995 VHS
+[SERIES] 70 | 5m | screen-20251011-141435 | Opening to Kimba The Lion Prince 1995 VHS
 58 | 1h44 | incomplete-eternal-atom-the-story-of-osamu-tezuka | (Incomplete) (映画の全編ではありません) Eternal Atom: The Story of Osamu Tezuka 永遠のアトム 手塚治虫物語 1999
 54 | 44m | the-obscure-80s-cartoon-iceberg-explained-1-of-2 | Secret Galaxy: The OBSCURE 80's Cartoon Iceberg EXPLAINED
 53 | 2h22 | hinotori-2004-anime-pack | Phoenix (Hi no Tori) 2004 Anime - Froth-Bite AVI & RMVB Special

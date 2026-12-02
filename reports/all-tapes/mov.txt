@@ -1,4 +1,4 @@
-# Ch 31 Movies (mov): 908 tapes
+# Ch 31 Movies (mov): 907 tapes
 # [flags] views | length | archive id | title
 [JUNK] 3732593 | 51m | sex_madness | Sex Madness
 1516701 | 1h17 | charlie_chaplin_film_fest | Charlie Chaplin Festival
@@ -13,7 +13,7 @@
 834598 | 1h22 | BloodyPitOfHorror | Bloody Pit of Horror
 819716 | 1h24 | abraham_lincoln | Abraham Lincoln
 799249 | 1h11 | dressed_to_kill | Dressed To Kill
-790042 | 1h11 | DiaryofaNudist | Diary of a Nudist
+[JUNK] 790042 | 1h11 | DiaryofaNudist | Diary of a Nudist
 749803 | 1h15 | suddenly | Suddenly
 744439 | 39h27 | RecurringDinosaurInfestationFilms | Recurring Dinosaur Infestation Films
 [JUNK] 685079 | 59m | TheNakedWitch | The Naked Witch
@@ -907,4 +907,3 @@
 73757 | 58m | prairie_pals | Prairie Pals
 73638 | 57m | rogues_gallery | Rogues Gallery
 73623 | 42h34 | old.movies.greek.subs | Old Movies with Greek Subs
-73538 | 1h19 | The_Bat.mpeg | The Bat

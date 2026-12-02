@@ -20,6 +20,7 @@
 [SERIES,LONG] 38482 | 10h05 | ojamajo-doremi-the-complete-collection-1999-2000 | Ojamajo DoReMi - The Complete Collection (1999-2000)
 [LONG] 37046 | 9h17 | nana.-s-01-e-04_202508 | Nana (Anime)
 [LONG] 35446 | 14h19 | movie-4-celebi-an-encounter-beyond-time-extended-version-2001 | Pocket Monsters Movies (1-9) Japanese W/Subs
+[LONG] 32497 | 10h44 | gatchaman-001_202303 | Science Ninja Team Gatchaman(1972) english subbed
 [LONG] 31470 | 10h04 | 01dvd640x480wmv9 | Yume no Crayon Oukoku (RAW)
 [SERIES,LONG] 30791 | 8h50 | kirby-pt-br-dvd | Kirby Right Back at Ya! Dublado (Qualidade Alta)
 [LONG] 27359 | 5h08 | nazo-no-kanojo-x | Nazo no Kanojo X (Mysterious Girlfriend X) English Dub & Sub
@@ -142,6 +143,7 @@
 [LONG] 2932 | 8h18 | Wings-Of-Dragon-Serbian-Dub-Speed-King-Bungai-Seupideuwang-Beongae-18-Episodes-Zmajeva-Krila | Speed King Bungai / Wings Of Dragon (Seupideuwang Beongae) (스피드왕 번개) (1998)
 2855 | 1h44 | appleseed-ex-machina-2007 | Appleseed Ex Machina 2007
 2836 | 57m | pikachu-kortfilmer | Pokémon: Pikachu kortfilmer - Film 1-3 [NORSK TALE]
+[SERIES,LONG] 2835 | 7h51 | ninja-hattori-23-24-valencia-480p-30fps-h-264-128kbit-aac | Ninja Hattori-kun (Valencian dub, 1994)
 2811 | 1h37 | pokemon-pelicula-11 | pokemon pelicula 11
 2739 | 1h39 | pokemon-pelicula-7 | pokemon pelicula 7
 [LONG] 2733 | 10h03 | geisters-fractions-of-the-earth-07-c-8dd-976a | [2001-2002] Geisters_銀河五虎將(ガイスターズ FRACTIONS OF THE EARTH)
@@ -159,6 +161,7 @@
 2383 | 32m | hell-teacher-nube-episode-29-vhs | 地獄先生ぬ～べ～ (Episode 29, VHS Rip)
 2368 | 1h20 | dirty-pair-the-movie-locomotion-tv-rip | Dirty Pair The Movie (Subtitulado Español) (Locomotion) [TV-RIP]
 2340 | 23m | OpArabOnePiece769HD | [op Arab] One Piece 769 [ HD]
+2301 | 58m | ninja-scroll-sci-fi-channel | (INCOMPLETE) Ninja Scroll (Sci-Fi Channel Broadcast; VHS Rip)
 2296 | 1h21 | pokemon-pelicula-6 | pokemon pelicula 6
 2267 | 1h20 | pokemon-pelicula-2 | pokemon pelicula 2
 [LONG] 2261 | 9h23 | silverwynd-vision-of-escaflowne-vol-1-ep-01-01-vhsrip | Vision Of Escaflowne (VHS Fansub)
@@ -269,7 +272,7 @@
 [SERIES,LONG] 921 | 10h07 | ojamajo-doremi-the-complete-collection-2000-2001 | Ojamajo DoReMi - The Complete Collection (2000-2001))
 893 | 1h23 | cortos-pikachu | Cortos Pikachu
 886 | 7m | 20jpanimemasterpiecesshinchan | "20 Japanese Anime Masterpieces Chosen by the World" #13: Crayon Shin-chan
-874 | 49m | untitled-video_202309 | The Alien-a-Thon Episode 6 | Aliens vs. Predator: Requiem (2007)
+[SERIES] 874 | 49m | untitled-video_202309 | The Alien-a-Thon Episode 6 | Aliens vs. Predator: Requiem (2007)
 [LONG] 870 | 5h09 | wirtualna-lain-hyper-napisy-pl | Wirtualna Lain (Serial Experiments Lain) (Hyper TV) (Polish TV Subtitles) (Napisy PL)
 868 | 1h56 | golden-boy-tv-pt | Golden Boy (TV) (PT-PT)
 868 | 2h04 | wingman-betamax | 夢戦士ウイングマン (Various Episodes; Betamax Rips)
@@ -350,7 +353,7 @@
 453 | 2h04 | 2022-06-28-17-05-28 | Japanese Samurai Tv drama and cooking papa anime tv broadcast. Recorded on Betamax
 453 | 1h40 | ill-make-ahabit-of-it-vol-1 | Ill Make A Habit Of It, Vol. 1 (Anime Fan-Sub)
 451 | 21m | pokemon-xyz-capitulo-20 | pokemon xyz capitulo 20
-447 | 20m | Untitled.mp4Muxed | Pokemon XYZ Capitulo 18
+[SERIES] 447 | 20m | Untitled.mp4Muxed | Pokemon XYZ Capitulo 18
 447 | 34m | rekaman-antv-aoyama-gosho-short-story-dubbing-indonesia | Rekaman ANTV - Gosho Aoyama's Short Stories Part II (partial)
 440 | 28m | go-go-go-mach-go-go-go-restart-ep-06-1997.02.13-tv-tokyo-vhs | マッハ Go Go Go ( Mach Go Go Go Restart) EP 06 [ 1997.02.13 TV Tokyo VHS]
 437 | 21m | PokemonTemporada1010ByJesusTorres | Pokemon Temporada 1 010 By Jesús Torres
@@ -374,6 +377,7 @@
 390 | 50m | padrins-ma-gics-1x-05-anime-en-valencia | The Fairly OddParents (Valencian dub, 2012)
 [SERIES] 389 | 1h03 | bento-beatbox | Bento Beatbox (Anime Network & JRock Revolution) (Episodes 3 & 5 Currently Missing)
 389 | 21m | pokemon-xyz-capitulo-24 | pokemon xyz capitulo 24
+[LONG] 386 | 3h52 | vhs-10-dorifu | Japanese TV 1998
 381 | 23m | OpArabOnePiece769SD | [op Arab] One Piece 769 [ SD]
 373 | 2h25 | miyuki-betamax-captures | みゆき(Various Episodes; Betamax Rips)
 371 | 21m | PokemonTemporada1017ByJesusTorres | Pokemon Temporada 1 017 By Jesús Torres
@@ -395,7 +399,6 @@
 [SERIES,LONG] 344 | 6h33 | cinturo-negre-ginger-yawara-117-val-dvd-vhs-by-angelus-oriol-per-a-ficcioenvalencia | Yawara! A Fashionable Judo Girl! (Valencian dub, 1998)
 [LONG] 343 | 9h59 | monster-by-naoki-urasawa | MONSTER by Naoki Urasawa
 342 | 19m | pokemon-corto-1-hd | pokemon corto 1
-340 | 9m | pokemon-twilight-wings-07 | Pokémon ~ Twilight Wings - 07
 [SERIES,LONG] 340 | 8h00 | shin-chan-dutch-dvd-rips | Shin Chan - All Dutch DVD Rips (NL)
 [LONG] 339 | 10h12 | 1997-1999-hakugei-legend-of-moby-dick__tv | [1997-1999] Hakugei Legend of Moby Dick_白鯨傳說(白鯨伝説)_TV
 338 | 28m | anime-manga-explosion-beastars-special | ANIME MANGA EXPLOSION BEASTARS Special (2024)
@@ -454,7 +457,4 @@
 266 | 55m | qnbuiollama31 | 3~ 1
 264 | 21m | PokemonTemporada1041ByJessTorres | Pokemon Temporada 1 041 By Jesús Torres
 [LONG] 263 | 7h42 | myopic-vhs-no-08 | VHS #8 - Roujin Z and Project A-Ko (Sci-Fi Channel/Saturday Anime)
-[LONG] 261 | 10h02 | la-guerra-de-sakura-11-espanol-latino-japanese-english-by-rrv-v-2 | Sakura Wars (Japonés, Inglés y Latino)
 [LONG] 261 | 9h28 | mirmozibangcnbr | Mirmo Zibang! - Cartoon Network Brasil 2005 (TV-Rip)
-260 | 21m | PokemonTemporada1026ByJessTorres | Pokemon Temporada 1 026 By Jesús Torres
-259 | 23m | PokemonTemporada1009ByJesusTorres | Pokemon Temporada 1 009 By Jesús Torres

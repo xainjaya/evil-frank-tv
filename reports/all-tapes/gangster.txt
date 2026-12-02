@@ -1,4 +1,4 @@
-# Ch 47 Crime, Thriller & Mystery Movies (gangster): 310 tapes
+# Ch 47 Crime, Thriller & Mystery Movies (gangster): 317 tapes
 # [flags] views | length | archive id | title
 466898 | 20h02 | BBC_Sherlock2010 | BBC Sherlock (2010)
 275897 | 2h50 | scarface_202111 | Scarface
@@ -14,6 +14,7 @@
 71677 | 1h00 | bank_alarm_ipod | Bank Alarm
 71616 | 1h19 | Three_Blondes_in_His_Life_movie | Three Blondes in His Life
 70433 | 10h19 | money-heist-s-01-hindi-the-pocket-tv | Money Heist S 01 Hindi The Pocket TV
+69416 | 56m | TheViolentYears | The Violent Years
 69308 | 1h10 | Alimony | Alimony
 68416 | 1h30 | LadyOfBurlesqueImageQualityUpgrade | LADY OF BURLESQUE image quality upgrade
 67972 | 1h05 | ChainedforLife | Chained for Life
@@ -21,13 +22,17 @@
 66932 | 1h15 | Reign_of_Terror_movie | Reign of Terror
 66620 | 1h20 | rope-1948 | Rope (1948)
 66187 | 59m | crime_patrol | Crime Patrol
+65767 | 1h04 | dick_tracy_meets_gruesome | Dick Tracy Meets Gruesome
 65571 | 1h11 | TheRebelSet1959_754 | The Rebel Set (1959)
 65521 | 1h26 | die-teuflischen-schwestern-1977 | Die Teuflischen Schwestern 1977
 65151 | 1h23 | BackDoortoHeaven | Back Door to Heaven
 65009 | 1h05 | TheChoppers | The Choppers
+64556 | 1h02 | DickTracyVsCueball720p1946 | Dick Tracy vs. Cueball
 64403 | 1h02 | double_cross | Double Cross
 62723 | 1h22 | TheHighCommand | The High Command
+62516 | 2h19 | bramayugam-2024-web-rip-720p-hindi-malayalam-aac-2.0-x-264-esub | Bramayugam (2024) Web Rip 720p Hindi Malayalam AAC 2.0 X 264 ESub Mkv
 62495 | 1h03 | GetOuttaTown | Get Outta Town
+61654 | 2h07 | Stree2018ReworkEnglishSinhalaSub | Stree.2018.EN+SI_ESub.1080p.HDTV.x264.AAC2.0-ColomboGMGS2.mkv
 61588 | 1h52 | PaperMario_PitOf100Trials_Lv4Ch4 | Paper Mario (GCN) - Pit of 100 Trials finished at level 4 after chapter 4 - Nolan Pflug
 59421 | 1h10 | the_great_mike | Great Mike, The
 58646 | 2h36 | nayakan-1987 | Nayakan ( 1987)
@@ -80,6 +85,7 @@
 29219 | 1h00 | CurtainatEight | Curtain at Eight
 28941 | 1h20 | rope.-1948_202301 | Rope
 28940 | 1h11 | invisible-man-1933 | The Invisible Man 1933 colorized (Claude Rains)
+28237 | 1h38 | ninja-assasin-2009-subtitle-indonesia | Ninja Assasin (2009) Subtitle Indonesia
 27891 | 1h02 | TheMysteryTrain | The Mystery Train
 27883 | 51m | thekitty0706archivev2part1videosandaudio | The Kitty0706 Archive V2 (part 1 videos and audio)
 27764 | 1h15 | OutsideTheLaw | Outside The Law
@@ -110,7 +116,6 @@
 22525 | 2h01 | sorcerer_202204 | Sorcerer (1977) William Friedkin
 22511 | 2h25 | goodfellas.-1990.1080p.-blu-ray.x-264-yts.-am | Goodfellas
 22367 | 3h37 | hammerhouseofmysteryandsuspensechildsplay1984 | Hammer House Of Mystery And Suspense Child's Play 1984
-22310 | 2h11 | parasite-2019_202408 | Parasite (2019)
 22000 | 1h08 | sexton_blake_sexton_hooded_terror | Sexton Blake and the Hooded Terror
 21814 | 1h11 | TheDeathKissVideoQualityUpgrade | THE DEATH KISS video quality upgrade
 21696 | 57m | gang_bullets_ipod | Gang Bullets
@@ -172,6 +177,7 @@
 15371 | 1h07 | Born_To_Fight | Born_To_Fight
 15362 | 54m | money.-heist.-s-05-e-05.1080p.x-264.-hindi.-english.-esubs | Money. Heist. S 05 E 05.1080p.x 264. Hindi. English. Esubs
 15342 | 1h52 | falling-down-1993_202501 | Falling Down (1993)
+15306 | 1h01 | DickTracy720p1937 | Dick Tracy
 15158 | 3h24 | ringostar742_yahoo_3621 | Charlie Chan At The Opera
 15124 | 2h01 | state-of-siege-1972 | State of Siege (1972)
 14877 | 1h42 | killers-1946 | The Killers 1946 colorized (Burt Lancaster, Ava Gardner)
@@ -182,7 +188,7 @@
 14257 | 1h05 | Tonight_for_Sure_1962 | Tonight for Sure (1962)
 14255 | 59m | StudioOne_TwoSharpKnives | Studio One - Two Sharp Knives
 14011 | 2h59 | brother-two-russian-movie | Brother 2 (Брат 2, Brat Dva, Brat 2)
-13853 | 1h31 | diary.of.a.-rape.-1971 | Diary.of.a. Rape. 1971
+[JUNK] 13853 | 1h31 | diary.of.a.-rape.-1971 | Diary.of.a. Rape. 1971
 13827 | 1h06 | MidnightLady89 | The Midnight Lady
 13757 | 1h03 | HarvardhereICome1941 | Harvard ,Here I Come! (1941)
 13685 | 1h09 | IKilledThatMan1945 | I Killed That Man (1945)
@@ -228,6 +234,7 @@
 11004 | 1h12 | TheInferno1911 | The Inferno (1911)
 11001 | 57m | ChristyCabannesConvicted | Christy Cabanne's CONVICTED
 10985 | 1h45 | asa-the-scarlet-empress-1934-a-film-directed-by-josef-von-sternberg-with-marlene | The Scarlet Empress (1934)
+10916 | 1h26 | the-last-kungfu-monk-full-hd-movie-films-kungfu-fights-ufc-mma | " The Last Kungfu Monk" Full HD Movie #films #kungfu #fights # UFC # MMA
 10856 | 1h24 | TheAvengingConscience_201502 | "The Avenging Conscience" (1914) director D. W. Griffith, cinematographer Billy Bitzer
 10792 | 1h09 | scarface-1932-colorized-movie-720p-hd | Scarface (restored, colorized) (1932, pre-code crime, imdb score: 7.8)
 10751 | 2h33 | JailBait1954 | Jail Bait (1954)
@@ -268,7 +275,7 @@
 9463 | 4h03 | ElviraThrillerVideo03 | Elvira ThrillerVideo - Dead of Night, Growing Pains, Attack of the Swamp Creature VHS
 9442 | 1h02 | castle-in-the-desert-1942 | Castle in the Desert 1942 colorized =Charlie Chan=
 9438 | 9h24 | the-saint-complete-series-1989 | The Saint - Complete Series 1989
-9437 | 1h12 | rape-13th-hour | Rape! 13th Hour
+[JUNK] 9437 | 1h12 | rape-13th-hour | Rape! 13th Hour
 9393 | 3h55 | Lobster_Time | Lobster Time
 9231 | 1h54 | f.-3826.vf.-dvdrip | les oiseaux Dvdrip
 9229 | 28h17 | charlie-chan-43-movies | Charlie Chan 43 Movies

@@ -1,4 +1,4 @@
-# Ch 112 Paranormal & Sightings (sight): 533 tapes
+# Ch 112 Paranormal & Sightings (sight): 540 tapes
 # [flags] views | length | archive id | title
 14459 | 2h49 | InSearchofHumanOrigins | In Search of Human Origins
 11438 | 30m | thecaseoftheufosreel2 | The Case of the UFOs
@@ -20,13 +20,16 @@
 [LONG] 4531 | 24h46 | Yt-OccultDemonCassette | YouTube Account - Occult Demon Cassette
 4240 | 1h32 | VHS_USA_Violently_Hacked_Symbolism_Experimental_Cult_Film_Free_Download | VHS / Ubuntu Sound Antisystem / Visionary Heretic Subversive ?
 [SERIES,LONG] 4043 | 12h22 | in-search-of-s-00-e-03-the-outer-space-connection-1975 | In Search Of - Complete Series 1976
+3983 | 28m | NightOfTheDemon | The Video Nasty Project: Night of the Demon
 [LONG] 3641 | 9h23 | one-step-beyond-season-1-1959 | One Step Beyond - Season 1 (1959)
 3614 | 49m | psychic-vision-jaganrei_202205 | Psychic Vision: Jaganrei サイキックビジョン　邪願霊
 3360 | 1h24 | TheDeyoDiariesUfosAreHere | The Deyo Diaries: UFOs Are Here!
 3219 | 35m | thomas-and-friends-thomas-and-the-jet-engine-2004 | Thomas and Friends: Thomas and the Jet Engine (2004) US VHS
 3181 | 48m | area-51-dreamland-part-1-dub | Area 51 - Dreamland - Part 1
 3056 | 2h09 | 1983-06-18-the-haunted-palace-1963-vincent-price | Cassandra Peterson episode 1983 06 18 The Haunted Palace (1963 Vincent Price)
+2951 | 56m | TheBeastofLochNess | The Beast of Loch Ness
 2887 | 27m | super-horror-experience-4-psychic-video | Super-Horror Experience 4: Psychic Video
+2860 | 27m | 02-little-toot-and-the-loch-ness-monster-choo-choo-1992 | Shelley Duvall's Bedtime Stories: Little Toot and The Loch Ness Monster/Choo Choo (1992) V
 2779 | 27m | nc119_disinformation | Disinformation on the Web
 2772 | 1h19 | sightings-the-ufo-report | Sightings The UFO Report
 [SERIES,LONG] 2708 | 4h16 | the-phoenix-complete-series-1982 | The Phoenix - Complete Series 1982
@@ -59,6 +62,7 @@
 1466 | 28m | 4_20240315 | The Magic School Bus: Inside The Haunted House (1995 VHS Rip)
 1400 | 2h24 | secrets-of-the-cryptkeepers-haunted-house-crabs-vs-squids | Secrets of the Cryptkeeper's Haunted House
 1365 | 1h56 | CommanderUSALochNessHorror1982 | Commander USA - Loch Ness Horror
+1351 | 59m | the-family-ness-monster-tales-from-loch-ness-1985-bbc-video-release | The Family Ness: Monster Tales From Loch Ness (1985 BBC Video Release)
 1343 | 1h30 | ufos-are-real-1979 | UFOs Are Real - Stanton Friedman
 1328 | 1h35 | little-bigfoot-1996-family-children-drama-wild-brain-family-movies | Little Bigfoot (1996 Family, Children, Drama)
 [LONG] 1305 | 5h42 | in-search-of-the-dark-ages | In Search Of The Dark Ages : Michael Wood
@@ -71,6 +75,7 @@
 1225 | 59m | readers-digest-mysteries-of-the-unexplained-strange-beings-ufos-1997 | Readers Digest: Mysteries of the Unexplained - Strange Beings & UFOs - 1997, UK VHS releas
 1204 | 22m | youtube-KGEWmHnyzEg | "Chamber of Horrors" Halloween Cassette (1990s Version)
 [LONG] 1154 | 10h10 | pagan-invasion-vol.-6-evolution-hoax-of-the-century | Pagan Invasion (1991) 13 Vol. VHS Set
+1153 | 1h21 | videoplayback-21_202406 | Videoplayback ( 21)
 1117 | 28m | child_202007 | The Video Nasty Project: The Child
 1071 | 1h00 | sightings-ghosts | Sightings - Ghosts (W.O.C) 1992
 1057 | 16m | ScaryFriends2004Part01WithAFewWordsFromMe | Scary Friends (2004) Part 01 (With A Few Words From Me)
@@ -85,10 +90,9 @@
 985 | 2h23 | ufo-diaries-vol.-4-x-264 | UFO Diaries Vol.2,4 and 5 VHS Rip
 969 | 27m | the-babysitters-club-dawn-and-the-haunted-house | The Babysitters Club - Dawn And The Haunted House
 950 | 1h09 | ufo-diaries-the-first-ufos-what-are-they-like-message-from-space | UFO Diaries The First Ufos, What Are They Like, Message From Space 1995
-[LONG] 933 | 3h28 | ufo-kidnapped-good-quality-1983 | UFO Kidnapped 1983
 915 | 1h43 | toms-midnight-garden | Tom's Midnight Garden
 910 | 28m | the-magic-school-bus-in-the-haunted-house-1995-vhs-remaster | The Magic School Bus in the Haunted House (1995 VHS Remaster, for @anuk_club)
-908 | 4m | yt-i5h7aT9ARE | Closing To In Search Of Santa 2004 UK Retail VHS
+[SERIES] 908 | 4m | yt-i5h7aT9ARE | Closing To In Search Of Santa 2004 UK Retail VHS
 896 | 1h35 | ancient-prophecies-2-countdown-to-doomsday-1994 | Ancient Prophecies 2: Countdown To Doomsday (1994)
 894 | 49m | haunted-gettysburg | Haunted Gettysburg (1998 VHS)
 892 | 58m | vts-01-1_20240914_2238 | ABC Sunday Night Movie (March 23, 1985) Close Encounters of the Third Kind 1/2
@@ -122,12 +126,14 @@
 673 | 29m | 1988-halloween-class-party | 1988 Halloween Class Party
 663 | 24m | xsited-P0oKo_Eq1SY | The Truth about The Emerald Tablet
 652 | 58m | TIBSUFOlogy050319 | The Intuitive Body & Soul: UFOlogy
+647 | 1h05 | ELECTRICWORSHIP | ELECTRIC WORSHIP
 647 | 1h51 | e.-t.-1982 | E. T. The extra terrestrial (1982) VHS rip (Fullscreen)
 [SERIES] 645 | 57m | wildlife.on.one.s18e04.the.haunted.huntress.1991.x264.aac.vhsrf | Wildlife on One - S18E04 - The Haunted Huntress (January 21st 1991)
 640 | 52m | ghosts-legends-1985 | Ghosts & Legends of Western Maryland (1985 VHS)
 635 | 4m | youtube--q2o-iyggZs | Youtube: -q2o-iyggZs - BBFC VSC Warner Bros Home Video UK VHS Warnings
 609 | 1h14 | dni.ncaa.ICCR-645-VHS | Karutha Daivathe Thedi-In Search of Dark God: Theatre by Cult
 590 | 59m | youtube-5cquj8AZFRM | WMAQ Channel 5 - In Search of Ancient Astronauts (Complete Broadcast, 9/19/1976) 📺 👽 🚀
+588 | 29m | the-biggest-and-baddest-monster-trucks-1995 | The Biggest And Baddest Monster Trucks ( 1995)
 576 | 2h02 | in-search-of-america-headquarters-great-divide-2002 | In Search Of America - Peter Jennings
 575 | 51m | TheKwegu | In Search of Cool Ground : The Kwegu
 574 | 1h02 | youtube-EhM7zu8WQSw | NBC Network - Project UFO - "Sighting 4003: The Fremont Incident" (Complete Broadcast, 3/1
@@ -142,6 +148,7 @@
 [LONG] 546 | 10h50 | unsolved-mysteries-ufos | Unsolved Mysteries: UFOs
 537 | 18m | xsited-5o3Flnah400 | The Prophecy of Quetzalcoatl - The Anunnaki Connection
 534 | 22m | abduction-of-antonio-vilas-boas-1957 | Abduction Of Antônio Vilas Boas, 1957
+522 | 39m | crush-this-1991 | Crush This (1991)
 [LONG] 518 | 8h59 | the-ghosts-of-motley-hall-1976_202601 | The Ghosts of Motley Hall (1976)
 511 | 58m | readers-digest-mysteries-of-the-unexplained-sacred-places-mystic-spirits-1997 | Readers Digest: Mysteries of the Unexplained – Sacred Places & Mystic Spirits - 1997, UK V
 510 | 47m | area-51-dreamland-part-2-dub | Area 51 Dreamland Part 2 Dub
@@ -198,7 +205,6 @@
 329 | 46m | shades-of-la-10 | Shades of L.A. - 10: Dreams
 325 | 1h12 | In_Search_of_UIQ | In Search of UIQ
 325 | 8m | youtube-9uUJob-Mecw | UFO Caught On Pro Camera
-322 | 2h31 | the-green-man-1990-episode-1 | The Green Man (1990 Supernatural TV Drama)
 321 | 1h03 | the-haunted-mask-1995 | Episode 134 | Goosebumps (1995) - The Haunted Mask Watch-Along
 317 | 12m | strangebuttrue-s2e4 | Strange but True? - Series 2 – Episode 4 – Miracles (incomplete – 1995)
 315 | 2h10 | toon-heads | Toon Heads
@@ -219,6 +225,7 @@
 278 | 59m | 19981020CharltonHestonJodyPendarvisTheRoseanneShow | The Roseanne Show - Charlton Heston, Jody Pendarvis, Ellen Ladowsky
 277 | 58m | nwct18mn-UFOs_and_the_Paranormal_Ancient_Aliens_Artwork_and_Artifacts | UFOs and the Paranormal Ancient Aliens Artwork and Artifacts
 276 | 23m | capture-a-6263-2 | Nightline 'The Ghost Writers', 11/21/1994
+276 | 1h29 | the-slayer-1982_VHS | The Slayer 1982 VHS rip
 275 | 1h13 | mcdla_AnnaVassilieva | Evolution of the post-Soviet identity: in search of the Russian soul
 273 | 48m | colin-burbidges-ghosts-footsteps-from-beyond-the-grave-full-vhs-ghost-documentary-1996 | Colin Burbidge's ' Ghosts Footsteps From Beyond The Grave' Full VHS Ghost Documentary ( 19
 [LONG] 272 | 9h41 | fortean-tv-s-01-e-01-episode-1 | Fortean TV
@@ -266,7 +273,6 @@
 205 | 1h14 | house_on_haunted_hill_512kb | house_on_haunted_hill_512kb
 204 | 1h00 | MAXSLIVEPARODYBROADCAST....BRINGINGYOULIVEFLATEARTHNEWSWITHOUTALLTHEBULLSHIT2 | MAXS LIVE PARODY BROADCAST .... BRINGING YOU LIVE FLAT EARTH NEWS WITHOUT ALL THE BULLSHIT
 204 | 46m | shades-of-la-16 | Shades of L.A. - 16: Till Death Do Us Part
-[LONG] 204 | 6h10 | vts-01-1_20260809_1411 | Ghost Hunters VHS Tape 14 WOC
 201 | 1h34 | the-haunted-1991 | The Haunted TV Movie Full (1991)
 [LONG] 199 | 3h10 | the-aliens-are-coming-1980_202404 | UFO CULT VHS
 197 | 10m | TheVistaGroup-AppleCorpInSearchofExcellence1984 | 1984 VHS • Apple Corp. In Search of Excellence 60 FPS
@@ -279,7 +285,6 @@
 183 | 1h59 | abc-in-search-of-jesus-1 | ABC: In Search Of Jesus (WOC)
 183 | 45m | vintage-vhs-the-great-american-mystery-cars-haunted-automobiles-with-adam-west | [Vintage VHS] The Great American Mystery Cars: Haunted Automobiles!, with Adam West
 181 | 1h18 | 10.31.1998.-art.-bell.-ghost.to.-ghost.-1998.-part.-1 | 10.31.1998. Art. Bell. Ghost.to. Ghost. 1998. Part. 1
-[LONG] 179 | 3h51 | anglo-saxon-attitudes-1992-episode-1 | Anglo Saxon Attitudes (1992 TV Period Drama series)
 177 | 58m | the-psychic-connection-1998 | The Psychic Connection (1998)
 175 | 30m | JakesRantsandRavesS3E02100518 | Jake's Rants and Raves: Boston Paranormal Investigators
 175 | 46m | shades-of-la-06 | Shades of L.A. - 06: Pointers from Paz
@@ -301,7 +306,7 @@
 150 | 9m | youtube-K62d1yxXUsE | Ancient jets and Mayan fears, are we the decendants of MU? Chemtrails vs solar warming?
 147 | 1h38 | ufos-are-real-1979-vhs | UFOs ARE REAL 1979 VHS
 145 | 5m | pink-terror-may-2025-update | Arika & The Amoebas - Pink Terror [Official Music Video]
-144 | 38m | untitled-video_20240630 | Episode 133 | Goosebumps: The Haunted Mask
+[SERIES] 144 | 38m | untitled-video_20240630 | Episode 133 | Goosebumps: The Haunted Mask
 144 | 2h40 | xoLBS7kaK9s | SEISHIN KAIHOU NO TAME NO ONGAKU (Music For Psychic Liberation)
 144 | 2h59 | youtube-gcBSPQmsGrY | Ben Hansen - Hudson Valley & Roswell UFO Cases / Marilynn Hughes - Out-of-Body Insights (8
 140 | 43m | art-bell-ghost-to-ghost-1993-part-1 | Art Bell Ghost To Ghost 1993 Part 1
@@ -404,7 +409,7 @@
 67 | 57m | colin-garratt-around-the-world-in-search-of-steam-vhs | Colin Garratt Around The World In Search Of Steam VHS
 67 | 57m | mote-med-det-okanda-om-ufo-n-1995 | Möte med det okända om UFO:n - (1995)
 67 | 22m | stltvmo-The_Daily_Mix_-_Haunted_Garage_Horror_Festival_September_25_2023 | The Daily Mix: Haunted Garage Horror Festival (September 25, 2023)
-67 | 1h02 | untitled-video_20240627 | Bonus Episode | Goosebumps (2023) - The Haunted Mask Watch-Along
+[SERIES] 67 | 1h02 | untitled-video_20240627 | Bonus Episode | Goosebumps (2023) - The Haunted Mask Watch-Along
 67 | 58m | youtube-imLrj7PVkg0 | Beyond Human (The Last Call) - Session 7
 65 | 58m | history-channel-ufo-hot-spots-01-1 | History Channel - UFO Hot Spots
 65 | 22m | peter-s-foggs-invasion-of-the-worms-written-by-joe-pasquale-daily-terrors-tv-march-2024 | Peter S Foggs Invasion Of The Worms Written By Joe Pasquale Daily Terrors TV March 2024
@@ -417,6 +422,7 @@
 63 | 15m | hurtigruten-voyages-in-search-of-the-northern-lights-and-winter-adventures-2008 | Hurtigruten Voyages In Search Of The Northern Lights And Winter Adventures ( 2008)
 63 | 17m | rendlesham-forest-ufo-incident-colonel-halt-audio-tape-recording-full-recording | Rendlesham Forest UFO Incident Colonel Holt Audio Tape Recording (Full Recording)
 62 | 58m | youtube-coLO7BQhfGQ | Beyond Human (The Last Call) - Session 10
+61 | 56m | bigfoot-1988-king-of-the-monster-trucks | Bigfoot 1988 King Of The Monster Trucks
 60 | 58m | nwct18mn-UFOs_and_the_Paranormal_Life_on_Mars | UFOs and the Paranormal Life on Mars
 60 | 12m | youtube-JhteQmVk-AQ | The New Eugenics - Climate Change, Bogus Overpopulation and Transhumanism
 60 | 58m | youtube-qfH59P6-Y38 | DARK JOURNALIST ON SECRET SPACE - DEEP POLITICS & UFOS WITH SARAH WESTALL
@@ -466,6 +472,7 @@
 41 | 1h00 | art-bell-with-dannion-brinkley-near-death-experiences-part-3 | Art Bell With Dannion Brinkley Near Death Experiences Part 3
 41 | 21m | s_m_tornados | Secrets & Mysteries: Tornadoes
 41 | 1h03 | tibs-ufoexperiencers-060820 | The Intuitive Body & Soul: UFO Experiencers
+41 | 59m | youtube-Evae9r8CQ-g | Ken Gerhard | Flying Humanoids, Mothman, & Other Winged Creature Sightings
 40 | 28m | stltvmo-City_Corner_-_World_Affairs_Council_St._Louis_Haunted_Garage | City Corner: World Affairs Council St. Louis / Haunted Garage
 40 | 11m | youtube-da8mNbrJqbU | Interview With Tom DeLonge
 40 | 24m | youtube-t5Z_qqcz5nA | In search of Arab pride (The Ruins of Iraq 1/5) | VPRO Documentary

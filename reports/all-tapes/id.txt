@@ -1,4 +1,4 @@
-# Ch 111 True Crime & Investigation (id): 341 tapes
+# Ch 111 True Crime & Investigation (id): 343 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 314872 | 20h07 | 001-nypd-blue | NYPD Blue(The Complete Series)
 [LONG] 31933 | 12h19 | CopsVHSTapes | COPS VHS Collection
@@ -83,6 +83,7 @@
 1067 | 48m | cbs-48-hours-going-for-broke-1991 | CBS 48 Hours - Going for Broke (VHS)
 1059 | 7m | warner-bros-1951x-23-bugs-sam-bugs-para-alcalde-ballot-box-bunny-cla-lat-esp-eng | Warner Bros 1951x 23 [ Bugs Sam] Bugs Para Alcalde ( Ballot Box Bunny) [ CLA+ LAT+ ESP+ EN
 1055 | 28m | prom-night | The Video Nasty Project: Prom Night
+1037 | 1h30 | split-second_202406 | SPLIT SECOND
 1033 | 6m | Capture5_201903 | Dateline NBC opening, 9/20/1994
 1028 | 43m | 48-hours-may-21-1998-sinatra-his-way-convert-video-online.com | 48 Hours- May 21, 1998 (Sinatra His Way)
 1001 | 44m | cops-too-hot-for-tv-s-vhs-transfer | Cops Too Hot For TV (S-VHS Transfer)
@@ -132,6 +133,7 @@
 645 | 50m | vintage-vhs-unsolved-mysteries-of-world-war-ii-tape-1 | [Vintage VHS] Unsolved Mysteries of World War II: Tape 1
 645 | 6m | warner-bros-1953x-23-coyote-correcaminos-zumbando-por-el-camino-zipping-along-cl | Warner Bros 1953x 23 [ Coyote Correcaminos] Zumbando Por El Camino ( Zipping Along) [ CLA+
 644 | 2h09 | nbc-dateline-tales-of-the-tape-run | VHS NBC Dateline Tales Of The Tape (2003)
+641 | 58m | new-video_202211 | Episode 48 | The Bone Farm [video version]
 628 | 31m | CTV2K1 | Court TV (VHS Recording circa 2001)
 [LONG] 628 | 3h26 | dandelion-dead-1994-episode-1 | Dandelion Dead (1994) (2 part Period mystery)
 628 | 8m | miami-vice-tv-2-excerto | Miami Vice TV 2 Excerto
@@ -243,7 +245,7 @@
 218 | 9m | allstateburglarytipsvhs | Allstate Secure Your Peace Of Mind
 214 | 43m | cops-too-hot-for-tv-vol-1 | Cops: Too Hot for TV Vol. 1
 212 | 15m | youtube-ED4wsN64occ | COPS: Funniest Moments
-209 | 7m | opening-to-cops-and-robbertsons-vhs-1994-australian | Opening To Cops And Robbertsons VHS 1994 Australian
+[SERIES] 209 | 7m | opening-to-cops-and-robbertsons-vhs-1994-australian | Opening To Cops And Robbertsons VHS 1994 Australian
 209 | 2h03 | vintage-vhs-vietnam-war-with-walter-cronkite-4-dateline-saigon-fire-from-the-sky | [Vintage VHS] Vietnam War with Walter Cronkite: 4, Dateline Saigon; Fire From The Sky
 207 | 1h22 | henry-protrait-of-a-serial-killer-1986 | Henry Protrait Of A Serial Killer 1986
 207 | 1h34 | sally-jess-1989 | Sally & Jess (1989)

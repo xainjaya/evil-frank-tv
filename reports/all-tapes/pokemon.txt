@@ -1,4 +1,4 @@
-# Ch 17 Pokemon, Digimon & Monster Toons (pokemon): 570 tapes
+# Ch 17 Pokemon, Digimon & Monster Toons (pokemon): 571 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 260898 | 8h56 | pokemon-advanced-the-complete-collection-4kids-entertainment-english-dub | Pokémon: Advanced - The Complete Collection (4Kids Entertainment - English dub)
 [SERIES,LONG] 231496 | 9h19 | pokemon-indigo-league-season-1-1998 | Pokémon: Indigo League - The Complete Collection (1997-99, English dub)
@@ -173,6 +173,7 @@
 2735 | 1h25 | dbph-dragon-ball-z-battle-of-gods-theatrical-cut-tagalog-japanese | [DBPH] Dragon Ball Z Battle Of Gods Theatrical Cut [TAGALOG] [JAPANESE]
 2730 | 57m | dbz-el-hombre-mas-fuerte-de-este-mundo | Dragon Ball Z (Película) - El Hombre mas fuerte de este mundo [Megavision][TV RIP]
 2710 | 26m | dragon-ball-z-038-cn-uue-c-amr | Dragon Ball Z ultimate uncut ep 38
+[JUNK,SERIES] 2686 | 9m | 2000s-childhood-commercials-nostalgia-1080p-60 | 2000s Childhood Commercials *NOSTALGIA*
 [LONG] 2659 | 6h34 | in-shot-20221024-004836050 | DBZ Color Corrected
 2618 | 1h48 | cyber-soldier-porygon | Cyber Soldier Porygon (SAFE EDIT)
 2616 | 23m | digimon_adventure_2020_episode_2 | Digimon Adventure (2020) - Episode 02 - War Game
@@ -348,14 +349,12 @@
 1009 | 21m | PKMN_S21E03_Broadcast_Cartoon_Network_LA_06-06-2018_TVRIP | Pokémon ● S21E03 | Transmisión de Cartoon Network (Latinoamérica) | 06-06-2018 (TVRIP)
 [SERIES,LONG] 1007 | 3h15 | pocket-monsters-episode-orange-islands-e-20-amazon-jp-web-dl-640x-480-abyss | PKMNOI
 [SERIES] 998 | 1h07 | pokemon-le-film-mewtwo-contre-attaque-version-remasterisee-vf-nt-1-hdtv-720p | Pokémon, Le Film : Mewtwo Contre-Attaque (Version Remasterisée) (VF) (NT1-HDTV-720p)
-991 | 22m | nick-toons-uk-monday-3rd-january-2005 | Nick Toons UK - Adverts and Continuity (Monday 3rd January 2005)
 [LONG] 989 | 9h37 | digimon-4-frontier-tvrip-ptbr | Digim0n 4 Frontier jetix globo ptbr
 [LONG] 989 | 10h19 | pokemon-digibetas | Pokémon Digital Betacam Broadcast Masters
 984 | 24m | pokemon-horizons-episode-one-subbed | Pokémon Horizons - S01E01
 [LONG] 978 | 8h04 | digimon-adventure-season-1-2-swedish-dub_202605 | Digimon Adventure säsong 1 och 2 - Svenskt tal
 962 | 17m | PokemonBANNEDEPISODE | Pokemon BANNED EPISODE
 [LONG] 945 | 9h08 | pokemon-mk | Pokémon (Macedonian Dub) - 36 Episodes [A1 TV / Оправдано Присутни]
-941 | 1h28 | nostalgia-hour-1 | Nostalgia Hour, Vol. 1
 939 | 23m | digimon-adventure-the-legend-of-the-digidestined-1999-uncut-english-dub | Digimon Adventure: The Legend of the Digidestined (1999, Uncut English dub)
 935 | 23m | digimon_adventure_2020_episode_8 | Digimon Adventure (2020) - Episode 08 - The Children's Attack on the Fortress
 924 | 23m | digimon_adventure_2020_episode_14 | Digimon Adventure (2020) - Episode 14 - The Kings of the Insects Clash
@@ -397,14 +396,14 @@
 780 | 47m | digimon-frontier-ancient-digimon-revival-2002-japanese-vhs | デジモンフロンティア 古代デジモン復活!! (Digimon Frontier: Ancient Digimon Revival!!) (2002 Japanese VHS)
 [SERIES] 779 | 24m | dbz-001-1080p-v-4 | Dragon Ball Z Cap1 Broadcast Latino
 [SERIES] 778 | 1h02 | pokemon-horizons-the-series-episode-77-english-dubbed | Pokémon Horizons – The Search for Laqua (English Dub) (Episodes 76-78)
-775 | 9m | opening-to-toy-story-2-2000-vhs-true-hq-gap-bjsi-fobw | Opening to Toy Story 2 2000 VHS [True HQ]
+[SERIES] 775 | 9m | opening-to-toy-story-2-2000-vhs-true-hq-gap-bjsi-fobw | Opening to Toy Story 2 2000 VHS [True HQ]
 774 | 24m | DBGT-Tooniverse-EP-1 | Dragon Ball GT (Tooniverse Korean dub) - Episode 1 (TV Rip)
 773 | 20m | 13-noodles-roamin-off | Pokemon Diamond And Pearl Galactic Battle 1213 Noodles! Roamin Off! TVRip {C_P}
 [LONG] 770 | 10h04 | GameBoyAdvanceLongplay275PokemonMysteryDungeonRedRescueTeam | Game Boy Advance Longplay [275] Pokemon Mystery Dungeon: Red Rescue Team
 768 | 17m | pokemon-the-hallowed-god-arceus-04 | Pokémon ~ The Hallowed God, Arceus - 04
 764 | 1h01 | digimon-dansk-vhs-2 | Digimon: Digitale Monstre Afsnit 4-6 (Dansk)
 764 | 50m | videoplayback_20231228 | Dragon Ball Movie 2: Sleeping Princess in Devil's Castle(Portugal dub)
-758 | 4m | closing-to-digimon-the-movie-theater-recorded-bootleg-vhs | Closing To Digimon The Movie Theater Recorded Bootleg VHS
+[SERIES] 758 | 4m | closing-to-digimon-the-movie-theater-recorded-bootleg-vhs | Closing To Digimon The Movie Theater Recorded Bootleg VHS
 756 | 29m | ytv-pokemon-the-johto-journeys-16-for-crying-out-loud | YTV Snit Station Pokemon Johto Journeys WOC 2001
 743 | 22m | pkmns1e2 | Pokémon: S01E02: Pokémon Emergency (Cartoon Network India Dub)
 743 | 23m | pokemon-sword-shield-114 | Pokémon Sword & Shield 114 ~ Satoshi Vs Shinji
@@ -419,7 +418,7 @@
 698 | 16m | youtube-s0H5EG-eAsA | Pokémon Beta Secrets: Gen 2 Alpha - Tamashii Hiroka
 [LONG] 695 | 17h22 | 2.1-captain-ginyu-assault | [DragoonClawNZ] Dragon Ball Z Edited VHS Singles
 689 | 9m | pokemon-evolutions-08 | Pokémon Evolutions - 08
-686 | 4m | opening-to-digimon-the-movie-theater-recorded-bootleg-vhs | Opening To Digimon The Movie Theater Recorded Bootleg VHS
+[SERIES] 686 | 4m | opening-to-digimon-the-movie-theater-recorded-bootleg-vhs | Opening To Digimon The Movie Theater Recorded Bootleg VHS
 678 | 2h34 | dbzovas1-3 | Dragonball Z OVAs Fansub (VCD)
 674 | 43m | vhs-devolva-me-gohan-imagem-filmes-sp | VHS Devolva Me Gohan ( Imagem Filmes) [ SP]
 673 | 22m | Dragon-Ball-GT-Une-Mysterieuse-Moustache-Mangas-1997-Broadcast-Remade | Dragon Ball GT - Une Mysterieuse Moustache (Mangas 1997 Broadcast, REMADE)
@@ -447,7 +446,7 @@
 596 | 39m | pokemon-turkiye-01x-18.bolum-izlesene.com | Pokémon: Indigo League - Episode 18 - Beauty and the Beach (Kids WB Airing)
 [LONG] 595 | 9h38 | yugioh98 | Yu-Gi-Oh MEGA Archive (All Japenese '98 Subbed Episodes In One)
 594 | 41m | pokemon-horizons-episode-18-0818-at-1155-am-cest | Pokémon Horizons Épisode 18 0818 At 1155 AM ( CEST)
-589 | 8m | opening-to-charlottes-web-2001-vhs-how-it-shouldve-been | Opening To Charlotte's Web 2001 VHS (How It Should've Been)
+[SERIES] 589 | 8m | opening-to-charlottes-web-2001-vhs-how-it-shouldve-been | Opening To Charlotte's Web 2001 VHS (How It Should've Been)
 589 | 7m | pokemon-evolutions-07 | Pokémon Evolutions - 07
 587 | 32m | youtube-hrcP6Gxzyb4 | Pink Water Bandit Rain Bandit [Film - Akira Toriyama - qualité VHS]
 584 | 22m | pokemon-159-the-fortune-hunters | Pokémon: The Johto Journeys - The Fortune Hunters (Cartoon Network 2008 Airing)
@@ -543,7 +542,6 @@
 390 | 41m | dragon-ball-z-6-cent-mille-guerriers-de-metal-vhsrip | Dragon Ball Z - 6 - Cent Mille Guerriers De Métal VHSRip
 387 | 42m | dragon-ball-z-7-l-offensive-cyborgs-vhsrip | Dragon Ball Z - 7 - L'Offensive Cyborgs VHSRip
 387 | 9m | pokemon-evolutions-04 | Pokémon Evolutions - 04
-[LONG] 386 | 3h52 | vhs-10-dorifu | Japanese TV 1998
 384 | 23m | beyblade-metal-masters-episode-40-the-furious-dj-battle-part-1-2-english-dubbed | Beyblade Metal Masters Episode 40 The Furious DJ Battle! Part 1 2 ( ENGLISH DUBBED)
 383 | 2h03 | vegeta-94s-recordings-tape-06 | Vegeta 94's Recordings Tape 06
 380 | 1h35 | VML003YuGiOh | Yu-Gi-Oh Abridged - Voodoo Moose Live
@@ -552,7 +550,7 @@
 377 | 45m | bola-de-drac-z-el-poder-dels-superguerrers | Dragon Ball Z: The Return of Cooler (Valencian dub, 1993)
 [LONG] 374 | 10h06 | yu-gi-oh-shadow-game | [AniLibria.TV] Yu-Gi-Oh! Shadow Game
 372 | 2h35 | digimon-bootleg-s-01-t-02 | Digimon Bootlegs parts 1 & 2
-370 | 12m | img-4851_202304 | Opening to Dragon Ball Z Androids Invincible 2000 VHS
+[SERIES] 370 | 12m | img-4851_202304 | Opening to Dragon Ball Z Androids Invincible 2000 VHS
 369 | 2h03 | vegeta-94s-recordings-tape-09 | Vegeta 94's Recordings Tape 09
 368 | 21m | pokemon-season-25-ultimate-journeys-the-series-episode-22-english-dubbed | Pokemon Ultimate Journeys The Series Episode 22 Helping the Hometown Hero! (English Dub)
 367 | 1h01 | 20240414-y-pr-20180530-1-1 | Pokemon Ranch for May 30, 2018: Going Buoy! - Season 21, Episode 7
@@ -570,3 +568,6 @@
 348 | 20m | pokemon-s-16-e-45-the-dream-continues | Pokemon Black & White Adventures in Unova and Beyond - 1645 - The Dream Continues! (TVRip)
 346 | 24m | uncut-pokemon-horizons-046-welcome-to-naranja-academy | [Uncut] Pokemon Horizons 046 Welcome To Naranja Academy!
 346 | 21m | youtube-p3BZKjei_rU | Pokémon the Series: XY | EP68 Garchomp'S Mega Bond!〚Full Episode〛| Pokémon Asia ENG
+345 | 1h01 | digimon-digital-monsters-a-new-digitude-2001-full-vhs | Digimon: Digital Monsters: A New Digitude (2001, Full VHS)
+[SERIES] 345 | 57m | game-center-cx-403-hey-you-pikachu-daily-motion-720p | GameCenter-CX #403 - Hey You, Pikachu! ( Daily Motion, 720p)
+340 | 9m | pokemon-twilight-wings-07 | Pokémon ~ Twilight Wings - 07

@@ -19,7 +19,7 @@
 [SERIES,LONG] 29564 | 9h43 | DBZ-Cloverway-Episodes | Dragon Ball Z (Cloverway LATAM dub) - All Episodes (Original Master Tapes, TV + VHS rips I
 29395 | 2h07 | cnnick | Cartoon Network & Nickelodeon 2001 VHS Backup #2 (ISO HQ)
 [LONG] 29224 | 8h47 | s-01-e-04-uh-oh-nobodys-listening-to-me-634985 | Harry And His Bucket Full Of Dinosaurs - Season 1 (Ripped From Tubi)
-28483 | 7m | Yt-Admerical2 | YouTube Collection - Admercial (2)
+[JUNK] 28483 | 7m | Yt-Admerical2 | YouTube Collection - Admercial (2)
 [LONG] 27303 | 29h06 | CNdump | Boat loads of early 2000s Cartoon Network with ads
 27171 | 1h50 | blank-vhs-scoob-witchs-ghost | BLANK VHS Cartoon Network Scooby Doo & The Witch's Ghost (WOC)
 26677 | 1h57 | vts-01-1_20210131 | (Mostly) Complete Broadcast: WHO FRAMED ROGER RABBIT?—Cartoon Network—November 26, 2011
@@ -429,7 +429,7 @@
 [JUNK] 2183 | 10m | capture-a-2433 | Cartoon Network commercials, November 2001
 [LONG] 2163 | 3h39 | you-cut-20231013-010209175 | VHS Tape: CN Saturday Mornings: April 17, 2010 [Volume 1] [Final Noods Era]
 2162 | 1h43 | the-best-of-thomas-the-tank-engine-friends-1991-full-vhs | The Best of Thomas the Tank Engine & Friends (1991, Full VHS)
-[LONG] 2161 | 3h18 | unlabeled-14 | VHS Tape - Unlabeled #14
+[SERIES,LONG] 2161 | 3h18 | unlabeled-14 | VHS Tape - Unlabeled #14
 [SERIES] 2156 | 2h05 | dvd-r-dvd-video-recording | Toon Disney and Boomerang VHS from 2002
 [LONG] 2154 | 4h12 | gundam-wing-endless-waltz_202409 | Gundam Wing Endless Waltz
 [JUNK] 2152 | 6m | capture-a-2431 | Cartoon Network commercials, July 2001

@@ -1,4 +1,4 @@
-# nye (nye): 118 tapes
+# nye (nye): 120 tapes
 # [flags] views | length | archive id | title
 16437 | 54m | PHISH_BIG_CYPRESS_Y2K_NYE | PHISH: BIG CYPRESS Y2K New Years Eve 2000
 6985 | 1h41 | 1982.12.31_MTV_New_Years_Eve_Rock_n_Roll_Ball_December_31st_1982-1983 | MTV: 2nd Annual New Years Eve Rock and Roll Ball (Live)
@@ -31,10 +31,12 @@
 331 | 29m | WCIUChannel26EddieKorosasPolkaPartyNewYearsEveCompleteBroadcast1987 | WCIU Channel 26 Eddie Korosa's Polka Party New Year's Eve ( Complete Broadcast, 1987)
 [LONG] 302 | 6h00 | mtv-2-large-2000 | MTV 2 Large - Carson Daly
 [LONG] 270 | 4h06 | much-new-years-eve-dance-party | MuchMusic New Years Eve Dance Party
+268 | 6m | youtube-Vqv-aY3zgvk | WGN Channel 9 - The Bozo Show - "New Year's Eve Game" (1981)
 265 | 2h42 | mtv-december-31-1982-new-years-rock-and-roll-ball-incomplete | MTV 12/31/82 2ND ANNUAL NEW YEAR'S EVE ROCK AND ROLL BALL ( incomplete) ORIGINAL BROADCAST
 263 | 30m | Main_Street_Soapbox_-_New_Years_Eve | Main Street Soapbox: New Years Eve!!!
 261 | 1h55 | mtv-1991-new-years | MTV's New Year's Eve World Party 1990
 260 | 31m | youtube-Xa8VkJgJUZc | CBS Network - New Year's Eve with Guy Lombardo's Royal Canadians (1978 / 1979) 🥂
+255 | 31m | youtube-QNc7AOZl1Wc | New Year's Eve 1984 News -WLS Channel 7-Eyewitness News at 10pm (Complete Broadcast, 12/31
 [JUNK] 245 | 13m | capture-a-6585 | KNDO/NBC commercials, New Year's Eve 1994 part 1
 215 | 30m | capture-a-9705 | Oprah Winfrey (New Year's Eve 1990)
 188 | 14m | new-years-eve-1999-partial-win-31-12-1999 | New Year's Eve 1999 (partial, WIN, 31-12-1999)

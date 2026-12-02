@@ -248,7 +248,7 @@
 3679 | 29m | stand-by-for-action | Stand By For Action! (2001 UK VHS)
 3659 | 28m | JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv | JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv
 3600 | 1h32 | VJSC_1425B | Apollo 11 Facts Project: Pre-Launch Activities and Launch
-3582 | 6m | closing-to-jay-jay-the-jet-plane-first-flights-and-new-friends-2002-vhs_202008 | Closing To Jay Jay The Jet Plane First Flights And New Friends 2002 VHS
+[SERIES] 3582 | 6m | closing-to-jay-jay-the-jet-plane-first-flights-and-new-friends-2002-vhs_202008 | Closing To Jay Jay The Jet Plane First Flights And New Friends 2002 VHS
 3547 | 36m | episode-06-nasa-hollywood | E06 NASA HOLLYWOOD
 3516 | 17m | DragonLadyTheU-2Tr-1 | Dragon Lady, The: U-2 / TR-1
 3502 | 1h05 | VJSC_1425Q | Apollo 11 Facts: Post Flight Press Conference
@@ -462,7 +462,7 @@
 1616 | 7m | NasaConnect-Ao-MayanAstronomy | NASA Connect - AO - Mayan Astronomy
 1610 | 6m | NASA_Launchpad_Finding_ET_HD | Launchpad: Methane - An Indicator for Life? (Methane4)
 1596 | 9m | Apollo-17_Onboard-Film-Mags_FF.mxf | Apollo-17_Onboard-Film-Mags_FF.mxf
-1596 | 10m | opening-to-stuart-little-2-2002-vhs-true-hq_202302 | Opening to Stuart Little 2 2002 VHS [True HQ]
+[SERIES] 1596 | 10m | opening-to-stuart-little-2-2002-vhs-true-hq_202302 | Opening to Stuart Little 2 2002 VHS [True HQ]
 1587 | 11m | NASA-CantLeaveLowEarthOrbit | "NASA Admits We Can't Leave Low Earth Orbit" (2017) 👨‍🚀
 1587 | 23m | history_of_flight_mans_reach | History of Flight: A Man's Reach Should Exceed His Grasp
 1575 | 7m | NasaConnect-Crash-AldfTesting | NASA Connect - Crash - ALDF Testing

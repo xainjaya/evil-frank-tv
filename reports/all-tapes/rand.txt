@@ -1,4 +1,4 @@
-# Ch 171 Random TV (rand): 682 tapes
+# Ch 171 Random TV (rand): 683 tapes
 # [flags] views | length | archive id | title
 [LONG] 141577 | 5h10 | xxam-maxximized | Xxam Maxximized (1995)
 [LONG] 104912 | 9h52 | the-new-alfred-hitchcock-presents-complete | The New Alfred Hitchcock Presents (1985-1989)
@@ -76,6 +76,7 @@
 [LONG] 8709 | 8h17 | geena-davis-show | The Geena Davis Show (2000)
 [SERIES] 8621 | 1h58 | ojo.media.-aka.-medea.-1984.480p.-vhsrip.-flac.-2.0.x-264-boys-rback-in-town | Yukio Ninagawa's Medea [1984] AKA 王女メディア [Ojo media] - RF Rip
 8606 | 55m | dvd_CBS_Primetime_Cartoons_1-13-84_WOC | CBS Primetime Cartoons 1-13-84 WOC
+8604 | 2h56 | vhs-tape-wgn-three-episodes-of-magnum-pi | VHS Tape - WGN - Three Episodes of Magnum PI
 [LONG] 8533 | 20h44 | Found-VHS-Rips | Found-VHS-Rips
 [LONG] 8437 | 4h11 | Heavy_Metal_2000_Plus_Additional_Network_Television | Heavy Metal 2000 Plus Additional Network Television
 8295 | 15m | capture-a-1380 | Showtime Aerobicise (3/23/1983)
@@ -98,6 +99,7 @@
 7398 | 26m | crashbox_ep1 | Crashbox TV Show - Episode 1
 7290 | 1h42 | Barbra_Streisand_Concort_HBO_1994 | Barbra Streisand Concort HBO 1994
 7289 | 1h34 | doctor-who-the-tenth-planet-2013-animated_202305 | Doctor Who - The Tenth Planet [2013 ANIMATED]
+[LONG] 7207 | 3h23 | 1992.12.05-mtv-headbangers-ball-hosted-by-riki-rachtman-with-stone-temple-pilots | 1992.12.05 - MTV Headbangers Ball - Hosted by Riki Rachtman With Stone Temple Pilots Count
 7182 | 5m | IMG3019_201707 | Brenda the Waitress
 7148 | 1h10 | CBS_Primetime_Cartoons_11-1-89_WOC | CBS Primetime Cartoons 11 1 89 WOC
 7097 | 58m | Goosebumps_Fox_Kids_WOC_1996-01-27 | Goosebumps Fox Kids WOC 1996 01 27
@@ -232,7 +234,7 @@
 4159 | 10m | VCDVCD1534070019745 | Judge David Young (partial), 11/14/2008
 4151 | 2h11 | liquid_television_S03 | liquid_television_S03
 4144 | 47m | America_Undercover_Teen_Killers_A_Second_Chance_HBO_1998-10 | America Undercover Teen Killers A Second Chance HBO 1998 10
-4140 | 7m | opening-and-closing-to-jojos-circus-animal-a-go-go-2005-vhs | Opening and Closing to Jojo's Circus: Animal A Go-Go 2005 VHS
+[SERIES] 4140 | 7m | opening-and-closing-to-jojos-circus-animal-a-go-go-2005-vhs | Opening and Closing to Jojo's Circus: Animal A Go-Go 2005 VHS
 4075 | 31m | bestofelmo1 | Best Of Elmo
 [LONG] 4074 | 5h30 | vhs-tape-1993-tbs-i-love-lucy-episodes-kdlt-nbc-movie-of-the-week-saved-by-the-b | VHS Tape - 1993 - TBS - I Love Lucy Episodes, KDLT - NBC Movie of the Week - Saved by the 
 4073 | 2h47 | the-royal-family-the-complete-1st-series-uk-vhs-1999 | The Royle Family, The Complete 1st Series (UK VHS 1999)
@@ -245,6 +247,7 @@
 3988 | 58m | barney-barneys-super-singing-circus-2000-vhs-rip | Barney: Barney's Super Singing Circus (2000 VHS)
 3985 | 2h59 | 1990.07.07-mtv-headbangers-ball-hosted-by-riki-rachtman-on-the-road-with-winger-july-7th-1990 | 1990.07.07 - MTV Headbangers Ball - Hosted by Riki Rachtman On The Road With Winger - July
 [LONG] 3977 | 6h36 | vhs-tape-1991.01.27-ktvk-super-bowl-xxv-buffalo-bills-vs.-new-york-giants-january-27th-1991 | VHS Tape - 1991.01.27 - KTVK - Super Bowl XXV - Buffalo Bills vs. New York Giants - Januar
+3974 | 1h53 | 1983-02-06-the-monster-club-1981-vincent-price | Cassandra Peterson episode 1983 02 06 The Monster Club (1981 Vincent Price)
 3963 | 1h56 | 23rd-annual-hooters-international-pageant | 23rd Annual Hooters International Pageant
 3949 | 41m | Felicity_S01E01_2002-10-05_0700PM_Incomplete | Felicity S01E01 2002 10 05 0700PM Incomplete
 3947 | 2h24 | jake_effect | The Jake Effect
@@ -253,7 +256,7 @@
 [LONG] 3905 | 9h13 | BLANKVHSRECORDINGSOFFTV | BLANK VHS RECORDING 1989
 3893 | 32m | Claymation_Christmas_Celebration_CBS_WOC_1987-12-21 | Claymation Christmas Celebration CBS WOC 1987 12 21
 3890 | 1h59 | mickeys-fun-songs-lets-go-to-the-circus | Mickey's Fun Songs VHS Collection
-[LONG] 3874 | 12h39 | wbz-6r-phi-1-ju-6g-9-ju-6y-2004-disc-2 | VHS Tape: Unlabeled Maxell T-120 (2004)
+[SERIES,LONG] 3874 | 12h39 | wbz-6r-phi-1-ju-6g-9-ju-6y-2004-disc-2 | VHS Tape: Unlabeled Maxell T-120 (2004)
 3871 | 1h51 | Goof_Troop_TV38_WSBK_And_ABC_WOC_1993-03 | Goof Troop TV38 WSBK And ABC WOC 1993 03
 [SERIES,LONG] 3859 | 14h22 | hardball-complete-series-vhsrip-part-1 | Hardball (1989-90) Complete Series
 [LONG] 3849 | 6h11 | vhs-tape-2016-amc-the-walking-dead-the-three-stooges-the-rookie | VHS Tape - 2016 - AMC - The Walking Dead, The Three Stooges, The Rookie
@@ -379,6 +382,7 @@
 2949 | 2h54 | 1994.00.00-yo-mtv-raps-tape-13-of-14-1994 | 1994.00.00 - Yo! MTV Raps - Tape 13 of 14 - 1994
 [LONG] 2949 | 8h36 | CAPTAlN-T5UBASA-J-MAJID-ARABIC-S3-1997-VENUS | CAPTAlN T5UBASA J (CAPTAlN MAJlD) Arabic dub Season 3 (1997)
 2945 | 56m | LandOfTheKiwi | Land of the Kiwi
+2943 | 1h32 | the-green-slime-old-vhs-recording-from-super-scary-saturday-on-tbs-with-intro-by-al-grandpa-lewis-1 | The Green Slime Old Vhs Recording From Super Scary Saturday On Tbs With Intro By Al Grandp
 2942 | 2h17 | macysthanksgivingdayparade2000 | Macy's Thanksgiving Day Parade 2000 (full)
 2919 | 2h15 | my-vhs-saga-part-3_woc | (My VHS Saga #3) Monstervision Presents: Halloween 3: Season Of The Witch (WOC)
 2898 | 1h54 | 1984-11-25-the-other-1972-john-ritter | Cassandra Peterson episode 1984 11 25 The Other (1972 John Ritter)
@@ -544,6 +548,7 @@
 2283 | 29m | horton-hatches-the-egg-1992 | Horton Hatches the Egg (1992) VHS
 2282 | 1h16 | marx-bros-comedy-classics | THE MARX BROTHERS - COMEDY CLASSICS
 [SERIES,LONG] 2280 | 6h01 | dvd-transfer-25 | DVD Transfer 25 (Mostly from October 1988)
+[SERIES] 2279 | 1h24 | monster-squad-laserdisc-on-vhs-recording | Monster Squad Laserdisc On VHS Recording
 2278 | 2h48 | VHSSciFiAnimationStation241096 | VHS 24-10-96 WOC
 2271 | 2h03 | borat_g4 | Borat on G4, Plaza Sésamo, Various
 2271 | 26m | capture-a-813 | Babes S1-14 "Hello, Dolly"
@@ -627,7 +632,7 @@
 2026 | 1h03 | Lois_and_Clark_ABC_WOC_1994-12-04 | Lois and Clark ABC WOC 1994 12 04
 2026 | 1h56 | TechTV_Screen_Savers_and_Digital_Digs_2003_woc | TechTV Screen Savers and Digital Digs 2003 woc
 [LONG] 2025 | 3h28 | Comedy_Central_Late_Night_Block_1997-10 | Comedy Central Late Night Block 1997 10
-[LONG] 2022 | 5h48 | vhs-tape-wxia-playboy-club-newsbreak-waga-the-new-girl-wsbtv-the-middle-modern-f | VHS Tape - WXIA Playboy Club, Newsbreak - WAGA The New Girl, WSBTV The Middle, Modern Fami
+[JUNK,LONG] 2022 | 5h48 | vhs-tape-wxia-playboy-club-newsbreak-waga-the-new-girl-wsbtv-the-middle-modern-f | VHS Tape - WXIA Playboy Club, Newsbreak - WAGA The New Girl, WSBTV The Middle, Modern Fami
 2014 | 2h55 | 1991.00.00-yo-mtv-raps-tape-06-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 06 of 14 - 1991
 2012 | 2h03 | wb-xena-1 | WB Xena VHS # 1 (WOC)
 2009 | 22m | ray-stevens-amazing-rolling-revue | Ray Stevens Amazing Rolling Revue
@@ -678,7 +683,3 @@
 [LONG] 1856 | 4h08 | 3rd-rock-from-the-sun-wull-and-grace-the-jeff-foxworthy-show-mr.-rock-the-ring-o | 3rd Rock From The Sun Wull And Grace The Jeff Foxworthy Show Mr. Rock The Ring Orlando Nig
 1853 | 2h52 | 1991.00.00-yo-mtv-raps-tape-07-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 07 of 14 - 1991
 [LONG] 1853 | 3h00 | takeshis-castle-woc | takeshi's castle japanese broadcasts w/o/c
-1846 | 22m | Liquid_Television_Episode_22_Master | Liquid Television Episode 22 Master
-1846 | 2h03 | vhs-tape-vh1-classic-direct-tv-queensryche-the-art-of-live-2003-mtv2-vh1-classic | VHS Tape - VH1 Classic - Direct TV - Queensryche - The Art of Live 2003 - MTV2 - VH1 Class
-1843 | 55m | Nova_Kidnapped_By_UFOs_PBS_1996 | Nova Kidnapped By UFOs PBS 1996
-1841 | 56m | SpermWhalesTheRealMobyDick | Sperm Whales : The Real Moby Dick

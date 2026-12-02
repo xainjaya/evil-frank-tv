@@ -1,4 +1,4 @@
-# hosts (hosts): 459 tapes
+# hosts (hosts): 458 tapes
 # [flags] views | length | archive id | title
 145724 | 30m | HannahMinx_Archive | Hannah Minx Archive
 [LONG] 29021 | 4h53 | vts-01-1_20201024 | MTV: Elvira Halloween Special
@@ -9,6 +9,7 @@
 11238 | 1h36 | elvira-mistress-of-the-dark | Elvira Mistress Of The Dark
 [LONG] 10796 | 40h06 | elviras-movie-macabre | Elvira's Movie Macabre (40 PLUS MOVIES)
 7567 | 1h25 | Weird-o-ramaWeird-cast1-Part1TheScreamingSkull | Weird-O-Rama weird-cast #1: The Screaming Skull
+7427 | 2h12 | MonsterVisionBigTroubleInLittleChinaCompletelyEngorgedFS | Monster Vision Big Trouble In Little China Completely Engorged FS
 7131 | 1h23 | FrightmarestheseriesTheHouseonHauntedHill | Frightmares the series - "The House on Haunted Hill"
 [LONG] 6333 | 3h55 | ElviraThrillerVideo05 | Elvira ThrillerVideo - Turn of the Screw, Two Faces of Evil, Silent Scream VHS
 6125 | 1h25 | creatures-from-the-abyss | Creatures From The Abyss
@@ -21,6 +22,7 @@
 [SERIES] 4609 | 2h01 | CUSA19880827 | Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC
 [LONG] 4576 | 3h02 | ElviraThrillerVideo07 | Elvira ThrillerVideo - Thirteenth Reunion, Picture of Dorian Gray
 4446 | 2h40 | ElviraThrillerVideo10 | Elvira ThrillerVideo - Brain That Wouldn't Die, Bucket of Blood
+[LONG] 4382 | 3h43 | ElviraThrillerVideo01 | Elvira ThrillerVideo - Rude Awakening, Visitor From the Grave, Monster Club VHS
 4131 | 11m | GreenHellFootage | Leahy Jr., Tom - Green Hell From The Void, 1973
 4029 | 2h54 | ElviraThrillerVideo13 | Elvira ThrillerVideo - Missile To the Moon, The Mask 3-D
 [SERIES] 4026 | 1h58 | vts-01-1_20201116 | VH1 Top 21 Countdown With Elvira 1991 DVD-R
@@ -30,12 +32,14 @@
 3595 | 2h00 | elvirasmoviestodieforatouchofhope | Elvira's Movies To Die For: A Touch Of Hope (1999)
 3475 | 1h34 | troll-2_202407 | TROLL 2 (1990)
 [SERIES] 3409 | 1h53 | CUSA19890513 | Commander USA - 1989-05-13 - They Still Call Me Bruce (DVD) WOC
+3393 | 2h40 | monster-vision-national-lampoons-european-vacation | Monster Vision 1999 Summer National Lampoons European Vacation
 3342 | 1h49 | ElviraThrillerVideo09 | Elvira ThrillerVideo - Charlie Boy, Guardian of the Abyss
 3260 | 2h00 | ElviraThrillerVideoTheTurnOfTheScrew1974 | Elvira's ThrillerVideo - The Turn Of The Screw
 3195 | 1h30 | elviras-haunted-hills-2001 | Elvira's Haunted Hills 2001
 3102 | 1h34 | frankenstein-1931-house-of-svengoolie | Frankenstein 1931 House Of Svengoolie
 3072 | 1h41 | 1990s-svengoolie-the-forbidden-planet | 1990s Svengoolie The Forbidden Planet
 3015 | 2h21 | monstervision-exorcist | Monstervision with Joe Bob Briggs: The Exorcist
+[SERIES,LONG] 3013 | 11h39 | the-tremors-collection-1990-2020-dvd-rips | THE TREMORS COLLECTION (1990–2020) — DVD RIPS
 2981 | 2h48 | ElviraThrillerVideo04 | Elvira ThrillerVideo - Witching Time, Carpathian Eagle, The House That Bled To Death VHS
 2930 | 1h54 | joe-bob-briggs-monster-vision-maximum-overdrive-media-hoarderz.com | Joe Bob Briggs MonsterVision: Maximum Overdrive [MediaHoarderz.com]
 2867 | 1h37 | TheGhoulVsCountScary | The Ghoul Vs Count Scary
@@ -44,10 +48,14 @@
 2630 | 1h42 | monstervision-critters | Monstervision with Joe Bob Briggs: Critters
 [LONG] 2580 | 33h59 | svengoolie-the-fly-1958-10-25-2025-whodude-33 | SVENGOOLIE THE FLY ( 1958) 10 25 2025 Whodude 33
 [LONG] 2567 | 3h29 | ShockerInternetDriveIn-Week25deadlyDoubleGialloZombies | Shocker Internet Drive In - Week 25: "Deadly Double" Giallo & Zombies
+2544 | 2h19 | monster-vision-christine | 1999 TNT MonsterVision- "Christine" Full Broadcast
 2507 | 2h12 | arachnophobia-1990-house-of-svengoolie | Arachnophobia 1990 House Of Svengoolie
+2478 | 2h56 | the-beast-remastered | Peter Benchley's The Beast - Remastered
 2447 | 1h32 | CommanderUSASimonKingOfTheWitches | Commander USA - Simon King Of The Witches
+2404 | 1h53 | monster-vision-with-joe-bob-briggs-vhs-ice-cream-man-tnt | Monster Vision With Joe Bob Briggs VHS Ice Cream Man TNT
 2364 | 1h42 | svengoolie-tbwcw-1 | (1990s)Svengoolie The Boy Who Cried Werewolf
 2321 | 56m | satvma-Salem_Horror_Festival_2018_presents_Elvira_Mistress_of_The_Dark_30th_Anniversary_at_PEM_10_ | Salem Horror Festival 2018 presents Elvira Mistress of The Dark 30th Anniversary @ PEM 10 
+[SERIES] 2314 | 1h36 | CUSA19881008 | Commander USA - 1988-10-08 - I Married A Monster From Outer Space (DVD) WOC
 [LONG] 2308 | 3h29 | zacherley-03 | Zacherley From the Vaults Volume 3
 2183 | 2h00 | CommanderUSAThreeInTheAttic1968 | Commander USA - Three In The Attic
 2133 | 1h59 | svengoolie-h-3 | 1998 Svengoolie "Halloween III: Season Of The Witch"
@@ -60,6 +68,7 @@
 2005 | 2h03 | the-hills-have-eyes-2-usa-network-8-22-87 | Commander USA - The Hills Have Eyes 2 (08-22-1987) WOC
 1999 | 1h56 | the-valley-of-gwangi-1969-svengoolie | The Valley Of Gwangi 1969 Svengoolie
 1976 | 1h03 | el-proyecto-del-pitufo-enrique-2005 | El Proyecto Del Pitufo Enrique ( 2005)
+1861 | 2h00 | 98-02-7-1-teen-wolf | 1998 TNT MonsterVision "Teen Wolf" Full Broadcast W/O/C
 1855 | 29m | hack-and-ocho-interview | TAPEWORM Z's Hack And Ocho Interview
 1841 | 1h24 | the-loreleys-grasp-1973_202406 | The Loreley's Grasp 1973
 [LONG] 1836 | 3h06 | zacherley-09 | Zacherley From the Vaults Volume 9
@@ -75,6 +84,7 @@
 [LONG] 1572 | 3h00 | c-5-son-of-frankenstein-1939-p-3 | MBC Halloween Fright Fest 5 Double Feature - Son of Frankenstein & Ghost of Frankenstein
 1569 | 2h03 | doktor-sick-program-ep-14-kiss-me-quick-v-639098566-yyzsjxw | Doktor Sick Program Ep 14 Kiss Me Quick V 639098566 YYZSJXw
 1546 | 1h55 | halloween-iii-season-of-the-witch-svengoolie-clean-copy | Halloween III Season Of The Witch Svengoolie Clean Copy
+1539 | 1h30 | CommanderUSAMonsterDemolisher1962 | Commander USA - Monster Demolisher
 1531 | 1h47 | monstervision-children-of-the-corn-2-tv | Monstervision with Joe Bob Briggs: Children Of The Corn 2
 1529 | 29m | Abosormm47BigBirdcage1 | Abosormm 47 Big Birdcage 1
 1525 | 1h56 | mysterious-island-of-beautiful-women-svengoolie | Mysterious Island Of Beautiful Women Svengoolie
@@ -169,6 +179,7 @@
 831 | 1h55 | godzilla-king-of-the-monsters-1956-svengoolie | Godzilla King Of The Monsters 1956 Svengoolie
 824 | 1h36 | godzilla-vs.-kong-svengoolie | Godzilla Vs. Kong Svengoolie
 823 | 1h47 | JoeBobBriggsCorn2 | Joe Bob Briggs Corn 2
+823 | 1h25 | godzilla-king-of-the-monster-tnt-partial-recording | Godzilla, King of the Monsters! - TNT Monstervision Partial Recording - 1998
 822 | 1h21 | curse-of-the-doll-people-1961 | Curse of the Doll People (1961)
 821 | 1h59 | svengoolie-show-150 | Svengoolie Show #150
 820 | 1h29 | the-loch-ness-horror-1981 | The Loch Ness Horror (1981)
@@ -252,6 +263,7 @@
 [LONG] 641 | 3h43 | zacherley-08 | Zacherley From the Vaults Volume 8
 640 | 1h49 | vampire-biker-babes | VAMPIRE BIKER BABES
 639 | 2h07 | house-of-frankenstein-svengoolie | House Of Frankenstein Svengoolie
+638 | 1h33 | devil-fish-1984 | Devil Fish 1984
 [LONG] 637 | 3h56 | 88RequiemForHeavyweightWSMpgII | Requiem For Heavyweight_Weirdness Bad Movie
 637 | 1h58 | house-of-wax-1953-svengoolie | House Of Wax 1953 Svengoolie
 [LONG] 636 | 14h04 | svengoolie-vhs-5 | Svengoolie VHS Recordings 5
@@ -291,6 +303,7 @@
 586 | 1h36 | svengoolie-presents-monster-from-green-hell-rerun-1999 | Svengoolie Presents "Monster From Green Hell" (Re-Run on New Year's Eve 1999)
 584 | 1h37 | frankenstein-meets-the-wolfman-svengoolie | Frankenstein Meets The Wolfman Svengoolie
 584 | 1h56 | the-old-dark-house-1932-svengoolie | The Old Dark House 1932 Svengoolie
+581 | 1h28 | slithis-1985-vhs-rip | SLITHIS 1985 VHS RIP
 579 | 1h09 | nalvara-2022-10-27_elvira-mistress-of-the-dark-1990 | Elvira: Mistress of the Dark (1990)
 578 | 1h41 | dark-waters-1944-jerry-bishop-svengoolie | Dark Waters 1944 Jerry Bishop Svengoolie
 577 | 1h57 | kolchak-the-night-stalker-svengoolie | Kolchak The Night Stalker Svengoolie
@@ -299,6 +312,7 @@
 575 | 1h57 | kolchak-the-night-strangler-svengoolie | Kolchak The Night Strangler Svengoolie
 575 | 1h56 | the-ghost-of-frankenstein-1942-svengoolie | The Ghost Of Frankenstein 1942 Svengoolie
 574 | 1h38 | transylvania-6-5000-1985-svengoolie-clean-copy | Transylvania 6 5000 1985 Svengoolie Clean Copy
+573 | 1h21 | ghoulies-1984_202408 | Ghoulies 1984
 573 | 1h39 | mystery-of-the-wax-museum-svengoolie | Mystery Of The Wax Museum Svengoolie
 571 | 1h45 | amazing-stories-the-movie-ii-1985-aired-1997-svengoolie | Amazing Stories The Movie II 1985 Aired 1997 Svengoolie
 570 | 1h33 | 20-million-miles-to-earth-1957-svengoolie | 20 Million Miles To Earth 1957 Svengoolie
@@ -310,6 +324,7 @@
 565 | 1h37 | rodan-svengoolie | Rodan Svengoolie
 564 | 1h42 | the-old-dark-house-1963-svengoolie | The Old Dark House 1963 Svengoolie
 563 | 36m | MorgusPresentsUnitedWayFundraiser1987WGNOTVNewOrleansLa. | Morgus Presents - United Way Fundraiser
+563 | 1h17 | cellar-dweller-1988 | Cellar Dweller 1988
 563 | 1h42 | drive-in-theater-htth-121788 | Joe Bob's Drive In Theater - HTTH
 562 | 1h40 | billy-the-kid-vs-dracula-svengoolie | Billy The Kid Vs Dracula Svengoolie
 562 | 2h02 | bram-stokers-dracula-1974-svengoolie | Bram Stoker's Dracula 1974 Svengoolie
@@ -385,6 +400,7 @@
 500 | 1h41 | the-deadly-mantis-svengoolie | The Deadly Mantis Svengoolie
 499 | 1h39 | red-planet-mars-svengoolie_202410 | Red Planet Mars Svengoolie
 498 | 1h37 | curse-of-the-undead-svengoolie | Curse Of The Undead Svengoolie
+498 | 1h52 | the-mummy-sven | Svengoolie presents The Mummy (1932)
 497 | 1h36 | the-man-with-nine-lives-svengoolie | The Man With Nine Lives Svengoolie
 496 | 1h46 | creature-feature-war-of-the-colossal-beast | CREATURE FEATURE: War Of The Colossal Beast
 496 | 1h36 | the-medusa-against-the-son-of-hercules-1963-svengoolie | The Medusa Against The Son Of Hercules 1963 Svengoolie
@@ -442,20 +458,3 @@
 457 | 1h06 | castaoca_000442 | 1983 Knott's Halloween Haunt "Elvira" 1st Show: 1st and 2nd Camera Masters
 457 | 1h36 | house-of-horrors-svengoolie | House Of Horrors Svengoolie
 456 | 1h36 | the-twonky-1953-svengoolie | The Twonky 1953 Svengoolie
-455 | 1h36 | zontar-the-thing-from-venus-1967-svengoolie | Zontar The Thing From Venus 1967 Svengoolie
-454 | 1h41 | the-invisible-man-returns-svengoolie | The Invisible Man Returns Svengoolie
-454 | 1h56 | the-land-that-time-forgot-svengoolie | The Land That Time Forgot Svengoolie
-453 | 2h22 | drive-in-theater-robot-monster-brideofthe-monster | Joe Bob's Drive In Theater - RM & BotM
-453 | 1h57 | scream-blackula-scream-svengoolie | Scream Blackula Scream Svengoolie
-453 | 1h35 | vts-01-1_20250302_1841 | Svengoolie Humanoids from the Deep 2001
-452 | 1h34 | the-black-castle-1952-svengoolie | The Black Castle 1952 Svengoolie
-452 | 1h46 | them-svengoolie | Them Svengoolie
-451 | 1h40 | angel-1984-svengoolie | Angel 1984 Svengoolie
-451 | 1h32 | devil-girl-from-mars-1954-svengoolie | Devil Girl From Mars 1954 Svengoolie
-451 | 1h55 | frankenstein-meets-the-spacemonster-1965-svengoolie_202506 | Frankenstein Meets The Spacemonster 1965 Svengoolie
-451 | 1h34 | parents-1989-house-of-svengoolie | Parents 1989 House Of Svengoolie
-451 | 1h33 | the-beast-of-hollow-mountain-1956-svengoolie | The Beast Of Hollow Mountain 1956 Svengoolie
-451 | 1h44 | the-curse-of-frankenstein-svengoolie | The Curse Of Frankenstein Svengoolie
-450 | 2h27 | godzilla-1998-svengoolie_202601 | Godzilla 1998 Svengoolie
-450 | 1h34 | revenge-of-the-creature-svengoolie | Revenge Of The Creature Svengoolie
-450 | 1h36 | the-jungle-captive-1945-svengoolie | The Jungle Captive 1945 Svengoolie

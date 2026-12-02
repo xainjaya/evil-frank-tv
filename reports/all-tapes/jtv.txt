@@ -72,7 +72,7 @@
 6045 | 46m | crossf200105_33sr1280x720 | crossf200105_33sr1280x720
 5916 | 1h11 | iin180916_480 | iin180916_480
 5907 | 1h11 | iin180930_480vol | iin180930_480vol
-5844 | 52m | PILA-1355 | Disney's Aladdin's Arabian Adventures Vol. 1: Aladdin to the Rescue (JP Laserdisc)
+[SERIES] 5844 | 52m | PILA-1355 | Disney's Aladdin's Arabian Adventures Vol. 1: Aladdin to the Rescue (JP Laserdisc)
 [SERIES,LONG] 5829 | 7h01 | eden-of-the-east- | Eden Of The East ( BDRip 1080p AC 3 10bit)
 5749 | 52m | tamori-club-1997-03-28 | Tamori Club 1997-03-28
 [LONG] 5683 | 9h27 | super-doll-licca-chan | Super Doll Licca-chan (1998)
@@ -89,7 +89,7 @@
 [LONG] 5114 | 10h10 | TamagotchiS3 | Tamagotchi! Season 3
 5113 | 2h39 | amurofinallyd3osaka_31n1280x720 | amurofinallyd3osaka_31n1280x720
 5045 | 1h12 | iin180902_low | iin180902_low
-4996 | 30m | PILA-1120 | The New Adventures of Winnie the Pooh: All's Well That Ends Wishing Well (JP Laserdisc)
+[SERIES] 4996 | 30m | PILA-1120 | The New Adventures of Winnie the Pooh: All's Well That Ends Wishing Well (JP Laserdisc)
 [SERIES] 4920 | 58m | undefined_202101 | Ys ~Ys Special Collection~ -All About Falcom- DVD
 [LONG] 4825 | 23h17 | puroresu-hustle | Puroresu HUSTLE
 4820 | 2h46 | sasuke-13 | SASUKE 13 4/6/2004
@@ -107,7 +107,7 @@
 4424 | 1h12 | iin190317_398 | iin190317_398
 4411 | 53m | joshi190311_204_360 | joshi190311_204_360
 4305 | 1h12 | iin190120_480 | iin190120_480
-4286 | 54m | PILA-1168 | The New Adventures of Winnie the Pooh: The Great River Rescue (JP Laserdisc)
+[SERIES] 4286 | 54m | PILA-1168 | The New Adventures of Winnie the Pooh: The Great River Rescue (JP Laserdisc)
 [SERIES,LONG] 4283 | 9h14 | sekai-meisaku-douwa-wow-maerchen-oukoku-toei-animation-series_202409 | Sekai Meisaku Douwa - Wow! Maerchen Oukoku: The Complete Series
 4269 | 1h12 | iin180923_720 | iin180923_720
 [LONG] 4207 | 4h09 | saru-get-you-2nd | Saru Get You ~On Air~ 2nd [Season 2] (RAW)
@@ -118,6 +118,7 @@
 [SERIES,LONG] 4008 | 10h24 | Cardcaptor-Sakura-1998-2000-Clear-Card-2017-Movies-completed | Cardcaptor Sakura — Complete Collection (1998–2000, Clear Card 2017, Movies, 1080p)
 [SERIES] 3974 | 2h57 | shamanic-princess-dvd-062025 | Shamanic Princess: Complete Series [DVD ISO]
 3935 | 44m | GOTW_VOL1 | GUNS OF THE WORLD vol.1 Handguns
+3923 | 1h25 | GoldenNinjaWarriorDVD | Golden Ninja Warrior
 3889 | 1h05 | umi-da-funade-da-niko-niko-pun | Umi Da! Funade Da! Niko Niko, Pun
 [LONG] 3857 | 18h20 | homura-tatsu | Homura Tatsu (1993)
 3840 | 1h12 | iin181007_720 | iin181007_720
@@ -142,7 +143,7 @@
 3487 | 1h12 | iin190203_480 | iin190203_480
 3485 | 1h12 | iin190310_720 | iin190310_720
 [SERIES,LONG] 3469 | 9h34 | welcome-to-the-nhk-complete-collection-dvd-062025 | Welcome to the NHK: The Complete Series [DVD ISO]
-3459 | 49m | PILA-1312 | Winnie the Pooh Learning: Sharing and Caring (JP Laserdisc)
+[SERIES] 3459 | 49m | PILA-1312 | Winnie the Pooh Learning: Sharing and Caring (JP Laserdisc)
 3453 | 1h12 | seigi190316_720 | seigi190316_720
 3448 | 1h42 | iin190303_720 | iin190303_720
 3436 | 53m | joshi180924_720 | joshi180924_720
@@ -180,7 +181,7 @@
 2940 | 1h11 | iin180930_288 | iin180930_288
 2923 | 5m | JOEXTVSignoff91 | TV Asahi Sign Off
 [SERIES] 2884 | 2h59 | sekai-meisaku-douwa-manga-series-the-complete-series-1975-83 | Sekai Meisaku Douwa Manga Series: The Complete Series (1975-83)
-2875 | 53m | PILA-1403 | Aladdin & Jasmine's Moonlight Magic (JP Laserdisc)
+[SERIES] 2875 | 53m | PILA-1403 | Aladdin & Jasmine's Moonlight Magic (JP Laserdisc)
 2874 | 53m | joshi181008_360 | joshi181008_360
 [JUNK] 2859 | 8m | 1980_CM_5_1989_1_13_80s_Japanese_commercials_Part_5_Fuji_TV_January_1989 | 1980年代CM集 (その5) 1989年1月13日/80s Japanese commercials #5 (JOCX-TV, January 1989)
 2852 | 53m | joshi180910_720 | joshi180910_720
@@ -192,7 +193,7 @@
 2750 | 1h12 | iin190127_720 | iin190127_720
 2746 | 1h14 | seigi181006_480 | seigi181006_480
 2743 | 50m | bbc210329_gq35sr1280x720 | bbc210329_gq35sr1280x720
-2735 | 53m | PILA-1357 | Disney's Aladdin's Arabian Adventures Vol. 3: Treasures of Doom (JP Laserdisc)
+[SERIES] 2735 | 53m | PILA-1357 | Disney's Aladdin's Arabian Adventures Vol. 3: Treasures of Doom (JP Laserdisc)
 2732 | 48m | 10-years-with-hayao-miyazaki-ep.-1-ponyo-is-here | 10 Years with Hayao Miyazaki Ep.1「Ponyo Is Here」(2019)
 [LONG] 2720 | 26h34 | BSMangaNight | BSマンガ夜話 - BS Manga Night - NHK
 [JUNK] 2714 | 9m | jpcm30_1982 | 1980年代CM集 (その30) 1982年/80s Japanese commercials #30 (JOEX-TV, 1982)
@@ -214,7 +215,7 @@
 2546 | 1h11 | iin180909_480 | iin180909_480
 2539 | 1h13 | seigi190309_480 | seigi190309_480
 2535 | 1h12 | iin190217_238 | iin190217_238
-2522 | 55m | PILA-1392 | Disney's Aladdin's Arabian Adventures Vol. 5: Magic Makers (JP Laserdisc)
+[SERIES] 2522 | 55m | PILA-1392 | Disney's Aladdin's Arabian Adventures Vol. 5: Magic Makers (JP Laserdisc)
 2507 | 42m | GOTW_VOL3 | GUNS OF THE WORLD VOL. 3
 2504 | 48m | tamori-club-1994-02-04 | Tamori Club 1994-02-04
 2471 | 2h40 | asanama190222_33n1280x720 | asanama190222_33n1280x720
@@ -241,7 +242,7 @@
 2337 | 3h00 | wc180702x_26in640x360 | wc180702x_26in640x360
 2333 | 1h12 | iin181014_720 | iin181014_720
 2303 | 1h13 | seigi190209_480 | seigi190209_480
-2290 | 54m | PILA-1431 | Disney's Aladdin's Arabian Adventures Vol. 7: Sea No Evil (JP Laserdisc)
+[SERIES] 2290 | 54m | PILA-1431 | Disney's Aladdin's Arabian Adventures Vol. 7: Sea No Evil (JP Laserdisc)
 2290 | 1h13 | seigi181027_480 | seigi181027_480
 2283 | 1h14 | seigi180908_480 | seigi180908_480
 2280 | 1h12 | seigi190202_480 | seigi190202_480
@@ -249,7 +250,7 @@
 2273 | 1h11 | iin180923_25n512x288 | iin180923_25n512x288
 [JUNK] 2265 | 7m | 1980_CM_3_1983_1_80s_Japanese_commercials_Part_3_Nippon_TV_January_1983 | 1980年代CM集 (その3) 1983年1月/80s Japanese commercials #3 (JOAX-TV, January 1983)
 2254 | 1h12 | seigi190316_480 | seigi190316_480
-2248 | 54m | PILA-1430 | Disney's Aladdin's Arabian Adventures Vol. 6: The Magic Trap (JP Laserdisc)
+[SERIES] 2248 | 54m | PILA-1430 | Disney's Aladdin's Arabian Adventures Vol. 6: The Magic Trap (JP Laserdisc)
 [JUNK] 2245 | 9m | jpcm35_1980 | 1980年代CM集 (その35) 1980年7月29日/80s Japanese commercials #35 (JOEX-TV, 29/7/80)
 [LONG] 2233 | 4h41 | asanama191231_33s1280x720 | asanama191231_33s1280x720
 2230 | 53m | joshi181015_360 | joshi181015_360
@@ -271,7 +272,7 @@
 2087 | 1h12 | iin190310_396 | iin190310_396
 2085 | 2h06 | 2019.04.28-cpe-catfight-fight-treasure-legend-laugh | CPE - 2019/04/28 - Todoukan x ACF x CPE Golden Week Special Event
 2070 | 24m | 12zonefighter | Zone Fighter Episode 12 (English Subs)
-2065 | 55m | PILA-1391 | Disney's Aladdin's Arabian Adventures Vol. 4: Creatures of Invention (JP Laserdisc)
+[SERIES] 2065 | 55m | PILA-1391 | Disney's Aladdin's Arabian Adventures Vol. 4: Creatures of Invention (JP Laserdisc)
 [SERIES,LONG] 2063 | 5h34 | armitage-iii-ova-and-movie-collection-dvd-052025 | Armitage III: OVA and Movie Collection [DVD ISO]
 2062 | 24m | 08zonefighter | Zone Fighter Episode 08 (English Subs)
 [SERIES,LONG] 2059 | 4h49 | venus-versus-virus-complete-collection-dvd-062025 | Venus Versus Virus: Complete Series [DVD ISO]
@@ -295,13 +296,13 @@
 1969 | 24m | 13zonefighter | Zone Fighter Episode 13 (English Subs)
 [LONG] 1953 | 3h52 | 20240229-r | Visitor 22's Japanese VHS Tape - Complete 4 Hours
 [SERIES,LONG] 1953 | 5h02 | jinki-extend-complete-collection-dvd-062025 | Jinki Extend: Complete Series [DVD ISO]
-1950 | 54m | PILA-1419 | Disney Princess Collection: Ariel's Songs & Stories: Heroes (JP Laserdisc)
+[SERIES] 1950 | 54m | PILA-1419 | Disney Princess Collection: Ariel's Songs & Stories: Heroes (JP Laserdisc)
 1938 | 45m | FoodQuiz2_11_88 | クイズ地球まるかじり/Quiz Chikyu Marukajiri (JOTX-TV, November 1988)
 1937 | 24m | 20zonefighter | Zone Fighter Episode 20 (English Subs)
 1930 | 24m | 23zonefighter | Zone Fighter Episode 23 (English Subs)
 1924 | 1h14 | seigi190216_480b | seigi190216_480b
 1916 | 1h06 | niconico-sm37187539 | ディズニー　アニメフェスティバル４
-1908 | 54m | PILA-1420 | Disney Princess Collection: Ariel's Songs & Stories: Tale of Two Crabs (JP Laserdisc)
+[SERIES] 1908 | 54m | PILA-1420 | Disney Princess Collection: Ariel's Songs & Stories: Tale of Two Crabs (JP Laserdisc)
 1907 | 1h11 | iin190113_544 | iin190113_544
 1906 | 2h09 | hustle17.01.2008hustlehousevol.32 | HUSTLE - 2008/01/17 - HUSTLE House Vol. 32
 1901 | 1h14 | seigi180901 | seigi180901
@@ -380,7 +381,7 @@
 1500 | 2h40 | asanama190927_33fr1280x720 | asanama190927_33fr1280x720
 1498 | 51m | i-tabi.-yume-kibun-jotx-tv-1991 | いい旅・夢気分/Ī Tabi. Yume Kibun (JOTX TV, 1991)
 [LONG] 1495 | 5h38 | httpsarchive.orgdetailsbleach-sennen-kessen-hen-part-2-japanese-tv | Bleach TYBW Part 2: The Separation (Japanese TV Version)
-1487 | 53m | PILA-1314 | Disney Princess Collection: Jasmine's Enchanted Tales: Magic Mask (JP Laserdisc)
+[SERIES] 1487 | 53m | PILA-1314 | Disney Princess Collection: Jasmine's Enchanted Tales: Magic Mask (JP Laserdisc)
 1480 | 52m | i-tabi-yume-kibun-jotx-tv | いい旅・夢気分/I Tabi Yume Kibun (JOTX TV)
 1478 | 2h41 | asanama200529_32sr1280x720 | asanama200529_32sr1280x720
 [LONG] 1472 | 9h21 | nadia-le-secret-de-l-eau-bleue | Nadia The secret of Blue Water - French dub (censored TV version)
@@ -411,6 +412,7 @@
 [LONG] 1339 | 3h57 | fuji-tv-002 | Fuji TV on KTSF 26 San Francisco Window to the World circa 1994 (VHS WOC, with original co
 1337 | 1h12 | iin201004_28sr1280x720 | iin201004_28sr1280x720
 1337 | 1h59 | u-style-20051123-axis | U-STYLE - 2005/11/23 - AXIS
+1329 | 24m | ninja-hattori-kun-1966-tshs-episode-01-fec-2438-d | Ninja Hattori Kun 1966
 [LONG] 1328 | 3h43 | sonic-prime-s01-p01-dual-jpn-eng | Sonic Prime S01 Part 1 (Dual Audio JP-EN, Web)
 1327 | 1h12 | iin190901 | iin190901
 [LONG] 1322 | 3h31 | Animations-by-The-GOAT-VHS-Rips | Animated works by Akira Toriyama (VHS Rips)
@@ -468,6 +470,7 @@
 1149 | 1h00 | jd-09-05-09-12-2004-kakutomi-13-14 | Jd' Star - 2004/09/05+09/12 - Kakutomi 13 & 14
 1143 | 12m | JOAXTVSignoff1982 | JOAX-TV End Of Broadcast Day & Sign Off (8/8/82) - Japanese TV
 1143 | 59m | joshi190924_232_720 | joshi190924_232_720
+[LONG] 1142 | 6h17 | soul-train-on-nhk | Soul Train on NHK
 1141 | 6m | JOCX_Signoff1988 | フジテレビクロージング/Fuji TV Sign Off (1988)
 1134 | 1h13 | seigi190126_480 | seigi190126_480
 1129 | 49m | captain-future-ziv-international-english-dub-remastered | Captain Future / ZIV International English Dub / Remastered [VHS Volume #2]
@@ -683,7 +686,6 @@
 787 | 43m | tvt200712_33s1280x720 | tvt200712_33s1280x720
 786 | 1h13 | iin200719_28sr1280x720 | iin200719_28sr1280x720
 784 | 2h59 | bull-nakano-produce-empress-1-8-2012 | Bull Nakano Produce - 2012/01/08 - EMPRESS
-783 | 1h53 | wkafestivalofmartialartsspecial19971012 | WKA - 1997/10/12 - Festival Of Martial Arts Special
 780 | 1h12 | iin200405 | iin200405
 778 | 1h14 | iin200607 | iin200607
 778 | 1h15 | seigi200718_28sr1280x720 | seigi200718_28sr1280x720
@@ -793,5 +795,3 @@
 [LONG] 694 | 8h58 | igf-genome-12-2010.05.09 | IGF - 2010/05/09 - Genome12
 694 | 59m | joshi191217_244_720 | joshi191217_244_720
 694 | 24m | tamori-club-1998-11-06 | Tamori Club 1998-11-06
-693 | 1h58 | arsion-04-17-1998-starlet-98-487517522-456239306 | ARSION - 1998/04/17 - STARLET 1998
-693 | 2h00 | cozy191224 | cozy191224

@@ -1,6 +1,5 @@
-# Ch 150 Video Game Documentaries (gamedoc): 72 tapes
+# Ch 150 Video Game Documentaries (gamedoc): 71 tapes
 # [flags] views | length | archive id | title
-24416 | 2h32 | history-of-zelda-courtesy-of-zentendo | History of Zelda
 [LONG] 10425 | 12h00 | StellaAt20 | Stella at 20 - An Atari 2600 Retrospective
 [SERIES] 4668 | 1h41 | i-soliti-ignoti-mario-monicelli-1958-b-n-720p | I SOLITI IGNOTI ( Mario Monicelli, 1958 B N 720p)
 4425 | 41m | 20200616_20200616_0151_mamamax_aleph | "This Simulation Game is Linked to a Disturbing Cult." & "The Educational Kid's Game That 
@@ -35,7 +34,7 @@
 [SERIES] 633 | 1h39 | citta-dolente-mario-bonnard-1949-b-n-480p | CITTA' DOLENTE ( Mario Bonnard, 1949 B N 480p)
 582 | 58m | lego-harry-potter-1-4-bonus-disc | LEGO Harry Potter 1-4 Bonus Disc
 551 | 2h16 | youtube-2sttTo5obkE | The COMPLETE History of Shin Megami Tensei: All 50+ Games!
-536 | 57m | tvgamemuseumtaitold | TV Game Museum: History of Video Games Vol. 1 - Taito 1 & 2 (Laserdisc)
+[SERIES] 536 | 57m | tvgamemuseumtaitold | TV Game Museum: History of Video Games Vol. 1 - Taito 1 & 2 (Laserdisc)
 [LONG] 531 | 21h11 | the-story-of-the-last-of-us-the-road-to-the-apocalypse | The Story Of The Last of Us: The Road to the Apocalypse
 529 | 22m | redump-id-51933 | PES 2008 - Pro Evolution Soccer - Behind the Scenes (Europe) (Disc 1)
 [LONG] 521 | 9h53 | RagnarRoxShow | RagnarRox

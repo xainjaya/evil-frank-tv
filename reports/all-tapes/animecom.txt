@@ -1,4 +1,4 @@
-# Ch 60 Anime on TV: Dubs & Broadcasts (animecom): 147 tapes
+# Ch 60 Anime on TV: Dubs & Broadcasts (animecom): 150 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 46088 | 9h02 | loonatics-unleashed | Loonatics Unleashed Complete S01-2 Season 1-2 (2005-2007)
 [SERIES,LONG] 23715 | 10h15 | cyborg-009-1979-01-50-nora-inu-g | Cyborg 009 (1979) Episodes 01-50 [Nora Inu ''G'']
@@ -45,7 +45,6 @@
 352 | 1h15 | jijjjooo | G.I. Joe Sigma 6 - First Strike (2006 Promotional Screener US VHS)
 349 | 2h33 | 4kidstvstrangebuttruemorning | 4kidstv Partial Broadcast featuring Strange but True Morning
 346 | 1h55 | 4kidsshoutouts | 4kidstv Partial Broadcast featuring 4kids Shout Outs
-340 | 1h01 | digimon-digital-monsters-a-new-digitude-2001-full-vhs | Digimon: Digital Monsters: A New Digitude (2001, Full VHS)
 333 | 1h47 | XiaolinShowdownHD | Xiaolin Showdown (HD)
 [LONG] 329 | 10h16 | dragon-ball-z-dbox-vol1 | Dragon Ball Z DBox vol 1 with broadcast audio
 [LONG] 315 | 3h05 | sonic-x-a-super-sonic-hero-vhs | Sonic X - A Super Sonic Hero VHS
@@ -85,6 +84,7 @@
 176 | 22m | one-piece-179-140-collapsing-upper-ruins-the-quintet-for-the-finale-cn-australia-uncut-broadcast | One Piece 179 ( 140) Collapsing Upper Ruins! The Quintet For The Finale! ( CN Australia Un
 175 | 4m | previews-from-dragon-ball-z-trunks-mysterious-youth-1 | Previews from Dragon Ball Z: Trunks Mysterious Youth
 165 | 1h32 | moltar-era-toonami-april-29-1999 | Moltar Era Toonami 04-29-1999 WOC VHS
+[LONG] 161 | 5h08 | blue-fixer-80s-otaku-cyborg.-009.-movie.-1966.by.-meg-9.-sub-ita-eng_202511 | Cyborg. 009 Joe Tempesta / Monster War 1966 (Jap Sub Ita Eng)
 [LONG] 154 | 10h43 | ShamanKingFlowersNaCultura | Shaman King Flowers - Exibição na TV Cultura TVRIP Completo
 [LONG] 154 | 11h09 | collection-ak-video-dragon-ball | Collection AK Video Dragon Ball VF
 153 | 2h09 | cyborg-009-la-legende-des-supers-galactiques | Cyborg 009 La Légende Des Super-Galactiques
@@ -114,7 +114,7 @@
 92 | 54m | gt-special | Dragon Ball GT TV Special
 91 | 23m | dragon-ball-super-ep-104-panda-kids | Dragon Ball Super Universe Survival Saga - EP104 (Panda Kids) [PT-PT]
 84 | 1h03 | z-warriors-prepare-h.-264-flac-senin-fox-sylent-echo | Z Warriors Prepare [ H. 264] FLAC [Re-work - Dragon Ball Z VHS Exclusive]
-77 | 12m | opening-closing-to-yu-gi-oh-ties-of-friendship-2003-vhs | Opening & Closing To Yu Gi Oh! Ties Of Friendship 2003 VHS
+[SERIES] 77 | 12m | opening-closing-to-yu-gi-oh-ties-of-friendship-2003-vhs | Opening & Closing To Yu Gi Oh! Ties Of Friendship 2003 VHS
 76 | 38m | youtube-j7usGwSYKO0 | Dragon Ball Z: Top 15 Funniest Alterations & Censoring - Phelous
 74 | 5m | dragon-ball-super-super-heroi-encerramento-do-filme-no-axn-movies | Dragon Ball Super: Super-Herói - Encerramento Do Filme [AXN Movies, 2026 PT-PT]
 [LONG] 73 | 9h08 | TheBalishChannel-DBZ-Sparking-Zero-2024-10-07 | TheBalishChannel - DRAGON BALL: SPARKING! ZERO｜THE DRAGON BALL GAME WE ALL WISHED FOR! 🟠�
@@ -125,6 +125,7 @@
 64 | 2h22 | bit-me-dragon-ball-2024.09.22 | Bit Me Dragon Ball 2024.09.22
 63 | 42m | dragon-ball-z-filme-11-o-ataque-do-super-guerreiro | Dragon Ball Z - Filme 11 - O Ataque do Super Guerreiro.avi
 63 | 5m | youtube-ytcxXg4PlcU | 「ソニックX　スペシャル・プレビュー」 広告宣伝用非売品ビデオ 2003 SONIC X Special Preview Not For Sale Video cassette
+[SERIES] 62 | 1h49 | ancient-kings-dinosaur-battle-2008 | Ancient Kings Dinosaur Battle 2008 DVD Image
 61 | 24m | yu-gi-oh-battle-city-tv-special | Yu Gi Oh Battle City TV Special
 60 | 5m | dragon-ball-super-universe-survival-saga-anuncio-de-novos-episodio-pandak | Dragon Ball Super Universe Survival Saga - Anúncio de Novos Episódios [Panda Kids]
 [LONG] 56 | 3h27 | dragon-ball-26-the-grand-finals | 21st Martial Arts Tournament Saga
@@ -137,10 +138,12 @@
 50 | 11m | youtube-VSktg-5LjcI | We Need Some Celebrity Guest Stars - Funhaus Comments #144 (Open Haus Edition)
 48 | 2h17 | you-cut-20260621-191006388 | Medabots temporada 1 EP 21 a 25 (FOX KIDS COM COMERCIAIS)
 [LONG] 45 | 9h56 | DragonBallZCNBR | Dragon Ball Z - Cartoon Network Brasil 2006 (TV-Rip)
+[SERIES] 38 | 51m | digimon-tamers-la-batalla-de-los-aventureros-2001-720p-mkv | Digimon Tamers – La Batalla de los Aventureros (デジモンテイマーズ 冒険者たちの戦い) (2001) Doblaje Latino 
 [LONG] 38 | 171h41 | summer-weekend-splash-2025-english-dub | SUMMER WEEKEND SPLASH 2025 ENGLISH DUB weeks 1-13
 31 | 20m | digimon-1x-17-the-crest-of-sincerity | Dejimon 1x17 The_Crest_Of_Sincerity
 [SERIES] 31 | 43m | dragon-ball-a-aventura-mistica-biggs-media-xl-s-2zl-lp-zc-001-480p | Dragon Ball A Aventura Mistica [Biggs]
 31 | 23m | g2tz-dbz-s1e01-guide.mp4_202605 | g2tz-dbz-s1e01-guide.mp4
+[SERIES] 29 | 31m | digimon-tamers-el-expreso-digimon-fugitivo-2002-720p-mkv | Digimon Tamers – El Expreso Digimon Fugitivo (デジモンテイマーズ 暴走デジモン特急) (2002) Doblaje Latino [M
 28 | 1h12 | 2026-10-21-13-04-15 | Dragon Ball - Tournament - Roshi's Request (Uncut) (VHS RIP) (DUBBED)
 25 | 42m | 2025-05-31-digimon-tcg-regional-by-play-tcg-round-07 | [ 2025 05 31] Digimon TCG Regional (by Play TCG!) Round 07
 24 | 42m | dragon-ball-o-castelo-fantastico-biggs-tvrip | Dragon Ball O Castelo Fantastico [Biggs]

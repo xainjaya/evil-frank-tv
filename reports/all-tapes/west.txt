@@ -1,4 +1,4 @@
-# Ch 35 Westerns (west): 682 tapes
+# Ch 35 Westerns (west): 683 tapes
 # [flags] views | length | archive id | title
 515857 | 5h59 | theloneranger_201705 | The Lone Ranger TV Show
 383711 | 49m | Bonanza_-_The_Trail_Gang | Bonanza - The Trail Gang
@@ -223,7 +223,6 @@
 23335 | 27m | MovieSerial-TheLoneRanger1938Chapter01-Hi-yoSilver | Movie Serial - The Lone Ranger (1938) Chapter 01 - Hi-Yo Silver
 23261 | 1h07 | BellsofRosarita | Bells of Rosarita
 23253 | 1h12 | SquawMan | The Squaw Man
-23232 | 1h20 | FightingCaravansGaryCooper | Fighting Caravans ( Gary Cooper)
 23170 | 1h10 | the_stoker | Stoker, The
 23156 | 58m | RustlersHideout | Rustlers' Hideout
 23128 | 56m | go_getem_haines | Go Get'em Haines
@@ -650,7 +649,7 @@
 3219 | 1h30 | woman-they-almost-lynched-1953 | Woman They Almost Lynched 1953 colorized (Joan Leslie)
 3211 | 28m | deepriversavages | The Video Nasty Project: Deep River Savages
 3194 | 28m | blue-eyes-of-the-broken-doll | The Video Nasty Project: Blue Eyes Of The Broken Doll
-3193 | 41m | 2c5915a1bc03256371855fc7693dfcdc | GameCenter CX S05E03 - Bonanza Brothers [Kotaku].flv
+[JUNK] 3193 | 41m | 2c5915a1bc03256371855fc7693dfcdc | GameCenter CX S05E03 - Bonanza Brothers [Kotaku].flv
 3175 | 20h03 | s18-01-the-river-pt-1-freedownloadvideo.net_202303 | s18-01-the-river-pt-1-freedownloadvideo.net
 3171 | 1h29 | SunShinesBright5346 | The Sun Shines Bright
 3157 | 1h39 | chatos-land-1972_202510 | Chato's Land (1972)
@@ -682,3 +681,5 @@
 2906 | 3h50 | vts-05-1_20220111_1955 | RAWHIDE DISK 5
 2905 | 58m | ManFromHellsEdge | The Man from Hell's Edges
 2887 | 1h29 | VenganzaKid | Vengeance
+2882 | 54m | blazing-across-the-pecos-1948 | Blazing Across the Pecos 1948 colorized (Durango Kid)
+2880 | 3h22 | adventures-of-red-ryder | Adventures of Red Ryder 1940 colorized cliffhanger serial (Don 'Red' Barry)

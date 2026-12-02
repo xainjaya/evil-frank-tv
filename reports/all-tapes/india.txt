@@ -347,7 +347,7 @@
 [SERIES] 1493 | 2h05 | kaal-2005-10-bit-hevc-5.1-dolby-digital-cinema-audio | Kaal { 2005} { 10 Bit HEVC} { 5.1 Dolby Digital Cinema Audio}
 [SERIES,LONG] 1491 | 3h25 | sholay-1975-hindi..-directors.-cut.-dv-drip.-480p.-x-264.-aac.-5.1.-arabic.-esubs.-by.juleyano | Sholay ( 1975) Hindi.. Directors. Cut. Dv DRip. 480p. X 264. AAC. 5.1. Arabic. ESubs. BY.j
 [LONG] 1486 | 8h50 | indiainvented | India invented: an exploration of culture and civilisation in historical outline
-1479 | 13m | youtube-mK1DNE0Lhfg | Secret Agent Seeks Revenge On Serial Killer Who Raped And Killed His Fiancée
+[JUNK] 1479 | 13m | youtube-mK1DNE0Lhfg | Secret Agent Seeks Revenge On Serial Killer Who Raped And Killed His Fiancée
 [SERIES] 1471 | 2h39 | aas-paas-1981-hindi.-dv-drip.-480p.-xvi-d.-ac-3.-arabic.-esub.-6-channels.-ex-dt.-by.juleyano | Aas Paas ( 1981) Hindi. Dv DRip. 480p. Xvi D. AC 3. Arabic. Esub. 6 Channels. Ex DT. BY.ju
 1469 | 2h42 | sone-pe-suhaaga-1988-hindi.-dv-drip.-x-264.-ac-3.-arabic.-esub.-5.1.-by.juleyano | Sone Pe Suhaaga ( 1988) Hindi. Dv DRip. X 264. AC 3. Arabic. Esub. 5.1. BY.juleyano
 [SERIES] 1467 | 1h51 | rakta-charitra-2-2010-web-rip-hindi-720p-x-264-aac-5 | Rakta Charitra 2 (2010) Web Rip Hindi 720p X 264 AAC 5

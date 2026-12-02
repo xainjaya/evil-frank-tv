@@ -1,4 +1,4 @@
-# Ch 43 Documentary Films (docmov): 185 tapes
+# Ch 43 Documentary Films (docmov): 187 tapes
 # [flags] views | length | archive id | title
 249140 | 51m | HolyGhostPeople | The Holy Ghost People
 126800 | 27m | Andrew_Hill_at_the_Woodstock_Digital_Media_Festival | Andrew Hill at the Woodstock Digital Media Festival
@@ -19,6 +19,7 @@
 51943 | 1h09 | Laddie_1940 | Laddie
 51522 | 1h36 | piratesofsiliconvalley_201908 | PIRATES OF SILICON VALLEY
 50255 | 1h16 | TheFatMan1951 | The Fat Man (1951)
+45914 | 1h19 | ColossusAndTheHeadhunters | Colossus And The Headhunters
 45123 | 9h57 | BBS.The.Documentary | BBS: The Documentary
 39267 | 22m | introduction-to-the-internet-archive | Introduction to the Internet Archive
 37884 | 1h59 | 20030322-bbs-sheetz | BBS Documentary Interview: John Sheetz
@@ -33,7 +34,6 @@
 25538 | 18h57 | hope2024 | Hackers on Planet Earth (HOPE) 2024
 24981 | 3h35 | TheMoneyMasters1996 | The Money Masters (1996)
 24948 | 1h06 | AnInspectorCalls1954_201508 | An Inspector Calls
-24687 | 3h09 | AaronSwartzMemorialAtTheInternetArchive | Aaron Swartz Memorial at the Internet Archive, Part 1
 24620 | 2h11 | JournalOfRegardless | Journal of regardless
 24606 | 3h41 | DEFCON20Documentary | DEF CON: The Documentary
 24493 | 1h23 | crawling-eye-1958-colorized | The Crawling Eye 1958 colorized (Forrest Tucker)
@@ -62,6 +62,7 @@
 13988 | 43h38 | Woodstock99 | Woodstock 99 Pay-Per-View
 13929 | 6h15 | woodstock-99-deluxe-VHS | Woodstock 99 - Deluxe Edition
 13409 | 1h10 | BigFella | Big Fella
+13356 | 50m | africa_speaks_ipod | Africa Speaks iPod version
 12921 | 1h26 | Hackers_95_Complete_360p | Hackers '95 (Documentary on Hacking) (1995)
 12800 | 1h34 | 23-nichts-ist-so-wie-es-scheint-1998 | 23 Nichts Ist So Wie Es Scheint ( 1998)
 12730 | 1h44 | 1988-Medig-Dokumentation-Hitler-kommt | 1988 - Medig Dokumentation - Hitler Kommt (1h 44m, 720x480)
@@ -69,6 +70,7 @@
 12377 | 24h15 | h2k2video | HOPE - H2K Video
 12366 | 42m | Hackers.Are.People.Too-Documentary-Defcon-2007 | Hackers are People Too (Hacking Documentary) (2007)
 12142 | 1h08 | Congolaise | Congolaise
+11984 | 57m | Jacare_ipod | Jacare
 11857 | 1h54 | physical-donations-webinar | Physical Donations at the Internet Archive - Webinar
 11790 | 58m | AnonymousDocumentaryHowAnonymousHackersChangedTheWorldFullDocumentaryFAECyLvSCHg | How Anonymous Hackers Changed The World (Documentary)
 11686 | 37m | BeginnersGuideToInternet | Beginners Guide To The Internet Starring John Turturro
@@ -112,7 +114,7 @@
 6716 | 1h06 | TheInternetShow_201411 | The Internet Show
 6559 | 35m | introductiontotheinternet95021_1994 | Introduction to the Internet
 6430 | 48m | KillersoftheSea | Killers of the Sea
-6352 | 46m | playboy-after-dark-s02e21-1970-04-16 | Playboy After Dark - S02E21 - Linda Ronstadt, Country Joe & The Fish, Woodstock Highlights
+[JUNK] 6352 | 46m | playboy-after-dark-s02e21-1970-04-16 | Playboy After Dark - S02E21 - Linda Ronstadt, Country Joe & The Fish, Woodstock Highlights
 6318 | 59m | Nerds_2.0.1_-_A_Brief_History_of_the_Internet_-_Part3 | Nerds 2.0.1 - A Brief History of the Internet - Part 3
 6250 | 1h00 | Vietnam_a_Journey_from-War_to_Peace | Vietnam : a Journey from War to Peace
 6214 | 1h26 | Slowdown1985 | Slowdown in Silicon Valley #1

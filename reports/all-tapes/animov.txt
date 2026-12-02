@@ -1,4 +1,4 @@
-# Ch 41 Animated Features (animov): 456 tapes
+# Ch 41 Animated Features (animov): 458 tapes
 # [flags] views | length | archive id | title
 101130 | 1h41 | street-fighter-ii-the-animated-movie-uncensored-1994 | Street Fighter II The Animated Movie UNCENSORED (1994)
 77470 | 19h16 | cmodeal_gmail_Ncc | The Ten Commandments ( 2009) Bible Animated Movie HD
@@ -6,7 +6,7 @@
 36930 | 49m | neo-tokyo-dub_202302 | Neo Tokyo (Eng Dub)
 33590 | 1h09 | TAB_BLoSC | Buzz Lightyear of Star Command: The Adventure Begins
 30266 | 1h16 | heavy-traffic-1973 | Heavy Traffic (1973)
-20201 | 29m | youtube-oTUlIGE1kw4 | Spermageddon: An Animated Movie...About Sp*rm (yes, I'm serious)
+[JUNK] 20201 | 29m | youtube-oTUlIGE1kw4 | Spermageddon: An Animated Movie...About Sp*rm (yes, I'm serious)
 17035 | 1h41 | toonworld-4all-the-donkey-king-2018-720p-dual-audio-web-dl-x-264 | [ Toonworld 4all] The Donkey King ( 2018) 720p Dual Audio WEB DL X 264
 16652 | 2h17 | the-sponge-bob-square-pants-movie-part-15-end-credits | All Animated Movie TV and Parts
 15073 | 1h14 | Valhalla1986AnimatedFilmEnglishLanguageVersion1 | Valhalla ( 1986) Animated Film English Language Version
@@ -150,7 +150,6 @@
 677 | 1h01 | raymond-chandler-27s-22-the-little-sister-22-the-animated-movie-28-cinematic-edition-29 | Raymond Chandler's THE LITTLE SISTER (Animated Movie)
 674 | 1h24 | WTWB-86 | WHEN THE WIND BLOWS (Animated Film, 1986)
 673 | 1h18 | tiny-heroes | Tiny Heroes
-668 | 1h19 | kung-fu-magoo | Kung Fu Magoo (US English Dub, DVDrip)
 663 | 48m | shojo_tsubaki | shojo_tsubaki
 662 | 11m | bcatvma-BCAT_Cinema_Series_-_Shrek_2001 | BCAT Cinema Series: Shrek (2001)
 650 | 1h57 | penguin_highway_movie_2018 | Penguin Highway (2018 Animated Movie)
@@ -188,7 +187,6 @@
 471 | 9m | plamuz-1973 | Plamuz / Stain (1973)
 467 | 1h08 | puss-n-boots-around-the-world-in-80-days-1976 | Puss 'n Boots Around The World In 80 Days (1976) | English, 1080p
 465 | 26m | 107-zootopia-2-facts-you-should-know-channel-frederator-1080p-30fps-h-264-128kbit-aac-english | 107 Zootopia 2 Facts You Should Know | Channel Frederator
-458 | 1h19 | kung-fu-magoo-english | Kung Fu Magoo (English)
 457 | 27m | md-74772-shell-this-is-oil-birth-of-an-oil-field-vwr | "BIRTH OF AN OIL FIELD" 1949 GEORGE PAL ANIMATED FILM FOR SHELL OIL CO. MD74772
 456 | 1h04 | hundhotellet | Hundhotellet (2000)
 450 | 11m | img-4970_202207 | Titles of Animated Feature Films (1937-present)
@@ -456,3 +454,7 @@
 115 | 1h12 | frankky-SnakChat_Ep._6_-_The_SnakChat_Oscars_Special_2025 | SnakChat Ep. 6: The SnakChat Oscars Special 2025
 115 | 11m | southies | Southies (2010)
 115 | 28m | the_turkey_caper | The Turkey Caper (1985) [Original Airing]
+114 | 1h15 | taro-the-dragon-boy-1979-dvdrip | Taro The Dragon Boy (1979, DVDrip) Animated Film
+114 | 30m | the-poisonous-mushroom-animated-film-sott.-it | IL FUNGO VELENOSO (sott. it.)
+113 | 6m | poemfield_no_5 | Poemfield No. 5 (1967)
+112 | 1h47 | NightOnTheGalacticRailroad-1985 | Night On TheGalacticRailroad1985

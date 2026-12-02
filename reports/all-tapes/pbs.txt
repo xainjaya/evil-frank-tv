@@ -28,6 +28,8 @@
 [SERIES,LONG] 156706 | 10h03 | little-bill-complete-series | Little Bill Complete Series
 [SERIES,LONG] 155704 | 9h53 | CyberchaseS1S2 | Cyberchase (Seasons 1-5) (The Nelvana Era)
 [SERIES,LONG] 148661 | 29h45 | beauty-and-the-beast-the-enchanted-christmas-1997-vhs.ia | All Animated VHS and DVD and Blu-ray Movies
+[LONG] 145098 | 10h45 | the-big-comfy-couch | The Big Comfy Couch - TV Series (1992)
+[JUNK] 130785 | 1h01 | snacktimeplaydatevhs | Blue's Room: Snacktime Playdate (2004 VHS)
 [SERIES,LONG] 127089 | 8h56 | hamtaro_complete_series | Hamtaro: The Complete Series
 [SERIES,LONG] 125726 | 10h02 | little-einsteins-dvd-collection-episodes_202409 | Little.Einsteins.DVDRip.Dolby.Digital.AC3-2.0/5.1 Surround.Sound.MKV [EN/FR/ES/ Audio+Subt
 [SERIES,LONG] 124989 | 9h24 | powerpuff-girls-complete-series | Powerpuff Girls (Complete Series)
@@ -233,6 +235,7 @@
 [LONG] 30825 | 4h44 | ipoy143season25 | Season 25
 [SERIES] 30766 | 1h03 | 33195 | Disney's Winnie the Pooh: Seasons of Giving (2003 DVD ISO)
 [SERIES] 30621 | 1h28 | sesame.-street.-presents-follow.that.-bird.-1985.-web-dl.x-264-fgt | Sesame Street Presents Follow that Bird (1985)
+[JUNK] 30520 | 40m | littlebear_snacktimetales2002vhs | Little Bear: Snacktime Tales (2002 VHS)
 [SERIES,LONG] 30477 | 4h55 | the-incredible-adventures-of-wallace-and-gromit-2000-vhs-part-1of-22 | All Animated Movies and TV and Episodes Parts and VHS and DVD Capture Parts
 30414 | 1h48 | nicktoons-halloween_202206 | Nicktoons Halloween
 30323 | 58m | barneyshouse2000vhs | Barney: Come On Over To Barney's House (2000 VHS)
@@ -241,6 +244,7 @@
 [LONG] 29671 | 7h51 | power-rangers-super-megaforce_20221005 | Power Rangers Super Megaforce
 29562 | 1h33 | spike-drink-gang_202206 | Spike Drink Gang 迷魂黨
 [LONG] 29334 | 5h54 | wordgirlseason2 | WordGirl: Season 2
+[JUNK] 29319 | 2h43 | nick-jr-2008-full-tape | Nick Jr. Full Programming (with commercials) - May 16, 2008
 [LONG] 29295 | 5h30 | JJTJPJJMTVSeries | Jay Jay The Jet Plane & Jay Jay's Mysteries - TV Series (1998 - 2001, 2005)
 29282 | 1h00 | 10-years-of-thomas-the-tank-engine-and-friends | Thomas & Friends: 10 Years of Thomas The Tank Engine & Friends (1999 VHS)
 29216 | 2h23 | ipoy143season31 | Season 31
@@ -680,7 +684,3 @@
 [SERIES,LONG] 13070 | 3h55 | dvd-transfer-99 | DVD Transfer 99 (Miscellaneous Obscure Disney Films Dubbed from VHS)
 13059 | 1h39 | 2022-10-26-12-40-40 | Fat Albert 2005 VHS
 [LONG] 13041 | 4h55 | alf-the-animated-series-s2 | ALF: The Animated Series (Season 2)
-12983 | 24m | 7-why-bears-cant-fly | BITBBH Ep 7 Why Bears Cant Fly
-12970 | 1h00 | the-wiggles-ukulele-baby-2011 | The Wiggles Ukulele Baby! (2011)
-12936 | 35m | videoplayback-2021-06-23-t-183508.140 | Thomas & Friends: Better Late Than Never 1991 VHS
-[SERIES] 12923 | 2h01 | btb-bobs-favorite-adventures | Bob the Builder: Bob's Favorite Adventures (2004 DVD ISO)

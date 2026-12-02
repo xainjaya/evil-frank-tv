@@ -1,4 +1,4 @@
-# Ch 16 CBBC & CITV (cbbc): 457 tapes
+# Ch 16 CBBC & CITV (cbbc): 456 tapes
 # [flags] views | length | archive id | title
 [LONG] 699141 | 4h15 | 11May2017 | Steve Rimmer
 [SERIES] 78057 | 2h12 | pingu-the-complete-series-1-and-2-original-audio-version | Pingu - The Complete Series 1 & 2 (Original audio version)
@@ -288,7 +288,6 @@
 231 | 10m | citv-continuity | CITV Continuity
 229 | 36m | rupert-story-video-1988-full-vhs | Rupert: Story Video (1988, Full VHS)
 226 | 29m | cbbc-the-slammer-s-01-e-15 | CBBC The Slammer S01E15
-226 | 59m | dream-street-jumping-jack-2000-carlton-video-vhsrip_202510 | Dream Street: Jumping Jack (2000, Full VHS)
 [SERIES] 226 | 1h21 | project-3_20251006 | Boohbah: Magic (2003 UK DVD)
 [SERIES] 224 | 1h08 | mr-bean-happy-birthday-mr-bean-dvd | Mr Bean: Happy Birthday Mr Bean (2010 UK DVD)
 [LONG] 223 | 3h07 | citv-and-tcc-programmes-from-november-1994_202412 | November 1994 CITV and TCC programmes
@@ -302,7 +301,6 @@
 209 | 23m | rotten-ralph-s-01-e-07-and-10-1998-january-2005-repeat | Rotten Ralph - S01E07 and 10 - 1999 (January 2005 repeat)
 [LONG] 205 | 4h35 | s-03-e-03-fairy-cheese-mother | Boy Girl Dog Cat Mouse Cheese - The Complete Third Season
 204 | 29m | postman-pats-123-1990_202601 | Postman Pat's 123 (1990)
-201 | 17m | dream-street-my-friends-from-dream-street-1999-carlton-video-vhsrip_202510 | Dream Street: My Friends from Dream Street (1999, Full VHS)
 200 | 57m | loket-ivar | Ivor the Engine - Swedish Dub (Loket Ivar)
 200 | 5m | meg-and-mog-pilot | Meg And Mog Pilot (1977)
 196 | 1h38 | playdays-2-on-1-1997-full-vhs | Playdays: 2 on 1 (1997, Full VHS)
@@ -371,7 +369,6 @@
 130 | 29m | cbbc-the-slammer-s-01-e-02 | CBBC The Slammer S01E02
 130 | 2h57 | tiny-tcc-citv-and-nickelodeon-programmes-from-april-1996 | Tiny TCC, CITV and Banana Sandwich from Nickelodeon: 24th 25th and 26th April 1996
 129 | 23m | rescue-robots-episode-9-unexploded-bomb | Rescue Robots Episode 9 Unexploded Bomb
-[SERIES] 129 | 54m | title-02_20251025 | Dream Street: Midnight Monstering (2002 UK DVD)
 [LONG] 128 | 3h37 | june-1999-citv-cbbc-and-other-programmes-damaged-at-end-and-in-parts | June 1999 CITV, CBBC and other programmes (damaged) at end and in parts
 127 | 29m | cbbc-the-slammer-s-01-e-05 | CBBC The Slammer S01E05
 127 | 41m | the-ratties-the-budgie-and-other-stories-1988-full-vhs | The Ratties: The Budgie and Other Stories (1988, Full VHS)
@@ -383,7 +380,6 @@
 [LONG] 122 | 3h02 | childrens-summer-shows-june-and-july-1996 | Children's summer shows from June and July 1996
 [SERIES] 122 | 1h23 | jackanory-the-complete-series-2006 | Jackanory: The Complete Series (2006)
 121 | 1h20 | episode-3_20240315 | Wolf It! Season 4
-120 | 28m | dream-street-2002-platinum-films-vhsrip_202510 | Dream Street: 3 Episodes (2002, Full VHS)
 [LONG] 120 | 4h09 | july-september-and-october-2000-part-one | July, September and October 2000 Part One
 120 | 45m | tots-tv-the-lighthouse-and-other-stories-1995-uk-vhs | Tots TV - The Lighthouse And Other Stories (1995 UK VHS)
 118 | 1h29 | detn-e11-mowl-restoration-v2 | [NEW v3 Restoration] Don't Eat the Neighbours — E12 "Fox Comes to Stay" [Mowl's Restoratio
@@ -454,6 +450,9 @@
 81 | 20m | blue-peter-makes-a-thunderbirds-tracy-island-complete-vhs | Blue Peter Makes A Thunderbirds Tracy Island Complete VHS (My Version)
 81 | 15m | its-fun-to-learn-with-spot-spot-looks-at-opposites-1994 | It's Fun to Learn with Spot: Spot Looks at Opposites (1994)
 80 | 28m | cbbc-the-slammer-s-01-e-12 | CBBC The Slammer S01E12
-[SERIES] 80 | 1h02 | title-13_202509 | The Adventures of Portland Bill: Atmospheric Interference (2007 UK DVD)
 79 | 14m | 09-december-2021-episode-2 | 09 December 2021 Episode 2
 79 | 10m | citv-telly-tots-hilltop-hospital-s01-episode-17-a-perfect-wedding | CITV | Telly Tots: Hilltop Hospital - S01 Episode 17 (A Perfect Wedding)
+79 | 23m | kappatoo-1x-03-time-slime-and-the-tiswas | Kappatoo 1x 03 Time Slime And The Tiswas
+76 | 21m | detn-e2-mowl-restoration | Don't Eat the Neighbours — E2 "Action Rabbit" [Mowl's Restoration]
+76 | 10m | finger-tips-christmas-special-december-2001-december-2003-repeat | Finger Tips - Christmas Special - December 2001 (December 2003 repeat)
+[SERIES,LONG] 76 | 4h13 | rottentrolls-complete-series-1-4 | Roger and the Rottentrolls: Complete Series 1-4

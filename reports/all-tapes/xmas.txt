@@ -1,9 +1,9 @@
-# Ch 80 The Christmas Channel (xmas): 679 tapes
+# Ch 80 The Christmas Channel (xmas): 680 tapes
 # [flags] views | length | archive id | title
 52926 | 54m | rudolph-1993-fhe-vhs | Rudolph The Red Nosed Reindeer 1993 Family Home Entertainment VHS (Full Tape)
 41447 | 30m | frosty-1993-vhs | Frosty The Snowman 1993 Family Home Entertainment VHS (Full Tape)
 40821 | 1h35 | a-christmas-story_202105 | A Christmas Story (VHS)
-38137 | 1h06 | 3944AS | Winnie the Pooh: Special Holiday Edition (Laserdisc)
+[SERIES] 38137 | 1h06 | 3944AS | Winnie the Pooh: Special Holiday Edition (Laserdisc)
 32335 | 55m | santa-claus-is-coming-to-town-1993-vhs | Santa Claus Is Coming To Town 1993 Family Home Entertainment VHS (Full Tape)
 29660 | 8m | santa_claus_punch_and_judy | Santa Claus' Punch and Judy
 [SERIES,LONG] 28276 | 7h56 | twist-time | The Adventures In Odyssey Video Series Collection.
@@ -13,7 +13,7 @@
 20044 | 48m | adisneychristmasgift1982vhsripfsengquincymkt | A Disney Christmas Gift (1982) [VHSRip, FS, Eng] - QuincyMKT
 17599 | 2h00 | A_Christmas_Story_TBS_WOC_1994-11-2x | A Christmas Story TBS WOC 1994 11 2x
 16235 | 28m | GrinchTBSSuperstationAiring | How The Grinch Stole Christmas! [TBS Superstation broadcast, December 1992] [WOC]
-15887 | 53m | PILA-1152 | The New Adventures of Winnie the Pooh: Winnie the Pooh, and Christmas Too (JP Laserdisc)
+[SERIES] 15887 | 53m | PILA-1152 | The New Adventures of Winnie the Pooh: Winnie the Pooh, and Christmas Too (JP Laserdisc)
 15742 | 51m | CHRISTMASCARTOONSANDASSORTEDOTHERS1930s1940s | CHRISTMAS CARTOONS AND ASSORTED OTHERS 1930s1940s
 [LONG] 14158 | 3h08 | remember-my-name-1978-movie | Remember My Name (1978)
 13660 | 56m | Disneys_Sing-Along-Songs_Very_Merry_Christmas_Songs_1994_VHSRip | Disneys Sing-Along-Songs Very Merry Christmas Songs
@@ -48,14 +48,14 @@
 8133 | 27m | ChristmasShopping_201512 | "The Jack Benny Program" Christmas Shopping Show
 8013 | 42m | WhitePowderChristmas | BBC Christmas Tape 1978 - "White Powder Christmas"
 7695 | 48m | the-bear-who-slept-who-christmas-1973-family-home-entertainment-1984 | Full VHS Tape: The Bear Who Slept Who Christmas (1973) - FAMILY HOME ENTERTAINMENT (1984)
-7637 | 36m | PILA-1397 | Disney's Sing Along Songs Vol. 14: Disney's The Twelve Days of Christmas (JP Laserdisc)
+[SERIES] 7637 | 36m | PILA-1397 | Disney's Sing Along Songs Vol. 14: Disney's The Twelve Days of Christmas (JP Laserdisc)
 7539 | 1h24 | Christma1986 | Christmas Buyers Guide 1986
 7486 | 50m | bear-in-the-big-blue-house-a-berry-bear-christmas-2001-avon-vhs | Bear In The Big Blue House: A Berry Bear Christmas (2001 AVON VHS)
 7396 | 59m | FrostyAndFrostyReturnsCBS2004Or2005 | Frosty the Snowman And Frosty Returns CBS 2004 Or 2005 (Local Nashville Station News Chann
 7377 | 46m | the-veggie-tales-christmas-spectacular-1998-pax-airing_202311 | The Veggie Tales Christmas Spectacular! ( 1998 PAX Airing)
 7253 | 1h31 | 1982.12.24_MTV_90_Minutes_on_Christmas_Eve_with_VJ_Nina_Blackwood_December_24th_ | MTV: 90 Minutes on Christmas Eve with VJ Nina Blackwood (December 24th, 1982)
 [JUNK] 7186 | 59m | theyearwithoutasantaclausrankinbassproductions1974 | The Year Without A Santa Claus (ABC Family TV Airing With Commercials)
-7183 | 35m | PILA-1205 | Disney's Sing Along Songs Vol. 5: Disney's Very Merry Christmas Songs (JP Laserdisc)
+[SERIES] 7183 | 35m | PILA-1205 | Disney's Sing Along Songs Vol. 5: Disney's Very Merry Christmas Songs (JP Laserdisc)
 7124 | 30m | vintage-vhs-dr-seuss-how-the-grinch-stole-christmas | [Vintage VHS] Dr. Seuss: How The Grinch Stole Christmas!
 [SERIES] 6937 | 1h00 | winnie-the-pooh-seasons-of-giving-1992-uk-dvd | Winnie the Pooh: Seasons of Giving UK DVD
 6927 | 1h05 | mickeys-magical-christmas-part-00 | Mickey's Magical Christmas (2001 VHS)
@@ -77,7 +77,7 @@
 5608 | 2h10 | youtube--REr9p06-SQ | 서태지 밴드 콘서트 투어 ‘콰이어트 나이트’ ( seotaiji band concert tour 'Quiet Night')
 5606 | 48m | ASpecialSesameStreetChristmas1978 | A Special Sesame Street Christmas
 [SERIES,LONG] 5586 | 3h02 | cbeebies-the-ultimate-christmas-collection-uk-dvd-2007 | CBeebies, The Ultimate Christmas Collection (UK DVD 2007)
-5555 | 6m | opening-and-closing-to-disneys-sing-along-songs-very-merry-christmas-songs-1994-vhs | Opening and Closing to Disney's Sing-Along Songs: Very Merry Christmas Songs 1994 VHS
+[SERIES] 5555 | 6m | opening-and-closing-to-disneys-sing-along-songs-very-merry-christmas-songs-1994-vhs | Opening and Closing to Disney's Sing-Along Songs: Very Merry Christmas Songs 1994 VHS
 [SERIES] 5517 | 1h27 | ghost-stories-for-christmas-2000 | Ghost Stories for Christmas with Christopher Lee (2000) Complete Series
 5504 | 49m | the-wiggles-wiggly-wiggly-christmas-2000-vhs-rip-lyrick-studios-copy | The Wiggles Wiggly, Wiggly Christmas 2000 VHS Rip ( Lyrick Studios Copy)
 5496 | 1h26 | carol-for-another-christmas-1964 | Carol For Another Christmas
@@ -135,14 +135,14 @@
 3654 | 1h06 | a.-christmas.-carol-1969-anmtd-ron-haddrick | A. Christmas. Carol (1969 & 1971 Anmtd)
 [LONG] 3653 | 5h08 | thomasvhsrecreation | UK Thomas The Tank Engine VHS Restored Videos
 3633 | 57m | vintage-vhs-sesame-street-elmo-saves-christmas | [Vintage VHS] Sesame Street: Elmo Saves Christmas
-3628 | 7m | opening-to-dr.-seuss-how-the-grinch-stole-christmas-2000-2001-vhs | Opening To Dr. Seuss How The Grinch Stole Christmas (2000) 2001 VHS
+[SERIES] 3628 | 7m | opening-to-dr.-seuss-how-the-grinch-stole-christmas-2000-2001-vhs | Opening To Dr. Seuss How The Grinch Stole Christmas (2000) 2001 VHS
 3616 | 36m | thomas-and-friends-thomas-christmas-wonderland-2000 | Thomas and Friends: Thomas' Christmas Wonderland (2000) US VHS
 3616 | 51m | tnt-savannah-smiles-incomplete-how-the-grinch-stole-christmas-1993 | VHS Tape - TNT Savannah Smiles (incomplete), How The Grinch Stole Christmas December 1993
 3606 | 30m | vintage-vhs-youre-invited-to-mary-kate--ashleys-christmas-party | [Vintage VHS] You're Invited to Mary-Kate & Ashley's: Christmas Party
 [LONG] 3570 | 13h42 | its-a-bird-its-a-plane-its-superman-subtitled | It's A Bird, It's A Plane, It's Superman: The Musical Archive
 3568 | 53m | vintage-vhs-walt-disney-mini-classics-mickeys-christmas-carol | [Vintage VHS] Walt Disney Mini Classics: Mickey's Christmas Carol
 3559 | 12m | 202889_A_Visit_to_Santa | A Visit to Santa
-3548 | 11m | opening-to-mickeys-once-upon-a-christmas-1999-vhs-true-hq | Opening To Mickey's Once Upon A Christmas 1999 VHS [ True HQ]
+[SERIES] 3548 | 11m | opening-to-mickeys-once-upon-a-christmas-1999-vhs-true-hq | Opening To Mickey's Once Upon A Christmas 1999 VHS [ True HQ]
 [LONG] 3526 | 6h38 | winnie-the-pooh-holiday-collection-vhs | Winnie The Pooh Holiday Collection VHS
 3511 | 59m | JingleballRock20031215KDFWWOC | Jingleball Rock (2003) WOC
 3499 | 47m | winnie-the-pooh-and-christmas-too-1994-vhs | Winnie the Pooh and Christmas Too (Original 1994 VHS)
@@ -182,7 +182,7 @@
 2848 | 47m | a-walt-disney-christmas-1990-vhs | A Walt Disney Christmas (1990 VHS)
 [LONG] 2819 | 6h00 | where-eagles-dare-white-christmas-3179 | Where Eagles Dare White Christmas 3179
 2767 | 25m | baby-songs-christmas | Baby Songs: Christmas
-2761 | 4m | winniethepoohandchristmastoo1997VHSopening60fps | Opening to Winnie The Pooh and Christmas Too 1997 VHS (FULL HD AND 60FPS!!!!!)
+[SERIES] 2761 | 4m | winniethepoohandchristmastoo1997VHSopening60fps | Opening to Winnie The Pooh and Christmas Too 1997 VHS (FULL HD AND 60FPS!!!!!)
 2748 | 1h23 | danvers2002 | Danvers Holiday Party 2002 - Chuck E Cheese
 2741 | 1h05 | vintage-vhs-barney-barneys-night-before-christmas | [Vintage VHS] Barney: Barney's Night Before Christmas
 2706 | 15m | VCDVCD1125420027319 | America's Funniest Home Videos, 12/6/2009 (rerun from 12/9/08), part 1/4
@@ -203,10 +203,10 @@
 2521 | 55m | new-video_20230820 | Episode 87 | The Last Voyage of the Demeter (2023)
 2515 | 35m | 20608_202210 | Spot's Magical Christmas (2000 VHS)
 2514 | 23m | youtube-9pvC7huYUfY | Youtube: 9pvC7huYUfY - George and the Christmas Star ** RARE ** Ripped from VHS
-2467 | 8m | opening-to-mickeys-twice-upon-a-christmas-2004-vhs-true-hq | Opening To Mickey's Twice Upon A Christmas 2004 VHS [ True HQ]
+[SERIES] 2467 | 8m | opening-to-mickeys-twice-upon-a-christmas-2004-vhs-true-hq | Opening To Mickey's Twice Upon A Christmas 2004 VHS [ True HQ]
 2465 | 1h00 | a-very-playhouse-disney-holiday-full-vhs | A Very Playhouse Disney Holiday (Full VHS)
 2458 | 2h16 | grinch-vhs | TBS and WKBD-TV50 December 1989 Blank VHS Recordings
-2452 | 5m | img-8474_202306 | Closing to Yule Be Wiggling 2002 VHS (2003 Reprint)
+[SERIES] 2452 | 5m | img-8474_202306 | Closing to Yule Be Wiggling 2002 VHS (2003 Reprint)
 [SERIES] 2437 | 4m | yt-5s.com-opening-to-jingle-all-the-way-1997-vhs-true-hq-480p | Jingle All the Way 1997 VHS Opening
 2436 | 40m | thomas-christmas-party-video-treasures-re-issue-1995 | Thomas' Christmas Party (Video Treasures Re-Issue, 1995)
 2429 | 1h04 | vhs-22-1997-december-mister-magoos-christmas-carol | VHS #22: Mister Magoo's Christmas Carol on Disney
@@ -228,7 +228,7 @@
 2247 | 24m | vintage-vhs-the-real-story-of-o-christmas-tree | [Vintage VHS] The Real Story of O Christmas Tree
 [LONG] 2231 | 10h14 | Cor.Str.xmas | Cor.Str.xmas
 2214 | 1h13 | beauty-and-the-beast-the-enchanted-christmas-cr-22-hk-vhs | Beauty And The Beast: The Enchanted Christmas (Hong Kong VHS)
-2212 | 7m | img-8145_202306 | Closing to Barney's Night Before Christmas 1999 VHS
+[SERIES] 2212 | 7m | img-8145_202306 | Closing to Barney's Night Before Christmas 1999 VHS
 2211 | 43m | 10b.-james-goes-buzz-buzz-us-vhs-with-thomas-christmas-party-1994_202405 | Thomas & Friends: James Goes Buzz Buzz & Other Thomas Stories (1994 VHS) (V2)
 2200 | 43m | 10b.-james-goes-buzz-buzz-us-vhs-with-thomas-christmas-party-1994 | 10b. James Goes Buzz Buzz (US VHS) (with Thomas' Christmas Party) [ 1994]
 2192 | 19m | Christmas_Is_1971_VHSRip | Christmas Is
@@ -243,7 +243,7 @@
 [SERIES,LONG] 2117 | 3h57 | christmas-with-bob-and-the-crew-dvd-iso | Bob the Builder: Christmas with Bob and the Crew (2003 DVD ISO)
 2106 | 33m | Nuttin_For_Christmas_1990_VHSRip | Nuttin For Christmas
 2095 | 23m | step-by-step-s-03-e-11-christmas-story-woc-airing-dec-2006 | Step by Step S03E11 Christmas Story (ABC Family WOC Airing, Dec 2006)
-2093 | 1h33 | bammargerapresentswherethefuckissanta | Bam Margera Presents Where The Fuck Is Santa?
+[JUNK] 2093 | 1h33 | bammargerapresentswherethefuckissanta | Bam Margera Presents Where The Fuck Is Santa?
 2085 | 41m | thomas-christmnas-party-high-quality-0001 | Thomas & Friends: Thomas's Christmas Party & Other Favorite Stories (1994 VHS) (HIGHER QUA
 2085 | 1h03 | vhs-tape-the-old-grey-whistle-test-at-the-hammersmith-odeon-in-london-england-with-elton-john-1982 | VHS Tape - The Old Grey Whistle Test at the Hammersmith Odeon in London, England with Elto
 2072 | 1h24 | vintage-vhs-rudolph-the-movie | [Vintage VHS] Rudolph The Movie
@@ -256,7 +256,7 @@
 2032 | 57m | vintage-vhs-shining-time-station-tis-a-gift-holiday-special-featuring-thomas-the-tank-engine | [Vintage VHS] Shining Time Station: 'Tis A Gift Holiday Special, Featuring Thomas The Tank
 [LONG] 2031 | 3h50 | beta-56-christmas-news-mash-union | Beta #56: Christmas specials, WBAY 2 news, MASH, 1986 State of the Union
 2030 | 2h05 | happy-christmas-childrens-pre-school-favourites-vhs-uk-1996 | Happy Christmas Children's Pre School Favourites VHS UK (1996)
-2019 | 4m | youtube-63HvDwfVELw | Opening to Jiminy Cricket's Christmas 1990 VHS
+[SERIES] 2019 | 4m | youtube-63HvDwfVELw | Opening to Jiminy Cricket's Christmas 1990 VHS
 [SERIES] 2011 | 33m | christmas.-in.-new.-york.-1991.480p.-ldrip.-flac.x-264-boys-rback-in-town | Christmas In NY (1991) by Tatsuro Yamashita - FM RF LDrip
 1992 | 1h56 | star-wars-holiday-special-bootleg-vhs-1978 | Star Wars Holiday Special Bootleg VHS (1978)
 1988 | 25m | jinglebellfoolindutch | Jingle Bell Foolin (VHS, Dutch)
@@ -273,7 +273,7 @@
 1906 | 26m | vintage-vhs-christmas-cartoons-jingle-bells--other-songs | [Vintage VHS] Christmas Cartoons: Jingle Bells & Other Songs
 1903 | 32m | VaultingEpisode42 | Vaulting - Ernest Goes to Jail
 1901 | 2h04 | p1_20231220 | Merry Christmas, Mr. Lawrence (Full VHS Rip)
-1866 | 8m | opening-closing-to-balto-1996-vhs-true-hq | Opening & Closing to Balto 1996 VHS [True HQ]
+[SERIES] 1866 | 8m | opening-closing-to-balto-1996-vhs-true-hq | Opening & Closing to Balto 1996 VHS [True HQ]
 1862 | 4m | 202708_Billie_Holiday_Special | Billie Holiday Special
 1860 | 52m | AMAHLANDTHENIGHTVISITORS1955 | AMAHL AND THE NIGHT VISITORS 1955
 1850 | 25m | ar_cc172_computer_buying_guide | Computer Buying Guide 1994 - Arabic
@@ -285,7 +285,7 @@
 1806 | 25m | 528816480-mp-4-h-264-aac-hq-4528816480-mp-4-h-264-aac-hq-4 | You're Invited To Mary-Kate & Ashley's Christmas Party
 1803 | 29m | vintage-vhs-christmas-eve-cartoon-collection | [Vintage VHS] Christmas Eve Cartoon Collection
 1800 | 2h55 | vid-20220807-121539 | Delia Smith's Christmas (1994 UK VHS)
-1799 | 10m | img-8465_202306 | Opening to Rolie Polie Olie A Jingle Jangle Holiday 2001 VHS
+[SERIES] 1799 | 10m | img-8465_202306 | Opening to Rolie Polie Olie A Jingle Jangle Holiday 2001 VHS
 1797 | 1h26 | rudolph-the-red-nosed-reindeer-the-movie-1998-complete-vhs-goodtimes | Rudolph The Red Nosed Reindeer The Movie 1998 Complete VHS GoodTimes
 1792 | 37m | childrens-circle-more-stories-for-the-very-young-1992 | Children's Circle: More Stories for the Very Young (1992) VHS
 1785 | 45m | home-for-christmas-with-dolly-parton_202012 | Christmas at Home with Dolly Parton (TV Special) - QuincyMKT
@@ -293,7 +293,7 @@
 1778 | 59m | Ms_Velmas_Most_Incredibly_Magnificent_Christmas_Week | Ms. Velma's Most Incredibly Magnificent Christmas Week (1976)
 1775 | 1h32 | christmas-tree-the-1996-christmas-drama | The Christmas Tree (1996 Christmas Drama)
 [LONG] 1759 | 4h58 | vintage-tv-holiday-specials-halloween-christmas-1996-whbf-wqad | [Vintage TV] Holiday Specials: Halloween, Christmas (1996); WHBF, WQAD
-1758 | 10m | img-2137_202312 | Closing to Mickey's Once Upon A Christmas 2000 VHS
+[SERIES] 1758 | 10m | img-2137_202312 | Closing to Mickey's Once Upon A Christmas 2000 VHS
 1745 | 7m | VHSPreviewsFromNationalLampoonsChristmasVacationWarnerHomeVideoAust1990 | VHS Previews from 'National Lampoon's Christmas Vacation' (Warner Home Video Australia, 19
 1745 | 49m | vintage-vhs-christmas-classics-pinocchios-christmas | [Vintage VHS] Christmas Classics: Pinocchio's Christmas
 1736 | 1h38 | the-waltons-homecoming-a-christmas-story-1971 | The Waltons Homecoming A Christmas Story (1971)
@@ -328,7 +328,7 @@
 1571 | 26m | nestor-the-long-eared-christmas-donkey | Nestor The Long Eared Christmas Donkey
 [SERIES] 1556 | 25m | frosty-the-snowman_202312 | Frosty The Snowman 1969 HD 1080p Full Movie Christmas Movies For Kids
 1549 | 23m | vintage-vhs-golden-books-the-rudolph-frosty--friends | [Vintage VHS] Golden Books: The Rudolph, Frosty & Friends
-1531 | 4m | opening-to-jingle-all-the-way-1997-vhs-true-hq | Opening to Jingle All the Way 1997 VHS [True HQ]
+[SERIES] 1531 | 4m | opening-to-jingle-all-the-way-1997-vhs-true-hq | Opening to Jingle All the Way 1997 VHS [True HQ]
 1512 | 59m | the-league-of-gentlemen-christmas-special-2002-uk-vhs | The League Of Gentlemen Christmas Special (2002 UK VHS)
 1508 | 56m | bear-in-the-big-blue-house-a-very-beary-christmas-2000-uk-vhs | Bear In The Big Blue House A Berry Bear Christmas (2000 UK VHS)
 1501 | 26m | vintage-vhs-christmas-classics-frosty-the-snowman | [Vintage VHS] Christmas Classics: Frosty The Snowman
@@ -340,9 +340,9 @@
 1462 | 48m | the-special-christmas-gift-cdi | The Special Christmas Gift (CDI, 2000)
 1458 | 58m | 13-bob-the-builder-a-christmas-to-remember-sprout-broadcast-2012-goodnight-show-movie-night | Bob The Builder, A Christmas To Remember Sprout Broadcast, 2012 (Found Media/Rare)
 1452 | 1h06 | disney-princess-a-christmas-of-enchantment-full-vhs_202508 | Disney Princess: A Christmas of Enchantment (Full VHS)
-1442 | 8m | img-2141_202312 | Closing to Mickey's Twice a Upon a Christmas 2004 VHS
+[SERIES] 1442 | 8m | img-2141_202312 | Closing to Mickey's Twice a Upon a Christmas 2004 VHS
 1432 | 31m | thechristmastree_201908 | The Christmas Tree
-1429 | 5m | img-2135_202312 | Opening to Mickey's Once Upon a Christmas 2000 VHS
+[SERIES] 1429 | 5m | img-2135_202312 | Opening to Mickey's Once Upon a Christmas 2000 VHS
 1427 | 4m | Chiarastella | Chiarastella
 1425 | 49m | yule-be-wiggling-screener-vhs | The Wiggles: Yule Be Wiggling (Screener VHS)
 1423 | 50m | music-01-1 | Winnie the Pooh and Christmas Too/小熊维尼快乐过圣诞 Mandarin Chinese dub (1999 CAV Publishing Hous
@@ -359,7 +359,7 @@
 1387 | 14m | VCDVCD11394202731953828 | America's Funniest Home Videos, 12/6/2009 (rerun from 12/9/08), part 2/4
 1378 | 27m | 4_20240310 | The Magic School Bus: Holiday Special (2002 VHS Rip)
 [SERIES,LONG] 1376 | 4h02 | OPBYuleLog2002 | Oregon Public Broadcasting Yule Log 2002 (2021 ATSC digital television capture) + DVD-Vide
-1374 | 7m | img-8144_202306 | Opening to Barney's Night Before Christmas 1999 VHS
+[SERIES] 1374 | 7m | img-8144_202306 | Opening to Barney's Night Before Christmas 1999 VHS
 [LONG] 1371 | 5h26 | PhillyVHSHolidayTape1993 | Blank VHS Tape: Harmful Intent, Bob Hope Christmas Special, The Last Fling (1993)
 1367 | 16m | youtube-auxirLnhw3A | The Best Christmas Ever! - brutalmoose
 1360 | 1h33 | the-teddy-bears-picnic-1989_202403 | The Teddy Bears Picnic, Christmas, Rescue and Scare (TV special collection)
@@ -367,7 +367,7 @@
 1328 | 37m | vt-the-toy-that-saved-christmas-vhs-1997-reprint | VT The Toy That Saved Christmas VHS (1997 Reprint)
 1325 | 13m | chi_000061 | World Fair '39, Rose Bowl, Christmas 1939
 1320 | 27m | disney-favorite-stories-mickeys-christmas-carol-1996-vhs_202406 | Disney's Favorite Stories Mickey's Christmas Carol
-1316 | 7m | img-8244 | Opening to The Wiggles Wiggly Wiggly Christmas 2000 VHS
+[SERIES] 1316 | 7m | img-8244 | Opening to The Wiggles Wiggly Wiggly Christmas 2000 VHS
 1313 | 52m | vintage-vhs-we-wish-you-a-merry-christmas | [Vintage VHS] We Wish You A Merry Christmas
 1303 | 47m | 1983-assorted-goof-tapes | 1983 Assorted Goof Tapes
 1297 | 44m | ChristmasInRockefellerCenter1998 | Christmas In Rockefeller Center (1998)
@@ -376,11 +376,11 @@
 1291 | 24m | vintage-vhs-precious-moments-timmys-gift-a-christmas-story | [Vintage VHS] Precious Moments: Timmy's Gift, A Christmas Story
 1284 | 51m | holiday-music-from-toy-trains-christmas-1999-vhs | Holiday Music From Toy Trains & Christmas 1999 VHS
 1283 | 25m | vintage-vhs-the-night-before-christmas | [Vintage VHS] The Night Before Christmas
-1264 | 7m | img-2140_202312 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS
+[SERIES] 1264 | 7m | img-2140_202312 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS
 1261 | 1h25 | barbie-in-the-nutcracker-1998-vhs-orange-vhs-tape | Barbie In The Nutcracker 1998 VHS Orange VHS Tape
 1261 | 48m | pop-goes-christmas-26-12-1982 | Pop Goes Christmas 26 12 1982
-1249 | 4m | img-8148_202306 | Closing to Barney's Christmas Star 2002 VHS
-1243 | 5m | img-8247 | Closing to The Wiggles Wiggly Wiggly Christmas 2002 VHS (HiT Entertainment Reprint)
+[SERIES] 1249 | 4m | img-8148_202306 | Closing to Barney's Christmas Star 2002 VHS
+[SERIES] 1243 | 5m | img-8247 | Closing to The Wiggles Wiggly Wiggly Christmas 2002 VHS (HiT Entertainment Reprint)
 [SERIES] 1240 | 4m | opening-to-santa-vs-the-snowman-2004-vhs-universal-720p | Santa vs. the Snowman 3D 2004 VHS Opening
 1232 | 56m | mumfies-hvite-jul | Britt Allcroft's Magic Adventures Of Mumfie - Mumfies Hvite Jul (Mumfie's White Christmas)
 1228 | 1h16 | 90-xmas | Aidoru Ou Collection #1
@@ -388,14 +388,15 @@
 1227 | 48m | vintage-vhs-walt-disney-jiminy-crickets-christmas | [Vintage VHS] Walt Disney: Jiminy Cricket's Christmas
 [SERIES,LONG] 1209 | 6h06 | dvd-transfer-86 | DVD Transfer 86 (Mostly Week 16 NFL on FOX Lions-Falcons Game)
 1208 | 1h26 | the-magic-snowman-1987-fhe-vhs | The Magic Snowman (1987) (FHE VHS)
-1203 | 25m | opeing-closing-to-how-the-grinch-stole-christmas-vhs-2002-deluxe-edition | Opening & Closing To How The Grinch Stole Christmas VHS (2002 Deluxe Edition)
+[SERIES] 1203 | 25m | opeing-closing-to-how-the-grinch-stole-christmas-vhs-2002-deluxe-edition | Opening & Closing To How The Grinch Stole Christmas VHS (2002 Deluxe Edition)
+1200 | 49m | thegreatbearscaretedesthanksgiving | The Great Bear Scare, Ted E's Thanksgiving (VHS)
 1199 | 1h32 | teletubbies-christmas-in-the-snow-extended-us-version | Teletubbies: Christmas In The Snow ( Extended VHS Version)
-1197 | 4m | you-cut-20250903-202103306 | Opening and Closing to "How The Grinch Stole Christmas" French Canadian 1997 VHS (with Ful
+[SERIES] 1197 | 4m | you-cut-20250903-202103306 | Opening and Closing to "How The Grinch Stole Christmas" French Canadian 1997 VHS (with Ful
 1196 | 27m | 20220529-160527 | How the Grinch Stole Christmas! (MGM/UA Home Video) 1994 VHS.
 [JUNK] 1187 | 27m | 1987WFLD32FoxChicagoCommercialsDuringAChristmasStoryAiring | 1987 WFLD 32 Fox Chicago Commercials During A Christmas Story Airing
-1172 | 8m | img-8206 | Opening to Merry Christmas Teletubbies! Dipsy's & Laa-Laa's Presents 1999 VHS
+[SERIES] 1172 | 8m | img-8206 | Opening to Merry Christmas Teletubbies! Dipsy's & Laa-Laa's Presents 1999 VHS
 1164 | 1h37 | how-the-grinch-stole-christmas-2000-cam-version | How The Grinch Stole Christmas (2000) CAM Version
-1164 | 4m | img-8482_202306 | Opening to Frosty the Snowman 1999 VHS (2000 Reprint)
+[SERIES] 1164 | 4m | img-8482_202306 | Opening to Frosty the Snowman 1999 VHS (2000 Reprint)
 1160 | 22m | dot-and-spots-magical-christmas-adventure-full-vhs | Dot & Spots Magical Christmas Adventure [Full VHS]
 [SERIES] 1158 | 1h39 | dvd-transfer-117 | DVD Transfer 117 (CBN Animation Specials - The Easter Promise and Micah's Christmas Treasu
 1158 | 1h37 | mo-34-s-1973 | Miracle on 34th Street (1973)
@@ -419,17 +420,18 @@
 [SERIES] 1101 | 1h35 | babes-in-toyland-1986-720p | Babes In Toyland ( 1986) 720p
 1096 | 59m | koalabrothersoutbackchristmas | The Koala Brothers Outback Christmas (Playhouse Disney Recording)
 1094 | 1h08 | 11c.-percys-ghostly-trick-us-vhs-video-treasures-first-release-1995 | Percy's Ghostly Trick (US VHS) (Video Treasures first release) [1995]
-1094 | 10m | img-1952_202312 | Opening to Disney Very Merry Christmas Sing Along Songs 2002 VHS
+[SERIES] 1094 | 10m | img-1952_202312 | Opening to Disney Very Merry Christmas Sing Along Songs 2002 VHS
 1088 | 32m | vintage-vhs-frosty-the-snowman-and-other-christmas-cartoons | [Vintage VHS] Frosty the Snowman and other Christmas Cartoons
-1068 | 7m | img-8473_202306 | Opening to Yule Be Wiggling 2002 VHS (2003 Reprint)
+1076 | 23m | vintage-vhs-franklin-franklins-christmas-gift | [Vintage VHS] Franklin: Franklin's Christmas Gift
+[SERIES] 1068 | 7m | img-8473_202306 | Opening to Yule Be Wiggling 2002 VHS (2003 Reprint)
 1066 | 52m | vintage-vhs-year-without-a-santa-claus | [Vintage VHS] Year Without A Santa Claus
 1065 | 43m | bbcthefastshowchristmasspecial1996 | BBC The Fast Show Christmas Special 1996
 [SERIES] 1062 | 31m | lets-sing-and-learn-christmas-sing-alongs-1998-vhs-1080p-60_202311 | Let's Sing And Learn - Christmas Sing-Alongs 1998 VHS 1080p60
 1062 | 25m | nar-grunken-knyckte-julen | När Grunken knyckte julen (How the Grinch Stole Christmas) - Tecknad familjefilm med svens
 1058 | 1h11 | dr.-christmas | Dr. Christmas
 [SERIES] 1056 | 2h18 | teletubbies-christmas-uk-dvd-2000 | Teletubbies, Happy Christmas From The Teletubbies and Teletubbies and the Snow (UK DVD 200
-1053 | 6m | img-8211 | Opening to Teletubbies Christmas in the Snow! It's Snowing! 2000 VHS
-1046 | 9m | img-8147_202306 | Opening to Barney's Christmas Star 2002 VHS
+[SERIES] 1053 | 6m | img-8211 | Opening to Teletubbies Christmas in the Snow! It's Snowing! 2000 VHS
+[SERIES] 1046 | 9m | img-8147_202306 | Opening to Barney's Christmas Star 2002 VHS
 [SERIES] 1041 | 2h07 | gigglebiz_dvd | Gigglebiz: A Gigglebiz Christmas (2015 UK DVD)
 [LONG] 1038 | 7h20 | b-2-scrooge-1951-alastair-sim | Christmas SCROOGE Marathon Part 1
 1036 | 53m | vid-20221014-090203 | Knowing Me Knowing Yule (1996 UK VHS)
@@ -443,8 +445,8 @@
 1023 | 43m | 20220612-004446 | Thomas' Christmas Party and Other Favorite Stories (1994 VHS)
 1022 | 1h22 | frosty-returns-1995-print | The Little Drummer Boy (1989 Print)
 1018 | 25m | richard-scarrys-santa-needs-help-1998 | Richard Scarry's Santa Needs Help! (1998) Sony Wonder VHS
-1013 | 4m | img-7764 | Opening to The Nightmare Before Christmas 1994 VHS
-1013 | 5m | img-8214_202306 | Closing to Teletubbies Christmas in the Snow! The Snow Tubby 2000 VHS
+[SERIES] 1013 | 4m | img-7764 | Opening to The Nightmare Before Christmas 1994 VHS
+[SERIES] 1013 | 5m | img-8214_202306 | Closing to Teletubbies Christmas in the Snow! The Snow Tubby 2000 VHS
 1010 | 27m | drseussvideoclassics-grinch-vhs | Dr. Seuss Video Classics: How The Grinch Stole Christmas! - 1992 VHS
 1009 | 58m | gumbys-holiday-special-vol.-7 | Gumby's Holiday Special Vol. 7
 [SERIES,LONG] 1004 | 4h51 | dvd-transfer-116 | DVD Transfer 116 (Mostly Family Channel Christmas Specials from 1996)
@@ -485,12 +487,12 @@
 887 | 17m | christmas-2002-vhs-home-video | Christmas 2002 ( VHS Home Video)
 [SERIES] 883 | 8m | opening-to-sesame-street-christmas-eve-on-sesame-street-2002-dvd | Opening to Sesame Street: Christmas Eve On Sesame Street 2002 DVD
 880 | 32m | vintage-vhs-goodtimes-the-twelve-days-of-christmas | [Vintage VHS] Goodtimes: The Twelve Days of Christmas
-878 | 8m | img-8188_202306 | Opening to Bear in the Big Blue House A Berry Bear Christmas 2000 VHS
+[SERIES] 878 | 8m | img-8188_202306 | Opening to Bear in the Big Blue House A Berry Bear Christmas 2000 VHS
 878 | 23m | santabears-high-flying-adventure-full-vhs | Santabear's High Flying Adventure [Full VHS]
-877 | 4m | img-8209_202306 | Opening to Merry Christmas Teletubbies! Tinky Winky's & Po's Presents 1999 VHS
+[SERIES] 877 | 4m | img-8209_202306 | Opening to Merry Christmas Teletubbies! Tinky Winky's & Po's Presents 1999 VHS
 868 | 25m | Mumfies-White-Christmas-Screener | Britt Allcroft's Magic Adventures Of Mumfie - Mumfie's White Christmas (1997 Screener VHS)
 867 | 1h40 | CBBCMerryChristmas | Children's BBC Christmas Party
-863 | 6m | opening-and-closing-to-sesame-street-elmo-saves-christmas-1996-vhs | Opening and Closing to Sesame Street: Elmo Saves Christmas 1996 VHS
+[SERIES] 863 | 6m | opening-and-closing-to-sesame-street-elmo-saves-christmas-1996-vhs | Opening and Closing to Sesame Street: Elmo Saves Christmas 1996 VHS
 [SERIES,LONG] 861 | 4h33 | dvd-transfer-191 | DVD Transfer 191 (Miscellaneous 1992 Christmas Special Recordings from Wisconsin)
 860 | 15m | bbci-doctor-who-attackofthegraske | Doctor Who - BBCi - Attack of The Graske - Christmas Day 2005
 860 | 26m | bumpschristmasstory2001ukvhs | Bump's Christmas Story (2001 UK VHS)
@@ -498,20 +500,20 @@
 854 | 1h26 | three_days_2001___570e92822539a | Three Days - Full Movie (2001)
 852 | 25m | kung-fu-panda-holiday-2010_202601 | Kung Fu Panda Holiday ( 2010)
 851 | 2h00 | duro-de-matar-2-1990-espanol-latino-vhs-rip-fullscreen | Duro De Matar 2 ( 1990) Español Latino VHS Rip Fullscreen
-851 | 4m | img-8106_202306 | Opening to Elmo Saves Christmas 1996 VHS
+[SERIES] 851 | 4m | img-8106_202306 | Opening to Elmo Saves Christmas 1996 VHS
 848 | 24m | vintage-vhs-the-berenstain-bears-christmas-tree | [Vintage VHS] The Berenstain Bears: Christmas Tree
 845 | 21m | snowbird_202112 | Snowbird And The Forgotten Christmas
 842 | 43m | james-goes-buzz-buzz-with-thomas-christmas-party | James Goes Buzz Buzz & Other Thomas Stories 1994 VHS With Thomas Christmas Party
 [SERIES,LONG] 840 | 5h45 | dvd-transfer-20 | DVD Transfer 20 (Mostly from December 1997)
 839 | 23m | 47007 | P.J.'s Unfunnybunny Christmas (1994 VHS)
-837 | 4m | img-8105_202306 | Closing to Christmas Eve on Sesame Street 1987 VHS (1995 Reprint)
+[SERIES] 837 | 4m | img-8105_202306 | Closing to Christmas Eve on Sesame Street 1987 VHS (1995 Reprint)
 836 | 1h00 | vintage-vhs-christmas-in-norway-a-timeless-tradition | [Vintage VHS] Christmas in Norway: A Timeless Tradition
 827 | 46m | the-sooty-christmas-show-vhs-1988 | The Sooty Christmas Show (1988 UK VHS)
 823 | 1h41 | new-video_20230529 | Episode 75 | Pet Sematary (1989) [video version]
 822 | 49m | the-honeymooners-1977-christmas-special | The Honeymooners 1977 Christmas Special
 822 | 59m | veggie-tales-classics-the-toy-that-saved-christmas-warner-bros-vhs_202506 | VeggieTales Classics The Toy That Saved Christmas (2002)
-819 | 4m | img-8213 | Opening to Teletubbies Christmas in the Snow! The Snow Tubby 2000 VHS
-819 | 5m | img-8246_202306 | Opening to The Wiggles Wiggly Wiggly Christmas 2002 VHS (HiT Entertainment Reprint)
+[SERIES] 819 | 4m | img-8213 | Opening to Teletubbies Christmas in the Snow! The Snow Tubby 2000 VHS
+[SERIES] 819 | 5m | img-8246_202306 | Opening to The Wiggles Wiggly Wiggly Christmas 2002 VHS (HiT Entertainment Reprint)
 815 | 1h13 | h-2-the-perry-como-christmas-show | Retro Christmas Stocking Stuffers 6 of 8
 [SERIES] 814 | 53m | bob-the-builder-bobs-white-christnas-and-other-stories-uk-dvd-2006 | Bob The Builder, Bob's White Christmas And Other Stories (UK DVD 2006)
 814 | 51m | y-2mate.is-full-vhs-rip-rudolph-the-red-nosed-reindeer-trans-atlantic-video-1988 | Full VHS Rip: Rudolph the Red Nosed Reindeer (1988 Trans-Atlantic Video Print)
@@ -521,7 +523,7 @@
 809 | 1h56 | trapped-in-parradise-1995-vhs-rip | TRAPPED IN PARRADISE 1995 VHS RIP
 804 | 49m | youtube-u5Q1G2XJ0Es | Life is Pain: The Long Kiss Goodnight and how not to do a female action hero
 803 | 1h00 | childrens-christmas-favorites- | Children's Christmas Favourites Volume 1
-801 | 5m | img-7765_202305 | Closing to The Nightmare Before Christmas 1994 VHS
+[SERIES] 801 | 5m | img-7765_202305 | Closing to The Nightmare Before Christmas 1994 VHS
 799 | 34m | william-wegman-fays-12-days-of-christmas-1995 | William Wegman: Fay's 12 Days of Christmas (1995) VHS
 795 | 30m | vintage-vhs-father-christmas-the-busiest-man-in-snow-business | [Vintage VHS] Father Christmas: The Busiest Man In Snow Business!
 [SERIES,LONG] 794 | 3h28 | dvd-transfer-189 | DVD Transfer 189 (Classic Christmas Specials and Family Feud - 2017 Recordings)
@@ -529,6 +531,7 @@
 [SERIES] 788 | 24m | y-2mate.com-the-magic-of-christmas-at-walt-disney-world-usa-pal-vhs-1992-480p | The Magic Of Christmas At Walt Disney World
 787 | 58m | vid-20220428-173817 | The Fast Show: Christmas Special (1997 UK VHS)
 786 | 1h26 | christmas-everyday-tvrip-remastered-1996 | Christmas Everyday 1996 TV Remastered
+785 | 2h30 | son-of-frankenstein-vhs-mkv-encode | Son Of Frankenstein (1939 VHS Rip from AMC) & Incomplete Rip of Santa Claus: The Movie fro
 779 | 17m | 1.-opening-to-mickeys-once-upon-a-christmas-1999-vhs | Lumiere's Once Upon a Christmas (1999 VHS)
 778 | 20m | jeopardy-christmas-1994 | Jeopardy! (December 23, 1994)
 778 | 4m | opening-to-raymond-briggs-the-bear-1998-vhs-360p | Raymond Briggs' The Bear 1998 VHS Opening
@@ -567,7 +570,7 @@
 690 | 1h22 | h-1-the-spirit-of-christmas-mabel-beaton-marionettes-1950 | Retro Christmas Stocking Stuffers 8 of 8
 [SERIES] 689 | 1h19 | casper.mkv-480p | Casper’s Haunted Christmas (Valencian dub, 2000)
 686 | 32m | the-nightmare-before-christmas-j.-b.-eagle-style-part-01-this-is-halloween | The Nightmare Before Christmas (J.B. Eagle Style) (1994 VHS)
-685 | 4m | img-8245 | Closing to The Wiggles Wiggly Wiggly Christmas 2000 VHS
+[SERIES] 685 | 4m | img-8245 | Closing to The Wiggles Wiggly Wiggly Christmas 2000 VHS
 684 | 43m | kate-bush-1979-christmas-bbc-tv-special | Kate Bush - 1979 - BBC TV Christmas Special with Peter Gabriel - HD Upscale Remaster
 684 | 29m | my-little-rainbow-christmas-special-1996-uk-vhs... | My Little Rainbow: Christmas Special (1996 UK VHS)
 681 | 42m | christmas-1990 | Christmas 1990 (VHS Home Video)
@@ -579,7 +582,7 @@
 673 | 37m | teletubbies-merry-christmas-teletubbies-vol-2-tinky-winky | Teletubbies Merry Christmas, Teletubbies! Vol 2 Tinky Winky
 668 | 23m | 2025-06-29-22-08-22 | 1994 The Bears Who Saved Christmas Christopher & Holly VHS Toys R Us
 668 | 1h40 | vintage-vhs-a-bing-crosby-christmas | [Vintage VHS] A Bing Crosby Christmas
-661 | 8m | img-1956_202312 | Closing to How the Grinch Stole Christmas 2001 VHS
+[SERIES] 661 | 8m | img-1956_202312 | Closing to How the Grinch Stole Christmas 2001 VHS
 [LONG] 654 | 3h02 | 3-hours-of-win-television-halfway-across-the-galaxy-and-turn-left-the-saddle-club | 3 Hours Of WIN Television (Halfway Across The Galaxy And Turn Left, The Saddle Club)
 654 | 26m | how-the-grinch-stole-christmas-1995-vhs-video-treasures-print | How The Grinch Stole Christmas 1995 VHS (Video Treasures Print)
 651 | 47m | the.-dukes.-of.-hazzard-s-03-e-10-the-great-santa-claus-chase | The Dukes of Hazzard S03 E10 The Great Santa Claus Chase
@@ -589,14 +592,14 @@
 645 | 30m | the-grinch-the-cat-in-the-hat-2000 | BVHV Dr. Seuss The Grinch Grinches The Cat In The Hat VHS📼2000
 645 | 31m | vintage-vhs-christmas-at-biltmore-estate | [Vintage VHS] Christmas at Biltmore Estate
 [LONG] 644 | 3h03 | eloise-at-christmastime-no-ads | Eloise At Christmastime VHS
-643 | 9m | img-1955 | Opening to How the Grinch Stole Christmas 2001 VHS
-639 | 10m | openingtochristmaswiththekranksusvhs | Opening to Christmas with the Kranks US VHS
+[SERIES] 643 | 9m | img-1955 | Opening to How the Grinch Stole Christmas 2001 VHS
+[SERIES] 639 | 10m | openingtochristmaswiththekranksusvhs | Opening to Christmas with the Kranks US VHS
 [JUNK] 638 | 14m | capture-a-4614 | KCTV/CBS commercials, Christmas Day 2001 part 1
 [LONG] 637 | 3h25 | a-merry-mickey-celebration | A Merry Mickey Celebration 2003
 633 | 1h28 | undercover-christmas-2003 | Undercover Christmas - Jamie Gertz, Tyne Daly
 631 | 32m | 9167Dynamite5ChristmasShow_Avg15MbpsVBR | Dynamite [Christmas Show]
 630 | 46m | mickeys-once-upon-a-christmas-part-01 | Mickey's Once Upon a Christmas (1999 VHS)
-630 | 8m | opening-to-dr.-seuss-how-the-grinch-stole-christmas-canadian-vhs-2001 | Opening To Dr. Seuss' How The Grinch Stole Christmas (Canadian VHS; 2001)
+[SERIES] 630 | 8m | opening-to-dr.-seuss-how-the-grinch-stole-christmas-canadian-vhs-2001 | Opening To Dr. Seuss' How The Grinch Stole Christmas (Canadian VHS; 2001)
 623 | 39m | new-video_20230522 | The Blob-a-Thon Episode 3 | The Blob (1988) [video version]
 622 | 41m | alabastars-story | Alabaster's Song
 [JUNK] 618 | 14m | youtube-yjDKbEhMlx0 | ABC Network - The Year Without a Santa Claus - KTXS-TV (Commercial Breaks & Excerpts, 12/9
@@ -607,11 +610,11 @@
 [LONG] 611 | 5h36 | thanksgiving-christmas-specials | Christmas Specials
 611 | 41m | thomas-christmas-party-other-favorite-stories-custom-rs-us-vhs-tape | Thomas' Christmas Party & Other Favorite Stories | Custom RS-US VHS Tape
 610 | 51m | bob-the-builder-bobs-white-christmas-2001_202603 | Bob The Builder: Bob's White Christmas (2001 VHS)
-604 | 4m | img-8104 | Opening to Christmas Eve on Sesame Street 1987 VHS (1995 Reprint)
+[SERIES] 604 | 4m | img-8104 | Opening to Christmas Eve on Sesame Street 1987 VHS (1995 Reprint)
 601 | 29m | christmasorange | The Christmas Orange (ABC Family Airing)
 600 | 1h02 | 84-christmas-pageant | John Martins Christmas Pageant (SAS-10, 1984)
 598 | 26m | Why_Christmas_Tress_Arent_Perfect_-_The_Story_of_Small_Pine_1990_VHSRip | Why Christmas Tress Arent Perfect - The Story of Small Pine
-598 | 4m | img-1885_202312 | Opening to Thomas' Christmas Wonderland & Other Thomas Adventures 2000 VHS
+[SERIES] 598 | 4m | img-1885_202312 | Opening to Thomas' Christmas Wonderland & Other Thomas Adventures 2000 VHS
 597 | 58m | a-christmas-carol-bbc-1977 | A Christmas Carol (BBC 1977)
 592 | 50m | berrybearchristmas_20230814_2310 | A Berry Bear Christmas VHS
 [JUNK] 590 | 15m | capture-a-4995 | KIMA/CBS commercials, Christmas Eve 1996 part 1
@@ -620,13 +623,13 @@
 588 | 1h59 | the-christmas-list-1997-fox-family-broadcast | The Christmas List ( 1997) Fox Family Broadcast
 585 | 1h59 | vintage-tv-the-nutcracker-with-ads-2004-12-24-wgn | [Vintage TV] The Nutcracker (with Ads) 2004-12-24 (WGN)
 584 | 46m | a-walt-disney-christmas-vhs-rip | A Walt Disney Christmas ( VHS Rip)
-583 | 5m | openingtoachristmasstoryusvhs | Opening to A Christmas Story US VHS
+[SERIES] 583 | 5m | openingtoachristmasstoryusvhs | Opening to A Christmas Story US VHS
 583 | 46m | vintage-vhs-the-secret-world-of-santa-claus-volume-1 | [Vintage VHS] The Secret World of Santa Claus, (Volume 1)
-581 | 4m | img-1769_202312 | Opening to Santa Claus Is Comin' to Town 2001 VHS (2002 Reprint)
+[SERIES] 581 | 4m | img-1769_202312 | Opening to Santa Claus Is Comin' to Town 2001 VHS (2002 Reprint)
 579 | 2h01 | c-the-carpenters-a-christmas-portrait-1978 | Retro Christmas Stocking Stuffers 2 of 8
 573 | 25m | dr.-seuss-grinch-night-sing-along-classics-vhs | Dr. Seuss Grinch Night Sing Along Classics VHS
 573 | 33m | three-wishes-1.9 | Three Wishes - Amy Grant
-572 | 14m | img-3520_202312 | Opening and Closing to Rocko's Modern Life: Rocko's Modern Christmas 1998 VHS (Lyrick Stud
+[SERIES] 572 | 14m | img-3520_202312 | Opening and Closing to Rocko's Modern Life: Rocko's Modern Christmas 1998 VHS (Lyrick Stud
 570 | 48m | johnny-cash-family-1978-christmas-show | Christmas 1978 With Johnny Cash & Family
 569 | 41m | the-wiggles-wiggly-wiggly-christmas-1997-restoration | The Wiggles - Wiggly, Wiggly Christmas (1997 Restoration)
 564 | 23m | the-twelve-days-of-christmas-1997-uk-vhs | The Twelve Days Of Christmas (1997 UK VHS)
@@ -634,10 +637,10 @@
 563 | 23m | mr.-bills-christmas-special | Mr. Bill's Christmas Special
 561 | 1h00 | sesame-street-elmo-saves-christmas-vhs-1996-disney-version | Sesame Street Elmo Saves Christmas VHS 1996 (Disney Version)
 557 | 26m | NutcrackerAnime | Nutcracker anime 1991
-556 | 5m | img-1765_202312 | Opening to Santa Claus Is Comin' to Town 1993 VHS (1994 Reprint)
+[SERIES] 556 | 5m | img-1765_202312 | Opening to Santa Claus Is Comin' to Town 1993 VHS (1994 Reprint)
 556 | 27m | vintage-vhs-christmas-sing-a-long | [Vintage VHS] Christmas Sing-A-Long
 555 | 55m | teletubbies-merry-christmas-teletubbies-vol-1-dipsy | Teletubbies Merry Christmas, Teletubbies! Vol 1 Dipsy
-549 | 17m | mouac_1999usvhsop | Opening to Mickey's Once Upon A Christmas (US VHS, 1999)
+[SERIES] 549 | 17m | mouac_1999usvhsop | Opening to Mickey's Once Upon A Christmas (US VHS, 1999)
 547 | 26m | vintage-vhs-christmas-puppies-howdy-dowdy-christmas-bobbys-puppy-show-making-elves | [Vintage VHS] Christmas Puppies, Howdy Dowdy Christmas, Bobby's Puppy, Show Making Elves
 544 | 59m | cheech-chong-mtv-1985 | Cheech & Chong: MTV Christmas Eve, 1985
 544 | 9m | mallsantadecember1990 | Mall Santa December, 1990
@@ -646,7 +649,7 @@
 539 | 2h55 | NightTracksChristmasSegment1221221990 | Night Tracks Christmas Segment 12 21 22 1990
 538 | 9m | disneyland-christmas-spectacular-vhs-opening | Disneyland Christmas Spectacular VHS Opening
 [SERIES] 538 | 1h59 | dvd-6839-kate-bush-eat-the-video-1978-1993-disc-1 | DVD-6839 - Kate Bush - Eat The Video 1978-1993 - Disc 1
-536 | 8m | beauty-and-the-beast-the-enchanted-christmas-special-edition-2002-vhs-opening | Opening to Beauty and the Beast: The Enchanted Christmas: Special Edition 2002 VHS
+[SERIES] 536 | 8m | beauty-and-the-beast-the-enchanted-christmas-special-edition-2002-vhs-opening | Opening to Beauty and the Beast: The Enchanted Christmas: Special Edition 2002 VHS
 536 | 49m | thomas-the-tank-engine-thomas-christmas-party-japanese-rental-vhs-1991 | Thomas The Tank Engine: Thomas' Christmas Party (Japanese Rental VHS, 1991)
 535 | 1h29 | man-in-the-santa-claus-suit-1979 | The Man In The Santa Claus Suit - Fred Astaire
 [LONG] 532 | 4h39 | beta-51-1987-macys-thanksgiving-day-parade-the-night-they-saved-christmas | Beta #51: 1987 Macy's Thanksgiving Day Parade, The Night They Saved Christmas
@@ -656,7 +659,7 @@
 527 | 34m | disney-sing-along-songs-the-twelve-days-of-christmas-1993-1994-vhs | Disney Sing Along Songs The Twelve Days Of Christmas (1993) [1994 VHS]
 [LONG] 527 | 3h28 | j-hollywood-palace-christmas-show-with-bing-crosby | Retro Christmas Stocking Stuffers 3 of 8
 527 | 26m | vintage-vhs-christmas-classics-the-little-drummer-boy | [Vintage VHS] Christmas Classics: The Little Drummer Boy
-526 | 4m | img-8242 | Opening to Rudolph the Red-Nosed Reindeer 1993 VHS
+[SERIES] 526 | 4m | img-8242 | Opening to Rudolph the Red-Nosed Reindeer 1993 VHS
 522 | 32m | vintage-vhs-rudolph-the-red-nosed-reindeer-christmas-dream-snow-magic-candytown | [Vintage VHS] Rudolph The Red Nosed Reindeer; Christmas Dream; Snow Magic; Candytown
 522 | 35m | vintage-vhs-silent-night-with-jose-carreras | [Vintage VHS] Silent Night with Jose Carreras
 [SERIES] 521 | 1h46 | dvd-6670-shirley-temple-storybook | DVD-6670 - Shirley Temple's Storybook
@@ -671,11 +674,9 @@
 511 | 26m | vintage-vhs-rudolph-the-red-nosed-reindeer-christmas-comes-but-once-a-year-christmas-toyshop | [Vintage VHS] Rudolph The Red-Nosed Reindeer; Christmas Comes But Once A Year; Christmas T
 [LONG] 510 | 3h45 | kmjs-gma-xmas-special-12162018.-3gp | GMA broadcast (December 16, 2018)
 510 | 41m | thomas-christmas-party_202605 | Thomas the Tank Engine & Friends: Thomas' Christmas Party & Other Favorite Stories (1994 V
-509 | 4m | img-1880_202312 | Opening to Thomas' Christmas Party & Other Favorite Stories 1994 VHS
+[SERIES] 509 | 4m | img-1880_202312 | Opening to Thomas' Christmas Party & Other Favorite Stories 1994 VHS
 508 | 1h00 | Vamos_Luna_Especial_de_Navidad_Transmision_de_Canal_IPe_Peru_25-12-2023_TVRIP | Vamos Luna! | Especial de Navidad | Transmisión de Canal IPe (Perú, 25-12-2023) (TVRIP)
 507 | 1h19 | christy-santas-first-female-reindeer-1996 | Christy: Santa's First Female Reindeer (1996)
 506 | 52m | vintage-vhs-christmas-classics-santa-claus-is-coming-to-town | [Vintage VHS] Christmas Classics: Santa Claus Is Coming To Town
 504 | 2h16 | 1987.11.27-jethro-tull-at-the-cobo-arena-in-detroit-mi-audience-recording-camcorder | 1987.11.27 - Jethro Tull at the Cobo Arena in Detroit, MI [Audience Recording][Camcorder][
 501 | 1h37 | 01-the-star-wars-holiday-special-50fps-upgraded | 01 The Star Wars Holiday Special 50fps (upgraded+)
-497 | 12m | 1578Ageistheragegussayer | Holiday Footage
-496 | 2h30 | 001-merril-mc-kay-xmas-concerts | Manitoba Home Movie Archives - Donated and Filmed by Merril & Rick MacKay

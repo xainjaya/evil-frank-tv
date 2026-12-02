@@ -1,4 +1,4 @@
-# Ch 172 Lost Media (lost): 457 tapes
+# Ch 172 Lost Media (lost): 456 tapes
 # [flags] views | length | archive id | title
 [LONG] 75887 | 8h17 | TheXsNearlyComplete | The X's
 [LONG] 13144 | 17h25 | mortdowneyjrcollection | The Morton Downey Jr Show
@@ -66,6 +66,7 @@
 2144 | 1h38 | casper-audio-catala | Casper and Friends (Catalan dub, 1992)
 2113 | 1h33 | dkd-1995 | Das Duell II (1995)
 2003 | 50m | polly-pocket-lunar-eclipse-n-2-cool-at-the-pocket-plaza-2004-2005 | Polly Pocket: Lunar Eclipse + 2 Cool At The Pocket Plaza
+1952 | 29m | sesame-street-cookie-monsters-best-bites-1995-vhs | Sesame Street Cookie Monster's Best Bites 1995 VHS
 1925 | 23m | you-cut-20221009-220328922 | PBS Kids Sprout - Thomas & Friends/Chloe's Closet (From 2011)
 1907 | 2h31 | the-legend-of-zelda-o-elo-perdido-dublado | The Legend of Zelda - The Animation ( Dublado) PT - BR
 [SERIES] 1866 | 1h10 | my.-scene.-goes.-hollywood.-the.-movie.-2005.-dvdrip | MyScene Goes Hollywood: The Movie
@@ -75,10 +76,12 @@
 [SERIES,LONG] 1803 | 8h59 | Gavilan | Gavilan NBC 1982 Full Series Episode 1-10
 1797 | 29m | sesame-street-big-bird-sings-1995-vhs | Sesame Street Big Bird Sings 1995 VHS
 1764 | 50m | dww-baseball-fever-1979 | Baseball Fever - October 14, 1979 - Disney's Wonderful World Original Broadcast
-[LONG] 1755 | 4h59 | nukie-laserdisc | Nukie (1987) LaserDisc
+[SERIES,LONG] 1755 | 4h59 | nukie-laserdisc | Nukie (1987) LaserDisc
+[JUNK] 1724 | 29m | az_recorder_20230501_195714 | Gabby Dollhouse Nick Jr. Full Programming (with commercials)
 1721 | 24m | sakura-wars-tv-ep9-alternate-cut | Sakura Wars TV - EP9 Alternate Cut
 1659 | 50m | badapplequbo | QUBO NBC Larry-Boy and the Bad Apple 2-Parter (Both Episodes)
 [SERIES,LONG] 1617 | 10h22 | the-rousters-1983 | The Rousters (1983) Complete Series
+1583 | 23m | hit-man-february-7-1983 | Hit Man (February 7, 1983)
 1565 | 21m | vhs-rickys-room-treasure-hunt-lost-media | Ricky's Room - Episode 25 - Treasure Hunt - LOST MEDIA
 1552 | 48m | kangaroddy | Adventures with Kanga Roddy (1998-2000)
 1545 | 44m | bdaman_ep2_id | B-Daman Bakugaiden Episode 2 (Indonesian dub, TV/bootleg VCD rip)
@@ -96,6 +99,7 @@
 1257 | 25m | GNS-Gift-Giving | PBS Kids Sprout The Good Night Show "Gift Giving" (Full Episode)
 [LONG] 1244 | 9h03 | princess-gwenevere-and-the-jewel-riders-s-1-e-09-home-sweet-heart-stone | Princess Gwenevere and the Jewel Riders
 [LONG] 1236 | 10h05 | 2x-02-el-jutge | Lucky Luke (Valencian dub, 1995)
+1228 | 1h09 | mutant-league-the-movie-1996 | Mutant League: The Movie
 1199 | 12m | you-cut-20230405-012643500 | Astroblast Sing Along To the Bouncing Monkey (Sprout On Demand) (November 28, 2016)
 [LONG] 1198 | 3h17 | the-kevin-bishop-show-series-1-2007-2008 | The Kevin Bishop Show - Series 1 (2007 - 2008)
 [SERIES,LONG] 1194 | 5h30 | valt-s3-english | Valt the Wonder Deer - Season 3 English 1080p
@@ -148,6 +152,7 @@
 659 | 27m | cyboars-a-hit-in-the-making | Cyboars: A Hit In The Making (1997) VHS
 [LONG] 658 | 10h00 | mr-bogus-almost-complete | Mr. Bogus (1991) - 42 of 43 episodes in English
 652 | 25m | ralphs-rival | Three's Company - Ralph's Rival - Unedited Episode Restored
+649 | 29m | monster-mania_series | Monster Mania
 648 | 2h36 | i-shine-knect-season-1-episode-1 | I Shine Knect Season 1 Episodes
 [LONG] 644 | 5h32 | 37-crocket-pudding-torna-a-trair-nos | Croket! (Valencian dub, 2011)
 637 | 2h58 | goodbye-uncle-tom-ext-complete-3hr-gualtiero-jacopetti-franco-prosperi-1971 | Goodbye, Uncle Tom (Extended 3hr) ( Gualtiero Jacopetti, Franco Prosperi, 1971)
@@ -202,6 +207,7 @@
 423 | 1h43 | ima-anouta-hishito-kyoku_1987 | 今あの歌・ヒット曲 (Ima Anouta Hishito Kyoku) - 2 Episodes from July 1987
 420 | 11m | abertura-do-vhs-disney-o-caldeirao-magico-vhs-de-1998-lost-media-dublado | Abertura do VHS Disney - O Caldeirão Mágico VHS (1998) (Disney) (Abril Vídeo) (Dublado) (L
 [LONG] 417 | 7h39 | flutemaster-03 | FLUTEMASTER EP 1-11 Cartoon 2001/2003 ENGLISH [LOST MEDIA FOUND]
+417 | 1h26 | la-invasio-extraterrestre | Destroy All Monsters (Valencian dub)
 411 | 25m | barbie-and-the-rockers-out-of-this-world-1987-betamax-rip | Barbie and the Rockers: Out of This World
 410 | 11m | abertura-do-vhs-disney-o-caldeirao-magico-vhs-de-1998-lost-media-legendado | Abertura do VHS Disney - O Caldeirão Mágico VHS (1998) (Disney) (Abril Vídeo) (Legendado) 
 [LONG] 410 | 3h31 | the-lounge-people-los-holgazanes-1992 | The Lounge People Los Holgazanes ( 1992)
@@ -218,10 +224,12 @@
 380 | 21m | guys-like-us-october-5-1998-pilot | Guys Like Us (October 5, 1998) Pilot
 378 | 1h31 | SchoolMonsters | Школа Монстров (VHSRIP)
 374 | 2h54 | uhu-2001-2003 | Uhu! Series Backup
+369 | 42m | youtube-waOc3U9gJeU | MTV '88 shenanigans - Ads and Host Segments, Late 1988
 363 | 28m | joy-junction-dont-use-bad-language | Joy Junction Don't Use Bad Language
 [SERIES] 363 | 1h26 | skillsville-lost-episodes-pbs-kids-2025 | Skillsville (PBS Kids) - Complete Unaired Episodes 16-18 (Lost Media 2025)
 362 | 21m | little-lulu-ep-23-harmony-gold-russian-overdub-1985 | Little Lulu Ep. 23 - Lost Harmony Gold Eng Dub (Russian Overdub) 1985
 362 | 7m | vimeo-250658280 | English "Clock Man"
+362 | 16m | youtube-KK-9iyJsJPo | CBC ads, March 21 1993
 360 | 1h09 | saturday-night-live-season-26-episode-06-tom-green-david-gray_480 | Saturday Night Live Season 26 Episode 06 Host Tom Green
 360 | 27m | welcome-to-pooh-corner-singing-helps-the-work-along | Welcome To Pooh Corner Singing Helps The Work Along
 358 | 11m | the-beeps-bees-socks-08 | The Beeps - The Bees and the Socks [formerly lost media]
@@ -277,9 +285,9 @@
 245 | 1h56 | Ragtime-1973 | Ragtime (1973) - Surviving Episodes
 244 | 27m | joy-junction-adopted-by-god_202406 | Joy Junction: Adopted By God
 242 | 12m | DWPreviewReelFallHoliday1998 | DreamWorks Pictures - 1998 Fall and Holiday Preview Reel
+240 | 1h05 | youtube-ZVwXj1NZ0gM | The 1990 NHL Awards - Hosted by Alex Trebek
 238 | 21m | gINJ-B5ZY9Y | Wiggle e Aprenda - Episode 18 (Disney Jr. Brazil)
 237 | 2h13 | princess-peachie-youtuber-deleted-videos | Princess Peachie - Kawaii/Jfashion Youtuber DELETED VIDEOS
-235 | 1h45 | little-super-man-bruce-liang | Bruce, D-Day at Macao / Little Super Man / Kung Fu Superman! / Fists of Vengeance (1974)
 235 | 1h20 | welcome-to-oblivion-1990-vhs | Augusto Tamayo San Román's Welcome to Oblivion (Original Theatrical Cut)
 234 | 20m | Premiers-Baisers-Episode-138-TVG-VHS | Premiers Baisers (Galician dub) - Episode 138 (TVG Broadcast, VHS Rip)
 233 | 2h26 | 1982-parade | 1982 Macy's Thanksgiving Day Parade (NBC broadcast)
@@ -293,6 +301,7 @@
 218 | 1h38 | slimefest.-2018.-hdtv.x-264-plutoni-um-rakuv-zoi-dsen | Slimefest (2017-2018)
 217 | 22m | princess-tenko-preview | "Let the Magic Begin" Princess Tenko TV special Preview
 [LONG] 217 | 7h11 | sonic-underground-capitol-17-el-tonic-de-sonic-babaclub-valencia | Sonic Underground (Valencian dub, 2007)
+217 | 2h22 | youtube-Ii6pyR5_KjY | Gretzky's Homecoming: Edmonton Oilers vs LA Kings, Oct. 19, 1988 - FULL GAME
 [LONG] 216 | 4h22 | 1998-doraemon-i-els-pirates-dels-mars-del-sud | Doraemon - Movie Collection (Valencian Dub TV-Rip)
 [LONG] 216 | 5h06 | mentors-1998-season-1 | Mentors (1998) Season 1
 216 | 4m | wow-wow-wubbzy-lost-episode-vhs | Wow Wow Wubbzy Lost Episode VHS
@@ -307,6 +316,7 @@
 [JUNK] 204 | 2h36 | nickelodeon-august-11th-1991-commercials-o-70-b-42-y-fkg-001 | 35 YEARS OF NICKTOONS
 203 | 2h23 | youtube-FzLaQJSjo4A | 🔴Kenny Plays: The Legend of Zelda: Ocarina of Time
 202 | 2h10 | thomas-e-os-seus-amigos-temporada-11 | Thomas e os Seus Amigos - Temporada 11 (PT-PT)
+202 | 38m | youtube-hxiZR3Hp_4o | random CTV, CBC, etc. ads, August 1997
 201 | 58m | snlpb2004tgd | Saturday Night Live Presidential Bash 2004: The Great Debates (WOC)
 200 | 52m | g4s-sweat-series | G4's Sweat
 200 | 32m | gold-muscle-anime-episode-2-3-and-4-watch-online-for-free-lost-and-found-media | Gold Muscle Anime - Episode 2,3 and 4 | Watch Online for Free | Lost and Found Media
@@ -324,6 +334,7 @@
 192 | 1h10 | full-vhs-beat-the-crusher-1999-1-sge-1i-yzo-s-0 | Beat the Crusher (Lost Media Game Show, 1999)
 [SERIES] 191 | 1h28 | weird-ohs-workprint-tapes-episodes-5-7-12 | Weird-Ohs Workprint Tapes (Episodes 5 - 7, 12)
 190 | 49m | la-vida-de-los-mamiferos-01-02-cazadores-de-insectos-castellano | La Vida De Los Mamiferos 01x02 Cazadores De Insectos [castellano]
+189 | 27m | youtube-z4LeYxcBSTY | CTV-CFRN Edmonton Daytime News - May 12 1999
 184 | 25m | arquivo-anuncios-disney-channel-portugal-2005 | Arquivo Anúncios Disney Channel Portugal 2005
 183 | 14m | youtube-1y1zbYxWuXI | The CANCELLED Tamagotchi Cartoon Pitch Has Been FOUND | Ep 3 | The Vault
 182 | 22m | el-chapulin-colorado-no-por-mucho-amenazar-nos-madrugan-mas-temprano-perdido-mundialmente-1974 | El Chapulín Colorado No Por Mucho Amenazar, Nos Madrugan Más Temprano (Perdido Mundialment
@@ -341,7 +352,7 @@
 176 | 49m | la-vida-de-los-mamiferos-01-04-roedores-latino | La Vida De Los Mamíferos 01x04 Roedores [latino]
 174 | 49m | la-vida-de-los-mamiferos-01-03-devoradores-de-plantas-latino | La Vida De Los Mamíferos 01x03 Devoradores De Plantas [latino]
 [LONG] 172 | 7h47 | maluda-PL | Azuki-chan [Polish Voice-Over] (Maluda) [Partially Lost]
-172 | 6m | opening-to-the-peacemaker-1997-demo-vhs | Opening To The Peacemaker 1997 Demo VHS
+[SERIES] 172 | 6m | opening-to-the-peacemaker-1997-demo-vhs | Opening To The Peacemaker 1997 Demo VHS
 172 | 39m | verry-terry-channel-4-hd-16-aug-2012-21-55-00 | Verry Terry - Channel 4 HD (16 Aug 2012)
 171 | 28m | pjtv-ep-9-larc-en-ciel-q-a-pt-1c | ポップジャパン.tv! PopJapan.tv Larc en Ciel Q&A pt1
 170 | 24m | short-film-15-royston-tan-2002 | Short Film "15" (Royston Tan)
@@ -363,6 +374,7 @@
 153 | 22m | guys-like-us-november-23-1998-a-turkey-too-far | Guys Like Us (November 23, 1998) A Turkey Too Far
 153 | 49m | la-vida-de-los-mamiferos-01-06-oportunistas-latino | La Vida De Los Mamíferos 01x06 Oportunistas [latino]
 153 | 2h53 | lego-go-kb-legonaut-collection | LEGO-GO! + KB-LEGONAUT Episode Collection (1995-1997, 2001)
+[JUNK] 153 | 31m | youtube-Bp96_6eu-7g | CBC, XTV and CFRN commercials – May 19, 1984
 [SERIES] 152 | 15m | family-guys-lost-1998-pilot-full-version-1080p-found | Family Guy’s Lost 1998 Pilot ( Full Version) [ 1080p FOUND]
 152 | 7m | notestoyou_1941 | Notes to You (1941)
 151 | 23m | 709964729 | African Skies - Season 1, Episode 26: The Wild Child
@@ -442,18 +454,5 @@
 111 | 1h54 | recordacoes-da-casa-amarela-vostfr | Recordações Da Casa Amarela VOSTFR
 111 | 37m | youtube-TXhiSNXewZs | ESPN/TSN 1986 Look Back At Hagler vs Hamsho (1981) (with 1986 ads)
 111 | 26m | youtube-z0iWLnE9Wq0 | CBC Edmonton ads, December 1991
-109 | 7m | abertura-do-vhs-ben-e-eu-1994-abril-video-disney | Abertura do VHS - Ben e Eu (1994) (Disney) (Abril Vídeo) (Dublado) (Lost Media)
-109 | 5m | abertura-do-vhs-o-sapo-maluco-1994-disney-abril-video-versao-1 | Abertura do VHS - O Sapo Maluco (1994) (Disney) (Abril Video) (Versão 1) (Lost Media)
 109 | 15m | bbs-master-control-interlaced-7-2 | BBS Master Control - Jennifer Beech - Winnie the Pooh montage (1996)
-109 | 42m | feb-8-1988-one-life-to-live | One Life To Live (Feb 8th, 1988)
 109 | 21m | oh-grow-up-1999-s-01-e-06 | Oh, Grow Up (1999) S01E06 Clods and Monsters
-109 | 1h27 | un-drole-de-cabot-telefilm-lost-media-en-vf-tf6-decembre-2003 | Un drôle de cabot (Heck's way home) : complete television film/movie in French dub
-108 | 58m | 1995-0526-abc-wten-space-precinct | Space Precinct • S01E12 • Two Against the Rock (VHS Recording, W/O/C, May 26, 1995)
-108 | 58m | crazy-gang-celebration-documentary | The Crazy Gang A celebration FULL TV BROADCAST
-108 | 38m | just-a-cartoon-jon-minnis | Just A Cartoon (1986)
-108 | 49m | youtube-srr8VRzt4WQ | Richard Galliano: New York Tango, live at Montreal Intl. Jazz Festival 1999
-106 | 1h26 | nOC22f6kzrKPWXBoYr2XNWfMFEh | Klowns From Outer Space (doblaje Original)
-105 | 58m | 2002-1020-wb-wewbtv-angel | Angel • S04E03 • The House Always Wins (VHS Recording, W/O/C, October 20, 2002)
-105 | 1h52 | thomas-e-os-seus-amigos-temporada-2-pt-pt | Thomas e os Seus Amigos - Temporada 2 (PT-PT)
-105 | 17m | youtube-jNKLEhnE1Jg | ITV Edmonton ads, March 1996
-104 | 11m | thomas-e-os-seus-amigos-temporada-1-pt-pt | Thomas e os Seus Amigos - Temporada 1 (PT-PT)

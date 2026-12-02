@@ -1,5 +1,6 @@
-# Ch 82 Christmas Movies (xmov): 165 tapes
+# Ch 82 Christmas Movies (xmov): 168 tapes
 # [flags] views | length | archive id | title
+496 | 2h30 | 001-merril-mc-kay-xmas-concerts | Manitoba Home Movie Archives - Donated and Filmed by Merril & Rick MacKay
 494 | 25m | a-chritsmas-carol-cc | A Christmas Carol 1971 color corrected - Richard Williams
 494 | 4m | youtube-oRmR8RZKt1E | George Michael on Freedom
 [SERIES,LONG] 491 | 6h18 | dvd-transfer-138 | DVD Transfer 138 (Mostly Adelphia Cable Recordings Taped in December 1994)
@@ -22,6 +23,7 @@
 388 | 27m | mwf-125-four-fashion-horses | Four Fashion Horses and Amore Store
 [LONG] 386 | 5h42 | my-movie-2_20241225_1117 | CBeebies Countdown to Christmas 2024 VHS Homemade
 [JUNK,LONG] 384 | 3h00 | soundof-music-1989-christmas | The Sound of Music with Commercials (Christmas Day 1989 Broadcast)
+[SERIES] 381 | 4m | img-8195 | Opening to Franklin's Christmas Gift 2001 VHS
 [JUNK] 377 | 17m | capture-a-5016 | TBS commercials, Christmas Eve 1987 part 2
 372 | 2h40 | hogfather | Hogfather (2006) Complete Miniseries
 [SERIES] 365 | 6m | videoplayback_20250805_2219 | Opening to My Little Pony: A Very Minty Christmas 2005 DVD
@@ -76,7 +78,7 @@
 [JUNK] 196 | 10m | wrgb-1985 | WRGB Commercial Breaks (December 9, 1985)
 [JUNK] 195 | 7m | youtube-ejSiXEMZUkA | CTV CFRN Edmonton commercials, December 1995
 194 | 30m | family-home-entertainment-a-very-mirthworm-christmas-vhs | Family Home Entertainment A Very Mirthworm Christmas VHS
-193 | 9m | screen-20250827-095831 | Opening to Mickey's Magical Christmas Snowed in at the House of Mouse 2001 VHS
+[SERIES] 193 | 9m | screen-20250827-095831 | Opening to Mickey's Magical Christmas Snowed in at the House of Mouse 2001 VHS
 191 | 20m | beauty-and-the-dog-the-enchanted-christmas-part-02-looking-for-webby | Beauty and the Dog: The Enchanted Christmas (1997 VHS)
 183 | 50m | beauty-and-the-dragon-the-enchanted-christmas-part-01-celebrating-christmas-valkas-story | Beauty and the Dragon: The Enchanted Christmas (1997 VHS)
 [JUNK] 182 | 25m | youtube-Yx_xtxUXfrc | ITV Edmonton commercials, Dec. 1992
@@ -95,7 +97,7 @@
 165 | 5m | a-christmas-story-1983-home-video-intro | A Christmas Story (1983) - Home Video Intro
 165 | 44m | youtube-sB_iCpVIE5A | San Diego Christmas Memories 1950s-2000s
 161 | 1h36 | one-christmas-1994-1999-vhs-rip | One Christmas ( 1994) ( 1999 VHS Rip)
-157 | 7m | screen-20250827-102709 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
+[SERIES] 157 | 7m | screen-20250827-102709 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
 [SERIES] 153 | 4m | y-2mate.com-opening-and-closing-to-ill-be-home-for-christmas-wdhe-vhs-new-zealand-2004-retail-1080p | Opening and Closing To "I'll Be Home for Christmas" (WDHE) VHS New Zealand (2004) Retail
 141 | 1h33 | the-night-they-saved-christmas-1984_202512 | The Night They Saved Christmas ( 1984)
 140 | 1h27 | screen-two-mothertime-1997 | Screen Two - Mothertime (1997)
@@ -104,10 +106,10 @@
 137 | 6m | youtube-QJO8xS_z3Oo | WLS Channel 7 - AM Chicago - "Christmas Eve Show" (Excerpt, 1979)
 [JUNK] 133 | 29m | youtube-2d34uV0dqT0 | CTV (Edmonton) Ads and Commercials - December 1992
 131 | 20m | dancing-puppets-christmas | Dancing Puppets and Christmas Music (1990s) New York Public Access TV Show - Found Footage
-130 | 8m | screen-20250827-103711 | Closing to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
+[SERIES] 130 | 8m | screen-20250827-103711 | Closing to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
 128 | 41m | my-movie-2_202510 | Barney: Waiting for Santa (1990) (1990 Original VHS)
 126 | 1h33 | ernest-saves-xmas-93 | Ernest Saves christmas
-118 | 11m | screen-20250826-191749 | Opening to Disney Very Merry Christmas Sing Along Songs 2002 VHS
+[SERIES] 118 | 11m | screen-20250826-191749 | Opening to Disney Very Merry Christmas Sing Along Songs 2002 VHS
 [LONG] 117 | 6h09 | cbs-nbc-fox-vhs-rip-90-s | Cbs Nbc Fox Vhs Rip 90s
 116 | 1h59 | an-american-christmas-carol-1979-abc-broadcast-1984 | An American Christmas Carol ( 1979) NJ9 Broadcast 1984
 [JUNK] 116 | 22m | youtube-wXSEsppaFK0 | CTV CFRN Edmonton commercials, December 1996
@@ -125,7 +127,7 @@
 98 | 1h33 | the-story-lady-vhs-feature-films-for-families | The Story Lady VHS Feature Films For Families
 95 | 8m | youtube-w6FEUbbUuvQ | WSNS Channel 44 - The Good Time Bunch Christmas Special (Part 3, 1977)
 92 | 29m | dickens-classics-1993-vhs | Dickens' Classics (1993 VHS)
-91 | 11m | screen-20250825-190952 | Opening to Sonic Christmas Blast 2001 VHS
+[SERIES] 91 | 11m | screen-20250825-190952 | Opening to Sonic Christmas Blast 2001 VHS
 89 | 8m | kion-and-bungas-magical-christmas-part-01-2001-vhs | Kion and Bunga's Magical Christmas
 89 | 4m | youtube-n0aFNbDthy4 | WSNS Channel 44 - The Good Time Bunch Christmas Special (Part 1, 1977)
 78 | 22m | comatx-MHParade_presented_by_H-E-B_Dallas_Cowboys_celebrities_Christmas_in_the_Park_entertainment | MHParade, presented by H-E-B, Dallas Cowboys celebrities, Christmas in the Park entertainm
@@ -142,6 +144,7 @@
 57 | 1h24 | mcp-122-yellow-submarine-bbc-1979 | MCP-122 - Yellow Submarine BBC Broadcast Christmas 1979 (2015)
 [LONG] 56 | 6h11 | christmas_in_washington_1989 | Christmas in Washington TV Special 1989 + Two Channel 6 Denver Pledge Drives + Show Boat
 [JUNK] 54 | 27m | youtube-xel8IUo3I7k | A-Channel Edmonton commercials, December 2000
+52 | 20m | csmha_000408 | Christmas interview at Flower View Gardens
 [JUNK] 51 | 14m | lifetime-movie-network-commercial-breaks-christmas-eve-2003 | Lifetime Movie Network Commercial Breaks(Christmas Eve 2003)
 49 | 20m | NerdlabPresentsCaesersChristmasParty | Nerdlab Presents Caesers Christmas Party
 47 | 1h23 | beyond-tomorrow-1940-vhs-mp4 | Beyond Tomorrow (1940) VHS MP4

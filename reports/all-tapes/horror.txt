@@ -1,7 +1,5 @@
-# Ch 32 Horror Movies (horror): 692 tapes
+# Ch 32 Horror Movies (horror): 689 tapes
 # [flags] views | length | archive id | title
-244405 | 14h10 | a_nightmare_on_elm_street | A Nightmare on Elm Street (Full Franchise + TV Series)
-173816 | 1h07 | mignon-vostfr-all-episodes | Mignon (VOSTFR) eps 1-12 (all episodes)
 171067 | 1h45 | young.-frankenstein.-1974.1080p.-brrip.x-264.-yify-62553139-alq-13 | Young. Frankenstein 1974
 165593 | 3h03 | Nosferatu1922 | Nosferatu (1922)
 162884 | 1h42 | american.-psycho.-2000 | American. Psycho. 2000
@@ -9,7 +7,6 @@
 146577 | 1h11 | Dracula1931 | Dracula 1931
 124895 | 1h41 | vampire-hunter-d-bloodlust_202106 | Vampire Hunter D: Bloodlust 2000 R 1h 43min
 123506 | 1h31 | Nosferatu1922_58 | Nosferatu (1922)
-109094 | 51h12 | musical-collection-large | Collection of Musicals
 99683 | 22h10 | anime-stuff-three_202111 | Anime Stuff Three
 98925 | 1h29 | the.-fog.-1980.720p.-blu-ray.x-264.-yify | The. Fog 1980-John Carpenter
 89065 | 1h38 | ROCKY-HORROR | ROCKY HORROR PICTURE SHOW 1975
@@ -17,6 +14,7 @@
 80743 | 1h45 | frankenstein-yunior-young-frankenstein-1974 | Frankenstein Yunior - Young Frankenstein (1974)
 78439 | 30h18 | anime-stuff-two_20210613 | Anime Stuff Two
 76096 | 2h02 | full-spectrum-horror-salo-120-days-of-sodom-480p | Full Spectrum Horror: Salo: 120 Days of Sodom
+73538 | 1h19 | The_Bat.mpeg | The Bat
 72982 | 1h10 | The_Death_Kiss | The Death Kiss
 71976 | 1h16 | mad_monster | Mad Monster, The
 71726 | 1h35 | NightOfTheLivingDead1968-Restored | Night of the Living Dead (1968) - restored
@@ -56,6 +54,7 @@
 57021 | 1h09 | TheDevilsHand1962 | The Devil's Hand (1962)
 56808 | 3h10 | ShockerInternetDriveIn-Week50moonMenMarathon | Shocker Internet Drive In - Week 50: "Moon Men" Marathon
 56569 | 1h09 | frankenstein-1931-colorized | Frankenstein 1931 colorized (Colin Clive, Boris Karloff)
+56216 | 1h59 | halloween.ii.2009.1080p.brrip.x264.yify | Halloween II (2009)
 56142 | 1h27 | PurpleDeathFromOuterSpace | Purple Death From Outer Space
 55897 | 1h36 | NightOfTheLivingDeadwithSpanishSubtitles_595 | Night Of The Living Dead (with spanish subtitles)
 55755 | 59m | monster_walks | Monster Walks, The
@@ -209,7 +208,6 @@
 22320 | 1h00 | the-mummys-tomb-1942_202105 | The Mummy's Tomb ( 1942)
 22318 | 1h34 | timemeddler_yahoo_They | They, aka, Invasion From Inner Earth aka Hell Fire
 22311 | 1h27 | slumber.-party.-massacre.-iii.-1990.-unrated.-720p.-blu-ray.x-264-sadpanda | Slumber.Party.Massacre.III.1990.UNRATED.720p.BluRay.x264-SADPANDA
-22234 | 1h21 | zombie-nation.-2004.-dvd-rip.-xvid-1337x-noir | Zombie Nation(2004)
 22232 | 1h31 | a-nightmare-on-elm-street-1984-bluray-720p | A Nightmare On Elm Street 1984 Bluray 720p
 22162 | 39h42 | vampire-movies | Vampire Movies
 21953 | 1h01 | TheWhiteGorilla1945 | The White Gorilla (1945)
@@ -641,7 +639,6 @@
 5995 | 1h32 | dracula-has-risen-from-the-grave-1968_202406 | Dracula Has Risen From The Grave 1968
 5963 | 1h29 | SantoYBlueDemonContraLosMonstruos | Santo y Blue Demon Contra Los Monstruos (subtítulos en inglés)
 5959 | 1h22 | santoeneltesorodedracula1968 | Santo En El Tesoro De Dracula ( 1968)
-5955 | 3h34 | cbeebies-bbc-the-ultimate-halloween-collection | CBeebies BBC The Ultimate Halloween Collection DVD UK (2007)
 5948 | 2h49 | ShockerInternetDriveIn-Week57wickedWinterWomenDoubleFeature | Shocker Internet Drive In - Week 57: "Wicked Winter Women" Double Feature
 5946 | 1h13 | 1942kidglovekillerlaultimaprueba | 1942 - Kid Glove Killer - La úItima prueba - Fred Zinnemann
 5890 | 1h18 | long-pigs-2007 | Long Pigs (2007)

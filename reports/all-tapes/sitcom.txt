@@ -242,6 +242,7 @@
 47063 | 1h19 | DragnetTheBigBetty | Dragnet The Big Betty
 46980 | 11m | 1993-mireille-dumas-heliomonde | Bas les masques - Heliomonde - 1993
 46837 | 28m | CC1024_artificial_intelligence | Artificial Intelligence
+[SERIES,LONG] 46733 | 20h39 | survivors-1975 | Survivors - Complete Series 1975
 [LONG] 46652 | 9h33 | In-Search-Of-complete-series | In Search Of... (TV series hosted by Leonard Nimoy)
 46579 | 26m | nc112_writers | Cyber Writing
 46562 | 28m | TOT_The_Fatal_Flower | The Fatal Flower
@@ -569,6 +570,7 @@
 20953 | 24m | moreyamsterdamshow | Episode of the Classic TV series "The Morey Amsterdam Show"
 20947 | 26m | VAS_09_Sea_And_Sand | Sea And Sand
 20881 | 26m | Cisco_Kid_-_Vigilante_Story | Vigilante Story
+20855 | 29m | talesOfTomorrow-WhatYouNeed1952 | 'Tales of Tomorrow' - What you need (1952)
 [SERIES,LONG] 20850 | 16h11 | voyagers-complete-series-1982 | Voyagers - Complete Series 1982
 20804 | 26m | TheAdventuresOfDrFuManchuS1e1 | The Adventures of Dr Fu Manchu S1E1
 20741 | 58m | Yugi-Moto_likes-to_Fart | Educational TV from the 50's: 'Watch Mr. Wizard'
@@ -941,7 +943,7 @@
 13241 | 50m | StudioOne19841953 | Studio One: 1984 (1953)
 13235 | 1h26 | cdroms | CD ROMs
 [LONG] 13217 | 5h46 | vts-01-1_20220124_2321 | I LOVE LUCY DISK 13
-13203 | 26m | unknownuntitledredoneavi | An Episode of the Red Skelton Show
+[SERIES] 13203 | 26m | unknownuntitledredoneavi | An Episode of the Red Skelton Show
 13188 | 1h49 | ArtFordsjazzParty1958 | Art Ford's "Jazz Party" (1958)
 [SERIES] 13163 | 28m | Burns-Allen-Show_S2E7_Christmas | The George Burns and Gracie Allen Show: S2E7, Christmas Episode (DVD Quality)
 13141 | 59m | SteveAllen1December1957 | ''The Steve Allen Show'' - 1 December 1957
@@ -1264,7 +1266,7 @@
 10061 | 26m | RacketSquadTheKnockOut | Racket Squad: The Knock Out
 10054 | 32m | Lets_Join_Joanie | Failed TV Pilot: "Let's Join Joanie" (1950)
 10051 | 24m | DangerousAssignment-TheSunflowerSeedStory | Dangerous Assignment: The Sunflower Seed Story
-[SERIES] 10048 | 45m | playboy-after-dark-s02e26-1970-05-31 | Playboy After Dark - S02E26 - Buddy Rich, Hal Frazier, Chita Rivera, Don Adams, Carol Burn
+[JUNK,SERIES] 10048 | 45m | playboy-after-dark-s02e26-1970-05-31 | Playboy After Dark - S02E26 - Buddy Rich, Hal Frazier, Chita Rivera, Don Adams, Carol Burn
 10046 | 25m | JackBenny-JackAtTheSupermarket | Jack Benny - Jack at the Supermarket
 10042 | 24m | S3E25THEROOMUPSTAIRS | One Step Beyond S3 E25 THE ROOM UPSTAIRS
 [LONG] 10037 | 9h01 | enostvshow | Enos (Season 1)
@@ -1357,5 +1359,3 @@
 9520 | 23m | Friendly_Enemies | "Mack and Myer for Hire" - Finders Weepers (Classic TV)
 9519 | 23m | Rick_the_Law_Clerk--Ozzie-Harriet | Rick, the Law Clerk (Ozzie & Harriet)
 [LONG] 9514 | 9h12 | fired-up-1997-98 | Fired Up (1997-98)
-9498 | 25m | S2E30THEPETERHURKOSSTORYPT1 | One Step Beyond S2 E30 THE PETER HURKOS STORY, PT 1
-9497 | 29m | Maggie1960 | ''The Comedy Spot'' - Maggie (Unsold pilot)

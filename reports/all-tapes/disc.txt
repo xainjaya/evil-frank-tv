@@ -10,7 +10,7 @@
 17074 | 59m | amazon-land-of-the-flooded-forest-1991 | National Geographic—Amazon: Land of the Flooded Forest (1991)
 15742 | 56m | NOVATheProof | The Proof
 [LONG] 14669 | 9h37 | horriblehistories | Horrible Histories (from Discovery Education)
-11729 | 52m | secrets-of-the-titanic | Secrets Of The Titanic (1987) - Laserdisc
+[SERIES] 11729 | 52m | secrets-of-the-titanic | Secrets Of The Titanic (1987) - Laserdisc
 11393 | 1h09 | 01-mickeys-fun-songs-beach-party-at-walt-disney-world-1995-vhs | Mickey's Fun Songs: Beach Party at Walt Disney World (1995) VHS Variants
 11306 | 55m | TheMindMachines_201901 | The Mind Machines
 11009 | 55m | PredatorsOfTheWIld | Predators Of The WIld: Hunters & The Hunted
@@ -27,6 +27,7 @@
 6880 | 1h34 | 30YearsOfNationalGeographicSpecialsVHS1996 | 30 Years of National Geographic Specials (VHS) (1996)
 6856 | 57m | ReturntoMtStHelens | Return to Mt. St. Helens
 6661 | 56m | TerrorinSpace | Terror in Space
+6553 | 58m | AnatomyOfAVolcano | Anatomy of a Volcano
 [LONG] 6520 | 5h22 | all-technology-connections-and-technology-connextras-videos | All Technology Connections and Technology Connextras Videos
 6255 | 56m | 18WaystoMakeaBaby | 18 Ways to Make a Baby
 6222 | 42m | really-wild-animals-swinging-safari | Really Wild Animals: Swinging Safari
@@ -169,6 +170,7 @@
 [LONG] 2296 | 11h52 | wild-america-stouffer | Wild America
 2285 | 44m | cosmos.-s-01-e-14.-extra.-a.-conversation.-with.-carl.-sagan.and.-ted.-turner.-vhsrip.x-264 | Cosmos S01E14 Extra A Conversation with Carl Sagan and Ted Turner
 2260 | 57m | WGBHCityofCoral | City of Coral
+2242 | 56m | WGBHBuriedinIce | Buried in Ice
 2217 | 58m | Novalifeonsilkenthread | Life on a Silken Thread (1979)
 2213 | 54m | NOVARollerCoaster | Roller Coaster!
 2209 | 49m | vintage-vhs-national-geographic-really-wild-animals-farmyard-friends | [Vintage VHS] National Geographic Really Wild Animals: Farmyard Friends
@@ -263,7 +265,6 @@
 1677 | 57m | FreudUnderAnalysis | Freud Under Analysis
 1672 | 53m | in-the-kingdom-of-dolphins-1984 | In the Kingdom Of Dolphins/Return of the Great Whales (1984)
 1669 | 55m | CantheVaticanSavetheSistineChapel | Saving the Sistine Chapel
-1668 | 27m | NaturallyNiagaraFalls1991 | Naturally Niagara Falls (1991)
 1667 | 54m | ThePillforthePeople | The Pill for the People
 1660 | 5m | El_Mundo_Divertido_de_Peep_S01E26a_Discovery_Kids_LA_26-03-2009_TVRIP | El Mundo Divertido de Peep ● S01E26a (Discovery Kids LA, 26-03-2009) (Incompleto) (TVRIP)
 1659 | 40m | vintage-vhs-national-geographic-geo-kids-chomping-on-bugs-sea-slugs-and-what-animals-special | [Vintage VHS] National Geographic Geo Kids: Chomping on Bugs, Sea Slugs, and What Animals 
@@ -434,6 +435,7 @@
 1051 | 56m | CanChinaKicktheHabit | Can China Kick the Habit?
 1050 | 57m | RussianRightStuffTheInvisibleSpaceman | Russian right stuff : the invisible spaceman
 1050 | 58m | TheBusinessofExinction | The Business of Extinction
+1045 | 21m | dead-ringer-video | Treehouse of Horror...of Babylon Episode VI | Dead Ringer (2021) [video version]
 1043 | 57m | FastestPlanesintheSky | Fastest Planes in the Sky
 1041 | 56m | SweetSolutions | Sweet Solutions
 1041 | 55m | TheArtificialHeart | The Artificial Heart
@@ -647,6 +649,7 @@
 477 | 1h12 | fables-of-the-green-forest-peter-cottontail-s-adventures-full-vhs-from-fhe | Peter Cottontail's Adventures Fables of the Green Forest Full VHS From Family Home Enterta
 475 | 1h01 | cosmos-carl-sagan-ita-ep.-4-paradiso-e-inferno | Cosmos Carl Sagan ITA Ep. 4 Paradiso e inferno
 472 | 50m | jacques-cousteau-rediscovery-of-the-world-riders-of-the-wind | Jacques Cousteau Rediscovery Of The World Thailand Convicts Of The Sea
+472 | 1h43 | monster-garage-2003-espn-2-1997-speedvision-1997 | VHS Recordings: Monster Garage 2003, ESPN 2 1997, Speedvision, Motorsport Mundial 1997 [Wi
 468 | 26m | mundo-bem-grandao-ep-completo | Mundo Bem Grandão Ep Completo
 468 | 56m | vintage-vhs-nova-electric-heart | [Vintage VHS] Nova: Electric Heart
 [LONG] 467 | 7h55 | spirit-of-asia-1980-vhsrf | Spirit of Asia (1980)
@@ -676,7 +679,7 @@
 435 | 25m | cartoon-classics-superman-volume-1-vhs-new-age-video | Cartoon Classics Superman Volume 1 VHS New Age Video
 [LONG] 433 | 6h20 | vts-01-1_20260211_2356 | Animal Planet/Fox 45 WBFF WOC VHS Recording (February 2005/April 2000)
 431 | 2h29 | life-on-earth-1985-uk-vhs | Life On Earth (1985 UK VHS)
-[LONG] 429 | 4h04 | NBCDaytimeFebruary2013 | Blank VHS Tape: Unlabeled JVC-SX T-120 Tape (2013)
+[SERIES,LONG] 429 | 4h04 | NBCDaytimeFebruary2013 | Blank VHS Tape: Unlabeled JVC-SX T-120 Tape (2013)
 426 | 28m | nova-2 | Nova Scotia: Maritime Memories
 425 | 1h05 | mlp-fi-m-june-24th-2020-recordings | My Little Pony: Friendship is Magic (June 24th 2020 VHS Recording)
 425 | 37m | yellowstone-realm-of-the-coyote | Yellowstone Realm Of The Coyote
@@ -792,8 +795,5 @@
 [SERIES] 299 | 1h09 | david-attenboroughs-world-of-wildlife-african-big-cats-1995-x264-aac-vhsrf | David Attenborough's World of Wildlife - African Big Cats (1995)
 [LONG] 296 | 7h20 | discovery-animal-planet-documentales-90-2000s | Todo mi Archivo de Discovery Channel/Animal Planet (1997-2000/2007)
 296 | 1h03 | shazam-volume-3-an-adventure-in-egypt-by-family-home-entertainment | Shazam! Volume 3 An Adventure In Egypt By Family Home Entertainment
-295 | 57m | hours-of-vhs-content | 45 minutes of Discovery and a few minutes of a Disney Movie Airing
 295 | 29m | see-alaska-1988 | See Alaska (1988)
 295 | 2h02 | vintage-tv-nova-what-einstein-never-knew-the-brain-stress-and-emotion-wttw | [Vintage TV] Nova: What Einstein Never Knew; The Brain: Stress and Emotion (WTTW)
-294 | 27m | an-introduction-to-computer-graphics-square-one-mason-woo | An Introduction To Computer Graphics Square One Mason Woo
-294 | 9m | dni.ncaa.CVI-SUR_R_1496-UMHB | Exhibition on ’Discovery of India’ (Vol. II)

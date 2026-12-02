@@ -15,7 +15,7 @@
 11637 | 28m | Smokespinocchioandfriends1994goodtimesVHSTape | Pinocchio and Friends (1994)
 11541 | 1h36 | jim-davidson-sinderella-live-1995-uk-vhs | Jim Davidson Sinderella Live (1995 UK VHS)
 11221 | 2h18 | the-thorn-birds-volume-one-1991-uk-vhs | The Thorn Birds Volume One (1991 UK VHS)
-10212 | 11m | SmokesRetailTapeBluesCluesCafeBlue2001 | Opening/Closing To Blue's Clues Cafe Blue (2001)
+[SERIES] 10212 | 11m | SmokesRetailTapeBluesCluesCafeBlue2001 | Opening/Closing To Blue's Clues Cafe Blue (2001)
 9395 | 54m | the-beatles-magical-mystery-tour-1989-uk-vhs | The Beatles Magical Mystery Tour (1989 UK VHS)
 8713 | 2h02 | cats-1998-uk-vhs | Cats (1998 UK VHS)
 [LONG] 8531 | 6h10 | SmokesVHSTape1083 | Tape #1083: KTCA
@@ -312,6 +312,7 @@
 986 | 1h44 | filthy-rich-and-catflap-1993-uk-vhs | Filthy Rich And Catflap (1993 UK VHS)
 982 | 38m | why-2001-uk-vhs | Why? (2001 UK VHS)
 [LONG] 974 | 6h10 | OakleyTapes_1040_Entertain | [1040] 19970628 - 19970628 (Entertain)
+972 | 1h28 | ninja-terminator-1988-uk-vhs | Ninja Terminator (1988 UK VHS)
 971 | 1h36 | rolling-stone-20-years-of-rock-1988-uk-vhs | Rolling Stone 20 Years Of Rock (1988 UK VHS)
 [LONG] 968 | 8h00 | oakleytapes_1784_newsent | [1784] 20010909 - 20010910 (Various News+Late night programs)
 [LONG] 963 | 8h30 | OakleyTapes_1726_Entertain | [1726] 19981123 - 19981124 (Entertainment)
@@ -568,4 +569,3 @@
 [LONG] 646 | 8h30 | OakleyTapes_1777_Entertain | [1777] 19981228 - 19981228 (Entertain)
 645 | 2h25 | random-vhs-recording-90s | Random VHS Recording 90s
 644 | 51m | zz-tops-greatest-hits-1992-uk-vhs | ZZ Top's Greatest Hits (1992 UK VHS)
-[LONG] 643 | 6h18 | OakleyTapes_3348_Entertain | [3348] 20010912 (9/11 Coverage)

@@ -1,4 +1,4 @@
-# Ch 9 YTV (ytv): 149 tapes
+# Ch 9 YTV (ytv): 148 tapes
 # [flags] views | length | archive id | title
 56709 | 2h27 | the-maxx-complete-ytv-run | The MAXX (Complete YTV Run)
 [LONG] 54199 | 10h45 | the-big-comfy-couch_202108 | The Big Comfy Couch
@@ -51,6 +51,7 @@
 [LONG] 1108 | 4h15 | ytv-MTV-oddities-WOC | VHS TV - YTV MTV's ODDITIES BROADCAST WOC 1996
 1093 | 1h08 | stickin-around-vol.-3-1998 | Stickin Around Vol. 3 (1998)
 1091 | 14m | ytv-samurai-pizza-cats-23-big-cheese-shows-his-filmy-substance | YTV Samurai Pizza Cats WOC 1997
+[JUNK,LONG] 1080 | 3h09 | pbs-kids-wned-ytv-dragon-ball-z-commercial-breaks-2022-2023 | PBS Kids Program Breaks WNED & YTV Dragon Ball Z Keeping Up Appearances Are You Being Serv
 1060 | 1h10 | ytv-pokemania-2-woc-1999 | YTV Pokemania 2 WOC 1999
 1059 | 29m | ani-mayhem-the-zone-special | Ani-Mayhem: The Zone Special
 1040 | 30m | ytv-legends-of-the-hidden-city-ep-8 | YTV Legend Of The Hidden City 1997 WOC
@@ -61,7 +62,6 @@
 912 | 59m | sailor-moon-r-movie-original-music-with-censorship | Sailor Moon R Movie Original Music With Censorship
 876 | 56m | ytv-bump-in-the-night-02-gum-crazy-baby-snail | YTV Shift Bump In The Night WOC 1997
 863 | 1h07 | stickin-around-vol.-2-1998-kinda-incomplete | Stickin' Around Vol. 2 (1998) (Kinda Incomplete)
-860 | 29m | ytv-the-secret-world-of-alex-mack-34-the-other-side-part-1 | YTV The Zone The Secret World Of Alex Mack WOC 1997
 [LONG] 845 | 14h56 | ytv-dbz-marathon-2002-08-02-raw | YTV Dragonball Z Mania 2002
 843 | 2h42 | vhs-tv-ytv-family-channel-kids-shows-2001-2003 | VHS TV - YTV - Family Channel - Anime / Kids Shows - 2001-2003 - WOC
 [LONG] 839 | 5h13 | ytv-mid-nineties-horror-cassette-woc-part-1 | VHS TV - YTV Mid Nineties Horror Cassette WOC 1995-1997
@@ -91,7 +91,7 @@
 [LONG] 493 | 3h00 | ytv-xmas-broadcasts-90s | VHS TV - YTV - 1992 CHRISTMAS BROADCASTS - LITTLE MATCHSTICK GIRL - NUTCRACKER BALLET - AL
 492 | 27m | ytv-re-boot-07-the-crimson-binome | YTV Shift ReBoot 1997 WOC
 490 | 2h05 | 2025-12-08-10-57-52-duane-fuji-hq-120-sleeve-vci-label-fuji-tape-antz | VHS Tape Digitized - 2025-12-08 10-57-52
-490 | 9m | opening-and-closing-to-the-saddle-club-the-first-adventure-2003-vhs | Opening and Closing to The Saddle Club: The First Adventure 2003 VHS
+[SERIES] 490 | 9m | opening-and-closing-to-the-saddle-club-the-first-adventure-2003-vhs | Opening and Closing to The Saddle Club: The First Adventure 2003 VHS
 484 | 21m | ytv-dracula-the-series-01-children-of-the-night | YTV Dracula The Series 1997 WOC
 [LONG] 482 | 5h48 | TNSSeason7YTV | The Next Star - TV Series (Season 7) (2014)
 478 | 57m | ytv-nighthood-03-the-von-lupo-affair | YTV Nighthood WOC 1997
@@ -142,7 +142,6 @@
 82 | 2h03 | btbb-tape-2 | Big Teeth Bad Breath (2002) VHS Tape 2
 77 | 23m | the-anti-gravity-room-a-day-in-the-life-of-spider-man-1997-found-media | The Anti Gravity Room A Day In The Life Of Spider Man
 75 | 7m | puttnams-prairie-emporium-changes-again-episode-26-partial-video | Puttnam's Prairie Emporium Changes, Again ( Episode 26) Partial Video
-75 | 1h20 | treehouse-tv-october-2002 | Treehouse TV (Oct 2002)
 70 | 28m | ytv-watership-down-07-the-challenge-to-efrafa | YTV Watership Down WOC 1999
 61 | 1h00 | need-new-body-a-live-production-from-the-zone-project | Need New Body - A Live Production From The Zone Project
 48 | 29m | 2026-08-07-12-57-06 | Panda Bear Daycare: Hip Hip Hooray! 2001 VHS

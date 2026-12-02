@@ -1,4 +1,4 @@
-# Ch 25 European & Soviet Cartoons (eurotoon): 166 tapes
+# Ch 25 European & Soviet Cartoons (eurotoon): 167 tapes
 # [flags] views | length | archive id | title
 [LONG] 95093 | 9h40 | tintinseries43 | The Adventures of Tintin (1991, Standard Broadcast Version)
 23304 | 1h24 | TheStoryOfHeidiEnglishVersion | The Story Of Heidi English Version
@@ -9,6 +9,7 @@
 7762 | 1h09 | le-avventure-di-barbapapa-old-italian-dub | Le Avventure Di Barbapapà (old Italian Dub)
 7620 | 1h29 | the-story-of-heidi | The Story Of Heidi (Pacific Arts complation dub of Hayao Miyazaki anime)
 6484 | 1h44 | heidi-1968-family-drama-adventure | Heidi (1968 Family Drama Adventure)
+[LONG] 5729 | 3h47 | nu-pogodi-spanish-dub | Nu Pogodi! Spanish Dub (¡Me las pagarás!)
 5326 | 1h35 | Heidi1952Divx480w | Heidi (1952) English
 [LONG] 4690 | 10h17 | the-new-adventures-of-maya-the-honeybee | (N) Maya the Bee (1982)
 [LONG] 4566 | 9h54 | dogtanian-and-the-three-muskehounds | Dogtanian and the Three Muskehounds
@@ -91,7 +92,7 @@
 320 | 45m | shirley-temple-sing-dance-along-1998-vhs-disney-print-1 | Shirley Temple: Sing & Dance Along 1998 VHS (Version #1/Disney Print)
 312 | 21m | Muumipiladubbisekoitus | Muumilaakson tarinoita - Näkymätön lapsi improdubbi (ThePurilainen/Ulttis, Remastered)
 309 | 1h16 | maya-the-bee-vol.-3-2003-full-vhs-greek-dub | Maya the Bee: Vol. 3 (2003, Full VHS) (Greek dub)
-309 | 7m | y-2mate.com-opening-and-closing-to-the-twelve-tasks-of-asterix-walt-disney-home- | Opening and Closing To "The Twelve Tasks of Asterix" (Walt Disney Home Video) VHS New Zeal
+[SERIES] 309 | 7m | y-2mate.com-opening-and-closing-to-the-twelve-tasks-of-asterix-walt-disney-home- | Opening and Closing To "The Twelve Tasks of Asterix" (Walt Disney Home Video) VHS New Zeal
 307 | 26m | wonder-toons-the-big-bad-wolf-1990-uk-vhs-print | Wonder Toons: The Big Bad Wolf (1990, UK VHS print)
 305 | 53m | vintage-vhs-heidi-millers-body-sculpting | [Vintage VHS] Heidi Miller's Body Sculpting
 300 | 1h50 | heidi-1974 | Heidi (1974)
@@ -137,13 +138,13 @@
 104 | 27m | 2000-03-02-dyke-tv-e-203 | Dyke TV Episode 203
 102 | 27m | comic-toons-eastern-magic | Comic Toons Presents - Eastern Magic
 102 | 1h15 | heidi-vol.-5-2003-full-vhs-greek-dub | Heidi: Vol. 5 (2003, Full VHS) (Greek dub)
-98 | 13m | opening-to-heidis-song-2002-vhs | Opening To Heidi's Song 2002 VHS
+[SERIES] 98 | 13m | opening-to-heidis-song-2002-vhs | Opening To Heidi's Song 2002 VHS
 95 | 1h20 | asterix-and-the-big-fight-1995-uk-vhs | Asterix And The Big Fight (1995 UK VHS)
 91 | 5m | theaspen-Bob_Corker_and_Heidi_Heitkamp_weigh_in_on_the_first_2020_Presidential_Debates | Bob Corker and Heidi Heitkamp weigh in on the first 2020 Presidential Debates
 91 | 44m | tintin-cigars-of-the-pharaoh-1994_202605 | Tintin Cigars Of The Pharaoh (1994 AUS VHS)
 90 | 1h19 | heidi-vol-8-french-vhs | Heidi Vol. 8 (2002 French European VHS)
 87 | 27m | comictunes-teddy-friends-cvn-re-release_202512 | Comic Toons Presents - Teddy & Friends (CVN reprint)
-83 | 4m | opening-to-heidi-1994-vhs-colorized_202509 | Opening to Heidi 1994 VHS [Colorized]
+[SERIES] 83 | 4m | opening-to-heidi-1994-vhs-colorized_202509 | Opening to Heidi 1994 VHS [Colorized]
 82 | 1h24 | tintin-i-solens-tempel-svensk-originaldubb-1971 | Tintin i Solens Tempel - Svensk originaldubb (1971)
 74 | 39m | moomin-peaks | Moomin Peaks
 73 | 1h03 | Iconic_Works_of_the_1930s | Iconic Works of the 1930s

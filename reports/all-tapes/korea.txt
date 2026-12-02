@@ -6,7 +6,7 @@
 74408 | 1h35 | so-wayre-02-cancion | SO WAYRE 02 Cancion
 68913 | 1h42 | ce94_20200508 | ce94
 64141 | 1h44 | Bupphesanniwat7Mar2018 | Bupphesanniwat 7 Mar 2018
-62471 | 1h24 | d3cbd5f97c48971a994e9102f634814a | d3cbd5f97c48971a994e9102f634814a
+[JUNK] 62471 | 1h24 | d3cbd5f97c48971a994e9102f634814a | d3cbd5f97c48971a994e9102f634814a
 62131 | 1h47 | daughter-of-darkness_202204 | Daughter Of Darkness
 61179 | 1h36 | mhil-14-mlat | MHIL 14 MLAT
 59966 | 1h38 | mhil-15-end-sp | MHIL 15 END SP
@@ -47,7 +47,7 @@
 35636 | 46m | mkkm-07-sp | MKKM 07 SP
 35182 | 45m | mkkm-06-sp | MKKM 06 SP
 35077 | 44m | mkkm-26-end-sp | MKKM 26 END SP
-33774 | 59m | 5e9267e498163dba4b199b488d24df21 | 5e9267e498163dba4b199b488d24df21
+[JUNK] 33774 | 59m | 5e9267e498163dba4b199b488d24df21 | 5e9267e498163dba4b199b488d24df21
 32917 | 2h58 | tfmt-15-cred_202012 | TFMT 15 Cred
 32369 | 1h46 | Bupphesanniwat28Mar2018_201803 | Bupphesanniwat 28 Mar 2018
 32351 | 44m | mkkm-24-sp | MKKM 24 SP
@@ -66,7 +66,7 @@
 [SERIES] 29931 | 1h45 | the.-young.-master.-1980.-chinese.-1080p.-blu-ray.-h-264.-aac-vxt | The Young Master - (Blu-ray) 1980
 29781 | 45m | mkkm-23-sp | MKKM 23 SP
 28938 | 1h30 | pmook-08 | PMOOK 08
-28684 | 1h03 | 1d65cdf392fb77290d5eb863deeea2a2 | 1d65cdf392fb77290d5eb863deeea2a2
+[JUNK] 28684 | 1h03 | 1d65cdf392fb77290d5eb863deeea2a2 | 1d65cdf392fb77290d5eb863deeea2a2
 28186 | 1h33 | SampathanHuachai20May2018_20180521 | Sampathan Huachai 20 May 2018
 27934 | 1h44 | PhoYungLungMaiWang29Dec2017 | Pho Yung Lung Mai Wang 29 Dec 2017
 27766 | 1h48 | Bupphesanniwat5Apr2018_201804 | Bupphesanniwat 5 Apr 2018
@@ -88,7 +88,6 @@
 23802 | 1h44 | RakKanPhanLaWan3Dec2017 | Rak Kan Phan La Wan 3 Dec 2017
 23709 | 1h36 | PhloengPhranang18Feb2017 | Phloeng Phranang 18 Feb 2017
 23575 | 1h25 | kksr-01-sp | KKSR 01 SP
-[JUNK] 23481 | 1h40 | naked-poison | Naked Poison
 23325 | 1h32 | SampathanHuachai11May2018 | Sampathan Huachai 11 May 2018
 23243 | 58m | La25Dec2017 | La 25 Dec 2017
 23238 | 1h33 | PhloengPhranang4Mar2017 | Phloeng Phranang 4 Mar 2017
@@ -177,7 +176,7 @@
 16948 | 1h22 | rhry-10-sp | RHRY 10 SP
 16925 | 1h22 | rhrs-11-sp | RHRS 11 SP
 16911 | 1h21 | rr-03-sp | RR 03 SP
-16906 | 1h24 | b1b229d08b10b4d13f2531155ba3de43 | b1b229d08b10b4d13f2531155ba3de43
+[JUNK] 16906 | 1h24 | b1b229d08b10b4d13f2531155ba3de43 | b1b229d08b10b4d13f2531155ba3de43
 [SERIES] 16903 | 1h50 | the-broken-arrow | The Broken Arrow DVDRip
 16819 | 53m | YungMomTheSeries7Oct2017 | Yung Mom The Series 7 Oct 2017
 16818 | 1h34 | KuuZaRodZaap10Apr2017_201704 | Kuu Za Rod Zaap 10 Apr 2017
@@ -778,6 +777,7 @@
 6302 | 1h16 | ThepPaButNakSu20Feb2018 | Thep Pa But Nak Su 20 Feb 2018
 6294 | 1h33 | MuePrapChaoHuachai13Aug2017_20170814 | Mue Prap Chao Huachai 13 Aug 2017
 6291 | 30m | TheEmpressofChina4Sep2017 | The Empressof China 4 Sep 2017
+6289 | 1h25 | challenge_lady_ninja_1983_english_vhsrip | Challenge of the Lady Ninja (1983) (English Dub)
 6288 | 1h33 | GoldenTulip3Dec2017 | Golden Tulip 3 Dec 2017
 6287 | 1h47 | PlerngBoon27Sep2017 | Plerng Boon 27 Sep 2017
 6286 | 56m | r.-w.-w.-j.-c.-k.-e-03_202101 | R. W. W. J. C. K. E 03
@@ -893,6 +893,7 @@
 5824 | 47m | ChaiMaiChingYingThae2Jan2018_201801 | Chai Mai Ching Ying Thae 2 Jan 2018
 5824 | 1h38 | mhil-05-cherry | MHIL 05 Cherry
 5816 | 1h46 | PlerngBoon10Aug2017 | Plerng Boon 10 Aug 2017
+[LONG] 5814 | 3h11 | grindhouse-2007-3-d-sbs-032024 | Grindhouse (2007) 3D SBS
 [SERIES] 5813 | 1h49 | the-cannonball-run-ii-1984-remastered-1080p-x-264-i-c | The Cannonball Run II 1984 Remastered 1080p
 5810 | 1h47 | PlerngBoon23Aug2017 | Plerng Boon 23 Aug 2017
 5807 | 1h43 | NgoenPakPhi6Mar2018_201803 | Ngoen Pak Phi 6 Mar 2018
@@ -1133,4 +1134,3 @@
 4977 | 1h43 | KomFaek24Apr2018_201804 | Kom Faek 24 Apr 2018
 4976 | 44m | PenTorUncensored29Nov2017_201711 | Pen Tor Uncensored 29 Nov 2017
 4967 | 1h32 | PhringKhonRoengMueang10May2017_201705 | Phring Khon Roeng Mueang 10 May 2017
-4967 | 30m | TheEmpressofChina20Sep2017 | The Empressof China 20 Sep 2017

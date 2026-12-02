@@ -98,7 +98,6 @@
 [LONG] 1188 | 6h06 | cartoon-network-2002-tape-6-hr-complete | Cartoon Network 2002 FULL 6 HOUR TAPE
 [SERIES,LONG] 1175 | 4h31 | tom-and-jerry-dvd | Tom and Jerry Aventuras Vol.1 DVD
 1165 | 23m | cartoon-lost-found-adam-west-october-1989-pilot-complete-show | Cartoon Lost & Found, Adam West October 1989 Pilot, Complete Show
-[LONG] 1138 | 4h50 | 1990-cbs-tape-incomplete | CBS Tape (1990, Incomplete)
 1125 | 20m | whats-new-scooby-doo-its-mean-its-green-its-the-mystery-machine | What's New Scooby-Doo? - It's Mean, It's Green, It's the Mystery Machine
 1085 | 29m | the-scooby-doo-project-complete | Scooby-Doo - The Scooby-Doo Project
 [JUNK] 1083 | 10m | cartoon-network-commercial-breaks-march-25-2009 | Cartoon Network Commercial Breaks (March 25, 2009)
@@ -166,7 +165,7 @@
 400 | 20m | whats-new-scooby-doo-series-3-episode-14-e-scream | What's New Scooby Doo - Series 3 Episode 14 (E Scream)
 [SERIES] 397 | 12m | circlevision-360-1989-cinema-concepts-480p-30fps-h-264-128kbit-aac | C. Martin Croker
 393 | 1h58 | scooby-doo-and-the-reluctant-werewolf_202507 | Scooby Doo And The Reluctant Werewolf
-392 | 6m | opening-and-closing-to-josie-and-the-pussycats-2001-vhs | Opening and Closing to Josie And The Pussycats 2001 VHS
+[SERIES] 392 | 6m | opening-and-closing-to-josie-and-the-pussycats-2001-vhs | Opening and Closing to Josie And The Pussycats 2001 VHS
 [LONG] 384 | 4h17 | the-ghost-of-bigfoot | Laurel and Hardy Cartoon Appearances
 382 | 14m | cbbc-channel-friday-13th-february-2004 | CBBC on BBC ONE - Continuity (Friday 13th February 2004)
 379 | 22m | scooby-doo-mecha-mutt-menace-2013 | Scooby-Doo! Mecha Mutt Menace
@@ -214,7 +213,7 @@
 [LONG] 270 | 8h00 | joanne-collins-vhs-batch-01-late-march-1994-afternoon-cartoons | Joanne Collins VHS Batch 01 Late March 1994 Afternoon Cartoons
 270 | 7m | the-huckleberry-hound-show-1x-57-robin-hood-yogi-1959 | The Huckleberry Hound Show 1x 57 Robin Hood Yogi 1959
 268 | 20m | whats-new-scooby-doo-series-1-episode-2-3-d-struction | What's New Scooby Doo - Series 1 Episode 2 (3D Struction)
-267 | 4m | img-5412 | Opening to The Flintstones Collector's Edition Volume 1 1994 VHS (1998 Reprint)
+[SERIES] 267 | 4m | img-5412 | Opening to The Flintstones Collector's Edition Volume 1 1994 VHS (1998 Reprint)
 267 | 41m | potsworth-king-potsworth-when-bubba-rules-pal-vhs | Potsworth and Co. - King Potsworth / When Bubba Rules (UK VHS Capture)
 267 | 2h34 | pup-scooby-scooby-doo-dexter-cow-and-chicken-cartoon-network_202611 | Cartoon Network - Pup Named Scooby Doo, Scooby Doo Where Are You, Dext'ers Laboratory, Cow
 266 | 20m | whats-new-scooby-doo-series-3-episode-13-reef-grief | What's New Scooby Doo - Series 3 Episode 13 (Reef Grief)
@@ -275,11 +274,11 @@
 [LONG] 205 | 8h00 | joanne-collins-vhs-tape-batch-01-march-24-1994-afternoon | Joanne Collins VHS Tape Batch 01 March 24 1994 Afternoon
 202 | 1h55 | vts-01-1_20240907 | NBC Saturday Morning Cartoon (October 3 and 10, 1981)
 [SERIES] 201 | 1h09 | halloween-tree-the-1993-tv-movie-480p | Halloween Tree, The (1993) TV Movie 480p
-197 | 4m | opening-to-the-mask-1995-vhs-true-hq | Opening to The Mask 1995 VHS [True HQ]
+[SERIES] 197 | 4m | opening-to-the-mask-1995-vhs-true-hq | Opening to The Mask 1995 VHS [True HQ]
 197 | 21m | youtube-VQHxJUiwquQ | KXLY Spokane ads , May 1994
 195 | 2h01 | 20250426_20250426_0757 | NBC Saturday Morning Cartoons (June 7, 1986) 1/2
 193 | 14m | reach-for-a-rainbow-the-flintstones-special-sas-7-16-06-96 | Reach For A Rainbow (Partial,SAS 7, 16/06/96)
-192 | 8m | screen-20250827-085812 | Opening to Scooby-Doo! Winter Wonderdog 2002 VHS
+[SERIES] 192 | 8m | screen-20250827-085812 | Opening to Scooby-Doo! Winter Wonderdog 2002 VHS
 [JUNK] 192 | 6m | tnt-toons-aug-27th-1996 | TNT Toons Commercials [Aug 27th, 1996]
 183 | 59m | part-one_20251224 | Top Five Hanna-Barbera Christmas Specials: Part One
 180 | 1h06 | familjen-addams-spokstaden-1973 | Familjen Addams (1973) - komplett svensk dubbning (3 avsnitt)
@@ -294,7 +293,7 @@
 168 | 7m | 2026-01-21-18-30-47 | The Huckleberry Hound Show 1x56 King-Size Surprise 1959
 167 | 29m | scooby-doo-mystery-incorporated-2x-25-through-the-curtain | Scooby Doo Mystery Incorporated 2x 25 Through The Curtain
 163 | 34m | a-cartoon-characters-life-part-01-opening-title-harvest-time | A Cartoon Character's Life (1999 VHS)
-163 | 6m | videoplayback_20260921_0253 | Opening to Scooby-Doo and the Cyber Chase 2001 VHS
+[SERIES] 163 | 6m | videoplayback_20260921_0253 | Opening to Scooby-Doo and the Cyber Chase 2001 VHS
 162 | 28m | vw-from-the-vault-092-must-see-tv | Vast Wasteland From The Vault 092 - Must See TV
 [LONG] 161 | 6h09 | 721_20261021 | 721 1994 HBO Aspen Comedy Festival, CBS The Choice Movie 1996 American Journal Simpsons, F
 159 | 1h42 | GOBOTRONSAGA | GOBOTRONSAGA
@@ -322,7 +321,7 @@
 129 | 1h23 | scooby-doo-and-the-witches-ghost-cn-broadcast-woc | Scooby Doo and the Witches Ghost CN Broadcast WOC
 128 | 6m | scooby-doo-horror-of-the-high-seas-episode-2-neptunes-nest-and-all-fails | Scooby Doo Horror Of The High Seas Episode 2 Neptune's Nest And All Fails
 127 | 1h23 | scooby-doo-and-the-monster-of-mexico_202608 | Scooby Doo, And The Monster Of Mexico
-127 | 8m | videoplayback_20260920_2348 | Opening to Scooby-Doo and the Alien Invaders 2000 VHS
+[SERIES] 127 | 8m | videoplayback_20260920_2348 | Opening to Scooby-Doo and the Alien Invaders 2000 VHS
 124 | 28m | vw-from-the-vault-116-tv-influences-ii | Vast Wasteland From The Vault 116 - TV Influences II
 123 | 27m | vw-from-the-vault-123-fairs-and-theme-parks-ii | Vast Wasteland From The Vault 123 - Fairs And Theme Parks II
 121 | 9m | scooby-doo-mayan-monster-mayhem-episode-2-creepy-cave-cave-in-and-all-fails | Scooby Doo Mayan Monster Mayhem Episode 2 Creepy Cave Cave In And All Fails
@@ -381,6 +380,7 @@
 54 | 17m | daphne-buys-a-intex-pool-with-freds-money-goes-wrong | Daphne Buys a Intex Pool With Fred's Money/Goes Wrong
 53 | 1h29 | historie-biblijne-historia-wielkanocna-jozef-i-jego-bracia | Hanna Barbera - Najwspanialsze historie biblijne
 53 | 16m | tvp2_19941211-1104 | TVP 2 - 1994-12-11 11:04 [16m22s VHS SP]
+52 | 4m | xavier-ep-01-xaviar-renegade-angel-space-ghost-coast-to-coast-beavis-and-butthea | XAVIOR -EP01- The Code Mage
 50 | 22m | tvp2_19941113-1104 | TVP 2 - 1994-11-13 11:04 [22m32s VHS SP]
 [SERIES,LONG] 49 | 6h37 | dvd-transfer-245 | DVD Transfer 245 (Miscellaneous June-July 1996 Recordings)
 48 | 21m | tvp2_19941127-1104 | TVP 2 - 1994-11-27 11:04 [21m55s VHS SP]

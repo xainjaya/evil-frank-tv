@@ -1,4 +1,4 @@
-# Ch 8 Teletoon (tt): 120 tapes
+# Ch 8 Teletoon (tt): 124 tapes
 # [flags] views | length | archive id | title
 [LONG] 31538 | 6h02 | teletoon-recorded-vhs-tape-1-25-10 | Teletoon - Recorded VHS Tape (January 25th, 2010)
 12010 | 2h03 | LegacyTeletoonVHSWithAudio | Legacy Teletoon VHS With Audio
@@ -42,7 +42,9 @@
 778 | 2h55 | x-duckx_2001_ita | X-DuckX (2001) ITA
 765 | 1h57 | vts-01-1_20250418_0226 | Cartoon Network's Cartoon Cartoon Friday (April 27, 2001) 2/2
 717 | 1h58 | vts-01-1_20250502 | Cartoon Network's Cartoon Cartoon Friday (May 4, 2001)1/2
+[JUNK] 706 | 15m | my-moviess-6 | YTV Keeping Up Appearances Commercial Break April, 10, 2003
 686 | 2h00 | vts-01-1_20250131_1943 | 2 Bubble hostsVTS 01Cartoon Network's Cartoon Cartoon Friday (June 15, 2002) 1
+[JUNK] 669 | 29m | my-moviess-7 | YTV Keeping Up Appearances Commercial Breaks March, 21, 2003
 659 | 2h09 | vts-01-1_20250131_2357 | Cartoon Network's Cartoon Cartoon Friday (June 15, 2201 2/2
 630 | 2h00 | vts-01-1_20250530 | Cartoon Network's Cartoon Cartoon Friday (May 25, 2001) 1/2
 629 | 1h55 | vts-01-1_20250704_0322 | Cartoon Network's Cartoon Cartoon Friday (May 11, 2001) 2/2
@@ -53,10 +55,12 @@
 535 | 2h10 | vts-01-1_20250509_0429 | Cartoon Network's Cartoon Cartoon Friday (June 22, 2001) 2/2
 504 | 2h02 | vts-01-1_20240906_0407 | Cartoon Networks Cartoon Cartoon Friday (March 16, 2001)
 502 | 1h57 | vts-01-1_20250620_0505 | Cartoon Network's Cartoon Cartoon Friday (June 29, 2001) 2/2
+[JUNK] 457 | 14m | my-moviecw | PBS Kids Program WPSX WNED & YTV Dragon Ball Z Commercial Breaks September, 22, 2025
 [SERIES,LONG] 454 | 12h02 | 075-3718 | Eckhart (Reader's Digest CA DVD-ISO)
 446 | 1h56 | vts-01-1_20240920_1810 | Cartoon Network's Cartoon Cartoon Friday (May 4, 2001) Disc 2/2
 [SERIES,LONG] 437 | 19h41 | 156-2 | Eckhart: Special Edition Box Set (US DVD-ISO)
 [SERIES,LONG] 401 | 3h28 | 6teen_DVD | 6 TEEN Teletoon DVD "Take this Job And Squeeze It!" / "La Tete De L'emplois"
+[JUNK] 367 | 15m | 1758329849280779 | YTV Transformers Super Bionix Bleach ReBoot Inuyasha Dragon Ball Z Commercial Breaks 2025
 355 | 2h00 | vts-01-1_20240913 | Carton Network's Cartoon Cartoon Friday's (April 27, 2001) Disk 1/2
 [LONG] 343 | 4h40 | ChopChopNinjaFrenchDub | Chop Chop Ninja (2018) [French dub] [Ici TOU.TV]
 327 | 1h56 | vts-01-1_20250425 | Cartoon Network's Cartoon Cartoon Fridday (May 4, 2001) 2/2

@@ -1,4 +1,4 @@
-# Ch 6 SpongeBob SquarePants (sponge): 454 tapes
+# Ch 6 SpongeBob SquarePants (sponge): 456 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 126855 | 6h26 | please-stand-by-video-effect_202409 | SpongeBob The Complete season 1
 [LONG] 89642 | 5h10 | spongebob-squarepants_20250716 | SpongeBob SquarePants
@@ -34,7 +34,7 @@
 5854 | 30m | i-had-an-accident-and-born-again-krabs-premiere-october-2003 | I Had An Accident And Born Again Krabs (Premiere, October 2003)
 [LONG] 5727 | 4h03 | spongebob-squarepants-full-series | SpongeBob SquarePants Partial Season 1 (Pilot Included)
 5620 | 1h54 | super-rtl-spongebob-schwammkopf-special-nacht | Super RTL SpongeBob Schwammkopf Special Nacht (27.08.2004)
-5505 | 7m | opening-to-spongebob-squarepants-sea-stories-2002-vhs | Opening To Spongebob Squarepants: Sea Stories 2002 VHS
+[SERIES] 5505 | 7m | opening-to-spongebob-squarepants-sea-stories-2002-vhs | Opening To Spongebob Squarepants: Sea Stories 2002 VHS
 [LONG] 5308 | 5h30 | bob-esponja-a-2a-temporada-completa-disco-2-english-espanol-portugues | Bob Esponja - 2ª Temporada, disco 2 [ISO]
 5274 | 1h10 | vintage-vhs-spongebob-squarepants-the-seascape-capers-5-aquatic-adventures | [Vintage VHS] SpongeBob Squarepants: The Seascape Capers, 5 Aquatic Adventures
 [SERIES] 5243 | 1h48 | nicktoons-halloween-2003-dvd-movie | Nicktoons: Halloween (2003 DVD Movie)
@@ -77,7 +77,7 @@
 2670 | 1h31 | the-spongebob-movie-sponge-on-the-run_202506 | The SpongeBob Movie - Sponge on the Run
 [SERIES] 2635 | 1h48 | spongebobuk | Spongebob Season 5-6 episodes aired on Nickelodeon UK (2008)
 [SERIES] 2624 | 2h01 | sponge-bob-goes-prehistoric-full-dvd-rip | Sponge Bob Goes Prehistoric ( FULL DVD RIP)
-2575 | 9m | dmotion-OpeningToSpongeBobSquarepantsNauticalNonsense | Dailymotion Video: Opening To Sponge Bob Squarepants Nautical Nonsense 2002 VHS
+[SERIES] 2575 | 9m | dmotion-OpeningToSpongeBobSquarepantsNauticalNonsense | Dailymotion Video: Opening To Sponge Bob Squarepants Nautical Nonsense 2002 VHS
 [SERIES] 2474 | 5m | vid_20211230_202112 | My DVD Collection
 [SERIES,LONG] 2468 | 4h05 | tales-from-the-deep-iso | Spongebob Squarepants - Tales from the Deep (2003 DVD, Paramount Home Entertainment)
 2436 | 1h12 | the-puppet-king-part-09-the-stampede-geppettos-death-sponge-bobs-exile | The Puppet King (1995 VHS)
@@ -119,15 +119,15 @@
 1496 | 39m | sponge-bob-square-pants-lights-camera-pants-gamecube-cutscenes-part-2-high-tone | SpongeBob SquarePants: Lights, Camera, Pants! Gamecube cutscenes (Part 2) (High Tone)
 1490 | 1h44 | 2002-nickelodeon-christmas-spongebob-dora-cosby-001 | Dec 11 2002 Nickelodeon Christmas Spongebob Dora Cosby
 [JUNK] 1449 | 39m | sb-kca-marathon-ads-apr-202002 | SpongeBob KCA 2002 Marathon Ad Breaks (Saturday April 20, 2002) [UNCUT]
-1446 | 9m | img-7752_202305 | Opening to SpongeBob SquarePants 2002 VHS
+[SERIES] 1446 | 9m | img-7752_202305 | Opening to SpongeBob SquarePants 2002 VHS
 [SERIES,LONG] 1425 | 10h33 | patrick-star-show-season-1-disc-4 | The Patrick Star Show: Complete Season 1 (MP4 Files Only)
 [SERIES,LONG] 1423 | 4h33 | sponge-for-hire-ISO | Spongebob Squarepants - Sponge for Hire (2004 DVD, Paramount Home Entertainment)
-1413 | 9m | img-8491_202306 | Opening to SpongeBob SquarePants Christmas 2003 VHS
+[SERIES] 1413 | 9m | img-8491_202306 | Opening to SpongeBob SquarePants Christmas 2003 VHS
 [LONG] 1326 | 3h28 | nickelodeons-nfl-wild-card-game-live-from-bikini-bottom-los-angeles-chargers-at- | Nickelodeon's NFL Wild Card Game Live From Bikini Bottom: Los Angeles Chargers At Houston 
 1325 | 50m | a-goofy-movie-2000-vhs_202305 | A SpongeBob Movie (2000 VHS)
 1325 | 5m | the-sponge-bob-square-pants-movie-sponge-bob-sings-goofy-goober-rock | The SpongeBob SquarePants Movie - SpongeBob sings Goofy Goober Rock
 [SERIES] 1310 | 10m | VidLii-vgwDG5IMYco | Every episode of The Loud House played at once (Seasons 1-3)
-1309 | 5m | closing-to-sponge-bob-square-pants-sea-stories-2002-vhs | Closing to SpongeBob SquarePants Sea Stories 2002 VHS
+[SERIES] 1309 | 5m | closing-to-sponge-bob-square-pants-sea-stories-2002-vhs | Closing to SpongeBob SquarePants Sea Stories 2002 VHS
 1300 | 28m | wtvnj-The_Barron_Arts_Center_presents_-_Saturday_Morning_Cartooning_-_Marvin_The_Martian | The Barron Arts Center presents: Saturday Morning Cartooning - Marvin The Martian
 [LONG] 1282 | 6h16 | uml_ep14 | UltraMediaList: Episode 14
 1274 | 2h30 | s-1-e-10-culture-shock-f.-u.-n. | S1E10: Culture Shock | F.U.N.
@@ -139,7 +139,7 @@
 1239 | 1h23 | nick-kids-winners-collection_202603 | Nickelodeon Kids Choice Winners Collection (MP4 File Only)
 [LONG] 1232 | 5h27 | spongebob-304b-the-idiot-box-ripped-by-xvid-x-264 | Old SpongeBob Encodes
 1231 | 8m | youtube-NhKTP5_LfU8 | How Cartoon Sounds Are Made For Movies & TV Shows | Movies Insider | Insider
-1220 | 4m | img-7753_202305 | Closing to SpongeBob SquarePants 2002 VHS
+[SERIES] 1220 | 4m | img-7753_202305 | Closing to SpongeBob SquarePants 2002 VHS
 [SERIES,LONG] 1220 | 18h42 | spongebob-squarepants-1 | SpongeBob SquarePants: Season 6 Volume 1 (2009, DVD ISO + DVD Art Scans)
 [LONG] 1212 | 4h22 | super-bowl-lviii-live-from-bikini-bottom_202402 | Super Bowl LVIII Live From Bikini Bottom
 1211 | 9m | youtube-H0bhcH1mjmk | Ranking Mr. Krabs Angriest Moments 😡 | Mr. Krabs Stages of Anger | SpongeBob
@@ -159,12 +159,12 @@
 [SERIES,LONG] 1046 | 3h24 | spongebob-squarepants-vs-bigone_202606 | SpongeBob SquarePants: SpongeBob vs. The Big One (2009, DVD ISO)
 [LONG] 1042 | 3h14 | oto-spongebob-catdog-monster-rancher-fall-1999 | OTO Spongebob Catdog Monster Rancher Fall 1999
 1039 | 2h41 | factory-fresh-japanese | SpongeBob Squarepants: Factory Fresh Japanese Release ISO
-1039 | 7m | img-4715 | Opening to SpongeBob SquarePants Nautical Nonsense 2002 VHS
+[SERIES] 1039 | 7m | img-4715 | Opening to SpongeBob SquarePants Nautical Nonsense 2002 VHS
 1036 | 21m | the-nightmare-before-christmas-who-skellingtons-revenge | The Nightmare Before Christmas Who: Skellington's Revenge
 [SERIES] 1031 | 9m | opening-to-the-fairly-odd-parents-superhero-spectacle-2004-dvd-480p | "The Fairly Oddparents: Superhero Spectacle" 2004 DVD Opening
 [SERIES] 1028 | 1h42 | sponge-bob-square-pants-sponge-gaurd-on-duty-dvd-rip | Sponge Bob Square Pants Sponge Gaurd On Duty DVD RIP
 [SERIES,LONG] 1026 | 6h42 | spongebobs-last-stand_20260722 | SpongeBob SquarePants: SpongeBob's Last Stand (DVD ISO Archive)
-1019 | 4m | img-8492 | Closing to SpongeBob SquarePants Christmas 2003 VHS
+[SERIES] 1019 | 4m | img-8492 | Closing to SpongeBob SquarePants Christmas 2003 VHS
 [SERIES,LONG] 1019 | 3h04 | sbsp-viking-sized-adventure-dom | SpongeBob SquarePants: Viking-Sized Adventures (DVD ISO Archive)
 [SERIES] 1017 | 7m | opening-to-sponge-bob-square-pants-friend-of-foe-2007-dvd | Opening to SpongeBob SquarePants Friend of Foe? 2007 DVD
 [SERIES,LONG] 1009 | 3h33 | spongebob-squarepants-season-5-volume-1-dvd-rip | SpongeBob SquarePants Season 5 Volume 1 (DVD RIP)
@@ -175,7 +175,7 @@
 [SERIES] 980 | 7m | opening-to-sponge-bob-square-pants-whale-of-a-birthday-2006-dvd | Opening to SpongeBob SquarePants Whale of a Birthday 2006 DVD
 977 | 26m | the-sponge-bob-movie-sponge-on-the-run-nickelodeon-recording | The SpongeBob Movie: Sponge On The Run (Nickelodeon Recording)
 976 | 1h06 | spongebob-squarepants-the-sponge-who-could-fly-full-vhs | Spongebob Squarepants: The Sponge Who Could Fly (FULL VHS)
-966 | 5m | the-spongebob-squarepants-movie-2005-vhs | Opening to The SpongeBob SquarePants Movie 2005 VHS [True HQ]
+[SERIES] 966 | 5m | the-spongebob-squarepants-movie-2005-vhs | Opening to The SpongeBob SquarePants Movie 2005 VHS [True HQ]
 965 | 1h18 | spongebob-squarepants-the-first-100-episodes-credits_20251227 | SpongeBob SquarePants: The First 100 Episodes credits
 945 | 9m | youtube-bygb7UfMSXk | SpongeBob SquarePants Everything - FCCD
 943 | 1h28 | vlc-record-2024-05-20-02h-18m-44s-uk-nicktoons-backup-no-9-iptvlister.com | SpongeBob SquarePants Nicktoons Tv Recordings
@@ -191,16 +191,14 @@
 [JUNK,SERIES] 898 | 11m | nickelodeon-commercial-breaks-november-15-2005-480p | Nickelodeon Commercial Breaks (November 15, 2005)
 [LONG] 881 | 10h01 | nick.com | Nick.com (2004) Longplay
 878 | 1h22 | the-jungle-book-jtuswf-style-part-09-kidnapped-by-sponge-bob-square-pants-characters | The Jungle Book (JTUSWF Style) (1997 VHS)
-877 | 4m | img-4716_202304 | Closing to SpongeBob SquarePants Nautical Nonsense 2002 VHS
+[SERIES] 877 | 4m | img-4716_202304 | Closing to SpongeBob SquarePants Nautical Nonsense 2002 VHS
 870 | 10m | youtube-kSeB7OyRWUU | The Weirdest SpongeBob Hijacking Ever
 [SERIES] 859 | 9m | sponge-bob-hemp-pants-season-1-eng-1080p-hdlight-x-256 | SpongeBong HempPants S01 ENG 1080p HDLight X 256
 [SERIES] 859 | 1h28 | sponge-bob-square-pants-lost-in-time-full-dvd-rip | Sponge Bob Square Pants Lost In Time ( FULL DVD RIP)
-853 | 4m | img-4718_202304 | Closing to SpongeBob SquarePants Sponge Buddies 2002 VHS (2003 Reprint)
+[SERIES] 853 | 4m | img-4718_202304 | Closing to SpongeBob SquarePants Sponge Buddies 2002 VHS (2003 Reprint)
 847 | 9m | youtube-e7BPj37Oldk | Youtube: e7BPj37Oldk - Lost Animated Atrocities #41 Pet Sitter Pat Spongebob
 845 | 17m | tom-and-jerry-muscle-beach-tom-1956-muclebob-buffpants-1999 | Tom and Jerry Muscle Beach Tom (1956) MuscleBob BuffPants (1999)
-[LONG] 844 | 5h01 | nick-2007 | Nickelodeon (2007) VHS Recording
 832 | 2h33 | part-2-compressed | SpongeBob SqaurePants Season 2 Nick Pluto TV marathon + Nick Pluto TV premiere of The Thun
-[LONG] 830 | 7h42 | halloween-vhs-hun | Magyar Halloween VHS
 823 | 2h03 | spongebob-best-day-ever-count-down | A bit of the spongebob best day ever countdown 11/10/2006
 820 | 26m | sandy-solution_202603 | Sandy Solution
 814 | 2h01 | every-sponge-bob-season-7-episode-reviewed | Every SpongeBob Season 7 Episode Reviewed!
@@ -209,13 +207,13 @@
 [SERIES] 784 | 5m | closing-to-sponge-bob-square-pants-friend-of-foe-2007-dvd | Closing to SpongeBob SquarePants Friend of Foe? 2007 DVD
 [SERIES] 784 | 4m | opening-to-spongebob-squarepants-season-4-volume-1-2006-dvd-disc-1 | Opening To Spongebob Squarepants Season 4, Volume 1 2006 DVD ( Disc 1)
 [SERIES] 779 | 1h34 | spongebob-squarepants-vs-bigone_202604 | SpongeBob SquarePants vs The Big One (DVD Rip)
-778 | 7m | img-4726_202304 | Opening to SpongeBob SquarePants Where's Gary? 2005 VHS
+[SERIES] 778 | 7m | img-4726_202304 | Opening to SpongeBob SquarePants Where's Gary? 2005 VHS
 765 | 1h19 | every-sponge-bob-season-5-episode-reviewed | Every SpongeBob Season 5 Episode Reviewed!
 761 | 1h01 | spongebob-squarepants-the-seascape-capers_202504 | Spongebob Squarepants The Seascape Capers
 760 | 1h47 | every-sponge-bob-season-8-episode-reviewed | Every SpongeBob Season 8 Episode Reviewed!
 759 | 4m | spongebob-squarepants-squidwards-suicide-red-mist-creepyspasta | Spongebob lost episode: Squidwards Suicide
 755 | 1h11 | spongebob-squarepants-skin-theory_20210530 | Spongebob Squarepants: Skin Theory
-751 | 6m | img-4717_202304 | Opening to SpongeBob Sponge Buddies 2002 VHS (2003 Reprint)
+[SERIES] 751 | 6m | img-4717_202304 | Opening to SpongeBob Sponge Buddies 2002 VHS (2003 Reprint)
 750 | 4m | youtube-jfaC9o2YkTc | Mystery of the LOST Spongebob Short (Spongebob: Re-Hydrated)
 749 | 1h08 | sponge-bob-square-pants-sea-stories-vhs-2002-canadian-copy | Sponge Bob Square Pants Sea Stories (VHS 2002) (Canadian Copy)
 742 | 7m | spongebob-collapse | SpongeBob Collapse
@@ -435,7 +433,7 @@
 [LONG] 198 | 3h57 | uml_ep67 | UltraMediaList: Episode 67
 196 | 5m | squidwards-suicide-original-2005-tape-cleaned | Squidward's Suicide Original 2005 Tape ( Cleaned)
 [SERIES] 194 | 6m | 20260107-062744 | Closing to SpongeBob SquarePants: SpongeBob Goes Prehistoric (2004) DVD
-194 | 14m | untitled-2025-05-19-00.05.37 | The SpongeBob Spongebash Resignation Incident But I Made It Less Scary
+[SERIES] 194 | 14m | untitled-2025-05-19-00.05.37 | The SpongeBob Spongebash Resignation Incident But I Made It Less Scary
 193 | 1h52 | spongebob-girl | spongebob girl
 [SERIES] 191 | 4m | 20260408-183400 | Closing to SpongeBob SquarePants: Fear of a Krabby Patty (2005) DVD
 191 | 5m | squidward-lost-in-the-backrooms | Squidward lost in the Backrooms
@@ -453,4 +451,8 @@
 [SERIES] 182 | 7m | 20260108-064957 | Closing to SpongeBob SquarePants: Tide and Seek (2003) DVD
 [SERIES] 182 | 10m | opening-to-sponge-bob-square-pants-tide-and-seek-2003-dvd-preview-option | Opening to SpongeBob SquarePants: Tide And Seek (2003) DVD
 [SERIES,LONG] 181 | 3h23 | bigone_202607 | SpongeBob Vs The Big One 2009 (DVD Rip)
+181 | 5m | squidwards-suicide-lost-2005-sponge-bob-episode | Squidward's Suicide ( Sonic 2008 Old Version )
 181 | 25m | uml_ep7 | UltraMediaList: Episode 7
+[SERIES] 180 | 10m | in-shot-20251227-130939713 | Opening/Closing to SpongeBob SquarePants: Where's Gary? (2005) DVD
+180 | 8m | you-cut-20240522-191943279 | SpongeBob SquarePants: Help Wanted Reanimated Collab Comparison
+179 | 4m | youtube-HTipOmQ__6k | The SpongeBob Movie: Sponge Out of Water (2015) Making of Movie

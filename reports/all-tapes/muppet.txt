@@ -10,11 +10,12 @@
 [LONG] 18039 | 4h35 | Aliens-in-the-Family | Aliens in the Family (1996, TGIF)
 16992 | 1h40 | TDCBGMTestWorkprint | The Dark Crystal Workprint
 [LONG] 14963 | 9h06 | muppets-tonight | Muppets Tonight
+12983 | 24m | 7-why-bears-cant-fly | BITBBH Ep 7 Why Bears Cant Fly
 12457 | 1h47 | elmos-world-the-great-outdoors-vhs | (VHS 60fps) Elmo's World; The Great Outdoors! (2003 VHS)
 12326 | 1h44 | the-muppets-take-manhattan-1999-vhs | The Muppets Take Manhattan ( 1999 VHS)
 11968 | 1h17 | early-to-bed-early-to-rise-disney-version | Early To Bed, Early To Rise (2005 VHS Rip)
 11884 | 1h43 | teenage-mutant-ninja-turtles-1990-vhs-rip | TEENAGE MUTANT NINJA TURTLES 1990 VHS RIP
-11832 | 54m | hey-cinderella-laserdisc | Hey Cinderella Jim Henson's Muppets Laserdisc 1969
+[SERIES] 11832 | 54m | hey-cinderella-laserdisc | Hey Cinderella Jim Henson's Muppets Laserdisc 1969
 11296 | 23m | bitbbh-ep-89-go-to-sleep | BITBBH Ep 89 Go To Sleep
 [LONG] 11270 | 3h17 | fraggle-rock-uk | Fraggle Rock UK (Rare Episodes)
 10917 | 24m | bitbbh-ep-116-volunteers-of-woodland-valley | BITBBH Ep 116 Volunteers Of Woodland Valley
@@ -39,7 +40,7 @@
 9302 | 24m | 46-tutters-tiny-trip | BITBBH Ep 46 Tutters Tiny Trip
 9250 | 1h18 | tidy-time-with-bear-disney-version | Tidy Time with Bear (2004 VHS rip)
 9157 | 1h43 | muppet-treasure-island-vhs-1996 | Muppet Treasure Island VHS 1996
-8866 | 1h34 | 1631AS | Jim Henson's Muppet Babies Vol. 1 (Laserdisc)
+[SERIES] 8866 | 1h34 | 1631AS | Jim Henson's Muppet Babies Vol. 1 (Laserdisc)
 8636 | 48m | ItsTheMuppetsMoreMuppetsPleaseD216212 | It's The Muppets! - "More Muppets Please!" (D216212 Pal-VHS)
 8550 | 1h41 | muppets-muppet-treasure-island | MUPPETS MUPPET TREASURE ISLAND
 8431 | 56m | frog-prince-the-1971-1994-vhs | The Frog Prince (1971, 1994 VHS)
@@ -110,7 +111,7 @@
 4740 | 1h52 | citykids-vhs-1993 | CityKids VHS Recordings 1993
 4708 | 24m | bitbbh-ep-98-when-harry-met-hallie | BITBBH Ep 98 When Harry Met Hallie
 [LONG] 4681 | 5h25 | the-ghost-of-faffner-hall | The Ghost of Faffner Hall
-[LONG] 4651 | 5h35 | untitled-13_202511 | Between the Lions, Curious George, Sid the Science Kid, Super Why, Clifford, and Sesame St
+[SERIES,LONG] 4651 | 5h35 | untitled-13_202511 | Between the Lions, Curious George, Sid the Science Kid, Super Why, Clifford, and Sesame St
 [LONG] 4563 | 3h41 | sesame-street-view-master-interactive-vision | Sesame Street View Master Interactive Vision VHS RESTORED
 4474 | 34m | my-video-0020 | Sesame Street: Kids' Favorite Songs (1999 VHS) (2001 Reprint)
 4464 | 1h26 | sesame-street-123-count-with-me-rare-2003-vhs-reprint | Sesame Street; 123 Count With Me (Rare 2003 VHS Reprint)
@@ -131,7 +132,7 @@
 [LONG] 3749 | 9h45 | the-jim-henson-hour-s-1-e-11-living-with-dinosuars | The Jim Henson Hour
 3722 | 58m | sesamestreetepisode2517convertvideoonline.com | Sesame Street (Episode 2517)
 3714 | 24m | bitbbh-ep-117-let-it-go | BITBBH Ep 117 Let It Go
-3641 | 6m | closing-to-sesame-street-cinder-elmo-2000-vhs | Closing To Sesame Street Cinder Elmo 2000 VHS
+[SERIES] 3641 | 6m | closing-to-sesame-street-cinder-elmo-2000-vhs | Closing To Sesame Street Cinder Elmo 2000 VHS
 [LONG] 3498 | 14h50 | make-a-joyful-noise-1990-vhs | My Collection
 3455 | 41m | its-the-muppets-more-muppets-please-1993-vhs | It's The Muppets! More Muppets, Please!
 3346 | 54m | tale-of-the-bunny-picnic-the-1986-1993-vhs | The Tale of the Bunny Picnic (1986, 1993 VHS)
@@ -151,7 +152,7 @@
 2715 | 42m | AMuppetFamilyChristmas_1995VHS_Restoration | A Muppet Family Christmas (1987) (1995 VHS) (Restoration)
 2691 | 52m | fraggle-songs-vol1-1983-vhs | Fraggle Rock - Songs Vol.1 [1983 VHS]
 2660 | 59m | hey-cinderella-1969-1994-vhs | Hey Cinderella (1969, 1994 VHS)
-2658 | 6m | opening-to-homeward-bound-the-incredible-journey-1993-vhs-true-hq | Opening to Homeward Bound: The Incredible Journey 1993 VHS [True HQ]
+[SERIES] 2658 | 6m | opening-to-homeward-bound-the-incredible-journey-1993-vhs-true-hq | Opening to Homeward Bound: The Incredible Journey 1993 VHS [True HQ]
 2626 | 44m | vb-muppet-babies-what-do-you-want-to-be-when-you-grow-up | [Video Buddy] Muppet Babies What Do You Want To Be When You Grow Up
 [SERIES] 2621 | 1h04 | sesame-street-the-best-of-kermit-on-sesame-street-japanese-dvd | (DVD ISO) Sesame Street: The Best Of Kermit On Sesame Street (ザ・ベスト・オブ・カーミット) (2002 Japane
 2583 | 38m | mother-goose-stories-mary-had-a-little-lamb-1995-vhs | Mother Goose Stories: Mary Had a Little Lamb (1995) VHS
@@ -173,7 +174,7 @@
 [SERIES,LONG] 2293 | 3h13 | muppets-from-space_202411 | VHS & DVD COLLECTION
 2274 | 54m | fraggle-rock-volume-1-meet-the-fraggles-1995-uk-vhs | Fraggle Rock Volume 1 Meet The Fraggles (1995 UK VHS)
 2269 | 1h50 | ffff_20240722 | th3 mupp3tz w1zard 0f 0z vhs 2005
-2206 | 8m | closing-to-the-wiggles-lights-camera-action-2005-vhs | Closing To The Wiggles Lights Camera Action 2005 VHS
+[SERIES] 2206 | 8m | closing-to-the-wiggles-lights-camera-action-2005-vhs | Closing To The Wiggles Lights Camera Action 2005 VHS
 2196 | 35m | 573_20230318 | Jim Henson's Play Along Video: Neat Stuff (VHS)
 2185 | 4m | iseentroubles | Fraggle Rock - Season 1 Songs
 2172 | 28m | my-sesame-street-home-video-the-best-of-ernie-and-bert-1988 | My Sesame Street Home Video: The Best of Ernie and Bert (1988) VHS
@@ -186,7 +187,7 @@
 2039 | 1h35 | teddy-ruxpin-the-movie-restored | Teddy Ruxpin: The Movie - Remastered Edition (1999)
 2031 | 22m | bear-in-the-big-blue-house-sing-along-singing-and-dancing-with-bear-and-friends-vhs-2000_202207 | Bear In The Big Blue House Sing Along Singing And Dancing With Bear And Friends (VHS 2000)
 2029 | 49m | fraggle-rock-live-by-the-rule-of-the-rock-2005-vhs-rip | Fraggle Rock: Live By The Rule Of The Rock (RARE 2005 VHS)
-2027 | 5m | opening-to-the-muppet-christmas-carol-1993-vhs | Opening To 'The Muppet Christmas Carol' 1993 VHS
+[SERIES] 2027 | 5m | opening-to-the-muppet-christmas-carol-1993-vhs | Opening To 'The Muppet Christmas Carol' 1993 VHS
 [SERIES] 1989 | 15m | dvd-143702-0 | Closing to Thomas & Friends: Calling All Engines 2005 VHS
 1919 | 1h13 | vintage-vhs-muppet-classic-theater-where-6-fairy-tales-take-a-wacky-twist | [Vintage VHS] Muppet Classic Theater: Where 6 Fairy Tales Take A Wacky Twist
 [SERIES] 1905 | 1h28 | aimer-dvd-ripper_full51 | Muppets From Space Live Video Commentary
@@ -215,13 +216,13 @@
 [LONG] 1527 | 6h09 | sci-ficbstape1999 | Blank VHS Tape: Starship Troopers, Dan's News: Horse Strike (1999)
 [SERIES] 1516 | 2h18 | dvd-transfer-188 | DVD Transfer 188 (April 3, 1992 TGIF Recordings from WABC-TV 7)
 1508 | 32m | jim-henson-play-along-video-mother-goose-stories-1988 | Jim Henson Play-Along Video: Mother Goose Stories (1988) VHS
-1494 | 10m | closing-to-the-wiggles-sailing-around-the-world-2005-vhs | Closing To The Wiggles Sailing Around The World 2005 VHS
+[SERIES] 1494 | 10m | closing-to-the-wiggles-sailing-around-the-world-2005-vhs | Closing To The Wiggles Sailing Around The World 2005 VHS
 1485 | 1h37 | the-great-muppet-caper_202501 | The Great Muppet Caper
 1472 | 31m | K6304 | Muppet Babies Video Storybook Vol. 4 (VHS)
 [SERIES] 1464 | 23m | top-25-80s-childrens-tv-intros-720p | Top 25 80's childrens tv intro's
 1461 | 43m | dog-city-the-big-squeak-1993-vhs | (VHS 60fps) Dog City: The Big Squeak (1993 VHS)
 1458 | 2h15 | vhs-36-john-denver-and-the-muppets-dallas | VHS #36: Rocky Mountain Holiday with John Denver and the Muppets, Dallas
-1456 | 9m | closing-to-toddworld-come-over-to-my-house-rare-2005-vhs | Closing To Toddworld Come Over To My House (RARE 2005 VHS)
+[SERIES] 1456 | 9m | closing-to-toddworld-come-over-to-my-house-rare-2005-vhs | Closing To Toddworld Come Over To My House (RARE 2005 VHS)
 1454 | 26m | muppet-babies-video-storybook-volume-1-1987 | Muppet Babies Video Storybook Volume 1 (1987) VHS
 1451 | 29m | the-hoobs-running-1-1-1 | Channel 4: The Hoobs - Running
 1422 | 49m | the-wubbulous-world-of-dr.-seuss-volume-1-rare-1998-prototype-vhs | The Wubbulous World of Dr. Seuss Volume 1 - Rare 1998 Prototype VHS
@@ -233,21 +234,21 @@
 1318 | 20m | 20200101-000049-b | Splash and Bubbles TVO VHS Double Block
 1309 | 27m | the-hoobs-hair-1-1-1 | Channel 4: The Hoobs - Hair
 1274 | 23m | muppet-babies-video-storybook-volume-2-1987 | Muppet Babies Video Storybook Volume 2 (1987) VHS
-1270 | 5m | opening-to-muppet-christmas-carol-us-vhs | Opening To The Muppet Christmas Carol (US VHS, 1993)
+[SERIES] 1270 | 5m | opening-to-muppet-christmas-carol-us-vhs | Opening To The Muppet Christmas Carol (US VHS, 1993)
 [SERIES] 1245 | 1h39 | the-storyteller-greek-myths-complete-series | The Storyteller: Greek Myths - Complete Series
-1219 | 10m | closing-to-songs-from-the-station-2005-vhs-0002 | Closing To Thomas & Friends: Songs From The Station 2005 VHS
+[SERIES] 1219 | 10m | closing-to-songs-from-the-station-2005-vhs-0002 | Closing To Thomas & Friends: Songs From The Station 2005 VHS
 1206 | 45m | 2202BLS | Video Buddy Interactive: Jim Henson's Muppet Babies: What's New at the Zoo? (VHS)
 1200 | 48m | amuppetfamilychristmas_48min_hdrestoration | A Muppet Family Christmas (1987) (48min HD Restoration Version)
 1194 | 50m | muppet-babies-explore-with-us-1993-vhs | Muppet Babies Explore With Us 1993 VHS
 1147 | 1h35 | frances-the-badger-tv-series | Frances the Badger (TV Series)
-1123 | 10m | closing-to-thomas-sodor-celebration-2005-vhs-0004 | Closing To Thomas & Friends: Thomas' Sodor Celebration 2005 VHS
+[SERIES] 1123 | 10m | closing-to-thomas-sodor-celebration-2005-vhs-0004 | Closing To Thomas & Friends: Thomas' Sodor Celebration 2005 VHS
 [SERIES,LONG] 1117 | 3h35 | earth.to.-ned.-s-01.1080p.-dsnp.-webrip.-ddp-5.1.x-264-rocca-teztv.re | Earth to Ned
 [SERIES,LONG] 1101 | 5h39 | dvd-transfer-222 | DVD Transfer 222 (1985-87 Christmas Special Recordings from VHS)
 1092 | 1h26 | paulwilliamsstillalivevhsrip | Paul Williams Still Alive (VHSRip)
 1068 | 57m | c.-the-muppet-babies-yes-i-can-be-a-friend-vhs | The Muppet Babies Yes I Can Be A Friend VHS
 1046 | 29m | the-hoobs-clapping-1-1-1-1 | Channel 4: The Hoobs - Clapping
 [LONG] 1042 | 4h57 | vhs-tape-hbo-hbo-spring-break-free-preview-tender-mercies-time-after-time-labyri | VHS Tape - HBO - HBO Spring Break Free Preview - Tender Mercies, Time After Time, Labyrint
-1039 | 8m | closing-to-barney-lets-go-to-the-beach-2006-vhs | Closing To Barney Let's Go To The Beach 2006 VHS
+[SERIES] 1039 | 8m | closing-to-barney-lets-go-to-the-beach-2006-vhs | Closing To Barney Let's Go To The Beach 2006 VHS
 1025 | 42m | muppet-sing-alongs-its-not-easy-being-green-1995-uk-vhs | Muppet Sing Alongs It's Not Easy Being Green ( 1995, UK VHS)
 1022 | 29m | the-hoobs-floating | Channel 4: The Hoobs - Floating
 1007 | 29m | sing-along-dance-along-do-along | Jim Henson Play Along Video: Sing Along, Dance Along, Do Along (1988, VHS)
@@ -256,19 +257,19 @@
 961 | 38m | mother-goose-stories-mary-had-a-little-lamb-1995-vhs_202404 | Jim Henson's Mother Goose Stories Mary Had A Little Lamb
 929 | 1h02 | the-very-best-of-the-muppet-show-volume-2-1999-vhs | The Very Best Of The Muppet Show: Volume 2 (1999 VHS)
 874 | 39m | InteractiveVisionVHSGameMuppetMadnessnoGraphics | Viewmaster Interactive Vision VHS Game Muppet Madness (no Graphics)
-843 | 6m | opening-to-the-muppet-christmas-carol-1993-vhs-true-hq | Opening to The Muppet Christmas Carol 1993 VHS [True HQ]
+[SERIES] 843 | 6m | opening-to-the-muppet-christmas-carol-1993-vhs-true-hq | Opening to The Muppet Christmas Carol 1993 VHS [True HQ]
 839 | 29m | baby-beethoven-approved-2013-vhs | Baby Beethoven Approved (2013 VHS)
 834 | 26m | baby-dolittle-world-animals-approved-2013-vhs | Baby Dolittle: World Animals Approved (2013 VHS)
 827 | 51m | MuppetsTV2004 | Miscellaneous Muppet TV Appearances 2004
 825 | 14m | CBSAtHomeWithJimHenson | CBS This Morning At Home With Jim Henson
 802 | 47m | muppets-at-walt-disney-world-1990 | The Magical World of Disney - The Muppets at Walt Disney World
-788 | 6m | img-8447_202306 | Closing to The Muppet Christmas Carol 1993 VHS
-782 | 50m | tales-from-muppetland-the-frog-prince-1971-laserdisc-rip | The Frog Prince (1971)
+[SERIES] 788 | 6m | img-8447_202306 | Closing to The Muppet Christmas Carol 1993 VHS
+[SERIES] 782 | 50m | tales-from-muppetland-the-frog-prince-1971-laserdisc-rip | The Frog Prince (1971)
 [LONG] 778 | 3h16 | 1978.03.19-wtop-its-the-easter-beagle-charlie-brown-the-first-easter-rabb | 1978.03.19 - WTOP - It's the Easter Beagle, Charlie Brown, The First Easter Rabbit - WJZ -
 771 | 39m | the-best-of-elmo-1994-vhs-disney-.-mgm | The Best of Elmo FAKE Disney · MGM 1994 VHS
 770 | 33m | hey-youre-as-funny-as-fozzie-bear | Jim Henson Play Along Video: Hey, You're as Funny as Fozzie Bear (1988, VHS)
 [LONG] 755 | 6h05 | the-letter-people-tv-28-29-long-vowel-sounds-silent-e | The Letter People (TV Series, 1974-1976)
-751 | 8m | img-8446_202306 | Opening to The Muppet Christmas Carol 1993 VHS
+[SERIES] 751 | 8m | img-8446_202306 | Opening to The Muppet Christmas Carol 1993 VHS
 750 | 1h30 | jim-henson-doc | Jim Henson Documentary TV Recording
 730 | 58m | sing-sesame-street-remembers-joe-raposo-and-his-music-1990 | Sing! Sesame Street Remembers Joe Raposo And His Music - Jon Stone
 [LONG] 720 | 6h06 | kids-tv-woc-vhs-recording-december-1985 | Kids TV WOC VHS Recording (December 1985)
@@ -288,7 +289,7 @@
 629 | 54m | the-very-best-of-the-muppet-show-vol-1_20240116 | The Very Best Of The Muppet Show Vol 1
 612 | 57m | rock-music-with-the-muppets | Rock Music With The Muppets - Playhouse Video
 [JUNK,LONG] 608 | 5h36 | 2025-08-31-20-23-09 | VHS - Puppet babies, Fraggle Rock, Bugs Bunny and more with commercials. WLTZ, WRBL, WXTX,
-602 | 20m | opening-and-closing-to-good-boy-2004-vhs_202308 | Opening and Closing to Good Boy! 2004 VHS
+[SERIES] 602 | 20m | opening-and-closing-to-good-boy-2004-vhs_202308 | Opening and Closing to Good Boy! 2004 VHS
 585 | 50m | vintage-vhs-the-muppet-babies-explore-with-us | [Vintage VHS] The Muppet Babies: Explore With Us
 576 | 7m | abertura-do-vhs-disney-o-natal-dos-muppets-vhs-1994-lost-media-cancelado | Abertura do VHS Disney e Jim Henson - O Conto de Natal dos Muppets (VHS) (1994) (Dublado e
 573 | 30m | muppetvision-3d-1991_202507 | Muppet*Vision 3D ( 1991)
@@ -322,7 +323,7 @@
 [SERIES] 422 | 25m | 1983-fraggle-rock-s-1-e-20-hbo-family-broadcast-720p | 1983 Fraggle Rock S1E20 (HBO Family Broadcast) 720p
 418 | 51m | muppet-babies-i-want-my-muppet-tv-gonzos-video-show-kids-klassics-vhs | Muppet Babies I Want My Muppet TV Gonzo's Video Show Kids Klassics VHS Complete
 417 | 59m | dont-eat-the-pictures | Don't Eat the Pictures: Sesame Street at the Metropolitan Museum of Art (1983) (1987 VHS R
-417 | 6m | opening-and-closing-to-buddy-1997-vhs_202409 | Opening and Closing to Buddy 1997 VHS
+[SERIES] 417 | 6m | opening-and-closing-to-buddy-1997-vhs_202409 | Opening and Closing to Buddy 1997 VHS
 415 | 57m | john-denver-the-muppers-a-christmas-together-ntsc | John Denver & The Muppets A Christmas Together (original format)
 403 | 7m | the-very-best-of-the-muppet-show-vol.-1-kids-outtakes_202401 | The Very Best Of The Muppet Show (Vol. 1) Kids Outtakes
 398 | 53m | bear-in-the-big-blue-house-volume-2-1998 | Bear in the Big Blue House: Volume 2 (1998) VHS
@@ -336,7 +337,7 @@
 361 | 50m | tales-from-muppetland-3-the-muppet-musicians-of-bremen-1972_202409 | Tales From Muppetland # 3 The Muppet Musicians Of Bremen (1972)
 354 | 51m | TheFrogPrinceVHS | The Frog Prince (1971, 1983 VHS)
 351 | 1h49 | cbs-special-movie-muppet-movie | CBS Movie Special- The Muppet Movie
-342 | 4m | opening-to-the-mighty-ducks-1993-vhs-true-hq_202509 | Opening to The Mighty Ducks 1993 VHS [True HQ]
+[SERIES] 342 | 4m | opening-to-the-mighty-ducks-1993-vhs-true-hq_202509 | Opening to The Mighty Ducks 1993 VHS [True HQ]
 [LONG] 330 | 4h50 | FlipWilsonMuppets | The Muppets On The Flip Wilson Show
 329 | 2h40 | adaptive-music-1-title-01-01 | Adaptive Music 1
 328 | 1h31 | muppetsfromspacecanadianfrenchvhs | Les Muppets de l'espace (Canadian French)
@@ -424,7 +425,7 @@
 63 | 10m | streeds-guide-to-fraggle-rock-2x-7-mokey-the-minstrels | Streed's Guide To Fraggle Rock 2x7: Mokey & The Minstrels
 62 | 7m | streeds-guide-to-fraggle-rock-43 | Streed's Guide To Fraggle Rock 2x19: Doomsday Soup
 62 | 10m | streeds-guide-to-fraggle-rock-49 | Streed's Guide To Fraggle Rock 3x1: Red-Handed & The Invisible Thief
-61 | 6m | muppet-babies-yes-i-can-learn-1995-vhs-opening | Opening to Muppet Babies: Yes I Can, Learn 1995 VHS
+[SERIES] 61 | 6m | muppet-babies-yes-i-can-learn-1995-vhs-opening | Opening to Muppet Babies: Yes I Can, Learn 1995 VHS
 60 | 9m | streeds-guide-to-fraggle-rock-55 | Streed's Guide To Fraggle Rock 3x7: Believe It Or Not
 59 | 11m | streeds-guide-to-fraggle-rock-2x-5-uncle-matt-comes-home | Streed's Guide To Fraggle Rock 2x5: Uncle Matt Comes Home
 58 | 10m | streeds-guide-to-fraggle-rock-2x-14-the-secret-of-convincing-john | Streed's Guide To Fraggle Rock 2x14: The Secret Of Convincing John
@@ -451,4 +452,3 @@
 41 | 11m | streeds-guide-to-fraggle-rock-50_20241005 | Streed's Guide To Fraggle Rock 3x2: Boober & The Glob
 40 | 13m | streeds-guide-to-fraggle-rock-56 | Streed's Guide To Fraggle Rock 3x8 Wembley & The Mean Genie
 39 | 8m | streeds-guide-to-fraggle-rock-51-re-edit | Streed's Guide To Fraggle Rock 3x3: The Grapes Of Generosity
-37 | 11m | streeds-guide-to-fraggle-rock-58 | Streed's Guide To Fraggle Rock 3x10: The Beanbarrow, The Burden & The Bright Bouquet

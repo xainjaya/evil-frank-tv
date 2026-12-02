@@ -17,7 +17,7 @@
 [SERIES,LONG] 34990 | 6h06 | transformers-season-1 | Transformers Season 1 1984 (1080p)
 [LONG] 29971 | 9h21 | filmations-ghostbusters | Filmation's Ghostbusters (1986)
 [LONG] 27966 | 9h48 | alvin83 | Alvin & The Chipmunks (1983) - WITH CORRECTED PITCH AND SPEED
-25536 | 52m | Mr.MagoosChristmasCarol1962 | Mr. Magoo's Christmas Carol (1962) [Laserdisc]
+[SERIES] 25536 | 52m | Mr.MagoosChristmasCarol1962 | Mr. Magoo's Christmas Carol (1962) [Laserdisc]
 [SERIES,LONG] 22981 | 9h23 | g.i.-joe-a-real-american-hero-sunbow-dvd-rips | G.I. Joe: A Real American Hero (Sunbow) DVD Rips
 [LONG] 22390 | 6h42 | MaverickTF | Transformers - Complete Original Series: Deluxe Edition
 [LONG] 20353 | 8h27 | transformers-super-god-masterforce-english-dub | Transformers Super God Masterforce ENGLISH DUB
@@ -79,7 +79,6 @@
 [SERIES,LONG] 6030 | 31h18 | The_Transformers_DVDISO | The Transformers (1984) DVD ISO
 [LONG] 5883 | 3h17 | the-biggest-ever-christmas-video | The Biggest Ever Christmas Video (1993 UK VHS)
 5831 | 2h27 | the-incredible-hulk-vhs_volumes | The Incredible Hulk VHS volumes 1 & 2
-[LONG] 5760 | 3h47 | nu-pogodi-spanish-dub | Nu Pogodi! Spanish Dub (¡Me las pagarás!)
 5699 | 1h31 | journey-back-to-oz-1972-family-home-entertainment-1983 | Full VHS Tape: Journey Back to Oz (1972) - FAMILY HOME ENTERTAINMENT (1983)
 5660 | 54m | the-care-bears-in-the-land-without-feelings-1983-etc._202109 | The Care Bears In The Land Without Feelings (1983) (1984 (FHE) VHS)
 5628 | 47m | full-vhs-teenage-mutant-ninja-turtles-super-rocksteady-and-mighty-bebop-family-h | FULL VHS: Teenage Mutant Ninja Turtles - Super Rocksteady and Mighty Bebop [Family Home En
@@ -146,7 +145,7 @@
 3264 | 1h30 | spider-man-1977-copia-de-vhs-edicion-videoclub-seguramente-sin-anuncios | Spider Man 1977 (Edicion Videoclub)
 [LONG] 3262 | 3h04 | tmnt-donatellos-badd-time | TMNT Australian Broadcasts (Prime Television)
 3254 | 23m | voltron_the_third_dimension-ep1 | Voltron: The Third Dimension Ep 1"Escape from Bastille-12" (1998)
-3227 | 2h12 | Teenage-Mutant-Ninja-Turtles-1987-Laserdisc-FM-RF | Teenage Mutant Ninja Turtles [1987] LaserDisc Collection - FM RF Rips
+[SERIES] 3227 | 2h12 | Teenage-Mutant-Ninja-Turtles-1987-Laserdisc-FM-RF | Teenage Mutant Ninja Turtles [1987] LaserDisc Collection - FM RF Rips
 3222 | 1h07 | inspector-gadget-volume-1-1987-uk-vhs | Inspector Gadget Volume 1 (1987 UK VHS)
 [LONG] 3182 | 7h03 | its-the-easter-beagle-charlie-brown-1998-vhs_202305 | House Projects
 3174 | 1h20 | m.-a.-s.-k.-the-movie-2-1986-mobile-armoured-strike-kommand | M.A.S.K. The Movie II
@@ -197,7 +196,7 @@
 2388 | 25m | family-home-entertainment | Care Bears Gram Bears Thanksgiving Surprise ( 2004 VHS Rip)
 [SERIES] 2373 | 23m | gadget-christmas | Inspector Gadget Saves Christmas (1080p Upscale)
 2365 | 1h29 | Transformersanduntik | Transformers Animated and a little Huntik
-2341 | 14m | img-6140_202304 | Closing to It's the Pied Piper, Charlie Brown 2000 VHS
+[SERIES] 2341 | 14m | img-6140_202304 | Closing to It's the Pied Piper, Charlie Brown 2000 VHS
 2327 | 24m | here-comes-garfield | Here Comes Garfield
 2310 | 7m | robots-2005-vhs-opening | Robots 2005 VHS Opening
 [SERIES,LONG] 2295 | 5h26 | dvd-transfer-88 | DVD Transfer 88 (Odds and Ends - DVR Recordings)
@@ -264,16 +263,16 @@
 1551 | 1h04 | vor-tech-undercover-conversion-squad-e-13-fallen-angel-part-2 | Vor-Tech: Undercover Conversion Squad
 [SERIES,LONG] 1548 | 4h58 | wild-c.-a.-t.-s.-ep.-08-betrayed-480p-rp-dvdrip_202503 | Wild C.A.T.s
 1541 | 2h23 | nutty-squirrels-present | The Nutty Squirrels Present
-1500 | 8m | opening-and-closing-to-its-the-great-pumpkin-charlie-brown-1997-vhs | Opening and Closing to It's The Great Pumpkin, Charlie Brown 1997 VHS
+[SERIES] 1500 | 8m | opening-and-closing-to-its-the-great-pumpkin-charlie-brown-1997-vhs | Opening and Closing to It's The Great Pumpkin, Charlie Brown 1997 VHS
 1480 | 22m | arctic-oil-spill | Go-Bots Year One: Mission Earth
 1479 | 47m | vintage-vhs-teenage-mutant-ninja-turtles-sewer-hereos-series-donatellos-degree | [Vintage VHS] Teenage Mutant Ninja Turtles Sewer Hereos Series: Donatello's Degree
 1461 | 2h03 | img-6673_202212 | My Little Pony Fan Est 2004 VHS Reviews Episode 19 Tweenies Merry Tweenie Christmas
 [LONG] 1447 | 7h25 | thundercats-season-02-1987 | Thunder Cats Season 02 (1987)
 1445 | 2h13 | spider-man-vhs-2002 | Spider-Man (VHS)
 1444 | 22m | the-smurfs-all-hallows-eve | The Smurfs - All Hallows` Eve
-1430 | 11m | opening-and-closing-to-teenage-mutant-ninja-turtles-1990-vhs | Opening and Closing to Teenage Mutant Ninja Turtles 1990 VHS
+[SERIES] 1430 | 11m | opening-and-closing-to-teenage-mutant-ninja-turtles-1990-vhs | Opening and Closing to Teenage Mutant Ninja Turtles 1990 VHS
 [SERIES,LONG] 1421 | 3h55 | MeTV-Toons-Weekend-Night-Toons-03-15-2026-WOC | MeTV Toons - Weekend Night Cartoons W/O/C (March 15th, 2026) DVD-R
-1397 | 11m | img-6139_202304 | Opening to It's the Pied Piper, Charlie Brown 2000 VHS
+[SERIES] 1397 | 11m | img-6139_202304 | Opening to It's the Pied Piper, Charlie Brown 2000 VHS
 1394 | 1h07 | mirakel-smurfen-1983-swe-vhs | Mirakel Smurfen 1983 Swedish VHS
 [SERIES] 1374 | 22m | thundercats-s03e15 | Thundercats S03E15 Bracelet Of Power 1080p
 [LONG] 1362 | 4h21 | the-best-of-home-video-openings-closings-miscellaneous-edition-1-featuring-5-full-cartoon-vhs-tapes | The Best of Home Video Openings & Closings - Miscellaneous Edition #1 (Featuring 5 Full Ca
@@ -302,7 +301,7 @@
 1193 | 1h15 | race-for-your-life-charlie-brown | Race For Your Life, Charlie Brown
 [SERIES] 1190 | 1h33 | gi-joe-the-movie-kid-rhino-dvd | GI Joe The Movie ( Kid Rhino DVD)
 [LONG] 1185 | 5h56 | idaten-jump-voltron-yu-gi-oh | .
-1175 | 10m | opening-to-spider-man-widescreen-presenation-vhs-2002 | Opening To Spider Man Widescreen Presenation VHS 2002 (R.I.P Angry Sheep Studios)
+[SERIES] 1175 | 10m | opening-to-spider-man-widescreen-presenation-vhs-2002 | Opening To Spider Man Widescreen Presenation VHS 2002 (R.I.P Angry Sheep Studios)
 [LONG] 1169 | 9h22 | he-man-and-the-masters-of-the-universe-s02 | He-Man and the Masters of the Universe (1984) Season 02
 1167 | 1h15 | ninja-turtles-the-next-mutation-east-meets-west | Ninja Turtles: The Next Mutation - East Meets West
 1163 | 1h05 | the-action-adventure-colllection-1-1988-uk-vhs | The Action Adventure Colllection 1 (1988 UK VHS)
@@ -313,7 +312,7 @@
 1148 | 30m | VaultingEpisode81 | Vaulting - Bride of Boogedy
 [LONG] 1145 | 6h19 | las-tortugas-ninjalos-ninja-tortugas-adolescentes-mutantes-decima-temporada | Las Tortugas Ninja/Los Ninja Tortugas Adolescentes Mutantes (Ninja Turtles/Teenage Mutant 
 [LONG] 1142 | 3h34 | august-2024-tape-finds-23-some-more-gi-joe-episodes | TNT/WGN TV 9/Fox 11 WVAH TV WOC VHS Recording (September/October 1991)
-1141 | 10m | img-7361_202305 | Closing to Spider-Man 2002 VHS
+[SERIES] 1141 | 10m | img-7361_202305 | Closing to Spider-Man 2002 VHS
 1130 | 44m | the-real-ghostbusters-chicken-he-clucked-1987-uk-vhs | The Real Ghostbusters Chicken He Clucked (1987 UK VHS)
 1123 | 50m | my-little-pony-a-very-minty-christmas-2005-vhs | My Little Pony - A Very Minty Christmas (2005 VHS)
 1100 | 49m | the-smurfs-tailors-magic-needle-petrified-smurfs-1990-uk-vhs | The Smurfs Tailor's Magic Needle/Petrified Smurfs (1990 UK VHS)
@@ -348,7 +347,7 @@
 [SERIES,LONG] 975 | 8h57 | beast-machines-season-2-episode-7-sparkwar-the-strike-1-1080p-hd-upscale-1080p-2 | Beast Machines: Transformers
 975 | 1h14 | vintage-vhs-spider-man-the-new-animated-series-the-ultimate-face-off | [Vintage VHS] Spider-Man The New Animated Series: The Ultimate Face-Off
 972 | 12m | a-cartoons-life-part-37-happy-times-again | A Cartoon's Life (1999 VHS)
-971 | 10m | opening-to-spider-man-across-the-spider-verse-vhs-2023 | Opening to Spider-Man Across the Spider-Verse VHS 2023
+[SERIES] 971 | 10m | opening-to-spider-man-across-the-spider-verse-vhs-2023 | Opening to Spider-Man Across the Spider-Verse VHS 2023
 [LONG] 967 | 3h38 | 10000000-5158325847572182-5283591352358665306-n | **MORE EPISODES RECOVERED** The Adventures of Teddy Ruxpin (Arabic) مغامرات تدي راكسبين ال
 965 | 22m | inspector-gadget-1983-remastered | Inspector Gadget (1983) Remastered
 962 | 1h17 | NESLongplay008TMNTIIITheManthattanProject | NES Longplay [008] TMNT III - The Manthattan Project
@@ -362,7 +361,7 @@
 921 | 27m | barbie-and-the-rockers-vol.-1-out-of-this-world | Barbie And The Rockers Vol. 1 Out Of This World
 917 | 58m | peter-the-magic-egg-retro-cartoons-turkey-jerky-the-friendly-ghost-the-dover-boy | Peter & The Magic Egg & Retro Cartoons (Turkey Jerky, The Friendly Ghost, The Dover Boys A
 914 | 4m | stan-bush-the-touch-music-video-transformers-the-movie-soundtrack-1986-v-720-p | Stan Bush - The Touch MV
-911 | 13m | opening-and-closing-to-spider-man-2002-vhs | Opening and Closing to Spider Man 2002 VHS
+[SERIES] 911 | 13m | opening-and-closing-to-spider-man-2002-vhs | Opening and Closing to Spider Man 2002 VHS
 910 | 45m | 1.-opening-to-101-dalmatians-1992-vhs | 101 Cartoons (1992 VHS)
 910 | 24m | transformers-g-1-season-two-episode-50-one-shall-stand | Transformers G 1 Season Two Episode 50 One Shall Stand
 905 | 2h14 | ghostbusters-ii-1992-abc-airing | Ghostbusters II 1992 ABC Premiere
@@ -402,7 +401,7 @@
 806 | 20m | my-little-pony-friendship-ball-dancing-in-the-clouds-vhs | My Little Pony Friendship Ball Dancing In The Clouds VHS
 805 | 46m | he-man-search-for-a-son-and-the-toymaker-1986-uk-vhs | He-Man Search For A Son And The Toymaker (1986 UK VHS)
 803 | 1h26 | cr-3_20210327 | CR Ctenosaur Video fansubs VHS Rip - Volume 3
-800 | 9m | img-8240_202306 | Opening to My Little Pony A Very Minty Christmas 2005 VHS
+[SERIES] 800 | 9m | img-8240_202306 | Opening to My Little Pony A Very Minty Christmas 2005 VHS
 [LONG] 793 | 8h55 | thundercatsdublado | ThunderCats - Dublado - Completo
 791 | 26m | vintage-vhs-care-bears-bedtime-for-care-a-lot-the-best-way-to-make-friends | [Vintage VHS] Care Bears: Bedtime for Care-A-Lot; The Best Way to Make Friends
 788 | 1h11 | het-grote-avontuur-van-de-transformers-deel-1-1987_202107 | Het Grote Avontuur Van De Transformers Deel 1 (1987)
@@ -422,13 +421,14 @@
 [LONG] 754 | 9h17 | saturday-morning-cartoons-christmas-special-61-saturdaymorning-cartoon-christmas | 🔴🟢🎅🎄☃ Saturday Morning Cartoons CHRISTMAS SPECIAL # 61
 752 | 28m | garfield-christmas-12-14-1994 | VHS Tape: A Garfield Christmas Special on CBS (12/14/1994)
 [LONG] 752 | 8h46 | transformers-robots-in-disguise-episodes | Transformers Robots In Disguise Comeplete Season
-749 | 16m | opening-to-spider-man-2-2004-vhs-true-hq_202212 | Opening to Spider-Man 2 2004 VHS [True HQ]
+[SERIES] 749 | 16m | opening-to-spider-man-2-2004-vhs-true-hq_202212 | Opening to Spider-Man 2 2004 VHS [True HQ]
 732 | 30m | 1.-opening-to-101-dalmatians-live-action-1997-vhs | 101 Cartoons (Live Action) (1997 VHS)
 728 | 19m | spider-man-night-of-the-lizard | Spider-Man Night of the Lizard
 720 | 21m | Inspector_Gadget_Arabic | Inspector Gadget's Field Trip - Episode 1 (Arabic)
 [SERIES] 720 | 2h16 | s-01-e-08-starbright-pt.-3-rising-star | Jem and the Hologams S01 E08 to E13
 [LONG] 720 | 9h34 | saturday-morning-cartoons-christmas-vibes-59-saturdaymorningcartoons-cartoon | 🔴 Saturday Morning Cartoons CHRISTMAS VIBES # 59
 717 | 1h05 | 2024-08-03-03-07-13 | Care Bears - 1985 - DiC VHS Rip
+715 | 24m | youre-in-the-superbowl-charlie-brown-1994 | You're In The Superbowl Charlie Brown! (1994)
 711 | 2h00 | vhs-tape-kvew-disneys-gummi-bears-winnie-the-pooh-hour-1989.10.07-kepr-dink-the-_202411 | VHS Tape KVEW Disney's Gummi Bears Winnie The Pooh Hour, 1989.10.07 KEPR Dink The Little D
 710 | 2h00 | tih08_202405 | The Incredible Hulk Korean VHS Sub (2008)
 709 | 19m | roosterteeth-7062 | Power Rangers VS Voltron
@@ -506,7 +506,7 @@
 512 | 10m | super-hero-bowl-toon-sandwich | SUPER-HERO-BOWL! - TOON SANDWICH
 506 | 29m | nbc-july-7th-1990-vhs-recording | NBC July 7th 1990 VHS Recording
 504 | 19m | my-little-pony-a-charming-birthday-g-3-2003 | My Little Pony - A Charming Birthday (2003 VHS)
-502 | 4m | img-8241 | Closing to My Little Pony A Very Minty Christmas 2005 VHS
+[SERIES] 502 | 4m | img-8241 | Closing to My Little Pony A Very Minty Christmas 2005 VHS
 501 | 42m | comandos_vhsrip | Comandos em Ação (VHS-Rip)
 499 | 25m | the-smurfs-greedy-and-the-porridge-pot-smurfing-in-sign-language-1990-uk-vhs | The Smurfs: Greedy and The Porridge Pot/Smurfing In Sign Language (1990 UK VHS)
 498 | 1h09 | bwn-1 | BWN Henshin Video Heroes fansubs VHS Rip - Volume 1

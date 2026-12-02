@@ -50,4 +50,12 @@ jobs:
           git commit -m "Catalog update"
           git pull --rebase --autostash
           git push
-      -
+      - name: Start the next chunk if not finished
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f .catalog-more ]; then
+            gh workflow run "${{ github.workflow }}" --ref "${{ github.ref_name }}"
+          else
+            echo "Catalog complete"
+          fi

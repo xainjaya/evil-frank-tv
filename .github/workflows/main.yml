@@ -1,14 +1,19 @@
 name: Build catalog
 # Builds the tape catalog on GitHub's servers, so nothing has to run on your computer.
 #
-# - Runs in ~90-minute chunks. Each chunk commits what it has (Cloudflare redeploys the site),
+# - First it checks every channel's search against the real Internet Archive (result is on this run's Summary page).
+# - Then it builds in ~90-minute chunks. Each chunk commits what it has (Cloudflare redeploys the site),
 #   and if there's more to do it starts the next chunk by itself.
-# - First chunk: every channel gets its 300 most-watched tapes. Later chunks add everything else.
+# - First pass: every channel gets its 300 most-watched tapes. Later chunks add everything else.
 # - Every Monday it refreshes: new uploads come in, tapes older than 30 days are re-checked.
-# - It also runs when you change public/lineup.json, or by hand: Actions → Build catalog → Run workflow.
+# - It also runs when you change public/lineup.json, or by hand: Actions > Build catalog > Run workflow.
 
 on:
   workflow_dispatch:
+    inputs:
+      verify:
+        description: "Check every channel search first (true or false)"
+        default: "true"
   schedule:
     - cron: "17 9 * * 1"
   push:
@@ -39,13 +44,24 @@ jobs:
           key: catalog-cache-${{ github.run_id }}
           restore-keys: catalog-cache-
       - run: npm run check
-      - name: Build (up to 90 minutes)
-        run: npm run catalog -- --budget 90
+      - name: Check every channel search
+        env:
+          VERIFY: ${{ github.event.inputs.verify }}
+        run: |
+          if [ "$VERIFY" != "false" ]; then
+            node tools/verify-queries.mjs >> "$GITHUB_STEP_SUMMARY" || true
+          else
+            echo "Skipping the search check on follow-up chunks"
+          fi
+      - name: Build (up to 80 minutes)
+        run: npm run catalog -- --budget 80
+      - name: Spot-check playability and repeats
+        run: node tools/audit-catalog.mjs --sample 3 --budget 8 >> "$GITHUB_STEP_SUMMARY" || true
       - name: Commit the catalog
         run: |
           git config user.name "evil-frank-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A public/catalog
+          git add -A public/catalog tools/dead-tapes.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Catalog update"
           git pull --rebase --autostash
@@ -55,7 +71,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -f .catalog-more ]; then
-            gh workflow run "${{ github.workflow }}" --ref "${{ github.ref_name }}"
+            gh workflow run "${{ github.workflow }}" --ref "${{ github.ref_name }}" -f verify=false
           else
             echo "Catalog complete"
           fi

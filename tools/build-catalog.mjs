@@ -27,7 +27,7 @@ import { existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map(a => { const [k, ...v] = a.trim().split(/\s+/); return [k, v.join(' ') || true]; }));
-const PER = args.per ? +args.per : Infinity, SEARCH = Math.min(10000, +(args.search || 3000)), MAX_EPS = +(args.eps || 25), CONC = +(args.conc || 10);
+const PER = args.per ? +args.per : Infinity, SEARCH = Math.min(10000, +(args.search || 2000)), MAX_EPS = +(args.eps || 25), CONC = +(args.conc || 10);
 const RECHECK = +(args.recheck || 30) * 864e5, BUDGET = args.budget ? +args.budget * 6e4 : Infinity, T0 = Date.now();
 const over = () => Date.now() - T0 > BUDGET;
 const ONLY = args.only ? String(args.only).split(',') : null;
@@ -160,7 +160,7 @@ for (const f of await readdir(here('public/catalog')).catch(() => [])) if (f.end
 let finished = true;
 if (!args.report) {
   let saved = Date.now();
-  const passes = isFinite(PER) ? [PER] : [150, Infinity];
+  const passes = isFinite(PER) ? [PER] : [150, 450];
   passLoop: for (const cap of passes) {
     console.log(`\n=== Pass: ${isFinite(cap) ? 'top ' + cap + ' tapes per channel' : 'every tape'} ===`);
     const seen = new Set(), dupKeys = new Set();

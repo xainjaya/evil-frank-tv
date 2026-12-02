@@ -65,7 +65,14 @@ merge('disc',['natgeo','nature','science'],'Discovery, NatGeo & Science','Discov
 merge('hist',['ae'],'History & Biography','History of Frank','The History Channel and A&E biographies.')
 merge('space',['aviation'],'NASA & Aviation','NASA TV (Evil Edition)','NASA, spaceflight, airshows and aviation.')
 # TV
-merge('dw',['trek','cult','anthol'],'Doctor Who & Cult Sci-Fi TV','Doctor Who? Doctor Frank','Doctor Who, Star Trek and cult sci-fi and anthology TV.')
+# v28 trims: fold near-duplicate channels together to cut build time
+merge('adultan',['primeanim'],'Adult & Primetime Animation','Simpsons Hell','The Simpsons, Futurama, Family Guy-era and other primetime / adult animation.')
+merge('toytoon',['herotoon'],'80s Toy & Superhero Cartoons','Toy Box Terror','80s toy cartoons, superhero and comic-book cartoons.')
+merge('disney',['disneytoon'],'Disney Channel & Disney Classics','Mouse Trap','Disney Channel, Disney shorts and classics.')
+# Doctor Who / Trek / cult sci-fi dropped: the 'sci' channel is science only
+_SCIRM=('trek','cult','anthol')
+for _k in _SCIRM: MAP[_k]=None
+C[:]=[c for c in C if c['k'] not in _SCIRM]
 merge('med',['drdr'],'Medical TV','Surgery Frank','Medical dramas and doctor shows.')
 merge('sitcom',['tv50','tv60','tv70','tv80','tv90','tvprog','tv','teen'],'TV Land & Classic TV','TV Landfill','Classic TV from every decade: 1950s to 1990s.','Classic TV')
 merge('late',['talk','daytime','snl'],'Late Night & Talk Shows','Late Night Frank','Late night, daytime talk and SNL.')
@@ -81,12 +88,15 @@ merge('cultcin',['grind','botw','3am','blax'],'Cult, Grindhouse & Midnight Movie
 merge('foreign',['gercin','subbed','cancin'],'Foreign Movies','Foreign Frank Films','Subbed, dubbed and foreign cinema from everywhere.',MO)
 merge('comedymov',['slap','buddy'],'Comedy Movies','Killer Comedy Cinema','Comedies, slapstick and buddy movies.',MO)
 merge('serial',['shorts'],'Serials & Short Films','Cliffhanger Cemetery','Matinee serials and short films.',MO)
+merge('silent',['serial'],'Silent Film, Serials & Shorts','Silent Frank','Silent film, matinee serials, shorts and the earliest cinema.',MO)
 merge('gangster',['crime','legal','thriller','myst'],'Crime, Thriller & Mystery Movies','Mob Frank','Gangsters, heists, thrillers, mysteries and courtroom dramas.',MO)
 merge('romance',['musical'],'Romance & Musicals','Romance Is Dead','Love stories and musicals.',MO)
 merge('action',['disaster','hero','spy'],'Action, Spy & Disaster Movies','Action Frank','Action, spies, superheroes and disaster movies.',MO)
 merge('fantasy',['epic'],'Fantasy & Epics','Frankasy','Sword-and-sorcery, sandals and epics.',MO)
 merge('docmov',['techdoc','musdoc'],'Documentary Films','Docu-Mental','Feature documentaries, tech docs and music docs.',MO)
 merge('teenmov',['sportsmov'],'Teen & Sports Movies','Teen Movie Terror','High school, prom and underdog sports movies.',MO)
+merge('scifi',['fantasy'],'Sci-Fi, Fantasy & Creature Features','Frankasy Creatures','Sci-fi, fantasy, sword-and-sorcery and creature features.',MO)
+merge('comedymov',['teenmov'],'Comedy & Teen Movies','Teen Comedy Terror','Comedy, teen, high-school and underdog sports movies.',MO)
 regroup(['noir','kungfu','war','animov','family','biopic','dvdx'],MO)
 # World TV: regional channels
 merge('bbc',['itv','ireland'],'BBC, ITV & Irish TV','BBC (Evil Edition)','British and Irish television.',WT)
@@ -100,6 +110,7 @@ regroup(['worldtv'],WT)
 # Home & hobbies
 merge('hgtv',['craft','paint','garden','style','shop'],'HGTV & Crafts','HGTV (Evil Edition)','Home, garden, crafts, painting, fashion and shopping channels.')
 merge('travel',['wx'],'Travel & Weather','Travel Terror','Travel shows and the Weather Channel.')
+merge('hgtv',['travel'],'Home, Garden & Travel','HGTV (Evil Edition)','Home, garden, crafts, fashion, travel and weather channels.')
 merge('motor',['train','wings'],'Wheels, Wings & Rails','Motor Mayhem','Cars, trains and planes.')
 # Games: documentaries only
 regroup(['tech'],H)
@@ -109,26 +120,48 @@ for _k in _vg: MAP[_k]='gamedoc'
 VGD=OR('documentary','documentaries','making of','history of','behind the scenes','interview','retrospective','story of')
 def vgdoc(k,name,fx,desc,terms,**kw):
     ch(900+len(C),k,name,fx,"Video Games",desc,OR(*terms)+' AND '+VGD+' AND mediatype:movies',minLen=900,slot=60,max=180,**kw)
-vgdoc('gamedoc','Video Game Documentaries','Pixel Documentaries','Documentaries about video games, gaming culture and the games industry.',['video game','video games','videogame','gaming','esports','speedrunning','history of video games','game industry'])
-vgdoc('psdoc','PlayStation & Xbox Documentaries','PlayStationary Docs','Documentaries about PlayStation, Xbox and the console wars.',['playstation','ps1','ps2','xbox','sony playstation','console wars','halo','metal gear','final fantasy'])
-vgdoc('nindoc','Nintendo Documentaries','Nintendo Docu-Terror','Documentaries about Nintendo, Mario, Zelda and Pokemon.',['nintendo','mario','zelda','pokemon','game boy','n64','super nintendo','miyamoto','donkey kong'])
-vgdoc('segadoc','Sega, Atari & Arcade Documentaries','Sega Docu-Doom','Documentaries about Sega, Atari, arcades and the golden age.',['sega','atari','arcade','pinball','sonic the hedgehog','pac-man','king of kong','intellivision','video game crash','commodore','amiga'])
-vgdoc('pcdoc','PC Gaming Documentaries','PC Gaming Docs','Documentaries about PC gaming: Doom, Quake, Half-Life, Warcraft and mods.',['pc gaming','doom','quake','half-life','warcraft','starcraft','id software','blizzard','carmack','lan party','mods','modding'])
-vgdoc('devdoc','Game Developers & Indie Docs','Game Dev Dread','Making-of films about game design, developers and indie games.',['indie game','game developer','game developers','game design','game development','making of','dev diary','game jam','molyneux','kojima','miyamoto'])
+vgdoc('gamedoc','Video Game Documentaries','Pixel Documentaries','Documentaries about video games: PlayStation, Nintendo, Sega, Atari, PC gaming, game developers and gaming culture.',['video game','video games','videogame','gaming','esports','speedrunning','playstation','xbox','nintendo','mario','zelda','sega','atari','arcade','pc gaming','half-life','doom','quake','indie game','game developer','game design','kojima','miyamoto','console wars'])
 # War & history
 merge('warfoot',['vietnam','ww1','gulf','mil','ww2doc'],'War Footage','War Footage Of Frank','Combat film, wartime footage and war documentaries from every era.')
 merge('newsreel',['civil','coldwar'],'Newsreels & Cold War','Newsreel Nightmares','Newsreels, civil defense, Cold War and 1960s America.')
 merge('prelinger',['driver'],'Classroom & Safety Films','Detention Hall Films',"Classroom films, driver's ed and safety films.")
+merge('newsreel',['prelinger'],'Newsreels, Cold War & Classroom Films','Newsreel Nightmares','Newsreels, civil defense, Cold War, classroom and safety films.')
 # Random
 merge('rand',['vhstv','magic'],'Random TV','Random Frank','Whatever fell out of the tape bin.','Random')
 merge('retro',['gorelick'],"George's Retro Channel","George's Retro Hell",'Retro TV on tape.')
 merge('news',['pa'],'Local News & Public Access','Local Nightmare News','Local newscasts and public access.')
 merge('reality',['awards'],'Reality & Awards Shows','Reality Rot','Reality TV and awards nights.')
 # removed channels
-for _k in ('valve','yule','kojima'): MAP[_k]=None
-C[:]=[c for c in C if c['k'] not in ('valve','yule','kojima')]
-# renumber channels in group order
-ORDER=[FAV,F,K,CC,AN,M,S,T,D,'Classic TV',MO,WT,'War & History',H,"Video Games",G,R]
+_RM=('valve','yule','kojima','pets','worldtv','aero','motor','howto','tech','flem')
+for _k in _RM: MAP[_k]=None
+C[:]=[c for c in C if c['k'] not in _RM]
+# new channel: modern good movies
+ch(0,'modern','Modern Movies','Modern Movie Mausoleum',MO,'Modern (2000s and newer) feature films that people actually watch: indie, festival, open-source and creative-commons favourites.',
+   '(collection:feature_films OR collection:opensource_movies OR collection:moviesandfilms) AND year:[2000 TO 2026]',minViews=800,minLen=4200,slot=120,max=200)
+# favourites are flags now: they sit in their normal category and also show in the Favorites box at the bottom
+for c in C:
+    if c['k'] in ('ntbts','sesame','sponge'): c['fav']=True
+# normal-cable categories
+regroup(['med','soap','late','prize','comedy','sitcom','ntbts'],'Classic TV')
+regroup([c['k'] for c in C if c['group'] in (CC,'Cartoons & Kids')]+['sponge','sesame'],'Cartoons & Kids')
+for c in C:
+    if c['k']=='sponge': c['n']=13.5
+    if c['k']=='sesame': c['n']=15.5
+    if c['k']=='modern': c['n']=0
+    if c['k']=='ntbts': c['n']=0.5
+for c in C:
+    if c['k']=='warfoot': c['group']='War'
+    if c['k']=='sci': c['group']='True Crime & Docs'; c['n']=0.2
+    if c['k'] in ('newsreel','ancient'): c['group']='History'
+    c.pop('od',None)
+ORDER=['Cartoons & Kids',MO,AN,'Classic TV',F,'Music','Sports','True Crime & Docs','War','History','Home & Hobbies','Video Games',WT,R]
+for c in C:
+    if c['group'] not in ORDER: print('UNGROUPED',c['k'],c['group'])
 def _gi(c): return ORDER.index(c['group']) if c['group'] in ORDER else 99
 C.sort(key=lambda c:(_gi(c),c['n']))
-for i,c in enumerate(C): c['n']=i+1
+_n=2; _last=None
+for c in C:
+    if c['group']!=_last:
+        if _last is not None: _n=(_n+9)//10*10
+        _last=c['group']
+    c['n']=_n; _n+=1

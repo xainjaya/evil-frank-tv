@@ -38,7 +38,8 @@
     const eps = {}; for (const it of items) eps[it.id] = (eps[it.id] || 0) + 1;
     let mar = idx.filter(i => eps[items[i].id] >= 3);
     if (mar.length < 10) mar = idx;
-    mar.sort((a, b) => (items[a].id + items[a].file + (items[a].off || 0) < items[b].id + items[b].file + (items[b].off || 0) ? -1 : 1));
+    const mk = i => items[i].id + ' ' + (items[i].file || '') + ' ' + String(items[i].off || 0).padStart(6, '0');
+    mar.sort((a, b) => mk(a).localeCompare(mk(b), 'en', { numeric: true }));      // natural order: s1e2 before s1e10
     const avg = l => l.length ? l.reduce((s, i) => s + Math.max(60, items[i].len), 0) / l.length * 1000 + 2 * MIN : 30 * MIN;
     return { items, lists: { normal: rest, best, marathon: mar }, avg: { normal: avg(rest), best: avg(best), marathon: avg(mar) }, orders: {} };
   }

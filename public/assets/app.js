@@ -9,8 +9,9 @@ try{const r=await fetch('lineup.json',{cache:'no-cache'});if(!r.ok)throw new Err
 catch(e){document.getElementById('power').innerHTML='<div><strong>EVIL FRANK <b>TV</b></strong><p class="muted">Couldn\'t load the channel lineup ('+String(e.message||e).replace(/[<>&]/g,'')+').<br>'+(location.protocol==='file:'?'Open the site through a web server (npm run dev), not as a file.':'Refresh to try again.')+'</p></div>';return}
 const M='mediatype:movies AND ';
 const fixQ=q=>M+q.replace('$VHS',CFG.vhs);
-const CH=CFG.channels.map(c=>({slot:30,...c,q:fixQ(c.q)}));
-const POOLS={};for(const c of CH)POOLS[c.k]=c;for(const p of CFG.pools)POOLS[p.k]={slot:30,...p,q:fixQ(p.q)};
+const ALL=CFG.channels.map(c=>({slot:30,...c,q:fixQ(c.q)}));
+const CH=ALL.filter(c=>!c.od);                       // live cable = broadcasts only; the rest is On Demand
+const POOLS={};for(const c of ALL)POOLS[c.k]=c;for(const p of CFG.pools)POOLS[p.k]={slot:30,...p,q:fixQ(p.q)};
 const E=EFEngine.create(CFG),EPOCH=E.EPOCH;
 const JUNK=new RegExp(CFG.junk,'i');
 const adKey=()=>null;                                   // no commercial breaks: broadcasts only
@@ -149,7 +150,7 @@ function segments(c,t){
 }
 async function fillBreak(c,segs,t,t1,seed,pool){
   const ak=adKey(c,pool);
-  if(!ak){if(t<t1)segs.push({kind:'card',c,t0:t,t1});return}
+  if(!ak){if(t<t1)segs.push({kind:'card',gap:1,c,t0:t,t1});return}
   try{if(exact){await loadPool(ak);const items=((getPool(ak)||getPool('ads')||{items:[]}).items);
       for(let k=0;k<6&&t1-t>3e3&&items.length;k++){const a=items[(seed+k*7919)%items.length];if(bad.has(a.id))continue;
         const end=Math.min(t1,t+a.len*1000);segs.push({kind:'ad',c,id:a.id,title:a.title,url:dl(a.id,a.file),off:a.off||0,t0:t,t1:end});t=end}}
@@ -158,7 +159,7 @@ async function fillBreak(c,segs,t,t1,seed,pool){
         let m;try{m=await meta(id,true)}catch{continue}if(!m||m.x)continue;const [name,len]=m.e[0],end=len>0?Math.min(t1,t+len*1000):t1;
         segs.push({kind:'ad',c,id,title:m.t,url:dl(id,name),t0:t,t1:end});t=end}}
   }catch{}
-  if(t<t1)segs.push({kind:'card',c,t0:t,t1});
+  if(t<t1)segs.push({kind:'card',gap:1,c,t0:t,t1});
 }
 
 // ================= state =================
@@ -210,13 +211,52 @@ function osd(){const c=CH[ci],p=progAt(c,viewTime());
   $('osd').innerHTML=esc(chNum(c)+' '+nm(c).toUpperCase())+'<small>'+(p&&p.block?esc(p.block)+' · ':'')+esc(cur&&cur.kind==='show'?cur.title:p?p.title:'')+'</small>';$('osd').classList.add('show');
   clearTimeout(osdT);osdT=setTimeout(()=>$('osd').classList.remove('show'),4500)}
 function showCard(h,p1,p2){$('cardH').textContent=h;$('cardP1').textContent=p1||'';$('cardP2').textContent=p2||'';$('card').classList.add('show')}
-const hideCard=()=>$('card').classList.remove('show');
+const hideCard=()=>{$('card').classList.remove('show');stopAd()};
 function nextShow(){const c=CH[ci],t=viewTime(),p=segCache.get(segKey(c,t));
   if(p&&p.v){const n=p.v.find(x=>x.kind==='show'&&x.t0>t);if(n)return{title:n.title,at:n.t0,block:n.block}}
   const ps=programs(c,t,t+6*36e5);const n=ps&&ps.find(x=>x.start>t&&x.kind==='show');return n?{title:n.title,at:n.start,block:n.block}:{title:'…',at:t}}
+
+// ---- Evil Frank commercials: silent canvas ads that fill gaps. Scenes come from the clock so everyone sees the same one. ----
+const AD_SCENES=[
+ {k:'DINER',a:['EVIL FRANK\'S DINER','OPEN ALL NIGHT','BOTTOMLESS GRAVY','WE NEVER CLOSE. WE CANNOT.'],bg:'#2a0004',fg:'#ffd23f'},
+ {k:'TAPE',a:['TAPE TRADE-IN','BRING A VHS','LEAVE WITH A DIFFERENT VHS','NO QUESTIONS ASKED'],bg:'#00182a',fg:'#7df9ff'},
+ {k:'STATION',a:['EVIL FRANK TV','24 HOURS A DAY','FORGOTTEN TAPES','YOU ARE ALREADY WATCHING'],bg:'#1a0020',fg:'#ff6bd6'},
+ {k:'BE KIND',a:['PLEASE REWIND','BE KIND','OTHERWISE FRANK','WILL KNOW'],bg:'#0a2000',fg:'#9dff4a'},
+ {k:'CALL',a:['CALL NOW','1-800-EVIL-TAPE','OPERATORS ARE STANDING BY','STANDING VERY STILL'],bg:'#2a1400',fg:'#ffa530'},
+ {k:'SALE',a:['FRANK\'S TAPE SALE','EVERYTHING MUST GO','ESPECIALLY THE BASEMENT','TODAY ONLY. ALSO TOMORROW.'],bg:'#2a0000',fg:'#ff4d4d'},
+ {k:'MATTRESS',a:['FRANK\'S MATTRESS BARN','SLEEP LIKE YOU\'RE DEAD','QUEEN SIZE. KING SIZE. FRANK SIZE.','FINANCING FOR YOUR SOUL'],bg:'#101a2a',fg:'#8fd3ff'},
+ {k:'PIZZA',a:['PIZZA FRANK','30 MINUTES OR LESS','OR YOU GET A DIFFERENT PIZZA','WE KNOW WHERE YOU LIVE'],bg:'#2a1000',fg:'#ffb347'},
+ {k:'CARS',a:['EVIL FRANK AUTO','NO MONEY DOWN','NO BRAKES EITHER','TELL THEM FRANK SENT YOU'],bg:'#1a1a1a',fg:'#ff8a8a'},
+ {k:'LAWYER',a:['HURT IN A BASEMENT?','CALL FRANK & ASSOCIATES','WE FIGHT FOR YOU','WE ARE ALSO THE BASEMENT'],bg:'#0a1a14',fg:'#7dffb0'},
+ {k:'PSA',a:['A PUBLIC SERVICE MESSAGE','DO NOT TOUCH THE TRACKING KNOB','YOU DON\'T KNOW WHAT IT DOES','NEITHER DO WE'],bg:'#1a1a00',fg:'#fff35c'},
+ {k:'SNACK',a:['CRUNCHY FRANK CEREAL','PART OF THIS BALANCED BREAKFAST','NOW WITH 40% MORE MARSHMALLOW','AND 60% LESS WARRANTY'],bg:'#2a0a1a',fg:'#ff9ae0'},
+ {k:'PHONE',a:['FRANK MOBILE','UNLIMITED TALK','UNLIMITED TEXT','LIMITED HOPE'],bg:'#001a2a',fg:'#5cf0ff'},
+ {k:'TOY',a:['THE BRAND NEW FRANK DOLL','HE TALKS. HE BLINKS.','BATTERIES NOT INCLUDED','HE DOES NOT NEED THEM'],bg:'#200020',fg:'#e08cff'},
+ {k:'WEATHER',a:['FRANK WEATHER','TONIGHT: DARK','TOMORROW: DARKER','WEEKEND: CHANCE OF FRANK'],bg:'#0a1020',fg:'#9fb8ff'},
+ {k:'HOTLINE',a:['LONELY TONIGHT?','CALL THE FRANK HOTLINE','HE ANSWERS ON THE FIRST RING','HE IS ALREADY IN THE ROOM'],bg:'#2a0010',fg:'#ff6b9a'}];
+let adRaf=0,adTok=0;
+function stopAd(){adTok++;cancelAnimationFrame(adRaf);const c=$('evilAd');if(c)c.classList.remove('show')}
+function playAd(seg,n){
+  const cv=$('evilAd'),g=cv.getContext('2d'),tok=++adTok;cv.classList.add('show');
+  const W=cv.width,H=cv.height,SLOT=7000;
+  (function f(){if(tok!==adTok)return;const now=viewTime(),idx=Math.floor((now-seg.t0)/SLOT),sc=AD_SCENES[(Math.floor(seg.t0/SLOT)+idx+AD_SCENES.length*9)%AD_SCENES.length],
+      ph=((now-seg.t0)%SLOT)/SLOT,line=Math.min(sc.a.length-1,Math.floor(ph*sc.a.length)),lp=(ph*sc.a.length)%1;
+    g.fillStyle=sc.bg;g.fillRect(0,0,W,H);
+    // moving stripes
+    g.globalAlpha=.18;g.fillStyle=sc.fg;for(let i=-2;i<14;i++){const x=((i*70+now/25)%(W+140))-70;g.fillRect(x,0,26,H)}g.globalAlpha=1;
+    // big text with RGB split
+    const t=sc.a[line],sz=Math.min(54,W/(t.length*.62));g.font='400 '+sz+'px "VT323",monospace';g.textAlign='center';g.textBaseline='middle';
+    const sh=lp<.12?(1-lp/.12)*14:2;g.fillStyle='rgba(255,0,60,.8)';g.fillText(t,W/2-sh,H/2);g.fillStyle='rgba(0,240,255,.6)';g.fillText(t,W/2+sh,H/2);g.fillStyle=sc.fg;g.fillText(t,W/2,H/2);
+    g.font='400 22px "VT323",monospace';g.fillStyle='#fff';g.fillText('A MESSAGE FROM EVIL FRANK',W/2,H*.16);
+    g.fillStyle='rgba(255,255,255,.7)';g.fillText('UP NEXT '+hm(n.at)+' · '+(n.block?n.block+': ':'')+n.title,W/2,H*.9);
+    // scanlines + grain
+    g.fillStyle='rgba(0,0,0,.22)';for(let y=0;y<H;y+=4)g.fillRect(0,y,W,1);
+    for(let i=0;i<60;i++){g.fillStyle='rgba(255,255,255,'+Math.random()*.25+')';g.fillRect(Math.random()*W,Math.random()*H,2,1)}
+    adRaf=requestAnimationFrame(f)})()}
 function load(seg){
   cur=seg;const tok=++loadTok;hideCard();
   if(seg.kind==='card'){vid.pause();vid.removeAttribute('src');vid.load();const n=nextShow();
+    if(seg.gap){playAd(seg,n);renderNow();return}
     showCard('EVIL FRANK TV',chNum(seg.c)+' '+nm(seg.c).toUpperCase()+' · DON\'T TOUCH THAT DIAL','UP NEXT '+hm(n.at)+' · '+(n.block?n.block+': ':'')+n.title);renderNow();return}
   vid.src=seg.url;vid.muted=muted;
   const fail=setTimeout(()=>tok===loadTok&&markBad(seg,'timed out'),25000);
@@ -399,7 +439,7 @@ if($('chips'))$('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)
 
 // ================= schedule tab =================
 $('schCh').innerHTML=CH.map((c,i)=>'<option value="'+i+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('');
-$('libCh').innerHTML=CH.map(c=>'<option value="'+c.k+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('')+CFG.pools.map(p=>'<option value="'+p.k+'">Block: '+esc(p.name)+'</option>').join('');
+$('libCh').innerHTML=ALL.map(c=>'<option value="'+c.k+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('')+CFG.pools.map(p=>'<option value="'+p.k+'">Block: '+esc(p.name)+'</option>').join('');
 (function(){const d=[],t=new Date();t.setHours(0,0,0,0);
   for(let x=new Date(Math.max(t,new Date(2026,11,1))),i=0;i<35;i++,x.setDate(x.getDate()+1))d.push('<option value="'+x.getTime()+'">'+esc(x.toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'}))+'</option>');
   $('schDay').innerHTML=d.join('')})();
@@ -455,23 +495,55 @@ $('libCsv').onclick=async()=>{const k=$('libCh').value;let rows;try{rows=await l
 
 
 // ================= on demand =================
-let odRows=[],odShown=60,odMode='channel',odSearching=0;
+let odRows=[],odShown=60,odMode='home',odSearching=0,odK='',odGroup='',odOpen=false;
 const cleanT=t=>String(t||'').replace(/\s*[\(\[]?part \d+ of \d+[\)\]]?\s*$/i,'');
-(function odInit(){
-  const groups=[...new Set(CH.map(c=>c.group))];
-  $('odCh').innerHTML=groups.map(g=>'<optgroup label="'+esc(g)+'">'+CH.filter(c=>c.group===g).map(c=>'<option value="'+c.k+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('')+'</optgroup>').join('');
-  const want=store.get('odCh',''),i=CH.findIndex(c=>c.k===want);$('odCh').value=i>=0?want:'toon';if(!$('odCh').value)$('odCh').selectedIndex=0})();
-async function renderDemand(more){
-  const k=$('odCh').value,f=$('odFilter').value.trim().toLowerCase();store.set('odCh',k);
-  if(!more){odShown=60;$('odInfo').textContent='Loading…'}
-  if(odMode==='channel'){
-    await ready;let rows;
-    try{rows=await libRows(k)}catch{$('odInfo').textContent='No signal from archive.org. Settings › Signal check shows why.';$('odGrid').innerHTML='';return}
-    if(exact){await loadPool(k);const seen=new Set();rows=((getPool(k)||{items:[]}).items).filter(a=>{const u=a.id+'|'+a.file;if(seen.has(u))return false;seen.add(u);return !a.off}).map(a=>({id:a.id,t:cleanT(a.title),len:a.len,dl:a.dl,file:a.file}))}
-    odRows=rows.filter(r=>!bad.has(r.id)&&(!f||r.t.toLowerCase().includes(f)||r.id.toLowerCase().includes(f))).sort((a,b)=>b.dl-a.dl);
-    $('odInfo').textContent=odRows.length.toLocaleString()+' tapes on '+$('odCh').selectedOptions[0].text+'. Most-watched first. Pick one to play it right now, with full seeking.';
-  }
-  drawDemand()}
+const ODSORT={dl:['Most watched',(a,b)=>b.dl-a.dl],az:['A to Z',(a,b)=>a.t.localeCompare(b.t,'en',{numeric:true})],za:['Z to A',(a,b)=>b.t.localeCompare(a.t,'en',{numeric:true})],long:['Longest first',(a,b)=>(b.len||0)-(a.len||0)],short:['Shortest first',(a,b)=>(a.len||1e9)-(b.len||1e9)],rand:['Shuffle',()=>Math.random()-.5]};
+$('odSort').innerHTML=Object.entries(ODSORT).map(([k,v])=>'<option value="'+k+'">'+v[0]+'</option>').join('');
+const ODONLY='Only on Demand',odRowData={};let odIO=null,odHero=false;
+const odChName=c=>nm(c);
+function odGroups(){const live=[...new Set(CH.map(c=>c.group))],od=ALL.filter(c=>c.od);return [[ODONLY,od.sort((a,b)=>a.n-b.n)],...live.map(g=>[g,CH.filter(c=>c.group===g).sort((a,b)=>a.n-b.n)])]}
+function cardHtml(r,k,i){return '<button class="odt" data-rk="'+k+'" data-ri="'+i+'" title="'+esc(r.t)+'"><span class="odi"><img src="'+thumb(r.id)+'" alt="" loading="lazy"></span><span class="odb"><b>'+esc(r.t)+'</b><small>'+(r.len>0?esc(dur(r.len))+' · ':'')+num(r.dl)+' views</small></span></button>'}
+function renderDemand(){
+  if(!$('odRows').children.length)showHome()
+}
+function showHome(){
+  odMode='home';$('odHome').hidden=false;$('odView').hidden=true;
+  const groups=odGroups().filter(([g,l])=>l.length&&(!odGroup||g===odGroup));
+  $('odChips').innerHTML=['',...odGroups().filter(x=>x[1].length).map(x=>x[0])].map(g=>'<button class="odchip'+(g===odGroup?' on':'')+'" data-g="'+esc(g)+'">'+(g||'Everything')+'</button>').join('');
+  $('odRows').innerHTML=groups.map(([g,l])=>'<h3 class="odh">'+esc(g)+'</h3>'+l.map(c=>'<section class="odrow" data-k="'+c.k+'"><div class="odrh"><button class="odopen" data-open="'+c.k+'">'+(g===ODONLY?'':esc(chNum(c))+' ')+esc(odChName(c))+' <i>See all ›</i></button></div><div class="odscroll"><button class="odnav l" aria-label="Scroll left">‹</button><div class="odtrack"><p class="muted odload">Loading…</p></div><button class="odnav r" aria-label="Scroll right">›</button></div></section>').join('')).join('');
+  if(odIO)odIO.disconnect();
+  odIO=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){odIO.unobserve(e.target);fillRow(e.target)}},{rootMargin:'400px'});
+  $('odRows').querySelectorAll('.odrow').forEach(r=>odIO.observe(r))}
+async function fillRow(sec){
+  const k=sec.dataset.k,tr=sec.querySelector('.odtrack');await ready;let rows;
+  try{rows=await libRows(k)}catch{tr.innerHTML='<p class="muted">No signal right now.</p>';return}
+  if(exact){await loadPool(k);const seen=new Set();rows=((getPool(k)||{items:[]}).items).filter(a=>{const u=a.id+'|'+a.file;if(seen.has(u))return false;seen.add(u);return !a.off}).map(a=>({id:a.id,t:cleanT(a.title),len:a.len,dl:a.dl,file:a.file}))}
+  rows=rows.filter(r=>!bad.has(r.id)).sort((a,b)=>b.dl-a.dl);odRowData[k]=rows;
+  if(!rows.length){sec.remove();return}
+  tr.innerHTML=rows.slice(0,24).map((r,i)=>cardHtml(r,k,i)).join('');
+  if(!odHero){odHero=true;setHero(k,rows[Math.random()*Math.min(5,rows.length)|0])}}
+let heroItem=null;
+function setHero(k,r){heroItem=r;const c=ALL.find(x=>x.k===k);
+  $('odHero').hidden=false;$('odHero').style.setProperty('--bg','url("'+thumb(r.id)+'")');
+  $('odHeroK').textContent=c?nm(c):'';$('odHeroT').textContent=r.t;$('odHeroS').textContent=(r.len>0?dur(r.len)+' · ':'')+num(r.dl)+' views'}
+$('odHeroPlay').onclick=()=>heroItem&&playDemand(heroItem);
+$('odRand').onclick=()=>{const ks=Object.keys(odRowData).filter(k=>odRowData[k].length);if(!ks.length)return toast('Still loading the shelves');
+  const k=ks[Math.random()*ks.length|0],rows=odRowData[k];const r=rows[Math.random()*rows.length|0];setHero(k,r);playDemand(r)};
+$('odChips').onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;odGroup=b.dataset.g;$('odQ').value='';showHome()};
+$('odRows').addEventListener('click',e=>{
+  const n=e.target.closest('.odnav');if(n){const t=n.parentNode.querySelector('.odtrack');t.scrollBy({left:(n.classList.contains('l')?-1:1)*t.clientWidth*.85,behavior:'smooth'});return}
+  const o=e.target.closest('[data-open]');if(o)return openChannel(o.dataset.open);
+  const c=e.target.closest('[data-rk]');if(c){const r=(odRowData[c.dataset.rk]||[])[+c.dataset.ri];playDemand(r)}});
+async function openChannel(k){
+  odMode='grid';odOpen=true;odK=k;$('odHome').hidden=true;$('odView').hidden=false;$('odFilter').value='';
+  const c=ALL.find(x=>x.k===k);$('odTitle').textContent=c?nm(c):k;$('odInfo').textContent='Loading…';$('odGrid').innerHTML='';
+  if(!odRowData[k]){const sec=document.createElement('section');sec.dataset.k=k;sec.innerHTML='<div class="odtrack"></div>';await fillRow(sec)}
+  odRows=(odRowData[k]||[]).slice();applyGrid()}
+function applyGrid(){
+  const f=$('odFilter').value.trim().toLowerCase();let rows=odMode==='search'?odRows:odRows;
+  if(odMode==='grid'){rows=(odRowData[odK]||[]).filter(r=>!f||r.t.toLowerCase().includes(f)||r.id.toLowerCase().includes(f));rows.sort(ODSORT[$('odSort').value][1]);odRows=rows;
+    $('odInfo').textContent=rows.length.toLocaleString()+' tapes. Sorted: '+ODSORT[$('odSort').value][0].toLowerCase()+'. Pick one to play it right now, with full seeking.'}
+  odShown=60;drawDemand()}
 function drawDemand(){
   const show=odRows.slice(0,odShown);
   $('odGrid').innerHTML=show.map((r,i)=>'<button class="odt" data-od="'+i+'" title="'+esc(r.t)+'"><span class="odi"><img src="'+thumb(r.id)+'" alt="" loading="lazy"></span><span class="odb"><b>'+esc(r.t)+'</b><small>'+(r.len>0?esc(dur(r.len))+' · ':'')+num(r.dl)+' views</small></span></button>').join('')+
@@ -479,11 +551,14 @@ function drawDemand(){
   if(!odRows.length&&odMode==='search')$('odGrid').innerHTML='<p class="muted">Nothing found. Try other words.</p>'}
 $('odGrid').onclick=e=>{const m=e.target.closest('#odMore');if(m){odShown+=60;drawDemand();return}
   const b=e.target.closest('[data-od]');if(b)playDemand(odRows[+b.dataset.od])};
-$('odCh').onchange=()=>{odMode='channel';$('odQ').value='';renderDemand()};let odT;$('odFilter').oninput=()=>{clearTimeout(odT);odT=setTimeout(()=>{if(odMode==='channel')renderDemand()},200)};
+$('odBackBtn').onclick=()=>{odOpen=false;$('odQ').value='';showHome()};
+$('odSort').onchange=()=>{if(odMode==='grid')applyGrid();else{odRows.sort(ODSORT[$('odSort').value][1]);odShown=60;drawDemand()}};
+let odT;$('odFilter').oninput=()=>{clearTimeout(odT);odT=setTimeout(()=>{if(odMode==='grid')applyGrid()},200)};
 async function odSearch(){
-  const q=$('odQ').value.trim();if(q.length<2)return toast('Type something to search for');odMode='search';const my=++odSearching;
+  const q=$('odQ').value.trim();if(q.length<2)return toast('Type something to search for');odMode='search';odOpen=true;const my=++odSearching;
+  $('odHome').hidden=true;$('odView').hidden=false;$('odTitle').textContent='Search: '+q;
   $('odInfo').textContent='Searching archive.org for "'+q+'"…';$('odGrid').innerHTML='';
-  try{const safe=q.replace(/["\\\\()\[\]{}:^~*?]/g,' ').trim();
+  try{const safe=q.replace(/["\\()\[\]{}:^~*?]/g,' ').trim();
     const r=await ia('https://archive.org/advancedsearch.php?q='+encodeURIComponent('mediatype:movies AND ('+safe+')')+'&fl[]=identifier&fl[]=title&fl[]=downloads&sort[]=downloads+desc&rows=120&page=1&output=json',true);
     if(my!==odSearching)return;
     odRows=r.response.docs.map(d=>({id:d.identifier,t:String(Array.isArray(d.title)?d.title[0]:d.title||d.identifier).slice(0,90),dl:d.downloads||0,len:0})).filter(x=>!JUNK.test(x.id+' '+x.t));
@@ -563,22 +638,18 @@ if('mediaSession' in navigator)try{const m=navigator.mediaSession;m.setActionHan
 let wake=null;async function keepAwake(){try{if(power&&!pausedAt&&document.visibilityState==='visible'&&'wakeLock' in navigator&&!wake){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>{wake=null})}}catch{}}
 document.addEventListener('visibilitychange',keepAwake);vid.addEventListener('playing',keepAwake);
 // ---- Discord-style channel list ----
-const openSect=new Set([(CFG.sections||[])[0]]);
+
 function renderSide(){
   const now=Date.now();let h='';
   const row=c=>{const p=progAt(c,now),i=CH.indexOf(c),on=i===ci&&power;
     return '<button class="chan'+(on?' cur':'')+'" data-i="'+i+'" title="'+esc(c.desc||nm(c))+'"><span class="n">'+esc(chNum(c))+'</span><span class="nm"><b>'+esc(nm(c))+'</b><small>'+esc(p?(p.block?p.block+' · ':'')+p.title:'Adjusting antenna…')+'</small></span>'+
       (on?'<span class="live-dot" aria-label="Watching"></span>':'')+'<span class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" role="button" aria-label="Favorite '+esc(nm(c))+'">★</span></button>'};
   const sorted=[...CH].sort((x,y)=>x.n-y.n),vis=c=>!(favOnly&&favs.size&&!favs.has(c.k));
-  const sect=(g,gi)=>{const pick=sorted.filter(c=>c.group===g&&vis(c));if(!pick.length)return'';
-    return '<details class="sect'+(gi?'':' fav')+'" data-sect="'+esc(g)+'"'+(openSect.has(g)||(favOnly&&favs.size)?' open':'')+'><summary>'+(gi?'':'★ ')+esc(g)+' <small>'+pick.length+'</small></summary>'+pick.map(row).join('')+'</details>'};
-  (CFG.sections||[]).forEach((g,gi)=>{if(gi)h+=sect(g,gi)});
-  h+='<div class="grp">All channels</div>';
   for(const c of sorted)if(vis(c))h+=row(c);
-  const fv=sect((CFG.sections||[])[0],0);if(fv)h+='<div class="favsep"></div>'+fv;
+  const fv=sorted.filter(c=>c.fav);
+  if(fv.length&&!(favOnly&&favs.size))h+='<div class="favsep"></div><div class="grp fav">★ Evil Frank\'s Favorites</div>'+fv.map(row).join('');
   $('chlist').innerHTML=h;
 }
-$('chlist').addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.sect){d.open?openSect.add(d.dataset.sect):openSect.delete(d.dataset.sect)}},true);
 $('chlist').addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();return toggleFav(CH.find(x=>x.k===f.dataset.fav))}
   const b=e.target.closest('[data-i]');if(b){stopScan();tune(+b.dataset.i);if(innerWidth<=900)$('box').scrollIntoView({behavior:'smooth',block:'start'})}});
 function openSide(){$('side').classList.add('open');$('scrim').hidden=false;$('menuBtn').setAttribute('aria-expanded','true')}
@@ -617,31 +688,28 @@ applyTheme();
 
 // ================= Netflix-style intro =================
 const TITLE='Evil Frank TV · 24/7 cable from forgotten VHS tapes';
-function taDum(){try{const A=new (window.AudioContext||window.webkitAudioContext)(),t=A.currentTime,out=A.createGain();out.gain.value=.55;out.connect(A.destination);
-  const hit=(at,f0,f1,len,vol)=>{const o=A.createOscillator(),g=A.createGain(),lp=A.createBiquadFilter();lp.type='lowpass';lp.frequency.value=900;
-    o.type='sawtooth';o.frequency.setValueAtTime(f0,at);o.frequency.exponentialRampToValueAtTime(f1,at+len);
-    g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(vol,at+.012);g.gain.exponentialRampToValueAtTime(.001,at+len);
-    o.connect(lp).connect(g).connect(out);o.start(at);o.stop(at+len+.05);
-    const s=A.createOscillator(),sg=A.createGain();s.frequency.setValueAtTime(f0/2,at);s.frequency.exponentialRampToValueAtTime(30,at+len);
-    sg.gain.setValueAtTime(vol*1.4,at);sg.gain.exponentialRampToValueAtTime(.001,at+len);s.connect(sg).connect(out);s.start(at);s.stop(at+len+.05)};
-  hit(t+.05,110,70,.22,.7);hit(t+.42,98,46,1.9,.9);hit(t+.42,147,70,1.6,.35);setTimeout(()=>A.close(),3000)}catch{}}
-function startIntro(){
+function startIntro(mode){
+  const go=()=>{if(mode==='od'){tab('Demand');setTimeout(()=>$('sDemand').scrollIntoView({behavior:'smooth',block:'start'}),100)}else setPower(true)};
   const I=$('intro'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   try{sessionStorage.setItem('eftv_intro','1')}catch{}
-  if(reduce){I.hidden=true;setPower(true);return}
-  taDum();I.classList.add('play');
+  if(reduce){I.hidden=true;go();return}
+  I.classList.add('play');
+  // channel-surf montage: quick flips through real channels, then the logo slams in
+  const flip=$('introFlip'),names=CH.length?CH.filter((c,i)=>i%Math.max(1,Math.floor(CH.length/9))===0).slice(0,9):[];
+  let k=0;const fl=setInterval(()=>{const c=names[k++%Math.max(1,names.length)];flip.innerHTML=c?'<b>'+esc(chNum(c))+'</b><span>'+esc(nm(c))+'</span>':'';flip.style.setProperty('--h',(Math.random()*360)|0)},130);
+  setTimeout(()=>{clearInterval(fl);flip.innerHTML=''},1250);
   const t0=performance.now(),nc=$('introNoise').getContext('2d');
   (function f(){const e=performance.now()-t0,s=Math.floor(e/1000*12);
     $('introCounter').textContent='SP 0:'+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
-    if(e>1900){const img=nc.createImageData(160,90),d=img.data;for(let i=0;i<d.length;i+=4){d[i]=d[i+1]=d[i+2]=Math.random()*255|0;d[i+3]=255}nc.putImageData(img,0,0)}
-    if(e<2700)requestAnimationFrame(f)})();
-  setTimeout(()=>{I.classList.add('out');setPower(true)},2500);setTimeout(()=>{I.hidden=true},3000)}
+    if(e<1250||e>2200){const img=nc.createImageData(160,90),d=img.data;for(let i=0;i<d.length;i+=4){d[i]=d[i+1]=d[i+2]=Math.random()*255|0;d[i+3]=255}nc.putImageData(img,0,0)}
+    if(e<3000)requestAnimationFrame(f)})();
+  setTimeout(()=>{I.classList.add('out');go()},2900);setTimeout(()=>{I.hidden=true},3400)}
 (function(){const I=$('intro');let seen=false;try{seen=sessionStorage.getItem('eftv_intro')==='1'}catch{}
   $('introLogo').innerHTML='EVIL FRANK'.split('').map((ch,i)=>'<span style="animation-delay:'+(i*.07).toFixed(2)+'s">'+(ch===' '?'&nbsp;':esc(ch))+'</span>').join('');
   const cols=['#e50914','#b20710','#ff2d3a','#8a0510','#ff5b63','#5c0308'];
   $('ribbons').innerHTML=Array.from({length:44},(_,i)=>'<i style="background:'+cols[i*7%cols.length]+';--d:'+((Math.abs(i-22))*0.012).toFixed(3)+'s"></i>').join('');
   if(seen||/^#ch\d+$/.test(location.hash)){I.hidden=true;return}
-  I.hidden=false;$('introGo').onclick=startIntro;$('introSkip').onclick=()=>{try{sessionStorage.setItem('eftv_intro','1')}catch{}I.hidden=true;setPower(true)};$('introGo').focus()})();
+  I.hidden=false;$('introGo').onclick=()=>startIntro('cable');$('introOd').onclick=()=>startIntro('od');$('introSkip').onclick=()=>{try{sessionStorage.setItem('eftv_intro','1')}catch{}I.hidden=true;setPower(true)};$('introGo').focus()})();
 
 // ================= boot =================
 setSize(SIZES.some(x=>x[0]===store.get('size',0))?store.get('size'):1100);

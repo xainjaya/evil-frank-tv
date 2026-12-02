@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name "evil-frank-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A public/catalog tools/dead-tapes.json
+          git add -A public/catalog tools/dead-tapes.json reports/filtered-out.md reports/lineup-report.md
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Catalog update"
           git pull --rebase --autostash

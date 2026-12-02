@@ -1,4 +1,4 @@
-# Ch 130 Newsreels, Cold War & Classroom Films (newsreel): 572 tapes
+# Ch 120 Newsreels, Cold War & Classroom Films (newsreel): 572 tapes
 # [flags] views | length | archive id | title
 27208155 | 22m | AboutBan1935 | About Bananas
 10639926 | 21m | HealthYo1953 | Health: Your Posture
@@ -50,24 +50,24 @@
 249822 | 8m | 000714 | 000714
 249300 | 15m | What_To_Do_In_A_Zombie_Attack | What To Do In A Zombie Attack
 248915 | 24m | DatingDo1949 | Dating: Do's and Don'ts
-241517 | 22m | TexasFar1952 | [Amateur film: Texas Farm Family]
+[SERIES] 241517 | 22m | TexasFar1952 | [Amateur film: Texas Farm Family]
 238114 | 21m | Communis1952 | Communism
 226823 | 19m | WhyPlayL1949 | Why Play Leap Frog?
 220103 | 24m | DayofTha1951 | Day of Thanksgiving, A
 215302 | 35m | Physical1953 | Physical Aspects of Puberty
 209173 | 20m | DateWith1950 | Date With Your Family, A
-204450 | 18m | NewOrlea1941 | [Amateur film: New Orleans Carnival Week, February 22, 1941]
+[SERIES] 204450 | 18m | NewOrlea1941 | [Amateur film: New Orleans Carnival Week, February 22, 1941]
 202962 | 19m | Despotis1946 | Despotism
 [JUNK] 202127 | 46m | SocialSe1953 | Social-Sex Attitudes in Adolescence
 201200 | 17m | Survival1951 | Survival Under Atomic Attack
 199788 | 22m | HowtheEy1941 | How the Eye Functions
 199488 | 19m | tmp_50168 | San Francisco Earthquake footage
 195948 | 19m | Miracleo1955 | Miracle on the Delaware
-191329 | 16m | 1960_kennedy-nixon_1 | 1960 Kennedy-Nixon Debate (Part I)
+[SERIES] 191329 | 16m | 1960_kennedy-nixon_1 | 1960 Kennedy-Nixon Debate (Part I)
 190163 | 14m | HowtoUse1927 | How to Use the Dial Phone
 189459 | 28m | MollyGro1953 | Molly Grows Up
 187428 | 9m | 4050_Meet_King_Joe_01_19_26_08 | Meet King Joe
-186270 | 15m | 97325_hm_family_scenes_1963 | Home Movie: 97325: Family Scenes, 1963
+[SERIES] 186270 | 15m | 97325_hm_family_scenes_1963 | Home Movie: 97325: Family Scenes, 1963
 186226 | 19m | Looktoth1953 | Look to the Land
 185667 | 27m | Century21964 | Century 21 Calling
 182059 | 19m | Foundati1951 | Foundation Foods
@@ -128,6 +128,7 @@
 107287 | 9m | Careofth1951 | Care of the Hair and Nails
 106131 | 43m | communications_primer | Communications Primer, A
 104562 | 25m | 612Magic1958 | 6 1/2 Magic Hours
+104396 | 30m | OperationTEAPOT_MilitaryEffectsStudies1955 | Operation TEAPOT Military Effects Studies
 102869 | 34m | Chickeno1948 | Chicken of Tomorrow, The
 102829 | 39m | mental_hospital | Mental Hospital
 102156 | 26m | ActYourA1949 | Act Your Age
@@ -151,13 +152,13 @@
 85904 | 24m | GreatNew1952 | Great New Star, A
 85837 | 29m | 0869_Drugs_in_Our_Culture_07_28_34_00 | Drugs in Our Culture
 [JUNK] 85011 | 10m | stripper_betty_howard | Stripper Betty Howard
-84936 | 34m | Medicusc1939_13 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 5) (Part II)
+[SERIES] 84936 | 34m | Medicusc1939_13 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 5) (Part II)
 84829 | 19m | StopDriv1959 | Stop Driving Us Crazy!
 84673 | 36m | DrugAbus1969 | Drug Abuse: The Chemical Tomb
 84286 | 26m | Wordtoth1955 | Word to the Wives, A
 83897 | 28m | HabitPat1954 | Habit Patterns
 83832 | 10m | Seduction_of_the_Innocent | Seduction of the Innocent
-83093 | 22m | HMHenryCharlesColle10974 | Home Movie: 10974: Henry Charles Collection (Prelinger Collection)
+[SERIES] 83093 | 22m | HMHenryCharlesColle10974 | Home Movie: 10974: Henry Charles Collection (Prelinger Collection)
 82611 | 16m | gags_and_gals | Gags and Gals
 81360 | 33m | Bridging1937 | Bridging San Francisco Bay
 80424 | 42m | DrugAddi1951 | Drug Addiction
@@ -179,11 +180,11 @@
 69520 | 14m | subject_armageddon | Armageddon
 69305 | 42m | FreedomH1956 | Freedom Highway (Part I)
 69301 | 14m | SocialCl1957 | Social Class in America
-68616 | 43m | NewsMaga00_7 | News Magazine of the Screen, The (Vol. 7, Issue 3)
+[SERIES] 68616 | 43m | NewsMaga00_7 | News Magazine of the Screen, The (Vol. 7, Issue 3)
 68604 | 47m | SoundAndTheS | Sound And The Story
 68544 | 22m | WhatAbou1959 | What About Prejudice?
 67955 | 19m | InformationM | Information Machine, The
-67672 | 15m | HMHandBall98627 | Home Movie: 98627: Hand Ball
+[SERIES] 67672 | 15m | HMHandBall98627 | Home Movie: 98627: Hand Ball
 67592 | 29m | OntheRun1956_2 | On the Run (Part II)
 67115 | 21m | Woodwork1940 | Woodworker, The
 66791 | 27m | Maintain1947 | Maintaining Classroom Discipline
@@ -192,7 +193,7 @@
 65678 | 22m | SailingAlong | Sailing Along
 65041 | 42m | gov.doe.0800002 | Nuclear Test Film - Project Crossroads
 64986 | 21m | WhatMake1950 | What Makes A Good Party?
-64966 | 1h00 | 0639_HM_Medicus_collection_New_York_Worlds_Fair_1939-40_Reel_6_15_01_00_00 | [Home Movies: Medicus collection: New York World's Fair, 1939-40] (Reel 6)
+[SERIES] 64966 | 1h00 | 0639_HM_Medicus_collection_New_York_Worlds_Fair_1939-40_Reel_6_15_01_00_00 | [Home Movies: Medicus collection: New York World's Fair, 1939-40] (Reel 6)
 64796 | 14m | 0767_Incredible_Machine_The_20_26_47_00 | Incredible Machine, The
 64241 | 25m | Greenwic1960 | Greenwich Village Sunday
 64072 | 30m | this_is_hormel | This Is Hormel
@@ -223,21 +224,21 @@
 58881 | 25m | RoadRunn1952 | Road Runners
 58835 | 21m | gov.doe.0800013 | Nuclear Test Film - Operation Castle
 58728 | 9m | MasterHa1936 | Master Hands (Part I)
-58508 | 26m | Summersc1941 | [Amateur film: Summers collection: San Francisco, California, 1941] (Part I)
+[SERIES] 58508 | 26m | Summersc1941 | [Amateur film: Summers collection: San Francisco, California, 1941] (Part I)
 58149 | 26m | ControlY1950 | Control Your Emotions
-57721 | 8m | supervisors_picnic | Amateur Film - Supervisor's Picnic
+[SERIES] 57721 | 8m | supervisors_picnic | Amateur Film - Supervisor's Picnic
 57599 | 23m | AttheEnd1946 | At the End of the Rainbow (Part I)
 57586 | 1h16 | gov.doe.0800010 | Nuclear Test Film - Operation Ranger, Operation Buster/Jangle
 56789 | 22m | gov.doe.0800009 | Nuclear Test Film - Operation Greenhouse
 56715 | 30m | Revoluti1958 | Revolutionary New Triumph in Tape, A
 56615 | 43m | Operatio1961 | Operation Correction (Part I)
-56143 | 29m | 1960_kennedy-nixon_2 | 1960 Kennedy-Nixon Debate (Part II)
+[SERIES] 56143 | 29m | 1960_kennedy-nixon_2 | 1960 Kennedy-Nixon Debate (Part II)
 56139 | 21m | 0670_Far_Sound_The_02_01_03_00 | Far Sound, The
 56002 | 54m | Townandt1950 | Town and the Telephone, The
 55568 | 8m | Technico1949 | Technicolor for Industrial Films
 55482 | 19m | autobiography_of_a_jeep | Autobiography of a Jeep
 55417 | 28m | 0003_Brink_of_Disaster_01_00_45_00 | Brink of Disaster
-55073 | 18m | GoldenGa1939_3 | [Amateur Film: Golden Gate International Exposition]
+[SERIES] 55073 | 18m | GoldenGa1939_3 | [Amateur Film: Golden Gate International Exposition]
 55013 | 15m | WhiteMag1940 | White Magic
 54370 | 10m | 6309_Man-Made_Miracles_01_17_41_20 | Man-Made Miracles
 54326 | 31m | gov.doe.0800017 | Nuclear Test Film - Operation Teapot
@@ -291,7 +292,7 @@
 48049 | 45m | gov.archives.arc.53422 | CIVIL RIGHTS: SELMA TO MONTGOMERY
 48000 | 39m | CombatFa1945 | Combat Fatigue: Insomnia
 47935 | 31m | IWanttoB1941 | I Want to Be a Secretary
-47918 | 25m | gov.doe.0800000 | Nuclear Test Film - Nuclear Testing Review
+[SERIES] 47918 | 25m | gov.doe.0800000 | Nuclear Test Film - Nuclear Testing Review
 47745 | 7m | 1946-07-08_First_Pictures_Atomic_Blast | First Pictures Atomic Blast!, 1946/07/08
 47744 | 21m | Helicopt1953 | Helicopter, The
 47715 | 25m | Children1940 | Children Must Learn, The
@@ -343,14 +344,14 @@
 43103 | 27m | Signal301959_2 | Signal 30 (Part II)
 42795 | 26m | CoffeeHo1969 | Coffee House Rendezvous (Part I)
 42706 | 31m | WhosBoss1950 | Who's Boss?
-42683 | 20m | GoldenGa1939_2 | [Amateur film: Golden Gate International Exposition]
+[SERIES] 42683 | 20m | GoldenGa1939_2 | [Amateur film: Golden Gate International Exposition]
 42643 | 14m | blasting_cap_danger | Blasting Cap Danger
 42566 | 17m | HenryFor1962 | Henry Ford's Mirror of America (Part I)
 42526 | 20m | 0724_Summer_of_63_20_01_01_22 | Summer of '63
-42503 | 12m | tmp_AmateurF | Amateur Film Amusement Park
+[SERIES] 42503 | 12m | tmp_AmateurF | Amateur Film Amusement Park
 42431 | 14m | long_distance | Long Distance
 42362 | 7m | 1946-08-05_Jap_Films_of_Hiroshima | Jap Films of Hiroshima, 1946/08/05
-42234 | 38m | sIvanBes1938_2 | [Amateur films: Ivan Besse collection: Britton, South Dakota 1938-39] (Part I)
+[SERIES] 42234 | 38m | sIvanBes1938_2 | [Amateur films: Ivan Besse collection: Britton, South Dakota 1938-39] (Part I)
 42156 | 14m | DayInTheDeathofDonny | Day In The Death Of Donny B.
 42142 | 28m | BigBounc1960 | Big Bounce, The
 42083 | 28m | Operatio1964 | Operation Cue (1964 revision)
@@ -367,12 +368,12 @@
 41243 | 25m | BigTrain1950 | Big Train, The (Part I)
 41166 | 33m | American1955_2 | American Harvest (Part II)
 41078 | 41m | PowertoS1957 | Power to Serve, The
-40881 | 29m | Wathenco1944 | [Amateur film: Wathen collection: Greenwich Village, New York Snowstorm, and Coney Island]
+[SERIES] 40881 | 29m | Wathenco1944 | [Amateur film: Wathen collection: Greenwich Village, New York Snowstorm, and Coney Island]
 40820 | 28m | GoingPlaces | Going Places
 40788 | 33m | 0689_Impact_66_01_21_06_00 | Impact '66
 40666 | 24m | that_junior_miss_spirit_1 | That Junior Miss Spirit (Part I)
 40611 | 40m | principles_of_electricity | Principles of Electricity
-40526 | 42m | Medicusc1939 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 1) (Part I)
+[SERIES] 40526 | 42m | Medicusc1939 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 1) (Part I)
 40477 | 17m | 0733_Soundies_Variety_Girls_Burlesque_04_29_02_05 | [Soundies: Variety Girls (Burlesque)]
 40457 | 1h05 | LostLandscapesOfDetroit2010 | Lost Landscapes of Detroit 2010
 40450 | 20m | BullyThe1952 | Bully, The
@@ -391,9 +392,9 @@
 39204 | 23m | DontBeAf1953 | Don't Be Afraid
 39181 | 10m | 200403_Atomic_Alert | Atomic Alert
 39129 | 22m | PlowThatBrokethePlains1 | The Plow That Broke The Plains (Part I)
-39031 | 14m | HMWisconsinVacation98367 | Home Movie: 98367: Wisconsin Vacation
+[SERIES] 39031 | 14m | HMWisconsinVacation98367 | Home Movie: 98367: Wisconsin Vacation
 38960 | 49m | ThisIsYo1951 | This Is Your Police Department
-38898 | 15m | 010112-001 | Home movie: 010112_001: 1950s road trip Las Vegas and desert southwest
+[SERIES] 38898 | 15m | 010112-001 | Home movie: 010112_001: 1950s road trip Las Vegas and desert southwest
 38844 | 19m | safety_in_offices | Safety in Offices
 38727 | 15m | InsideIn1941 | Inside Information
 38607 | 18m | American1956 | American Engineer (Part I)
@@ -420,7 +421,7 @@
 36903 | 21m | WorkingD1957 | Working Dollars
 36889 | 9m | 6007_Trip_to_the_Moon_A_08_38_20_04 | Trip to the Moon, A
 36864 | 7m | 0491_Moon_Travel_01_30_24_00 | Moon Travel
-36851 | 36m | Medicusc1939_3 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 3) (Part I)
+[SERIES] 36851 | 36m | Medicusc1939_3 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 3) (Part I)
 36843 | 19m | Princess1939 | Princess and the Pauper, The
 36815 | 28m | TwentyFo1950 | Twenty-Four Hours of Progress (Part I)
 36663 | 23m | TowersTh1957 | Towers, The
@@ -428,16 +429,16 @@
 36394 | 13m | AsOthers1953 | As Others See Us
 36368 | 17m | 0559_Threads_of_Technology | Threads of Technology
 36357 | 7m | 0122_Living_Stereo_M04234_12_00_41_00 | Living Stereo
-36329 | 38m | Medicusc1939_7 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 2) (Part II)
+[SERIES] 36329 | 38m | Medicusc1939_7 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 2) (Part II)
 36285 | 29m | Sentinel1955 | Sentinel in the Sky
 36279 | 14m | WhatYouS1952 | What You Should Know About Biological Warfare
 36205 | 12m | accidents_dont_just_happen | Accidents Don't Just Happen
 36189 | 24m | PostwarG_2 | Postwar Germany: 28 Months After V-E Day (Part II)
 36146 | 27m | CombatAm1945 | Combat America (Part I)
-36120 | 32m | Medicusc1939_14 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 5) (Part III)
+[SERIES] 36120 | 32m | Medicusc1939_14 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 5) (Part III)
 36084 | 24m | ValleyTo1940 | Valley Town
 36028 | 26m | YourChan1972 | Your Chance to Live: Earthwatch
-35992 | 24m | 202217_Home_Movie_004761 | Home Movie: 004761
+[SERIES] 35992 | 24m | 202217_Home_Movie_004761 | Home Movie: 004761
 35934 | 23m | InOurHan1950_3 | In Our Hands, Part 3: How To Lose What We Have
 35809 | 22m | ror_rocket_on_rotor | ROR - Rocket on Rotor
 [JUNK] 35720 | 37m | 0734_Red_Haired_Riot_Burlesque_Other_Burlesque_Strippers_Program_1_03_10_59_00 | Red Haired Riot (Burlesque, & Other Burlesque Strippers) [Program 1]
@@ -445,7 +446,7 @@
 35643 | 26m | Fishfrom1945_2 | Fish from Hell (Part II)
 35543 | 45m | AutoLite1940 | Auto-Lite on Parade
 35493 | 12m | joy_ride | Joy Ride - an Auto Theft
-35392 | 8m | HMUnidentified97396 | Home Movie: 97396: Unidentified
+[SERIES] 35392 | 8m | HMUnidentified97396 | Home Movie: 97396: Unidentified
 35355 | 20m | AllAmeri1936 | All-American Soap Box Derby, The (1936)
 35321 | 9m | 200634_The_Growth_of_Plants | The Growth of Plants
 35255 | 20m | HairDres1950 | Hair Dress Through the Ages
@@ -460,7 +461,7 @@
 34521 | 17m | Girlonth1940 | Girl on the Magazine Cover, The
 34414 | 50m | HowTexti1948 | How Textile Mills Are Modernizing
 34099 | 23m | MarketStreet19064KScan20181016 | A Trip Down Market Street Before the Fire (4K scan, 2018-10-11)
-34056 | 40m | Medicusc1939_18 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 1) (Part III)
+[SERIES] 34056 | 40m | Medicusc1939_18 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 1) (Part III)
 34027 | 20m | SchoolRules | School Rules: How They Help Us
 33967 | 26m | AtThisMo1954 | At This Moment (Part I)
 33901 | 8m | 6109_Growing_Things_A_Film_Lesson_in_Nature_Study_01_00_43_01 | Growing Things: A Film Lesson in "Nature Study"
@@ -498,7 +499,7 @@
 31988 | 21m | your_body_during_adolescence | Your Body During Adolescence
 31985 | 22m | CoolHotRodA | Cool Hot Rod A
 31977 | 20m | AlaskaAM1948 | Alaska: A Modern Frontier (Revised edition)
-31934 | 18m | Chevrole1936_3 | Chevrolet Leader News (Vol. 2, No. 3)
+[SERIES] 31934 | 18m | Chevrole1936_3 | Chevrolet Leader News (Vol. 2, No. 3)
 31904 | 27m | ThreetoG1967 | Three to Get Ready: A Progress Report from BART
 31853 | 12m | 6113_Seeing_Paris_Part_One_On_the_Boulevards_00_00_59_05 | Seeing Paris: Part One: On the Boulevards
 31801 | 39m | ConeyIslandU | Coney Island, USA
@@ -515,7 +516,7 @@
 30702 | 41m | MarchofP1945 | March of Progress, The
 30612 | 31m | Jealousy1954 | Jealousy
 30585 | 21m | TroopTra1943 | Troop Train
-30440 | 31m | colachi_home_movies_2 | Colaci Home Movies: Family 1952-1956 (Part II)
+[SERIES] 30440 | 31m | colachi_home_movies_2 | Colaci Home Movies: Family 1952-1956 (Part II)
 30401 | 35m | Accordin1952 | According to Plan: The Story of Modern Sidewalls for the Homes of America
 30379 | 22m | WhatAbou1955 | What About Juvenile Delinquency?
 30322 | 55m | Radiolog1961 | Radiological Defense
@@ -567,8 +568,7 @@
 28212 | 19m | SpeechSt1949 | Speech: Stage Fright and What to Do About It
 28186 | 10m | FromDawn1937_2 | From Dawn to Sunset (Part II)
 28023 | 25m | 0767_ESS_20_00_58_00 | ESS
-28010 | 35m | Medicusc1939_8 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 2) (Part III)
+[SERIES] 28010 | 35m | Medicusc1939_8 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 2) (Part III)
 28004 | 30m | CivilWar1954 | Civil War, The
 27906 | 20m | GettingR1951 | Getting Ready Physically
 27844 | 16m | basic_typing_1 | Basic Typing, Part I: Methods (Part I)
-27737 | 31m | Sagaofth1957 | [Amateur film: "Saga of the Happy Wanderers"]

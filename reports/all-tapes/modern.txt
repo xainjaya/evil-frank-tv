@@ -1,4 +1,4 @@
-# Ch 30 Modern Movies (modern): 455 tapes
+# Ch 30 Modern Movies (modern): 451 tapes
 # [flags] views | length | archive id | title
 947991 | 13h35 | Sita_Sings_the_Blues | Sita Sings the Blues
 661664 | 1h45 | TheInternetsOwnBoyTheStoryOfAaronSwartz | The Internet's Own Boy: The Story of Aaron Swartz
@@ -24,7 +24,6 @@
 166462 | 1h40 | lua4vidacachorro | lua4vidacachorro
 [JUNK] 154613 | 1h11 | DiaryOfANudistwidescreen | Diary Of A Nudist (widescreen)
 153285 | 4h36 | 0x-08-scouts-honor | The Whole Fairly Oddparents Franchise
-141712 | 1h25 | The.Purge.1080p.latino | The. Purge. 1080p.latino
 136014 | 3h19 | gdfge_202210d | En856445
 135554 | 2h53 | desire_202008 | Desiree
 133835 | 2h32 | Decay2012-TheLhcZombieFilmfullFilm | Decay (2012) - The LHC Zombie Film [full film]
@@ -33,7 +32,6 @@
 125127 | 2h21 | chennai-express_202402 | Chennai Express
 121736 | 1h39 | crash-david-cronemberg-1996 | Crash - David Cronenberg - 1996 sub Ita-Eng
 119247 | 1h25 | The_Corporation_ | The Corporation - Filmmakers Official Download Edition
-119150 | 2h53 | mektoub-my-love-2017-legendado-em-portugues-pt-br | Mektoub My Love ( 2017) Legendado Em Português PT BR
 119114 | 1h46 | ted-2012 | Ted. movie 2012.
 114993 | 45h06 | 28-days-later_202505 | Movies 2
 114651 | 2h56 | DeadManDrinking | Dead Man Drinking
@@ -70,11 +68,9 @@
 86542 | 1h32 | Cafune | Cafuné
 86084 | 2h41 | haider-2014_202202 | Haider ( 2014)
 85470 | 1h19 | 9_2009 | 9 ( 2009)
-84926 | 8h10 | it-eso-2017-parte-2-hd-1080p-latino | It ( Eso) ( 2017) Latino
 84469 | 19h47 | cosmoshindi | Cosmos A Spacetime Odyssey HD ( Hindi)
 81323 | 1h36 | MiracleOn34thStreet1947_201611 | Miracle On 34th Street ( 1947)
 81141 | 2h20 | spider-man-across-the-spider-verse-2023-2160p-webrip-x-265-10bit-5.1-yts.-mx_202309 | Spider Man Across The Spider Verse (2023)
-80774 | 1h32 | mortadelo-y-filemon-contra-jimmy-el-cachondo-m-1080p | Mortadelo Y Filemon Contra Jimmy El Cachondo (2014) (cine.flipax.es)
 79010 | 1h19 | BLUESCLUESTitle1 | Blue's Clues: Blue's Big Musical Movie 2000 DVD (2013 Gray Disc Reprint)
 78871 | 1h34 | tantura_2022 | Tantura (2022) 1080p HD
 78487 | 1h25 | video-100 | 12 Angry Men 1957 - (Colorized Edition)
@@ -94,7 +90,7 @@
 73031 | 2h02 | kahaani-2012-full-hd | 720p Kahaani 2012 Blu Ray Hin Mac
 72999 | 1h43 | no.-hard.-feelings.-2023.1080p.-web-dl.-dd-5.1.-h.-264-cmrg | No Hard Feelings (2023)
 71603 | 25h16 | game-center-cx-english-sub-collection-2023 | Game Center CX English Subbed Collection (as of 2023)
-71116 | 3h43 | joe-rogan-experience-911-alex-jones-eddie-bravo | Joe Rogan Experience # 911 Alex Jones & Eddie Bravo
+[JUNK] 71116 | 3h43 | joe-rogan-experience-911-alex-jones-eddie-bravo | Joe Rogan Experience # 911 Alex Jones & Eddie Bravo
 70395 | 2h01 | sympathy-for-mr.-vengeance-2002 | Sympathy For Mr. Vengeance ( 2002)
 69170 | 39h27 | Spoken-Sanskrit-05 | Spoken Sanskrit Level 1 - Group 05
 69155 | 2h23 | five-nights-at-freddys-the-movie-complete-edition | Five Nights At Freddy's The Movie [ Complete Edition]
@@ -112,7 +108,6 @@
 62004 | 72h09 | dvd-video-recording-title-1-2 | Nick Jr. DVD Video Recordings
 61817 | 1h33 | home-2015-english-full-movie | The Home Movie 2015
 61812 | 2h24 | Watch_and_Learn_vol2 | Watch&Learn Volumen #2
-61536 | 27h05 | Tilawat-Quran-with-Urdu-Translation-By-Para-Full-1-To-30-MP4-Download-Maulana-Ehtisham-ul-Haq-Thanvi | Tilawat Quran with Urdu Translation By Para 1-30 MP4 Download (Maulana Ehtisham ul Haq Tha
 61345 | 2h01 | dj-duvvada-jagannadham-2017-new-released-full-hindi-dubbed-movie-allu-arjun | DJ ( Duvvada Jagannadham) 2017 New Released Full Hindi Dubbed Movie Allu Arjun,
 61287 | 1h43 | Star_Wreck_In_the_Pirkinning_VOScastellano | Star Wreck: In the Pirkinning [VOScastellano]
 60571 | 2h51 | 3-idiots_202112 | 3 Idiots
@@ -137,10 +132,9 @@
 53715 | 1h15 | rec-2007 | [REC] 2007
 53624 | 5h33 | ValveArchiveFull | Valve Archive Backup (March 2017)
 53427 | 1h12 | goodbyeamerica2006 | Goodbye, America
-53187 | 1h23 | mad-god_202409 | Mad God sottotitoli Italiano scritto e diretto da Phil Tippett by Vincent
 53079 | 1h49 | outrage-2010-vose | Outrage ( 2010) ( VOSE)
 52785 | 1h28 | TheGreatMartianWar19131917.Mister.X | The Great Martian War 1913-1917
-52595 | 1h50 | tokyo-gore-police | Tokyo Gore Police
+[JUNK] 52595 | 1h50 | tokyo-gore-police | Tokyo Gore Police
 52378 | 53h47 | 24-2016-tamil-1080p-z-flix-co | 2016
 51803 | 1h24 | wallace-and-gromit-curse-of-the-were-rabbit-dvd-iso | Wallace & Gromit: The Curse Of The Were-Rabbit (2006 Full Screen DVD ISO)
 51696 | 1h50 | saltGado | Sebastião Salgado: The Salt of the Earth (2014)
@@ -153,7 +147,6 @@
 49488 | 2h09 | hamari-adhuri-kahani-2015-480p-inextmovies.vip | Hamari Adhuri Kahani ( 2015) 480p Inextmovies.vip
 49251 | 1h39 | kpop-demon-hunters | KPop Demon Hunters
 49180 | 2h25 | MinorityReport | Minority Report
-49165 | 1h56 | 53783942 | Saphirblau subtitulada en español (audio alemán)
 49161 | 1h42 | PoultrygeistNightOfTheChickenDeadFullMovie | Poultrygeist Night Of The Chicken Dead
 49107 | 1h13 | UnknownWorld_201503 | Unknown World 1951
 48367 | 1h20 | garfield.2004.fhd | Garfield. 2004 FHD
@@ -191,7 +184,6 @@
 43144 | 2h15 | G1970jisla15720p1 | G1970jisla 15720p
 42862 | 2h04 | firefox-clint-eastwood-1982-eng-subs-1080p-h-264-mp-4-1 | Firefox Clint Eastwood 1982 Eng Subs 1080p [ H 264 Mp 4]( 1)
 42798 | 2h16 | mossy-treat-renewal | The Amazing Spider-Man
-42744 | 1h57 | ver-mision-de-rescate-extraction-2020-online-latino-hd-pelisplus | Ver Misión De Rescate ( Extraction) ( 2020) Online Latino HD PELISPLUS
 42720 | 6h51 | adamcurtis2021 | Can’t Get You Out of My Head
 42394 | 2h30 | kochirajavu2005 | Kochi Rajavu 2005
 42343 | 1h25 | surfs-up_202309 | Surf's Up
@@ -200,7 +192,6 @@
 41803 | 1h43 | quo-vadis-aida | Quo Vadis, Aida? || Kuda ideš, Aida? (360P) [FULL MOVIE || CIJELI FILM]
 41734 | 1h32 | camino-hacia-el-terror-3 | Camino Hacia El Terror 3
 41708 | 1h21 | phone.-booth.-2002.1080p.-blu-ray.-h-264.-aac | Phone Booth (2002) (Phone.Booth.2002.1080p.BluRay.H264.AAC)
-41463 | 1h46 | kimi-no-na-wa-your-name-espanol-latino | Kimi No Na Wa ( Your Name) Español Latino
 41337 | 1h14 | dead-hands-dig-deep | Dead Hands Dig Deep
 40881 | 2h51 | om-shanti-om_202010 | Om Shanti Om
 40866 | 1h33 | la-belle-personne | The Beautiful Person/La Belle Personne
@@ -209,10 +200,8 @@
 40264 | 1h21 | Sita_Sings_the_Blues_1080p_dirac_vorbis.ogg | Sita_Sings_the_Blues
 40208 | 43h47 | milk-money-1994_202604 | Matthew’s Movies & TV Shows
 39964 | 1h43 | wolfwalkers-2020-1080p | Wolfwalkers
-39944 | 2h10 | sound-of-freedom-2023-hd-vostfr | SOUND OF FREEDOM ( 2023) HD [ VOSTFR]
 39774 | 26h29 | USHOUSE_JAN6_CMTTE | United States House Select Committee on the January 6 Attack Documents
 39592 | 3h19 | incel-tv | Incel TV Archive
-39450 | 101h28 | episode-1-full | Anime Campaign Archive
 39422 | 1h32 | orozco-the-embalmer | Orozco the Embalmer
 39237 | 1h36 | the-other-lamb | The Other Lamb
 39188 | 27h40 | SpoonyExperiment | Spoony Experiment Archive
@@ -228,13 +217,10 @@
 38433 | 1h49 | the-royal-tenenbaums_202501 | The Royal Tenenbaums (2002)
 38267 | 2h03 | dhoom_202402 | Dhoom
 38153 | 1h24 | ultraman-tiga-ep.-1-52-720p-bd-rip | Ultraman Tiga Ep.1-52 + The Final Odyssey (720p BDRip)
-38004 | 1h35 | rio_20220511_202205 | Rio Peliculas completas en espanol latino HD
 37955 | 1h28 | 10.14ColumboLikesTheNightlife | 10.14 Columbo Likes The Nightlife
-37873 | 1h35 | el-libro-de-la-vida_202205 | El Libro de la Vida Peliculas completas en espanol latino HD
 37860 | 1h33 | astro-boy-2009_202202 | Astro Boy (2009)
 37844 | 1h37 | aufonddesbois | Deep in the woods (Au Fond Des Bois) 2010
 37813 | 1h22 | fred-the-movie-2010-full-movie_202301 | Fred: The Movie (2010; Full Movie)
-37791 | 1h28 | PalomaDePapelFabrizioAguilar2003 | Paloma De Papel (Fabrizio Aguilar, 2003)
 37790 | 1h44 | PeliculaNietzsche | El día que Nietzsche lloró
 37786 | 1h27 | DragonNestWarriorsDawn2014720pYIFYYTS | Dragon Nest Warriors Dawn ( 2014) [ 720p] YIFY YTS
 37692 | 46h01 | mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3 | SAGA DE PELICULAS
@@ -312,7 +298,7 @@
 30951 | 6h47 | Sita1080pFLAC | Sita Sings the Blues
 30939 | 52h46 | blood-money-2012-hindi-720p-z-flix-co | 2012
 30906 | 3h07 | theheirs_201908 | The Heirs tagalog dub
-30892 | 28h16 | romania_istoria_moderna | România - Istoria Modernă
+[JUNK] 30892 | 28h16 | romania_istoria_moderna | România - Istoria Modernă
 30851 | 1h52 | Video1_20180713 | Amori & altri rimedi (2010)
 30786 | 13h51 | AZK_Nicolas_Hofer_080927 | AZK 27/09/2008 Die Evolution des Geldbildes (Nicolas Hofer)
 30688 | 1h27 | popeye.-2013.-sony.-animatic.-unreleased-1 | Popeye 2013 Sony Animatic (UNRELEASED)
@@ -325,7 +311,6 @@
 30391 | 1h10 | HijackingCatastrophe | Hijacking Catastrophe
 30291 | 2h03 | bad-boys-3-2020 | BAD BOYS 3 2020
 30240 | 1h29 | mad-max-2-the-road-warrior-1981-mel-gibson | Mad Max 2 [The Road Warrior] [1981][Mel Gibson]
-[JUNK] 30225 | 1h49 | sex-drive-rapido-y-fogoso-latino-1080 | SEX DRIVE RAPIDO Y FOGOSO 2008 LATINO 1080
 30072 | 1h59 | img-2753 | The Man from Nowhere (2010)
 30064 | 49h21 | aar-0110ssd | 1999before0110ssd
 29882 | 4h02 | the-grim-adventures-of-billy-and-mandy-s-2-billy-and-mandy-save-christmas-emory | The Grim Adventures Of Billy And Mandy TV Movies & TV Specials
@@ -337,7 +322,6 @@
 29246 | 1h47 | i-origins | I Origins
 29174 | 2h29 | King_Lear | King Lear
 29044 | 1h31 | QuranTafseer | Quran Tafseer by Dr. Farhat Hashmi
-28745 | 1h48 | MFT3K_Ep_F01 | Mystery Fandom Theater 3000 Episode 1 Little Red Riding Hood
 28675 | 1h44 | swing-girls | Swing Girls (2005)
 28590 | 1h39 | thief-cobbler-91713-hd-h-264 | The Thief and the Cobbler Recobbled Cut Mk4
 28382 | 1h47 | eternal-sunshine-of-the-spotless-mind-2004_202510 | Eternal Sunshine of the Spotless Mind (2004)
@@ -351,7 +335,6 @@
 27481 | 1h19 | les-ballets-ecarlates | Les Ballets Écarlates - Film de Jean Pierre Mocky
 27395 | 2h06 | HiddenFigures2016.u | Hidden Figures 2016.
 27352 | 1h51 | wallace-gromit-the-complete-collection | Wallace & Gromit The Complete Collection
-27346 | 1h29 | la-era-de-hielo-4_202207 | La Era De Hielo 4 Peliculas completas espanol HD
 27345 | 3h44 | PhotosbyHaroldThePhantomEmpireAll12Chapters | The Phantom Empire - All 12 Chapters
 27326 | 9h16 | the-wiggles-sam-wiggle-2006-2011 | The Wiggles: Sam Wiggle (2006-2011)
 27288 | 1h21 | Haikyuu-the-dumpster-battle-english-sub | Haikyuu The Dumpster Battle English Sub
@@ -368,7 +351,7 @@
 26738 | 1h17 | VODO258L.A.Proper | L.A. Proper / VODO / 258
 26699 | 42h26 | additional-movies | Additional movies (CER Two)
 26659 | 1h36 | Gutterballs2008_201905 | Gutterballs (2008)
-26659 | 2h50 | ye-and-alex-jones-break-the-internet-in-must-see-new-interview_20221202 | Kanye "Ye" West on The Alex Jones Show - December 2, 2022
+[JUNK] 26659 | 2h50 | ye-and-alex-jones-break-the-internet-in-must-see-new-interview_20221202 | Kanye "Ye" West on The Alex Jones Show - December 2, 2022
 26603 | 1h25 | tag-2015 | Tag (2015)
 26447 | 1h22 | cholerascum-stefan-university | Esteban Universidad
 26444 | 1h30 | lina.2016 | Lina (2016)
@@ -408,7 +391,6 @@
 24449 | 1h25 | Fruitvale.Station.2013.1080p | Fruitvale Station (Oscar Grant)
 24437 | 56h55 | ahista-ahista-2006-hindi-1080p-z-flix-co | 2006
 24416 | 2h32 | history-of-zelda-courtesy-of-zentendo | History of Zelda
-24348 | 1h21 | kung.pow.-enter.-2002 | el maestro de la confusion doblaje latino 2002
 24342 | 2h10 | catherine-knight-1 | Catherine Knight
 24330 | 3h04 | lluvia-de-hamburguesas-1-2009 | Colección Lluvia de hamburguesas (2009-2013)
 24219 | 4h47 | 7H3.794N5P09 | 7 H 3.794 N5
@@ -429,7 +411,6 @@
 23248 | 1h36 | PhantomOfTheOperaSmall | Phantom Of The Opera (Original Soundtrack)
 23232 | 1h20 | FightingCaravansGaryCooper | Fighting Caravans ( Gary Cooper)
 23218 | 1h45 | the-boys-of-paul-street-1968 | The Boys of Paul Street (1968)
-23207 | 2h12 | kurtcobainmontageofheck | Kurt Cobain: Montage Of Heck [720p] [Legendado: Portugese]
 23172 | 41h27 | 911-material | 911 Material
 23126 | 53h33 | devil-is-a-fag | Devil Is A Fag
 23075 | 6h20 | theironchefhdcollection | The Iron Chef HD Collection
@@ -437,9 +418,7 @@
 22695 | 1h25 | barefoot-2014-720p-blu-ray | Barefoot 2014 720p Blu Ray
 22650 | 1h14 | tom-and-jerry-the-fast-and-the-furry-2005-1080p-brrip-a-release-lounge-h-264 | Tom And Jerry The Fast And The Furry 2005 1080p BRRip [ A Release Lounge H 264]
 22648 | 1h28 | suzie_heartless | Suzie Heartless (2009)
-22599 | 1h36 | IlSegretoDiNikolaTeslaFilmCompletoInItalianoHQ | Il Segreto Di Nikola Tesla Film Completo In Italiano HQ
-22581 | 1h39 | 0Kung0Fusion0 | 0 Kung 0 Fusion 0
-22534 | 2h18 | open-range-2003-western-kevin-costner | (-Open-Range-2003 +++++ Western-) Kevin-Costner
+[JUNK] 22534 | 2h18 | open-range-2003-western-kevin-costner | (-Open-Range-2003 +++++ Western-) Kevin-Costner
 22508 | 1h50 | like-a-dragon-the-movie-2007 | Like a Dragon: The Movie (2007) [1080p]
 22499 | 1h35 | PersepolisFR | Persepolis FR
 22476 | 1h42 | if-cats-disappeared-from-the-world-2016-1080p-blu-ray | If Cats Disappeared From The World (2016)
@@ -455,3 +434,20 @@
 22173 | 2h21 | king-arthur_202101 | King Arthur
 22087 | 1h47 | cinema-bucanero_202304 | Tokyo Decadence [1992] 378p
 22085 | 1h59 | tokyo-sonata-2008 | Tokyo Sonata (2008)
+22054 | 13h47 | american-fork-bodycam-unredacted | Unredacted Bodycam from American Fork PD
+21958 | 97h52 | bbaf-10-22-2022 | Gregory's DVR Recording Collection
+21877 | 1h36 | samaria_202103 | Kim Ki Duk - Samaritan Girl
+21844 | 16h00 | noggin-july-29th-2008-full-recording | Noggin/Nick Jr (July 29th, 2008) Full Recordings
+21675 | 1h45 | mannyspetroundup | Handy Manny - Manny's Pet Roundup (DVD)
+21662 | 6h44 | other-newest-episodes | Other newest episodes (CER Two)
+21623 | 2h07 | Video1_20180709_1532 | Ragazze interrotte (1999)
+21620 | 1h30 | TheBlackPowerMixtape196719756bryh0IFMhg | The Black Power Mixtape 1967-1975
+21581 | 60h56 | 01-2000_202308 | 2014rwqfsa
+21563 | 3h59 | 2021-05-31-13-11-48 | AL: 5/31/21
+21492 | 1h24 | bcNewYork | Bill Cunningham New York (2010)
+21477 | 1h16 | ultraman-blazar-1080p-web | Ultraman Blazar Series + Movie (1080p WEB)
+21432 | 2h42 | 20231121_20231121_0831 | aflginawi
+21417 | 2h03 | we-made-a-beautiful-bouquet-2021-1080p-blu-ray | We Made A Beautiful Bouquet (2021)
+21416 | 1h11 | inside-natures-giants-sperm-whale | Inside Nature's Giants
+21382 | 1h28 | cursos-prenupciales-2003-pelicula-completa | Cursos Prenupciales(2003)
+21349 | 2h06 | ThePassionOfTheChrist.720.bdrip.subesp.gnula | The Passion Of The Christ. 720.bdrip.subesp.gnula

@@ -1,8 +1,9 @@
-# Ch 38 Foreign Movies (foreign): 793 tapes
+# Ch 38 Foreign Movies (foreign): 795 tapes
 # [flags] views | length | archive id | title
 344752 | 10m | Mommartz_Weg_zum_Nachbarn_1968 | 1968 Weg zum Nachbarn (Way to the Neighbour)
 136466 | 25m | FLUEGELSCHLAGEN | 1975 Flügelschlagen (wing flapping)
 125570 | 28m | GaryKild | Gary Kildall Special
+84702 | 1h43 | jason-and-the-argonauts-1963 | Jason And The Argonauts (1963)
 76845 | 29m | hot-love-1985-hd-jorg-buttgereit-1 | Hot Love ( 1985)
 65076 | 1h41 | 1944-Junge-Adler | 1944 - Junge Adler (1h 41m, 368x272)
 60575 | 1h33 | Judex1963 | Judex (1963)
@@ -103,6 +104,7 @@
 8124 | 59m | ErnstLubitschskohlhieselTotcherakakohlhieselsDaughters-1920 | Ernst Lubitsch's "KOHLHIESEL TOECHTER" (aka "Kohlhiesel's Daughters"-1920)
 7983 | 13m | 1939-Wagen-Nr-1 | 1939 - Wagen Nr. 1 erkaempft sich seinen Weg - Ueber einen Arzt im Ausseneinsatz (13m 43s,
 7839 | 23m | 1936-Rassenpolitisches-Amt-der-NSDAP-Erbkrank | 1936 - Rassenpolitisches Amt der NSDAP - Erbkrank (23m 40s, 352x288, Stummfilm)
+7797 | 1h41 | les-seins-de-glace_202309 | Les Seins de glace
 7536 | 3h56 | 2018LaBelleHistoireDamour | 2018 La Belle Histoire D'amour
 7445 | 5m | DAS_AGG_WASSER | 1971 Das Aggressive Braune Wasser in den Leitungent des Professors (the aggressive brown w
 7441 | 18m | Neuerburg_D_1996_new | Neuerburg (Germany 1996)
@@ -111,6 +113,7 @@
 6949 | 4m | Mommartz_Haircut_1974 | 1974 Haircut
 6860 | 1h43 | the-dead-zone-1983-horror-movie-stephen-king-christopher-walken-david-cronenberg | The Dead Zone 1983 Horror Movie Stephen King Christopher Walken David Cronenberg
 6856 | 7m | Mommartz_4_KLEINE_STUECKE_1988 | 1988 Vier kleine Stücke (Four little Pieces)
+6825 | 1h25 | la-poison | La Poison
 6805 | 18m | 1943-Unsere-Jungen | 1943 - Unsere Jungen - Ein Film der Napola (18m 08s, 352x240)
 6723 | 45m | svenskRobinsonKruse | Robinson Kruse - svensk text
 6708 | 15m | Mansour._A_Lyrical_Portrait_of_an_Artist | Mansour. A Lyrical Portrain of an Artist.
@@ -191,9 +194,11 @@
 3728 | 8m | 1936-Berlin-Reichshauptstadt-Ein-farbiges-Staedtebild | 1936 - Der Fuehrer besichtigt die Leibstandarte - Auszug vom Reichsparteitag (5m 19s, 352x
 3724 | 11m | 1939-Fahrende-Stadt-Dresden | 1939 - Fahrende Stadt - Dresden (11m 18s, 352x288)
 3689 | 6m | Mommartz_Immatrikulation_1968 | 1968 Immatrikulation (Matriculation)
+3601 | 2h04 | the-killer-extended-version-1989-english-chinese-subtitles | The Killer 喋血双雄 (extended Version 1989 English & Chinese Subtitles)
 3598 | 47m | 1944-OKH-Lehrfilm-463 | 1944 - OKH - Lehrfilm Nr. 463 - Stosstrupp aus der HKL - Unternehmen Goetz (47m 56s, 352x2
 3567 | 4m | 1969TeenageArtDomkesProvokationImJugendzentrum.mov423 | 1969 Teenage Art
 3562 | 1h18 | 2-d-une-pierre-deux-coups | Les Cinq Dernières Minutes - D'une pierre deux coups (1958)
+3557 | 4h11 | hard-boiled-and-the-killer-directors-cut-dvdrip- | Hard Boiled 辣手神探 & The Killer 喋血雙雄 [The Director's Cut] (Original English & Chinese Subtit
 3553 | 24m | 2011NICHTS24Min169Auf34AufDVDAufBandAufPCTonNormal | 2011 Nichts (Nothing)
 3546 | 18m | 1939-Das-Wort-aus-Stein | 1939 - Das Wort aus Stein (18m 26s, 352x240)
 3544 | 1h25 | LieutenantKizheEnhanced | Lieutenant Kizhe Restored then Enhanced
@@ -435,7 +440,7 @@
 921 | 24m | springtime-in-greenland | Springtime in Greenland (1981)
 909 | 2h54 | jackie-chans-police-force-dvdrip-and-vhsrip | Jackie Chan's Police Force (The Export Cut Of Police Story) [DVDrip & VHSrip]
 907 | 4m | symbolboy_20170314 | Symbol Boy
-896 | 28m | scanners_202101 | The Video Nasty Project: Scanners
+[JUNK] 896 | 28m | scanners_202101 | The Video Nasty Project: Scanners
 893 | 3h41 | peepandthebigwideworld-season1 | Peep and the Big Wide World: Season 1
 892 | 53m | jacklondonstalesoftheklondikethescornofwomen | Jack London's Tales of the Klondike: The Scorn of Women
 888 | 7m | specialdelivery_201705 | Special Delivery
@@ -787,9 +792,6 @@
 79 | 3h27 | national-film-board | National Film Board
 77 | 4m | TomPerlmutterInterview_358 | Tom Perlmutter interview
 77 | 1h09 | don-messer-his-land-and-his-music | Don Messer: His Land and His Music (1971, National Film Board of Canada)
-77 | 13m | friedrich-der-grosse-worte-grosser-ketzer-3 | Friedrich Der Große ( Worte Großer Ketzer) ( 3)
 77 | 1h44 | new-waterford-girl-film-vhs | New Waterford Girl
 77 | 10m | quantum-resistance-2024-official-free-release-2160p-4-k | Quantum Resistance ( 2024) Official Free Release 2160p 4 K
 77 | 48m | youtube-gANOmpY2xk8 | On Screen! | S1 | Ep 04 | Goin' Down the Road | Documentary Series
-[JUNK] 76 | 1h47 | moral-fuckup | Moral-fuckup 道德失敗 Erkölcs-bukta
-75 | 1h56 | butterbox-babies-1995-full-movie | Butterbox Babies - 1995 - Full Movie as broadcast on CBC

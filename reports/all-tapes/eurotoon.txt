@@ -1,10 +1,8 @@
-# Ch 25 European & Soviet Cartoons (eurotoon): 167 tapes
+# Ch 23 European & Soviet Cartoons (eurotoon): 152 tapes
 # [flags] views | length | archive id | title
 [LONG] 95093 | 9h40 | tintinseries43 | The Adventures of Tintin (1991, Standard Broadcast Version)
 23304 | 1h24 | TheStoryOfHeidiEnglishVersion | The Story Of Heidi English Version
-14982 | 1h35 | some-prefer-cake | Some Prefer Cake (1997) - Desi del Valle Film
 [LONG] 14189 | 8h16 | FunkySnowWhite | Funky Fables
-9026 | 47m | sports-illustrated-swimsuit-2002-vhs | Sports Illustrated - 2002 Swimsuit Issue Video (VHS)
 [SERIES] 7868 | 1h16 | asterix-big-fight-720p-uk | Asterix And The Big Fight: UK English Dub (720p)
 7762 | 1h09 | le-avventure-di-barbapapa-old-italian-dub | Le Avventure Di Barbapapà (old Italian Dub)
 7620 | 1h29 | the-story-of-heidi | The Story Of Heidi (Pacific Arts complation dub of Hayao Miyazaki anime)
@@ -13,10 +11,9 @@
 5326 | 1h35 | Heidi1952Divx480w | Heidi (1952) English
 [LONG] 4690 | 10h17 | the-new-adventures-of-maya-the-honeybee | (N) Maya the Bee (1982)
 [LONG] 4566 | 9h54 | dogtanian-and-the-three-muskehounds | Dogtanian and the Three Muskehounds
-4285 | 2h32 | the-snow-queen-1957-1991-sound-international-dub | The Snow Queen (1957) (1991 Sound International Dub) (Full VHS Rip)
-3721 | 1h21 | asterix-vs-caesar-1985-vhs | Asterix vs Caesar [1985 VHS]
+[SERIES] 4285 | 2h32 | the-snow-queen-1957-1991-sound-international-dub | The Snow Queen (1957) (1991 Sound International Dub) (Full VHS Rip)
+[SERIES] 3721 | 1h21 | asterix-vs-caesar-1985-vhs | Asterix vs Caesar [1985 VHS]
 3593 | 1h40 | asterix-operation-hinkelstein-sat.1-19941216 | Asterix: Operation Hinkelstein (Full VHS recording, Sat.1 1994)
-3477 | 42m | sports-illustrated-swimsuit-issue-2001 | Sports Illustrated - 2001 Swimsuit Issue Video (VHS)
 3243 | 1h43 | asterix-sieg-ueber-caesar-sat1-1994 | Asterix: Sieg über Cäsar (Full VHS recording, Sat.1 1994)
 3180 | 1h44 | asterix-bei-den-briten-sat.1-19941209 | Asterix bei den Briten (Full VHS recording, Sat.1 1994)
 3116 | 30m | the-busy-world-of-richard-scarry-mr.-frumbles-new-cars-1995 | The Busy World of Richard Scarry: Mr. Frumble's New Cars (1995) VHS
@@ -30,35 +27,34 @@
 [LONG] 2115 | 13h04 | 1985-asterix-e-la-sorpresa-di-cesare | Asterix - Lungometraggi animati
 [LONG] 2072 | 6h11 | heidi-cap-01-cap-a-les-muntanyes-babala-valencia-catala | Heidi, Girl of the Alps (Valencian dub, 2003)
 1944 | 1h29 | au-pair-ii-2001-family-comedy-pg | Au Pair II (2001 Family Comedy PG)
-1911 | 1h16 | maya-the-bee-vol.-3-greek-dubbed-vhs-modern-times | Maya the Bee - Vol. 3 (Modern Times S.A. - Greek-dubbed VHS)
+[SERIES] 1911 | 1h16 | maya-the-bee-vol.-3-greek-dubbed-vhs-modern-times | Maya the Bee - Vol. 3 (Modern Times S.A. - Greek-dubbed VHS)
 1845 | 43m | BelvisionRedRackhamsTreasure | ( Belvision) Red Rackhams Treasure
 1829 | 1h53 | childrens-video-network-chuckle-toons-volumes-1-to-5-incomplete | Children's Video Network - Chuckle Toons Volumes 1-5 (Incomplete)
 1786 | 2h46 | the-minimighty-squad-english | The Minimighty Squad - English Dub [78/79]
-1674 | 58m | barbapapa-volume-1-canadian-english-1977 | Barbapapa Volume 1 (Canadian English) 1977
+[SERIES] 1674 | 58m | barbapapa-volume-1-canadian-english-1977 | Barbapapa Volume 1 (Canadian English) 1977
 1659 | 24m | two-greek-dubbed-russian-cartoons-give-me-back-rex-masha-and-the-bear | Two Greek Dubbed Russian Cartoons (Give Me Back, Rex & The Girl and The Bear)
 [LONG] 1542 | 9h18 | Moomins-39-78 | Moomin 90's: Ep 40 - 78
 [SERIES] 1499 | 11m | starofmystery1 | Tintin: The Star of Mystery Episodes 1&2 (Belvision)
 [SERIES,LONG] 1420 | 9h42 | the-adventures-of-tintin-blu-ray | The Adventures of Tintin (TV series 1991Blu-ray)
-1402 | 45m | heidi-cartoon-network-english-dub-edit-3 | Heidi [ Lost English Dub From Cartoon Network]
 1399 | 1h19 | las-doce-pruebas-de-asterix | Las Doce Pruebas De Asterix
 1369 | 23m | murphy-brown-s06E25-the-more-things-stay-the-same | Murphy Brown - S06E25 - ... The More Things Stay the Same
-1248 | 42m | the-adventures-of-tintin-prisoners-of-the-sun-1998-uk-vhs | The Adventures Of Tintin Prisoners Of The Sun (1998 UK VHS)
-1225 | 47m | vicky-the-viking-the-contest-the-trap-1990-uk-vhs | Vicky The Viking The Contest/The Trap (1990 UK VHS)
+[SERIES] 1248 | 42m | the-adventures-of-tintin-prisoners-of-the-sun-1998-uk-vhs | The Adventures Of Tintin Prisoners Of The Sun (1998 UK VHS)
+[SERIES] 1225 | 47m | vicky-the-viking-the-contest-the-trap-1990-uk-vhs | Vicky The Viking The Contest/The Trap (1990 UK VHS)
 1193 | 1h33 | the-complete-adventures-of-dogtanian-1990 | The Complete Adventures Of Dogtanian 1990
 1167 | 26m | the-big-bad-wolf-nu-pogodi | The Big Bad Wolf (Nu, Pogodi!)
-1153 | 1h15 | the-adventures-of-tintin-the-mystery-at-shark-lake-new-zealand-full-vhs-rip-video-unlimited-2002 | The Adventures of Tintin: The Mystery At Shark Lake-New Zealand Full VHS RIP (Video Unlimi
+[SERIES] 1153 | 1h15 | the-adventures-of-tintin-the-mystery-at-shark-lake-new-zealand-full-vhs-rip-video-unlimited-2002 | The Adventures of Tintin: The Mystery At Shark Lake-New Zealand Full VHS RIP (Video Unlimi
 1145 | 1h21 | asterix-i-amerika | Asterix I Amerika (Svenskt tal)
 1048 | 1h22 | maya-i-mellisa-maya-the-bee-greek-dubbed-vhs | Μάγια η Μέλισσα ("Maya the Bee Movie" 1977 - Greek dubbed VHS)
 1008 | 9m | you-just-wait-countryside-english-dub-restored | You Just Wait! Countryside ( ENGLISH DUB, RESTORED)
 [SERIES,LONG] 1000 | 9h26 | maya-the-honey-bee-the-complete-series-1975-80 | Maya the Honey Bee: The Complete Series (1975-80)
 985 | 1h14 | tintin-e-o-templo-do-sol | Tintin e o Templo Do Sol
-910 | 47m | vid-20250119-095042 | Moomin (1995 UK VHS)
+[SERIES] 910 | 47m | vid-20250119-095042 | Moomin (1995 UK VHS)
 838 | 57m | barbapapa-vhs-1-swedish-audio | Barbapapa Vhs 1 Swedish Audio
 754 | 44m | les-aventures-de-tintin-tintin-au-tibet | Les aventures de Tintin: Tintin au Tibet
 724 | 47m | les-aventures-de-tintin-on-a-marche-sur-la-lune | Les aventures de Tintin: On a marché sur la lune
 699 | 1h28 | bad-as-i-wanna-be-the-dennis-rodman-story-1998_202204 | Bad As I Wanna Be: The Dennis Rodman Story - Dwayne Adway
-665 | 42m | victorias-swimsuit-secrets-2000 | Victoria's Swimsuit Secrets - Tyra Banks, Heidi Klum
-651 | 1h26 | nupogodi-vhs-jove-vol1-hbveddbehdhedbhgbywegfue | [VHSRip] Nu Pogodi! Vol. 1 (Authorized International Version by Jove Inc.)
+[JUNK] 665 | 42m | victorias-swimsuit-secrets-2000 | Victoria's Swimsuit Secrets - Tyra Banks, Heidi Klum
+[SERIES] 651 | 1h26 | nupogodi-vhs-jove-vol1-hbveddbehdhedbhgbywegfue | [VHSRip] Nu Pogodi! Vol. 1 (Authorized International Version by Jove Inc.)
 623 | 47m | les-aventures-de-tintin-objectif-lune | Les aventures de Tintin: Objectif lune
 616 | 1h10 | tintin-och-hajsjon | Tintin och Hajsjön (Esselte Video)
 603 | 1h56 | heidi-bbc-1974 | Heidi (BBC 1974)
@@ -76,7 +72,6 @@
 442 | 26m | funhouse-video-little-red-riding-hood-other-cartoon-fables | Funhouse Video Presents - Little Red Riding Hood & Other Cartoon Fables
 [LONG] 436 | 10h51 | tintin-vietnamese-dub | Tintin - Những cuộc phiêu lưu kỳ thú (The Adventures of Tintin Vietnamese Dub)
 430 | 1h35 | vintage-vhs-heidi | [Vintage VHS] Heidi
-396 | 1h24 | si-swimsuit-50-years-of-beautiful | Sports Illustrated Swimsuit 50 Years Of Beautiful - Heidi Klum
 380 | 1h10 | asterix-ja-kleopatra | Asterix Ja Kleopatra
 378 | 48m | les-aventures-de-tintin-les-cigares-du-pharaon | Les aventures de Tintin: Les cigares du Pharaon
 377 | 51m | les-aventures-de-tintin-le-sceptre-d-ottokar | Les Aventures De Tintin - Le Sceptre d'Ottokar (French Canadian VHS)
@@ -84,6 +79,7 @@
 [LONG] 369 | 3h26 | asterix-i-kleopatra-lektor-andrzej-matul | Asterix I Kleopatra [trzy wersje lektorskie]
 [LONG] 366 | 6h14 | asterix-gall-1967-dubbing-pl | Asterix filmy dubbing canal+
 346 | 1h02 | 1999.12.13-kttv-time-of-your-life-s01e07-heidi-mokrycki-u | KTTV - Time of Your Life S01E07 - Heidi Mokrycki - December 13th, 1999
+342 | 2h03 | ENCODEmcclintock | McLintock! (1963/dir. Andrew V. McLaglen) - 1993 Doug Stone Redub
 337 | 48m | les-aventures-de-tintin-les-7-boules-de-cristal | Les Aventures De Tintin - Les 7 Boules De Cristal (French Canadian VHS)
 [LONG] 335 | 11h58 | the-childrens-channel-full-broadcast-day | The Childrens Channel (TCC) 12 hours
 334 | 1h48 | heidi_girl_of_the_alps_jap_vhs | Heidi Girl of the Alps (1985) Japanese VHS
@@ -91,17 +87,14 @@
 329 | 1h12 | tintin-e-o-lago-dos-tubaroes | Tintin e o Lago Dos Tubarões
 320 | 45m | shirley-temple-sing-dance-along-1998-vhs-disney-print-1 | Shirley Temple: Sing & Dance Along 1998 VHS (Version #1/Disney Print)
 312 | 21m | Muumipiladubbisekoitus | Muumilaakson tarinoita - Näkymätön lapsi improdubbi (ThePurilainen/Ulttis, Remastered)
-309 | 1h16 | maya-the-bee-vol.-3-2003-full-vhs-greek-dub | Maya the Bee: Vol. 3 (2003, Full VHS) (Greek dub)
+[SERIES] 309 | 1h16 | maya-the-bee-vol.-3-2003-full-vhs-greek-dub | Maya the Bee: Vol. 3 (2003, Full VHS) (Greek dub)
 [SERIES] 309 | 7m | y-2mate.com-opening-and-closing-to-the-twelve-tasks-of-asterix-walt-disney-home- | Opening and Closing To "The Twelve Tasks of Asterix" (Walt Disney Home Video) VHS New Zeal
-307 | 26m | wonder-toons-the-big-bad-wolf-1990-uk-vhs-print | Wonder Toons: The Big Bad Wolf (1990, UK VHS print)
+[SERIES] 307 | 26m | wonder-toons-the-big-bad-wolf-1990-uk-vhs-print | Wonder Toons: The Big Bad Wolf (1990, UK VHS print)
 305 | 53m | vintage-vhs-heidi-millers-body-sculpting | [Vintage VHS] Heidi Miller's Body Sculpting
 300 | 1h50 | heidi-1974 | Heidi (1974)
-296 | 36m | comic-toons-the-big-bad-wolf-volume-2-nu-pogodi | Comic Toons Presents - The Big Bad Wolf Volume 2 (Nu, Pogodi!)
+[SERIES] 296 | 36m | comic-toons-the-big-bad-wolf-volume-2-nu-pogodi | Comic Toons Presents - The Big Bad Wolf Volume 2 (Nu, Pogodi!)
 288 | 25m | comic-toons-the-nutcracker | Comic Toons Presents - The Nutcracker
 281 | 48m | les-aventures-de-tintin-lile-noire | Les Aventures De Tintin - L'Île Noire (French Canadian VHS)
-280 | 1h02 | 1999.11.15-knbc-family-law-s-01-e-08-heidi-mokrycki-u | KNBC - Family Law S01E08 - Heidi Mokrycki - November 15th, 1999
-261 | 27m | 1999.03.25-knbc-jesse-s-01-e-21-heidi-mokrycki-u_726 | KNBC - Jesse S01E21 - Heidi Mokrycki - March 25th, 1993
-242 | 7m | tccca-Excellence_in_Arts_-_Heidi_Ann_Dan_Ashcraft_-_Torrance_CitiCABLE_-_hosted_by_Renee_Eng | Excellence in Arts - Heidi Ann & Dan Ashcraft - Torrance CitiCABLE - hosted by Renee Eng
 240 | 20m | comic-toons-labyrinth | Comic Toons Presents - Labyrinth
 240 | 47m | les-aventures-de-tintin-lisle-noire | Les aventures de Tintin: L'isle noire
 239 | 49m | the-adventures-of-tintin-king-ottakars-sceptre.-asmik.-1992 | The Adventures Of Tintin King Ottakar's Sceptre.Japanese Dub.Asmik.1992
@@ -116,15 +109,12 @@
 179 | 23m | capture-a-5050 | KIMA NewsBeat at 11 (most), 8/6/1987
 176 | 32m | 1999.01.14-ktla-for-your-love-s02e12-heidi-mokrycki-u | KTLA - For Your Love S02E12 - Heidi Mokrycki - January 14th, 1999
 174 | 8m | serdtse-1971-tvrip-123-mb | Сердце (1971)
-172 | 1h01 | celebrity-plastic-surgery | Celebrity Plastic Surgery - Cynthia McFadden
 169 | 4m | the-adventures-of-tintin-vhs-preview-1992 | The Adventures Of Tintin VHS Preview 1992
-165 | 33m | kbvc-tv-3-news-3-nightside-19950511 | KBVC-TV 3 - (1995) News 3 Nightside
 159 | 28m | capture-a-1698 | KIMA NewsBeat at 11 (3/11/1987)
 156 | 23m | capture-a-6129 | KIMA NewsBeat at 11 (most), 6/1/1992
 150 | 1h20 | youtube-lBa9yqFzH08 | Topmodels of the 90s - Donna sotto le stelle (1996)
 148 | 26m | comic-toons-presents-the-nutcracker-cvn-reprint | Comic Toons Presents - The Nutcracker (CVN reprint)
 147 | 1h13 | heidi-e-pedro-nos-alpes_1996 | Heidi e Pedro nos Alpes (VHS 1996) (PORTUGAL)
-147 | 53m | theaspen-Rural_Mythticism_-_Fake_News_about_Rural_America | Rural Mythticism: Fake News about Rural America
 132 | 14m | capture-a-1405 | KIMA NewsBeat at 11 (partial), 12/18/1985
 127 | 6m | youtube-ASQ5tfJ45Bw | 3 Different VHS Versions Of Heidi (1937)
 124 | 20m | comic-toons-legend-of-the-moors-legacy | Comic Toons Presents - Legend of the Moor's Legacy
@@ -134,32 +124,27 @@
 113 | 25m | comic-toons-the-hippo-the-crocodile | Comic Toons Presents - The Hippo & The Crocodile
 [JUNK,LONG] 113 | 6h15 | surf-girls-2003-marathon-video-vhs-tape | MTV's Surf Girls (2003) - 6 Hour Marathon VHS Tape w/Commercials - Missing Finale
 107 | 27m | comic-toons-the-eastern-delight | Comic Toons Presents - The Eastern Delight
-106 | 1h01 | Poetic_Journalism-_True_False_Panel_2012 | Poetic Journalism- True/False Panel 2012
 104 | 27m | 2000-03-02-dyke-tv-e-203 | Dyke TV Episode 203
 102 | 27m | comic-toons-eastern-magic | Comic Toons Presents - Eastern Magic
-102 | 1h15 | heidi-vol.-5-2003-full-vhs-greek-dub | Heidi: Vol. 5 (2003, Full VHS) (Greek dub)
+[SERIES] 102 | 1h15 | heidi-vol.-5-2003-full-vhs-greek-dub | Heidi: Vol. 5 (2003, Full VHS) (Greek dub)
 [SERIES] 98 | 13m | opening-to-heidis-song-2002-vhs | Opening To Heidi's Song 2002 VHS
-95 | 1h20 | asterix-and-the-big-fight-1995-uk-vhs | Asterix And The Big Fight (1995 UK VHS)
+[SERIES] 95 | 1h20 | asterix-and-the-big-fight-1995-uk-vhs | Asterix And The Big Fight (1995 UK VHS)
 91 | 5m | theaspen-Bob_Corker_and_Heidi_Heitkamp_weigh_in_on_the_first_2020_Presidential_Debates | Bob Corker and Heidi Heitkamp weigh in on the first 2020 Presidential Debates
-91 | 44m | tintin-cigars-of-the-pharaoh-1994_202605 | Tintin Cigars Of The Pharaoh (1994 AUS VHS)
-90 | 1h19 | heidi-vol-8-french-vhs | Heidi Vol. 8 (2002 French European VHS)
+[SERIES] 91 | 44m | tintin-cigars-of-the-pharaoh-1994_202605 | Tintin Cigars Of The Pharaoh (1994 AUS VHS)
+[SERIES] 90 | 1h19 | heidi-vol-8-french-vhs | Heidi Vol. 8 (2002 French European VHS)
 87 | 27m | comictunes-teddy-friends-cvn-re-release_202512 | Comic Toons Presents - Teddy & Friends (CVN reprint)
 [SERIES] 83 | 4m | opening-to-heidi-1994-vhs-colorized_202509 | Opening to Heidi 1994 VHS [Colorized]
 82 | 1h24 | tintin-i-solens-tempel-svensk-originaldubb-1971 | Tintin i Solens Tempel - Svensk originaldubb (1971)
 74 | 39m | moomin-peaks | Moomin Peaks
-73 | 1h03 | Iconic_Works_of_the_1930s | Iconic Works of the 1930s
 70 | 1h23 | youtube-RsJ6Gyo8Vl8 | K7 vhs FR3 pubs Moi Tintin 5 mai 1992
-69 | 36m | Jeff_Koons_and_Heidi_Zuckerman_in_Conversation_About_Leonardo_Da_Vinci | Jeff Koons and Heidi Zuckerman in Conversation About Leonardo Da Vinci
 67 | 26m | Detropia_post-screening_discussion | Detropia (post-screening discussion)
 [SERIES] 67 | 6m | youtube_oj1nJYMU5kw_636x480_h264 | best of sassy snufkin
-63 | 32m | theaspen-The_Second_Democratic_Debate_Discussion | The Second Democratic Debate (Discussion)
+[SERIES] 63 | 32m | theaspen-The_Second_Democratic_Debate_Discussion | The Second Democratic Debate (Discussion)
 60 | 28m | AH-vantage_point_charting_pt1_heidi_2830 | Vantage Point: Charting #1
-57 | 4m | theaspen-Local_Media_Coverage_is_Not_Fake_News | Local Media Coverage is Not Fake News
 55 | 48m | theaspen-Silicon_Valley_s_Gender_Glitch | Silicon Valley's Gender Glitch
 50 | 6m | kuzelky-1974 | Kuželky ( 1974)
 49 | 1h02 | FounderLine_-_Heidi_Roizen | FounderLine - Heidi Roizen
 [LONG] 43 | 3h16 | barbapapa-jp-aniplex | Barbapapa (Aniplex Japanese Dub)
-42 | 22m | youtube-8vonfVhiEXo | The REAL Truth About Brain Death with Dr Heidi Klesig
 [LONG] 37 | 3h44 | barbapapa-aniplex | Barbapapa (Aniplex English Dub)
 37 | 11m | rvtv-Una_nota_politica_sobre_Tintin_y_Milu_-_videoopinion_de_Federico_Anaya_maxiabogados_tintin | Una nota política sobre Tintín y Milú - #videoopinión de Federico Anaya - #maxiabogados #t
 [LONG] 36 | 12h54 | nhung-cuoc-phieu-luu-cua-tintin-tap-04-nhung-dieu-xi-ga-cua-pharaon | Những Cuộc Phiêu Lưu Của Tintin

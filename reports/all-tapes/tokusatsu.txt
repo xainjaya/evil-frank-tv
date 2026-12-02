@@ -1,21 +1,31 @@
-# Ch 51 Tokusatsu & Kaiju (tokusatsu): 569 tapes
+# Ch 51 Tokusatsu & Kaiju (tokusatsu): 571 tapes
 # [flags] views | length | archive id | title
+[LONG] 328402 | 10h13 | Supaidman | Supaidāman
+180517 | 2h36 | VirusFukkatsuNoHi1980 | Virus (Fukkatsu no hi 復活の日)
+158255 | 1h51 | cure-1997-kiyoshi-kurosawa | キュア Cure 1997 Kiyoshi Kurosawa
 [SERIES] 120019 | 1h44 | 1989gojirataibiorante.720p.ac3.cg | Godzilla Vs Biollante 1989
+108104 | 2h09 | Virus_Fukkatsu_no_hi | Virus (復活の日, Fukkatsu no hi)
 106954 | 1h36 | 1954-godzilla-2021 | Godzilla 1954
 78233 | 1h36 | GodzillaJaponBajoElTerrorDelMonstruo1954Espanol | Godzilla Japon Bajo El Terror Del Monstruo -1954- español
+[JUNK] 78067 | 58m | big-boobs-buster_202205 | Big Boobs Buster 巨乳ハンター
 65280 | 1h29 | Godzilla1985RedMenace | Godzilla 1985 (HD reconstruction)
 64922 | 1h43 | ROGEOST | The Return Of Godzilla - Servanov EOST HD Reconstruction
 60374 | 1h35 | bu-su-1987-eng-subs-classic-japanese-film-2a-f-7-lhz-m-1-g-8 | Bu Su 1987 Eng Subs (classic Japanese Film)
+58363 | 58m | TheHypnoticEyeEpisode3 | The Hypnotic Eye Episode 3
 [LONG] 57631 | 3h03 | YouCut20190601150630617 | KWAIDAN (1965 Film)
 [JUNK] 56299 | 1h11 | big-boobs-buster-2 | Big Boobs Buster 2 巨乳ハンター２ アドベンチャー・サマー 1990
 [LONG] 56002 | 9h55 | cutie-honey-the-live | Cutie Honey The Live
 54745 | 2h03 | MST3K_Godzilla_Vs_Megalon_Comedy_Central_WOC_1996-04 | MST3K Godzilla Vs Megalon Comedy Central WOC 1996 04
 53000 | 1h19 | 3.godzillaraidsagain1955engdub | Godzilla Raids Again 1955 Eng Dub
 [LONG] 50603 | 3h27 | thereturnofgodzilla1984 | The Return of Godzilla (1984) #01
-49326 | 1h32 | CozzillaRestoredGenoCuddy | Luigi Cozzi's Godzilla ( Cozzilla, 1977) Geno Cuddy Restoration
+[SERIES] 49326 | 1h32 | CozzillaRestoredGenoCuddy | Luigi Cozzi's Godzilla ( Cozzilla, 1977) Geno Cuddy Restoration
+48185 | 57m | CountrockulasTheaterForTheInsaneEpisode4 | Countrockula's Theater for the Insane episode 4
 46828 | 1h24 | godzilla-vs-mechagodzilla-english-dub | Godzilla vs Mechagodzilla English dub
+46728 | 58m | TheHypnoticEyeEpisode5 | The Hypnotic Eye episode 5
 [LONG] 46704 | 3h14 | kingkongvsgodzillajapanesenosub | King Kong Vs Godzilla (Japanese Version HD) - Correct English Subtitles
+46588 | 58m | TheHypnoticEyeEpisode11 | The Hypnotic Eye episode 11
 45999 | 58m | TheHypnoticEyeEpisode10 | The Hypnotic Eye episode 10
+45633 | 58m | TheHypnoticEyeEpisode6 | The Hypnotic Eye Episode 6
 [SERIES] 43641 | 1h42 | 1991gojirataikingugidora.720p.ac3.cg | Godzilla Vs King Ghidorah 1991 Eng Sub
 43443 | 1h42 | 12619-1-1533670176.mp-4 | Godzilla vs. Destroyah Japanese Version HD
 [LONG] 41543 | 12h50 | 23.-godzilla-1998 | Godzilla (American Collection)
@@ -53,10 +63,8 @@
 23733 | 1h38 | kekko-kamen-3-1993 | Kekko Kamen 3 けっこう仮面３
 23032 | 1h40 | video.guru20200327223921241 | GUNHED (1989) Export English Dub
 [SERIES] 22318 | 1h59 | survive-style-5-dvd-hq_202105 | Survive Style 5+
-[LONG] 22139 | 12h23 | bbaf-10-22-2022 | Gregory's DVR Recording Collection
 [LONG] 21693 | 4h40 | 57-godzilla-king-of-the-monsters-2019 | Toho Kaiju Movies 2
 [SERIES] 21673 | 1h37 | king-kong-vs.-godzilla_202203 | King Kong Vs. Godzilla (1962) - 4K BDrip 1080p
-[SERIES] 21417 | 2h03 | we-made-a-beautiful-bouquet-2021-1080p-blu-ray | We Made A Beautiful Bouquet (2021)
 21400 | 1h52 | shin-ultraman-2022_20221024 | Shin Ultraman ( 2022)
 [LONG] 21375 | 11h07 | mst3k-ktma-episodes-from-vhs | MST3K KTMA Episodes from VHS
 [SERIES] 21258 | 1h42 | godzilla-and-mothra-the-battle-for-earth-1992-1080p | Godzilla And Mothra The Battle For Earth aka Godzilla Vs. Mothra (1992)
@@ -125,7 +133,7 @@
 [SERIES] 11974 | 1h27 | 1966-the-war-of-the-gargantuas | The War of the Gargantuas - Japanese Version - 1080P
 [SERIES] 11828 | 1h36 | luigi-cozzis-godzilla | Luigi Cozzi's Godzilla "Cozzilla" - 1977 1080p Restoration
 [LONG] 11805 | 4h27 | ultrasevencinarenglishdubepisode01 | ULTRASEVEN (1967) Cinar/TPS English Dub HD Reconstructions
-11764 | 1h28 | mothra-vs-godzilla-2160p | Mothra vs Godzilla 1964 4K Restoration 2160p
+[SERIES] 11764 | 1h28 | mothra-vs-godzilla-2160p | Mothra vs Godzilla 1964 4K Restoration 2160p
 11688 | 30m | super-gals-mate | Super Gals Mate (Hero's Club)
 11670 | 1h39 | rebirth-of-mothra-3-2 | Rebirth Of Mothra 3 (1998)
 [LONG] 11624 | 11h17 | kaiju-a-1 | The Arrogant Kaiju Princess and The Detective Servant
@@ -163,7 +171,7 @@
 9364 | 1h46 | 1999_20190630_201906 | Godzilla 2000: Millennium
 9353 | 1h37 | mystery-science-theater-3000-e-212-gdz-vs.-megn | Mystery Science Theater 3000 - 212 - Godzilla Vs. Megalon
 9345 | 1h34 | invasion-of-astro-monster-hybrid-dub | Invasion Of Astro-Monster - Hybrid Dub
-9329 | 1h44 | godzilla-vs-biollante-hbo-vhs-rip | Godzilla Vs Biollante ( HBO VHS Rip)
+[SERIES] 9329 | 1h44 | godzilla-vs-biollante-hbo-vhs-rip | Godzilla Vs Biollante ( HBO VHS Rip)
 [LONG] 9260 | 3h26 | seven-samurai-1954_202408 | Seven Samurai 1954
 9232 | 1h18 | godzilla-vs.-megalon_202206 | Godzilla vs. Megalon
 [LONG] 9135 | 10h19 | kaiju-booska | Kaiju Booska (1966) JP Raws
@@ -174,8 +182,10 @@
 [SERIES,LONG] 8996 | 3h30 | seven-samurai-1217_202503 | Seven Samurai DVD ISO
 8889 | 1h37 | Half_Human_1955 | Half Human (1955)
 [LONG] 8853 | 10h39 | ultra-series-1-ultra-q | Ultra Series 1 - Ultra Q
+8782 | 28m | youtube-fUf5pXm6JJs | Making of "Love & Pop" - English Subs -
 8622 | 2h05 | Godzilla-Final-Wars-Japanese | Godzilla: Final Wars (Japanese version)
 [SERIES] 8586 | 1h41 | as-3-archive-in-the-realm-of-the-senses-nc-17-version-1976-1792x-1080p-english-mono | Nagisa Ōshima's In the Realm of the Senses - L'Empire des Sens, 愛のコリーダ (1976) English Dubb
+8548 | 5m | youtube-KfObkj-sU7Y | Lost Super Mario Bros Movie Film | Nintendo Anime Cartoon “Traffic Safety” Found! | Japane
 8279 | 5m | godzilla-vs-hedorah-2021 | Godzilla Vs Hedorah 2021
 8271 | 2h16 | lavitadioharudonnagalante | The life of Oharu sub ita-eng
 [LONG] 8246 | 6h53 | the-return-of-godzilla-4-k-english-subtitles | The Return of Godzilla (1984) 4K UHD Remux (Subbed/Dubbed)
@@ -203,6 +213,7 @@
 [LONG] 7578 | 16h56 | stewardess-monogatari-03 | Stewardess Monogatari (1983) ENG SUB
 7570 | 1h42 | gunhed_202205 | Gunhed ガンヘッド1989
 7463 | 43m | gamera-01-hd | GAMERA 01 HD
+7439 | 24m | denji-sentai-megaranger-ep-01-1997.02.14-asahi-tv-vhs | 電磁戦隊メガレンジャー ( Denji Sentai Megaranger) EP 01 [ 1997.02.14 Asahi TV VHS]
 7414 | 1h28 | the-mysterians-english-sub | The Mysterians (English Sub)
 7393 | 1h48 | the-return-of-godzilla-video-daikaiju-bootleg-vhs-rip | The Return Of Godzilla (1984) - Video Daikaiju Bootleg VHS
 7358 | 1h28 | 2002-gx-mg-jpn-audio-biorante-fansubs | Godzilla Against Mechagodzilla (JPN Audio Biorante Fansubs)
@@ -217,7 +228,7 @@
 7162 | 1h45 | eng-sub-godzilla-mothra-and-king-ghidorah-giant-monsters-all-out-attack_2001 | [Eng Sub] Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack (2001)
 7137 | 2h09 | godzilla-1985-hybrid-cut | Godzilla 1985 - Hybrid Cut
 [LONG] 7131 | 13h36 | janus-no-kagami-18 | Janus no Kagami (1985) ENG SUB
-7130 | 1h34 | invasion-of-astro-monster-2160p | Invasion of Astro Monster 4K Restoration [2160p]
+[SERIES] 7130 | 1h34 | invasion-of-astro-monster-2160p | Invasion of Astro Monster 4K Restoration [2160p]
 7091 | 9m | midnight-parasites-1972 | The Midnight Parasites (1972)
 7087 | 1h11 | maboroshi-panti-1991 | Legendary Panty Mask 美少女探偵 まぼろしパンティ Maboroshi Panty
 7086 | 1h22 | WarGod | War God (Taiwan)
@@ -230,7 +241,7 @@
 6969 | 10m | a-giant-god-warrior-appears-in-tokyo-english-subtitled | A Giant God Warrior Appears In Tokyo (English Subtitled Version)
 6962 | 1h50 | 21ElMercenarioyojimboAkiraKurosawa1961VOSCas1 | 21 El Mercenario (yojimbo) Akira Kurosawa ( 1961 V O S Cas~ 1
 6950 | 1h28 | the-mysterians | The Mysterians (1957) Eng Dub
-6929 | 2h27 | godzilla_20230622 | Godzilla (UK VHS)
+[SERIES] 6929 | 2h27 | godzilla_20230622 | Godzilla (UK VHS)
 6928 | 1h13 | DVD2058280 | Leda The Fantastic Adventure of Yohko ENG DUB
 6863 | 1h18 | 01.5-godzilla-king-of-the-monsters-1956 | Godzilla King Of The Monsters (1956)
 [SERIES] 6851 | 1h36 | 4-k-ultra-hd-blu-ray_20231222 | GOJIRA (1954) 4K UHD REMUX
@@ -242,20 +253,21 @@
 6491 | 1h59 | NovamovFlashVideosForAll_20150216 | Novamov Flash Videos For All
 [SERIES] 6489 | 1h32 | sympathy.-for.-the.-underdog.-1971.1080p | Bakuto Gaijin Butai (Sympathy for the underdog) (1971)
 6488 | 1h45 | message-from-space-1978_202109 | Message From Space 1978 (Triple Audio JAP,ENG,RUS)English subtitles included
-6420 | 1h18 | godzilla-vs-megalon-1988-viking-entertainment | Godzilla Vs Megalon (1988 Viking Entertainment VHS Rip)
+[SERIES] 6420 | 1h18 | godzilla-vs-megalon-1988-viking-entertainment | Godzilla Vs Megalon (1988 Viking Entertainment VHS Rip)
 6410 | 1h35 | youtube-OpC_1HwCjRE | Pulgasari 1985 North Korea - Giant Monster film
 [LONG] 6402 | 17h59 | 10.-gamera-2-advent-of-legion_202503 | Giant Turtle Infestation Movies
-6379 | 1h25 | godzilla-vs-gigan-x-264-pcm | Godzilla Vs. Gigan (First English export cut, 576i VHS rip)
+[SERIES] 6379 | 1h25 | godzilla-vs-gigan-x-264-pcm | Godzilla Vs. Gigan (First English export cut, 576i VHS rip)
 [SERIES] 6370 | 1h44 | vs-4-k-ultra-hd-blu-ray | Godzilla vs. Biollante (1989) 4K UHD Encode + Eng Subs
 [SERIES] 6319 | 1h41 | godzilla.-and.-mothra.-the.-battle.-for.-earth.-1992.1080-p.-bluray.-x-264.-aac-yts.-mx | Godzilla. And. Mothra. The. Battle. For. Earth. 1992.1080 P. Bluray. X 264. Aac
 [LONG] 6285 | 7h29 | GodzillaTheSeriesS1 | Godzilla: The Series (Season 1)
 6242 | 1h15 | 1970_20200712_202007 | Hidden Movie
 6185 | 2h05 | brass-knuckle-boys | Brass Knuckle Boys
 6134 | 1h31 | eng-sub-godzilla-tokyo-s.-o.-s._2003 | [Eng Sub] Godzilla: Tokyo S.O.S. (2003)
-6120 | 1h20 | godzillakingofthemonsters2160p | Godzilla, King Of The Monsters! (2160p Restoration)
+[SERIES] 6120 | 1h20 | godzillakingofthemonsters2160p | Godzilla, King Of The Monsters! (2160p Restoration)
 6087 | 1h28 | mothra-vs-godzilla-4k | Mothra vs. Godzilla 4K モスラ対ゴジラ (2K Broadcast)
 6086 | 28m | b-fighter-kabuto-ep-50-1997.02.16-asahi-tv-vhs | ビーファイターカブト ( B-Fighter Kabuto) EP 50 [ 1997.02.16 Asahi TV VHS]
 6080 | 1h22 | 3.godzillaraidsagainifukubescore | Godzilla Raids Again ( Japanese version w/fukube Score)
+6069 | 1h05 | girl_hell_1999 | Girl Hell 1999 (1999)
 6036 | 1h06 | shinjuku-mad-1970 | Shinjuku maddo / Shinjuku Mad (1970)
 6018 | 45m | gamera-05-hd | GAMERA 05 HD
 [LONG] 6014 | 39h45 | 1964a-mothra-vs.-godzilla | Godzilla (1954 - Present day, present time)
@@ -276,12 +288,12 @@
 5758 | 1h25 | WsGammeraTheInvincible | Gammera The Invincible (Widescreen)
 [SERIES] 5728 | 1h36 | Gojira54-ultra-hd-blu-ray | GOJIRA ( 1954) 4K UHD Encode + Eng Subs
 5682 | 1h33 | monster-zero-4k-remaster-english-dub | Monster Zero (1970) 4K Remaster Reconstruction - English Dub
-5667 | 1h32 | ghidorah-the-three-headed-monster-2160p | Ghidorah The Three-Headed Monster 4K Restoration 2160p
+[SERIES] 5667 | 1h32 | ghidorah-the-three-headed-monster-2160p | Ghidorah The Three-Headed Monster 4K Restoration 2160p
 5620 | 1h38 | eng-sub-attack-on-titan-the-movie_2015 | [Eng Sub] Attack on Titan the Movie (2015)
 5553 | 1h34 | 4-k-ultra-hd_202312 | Invasion of Astro-Monster (1965) 4K UHD Encode + Eng Subs
 5516 | 24m | godzilla-heritage | Godzilla: Heritage
 5490 | 1h28 | godzilla-vs.-the-thing-4k-reconstruction-english-dub | Godzilla vs. The Thing (1964) 4K Remaster Reconstruction - English Dub
-5487 | 1h30 | king-kong-vs-godzilla-1987-good-times | King Kong Vs Godzilla (1987 Good Times VHS Rip)
+[SERIES] 5487 | 1h30 | king-kong-vs-godzilla-1987-good-times | King Kong Vs Godzilla (1987 Good Times VHS Rip)
 [LONG] 5481 | 38h45 | 1956-rodan | 50 Years of Godzilla!!
 [SERIES] 5473 | 2h54 | attack-on-titan-1-2-colossal-cut-hd-720p | Attack on Titan 1+2: Colossal Edition
 5437 | 1h11 | potato-godzilla-coser-153-4200-77 | Potato Godzilla 可愛い怪獣。巨乳萝莉极品馒头逼一线天。越南 Coser合集。共 153套 4200图 77影片
@@ -296,7 +308,7 @@
 5205 | 1h49 | orochi_202209 | Orochi, the Eight-Headed Dragon ヤマトタケル
 5183 | 1h25 | 1972-godzilla-vs.-the-smog-monster-4-k-remaster-aip-english-dub | Godzilla vs. The Smog Monster (1972) 4K Remaster - Titan Productions, Inc. English Dub
 5179 | 1h59 | The-Host | The Host (English Dub)
-5175 | 1h19 | godzilla-raids-again-1989-video-treasures | Godzilla Raids Again (1989 Video Treasures VHS Rip)
+[SERIES] 5175 | 1h19 | godzilla-raids-again-1989-video-treasures | Godzilla Raids Again (1989 Video Treasures VHS Rip)
 5155 | 1h28 | godzilla-against-mechagodzilla-2002-eng-dub | Godzilla Against Mechagodzilla ( 2002) ENG Dub
 5152 | 1h45 | east-meets-west | East Meets West (1995) English Subtitles
 [SERIES] 5128 | 1h44 | vs-4-k-ultra-hd-blu-ray-t-30 | Godzilla vs. Biollante (1989) 4K UHD REMUX
@@ -319,11 +331,12 @@
 [SERIES] 4930 | 1h32 | doraemon-movie-01 | Doraemon Movie 1: Nobita's Dinosaur (Japanese DVD)
 [LONG] 4878 | 4h10 | godzilla-final-wars-full-movie-2004 | Godzilla Final Wars Full Movie (2004)
 4874 | 1h47 | 5-godzilla-vs-mechagodzilla-2 | Godzilla vs. Mechagodzilla II (Doblaje Latino/Mexican Spanish Dub)
+4859 | 17m | youtube-ZQlv04J274Q | Making of "Love & Pop" - English Subs -
 [SERIES] 4835 | 53m | LVD9202 | The Rocketship Reel (Laserdisc)
 4833 | 1h12 | MomentMacotoTezuka1981 | MOMENT (1981)
 4813 | 48m | youtube-E-B8RZdxDjY | Youtube: E-B8RZdxDjY - Great Monster Yongary - South Korean Version (48-minute fragment)
 [LONG] 4807 | 10h36 | ultra-series-2-ultraman-1966 | Ultra Series 2 - Ultraman 1966
-4806 | 1h38 | mystery-science-theater-3000-e-213-gdz-vs.-sea-monster-restoration | Mystery Science Theater 3000 - 213 - Godzilla Vs. The Sea Monster [RESTORATION]
+[SERIES] 4806 | 1h38 | mystery-science-theater-3000-e-213-gdz-vs.-sea-monster-restoration | Mystery Science Theater 3000 - 213 - Godzilla Vs. The Sea Monster [RESTORATION]
 [SERIES] 4796 | 1h28 | 4-k-ultra-hd-blu-ray | Mothra Vs Godzilla (1964) 4K UHD REMUX
 4794 | 2h31 | AowVN.com_20150904_0643 | Aow VN.com Godzilla. 2014.
 [SERIES] 4784 | 1h40 | mothra-1080p | Mothra 1961 Film Japanese Version With No Subs
@@ -349,9 +362,9 @@
 4496 | 1h59 | dreams1990 | Akira Kurosawa’s Dreams (1990) – Full Film + Subtitles
 4470 | 4m | wanigon-vs.-gamaron | Wanigon vs. Gamaron (2000)
 [SERIES] 4443 | 1h04 | yami.-douga.-2012.-japanese.-1080p.-webrip.x-264-vxt | Yami Douga (Tokyo Videos of Horror) 2012. JAPANESE. 1080p. English subtitles
-4424 | 1h25 | son-of-godzilla-1987-video-treasures | Son Of Godzilla (1987 Video Treasures VHS Rip)
+[SERIES] 4424 | 1h25 | son-of-godzilla-1987-video-treasures | Son Of Godzilla (1987 Video Treasures VHS Rip)
 4418 | 1h39 | rebirth-of-mothra-2 | Rebirth Of Mothra II
-4410 | 1h54 | star-virgin-deinterlaced | Star Virgin (1988) VHS Restoration (RAW)
+[SERIES] 4410 | 1h54 | star-virgin-deinterlaced | Star Virgin (1988) VHS Restoration (RAW)
 4409 | 44m | evil-heart | Hikari Hayakawa's Evil Heart (1985)
 4401 | 24m | 11zonefighter | Zone Fighter Episode 11 (English Subs)
 [SERIES] 4382 | 1h41 | a-1-t-00_20250406 | Godzilla vs. King Ghidorah (1991) 480p NTSC DVD RIP
@@ -372,7 +385,7 @@
 [LONG] 4134 | 14h36 | the-history-of-godzilla-movies | The History of Godzilla Movies
 4127 | 1h21 | godzilla-vs-megalon-4-k-enhanced | Godzilla Vs Megalon 4K Enhanced
 4125 | 1h56 | ultragoji_yahoo_S101 | Spectreman The Movie
-4114 | 1h25 | the-mysterians-1989-star-classics | The Mysterians (1989 Star Classics VHS Rip)
+[SERIES] 4114 | 1h25 | the-mysterians-1989-star-classics | The Mysterians (1989 Star Classics VHS Rip)
 4107 | 45m | gamera-05-sd | GAMERA 05 SD
 4087 | 20m | youtube-yRHWCfnRZEU | Hokuto No Run - Guide Episode 1 - Toyoo Ashida / Shozo Uehara / Masami Suda - Hokuto Hyaku
 4084 | 24m | 21zonefighter | Zone Fighter Episode 21 (English Subs)
@@ -399,7 +412,7 @@
 3856 | 30m | CinemassacreRareGODZILLAZoneFighterLow480x360 | Cinemassacre Rare GODZILLA! “ Zone Fighter”
 3851 | 42m | gamera-02-hd | GAMERA 02 HD
 3847 | 25m | ultraq1966 | The Father of Ultra Q (1966)
-3846 | 1h59 | vts-01-1_20200531 | Commander USA - Gamera vs Barugon (06-24-1989) WOC
+[SERIES] 3846 | 1h59 | vts-01-1_20200531 | Commander USA - Gamera vs Barugon (06-24-1989) WOC
 3840 | 1h35 | LP_Super_Godzilla | Super Godzilla
 3837 | 1h21 | godzilla-raids-again-1956-colorized | Godzilla Raids Again (1956) Colorized
 [SERIES] 3820 | 6m | doraemon-1979-transformation-cookies-hevc | [RAW] Doraemon (1979)
@@ -419,6 +432,7 @@
 3568 | 45m | gamera-06-hd | GAMERA 06 HD
 [LONG] 3567 | 19h40 | akai-shougeki-19 | Akai Shougeki (1976) ENG SUB
 3554 | 52m | monster-heaven-1986 | Monster Heaven 妖怪天国 1986
+[LONG] 3534 | 9h42 | voltron-the-third-dimension-episode-24-mind-games | [Bad Quality Version] Voltron: The Third Dimension
 3533 | 55m | psycho-hunter-d-d-1992_202403 | Psycho Hunter D サイコハンター D ( 1992)
 3518 | 45m | GhostStoryofBrokenDishesatBanchoMansion1957 | Ghost Story of Broken Dishes at Bancho Mansion (1957) - RARE MOVIE
 3515 | 1h10 | ju-on-the-curse-1 | Ju-On: The Curse (2000) (Full Movie) English Subbed
@@ -459,6 +473,7 @@
 [SERIES] 3120 | 1h56 | peach-girl-2017-1080p-blu-ray | Peach Girl (2017)
 3113 | 24m | 06zonefighter | Zone Fighter Episode 06 (English Subs)
 3107 | 1h23 | brain-17 | Brain 17
+3094 | 1h29 | the-making-of-tampopo | The Making of "Tampopo" (1986)
 3088 | 1h20 | tidal-wave-1975-hd-reconstruction | Tidal Wave (1975) HD Reconstruction
 3087 | 1h23 | terror-of-mechagodzilla | terror of mechagodzilla Japanese version With No Subtitles HD
 3076 | 2h42 | japans-irresponsible-era-1962 | Japan's Irresponsible Era (ニッポン無責任時代) (1962)
@@ -476,7 +491,7 @@
 [LONG] 2995 | 10h04 | ultra-star-god-gransazers-english-dub | Ultra Star God Gransazer English Dub - The Nagoda Remaster
 2987 | 24m | 03zonefighter | Zone Fighter Episode 03 (English Subs)
 2985 | 1h34 | 1948-el-angel-ebrio-yoidore-tenshi-akira-kurosawa-drama | 1948 El Ángel Ebrio ( Yoidore Tenshi) Akira Kurosawa Drama
-2985 | 1h23 | godzilla-versus-the-sea-monster | Godzilla versus the Sea Monster (HGV VHS rip)
+[SERIES] 2985 | 1h23 | godzilla-versus-the-sea-monster | Godzilla versus the Sea Monster (HGV VHS rip)
 2974 | 16m | shadow-film-a-woman-with-2-heads | The Woman with Two Heads (1977)
 2972 | 1h32 | CozzillaEnglishSubtitlesCensored | Cozzilla English Subtitles Censored
 2962 | 2h57 | 1969-destroy-all-monsters-4-k-remaster-titra-dub | Destroy All Monsters (1969) 4K Remaster Reconstruction - Titan Productions, Inc. English D
@@ -556,16 +571,3 @@
 2493 | 2h19 | steamboy-2004-japanese-vhs-rip | Steamboy (Japanese VHS)
 2492 | 1h42 | Penguins-Memory-A-Tale-of-Happiness | PENGUIN'S MEMORY: A Tale Of Happiness (RARE ANIME FILM, circa 1985)
 2480 | 22m | reviveultraman1996 | [RAW] Revive! Ultraman (1996 Special)
-[LONG] 2475 | 9h48 | shounen-tanteidan-bd7 | Shounen Tanteidan BD7 (1975 - 1976) RAW
-2458 | 18m | monsterplanet1994 | "Monster Planet of Godzilla" (1994)
-2457 | 1h42 | the-city-of-lost-souls | The City of Lost Souls (2000)
-2454 | 2h11 | wuthering-heights-yoshishige-yoshida | Wuthering Heights (1988)
-2443 | 1h53 | prophecies-of-nostradamus-nosutoradamusu-no-daiyogen-1974-dir-toshio-masuda | Prophecies Of Nostradamus Nosutoradamusu No Daiyogen 1974 Dir Toshio Masuda
-2442 | 1h37 | the-bermuda-depths | The Bermuda Depths
-2440 | 25m | ultraseven-ep-12-hd-raw | Ultraseven Ep.12 (HD Raw)
-2429 | 1h28 | godzilla-le-monstre-de-l-ocean-pacifique | Godzilla Le Monstre De L'Océan Pacifique (1957)
-2428 | 1h29 | ultraman-ii-the-further-adventures-of-ultraman | Ultraman II: The Further Adventures of Ultrman
-2427 | 1h30 | destroy-all-monsters-1969 | DESTROY ALL MONSTERS (1969)
-2423 | 1h17 | gorath-us-version-but-maguma-is-added-back-in | Gorath English Version but Maguma Is Added Back In
-2423 | 49m | psychic-vision-jaganrei-1988-hardcoded-english | Psychic Vision Jaganrei (1988) Hardcoded English Subtitles
-[SERIES] 2422 | 1h25 | godzilla-vs-hedorah-1080p | godzilla vs hedorah 1971 Film Japanese Version With No Subtitles HD

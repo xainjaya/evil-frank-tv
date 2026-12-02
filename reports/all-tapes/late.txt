@@ -1,12 +1,8 @@
-# Ch 73 Late Night & Talk Shows (late): 793 tapes
+# Ch 63 Late Night & Talk Shows (late): 792 tapes
 # [flags] views | length | archive id | title
 [JUNK] 69089 | 17m | capture-a-1684 | E! late night commercials, February 2004
-67639 | 54m | encounters-h-264-master | Encounters
-[SERIES] 59787 | 47m | jerry-springer-uncensored | Jerry Springer - Too Hot For TV Part II - British Release [VERY RARE] 1080p 50 FPS
-25130 | 58m | 2025-08-09-08-20-43 | 1998 Jerry Springer Too Hot For TV Uncensored Deluxe Edition 18 + Vhs
 [LONG] 20082 | 11h11 | Not-Necessarily-the-News | Not Necessarily the News (1982–1990)
 [LONG] 16693 | 29h45 | BCLJTheLostContinent | Hoolihan, Big Chuck & Lil John Shows
-15333 | 1h56 | usa-up-all-night-beach-babes-from-beyond-with-rhonda-shear | USA Up All Night Beach Babes From Beyond With Rhonda Shear
 15090 | 4m | youtube-2YaKH_wK81s | The White Stripes: "Seven Nation Army" Live on 4/22/03 (HD Premiere) | Late Night with Con
 [LONG] 13413 | 7h49 | the-new-show-1984-nbc-snl-saturday-night-live-spinoff | The New Show 1984 NBC SNL Saturday Night Live Spinoff
 [LONG] 10543 | 58h59 | BCLJAGlimpseOfHell | More Big Chuck & Lil John Shows
@@ -20,7 +16,6 @@
 6922 | 28m | childrens-circle-really-rosie-1975-1993-re-release | Children's Circle: Really Rosie (1975, 1993 VHS)
 6818 | 1h11 | LNT_TheAngryRedPlanet | Late Night Theatre: The Angry Red Planet
 [LONG] 6772 | 21h39 | 87860677 | Die Harald Schmidt Show
-6737 | 55m | xcertificate-europeanbluereview-2001-vhs | X Certificate & European Blue Review & Adverts (Channel 5) (Tape 23) 2001
 6678 | 2h00 | vhsnews-19960501-geraldo | VHS News - May 1, 1996 - Geraldo
 [LONG] 6565 | 21h07 | 68233803 | Die Harald Schmidt Show
 6149 | 4m | youtube-J_sH-GrUeUw | Radiohead Perform "Creep" Live on September 14, 1993 | Late Night with Conan O’Brien
@@ -40,12 +35,12 @@
 [LONG] 4205 | 5h26 | SmokesVHSTape90 | Tape #90: WCCO-TV; KTCA (2001; Feb. 1, 2001)
 [JUNK] 4147 | 9m | capture-a-7049 | USA Network late night commercials, 8/6/1989 part 2
 4001 | 58m | TheRosieODonnellShow19990214NicoleKidmanDollyPartonLindaRonstadtEmmylouHarrisBrendanFraser | The Rosie O' Donnell Show with Nicole Kidman, Dolly Parton, Linda Ronstadt, Emmylou Harris
-[LONG] 3996 | 6h05 | miamiblanktape2 | Blank VHS Tape: ABC Daytime, The Oprah Winfrey Shows, Sisters (1995-1996/1993)
+[SERIES,LONG] 3996 | 6h05 | miamiblanktape2 | Blank VHS Tape: ABC Daytime, The Oprah Winfrey Shows, Sisters (1995-1996/1993)
 [LONG] 3978 | 15h58 | conan-the-adventurer-s-01-e-01-the-heart-of-the-elephant-part-2 | Conan the Adventurer S01 1997
 3968 | 5m | dan-aykroyd-disc-jockey-snl-2nd-season-10.2.76 | Dan Aykroyd Disc Jockey SNL 2nd Season 10.2.76
 3946 | 38m | childrens-playschool-favourites | Children's Playschool Favourites (VHS 1997)
 3824 | 9m | traci-lords-tonight-show-with-jay-leno-1995-vhs-3rd-gen-copy | Traci Lords Tonight Show With Jay Leno ( 1995) VHS 3rd Gen Copy
-3812 | 2h12 | vts-00-4_20220903 | Headbangers Ball (December 27, 1992)
+[SERIES] 3812 | 2h12 | vts-00-4_20220903 | Headbangers Ball (December 27, 1992)
 3761 | 42m | capture-a-5477 | Jenny Jones (partial), 5/22/2001
 3759 | 46m | the-jerry-springer-show-secrets-and-surprises-1997_202404 | The Jerry Springer Show - Secrets And Surprises! (1997) [LOW QUALITY DAMAGED VCR]
 3711 | 1h06 | saturday-night-live-may-18-1996-season-21-finale-pt.-1-convert-video-online.com | Saturday Night Live May 18, 1996 (Season 21 finale, pt. 1)
@@ -53,7 +48,7 @@
 3656 | 57m | jerry-springer-attack-of-the-crazed-daughters-2007 | Jerry Springer "Attack of the Crazed Daughters" KUTP Phoenix Broadcast (2007)
 3628 | 1h01 | thebestofsaturdaynightlive19871993 | The Best Of Saturday Night Live - 1987
 3627 | 1h06 | saturdaynightlivemarch201999s24e16convertvideoonline.com | Saturday Night Live- March 20, 1999 (S24E16)
-[LONG] 3566 | 6h07 | blankvhsapril-2005 | Blank VHS Tape: The OC, Law & Order, NBC Late Night (2005)
+[SERIES,LONG] 3566 | 6h07 | blankvhsapril-2005 | Blank VHS Tape: The OC, Law & Order, NBC Late Night (2005)
 3447 | 2h04 | mtv-nightshift-b-b-1996 | MTV (1996) Nightside Beavis and Butthead
 3387 | 58m | capture-a-3886 | Jenny Jones (9/9/1992)
 3379 | 2h03 | mtv-nightshift-b-b-1995 | MTV (1995) Nightshift Beavis & Butthead
@@ -61,25 +56,25 @@
 [SERIES,LONG] 3287 | 6h18 | dvd-transfer-140 | DVD Transfer 140 (Miscellaneous Recordings from 1994 and 2007)
 3225 | 1h02 | 1973-01-17-jack.-benny-rich.-little-dylana.-jenson-dick.-barlow-roger.-pida | Johnny Carson (Johnny Carson (January 17, 1973) Jack. Benny Rich. Little Dylana. Jenson Di
 [JUNK] 3196 | 8m | capture-a-7156 | USA Network late night commercials, 10/17/2002 part 5
-3148 | 2h40 | vts-02-1_202209 | Headbangers Ball (December 29,) Best '91
+[SERIES] 3148 | 2h40 | vts-02-1_202209 | Headbangers Ball (December 29,) Best '91
 3137 | 1h07 | saturdaynightliveapril121986s11e14convertvideoonline.com | Saturday Night Live- April 12, 1986 (S11E14)
 3132 | 41m | capture-a-7006 | Live with Regis & Kathie Lee (11/5/1998)
-3108 | 1h27 | the-house-without-a-christmas-tree-1972-family-christmas | The House Without A Christmas Tree (1972 +++++ Family, Christmas)
+[JUNK] 3108 | 1h27 | the-house-without-a-christmas-tree-1972-family-christmas | The House Without A Christmas Tree (1972 +++++ Family, Christmas)
 3094 | 1h06 | saturdaynightliveoctober151988s14e2convertvideoonline.com | Saturday Night Live- October 15, 1988 (S14E2)
 3084 | 26m | ShakedownBaltimore | “Shakedown” Late-Night Baltimore Dance TV Show (1992)
 3003 | 2h03 | mtv-120-min-5.16.1993 | MTV 120 (May 16, 1993)
 [SERIES,LONG] 2969 | 16h18 | conan-the-adventurer-complete-series-1997 | Conan The Adventurer - Complete Series 1997
 2930 | 13m | HOSTRODNEY_201502 | Nightmare: The Host and Rodney Collection 01
-[LONG] 2898 | 6h09 | CBSPrimeTimeNighttime2001 | Blank VHS Tape: The Rockford Files, News, CBS Late Night (2001)
+[SERIES,LONG] 2898 | 6h09 | CBSPrimeTimeNighttime2001 | Blank VHS Tape: The Rockford Files, News, CBS Late Night (2001)
 2890 | 1h02 | may-14th-1998-the-jay-leno-show-jerry-seinfeld-jfk-jr.-brandy | May 14th, 1998 The Jay Leno Show {Jerry Seinfeld, JFK Jr., Brandy}
 2889 | 1h01 | capture-a-5650 | The Tonight Show with Jay Leno (2/17/2003)
 2851 | 1h06 | saturdaynightlivefebruary81997s22e12convertvideoonline.com | Saturday Night Live- February 8, 1997 (S22E12)
 2844 | 2h01 | the-people-next-door-1989 | The People Next Door (1989)
 [LONG] 2836 | 25h02 | late_night_video_club_V1 | Late Night Video Club: Volume One
-2819 | 2h40 | vts-01-1_20220903_1716 | Headbangers Ball (Febuary 15, 1992)
+[SERIES] 2819 | 2h40 | vts-01-1_20220903_1716 | Headbangers Ball (Febuary 15, 1992)
 2816 | 15m | lnconan102298p1 | Late Night With Conan O'Brien, 10/22/1998
 [LONG] 2811 | 3h34 | childrens-playschool-favourites-extended-edition-1997 | Children's Playschool Favourites: Extended Edition (1997)
-2798 | 2h50 | vts-00-4_20220902 | Headbanger's Ball (September 21, 1991)
+[SERIES] 2798 | 2h50 | vts-00-4_20220902 | Headbanger's Ball (September 21, 1991)
 [LONG] 2793 | 3h01 | monsters-of-rock-sunday-12-16-90 | MTV (December 16, 1990) Monsters Of Rock Sunday
 [LONG] 2789 | 7h53 | testament-the-bible-in-animation-hbo-1997-disc-1 | VHS Tape: Bible Tape + WRAL TV-5 (CBS) Late Night (1997)
 [LONG] 2785 | 21h07 | 94223842 | Die Harald Schmidt Show - 1996
@@ -97,10 +92,10 @@
 2615 | 30m | capture-a-5380 | Late Show with David Letterman (partial), 5/20/1999
 2596 | 1h01 | TheRosieODonnellShow19980402DollyPartonCamrynManheimEdwardBurns | The Rosie O' Donnell Show with Dolly Parton, Camryn Manheim & Edward Burns (1998) WOC
 2532 | 43m | TheArsenioHallShowMay271992 | The Arsenio Hall Show (May 27, 1992)
-[LONG] 2529 | 5h43 | Incomplete1988TapedPrograms | Blank VHS Tape: Sally Jesse Raphael, The Oprah Winfrey Show, various incomplete programmin
+[SERIES,LONG] 2529 | 5h43 | Incomplete1988TapedPrograms | Blank VHS Tape: Sally Jesse Raphael, The Oprah Winfrey Show, various incomplete programmin
 2501 | 30m | capture-a-3062 | The Rosie O'Donnell Show (6/17/1999)
 [JUNK] 2497 | 14m | capture-a-3195 | KCOP-13 (UPN) late night commercials, October 1995
-[LONG] 2450 | 3h57 | HarrisburgRecordedTV52000 | Blank VHS Tape: Oprah, 20/20 Downtown, Regis & Kathie Lee, Rosie and The View (2000)
+[SERIES,LONG] 2450 | 3h57 | HarrisburgRecordedTV52000 | Blank VHS Tape: Oprah, 20/20 Downtown, Regis & Kathie Lee, Rosie and The View (2000)
 2449 | 59m | capture-a-2505 | Oprah Winfrey (5/8/2000)
 2431 | 57m | maury-geeky-2004 | Maury Povich “I’m Begging… Make Over My Geeky, Nerdy Family!” (2004) KUTP Phoenix Broadcas
 [LONG] 2413 | 6h08 | 20240803_20240803_2015 | KOAA 5 Late December 1998 Wheel Of Fortune Jeopardy Seinfeld December 11, 2003 Conan O' Br
@@ -108,8 +103,8 @@
 2261 | 29m | dagmarscanteenMisc4 | ''Dagmar's Canteen'' - 11 May 1952
 2246 | 1h26 | 2000-3-15-maury-later-today | 2000 (March 15) Maury, Later Today
 2230 | 29m | capture-a-5286 | Late Show with David Letterman (partial), 2/7/2002
-[LONG] 2226 | 6h04 | PrimetimeLateNightNovember2009 | Blank VHS Tape: Primetime & Late Night Shows (2009)
-[LONG] 2222 | 4h21 | vts-01-1_20220903_1852 | Headbangers Ball (May 19, 1990)
+[SERIES,LONG] 2226 | 6h04 | PrimetimeLateNightNovember2009 | Blank VHS Tape: Primetime & Late Night Shows (2009)
+[SERIES,LONG] 2222 | 4h21 | vts-01-1_20220903_1852 | Headbangers Ball (May 19, 1990)
 2209 | 57m | capture-a-3606 | Late Night with David Letterman (5/20/1993)
 2209 | 1h05 | saturdaynightliveoctober51996s22e2convertvideoonline.com | Saturday Night Live- October 5, 1996 (S22E2)
 2189 | 1h31 | youtube-0ph6aTPh7aw | The Most Sensual Movie Moments You Need to See - Love, Lust, and The Devil - Ep 13
@@ -120,12 +115,12 @@
 2106 | 59m | capture-a-5655 | Late Night with Conan O'Brien (2/18/2003, repeat from Oct. 2002)
 [JUNK] 2102 | 13m | capture-a-6302 | AMC late night commercials, 1/30/2004 part 1
 [LONG] 2062 | 6h02 | mtv-2-overnight-dec-2001 | MTV2 Overnight (Dec.2001) 6 hours
-2036 | 1h01 | rosieandjim | Rosie and Jim - Woollen Mill and Other Stories UK VHS (1995)
+[SERIES] 2036 | 1h01 | rosieandjim | Rosie and Jim - Woollen Mill and Other Stories UK VHS (1995)
 2021 | 2h26 | late-night-w-conan-obrien-kids-show-1997 | Late Night with Conan O'Brien - Conan O'Brien
 2005 | 1h24 | eddiehawkins-video-archive | EddieHawkins Video Archive
-1950 | 1h01 | rosiejimvideoandbook1991vhs | Rosie & Jim: Video And Book (1991 UK VHS)
+[SERIES] 1950 | 1h01 | rosiejimvideoandbook1991vhs | Rosie & Jim: Video And Book (1991 UK VHS)
 1904 | 1h07 | saturday-night-live-october-6-1990-s-16-e-2 | Saturday Night Live- October 6, 1990 (S16E2)
-1892 | 1h00 | vts-01-1_20230528 | Complete Broadcast: LATE SHOW WITH DAVID LETTERMAN—WCBS-TV2 New York—April 2, 1997
+[SERIES] 1892 | 1h00 | vts-01-1_20230528 | Complete Broadcast: LATE SHOW WITH DAVID LETTERMAN—WCBS-TV2 New York—April 2, 1997
 1882 | 59m | capture-a-5653 | The Tonight Show with Jay Leno (2/10/2003)
 1871 | 1h56 | 20250225_20250225_2015 | MTV 120 Minutes (August 4, 1991)
 1830 | 2h32 | dvhslenohdnet | Full D-VHS Tape #6 - NBC, HDNet (2004/2005)
@@ -151,7 +146,7 @@
 1697 | 58m | RegisAndKathieLeeWithDollyPartonKristoffSt.JohnAlleyWalker19981125 | Regis And Kathie Lee With Dolly Parton, Kristoff St. John & Ally Walker (1998)
 1691 | 49m | capture-a-0_20200913 | Oprah Winfrey, 6/7/1993
 1685 | 15m | VCD1809170 | Oprah Winfrey, 5/14/1996 part 1/4
-1664 | 57m | vts-01-1_20220820_1944 | Big City Comedy TV Series (1980)
+[SERIES] 1664 | 57m | vts-01-1_20220820_1944 | Big City Comedy TV Series (1980)
 [LONG] 1661 | 7h36 | OakleyTapes_719_Entertain | [719] 19951022 (Entertainment+VH1)
 1656 | 2h05 | american-video-awards-1984-04-04-hosted-by-casey-kasem-wpxi-april-4th-1984 | American Video Awards 1984 04 04 Hosted By Casey Kasem WPXI April 4, 1984)
 1650 | 1h58 | usa-up-all-night-hell-comes-to-frogtown-with-gilbert-gottfried | USA Up All Night Hell Comes To Frogtown With Gilbert Gottfried
@@ -170,8 +165,8 @@
 [JUNK] 1541 | 10m | capture-a-754 | Comedy Central late night commercials, 1/21/1998
 1541 | 57m | late-night-with-david-letterman-3-18-86 | Late Night with David Letterman (3/18/86)
 1538 | 58m | capture-a-6805 | Late Late Show with Craig Kilborn (5/17/2000)
-1538 | 49m | rosie-jim-music-party-2000-uk-vhs | Rosie & Jim: Music Party (2000 UK VHS)
-1538 | 58m | rosie-jim-summer-fun-2001-uk-vhs | Rosie & Jim: Summer Fun (2001 UK VHS)
+[SERIES] 1538 | 49m | rosie-jim-music-party-2000-uk-vhs | Rosie & Jim: Music Party (2000 UK VHS)
+[SERIES] 1538 | 58m | rosie-jim-summer-fun-2001-uk-vhs | Rosie & Jim: Summer Fun (2001 UK VHS)
 1530 | 59m | capture-a-2541 | Oprah Winfrey (11/4/1988)
 [JUNK] 1529 | 9m | capture-a-45 | A&E late night commercials, 10/28/1995 part 2
 [LONG] 1529 | 3h15 | channel-ten-late-night-timeshift-atv-10-june-1988 | Channel TEN Late Night Timeshift (ATV-10, 16/06/88)
@@ -195,20 +190,20 @@
 [LONG] 1373 | 3h11 | star-wars-mtv-new-video-hour-july-1986-david-letterman-july-17-1987-max-headroom-grace-jones | Star Wars ~ MTV New Video Hour ( July 1986) David Letterman (July 17, 1987) Max Headroom G
 [SERIES,LONG] 1371 | 7h59 | tv-stuff-26-30 | (DVD ISO) TV STUFF #26-30
 1368 | 1h29 | 120-minutes-november-19-1989 | MTV 120 Minutes (November 20, 1989)
-1368 | 46m | vts-02-1_20220820 | Kate Bush TV Special (1979)
+[SERIES] 1368 | 46m | vts-02-1_20220820 | Kate Bush TV Special (1979)
 1365 | 57m | theworldsfunniestouttakes3_1996-05-19_kdfw | The World's Funniest Outtakes 3
 1364 | 29m | capture-a-1749 | The Tonight Show with Jay Leno (partial), 8/30/2004
 1351 | 1h32 | mtv-rem-unplugged-and-rockumentary | MTV REM Unplugged And Rockumentary
 [LONG] 1350 | 7h07 | s-02-e-53-1981-top-40-countdown-air-supply-kim-carnes-sheena-easton-1982-02-15 | Solid Gold (Season Two) 1981-82 partial
 1343 | 1h55 | vhs-tape-a-conversation-with-david-letterman-bill-murray-billy-joel-dana-carvey-meatloaf | VHS Tape - A Conversation with David Letterman, Bill Murray, Billy Joel, Dana Carvey, Meat
-1338 | 29m | mylittlerosieandjimchristmaslightscompletevhstape1996 | My Little Rosie And Jim: Christmas Lights (1996 UK VHS)
+[SERIES] 1338 | 29m | mylittlerosieandjimchristmaslightscompletevhstape1996 | My Little Rosie And Jim: Christmas Lights (1996 UK VHS)
 1335 | 14m | VCD1952130 | Oprah Winfrey, 5/1/1996 part 1/4
 1335 | 30m | capture-a-3967 | Late Show with David Letterman (2/4/1999) part 1/2
 1334 | 22m | capture-a-377 | Late Show with David Letterman (partial), 9/14/1994
 1319 | 58m | capture-a-1_202009 | Oprah Winfrey (3/8/1993)
 1307 | 58m | vcd1046580 | Sally Jessy Raphael (2/4/1993)
-1302 | 55m | rosiejimlovelybananasotherstories1995vhs | Rosie & Jim: Lovely Bananas & Other Stories (1995 UK VHS)
-1301 | 2h01 | rosiejim2tapeson1flyingandsailingotherstories1995vhs | Rosie & Jim: 2 On 1 - Flying And Sailing & Other Stories (1995 UK VHS)
+[SERIES] 1302 | 55m | rosiejimlovelybananasotherstories1995vhs | Rosie & Jim: Lovely Bananas & Other Stories (1995 UK VHS)
+[SERIES] 1301 | 2h01 | rosiejim2tapeson1flyingandsailingotherstories1995vhs | Rosie & Jim: 2 On 1 - Flying And Sailing & Other Stories (1995 UK VHS)
 1300 | 2h05 | vhs-tape-sean-lennon-06-19-98-letterman-show-tv-debut-animal-planet-pbs-whyy-liv | VHS Tape - Sean Lennon 06-19-98 Letterman Show TV Debut, Animal Planet, PBS WHYY Living wi
 1273 | 1h04 | saturday-night-live-s-17-e-5-kiefer-sutherland-skid-row-nov-2-1991-1 | Saturday Night Live (November 2, 1991) Kiefer Sutherland, Skid Row (nov 2, 1991) 1
 1272 | 57m | late-night-with-conan-o-brien-may-6-1994 | Late Night With Conan O'Brien (May 6, 1994)
@@ -218,11 +213,11 @@
 1246 | 30m | capture-a-3972 | The Late Show with David Letterman, New Year's Day 1999 part 1/2 (most)
 1245 | 1h00 | arnold-on-oprah | Arnold Schwarzenegger and Jesse Ventura On Oprah, Promoting Predator (1987) (W.O.C.)
 1231 | 45m | capture-a-0_202008 | Oprah Winfrey (partial), 3/23/1997
-[LONG] 1227 | 6h12 | CBSFridayNightWCAU1989 | Blank VHS Tape: CBS Friday Night & Late Night Goodies (1989)
+[SERIES,LONG] 1227 | 6h12 | CBSFridayNightWCAU1989 | Blank VHS Tape: CBS Friday Night & Late Night Goodies (1989)
 1226 | 13m | lnconan102298p4 | Late Night With Conan O'Brien, 10/22/1998
 1225 | 15m | lnconan102298p3 | Late Night With Conan O'Brien, 10/22/1998
 1224 | 2h36 | vhs-tape-1994-02-15-wesh-american-bandstand-teen-idols-comedy-central-saturday-n | VHS Tape - 1994-02-15 - WESH - American Bandstand Teen Idols - Comedy Central - Saturday N
-1219 | 49m | rosie-and-jim-fish-face-1999-uk-vhs | Rosie And Jim: Fish Face (1999 UK VHS)
+[SERIES] 1219 | 49m | rosie-and-jim-fish-face-1999-uk-vhs | Rosie And Jim: Fish Face (1999 UK VHS)
 1209 | 1h01 | capture-a-5632 | The Tonight Show with Jay Leno (10/22/1998)
 [LONG] 1194 | 3h29 | mtv-120-minutes-may-10-1991-1-hour-of-videos | MTV 120 Minutes (May 10, 1991) + 1 Hour Of Videos
 1193 | 59m | LNCSF | Late Night With Conan O'Brien in San Francisco
@@ -239,7 +234,7 @@
 [LONG] 1146 | 5h54 | s-03-e-48-solid-gold-christmas-1982-john-davidson-marie-osmond-john-schneider-do | Solid Gold (Season Three) 1982-1983 (partial)
 1141 | 2h00 | snl-1.11.1992-rob-morrow-nirvana-night-flight | SNL 1.11.1992 Rob Morrow Nirvana Night Flight
 1139 | 29m | capture-a-3928 | The Tonight Show with Jay Leno, 11/23/1993 part 1/2
-1136 | 59m | rosie-and-jim-flashing-fire-engine-2002-uk-vhs | Rosie And Jim: Flashing Fire Engine (2002 UK VHS)
+[SERIES] 1136 | 59m | rosie-and-jim-flashing-fire-engine-2002-uk-vhs | Rosie And Jim: Flashing Fire Engine (2002 UK VHS)
 1133 | 51m | vintage-vhs-johnny-carson-his-favorite-moments-from-the-tonight-show-70s--80s | [Vintage VHS] Johnny Carson: His Favorite Moments from The Tonight Show ('70s & '80s)
 1128 | 36m | capture-a-2 | Oprah Winfrey (partial), 5/21/1992
 1126 | 42m | 06.10.1999.-art.-bell.-ghost.to.-ghost.-1999.-part.-3 | 06.10.1999. Art. Bell. Ghost.to. Ghost. 1999. Part. 3
@@ -249,7 +244,7 @@
 1117 | 6m | lion-king-the-the-broadway-musical-sales-video-1997-vhs | The Lion King: The Broadway Musical Sales Video (1997) VHS
 1111 | 18m | bliptv-20131013-094802-Benzaie-Top5MoviesOfTheDecade653 | Top 5 Movies of the decade !
 1110 | 32m | nightline-and-late-show-with-david-letterman-partial-and-incomplete-nws-9-04-03-94 | Nightline, Letterman (Partial, NWS-9, 04/03/94)
-1110 | 39m | rosie-and-jim-the-biggest-messes-ever-1999-uk-vhs | Rosie And Jim: The Biggest Messes Ever (1999 UK VHS)
+[SERIES] 1110 | 39m | rosie-and-jim-the-biggest-messes-ever-1999-uk-vhs | Rosie And Jim: The Biggest Messes Ever (1999 UK VHS)
 1109 | 16m | capture-a-5169 | Rosie O'Donnell (partial), 6/29/1998
 1109 | 1h03 | vhs-tape-qvc-oprah-winfrey-show-with-suze-orman-qvc-abc-channel-6-action-news-segment | VHS Tape - QVC, Oprah Winfrey Show with Suze Orman, QVC, ABC Channel 6 Action News Segment
 [LONG] 1109 | 4h14 | vhs-tape-wesh-the-return-of-tv-censored-bloopers-3-episodes-of-mad-about-you-2-n | VHS Tape - WESH - The Return of TV Censored Bloopers, 3 Episodes of Mad About You, 2-News 
@@ -262,7 +257,6 @@
 1048 | 2h23 | vhs-tape-abc-thing-on-heroin-oprah-turning-point-fran-farrell-tai-chi-53-wwac-food-network | VHS Tape - ABC Thing on Heroin, Oprah, Turning Point, Fran Farrell Tai Chi 53 WWAC, Food N
 [LONG] 1041 | 6h11 | vhs-24-may-1992-jonny-carson-last-show-jay-leno-fist-show | VHS #24: Johnny Carson's last and Jay Leno's first Tonight Shows, CBC, Homeland, news
 1040 | 23m | capture-a-3 | Oprah Winfrey (partial), 6/17/1994
-1039 | 52m | oprah-winfrey-episode-may-1993 | Oprah Winfrey episode, May 1993
 [LONG] 1036 | 5h17 | vhs-fb-market-box-1-tape-17-beverly-hils-90210-worlds-most-amazing-videos-maury- | VHS FB Market Box 1 Tape 17 Beverly Hils 90210 World's Most Amazing Videos Maury Jerry Spr
 1035 | 1h03 | vintage-vhs-johnny-carson-his-favorite-moments-from-the-tonight-show-80s--90s | [Vintage VHS] Johnny Carson: His Favorite Moments from The Tonight Show ('80s & '90s)
 1031 | 15m | VCD1726350 | Oprah Winfrey rerun (partial), 12/23/1994
@@ -272,24 +266,23 @@
 1020 | 54m | capture-a-13 | Oprah Winfrey (most), 6/23/1994
 1020 | 1h01 | late-night-with-david-letterman-1989-09-13 | Late Night With David Letterman September 13, 1989 and re-aired October 16, 1990
 1020 | 1h30 | vhs-recording-mr.-warmth-the-don-rickles-project-2007 | Mr. Warmth: The Don Rickles Project (2007) VHS Recording
-1017 | 2h40 | vts-01-1_20220901_2335 | MTV (Feburary 25, 1992) Headbanger's Ball
+[SERIES] 1017 | 2h40 | vts-01-1_20220901_2335 | MTV (Feburary 25, 1992) Headbanger's Ball
 1000 | 2h03 | saturday-night-live-september-28-1998-comedy-showcase-with-louie-anderson-woc | Saturday Night Live (September 28, 1998) Cameron Diaz Smashing Pumpkins ~ Comedy Showcase 
-[LONG] 989 | 3h37 | zacherley-05 | Zacherley From the Vaults Volume 5
+[SERIES,LONG] 989 | 3h37 | zacherley-05 | Zacherley From the Vaults Volume 5
 988 | 1h59 | 2000-get-up-kids | MTV 120 Minutes (January 23, 2000) Get Up Kids
-981 | 19m | capture-a-2261 | A Current Affair episode (most), November 1988
 975 | 27m | capture-a-3932 | Late Night with Conan O'Brien, 11/23/1993 part 2/2
 974 | 1h16 | conan-obrien-vhs-recordings-2014 | Conan OBrien VHS Recordings 2014
 [SERIES] 972 | 2h16 | johnny-carson-king-of-late-night-american-masters-pbs-dvd-video-2012 | Johnny Carson: King of Late Night [American Masters] [PBS] [2012] [DVD-Video]
 [LONG] 969 | 6h10 | vhs-fb-market-box-1-tape-35-1997-jenny-jones-sally-jesse-raphael-maury-news-charlies-angles-woc | VHS FB Market Box 1 Tape 35 1997 Jenny Jones, Sally Jesse Raphael, Maury, News, Charlies A
 963 | 55m | capture-a-1523 | Late Show with David Letterman (2/21/1994)
-958 | 47m | childrens-pre-school-favourites-uk-vhs-1993 | Children's Pre School Favourites (UK VHS 1993)
+[SERIES] 958 | 47m | childrens-pre-school-favourites-uk-vhs-1993 | Children's Pre School Favourites (UK VHS 1993)
 956 | 30m | capture-a-2976 | The Tonight Show with Jay Leno (2/26/1998)
 956 | 38m | capture-a-6976 | Live with Regis & Kathie Lee (11/2/1998)
 953 | 59m | capture-a-1431 | Oprah Winfrey (6/25/1996)
 [JUNK] 949 | 11m | capture-a-506 | TNT late night commercials, 7/21/1997 part 1
 946 | 1h34 | 120-minutes-october-28-1990 | MTV 120 Minutes (October 28, 1990)
 [SERIES,LONG] 943 | 21h40 | fridaynightlive | ABC's Fridays - The ALMOST Complete Series
-943 | 1h33 | vts-01-1_20220824_1442 | MTV 120 Minutes (January 31, 19993) Henry Rollins
+[SERIES] 943 | 1h33 | vts-01-1_20220824_1442 | MTV 120 Minutes (January 31, 19993) Henry Rollins
 [LONG] 942 | 6h41 | vhs-fb-market-box-1-tape-25-part-1-local-news-sally-jesse-raphael-with-cher-maur | VHS FB Market Box 1 Tape 25 Part 1 Local News Sally Jesse Raphael With Cher Maury Married 
 [JUNK] 941 | 5m | capture-a-7069 | TNT late night commercials, 5/5/1998
 941 | 2h02 | vhs-tape-2001-directtv-stevie-ray-vaughan-live-at-the-montreaux-jazz-festival-in | VHS Tape - 2001 - DirectTV - Stevie Ray Vaughan Live at the Montreaux Jazz Festival in Swi
@@ -327,23 +320,22 @@
 834 | 31m | OprahWinfreyShowSeptember31987Partial | Oprah Winfrey Show- September 3, 1987 (partial)
 829 | 46m | countdown-19820613 | Countdown - 13/06/1982 (Toni Basil hosting - missing start)
 825 | 2h24 | arsenio-hall-show-past-guests-1992 | The Arsenio Hall Show - Arsenio Hall
-824 | 1h05 | rosie-jim-sailing-and-other-stories-uk-vhs-1993 | Rosie & Jim: Sailing And Other Stories [UK VHS] [1993]
+[SERIES] 824 | 1h05 | rosie-jim-sailing-and-other-stories-uk-vhs-1993 | Rosie & Jim: Sailing And Other Stories [UK VHS] [1993]
 823 | 9m | VCD2333370 | Oprah Winfrey, 9/29/1998
 822 | 59m | MidnightSpecialOctober301980Most | Midnight Special- October 30, 1980 (most)
 821 | 12m | the-arsenio-hall-show-august-4-1992-partial-convert-video-online.com | The Arsenio Hall Show- August 4, 1992 (partial)
 816 | 37m | 120-minutes-first-37-minutes-apr-19-1987-nanto | MTV 120 Minutes (April 19, 1997)
-814 | 59m | wwtbam-2-1-2001-woc | Who Wants To Be A Millionaire? - February 1, 2001 (No Intro) [W/O/C]
-813 | 11m | everysingleguestonthesallyshowdescriptionbelow117raresallyjessyraphael90s | 🔴 Sally Jessy Raphael Show: Mom Wants Me To Dump My Baby's Father (1995)
+[SERIES] 814 | 59m | wwtbam-2-1-2001-woc | Who Wants To Be A Millionaire? - February 1, 2001 (No Intro) [W/O/C]
+[SERIES] 813 | 11m | everysingleguestonthesallyshowdescriptionbelow117raresallyjessyraphael90s | 🔴 Sally Jessy Raphael Show: Mom Wants Me To Dump My Baby's Father (1995)
 811 | 42m | capture-a-3043 | Donahue (most of it), 9/29/1987
 811 | 1h30 | snl-may-8-1999-cuba-gooding-ricky-martin | SNL May 8 1999 Cuba Gooding Ricky Martin
 [LONG] 810 | 3h45 | mtv-80s-friday-night-party-zone | MTV 80s Friday Night Party Zone
 809 | 23m | latenightwithconanobriennovember71996partialconvertvideoonline.com | Late Night With Conan O' Brien- November 7, 1996 (partial)
 [LONG] 808 | 5h30 | vhs-fb-market-box-1-tape-40-part-1-soul-train-5th-anniversary-music-awards-law-and-order | VHS FB Market Box 1 Tape 40 Part 1 Soul Train 5th Anniversary Music Awards Law And Order
 [LONG] 805 | 6h11 | vhs-fb-market-box-2-tape-27-part-1-married-with-children-two-rooms-a-tribute-to- | VHS FB Market Box 2 Tape 27 Part 1 Married With Children Two Rooms A Tribute To Elton John
-802 | 49m | haunted-junction-vhs-1 | Haunted Junction Vol. 1 - Its Good to Have School Spirits VHS
+[SERIES] 802 | 49m | haunted-junction-vhs-1 | Haunted Junction Vol. 1 - Its Good to Have School Spirits VHS
 801 | 27m | capture-a-3063 | The Rosie O'Donnell Show (6/17/1999)
 [LONG] 800 | 27h38 | late_night_television_trash_s2_202007 | Late Night Television Trash - Season Two
-799 | 30m | snlnicole-kidman93partial | Saturday Night Live (Nicole Kidman & Stone Temple Pilots) Partial Episode
 [LONG] 798 | 4h14 | vhs-tape-1990-02-01-wesh-david-lettermans-8th-anniversary-birthday-special-wftv- | VHS Tape - 1990-02-01 - WESH - David Letterman's 8th Anniversary Birthday Special - WFTV -
 [JUNK] 797 | 8m | capture-a-868 | KGET/NBC late night commercials, 3/2/2000 part 2
 793 | 1h00 | 1985.04.10-late-night-with-david-letterman-april-10th-1985 | Late Night with David Letterman (April 10, 1985) Julian Lennon Bill Wendell Beulah Bayer w
@@ -351,14 +343,13 @@
 [LONG] 793 | 6h15 | vhs-fb-market-box-2-tape-36-part-3-discovery-channel-real-tv-lapd-jerry-springer-a-e-real-tv | VHS FB Market Box 2 Tape 36 Part 3 Discovery Channel Real Tv LAPD Jerry Springer A& E Real
 791 | 8m | the-late-show-with-david-letterman-partial-win-2004 | The Late Show with David Letterman (partial, WIN, 2004)
 784 | 8m | tennews_Dec94 | TEN Late Night News (Incomplete, ADS-10, 18/12/94)
-[SERIES,LONG] 783 | 4h00 | dvd-6644-oprah-saturday-night-live-2006-02-03 | DVD-6644 - Oprah - Saturday Night Live - February 3, 2006
 780 | 29m | capture-a-4010 | Who Wants to Be a Millionaire? (2/8/2000) part 2/2
 [JUNK] 772 | 13m | capture-a-8_20201128 | TNN late night commercials, 12/30/1999 part 1
 [LONG] 771 | 4h39 | VHSRip-jim-carrey-and-music-videos | VHS Rip - Jim Carrey And Comic Relief
 769 | 1h00 | letterman-8-july-1992-cropped | Late Night with David Letterman - July 8, 1992 [VHS]
 768 | 2h01 | 1999-vh-1-insomniac-mixology | 1999 VH 1 INSOMNIAC MIXOLOGY
-767 | 1h04 | rosie-and-jim-butterflies-and-other-stories-1991-uk-vhs | Rosie And Jim Butterflies And Other Stories (1991 UK VHS)
-767 | 1h01 | rosie-and-jim-volume-1-1990-uk-vhs | Rosie And Jim Volume 1 (1990 UK VHS)
+[SERIES] 767 | 1h04 | rosie-and-jim-butterflies-and-other-stories-1991-uk-vhs | Rosie And Jim Butterflies And Other Stories (1991 UK VHS)
+[SERIES] 767 | 1h01 | rosie-and-jim-volume-1-1990-uk-vhs | Rosie And Jim Volume 1 (1990 UK VHS)
 767 | 52m | vintage-vhs-johnny-carson-his-favorite-moments-from-the-tonight-show-60s--70s | [Vintage VHS] Johnny Carson: His Favorite Moments from The Tonight Show ('60s & '70s)
 [JUNK] 764 | 16m | capture-a-4386 | TNT late night commercials, 12/2/1996
 [SERIES] 762 | 2h55 | dvd-6836-the-rosie-o-donnell-show-the-tonight-show-starring-johnny-carson-2 | DVD-6836 - The Rosie O'Donnell Show - The Tonight Show starring Johnny Carson - May 15, 20
@@ -388,8 +379,7 @@
 [LONG] 696 | 6h03 | history-channel-modern-marvels-wpvi-oprah-justin-timberlake-concert-fox-news-200 | History Channel - Modern Marvels - WPVI - Oprah - Justin Timberlake Concert - FOX News - 2
 695 | 2h04 | 20231120_20231120_2039 | MTV 120 Minutes (October 18, 1998)
 [LONG] 694 | 6h11 | 1994-07-15-american-forces-network | CNN Sports Late Night | Family Matters | Martin | Murphy Brown | Profile | Primetime Live 
-691 | 23m | the-oprah-winfrey-show-spice-girls-interview-90s-vhs-rip | The Oprah Winfrey Show Spice Girls Interview ' 90's ( VHS Rip)
-687 | 29m | TheTonightShowWithJayLenoPartialEpisodeMarch719971 | The Tonight Show with Jay Leno- partial episode (March 7, 1997)
+[SERIES] 691 | 23m | the-oprah-winfrey-show-spice-girls-interview-90s-vhs-rip | The Oprah Winfrey Show Spice Girls Interview ' 90's ( VHS Rip)
 685 | 2h00 | 20231120_20231120_2314 | MTV 120 Minutes (Aprul 4, 1999)
 683 | 29m | capture-a-4009 | Who Wants to Be a Millionaire? (2/8/2000) part 1/2
 [LONG] 682 | 6h10 | 1999-03-05-kcci-des-moines | Montel | Oprah | KCCI 5pm News | CBS Evening News | KCCI 6pm News | Inside Edition | Kids 
@@ -444,14 +434,14 @@
 604 | 27m | capture-a-3434 | Late Night with David Letterman, originally aired Sept 1990 (taped 8/9/1991) pt 2/2
 602 | 11m | VCDVCD20361502552846003 | Oprah Winfrey, 5/1/1996 part 4/4
 601 | 1h24 | fsol-aphex-twin-spooky-mtv-partyzone-new-year-s-eve-1996-5-gp-kfvzful-i | MTV Partyzone New Years 1996FSOL Aphex Twin Spooky Partyzone New Year
-598 | 30m | my-little-rosie-and-jim-splash-2001-uk-vhs | My Little Rosie And Jim Splash (2001 UK VHS)
+[SERIES] 598 | 30m | my-little-rosie-and-jim-splash-2001-uk-vhs | My Little Rosie And Jim Splash (2001 UK VHS)
 597 | 4m | capture-a-369 | KRBC-9 late night PSAs and sign-off, December 1995
 [JUNK] 596 | 11m | capture-a-3403 | TNT late night commercials, 11/6/1995 part 2
 [JUNK] 590 | 12m | capture-a-4602 | KSBW-8 (NBC) late night commercials, 12/5/1988
 589 | 59m | capture-a-4698 | Donahue (11/3/1988)
 586 | 11m | late-night-with-david-letterman-partial-2-2-1989-part-2-of-2 | Late Night With David Letterman (partial), 2/2/1989
-586 | 1h06 | rosie-and-jim-quackin-duck-boogie-double-vhs-pack-tape-a-2000-uk-vhs | Rosie And Jim Quackin Duck Boogie Double VHS Pack Tape A (2000 UK VHS)
-586 | 57m | videorecording0074 | Donahue: Nuclear Freeze Debate
+[SERIES] 586 | 1h06 | rosie-and-jim-quackin-duck-boogie-double-vhs-pack-tape-a-2000-uk-vhs | Rosie And Jim Quackin Duck Boogie Double VHS Pack Tape A (2000 UK VHS)
+[SERIES] 586 | 57m | videorecording0074 | Donahue: Nuclear Freeze Debate
 [JUNK] 582 | 15m | capture-a-5940 | KOVR-13 (CBS) late night commercials, 11/1/1998
 [SERIES,LONG] 582 | 3h08 | dvd-6679-bob-hope-rosie-o-donnell-show-interviews-tonight-show-with-jay-len | DVD-6679 - Bob Hope - Rosie O’Donnell Show Interviews - Tonight Show With Jay Leno - Late 
 581 | 43m | tomorrow-with-tom-snyder-aug.-24-1980-nbc | Tomorrow with Tom Snyder (NBC-TV. Aug. 24, 1980)
@@ -461,14 +451,13 @@
 [JUNK,SERIES] 576 | 6m | capture-a-2582 | KGWL-5 (CBS) commercials and opening to Late Show with David Letterman, 8/11/1995 part 3
 575 | 59m | regis-katie-lee-may-18-2000 | Live Regis & Kathie Lee- May 18, 2000
 [LONG] 572 | 6h05 | 80s-90srockregmtv_202209 | MTV Just Rock Videos #4
-[LONG] 572 | 4h06 | blank-vhs | BLANK VHS ABC 2007 Oprah Building a Dream and the 79th Academy Awards
+[SERIES,LONG] 572 | 4h06 | blank-vhs | BLANK VHS ABC 2007 Oprah Building a Dream and the 79th Academy Awards
 571 | 1h56 | 1999-promise-ring | MTV 120 Minutes (May 23, 1999) The Promise Ring
 569 | 13m | lnconan112097p4 | Late Night with Conan O'Brien (11/20/1997)
 569 | 1h03 | rosie-finale-2002-woc | The Rosie O'Donnell Show Series Finale May 22 2002 WOC
-569 | 49m | the-professionals-behind-the-scenes-detective-conan-aoyama-gosho-manga-artist | The Professionals Behind The Scenes : Detective Conan - Aoyama Gosho, Manga Artist (2024)
 568 | 53m | capture-a-4632 | Donahue (12/7/1988)
 [JUNK] 567 | 12m | capture-a-6165 | USA Network late night commercials, 6/25/1993 part 1
-567 | 1h34 | late-1990s-british-television-1-itv-itn-news-nostalgic-adverts-movies-more-pal-vhs | Late 1990s British Television #1 (ITV, ITN News nostalgic adverts, movies & more!) (PAL VH
+[SERIES] 567 | 1h34 | late-1990s-british-television-1-itv-itn-news-nostalgic-adverts-movies-more-pal-vhs | Late 1990s British Television #1 (ITV, ITN News nostalgic adverts, movies & more!) (PAL VH
 566 | 9m | 2000-02-29-the-cure-nbc-europe-late-night-with-conan-o-brien | THE CURE - Live on 'Late Night with Conan O'Brien' - NBC × Feb 2000
 566 | 15m | VCD1410250 | Sally Jessy Raphael (with Betty White), October 1988 part 1/2
 [JUNK] 565 | 7m | capture-a-47 | A&E late night commercials, 5/21/1996 part 1
@@ -488,9 +477,9 @@
 549 | 59m | youtube-YY2qvBhtR-g | Avril Lavigne Faces Topless Protester - Men’s Valentine’s Day - The Origins of Will It Fit
 [SERIES,LONG] 544 | 9h59 | dvd-6894-jimmy-kimmel-live-2006-03-01 | DVD-6894 - Jimmy Kimmel Live - March 1, 2006
 [SERIES,LONG] 543 | 9h50 | dvd-6870-late-night-with-conan-o-brien-2006-02-28 | DVD-6870 - Late Night With Conan O’Brien - February 28, 2006
-[LONG] 543 | 3h16 | theelvisconspiracymoretape | Blank VHS Tape: The Elvis Conspiracy Special (1992)
+[SERIES,LONG] 543 | 3h16 | theelvisconspiracymoretape | Blank VHS Tape: The Elvis Conspiracy Special (1992)
 [JUNK] 541 | 12m | capture-a-2675 | TNT late night commercials, 6/14/1995 part 1
-541 | 49m | haunted-junction-vhs-6 | Haunted Junction Vol. 6 - Beginning of the End VHS
+[SERIES] 541 | 49m | haunted-junction-vhs-6 | Haunted Junction Vol. 6 - Beginning of the End VHS
 [JUNK] 539 | 11m | capture-a-2928 | Sci-Fi Channel late night commercials, 2/21/2000
 538 | 1h58 | mtv-120-minutes-december-26-1999-best-of-99 | MTV 120 Minutes (December 26, 1999) Best Of ' 99
 [JUNK] 537 | 1h31 | youtube-F77OhBnV2cw | Sex Volume Wars: Overcoming Too Quiet or Too Loud Sex! - Love, Lust, and The Devil - Ep 17
@@ -498,10 +487,9 @@
 535 | 1h15 | 1964-04-21-henry-morgan-arlene-dahl-attorney-j.-w.-ehrlich-and-pete-fountain-b-w-kinescope | Johnny Carson 1964 04 21 Henry Morgan, Arlene Dahl, Attorney J. W. Ehrlich, And Pete Fount
 535 | 1h28 | 1976-01-16-abba-the-atlanta-rhythm-section-esther-phillips-gary-wright | Don Kirshner's Rock Concert (January 16, 1976) Abba, The Atlanta Rhythm Section, Esther Ph
 [JUNK] 534 | 9m | capture-a-4232 | KIRO-7 (CBS) late night commercials, 2/3/2003
-534 | 27m | rosie-and-jim-quackin-duck-boogie-double-vhs-pack-tape-b-2000-uk-vhs | Rosie And Jim Quackin Duck Boogie Double VHS Pack Tape B (2000 UK VHS)
+[SERIES] 534 | 27m | rosie-and-jim-quackin-duck-boogie-double-vhs-pack-tape-b-2000-uk-vhs | Rosie And Jim Quackin Duck Boogie Double VHS Pack Tape B (2000 UK VHS)
 527 | 25m | letterman-nws-9-28-10-95 | Letterman (Partial, NWS-9, 28/10/95)
 527 | 15m | lnconan112097p3 | Late Night with Conan O'Brien (11/20/1997)
-[LONG] 526 | 4h06 | 1985.00.00-will-pops-celebrates-100-disney-big-bands-at-disneyland-198 | 1985 - WILL - Pops Celebrates 100 - Disney - Big Bands at Disneyland - 1985.01.25 - Phil D
 525 | 42m | late-night-with-david-letterman-june-26-1984 | Late Night With David Letterman (June 26, 1984)
 [LONG] 524 | 4h38 | 20250623_20250623_0302 | KOAA 5 December 11, 2002 Local News (last 18 Mins.) Seinfeld Ed The West Wing Law And Orde
 523 | 34m | late-night-with-conan-o-brien-april-23-1997-most | Late Night With Conan O' Brien- April 23, 1997 (most)
@@ -537,18 +525,16 @@
 485 | 53m | tonight-show-14-february | The Tonight Show - February 14, 2002 [VHS]
 482 | 1h34 | cider-with-rosie-1971 | Cider With Rosie (1971 TV Period drama)
 480 | 2h00 | 120-minutes-june-7-1992 | MTV 120 Minutes (June 7, 1992)
-480 | 32m | capture2_201909 | Geraldo (partial), 2/14/1989
 479 | 1h50 | warrior-queen-hundra-1983-vhs-film-deutsch | Warrior Queen Hundra ( 1983) Vhs Film Deutsch
 477 | 58m | s-01-e-04-rolling-stones-seals-crofts-pure-prairie-league-tanya-tucker-1980-10-04 | Solid Gold (October 4, 1980)Rolling Stones, Seals & Crofts, Pure Prairie League, Tanya Tuc
 475 | 42m | the-arsenio-hall-show-january-26-1993 | The Arsenio Hall Show (January 26, 1993)
 475 | 1h31 | youtube-MjVpqMHrRpU | Devil Worship Exposing Satan's Underground [Geraldo Rivera Satanic Panic Special] [1988] [
 474 | 1h19 | Cheap_Trick_David_Letterman_1994-04-04_Pink_Floyd_NBC_News_1994-04-05 | Cheap Trick d Letterman 1994 04 04 Pink Floyd NBC News 1994 04 05
-474 | 8m | youtube-y8OtBHnIZH0 | Love, Lust, and The Devil: A Hell of a Show ❤️‍🔥 Snippet - #0067
+[SERIES] 474 | 8m | youtube-y8OtBHnIZH0 | Love, Lust, and The Devil: A Hell of a Show ❤️‍🔥 Snippet - #0067
 471 | 2h03 | 20250601_20250601_1721 | Saturday Night Live (January Night Live (January 16 and 23, 1980)
 [LONG] 470 | 5h16 | vhs-fb-market-box-1-tape-37-may-1999-cbs-news-jerry-springer-oprah-a-e-mystery-o | VHS FB Market Box 1 Tape 37 May 1999 CBS News Jerry Springer Oprah A& E Mystery Of Jonesto
 469 | 1h00 | art-bell-ghost-to-ghost-1994-part-1 | Art Bell Ghost To Ghost 1994 Part 1
 [SERIES,LONG] 469 | 3h53 | dvd-6680-helen-reddy-the-rosie-o-donnell-show-what-s-my-line-1979-05-22 | DVD-6680 - Helen Reddy - The Rosie O'Donnell Show - What's My Line? - May 22, 1979
-468 | 23m | remote-control-s-01e-01 | Remote Control (December 7, 1987) FIRST EPISODE!
 467 | 5m | RitchieOnLetterman | Richie On Letterman
 467 | 15m | VCD2304380_201903 | Oprah Winfrey, 9/29/1998 part 2/4
 466 | 44m | the-tonight-show-with-jay-leno-july-9-1993 | The Tonight Show With Jay Leno (July 9, 1993)
@@ -565,16 +551,15 @@
 [JUNK] 456 | 9m | capture-a-2698 | TNT late night commercials, 6/15/1995 part 3
 [SERIES,LONG] 456 | 11h42 | dvd-6766-the-tonight-show-starring-jay-leno-2006-02-10 | DVD-6766 - The Tonight Show starring Jay Leno - February 10, 2006
 451 | 59m | s-01-e-06-george-benson-the-rolling-stones-marilyn-mc-coo-billy-davis-jr-don-williams-1980-10-18 | Solid Gold (October 18, 1980) George Benson, The Rolling Stones, Marilyn Mc Coo & Billy Da
-450 | 52m | the-johnny-carson-collection-volume-1-heres-johnny | The Johnny Carson Collection Volume 1 Here's Johnny
+[SERIES] 450 | 52m | the-johnny-carson-collection-volume-1-heres-johnny | The Johnny Carson Collection Volume 1 Here's Johnny
 449 | 10m | FromThePopCultureBunker012 | From the Pop Culture Bunker 012
+447 | 34m | rekaman-antv-aoyama-gosho-short-story-dubbing-indonesia | Rekaman ANTV - Gosho Aoyama's Short Stories Part II (partial)
 [SERIES,LONG] 443 | 15h58 | conantheadventurer | Conan; The Adventurer (1997) 1080p Topaz A.I. Enhanced Upscale x265 HEVC
 [LONG] 442 | 3h04 | pete-townsend-videos-spittin-image-the-1987-movie-awards-march-25-1987-usa-for-a | Pete Townsend Videos Spittin' Image The 1987 Movie Awards (March 25, 1987) woc USA For Afr
 [LONG] 442 | 3h20 | qotsaTVcomplication | Qotsa "Early Years" TV Complication 2000 - 2005
-441 | 17m | countdown-19860518 | Countdown - 18/05/1986 (The Sweet hosting - partial episode)
 441 | 6m | edwin-mc-cain-late-show-with-david-letterman-the-today-show | Edwin McCain - Late Show With David Letterman / The Today Show
 [LONG] 441 | 3h47 | rage-top-50-march-1993 | RAGE Top 50 (March 1993)
 439 | 1h25 | my-vhs-saga-part-53-promotional | (My VHS Saga #53) Late Night With Conan O'Brien Promotional Tape
-438 | 28m | capture-a-513 | Now It Can Be Told episode, 12/18/1991
 [SERIES,LONG] 434 | 10h28 | dvd-6893-the-tonight-show-starring-jay-leno-2006-03-02 | DVD-6893 - The Tonight Show starring Jay Leno - March 2, 2006
 [LONG] 433 | 3h06 | david-bowie-serious-moonlight-concert-1-hr.-one-closet-classic-video-mtv-david-g | MTV 1986 David Bowie ' Serious Moonlight' Concert ( 1 Hr.) One Closet Classic Video MTV Da
 432 | 13m | VCD2319500 | Oprah Winfrey, 9/29/1998 part 3/4
@@ -586,7 +571,6 @@
 [JUNK] 418 | 4m | capture-a-3491 | KREM-2 (CBS) late night commercials and sign off, 7/11/1992 part 2
 416 | 1h26 | rock-arena-11-29-83-medium-wave-and-the-new-order-featuring-joy-division-new-ord | Rock Arena (November 29, 1983) Medium Wave And The New Order Featuring Joy Division, New O
 [JUNK] 415 | 12m | capture-a-3223 | TNT late night commercials, 3/2/1993 part 5
-[LONG] 415 | 5h59 | vhs-fb-market-box-1-tape-28-mtv-sexual-assault-victims-mtv-religion-and-cults-si | VHS Fb Market Box 1 Tape 28 MTV Sexual Assault Victims MTV Religion And Cults Singled Out 
 414 | 54m | 1980-06-22-host-james-reyne-with-australian-crawl-chris-pelcer-john-farnham-janis-ian | Countdown (June 22, 1980) Host James Reyne With Australian Crawl, Chris Pelcer, John Farnh
 [SERIES,LONG] 414 | 10h13 | dvd-6844-the-tonight-show-starring-jay-leno-2006-02-24 | DVD-6844 - The Tonight Show starring Jay Leno - February 24, 2006
 413 | 1h19 | LNT_SantaClausConquerstheMartians | Late Night Theatre: Santa Clause Conquers the Martians
@@ -609,15 +593,13 @@
 398 | 45m | TheVistaGroup-DonahueStudioTapeChooseNotToAge | 1993 VHS • Donahue Studio Tape: Choose Not To Age 60 FPS
 [JUNK] 397 | 13m | capture-a-3158 | KTTV-11 (Fox) late night commercials, Behind the Scenes segment and Faith 20 open, 4/11/19
 395 | 1h50 | 20250412_20250412_2030 | NBC The Tonight Show Starring Johnny Carson ( October 26, 1976) Bob Hope Steve Martin Jim 
-395 | 1h00 | youtube-4VedeWk35LI | Most Popular Sexual Techniques for Women, Running 7 Marathons in 7 Days, and the Iconic MG
-394 | 21m | stern-e-show-bloodhound-gang-jimmy-pop-3rd-gen-vhs-rip | Stern E! Show Bloodhound Gang & Jimmy Pop Late 90's ( 3rd Gen VHS Rip)
-393 | 59m | best-of-new-wave-theater-volume-1 | Best Of New Wave Theater Volume 1
+[SERIES] 394 | 21m | stern-e-show-bloodhound-gang-jimmy-pop-3rd-gen-vhs-rip | Stern E! Show Bloodhound Gang & Jimmy Pop Late 90's ( 3rd Gen VHS Rip)
+[SERIES] 393 | 59m | best-of-new-wave-theater-volume-1 | Best Of New Wave Theater Volume 1
 [SERIES,LONG] 391 | 10h20 | dvd-6816-the-tonight-show-starring-jay-leno-2006-02-17 | DVD-6816 - The Tonight Show starring Jay Leno - February 17, 2006
 [LONG] 390 | 5h30 | fitaoscar96rosie | VHS | Oscar 96 no SBT e um filme na TV2 Guaíba
 [LONG] 389 | 18h17 | 1980-12-11-james-stewart-and-hodding-carter | Johnny Carson (December 1980s)
 389 | 2h50 | 90s.-alernative | November 1995 Alternative Music Videos
 388 | 21m | nightmare-kilian-expanded | The Host: Leahy - Horror Host Pioneer, 1986 reworked
-387 | 1h13 | johnny-carson-full-episode-david-letterman-toy-review-o-holy-night-tonight-show-122079 | The Tonight Show Starring Johnny Carson (December 20, 1979)
 387 | 1h03 | late-show-with-david-letterman-10-5-1994 | Late Show with David Letterman(10/5/1994)
 [JUNK] 386 | 8m | capture-a-2676 | TNT late night commercials, 6/14/1995 part 2
 386 | 32m | ten-late-news-itq-8-03-12-96 | TEN Late Night News (ITQ-8, 03/12/96)
@@ -626,7 +608,7 @@
 385 | 1h03 | soul-train-25th-anniversary-hof-1995 | Soul Train 25th Anniversary Hall of Fame Special - Arsenio Hall
 384 | 14m | JeremyIronsOnTheTonightShowDecember141992 | Jeremy Irons on The Tonight Show (December 14, 1992)
 380 | 1h02 | 11-30-1989-letterman-super-dave-osborne-jimmy-connors-joan-severance | Letterman Super Dave Osborne Jimmy Connors Joan Severance (November 30, 1989)
-379 | 2h57 | 20250701_20250701_0650 | Dana Carvey Saturday Night Live Sketches
+[SERIES] 379 | 2h57 | 20250701_20250701_0650 | Dana Carvey Saturday Night Live Sketches
 378 | 2h00 | 1988-01-24-tom-scott | VH-1 New Visions (January 24, 1988)
 377 | 43m | 1995-01-13-late-show-with-david-letterman | 1995-01-13 Late Show With David Letterman (Complete Show)
 375 | 15m | VCD2007130 | Oprah Winfrey, 5/1/1996 part 2/4
@@ -659,17 +641,15 @@
 [JUNK] 352 | 12m | capture-a-3212 | KTLA-5 late night commercials, 8/14/1994 part 2
 [LONG] 351 | 3h04 | mtv-jan.-87-at-end-carson-fab.-thunderbirds-pee-wee-letterman-spittin-image-down | MTV Jan. ' 87 At End ~ Carson Fab. Thunderbirds Pee Wee Letterman Spittin Image Down And O
 350 | 15m | CaptureG | Geraldo (partial), 11/9/1988 part 1/3
-349 | 1h02 | the-johnny-carson-collection-volume-3-the-king-of-late-night | The Johnny Carson Collection Volume 3 The King Of Late Night
-348 | 34m | my-little-rosie-and-jim-1996-uk-vhs | My Little Rosie And Jim (1996 UK VHS)
+[SERIES] 349 | 1h02 | the-johnny-carson-collection-volume-3-the-king-of-late-night | The Johnny Carson Collection Volume 3 The King Of Late Night
+[SERIES] 348 | 34m | my-little-rosie-and-jim-1996-uk-vhs | My Little Rosie And Jim (1996 UK VHS)
 [LONG] 348 | 5h37 | vhs-fb-market-box-2-tape-35-part-1-am-pm-philadelphia-oprah-dateline | VHS FB Market Box 2 Tape 35 Part 1 AM PM Philadelphia Oprah Dateline
 347 | 23m | late-show-with-david-letterman-5-9-2001-incomplete | Late Show with David Letterman(5/9/2001)(Incomplete)
 347 | 16m | tennews-16-07-95 | TEN Late Night News (Incomplete, TVQ-10, 16/07/95)
 [JUNK] 346 | 12m | capture-a-6841 | WVFT-27 late night commercials, May 1987
-345 | 46m | 10.85-full-episode-of-mtvs-heavy-metal-mania-hosted-by-paul-stanley-1ph-gx-ntakn | October 1985 MTV Heavy Metal Mania Hosted By Paul Stanley
 345 | 2h03 | 20220503-104732 | Quantum Leap Finale & The Tonight Show with Jay Leno (May 5th 1993) Tape
-345 | 42m | jerry-springer-too-hot-for-tv | Jerry Springer: Too Hot for TV
 [JUNK] 344 | 1h16 | fourseasons-lna-02-03-88 | Network TEN Commercials, Late Night Australia (ADS-10, 02/03/88)
-342 | 2h05 | vts-01-1_20240918_1947 | The Midnight Special (November 24, 2978(
+[SERIES] 342 | 2h05 | vts-01-1_20240918_1947 | The Midnight Special (November 24, 2978(
 340 | 14m | VCDVCD2022150025528 | Oprah Winfrey, 5/1/1996 part 3/4
 [SERIES,LONG] 340 | 10h10 | dvd-6810-the-tony-danza-show-2006-02-20 | DVD-6810 - The Tony Danza Show - February 20, 2006
 [JUNK] 339 | 13m | capture-a-338 | TNT late night commercials, late January 1990
@@ -718,14 +698,14 @@
 298 | 2h03 | david-letterman-february-1-1982-bill-mr.-wizard-february-2-1982-steve-tesich-pat_202209 | David Letterman February 1 1982 Bill Murray Mr. Wizard February 2 1982 Steve Tesich Pat Pa
 [JUNK] 296 | 15m | capture-a-6670 | TNT late night commercials, 10/3/1992 part 3
 296 | 1h02 | the-late-show-with-david-letterman-nws-9-28-11-96 | Letterman (NWS-9, 28/11/96)
-296 | 2h20 | variety-tape-1996 | Variety Tape 1996
-295 | 59m | rosie-and-jim-disappearing-trousers-and-other-stories-2001-uk-vhs | Rosie And Jim: Disappearing Trousers and Other Stories (2001 UK VHS)
+[SERIES] 296 | 2h20 | variety-tape-1996 | Variety Tape 1996
+[SERIES] 295 | 59m | rosie-and-jim-disappearing-trousers-and-other-stories-2001-uk-vhs | Rosie And Jim: Disappearing Trousers and Other Stories (2001 UK VHS)
 294 | 9m | youtube-oiV7YVj84lI | Fan Request: Penn & Teller's First Appearance | Letterman
 293 | 1h05 | 1975-02-20-jerry-van-dyke-lily-tomlin-and-actor-walter-slezak | 1975 02 20 Carson Jerry Van Dyke, Lily Tomlin, And Actor Walter Slezak
 293 | 20m | all-vaporwave-subgenres-explained | All Vaporwave subgenres explained
 292 | 43m | 1986-02-27-garry-shandling-and-joe-newman | Johnny Carson (Febuary 27, 1986) Garry Shandling And Joe Newman
 292 | 1h00 | oprah-batman-george-clooney-cast-vhs | Oprah Batman George Clooney Cast VHS
-290 | 1h00 | best-of-new-wave-theater-volume-2 | Best Of New Wave Theater Volume 2
+[SERIES] 290 | 1h00 | best-of-new-wave-theater-volume-2 | Best Of New Wave Theater Volume 2
 [LONG] 290 | 6h43 | vhs-fb-market-box-1-tape-23-chief-halftown-and-his-friends-championship-show-bil | VHS FB Market Box 1 Tape 23 Chief Halftown And His Friends Championship Show Bill Nye The 
 290 | 1h32 | warlock-satans-sohn-1989-vhs-fantasie-film-deutsch | Warlock Satans Sohn 1989 Vhs Fantasie Film Deutsch
 [JUNK,LONG] 288 | 6h11 | adorioz-membh-lin-sex-whitney-em-3nors-by-spouses-job-ricici-latzzt-strho-1t-not | Adorioz ' Membh Lin Sex Whitney ' Em 3nors By Spouses Job' Ricici ' Latzzt Strho 1t Notop 
@@ -745,7 +725,7 @@
 279 | 6m | 2002-tonight-show-with-jay-leno-ross-the-intern-skit | 2002 - Goo Goo Dolls Tonight Show With Jay Leno Ross The Intern Skit
 [LONG] 279 | 5h24 | 20231125_20231125_2028 | Late Night with David Letterman (March 26-30, 2001)
 [SERIES,LONG] 279 | 24h01 | carson-1983-1992 | The Tonight Show with Johnny Carson - Various Episodes 1980-1992
-279 | 4m | taking-charge-of-your-tv-hosted-by-rosie-odonnell-full-vhs | Taking Charge of Your TV Hosted by Rosie O'Donnell [Full VHS]
+[SERIES] 279 | 4m | taking-charge-of-your-tv-hosted-by-rosie-odonnell-full-vhs | Taking Charge of Your TV Hosted by Rosie O'Donnell [Full VHS]
 278 | 48m | howard-tvod-tiny-tim-interview-e-show-may-1995 | Howard TVOD Tiny Tim Interview E! Show ( May 1995)
 [JUNK] 276 | 13m | capture-a-2529 | KRBK-31 late night commercials, 4/7/1988 part 2
 [JUNK] 276 | 14m | capture-a-4657 | KRBK-31 late night commercials, 11/23/1988 part 1
@@ -765,7 +745,6 @@
 266 | 43m | late-night-with-david-letterman-may-15-1986 | Late Night With David Letterman (May 15, 1986)
 266 | 54m | s-01-e-02-natalie-cole-the-spinners-christopher-cross-s.-o.-s.-band-1980-09-20 | Solid Gold (September 20, 1980) Natalie Cole, The Spinners , Christopher Cross , S. O. S. 
 [JUNK] 265 | 13m | capture-a-1854 | TBS late night commercials, 12/16/1989
-265 | 42m | late-night-with-david-letterman-february-10-1982-complete-episode | Late Night With David Letterman - 10th February 1982 - Complete Episode
 264 | 2h44 | blues-brothers-extended-screener | Blues Brothers Extended Screener
 [SERIES,LONG] 263 | 9h12 | conan-the-adventurer-s-01-e-60-once-future-conan_202606 | Conan The Adventurer: The Complete Animated Series (Seasons 1 & 2) (1992.1994)
 263 | 23m | donald-trump-on-letterman-1986-87 | Donald Trump On Letterman, 1986 87
@@ -779,17 +758,37 @@
 258 | 20m | pulp-comics-05-jim-breuer-1997-08-26 | Pulp Comics Jim Breuer (1997)
 257 | 1h58 | 20240929_20240929_0500 | MTV 120 Minutes (October 18, 1992) With VJ Dave Kendall And Guest Suzanne Vega October 18t
 257 | 37m | youtube-pwr4guYRzTg | Harlan Ellison & Paul Anka on Tom Snyder Late Late Show 1999
-257 | 12m | youtube-sMXM-8Qxo6g | Papa John's NEW Italian Hero Pizza Review
+[SERIES] 257 | 12m | youtube-sMXM-8Qxo6g | Papa John's NEW Italian Hero Pizza Review
 [JUNK] 256 | 1h04 | youtube-13X5T81JDsk | Snake Oil: Biggest Health Scam, Japanese Secret Weapon, and Sex Drive Influenced by Your G
 255 | 1h08 | austin-city-limits-damien-rice-patti-griffth-fweb-stephani-on-snl-music-only-let | Austin City Limits Damien Rice ~ Patti Griffth ~ Fweb Stephani On SNL Music Only Letterman
 255 | 46m | johnny-carsons-greatest-practical-jokes-1983 | Johnny Carson's Greatest Practical Jokes - Johnny Carson
 255 | 28m | jon-hammond-show-01-07-2023 | Jon Hammond Show 01 07 2023
 255 | 2h55 | mel-brooks-on-later-with-bob-costes-7.30.1991-88-mins.-punk-rock-concert-30-mins | Mel Brooks On Later With Bob Costas ( 7.30.1991 88 Mins.} Punk Rock Concert ( 30 Mins) Joa
-255 | 50m | the-johnny-carson-collection-volume-2-the-master-of-laughs | The Johnny Carson Collection Volume 2 The Master Of Laughs
+[SERIES] 255 | 50m | the-johnny-carson-collection-volume-2-the-master-of-laughs | The Johnny Carson Collection Volume 2 The Master Of Laughs
 255 | 27m | the-tonight-show-with-jay-leno-may-25-1994-partial | The Tonight Show with Jay Leno- May 25, 1994 (partial)
 [LONG] 254 | 3h43 | greek-stomp-mo-funny-black-comedy-in-america-michael-talks-to-oprah-at-neverland-ranch | VHS Tape - "Greek Stomp/Mo Funny - Black Comedy in America/Michael Talks to Oprah at Never
 253 | 45m | regis-philbin-my-personal-workout-1993 | Regis Philbin: My Personal Workout (1993)
 252 | 59m | 120-minutes-january-28-1990_202407 | MTV 120 Minutes (January 28, 1990)
 252 | 1h57 | 20240929_20240929_0433 | MTV 120 Minutes (September 20, 1992) The Top 20 Alternative Videos Of 1992 With Guest Host
 [JUNK] 252 | 14m | capture-a-2697 | TNT late night commercials, 6/15/1995 part 2
-252 | 44m | jerry-springer-too-hot-for-tv_202601 | Jerry Springer Too Hot For TV
+251 | 26m | youtube-RTiFPqB3kFg | NBC Network - The Tonight Show - David Letterman with Guest Jay Leno (Last 25 minutes, 10/
+250 | 39m | 1987-03-11-christopher.-reeve-dana.-carvey-frank.-olivier | Johnny Carson (March 11, 1987) Christopher. Reeve Dana. Carvey Frank. Olivier
+250 | 1h50 | 20240929_20240929_0445 | MTV 120 Minutes (September 27, 1992) With VJ Dave Kendall And Guest Bob Mould September 27
+250 | 12m | oprah-sarah-jessica-parker | Oprah Winfrey - Sarah Jessica Parker Bitten (May 18, 2007)
+250 | 29m | three-by-jim-sikora | Bring Me the Head of Geraldo Rivera (1989)
+249 | 58m | youtube-L_k1p38t5Is | WCPX | The Arsenio Hall Show | July 5, 1993
+[JUNK] 246 | 11m | capture-a-2346 | TBS late night commercials, 10/10/1988 part 2
+[LONG] 246 | 3h04 | mtv-120-minutes-and-dream-time-1992-07-19 | MTV 120 Minutes And Dream Time (August 19, 1992)
+243 | 14m | Capture1_20190420 | Geraldo (partial), 11/9/1988 part 2/3
+242 | 54m | Latoya_Jackson_on_Geraldo_1994-02-03 | Latoya Jackson on Geraldo 1994 02 03
+[LONG] 240 | 4h07 | wtbs-sctv-night-tracks-august-29-30-1987 | WTBS SCTV ! Night Tracks ( August 29 30, 1987)
+239 | 1h57 | 20240929_20240929_1441 | MTV 120 Minutes (December 20, 1992) With Guest VJ Iggy Pop The Top 20 Alternative Videos O
+[SERIES] 239 | 2h03 | andy-barker-p.i.-2007 | Andy Barker, P.I. (2007) - Complete Series
+238 | 11m | youtube-GC67oUjs88Y | Norm Macdonald on Late Night November 19, 1996
+237 | 1h59 | all-my-children-april-1997 | Fox and ABC; Soap Operas, News and Sitcoms (April 18, 1997)
+237 | 5m | youtube-AqAiKn9liIs | Barry White Constantly Meets People Who Were Conceived To His Music | Late Night with Cona
+236 | 1h47 | 120-minutes-march-26-1989 | 120 Minutes (March 26, 1989)
+[SERIES] 236 | 35m | the-johnny-carson-collection-volume-4-the-final-show-america-says-farewell | The Johnny Carson Collection Volume 4 The Final Show America Says Farewell
+235 | 1h11 | Madonna_on_Geraldo_1994-04-12_Nirvana_News_Story | Madonna on Geraldo 1994 04 12 Nirvana News Story
+[LONG] 235 | 4h05 | snl-10.17.1987-steve-martin-sting-10.24.1987-sean-penn-ll-cool-j-police-squad-woc_202503 | SNL 10.17.1987 Steve Martin Sting 10.24.1987 Sean Penn LL Cool J Police Squad WOC
+[JUNK] 234 | 11m | capture-a-4488 | ESPN late night commercials, 12/9/1989 part 3

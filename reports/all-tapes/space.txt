@@ -1,4 +1,4 @@
-# Ch 115 NASA & Aviation (space): 567 tapes
+# Ch 105 NASA & Aviation (space): 567 tapes
 # [flags] views | length | archive id | title
 303167 | 1h30 | Apollo1116mmOnboardFilm | APOLLO 11 16MM ONBOARD FILM
 247274 | 13m | NasaSciFiles-ReproductionMigrationAndBasicNeeds | NASA SCI Files - Reproduction, Migration and Basic Needs
@@ -15,17 +15,13 @@
 130963 | 24m | nasa_eclips_01162009 | NASA eClips
 126321 | 22m | Nasa_eClips_video | Nasa eClips Video
 122944 | 11m | nasa_eclips_052609 | Ourworld: Fluid Shift and Our World: Investigating Mars with the Phoenix Lander
-118020 | 24m | NASA_360_program1_HD | NASA 360 Episode 1
 116852 | 1h00 | nasa_eclips_01222009 | NASA eClips
-115224 | 24m | NASA_360_program2_HD | NASA 360 Episode 2
 112304 | 24m | NASA_360_12_HD | NASA 360: NASA in Your Home
-110802 | 24m | NASA_360_program3_HD | NASA 360 Episode 3
 [LONG] 109036 | 3h22 | nasa_360 | NASA eClips Video Series 360
 104186 | 37m | nasa_eclips_060809 | NASA eClips
 103555 | 1h35 | Apollo15And1616mmOnboardFilm | APOLLO 15 16MM ONBOARD FILM
 101036 | 10m | nasa_eclips_032709 | NASA eClips
 99798 | 24m | nasa_eclips_052809 | Nasa eClips Videos
-97393 | 24m | NASA_360_program6_HD | NASA 360 Episode 6
 93244 | 23m | nasa_eclips_073109 | Nasa eClips Video Series
 86155 | 18m | nasa_eclips_02062009 | Nasa eClips
 80963 | 47m | nasa_eclips_082109 | NASA eClips Video Series
@@ -38,11 +34,9 @@
 70582 | 13m | OurWorldJournalingInSpace | Our World: Journaling in Space
 69670 | 12m | nasa_eclips_091109 | Real World: Lessons in Heavy Metal
 69541 | 20m | OurWorldNasaAtJamestown_206 | Our World: NASA at Jamestown
-67253 | 24m | NASA_360_program4_HD | NASA 360 Episode 4
 59424 | 22m | NASA_eclips | NASA eClips Video Series
 57229 | 28m | flight_of_apollo_11 | Flight of Apollo 11 (The Eagle Has Landed)
 54512 | 31m | nasa_eclips_101909 | NASA eClips Video Series
-54494 | 24m | NASA_360_program5_HD | NASA 360 Episode 5
 48304 | 13m | NASA_eclips_021309 | NASA_eclips_021309
 47218 | 6m | sts125vehicle13 | Hubble Hardware Loaded into Atlantis' Payload Bay
 [SERIES] 47015 | 2h19 | apollo.13.1995.15th.anniversary.bluray.1080p.bluray.x264.anoxmous | Apollo 13 The 15th Anniversary
@@ -75,7 +69,6 @@
 26900 | 11m | NASA_Launchpad_Shuttle_Spinoffs_HD | NASA Launchpad: Spinoffs - Technology Benefits For All
 [LONG] 26244 | 9h07 | VideoFiles2011 | Video Files 2011
 25805 | 27m | four_days_of_gemini_4 | Four Days of Gemini 4
-24282 | 50m | jsc2022m000172_Earth_in_4K_Expedition_65_Edition | jsc2022m000172_Earth_in_4K_Expedition_65_Edition.mp4
 24156 | 12m | MercurygeminiapolloOverview | MERCURY/GEMINI/APOLLO OVERVIEW
 23406 | 28m | gov.archives.arc.45017 | The Eagle Has Landed: The Flight of Apollo 11
 23029 | 32m | Suit-Up_50-Years-of-Spacewalks | Suit Up 50 Years Of Spacewalks
@@ -108,7 +101,7 @@
 15906 | 27m | gov.archives.arc.7500 | Apollo 11: One Giant Leap for Mankind
 [LONG] 15116 | 13h41 | Expedition50ResourceReel01 | Expedition 50 Resource Reel
 15089 | 5m | AresQuarterlyReport0016 | Ares Quarterly Report #0016
-13410 | 51m | Astronaut-Candidate-Training-B-Roll | Astronaut-Candidate-Training-B-Roll
+[SERIES] 13410 | 51m | Astronaut-Candidate-Training-B-Roll | Astronaut-Candidate-Training-B-Roll
 13214 | 43m | Apollo_8_-_Go_For_TLI | Apollo 8: Go For TLI
 12726 | 1h25 | Apollo1216mmOnboardFilm | APOLLO 12 16MM ONBOARD FILM
 12692 | 1h53 | NASA-Orion-Resource-Reel | NASA Orion Resource Reel
@@ -120,7 +113,7 @@
 10785 | 45m | VietnamTheAirWar | Vietnam: The Air War
 10683 | 54m | Apollo1016mmOnboardFilm1 | APOLLO 10 16MM ONBOARD FILM 1
 10482 | 25m | IntheMountainsOfTheMoonApollo15 | Apollo 15: In The Mountains Of The Moon (Part 1)
-10039 | 37m | NasasOrionSpacecraft-MediaB-roll | NASA's Orion Spacecraft - Media B-Roll
+[SERIES] 10039 | 37m | NasasOrionSpacecraft-MediaB-roll | NASA's Orion Spacecraft - Media B-Roll
 10038 | 5m | Apollo11Footage | Apollo 11 footage
 9814 | 27m | APOLLO_16MM_ONBOARD_SELECT_VIEWS_short | APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS: APOLLO 202 TO 17 (SHORT VERSION)
 9806 | 7m | NASA_Launchpad_Eclipse_HD | Launchpad: Solar Eclipses
@@ -153,7 +146,7 @@
 7067 | 21m | Jsc-500Apollo8-goForTli.wmv | JSC-500 Apollo 8-Go For TLI.wmv
 7038 | 6m | OrbitsAndKeplersLaws | Understanding Solar System Dynamics: Orbits and Kepler's Laws
 6786 | 1h29 | Apollo1416mmOnboardFilm | APOLLO 14 16MM ONBOARD FILM
-[LONG] 6743 | 11h27 | apollo-11-mission | Apollo 11 Mission ★ Historic Space Mission footage
+[SERIES,LONG] 6743 | 11h27 | apollo-11-mission | Apollo 11 Mission ★ Historic Space Mission footage
 6648 | 54m | Apollo1016mmOnboardFilm2 | APOLLO 10 16MM ONBOARD FILM 2
 6587 | 10m | matrix-of-a-deepstate-alice-unfolds-mp4-162-gb | Matrix of a Deepstate Alice Unfolds Goyimtv Warning Gray State
 6533 | 5m | OurWorldSleepingOnBoardTheInternationalSpaceStation | Our World: Sleeping On Board the International Space Station
@@ -170,7 +163,6 @@
 5941 | 16m | Nasa_LP | NASA eClips Launchpad
 5920 | 11m | msl20110624b-1280-i | Mars Science Laboratory Curiosity Rover Animation
 5911 | 1h10 | Apollo1616mmOnboardFilm | APOLLO 16 16MM ONBOARD FILM
-5887 | 59m | post49796-tt10150398.mkv | アポロ MY LOVE (Apollo My Love) (1984)
 [SERIES] 5809 | 6m | ISSVideoResourceSoyuz720p | ISS Video Resource Soyuz 720p
 [SERIES,LONG] 5641 | 10h07 | gemini-man-complete-series-1976 | Gemini Man - Complete Series 1976
 5615 | 7m | nasaames-4jsP_bQnLhU | The NASA Hyper-G Competion
@@ -185,12 +177,11 @@
 5370 | 15m | nasaames-Tm_WQIYO2zo | VMS Pre History
 5345 | 9m | nasaames-799PWvvCZms | NASA Ames and the Traveling Space Museum
 5317 | 8m | OrionEft1AnimationWithNarrationNoMusic | Orion EFT1 Animation with Narration No Music
-5283 | 6m | nasaames-ArLEfh8GbEY | Destination Innovation - Episode 1 - Kepler
 5281 | 1h04 | nasaames-en5OObU0ryU | NASA's Kepler Mission Announces Latest Planetary Discovery
 5225 | 15m | Apollo0616mmOnboardFilm5 | APOLLO 06 16MM ONBOARD FILM 5
 [SERIES] 5225 | 25m | ISSVideoResourceScience720p | ISS Video Resource Science 720p
-5211 | 52m | 170003-apparent-alt | Home movie: 170003_apparent_alt: 1940s Northern California landscapes Pitt River to NASA A
-5192 | 6m | Apollo-04_Stage_Separation.mxf | Apollo-04_Stage_Separation.mxf
+[SERIES] 5211 | 52m | 170003-apparent-alt | Home movie: 170003_apparent_alt: 1940s Northern California landscapes Pitt River to NASA A
+[JUNK] 5192 | 6m | Apollo-04_Stage_Separation.mxf | Apollo-04_Stage_Separation.mxf
 5174 | 6m | 2Iq81FqyEOLGgKGqAq0dFG5fPTIjHy | APOLLO 11 LUNAR LANDING & NEIL ARMSTRONG ON THE MOON JULY 16, 1969 (RAW FOOTAGE) 9379
 [LONG] 5160 | 12h53 | MITSTS.050S11 | MIT STS.050 The History of MIT, Spring 2011
 5111 | 9m | AresQuarterlyProgressReport2 | Ares Quarterly Progress Report #2
@@ -206,8 +197,7 @@
 4941 | 1h15 | Apollo0916mmOnboardFilm1 | APOLLO 09 16MM ONBOARD FILM 1
 [SERIES] 4818 | 1h23 | gemini.-1999.1080p.-blu-ray.x-264.-aac-yts.-mx_202202 | Gemini. 1999.1080p. Blu Ray.x 264. AAC [ YTS. MX]
 4748 | 51m | fokker_aircraft_film_dutch | History of Fokker Aircraft Company
-4732 | 15m | 97173_hm_apollo_11 | Home Movie: 97173: Apollo 11
-4673 | 28m | history_of_space_travel_13_apollo_soyuz | History of Space Travel, Episode 13: The Mission of Apollo-Soyuz
+[SERIES] 4732 | 15m | 97173_hm_apollo_11 | Home Movie: 97173: Apollo 11
 4600 | 14m | OurWorldRecyclingOnTheInternationalSpaceStation | Our World: Recycling on the International Space Station
 4590 | 10m | AresQuarterlyProgressReport4 | Ares Quarterly Progress Report #4
 4529 | 6m | MoonShotFootage-Apollo12 | Moon Shot Footage - Apollo 12
@@ -224,10 +214,10 @@
 [SERIES] 4315 | 1h38 | project.-gemini.-2022.720p.-webrip.x-264.-aac-yts.-mx | Project. Gemini. 2022.720p. WEBRip.x 264. AAC [ YTS. MX]
 4296 | 5m | AresQuarterlyProgressReport5 | Ares Quarterly Progress Report #5
 4287 | 5m | AresQuarterlyProgressReport7 | Ares Quarterly Progress Report #7
-4280 | 35m | thomas-and-the-jet-engine-2004-vhs | Thomas & Friends: Thomas & the Jet Engine [2004 VHS]
+[SERIES] 4280 | 35m | thomas-and-the-jet-engine-2004-vhs | Thomas & Friends: Thomas & the Jet Engine [2004 VHS]
 [LONG] 4270 | 4h22 | when-we-left-earth-the-nasa-missions-part-2 | When We Left Earth - The NASA Missions [Complete]
 4249 | 58m | Apollo0916mmOnboardFilm2 | APOLLO 09 16MM ONBOARD FILM 2
-4235 | 5m | Apollo-Saturn_Stage_Separation.mxf | Apollo-Saturn_Stage_Separation.mxf
+[JUNK] 4235 | 5m | Apollo-Saturn_Stage_Separation.mxf | Apollo-Saturn_Stage_Separation.mxf
 4211 | 29m | JSC_852_Building_Toward_New_Heights.wmv | JSC_852_Building_Toward_New_Heights.wmv
 4160 | 5m | AresQuarterlyProgressReport6 | Ares Quarterly Progress Report #6
 4153 | 7m | Apollo0616mmOnboardFilm4 | APOLLO 06 16MM ONBOARD FILM 4
@@ -240,33 +230,28 @@
 3918 | 32m | Sts-135SolidRocketBoosterCameraVideoOfAtlantisLaunch | STS-135: Solid Rocket Booster Camera Video of Atlantis Launch
 3836 | 21m | 30482ManIntoSpacePart1 | " MAN IN SPACE TODAY TOMORROW AND TITAN III " NASA LIFTING BODY DOCUMENTARY Part 1 of 2 30
 3823 | 1h34 | 1940-johnny-apollo-henry-hathaway-vose | 1940 - Johnny Apollo - Henry Hathaway - VOSE
-3823 | 56m | random-tv-the-oddities-mtv-and-nasa-tv-1995 | MTV / Random TV - Oddities: The Maxx (Full Episode WOC) / NASA TV
 3818 | 9m | supernova_II | Supernova II
 3733 | 6m | AresQuarterlyReport13 | Ares Quarterly Report 13
 3719 | 11m | nasa_eclips_071509 | nasa_eclips_071509
 3714 | 33m | international_toys_in_space | International Toys In Space
-3679 | 29m | stand-by-for-action | Stand By For Action! (2001 UK VHS)
+[SERIES] 3679 | 29m | stand-by-for-action | Stand By For Action! (2001 UK VHS)
 3659 | 28m | JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv | JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv
 3600 | 1h32 | VJSC_1425B | Apollo 11 Facts Project: Pre-Launch Activities and Launch
 [SERIES] 3582 | 6m | closing-to-jay-jay-the-jet-plane-first-flights-and-new-friends-2002-vhs_202008 | Closing To Jay Jay The Jet Plane First Flights And New Friends 2002 VHS
-3547 | 36m | episode-06-nasa-hollywood | E06 NASA HOLLYWOOD
 3516 | 17m | DragonLadyTheU-2Tr-1 | Dragon Lady, The: U-2 / TR-1
 3502 | 1h05 | VJSC_1425Q | Apollo 11 Facts: Post Flight Press Conference
 3498 | 5m | AVC-2005-012-1 | The Mars Show
 [SERIES] 3466 | 6m | ISSVideoResourceGroundProcessing720p | ISS Video Resource Ground Processing 720p
 3442 | 27m | youtube-oyfW_3ZDdVU | The Masonic Sun Worshipping Globalist Cult of NASA
 3435 | 9m | nasa-sun-simulator-patent | NASA SUN SIMULATOR PATENT
-[LONG] 3428 | 11h05 | 50-years-nasa | 50 Years Of NASA ★ Historic Space Program footage
+[SERIES,LONG] 3428 | 11h05 | 50-years-nasa | 50 Years Of NASA ★ Historic Space Program footage
 3416 | 1h24 | SpaceShuttleLaunchingOurDreams | Space Shuttle: Launching our Dreams
 3382 | 10m | OrionRe-EntryVideo | Orion Re-Entry Video
-3380 | 1h00 | Jsc2039_sts-115PostFlight.wmv | JSC2039_STS-115 Post Flight.wmv
 3325 | 29m | 51-L_challenger_investigation | STS-51L: Challenger Investigation
 3323 | 5m | 2016-HUNCHCulinaryChallenge | 2016 HUNCH Culinary Challenge
 3243 | 1h14 | iss063m261221939-NASA_SpaceX_Demo2_Douglas_Hurley_Interviews_2020_0501 | iss063m261221939-NASA_SpaceX_Demo2_Douglas_Hurley_Interviews_2020_0501
 3205 | 5m | AstronautSuitDemo | Astronaut Suit Demo
 3201 | 9m | voyager-a_retrospective_1990 | Voyager : A Retrospective
-3198 | 28m | history_of_space_travel_11_apollo_15_nothing_so_hidden | History of Space Travel, Episode 11: Apollo 16, Nothing So Hidden
-3192 | 52m | jsc2021m000138_4k_earth_views_extended_cut_for_earth_day_-2021 | jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021
 3189 | 27m | Apollo11TheEagleHasLanded | Apollo 11 : The Eagle Has Landed
 3176 | 1h15 | 16VRLASatNASAAugmentingReality | 16 VRLA Sat NASA Augmenting Reality
 [LONG] 3167 | 4h25 | VideoFiles2014 | Video Files 2014
@@ -304,18 +289,16 @@
 2719 | 1h26 | biggles-adventures-in-time-1986-hd-sci-fi-family-adv | Biggles Adventures In Time (1986 HD Sci Fi Family Adv)
 2714 | 25m | VietnamPhantomsOfTheSky | Vietnam: Phantoms Of The Sky
 2713 | 9m | ToCatchASpy | To Catch A Spy
-2710 | 5m | LifeOnStationB-Roll | Life On Station B-Roll
+[SERIES] 2710 | 5m | LifeOnStationB-Roll | Life On Station B-Roll
 2658 | 18m | circuits_in_space | Electrical Circuits in Space: The Electrodynamics of the Tethered Satellite
 2653 | 28m | Apollo9SpaceDuetOfSpidergumdrop | Apollo 9 : space duet of SpiderGumdrop
 2653 | 59m | science_seminar_carbon_cc | NASA SMD - Earth's Role in our Carbon Dioxide Future
-2651 | 21m | LaunchpadBernoullisPrincipleOn-boardTheInternationalSpaceStation | Launchpad: Bernoulli's Principle On-Board the International Space Station
 2642 | 27m | gov.archives.arc.649354 | Apollo Soyuz
 [SERIES,LONG] 2639 | 10h12 | apollo-11-iso | Apollo 11 DVD ISO
 2602 | 12m | POTUS_1080HD | A New Era of Innovation and Discovery
 2592 | 14m | the-american-space-station | The American Space Station "Spacelab"
 2563 | 7m | Apollo_Legend_Suicide_Note | Apollo Legend Suicide Note
 2541 | 17m | Apollo11EarthViewFaking | Apollo 11 Earth view faking
-2541 | 1h50 | RNASA2017 | RNASA 2017
 2535 | 5m | mars_the_movie | Mars, The Movie
 [LONG] 2531 | 6h22 | VideoFiles2015 | Video Files 2015
 [LONG] 2521 | 4h59 | Moon_Shot | Moon Shot: The Inside Story of the Apollo Project
@@ -327,7 +310,6 @@
 2453 | 14m | 75362Apollo11MoonLanding | “ AERONAUTICS AND SPACE REPORT APOLLO 11 - MOON LANDING BRIEFING ” 1960s NASA NEWSREEL 753
 2448 | 6m | Sts-134FlightDay11Recap | STS-134 Flight Day 11 Recap
 [LONG] 2433 | 3h02 | nasa_tv-Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon | Restored Apollo 11 Moonwalk - Original NASA EVA Mission Video - Walking on the Moon
-2431 | 5m | NASA_Launchpad_Methane_on_MarsHD | Launchpad: Methane on Mars (Methane on Mars 2.1)
 2419 | 28m | NasaConnect-FunctionsAndStatistics-InternationalSpaceStation-UpToUs | NASA Connect - Functions and Statistics - International Space Station - Up To Us
 2410 | 23m | murphy-brown-s04E11-mission-control | Murphy Brown - S04E11 - Mission Control
 2404 | 5m | Sts-135AtlantisDocksToStation | STS-135: Atlantis Docks to Station
@@ -341,28 +323,26 @@
 2333 | 49m | NasaX_prg-2 | Mars Entry and Descent Landing Instrument
 2332 | 1h33 | thunderbirds-are-go-1966_202306 | Thunderbirds Are Go (1966)
 2330 | 6m | Apollo11 | Apollo 11
-2324 | 50m | Apollo-11_Onboard-Film-Mags_HKGFDEB.mxf | Apollo-11_Onboard-Film-Mags_HKGFDEB.mxf
-2319 | 10m | Apollo-15_Onboard-Film-Mags_EE.mxf | Apollo-15_Onboard-Film-Mags_EE.mxf
+[JUNK] 2324 | 50m | Apollo-11_Onboard-Film-Mags_HKGFDEB.mxf | Apollo-11_Onboard-Film-Mags_HKGFDEB.mxf
+[JUNK] 2319 | 10m | Apollo-15_Onboard-Film-Mags_EE.mxf | Apollo-15_Onboard-Film-Mags_EE.mxf
 2305 | 29m | VabDoorsOpeningWithTimeLapse | VAB Doors Opening with Time Lapse
 2286 | 29m | Jsc-580Apollo16-NothingSoHidden.wmv_417 | JSC-580 Apollo 16 - Nothing So Hidden.wmv
 2282 | 1h23 | VJSC_1425N_Apollo11_F.A.C.T.S._PartN.wmv | VJSC_1425N_Apollo11_F.A.C.T.S._PartN.wmv
-2280 | 59m | Apollo-17_Onboard-Film-Mags_EEtoII.mxf | Apollo-17_Onboard-Film-Mags_EEtoII.mxf
+[JUNK] 2280 | 59m | Apollo-17_Onboard-Film-Mags_EEtoII.mxf | Apollo-17_Onboard-Film-Mags_EEtoII.mxf
 2274 | 28m | JupiterOdyssey | JUPITER ODYSSEY
 2268 | 5m | RW_SpaceWeather_oc | Space Weather
 2246 | 50m | physics_of_toys_in_space | Physics of Toys In Space
 2214 | 14m | missiontothemoonprojectapollo | Mission to the moon [motion picture] : Project Apollo
 2208 | 5m | Speed-of-Sound | Speed of Sound
 2193 | 13m | RealWorldUsingALabOnAChipTechnologyToIdentifyMicroorganisms | Real World: Using a Lab on a Chip Technology to Identify Microorganisms
-2190 | 11m | Apollo-16_Onboard-Film-Mags_AACCN.mxf | Apollo-16_Onboard-Film-Mags_AACCN.mxf
-2183 | 11m | jsc2019m001216_How-We-Are-Going-to-the-Moon_4K | How We Are Going to the Moon - 4K
+[JUNK] 2190 | 11m | Apollo-16_Onboard-Film-Mags_AACCN.mxf | Apollo-16_Onboard-Film-Mags_AACCN.mxf
 2168 | 30m | 2019_1125_interview_with_neil_degrasse_tysons_startalk_radio_1275260 | 2019_1125_Interview_with_Neil_deGrasse_Tyson's_StarTalk_Radio_1275260
-2164 | 52m | Apollo-14_Onboard-Film-Mags_AtoD.mxf | Apollo-14_Onboard-Film-Mags_AtoD.mxf
+[JUNK] 2164 | 52m | Apollo-14_Onboard-Film-Mags_AtoD.mxf | Apollo-14_Onboard-Film-Mags_AtoD.mxf
 2163 | 5m | NasaConnect-Ao-IndigenousAstronomers | NASA Connect - AO - Indigenous Astronomers
 2159 | 7m | WhatIsAPlanet_224 | What is a Planet?
 2154 | 26m | concorde-the-24-hour-world | Concorde - The 24 Hour World
 2149 | 28m | NasaConnect-FestivalOfFlight | NASA Connect - Festival of Flight
-[LONG] 2141 | 3h30 | apollo-legend-channel-archive | Apollo Legend Channel Archive
-2098 | 27m | history_of_space_travel_1_space_shuttle_overview | History Of Space Travel, Episode 1: Space Shuttle Overview
+[SERIES,LONG] 2141 | 3h30 | apollo-legend-channel-archive | Apollo Legend Channel Archive
 [LONG] 2082 | 14h08 | MIT21.A550JS11 | 21A.550J/STS.064J DV Lab: Documenting Science Through Video and New Media, Spring 2011
 2082 | 2h00 | sun-eclips-29-1-1431 | sun-eclips-29-1-1431
 2079 | 14m | Jsc-498FlightOfApollo7.wmv | JSC-498 Flight of Apollo 7.wmv
@@ -373,7 +353,7 @@
 2063 | 8m | NASA-Animations | NASA Animations
 2058 | 28m | 48584NASAViking | NASA VIKING PROGRAM PIONEERING MARS LANDER HISTORIC FILM 48584
 2036 | 28m | debrief_apollo_8 | Debrief Apollo 8
-2035 | 40m | Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf | Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf
+[JUNK] 2035 | 40m | Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf | Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf
 2022 | 1h21 | VJSC_1425L | Apollo 11 Facts: First Moonwalks
 2021 | 55m | AshesoftheColdWar | Ashes of the Cold War
 2017 | 1h59 | projet-blue-beam-rock-sauquere-paul-ponsot-bob-vous-dit-la-verite | PROJET BLUE BEAM – Concu par la NASA – Invités : Roch Sauquere & Paul Ponsot chez « Bob vo
@@ -385,39 +365,35 @@
 1989 | 1h03 | ak14_Mag_Trks___Apollo_11_Earth_Ops2_SOUND | ak14_Mag_Trks___Apollo_11_Earth_Ops2_SOUND
 1985 | 8m | ApolloRobbins_2013G | Apollo Robbins: The art of misdirection
 1951 | 32m | JSC_0457_Apollo4_and_Apollo5_Missions.wmv | JSC_0457_Apollo4_and_Apollo5_Missions.wmv
-1949 | 38m | Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf | Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf
+[JUNK] 1949 | 38m | Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf | Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf
 1944 | 25m | 45224NASATheKnowledgeBank | NASA THE KNOWLEDGE BANK SPACE IN THE 1970s SOLAR RESEARCH 45224
 [LONG] 1928 | 4h55 | PeggyWhitsonEVA-March302017 | Peggy Whitson EVA - March 30, 2017
 1920 | 47m | moon-eclips-muaiqly14-101431 | moon-eclips-muaiqly14-101431
-1911 | 28m | NasaConnect-DancingInTheNightSky | NASA Connect - Dancing In The Night Sky
 1910 | 1h29 | Expedition44ResourceReel | Expedition 44 Resource Reel
 1909 | 29m | MissionOfApollo-soyuz | MISSION OF APOLLO-SOYUZ
 1908 | 6m | Sts-134FlightDay9Recap | STS-134 Flight Day 9 Recap
-1901 | 24m | space_wear | That NASA Show, Episode 2: Space Wear
 1888 | 5m | GMM-10438 | LRO: Mapping Our Future
 1884 | 5m | NASA_Exploration_Exploration_Vehicles_Clip2_HD | Aircraft and Spacecraft Landing Tests
 1882 | 28m | Hq-194_apollo11TheEagleHasLanded2.wmv | HQ-194_Apollo 11 The Eagle Has Landed 2 .wmv
 1877 | 59m | WUSA_20010916_033500_Its_Showtime_at_the_Apollo | It's Showtime at the Apollo : WUSA : September 15, 2001 11:35pm-12:34am EDT
-1873 | 11m | Apollo-11_Onboard-Film-Mags_JIL.mxf | Apollo-11_Onboard-Film-Mags_JIL.mxf
+[JUNK] 1873 | 11m | Apollo-11_Onboard-Film-Mags_JIL.mxf | Apollo-11_Onboard-Film-Mags_JIL.mxf
 1869 | 2h00 | SpaceAccessSociety1996 | Space Access Society 1996
-1859 | 28m | 25_years_of_progress_1_birth_of_nasa | 25 Years of Progress, Episode 1: Birth of Nasa
-1856 | 1h00 | ApolloZero | "Apollo Zero" - Full Documentary (2009) 👨‍🚀
+[SERIES] 1856 | 1h00 | ApolloZero | "Apollo Zero" - Full Documentary (2009) 👨‍🚀
 1849 | 1h33 | project.-gemini.-2022 | Project. Gemini. 2022
-1842 | 13m | Apollo-12_Onboard-Film-Mags_GP.mxf | Apollo-12_Onboard-Film-Mags_GP.mxf
+[JUNK] 1842 | 13m | Apollo-12_Onboard-Film-Mags_GP.mxf | Apollo-12_Onboard-Film-Mags_GP.mxf
 1838 | 1h24 | Apollo_13_FACTS_Part_E | Apollo 13 Facts: Press Conference part E
 1835 | 29m | gov.archives.arc.1154974 | The Mission of Apollo / Soyuz, ca. 1975
 1832 | 6m | GMM-10397 | City and Traffic Timelapses
 1832 | 18m | PostMissionPressConferenceSpaceShuttleDiscoverySTS51ASTS14complete | Post Mission Press Conference Space Shuttle Discovery STS-51A (STS-14) (Complete)
-1828 | 13m | Apollo-16_Onboard-Film-Mags_IIHHMM.mxf | Apollo-16_Onboard-Film-Mags_IIHHMM.mxf
+[JUNK] 1828 | 13m | Apollo-16_Onboard-Film-Mags_IIHHMM.mxf | Apollo-16_Onboard-Film-Mags_IIHHMM.mxf
 1828 | 14m | AresQuarterlyProgressReport12 | Ares Quarterly Progress Report #12
 1821 | 33m | BestOfSTS-51A16mmTransfers | Best Of STS-51A: 16mm Transfers
-1821 | 1h14 | NASAGoingNowhere | "NASA: Going Nowhere Since 1958" (2019) 👨‍🚀
+[SERIES] 1821 | 1h14 | NASAGoingNowhere | "NASA: Going Nowhere Since 1958" (2019) 👨‍🚀
 1815 | 7m | NASA_Launchpad_Bernoullis_Principle_HD | Launchpad: Bernoulli's Principle On-Board the International Space Station
 1809 | 28m | 34062Apollo13HoustonWeHaveAProblem | HISTORIC NASA FILM APOLLO 13 "HOUSTON WE HAVE A PROBLEM" 34062
 1807 | 8m | ConstellationLaunchingTheProgram | Constellation: Launching the Program
 [LONG] 1806 | 3h31 | HubbleVideoResourceReel | Hubble Video Resource Reel
 1801 | 34m | TourOfTheElectromagneticSpectrum | Tour of the Electromagnetic Spectrum
-1794 | 28m | NasaConnect-TheVenusTransit | NASA Connect - The Venus Transit
 1787 | 24m | 72912Apollo11EagleHasLandedRevised | APOLLO 11 LUNAR MISSION NASA HISTORIC FILM "THE EAGLE HAS LANDED" 72912
 1783 | 7m | NasaConnect-Ao-Archeoastronomy | NASA Connect - AO - Archeoastronomy
 1780 | 6m | NASA_Aeronautics_Design_Tech_Clip38_HD | Unmanned Air Vehicles (UAV) - How They Work and Why They Are Useful
@@ -428,44 +404,40 @@
 1763 | 1h01 | Apollo_13_Part_C | Apollo 13 Facts: Recovery part C
 1755 | 11m | LaunchAmerica-OpeningVideo | Launch America - Opening Video
 1752 | 14m | 76474NASAHighlights1967 | NASA HIGHLIGHTS OF 1967 NEWSREEL SATURN V ROCKET 76474
-1752 | 57m | Apollo-10_Onboard-Film-Mags_AABJFGHW.mxf | Apollo-10_Onboard-Film-Mags_AABJFGHW.mxf
+[JUNK] 1752 | 57m | Apollo-10_Onboard-Film-Mags_AABJFGHW.mxf | Apollo-10_Onboard-Film-Mags_AABJFGHW.mxf
 1750 | 5m | NasaConnect-Fof-Rlvs | NASA Connect - FoF - RLVs
 1748 | 17m | focusonthepeacecorpsamericanswhoserve | Frontiers, 1965--the sky above (Project Gemini) and the sea below (Sea Lab II) (Motion pic
 1742 | 1h34 | space-station-76 | Space Station 76
-1733 | 11m | Apollo-11_Onboard-Film-Mags_MAC.mxf | Apollo-11_Onboard-Film-Mags_MAC.mxf
+[JUNK] 1733 | 11m | Apollo-11_Onboard-Film-Mags_MAC.mxf | Apollo-11_Onboard-Film-Mags_MAC.mxf
 1728 | 1h03 | JSC-1592A_Apollo_1_FACTS.wmv | JSC-1592A_Apollo_1_FACTS.wmv
 1722 | 21m | NASASpacesuitDevelopment | NASA Spacesuit Development
 1710 | 45m | ISSEarthviews | ISS Earthviews
 1706 | 1h24 | VJSC_1425A | Apollo 11 Facts Project: Prelaunch Press Conference/EVA Training
 1695 | 2h33 | CineSpace-2015 | CineSpace 2015
 1693 | 56m | NasaWhyFiles-TheCaseOfTheElectricalMystery | NASA Why? Files - The Case of the Electrical Mystery
-1684 | 52m | jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition | jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition
 1683 | 25m | Jsc-519Apollo10-toSortOutTheUnknowns.wmv | JSC-519 Apollo 10-To Sort Out the Unknowns.wmv
 1681 | 7m | NASA_Science_Earth_Clip1_HD | Global Warming - How Humans are Affecting Our Planet
 1674 | 6m | NasaConnect-Vt-Parallax | NASA Connect - VT - Parallax
-1674 | 28m | history_of_space_travel_9_debriefing_apollo_8 | History of Space Travel, Episode 9: Debrief Apollo 8
 1670 | 28m | NasaConnect-AncientObservatoriesTimelessKnowledge | NASA Connect - Ancient Observatories: Timeless Knowledge
 1666 | 29m | NasaConnect-PlaneWeather | NASA Connect - Plane Weather
 1665 | 56m | NasaSciFiles-TheCaseOfTheGalacticVacation | NASA SCI Files - The Case of the Galactic Vacation
 1661 | 8m | NasaConnect-Sf-NasaAirportSimulator | NASA Connect - SF - NASA Airport Simulator
 1658 | 29m | Jsc-572Apollo15-InTheMountainsOfTheMoon | JSC-572 Apollo 15- In the Mountains of the Moon
-1658 | 2h02 | jsc2019m000727_xEMU_NextGenerationSpacesuitResourceReel | jsc2019m000727_xEMU_NextGenerationSpacesuitResourceReel
 1646 | 6m | 8k_ISS_flythru_to_cupola | 8k_ISS_flythru_to_cupola
 1646 | 10m | DC-X_Future_is_Now | DC-X - The Future is Now!
 1645 | 7m | JfkAndApollo | JFK and the Apollo Program
 1645 | 28m | NasaConnect-GoodStress | NASA Connect - Good Stress
 1641 | 39m | vintage-vhs-jay-jay-the-jet-plane-fun-to-learn | [Vintage VHS] Jay Jay the Jet Plane: Fun To Learn
-1636 | 45m | Apollo-17_Onboard-Film-Mags_PBBQ.mxf | Apollo-17_Onboard-Film-Mags_PBBQ.mxf
+[JUNK] 1636 | 45m | Apollo-17_Onboard-Film-Mags_PBBQ.mxf | Apollo-17_Onboard-Film-Mags_PBBQ.mxf
 1632 | 21m | Apollo8GoForTli | Apollo 8 : Go for TLI
 1627 | 28m | Jsc-536_apollo12PinpointForScience.wmv | JSC-536_Apollo 12 Pinpoint For Science .wmv
 1625 | 27m | origins_of_life_on_earth | NASA Biology: On Earth and in Space - Origins Of Life On Earth
 1616 | 7m | NasaConnect-Ao-MayanAstronomy | NASA Connect - AO - Mayan Astronomy
 1610 | 6m | NASA_Launchpad_Finding_ET_HD | Launchpad: Methane - An Indicator for Life? (Methane4)
-1596 | 9m | Apollo-17_Onboard-Film-Mags_FF.mxf | Apollo-17_Onboard-Film-Mags_FF.mxf
+[JUNK] 1596 | 9m | Apollo-17_Onboard-Film-Mags_FF.mxf | Apollo-17_Onboard-Film-Mags_FF.mxf
 [SERIES] 1596 | 10m | opening-to-stuart-little-2-2002-vhs-true-hq_202302 | Opening to Stuart Little 2 2002 VHS [True HQ]
-1587 | 11m | NASA-CantLeaveLowEarthOrbit | "NASA Admits We Can't Leave Low Earth Orbit" (2017) 👨‍🚀
+[SERIES] 1587 | 11m | NASA-CantLeaveLowEarthOrbit | "NASA Admits We Can't Leave Low Earth Orbit" (2017) 👨‍🚀
 1587 | 23m | history_of_flight_mans_reach | History of Flight: A Man's Reach Should Exceed His Grasp
-1575 | 7m | NasaConnect-Crash-AldfTesting | NASA Connect - Crash - ALDF Testing
 1570 | 50m | NASA_-_The_First_25_Years_-_Good_Times_Home_Video_1987_VHSRip | NASA - The First 25 Years - Good Times Home Video
 1565 | 1h00 | samacebacon_gmail_JETS | JETS (VHS)
 1564 | 1h28 | WasItOnlyAPaperMoonApolloHoaxJamesM.Collier1997 | Was It Only A Paper Moon ( Apollo Hoax) ( James M. Collier) ( 1997)
@@ -473,20 +445,17 @@
 1547 | 29m | JSC315_Fly_Me_To_The_Moon_And_Back.wmv | JSC315_Fly_Me_To_The_Moon_And_Back.wmv
 1546 | 5m | NASA_Launchpad_Perigee_HD | Launchpad: Moon Magic (Apogee 5)
 1543 | 10m | MoonLandingHoaxApollo11WalterCronkiteAdmitsApolloIswaltDisney | Moon Landing Hoax Apollo 11 : Walter Cronkite Admits Apollo is "Walt Disney Bullshit Moon 
-1537 | 28m | history_of_space_travel_8_legacy_of_gemini | History Of Space Travel, Episode 8: Legacy of Gemini
 1536 | 6m | JSC272_Lunar_Space_Suits.wmv | JSC272_Lunar_Space_Suits.wmv
 1535 | 1h44 | youtube-lvAILTYegVI | Jules Naudet's WTC 9/11 Footage -- Poor Quality VHS Tape, Largely Watermarked (Recut & Enh
 1533 | 7m | NASA-VanAllenRadiationBelts | "Orion engineer: Kelly Smith admits NASA cannot pass the Van Allen Radiation Belts" (2014)
-1529 | 5m | NASA_Aeronautics_Design_Technology_Clip15_HD | US Standard System of Measurement v. Decimal System
-[LONG] 1526 | 17h12 | NASABlueBeamProject | "The NASA Blue Beam Project" (2020) 🌎
+[SERIES,LONG] 1526 | 17h12 | NASABlueBeamProject | "The NASA Blue Beam Project" (2020) 🌎
 [LONG] 1526 | 22h57 | Week-of-May-8-2017 | Week of May 8, 2017
 1519 | 28m | JSC603_Apollo17_On_the_Shoulders_of_Giants.wmv | JSC603_Apollo17_On_the_Shoulders_of_Giants.wmv
 1515 | 33m | airForceMissleTestCenterFootage | [Air Force Missle Test Center Footage]
 1513 | 11m | international_space_station_overview | International Space Station Overview
 1506 | 14m | u2-in-space-and-on-tour-with-nasa-ciHVOGCHpNE | U2 in Space and On Tour with NASA
 1502 | 26m | this_is_mission_control | This Is Mission Control
-1500 | 1h07 | JohnsonSpaceCenterVideoB-Roll | Johnson Space Center Video B-Roll
-1494 | 28m | NasaDestinationTomorrow-Episode15 | NASA Destination Tomorrow - Episode 15
+[SERIES] 1500 | 1h07 | JohnsonSpaceCenterVideoB-Roll | Johnson Space Center Video B-Roll
 1493 | 30m | ak13_Mag_Trks___Apollo_11_Earth_Ops | ak13_Mag_Trks___Apollo_11_Earth_Ops
 1492 | 2h48 | ISS-Veggie | ISS Veggie
 1483 | 1h17 | VJSC_1425D | Apollo 11 Facts Project: Spacecraft Retrieval and the Crew in the Anti-Contamination Chamb
@@ -501,48 +470,45 @@
 1437 | 19m | T802327-APOLLO-08-16MM-ONBOARD-FILM-MAGS.mp4 | T802327-APOLLO-08-16MM-ONBOARD-FILM-MAGS.mp4
 1427 | 29m | NasaConnect-ShapesOfFlight | NASA Connect - Shapes of Flight
 1424 | 1h29 | VJSC_1425F | Apollo 11 Facts Project: Mission Control During Spacecraft Recovery
-1423 | 53m | Apollo-12_Onboard-Film-Mags_FDMBAC.mxf | Apollo-12_Onboard-Film-Mags_FDMBAC.mxf
-1423 | 1h04 | Apollo-15_Onboard-Film-Mags_AAtoK.mxf | Apollo-15_Onboard-Film-Mags_AAtoK.mxf
+[JUNK] 1423 | 53m | Apollo-12_Onboard-Film-Mags_FDMBAC.mxf | Apollo-12_Onboard-Film-Mags_FDMBAC.mxf
+[JUNK] 1423 | 1h04 | Apollo-15_Onboard-Film-Mags_AAtoK.mxf | Apollo-15_Onboard-Film-Mags_AAtoK.mxf
 1419 | 8m | bliptv-20131012-015534-AndreJaxon-RapCriticReviewsGasPedalBySageTheGeminiFeatIamSu606 | Rap Critic Reviews: "Gas Pedal" by Sage the Gemini feat. IamSu
-1415 | 41m | Apollo-06_Spacecraft_Window.mxf | Apollo-06_Spacecraft_Window.mxf
+[JUNK] 1415 | 41m | Apollo-06_Spacecraft_Window.mxf | Apollo-06_Spacecraft_Window.mxf
 1412 | 27m | aeronautics_flying_machines | Aeronautics - Flying Machines
 1407 | 9m | nasa_tv-Expedition_51-52_Launches_to_the_International_Space_Station | Expedition 51-52 Launches to the International Space Station
-1406 | 1h04 | Apollo-16_Onboard-Film-Mags_NtoGG.mxf | Apollo-16_Onboard-Film-Mags_NtoGG.mxf
+[JUNK] 1406 | 1h04 | Apollo-16_Onboard-Film-Mags_NtoGG.mxf | Apollo-16_Onboard-Film-Mags_NtoGG.mxf
 1406 | 28m | Apollo16NothingSoHidden | Apollo 16 : Nothing So Hidden
 [LONG] 1402 | 5h46 | ISS-Downlink-Video_VIEWS-OF-CREW-DRAGON | ISS-Downlink-Video_VIEWS-OF-CREW-DRAGON
-1395 | 18m | Apollo-17_Onboard-Film-Mags_OFF.mxf | Apollo-17_Onboard-Film-Mags_OFF.mxf
-1394 | 15m | 098945 | [Home movie: 098945: Michigan scenes and Apollo 10 and Apollo 11 on TV]
-1393 | 1h03 | Apollo-12_Onboard-Film-Mags_LNKEOH.mxf | Apollo-12_Onboard-Film-Mags_LNKEOH.mxf
+[JUNK] 1395 | 18m | Apollo-17_Onboard-Film-Mags_OFF.mxf | Apollo-17_Onboard-Film-Mags_OFF.mxf
+[SERIES] 1394 | 15m | 098945 | [Home movie: 098945: Michigan scenes and Apollo 10 and Apollo 11 on TV]
+[JUNK] 1393 | 1h03 | Apollo-12_Onboard-Film-Mags_LNKEOH.mxf | Apollo-12_Onboard-Film-Mags_LNKEOH.mxf
 1390 | 11m | NASA_Space_Operations_Launch_Services_Clip14_HD | Food for a Mars Mission
-1387 | 1h02 | Apollo-10_Onboard-Film-Mags_KDCALIVY.mxf | Apollo-10_Onboard-Film-Mags_KDCALIVY.mxf
+[JUNK] 1387 | 1h02 | Apollo-10_Onboard-Film-Mags_KDCALIVY.mxf | Apollo-10_Onboard-Film-Mags_KDCALIVY.mxf
 [LONG] 1387 | 16h51 | VWR201800683RUEVA22DL4GMT156746641A | NASA ISS Russian EVA 22 DL-1 thru DL 4
 1382 | 9m | 87174bNASA3ManApolloNextAndSwitchboardInTheSky | NASA 1966 APOLLO 1 MISSION, HL-10 LIFTING BODY, ATS SATELLITE LAUNCH 87174b
 1379 | 14m | 86144NASAFlightCrewSupportDivision | NASA GEMINI & APOLLO PROGRAM ASTRONAUT FLIGHT CREW SUPPORT DIVISION FILM 86144
 1378 | 6m | NasaConnect-Sf-NasaAviationSafetyProgram | NASA Connect - SF - NASA Aviation Safety Program
 1376 | 7m | NASA_Launchpad_LAS_HD | The Launch Abort System and g-Forces
-1371 | 1h58 | EVA_B-Roll | EVA B-Roll
+[SERIES] 1371 | 1h58 | EVA_B-Roll | EVA B-Roll
 1370 | 51m | JSC-1592B_Apollo_1_FACTS.wmv | JSC-1592B_Apollo_1_FACTS.wmv
-1366 | 27m | NasaDestinationTomorrow-Episode16 | NASA Destination Tomorrow - Episode 16
 1364 | 5m | NASA_Science_Earth_Clips34_35_36_HD | Earth System Science
 [LONG] 1360 | 24h29 | NASA_SpaceX_Crew-5_On-Orbit | NASA_SpaceX_Crew-5_On-Orbit
 1359 | 30m | HQ220_Universe_Episode11.wmv | HQ220_Universe_Episode11.wmv
 1354 | 14m | 71182ApolloSaturnTheGiantStep | NASA Historic Film "Apollo / Saturn The Giant Step" 71182
-1352 | 28m | 25_years_of_progress_13_space_shuttle_matures | 25 Years of Progress, Episode 13: Space Shuttle Matures
 1351 | 29m | nasa_images_2 | NASA Images 2
-1348 | 17m | b-roll_sc98_images_of_earth_space_2 | B-Roll of Sc98: Images of Earth and Space II
-1346 | 28m | NasaConnect-MeasurementRatiosAndGraphing321Crash | NASA Connect - Measurement, Ratios, and Graphing: 3,2,1 Crash
+[SERIES] 1348 | 17m | b-roll_sc98_images_of_earth_space_2 | B-Roll of Sc98: Images of Earth and Space II
 1344 | 21m | Apollo-13_TV-Transmission-View-of-moon-and-crew | Apollo-13_TV-Transmission-View-of-moon-and-crew.mov
 1342 | 35m | Jsc-527_apollo11ForAllOfMankind.wmv | JSC-527_Apollo 11 For All of Mankind.wmv
 [LONG] 1333 | 4h39 | Apollo-11-Press-Conference | Apollo-11-Press-Conference
 1332 | 6m | NasaConnect-Ditns-Sun-earthConnection | NASA Connect - DITNS - Sun-Earth Connection
 1329 | 5m | AVC-2003-175-1 | Mars Exploration Rover Launches: Tracker camera view
 1327 | 29m | Jsc-563Apollo14-MissionToFraMauro.wmv | JSC-563 Apollo 14 - Mission to Fra Mauro.wmv
-1325 | 59m | Apollo-Saturn_Onboard_Panels.mxf | Apollo-Saturn_Onboard_Panels.mxf
+[JUNK] 1325 | 59m | Apollo-Saturn_Onboard_Panels.mxf | Apollo-Saturn_Onboard_Panels.mxf
 1325 | 10m | SVS-110 | Images of Earth and Space: Supercomputing 96
 1323 | 7m | NasaConnect-Pw-Meteorology | NASA Connect - PW - Meteorology
 1323 | 5m | NasaConnect-Ve-Systems | NASA Connect - VE - Systems
 1322 | 2h09 | Geminiliendres | Gemini force
-1314 | 6m | NASA-MoonTravelTechnologyDestroyed | "NASA Engineer: Don Pettit Says NASA Destroyed Technology For Moon Travel" (2016) 👨‍🚀
+[SERIES] 1314 | 6m | NASA-MoonTravelTechnologyDestroyed | "NASA Engineer: Don Pettit Says NASA Destroyed Technology For Moon Travel" (2016) 👨‍🚀
 [LONG] 1312 | 4h33 | Thunderbirds-Super-Space-Theater-Collection-VHS | Thunderbirds Super Space Theater Collection VHS
 1309 | 5m | Sts-135FlightDay1Recap | STS-135 Flight Day 1 Recap
 1307 | 20m | Apollo-13_TV-Transmission-LM-Rendezvous-and-Docking | Apollo-13_TV-Transmission-LM-Rendezvous-and-Docking.mov
@@ -550,10 +516,9 @@
 1307 | 28m | nasa_images_1 | Nasa Images 1
 1305 | 12m | IA_35000471N | [Dyer: Western Stock Airplane]
 1305 | 28m | x-plane_generation | NASA CONNECT: Proportionality, The X-Plane Generation
-1303 | 1h37 | thunderbirds-volume-13-1987-uk-vhs | Thunderbirds Volume 13 (1987 UK VHS)
+[SERIES] 1303 | 1h37 | thunderbirds-volume-13-1987-uk-vhs | Thunderbirds Volume 13 (1987 UK VHS)
 1301 | 20m | space_basics_5-8 | Liftoff to learning : Space basics.
 1300 | 10m | JSC637_Spaceship_Skylab_Wings_of_Discovery.wmv | JSC637_Spaceship_Skylab_Wings_of_Discovery.wmv
-1300 | 6m | NasaConnect-Watmtg-Microgravity | NASA Connect - WATMTG - Microgravity
 1297 | 1h28 | gemini-prophecies-v-2 | Gemini Prophecies dubbed in English
 1294 | 7m | NasaConnect-Fof-LaunchGravity | NASA Connect - FoF - Launch Gravity
 [LONG] 1293 | 10h08 | TheDarkProphecyTheTrialsOfApollo2AudiobookPart1.3GP | The Dark Prophecy The Trials Of Apollo 2 Audiobook Part 1.3 GP
@@ -562,8 +527,43 @@
 1289 | 2h19 | apollo13pc | Apollo 13 English Subtitles
 1288 | 29m | Jsc-548_apollo13HoustonWeHaveAProblem1.wmv | JSC-548_Apollo 13 Houston We Have A Problem 1.wmv
 1286 | 7m | 71112CanaveralToKennedy | CANAVERAL TO KENNEDY NASA KENNEDY SPACE CENTER HISTORY FILM 71112
-1282 | 29m | Apollo-07_Onboard-Film-Mags_ABKLD.mxf | Apollo-07_Onboard-Film-Mags_ABKLD.mxf
+[JUNK] 1282 | 29m | Apollo-07_Onboard-Film-Mags_ABKLD.mxf | Apollo-07_Onboard-Film-Mags_ABKLD.mxf
 1281 | 16m | IssAnniversary4 | ISS 10th Anniversary 4: Main Program (3 or 3)
 1279 | 59m | ApolloSoyuzTestProjectVideoFile | Apollo Soyuz Test Project Video File
-1278 | 35m | Apollo-08_Onboard-Film-Mags_HIJKQR.mxf | Apollo-08_Onboard-Film-Mags_HIJKQR.mxf
+[JUNK] 1278 | 35m | Apollo-08_Onboard-Film-Mags_HIJKQR.mxf | Apollo-08_Onboard-Film-Mags_HIJKQR.mxf
 1275 | 54m | VJSC_1413_STS62_Mission_Highlights_Resource_Tape.wmv | VJSC_1413_STS62_Mission_Highlights_Resource_Tape.wmv
+1266 | 9m | NasaConnect-Ht-Archaeologists | NASA Connect - HT - Archaeologists
+1265 | 2h02 | IssAnniversary | The International Space Station's 10th Anniversary Video
+1265 | 1h50 | apollo-kubrick-und-der-mond-robert-stein_202401 | Apollo, Kubrick und der Mond
+1263 | 1h35 | Sun-Eclips-29-01-1431 | Sun-Eclips-29-01-1431
+1262 | 29m | Expedition33_Suni_Williams_ISS_Tour_November_2012 | Expedition33_Suni_Williams_ISS_Tour_November_2012
+1258 | 2h12 | ISS-Downlink-Video-of-Hurricane-Dorian | ISS-Downlink-Video-of-Hurricane-Dorian
+1257 | 17m | LaunchpadSurfaceTensionOn-boardTheInternationalSpaceStation | Launchpad: Surface Tension On-Board the International Space Station
+1257 | 28m | apollo_14_mission_to_fra_mauro | Apollo 14 : mission to Fra Mauro
+1253 | 5m | NASA_Aeronautics_Green_Clip1_HD | How the Electric Car Gets its Power
+1251 | 7m | Technetium_Mission_Control_Video | Mission Control Music Video
+1249 | 24m | NASA_360_11_HD | NASA 360: NASA and Pro Athletes
+1247 | 28m | 34052EagleHasLandedTheFlightOfApollo11 | " THE EAGLE HAS LANDED " NASA APOLLO 11 LUNAR LANDING & FIRST STEPS ON MOON JULY 20, 1969 
+1247 | 17m | sts134-the-final-countdown-w2JC775S1hE | STS-134: The Final Countdown
+1241 | 5m | NasaConnect-Fofe-DesigningAircraft | NASA Connect - FOFE - Designing Aircraft
+1232 | 16m | SpaceShuttleAtlantisRetrospective | Space Shuttle Atlantis Retrospective
+1228 | 6m | ShuttleShowcaseSts-1 | Shuttle Showcase: STS-1
+1224 | 1h23 | Apollo11PressConference | Apollo 11 press conference
+1222 | 29m | proud_conquest_gemini_vi_vii | Proud Conquest : Gemini VI and VII
+1220 | 28m | NasaConnect-WorldSpaceCongress | NASA Connect - World Space Congress
+1213 | 6m | NASA_Exploration_Lunar_Habitat_Clip4_HD | Protective Materials for Spacecrafts
+1205 | 37m | JSC627_Skylab_The_2nd_Manned_Mission_A_Scientific_Harvest.wmv | JSC627_Skylab_The_2nd_Manned_Mission_A_Scientific_Harvest.wmv
+1202 | 46m | Apollo-soyuzTestProjectFacts | Apollo-Soyuz Test Project Facts
+1201 | 5m | OW-Digging_Moon_Dirt | Digging in Moon Dirt
+[LONG] 1193 | 4h30 | Christina-Koch_NBL-Training_January-17-2019 | Christina-Koch_NBL-Training_January-17-2019
+1188 | 22m | 27434NASADroneRPVTestsVwr | 1970s NASA RADIO CONTROLLED DRONE & REMOTELY PILOTED VEHICLE TESTS 27434
+[SERIES] 1187 | 30m | EVALessonsLearned720p | EVA Lessons Learned 720p
+1179 | 44m | Artemis-All-Access | Artemis-All-Access
+1177 | 24m | 432867main_NASA360-0215 | NASA 360: NASA and Future of Aeronautics
+1173 | 6m | Apollo20CaseAlienMonaLisa360p | Apollo 20 Case Alien Mona Lisa - P004
+1170 | 24m | Apollo-13_TV-Transmission-Tunnel-Repressurization | Apollo-13_TV-Transmission-Tunnel-Repressurization.mov
+1169 | 1h33 | VJSC_1425C | Apollo 11 Facts Project: Tracking
+1165 | 14m | return_to_space | Return To Space: STS-26
+1162 | 1h10 | 08-21-2017_Solar-Eclipse | 08-21-2017 - Solar Eclipse
+1162 | 2h48 | T4P19news | Denver Area News (1990s)
+1160 | 27m | gov.archives.arc.54831 | SPACE SHUTTLE - MISSION TO THE FUTURE

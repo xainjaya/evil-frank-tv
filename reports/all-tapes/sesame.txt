@@ -1,4 +1,4 @@
-# Ch 7 Classic Sesame Street (sesame): 53 tapes
+# Ch 7 Classic Sesame Street (sesame): 39 tapes
 # [flags] views | length | archive id | title
 6094 | 29m | sesame-songs-dance-along-1990 | Sesame Songs - Dance Along (1990) VHS
 [LONG] 4900 | 16h39 | sesame-street-series | Sesame Street Series
@@ -9,7 +9,7 @@
 2172 | 28m | my-sesame-street-home-video-the-best-of-ernie-and-bert-1988 | My Sesame Street Home Video: The Best of Ernie and Bert (1988) VHS
 2059 | 28m | sesame-songs-sing-hoot-and-howl-1991 | Sesame Songs: Sing, Hoot and Howl (1991) VHS
 2055 | 31m | my-sesame-street-home-video-learning-to-add-and-subtract-1987 | My Sesame Street Home Video - Learning to Add and Subtract (1987) VHS
-[LONG] 1903 | 6h04 | the_letter_people | The Letter People ★ A Sesame Street-like children's literacy program from PBS - with MKV
+[SERIES,LONG] 1903 | 6h04 | the_letter_people | The Letter People ★ A Sesame Street-like children's literacy program from PBS - with MKV
 1787 | 24m | start-to-read-ernies-big-mess-1987 | Sesame Street: Start to Read - Ernie's Big Mess (1987) VHS
 1751 | 29m | videoplayback-2021-08-17-t-153159.703 | My Sesame Street Home Video - Getting Ready to Read
 1436 | 27m | start-to-read-ernies-little-lie-1991 | Sesame Street: Start to Read - Ernie's Little Lie (1991) VHS
@@ -23,33 +23,19 @@
 1016 | 29m | videoplayback-2021-07-31-t-153836.002-online-video-cutter.com | My Sesame Street Home Video - Learning To Add & Subtract
 916 | 22m | videoplayback-2021-07-30-t-200954.682 | Sesame Street Start-to-Read Video - I Want To Go Home! & Other Stories
 822 | 23m | sesame-street-visits-the-firehouse-1990-VHS | Sesame Street: Visits the Firehouse (1990) VHS
-524 | 27m | my-video-0002 | Sesame Street Start to Read Video: Ernie's Little Lie and Other Stories (1991 VHS)
+[SERIES] 524 | 27m | my-video-0002 | Sesame Street Start to Read Video: Ernie's Little Lie and Other Stories (1991 VHS)
 [LONG] 362 | 3h21 | sesame-street-learning-to-add-and-subtract-1987 | 1987 Videos
-248 | 58m | sesame-street-episode-3006 | Sesame Street - Episode 3006
 228 | 48m | a-special-sesame-street-christmas-1978 | A Special Sesame Street Christmas 1978
-225 | 34m | videoplayback_20260517_2104 | My Sesame Street Home Video - Getting Ready to Read (1986 VHS)
+[SERIES] 225 | 34m | videoplayback_20260517_2104 | My Sesame Street Home Video - Getting Ready to Read (1986 VHS)
 210 | 21m | sesame-street-3003-street-scene | Sesame Street 3003 Street Scene
 191 | 30m | my-sesame-street-home-video-learning-to-add-subtract-disney-version_202504 | My Sesame Street Home Video Learning To Add & Subtract (Disney Version)
-183 | 59m | sesame-street-episode-0431-luis-susan-and-the-kids-work-together-to-clean-the-street | Classic Sesame Street - Episode 0431
 180 | 38m | sesame-street-home-video-visits-the-hospital-1990 | Sesame Street Home Video: Visits the Hospital (1990)
 178 | 59m | GettingReadyToRead2025VHS | My Sesame Street Home Video: Getting Ready To Read
-170 | 58m | sesame-street-season-1-episode-1-gordon-introduces-sally-to-sesame-street-november-10-1969 | Sesame Street Episode 0001
 157 | 29m | my-sesame-street-home-video-getting-ready-to-read-disney-version | My Sesame Street Home Video Getting Ready To Read (Disney Version)
-151 | 59m | sesame-street-season-1-episode-2-oscar-decides-to-leave-sesame-street-november-11-1969 | Sesame Street Episode 0002
 144 | 30m | sesame-street-learning-about-numbers-1986 | Sesame Street: Learning About Numbers (1986)
-141 | 58m | sesame-street-season-15-episode-1839-the-adults-explain-mr.-hoopers-death-to-big | Sesame Street Episode 1839 (Original PBS TV Broadcast)
-133 | 58m | sesame-street-season-10-episode-1255-big-birds-tonsils-are-removed-march-2-1979 | Sesame Street Episode 1255 (Original PBS TV Broadcast)
-122 | 1h00 | sesame-street-learning-about-letters-getting-ready-to-read-1987-uk-vhs | Sesame Street - Learning About Letters & Getting Ready To Read (1987 UK VHS)
-118 | 58m | sesame-street-season-19-episode-2356-gordon-brings-elmo-and-miles-to-the-zoo-november-16-1987 | Sesame Street Episode 2356 (Original PBS TV Broadcast)
-109 | 58m | sesame-street-season-23-episode-2955-telly-doesnt-want-to-give-up-his-blanket-february-28-1992 | Sesame Street Episode 2955 (Original PBS TV Broadcast)
-97 | 15m | sesame-street-wicked-witch-scenes-from-episode-847-1976 | Sesame Street Wicked Witch Scenes From Episode 847 (1976)
-86 | 58m | sesame-street-season-23-episode-2909-baby-bear-tries-to-hide-from-goldilocks-december-26-1991 | Sesame Street Episode 2909 (Original PBS TV Broadcast)
-85 | 29m | my-sesame-street-home-video-getting-ready-to-read-1986-vhs | My Sesame Street Home Video: Getting Ready to Read (1986, VHS)
-82 | 58m | videoplayback_20260520_1312 | Sesame Street - Episode 0001 - Gordon introduces Sally to Sesame Street
-74 | 58m | sesame-street-season-1-episode-1-gordon-introduces-sally-to-sesame-street-november-10-1969_202607 | Sesame Street Episode 1
-74 | 59m | sesame-street-season-5-episode-585-sam-the-robot-talks-to-a-mailbox-and-snuffys- | Sesame Street Episode 585
+[SERIES] 122 | 1h00 | sesame-street-learning-about-letters-getting-ready-to-read-1987-uk-vhs | Sesame Street - Learning About Letters & Getting Ready To Read (1987 UK VHS)
+[SERIES] 85 | 29m | my-sesame-street-home-video-getting-ready-to-read-1986-vhs | My Sesame Street Home Video: Getting Ready to Read (1986, VHS)
 67 | 34m | my-sesame-street-home-video-getting-ready-to-read-1986_20260815 | My Sesame Street Home Video: Getting Ready to Read (1986)
-54 | 30m | my-sesame-street-home-video-learning-to-add-and-subtract-1987-vhs | My Sesame Street Home Video: Learning to Add and Subtract (1987, VHS)
-45 | 59m | sesame-street-season-1-episode-2-oscar-decides-to-leave-sesame-street-november-11-1969_202607 | Sesame Street Episode 2
-31 | 29m | my-sesame-street-home-video-getting-ready-to-read-1986-vhs-child | My Sesame Street Home Video: Getting Ready to Read (1986, VHS)
-0 | 1h00 | sesame-street-learn-to-read-abc-1991-uk-vhs | Sesame Street - Learn To Read, ABC (1991 UK VHS)
+[SERIES] 54 | 30m | my-sesame-street-home-video-learning-to-add-and-subtract-1987-vhs | My Sesame Street Home Video: Learning to Add and Subtract (1987, VHS)
+[SERIES] 31 | 29m | my-sesame-street-home-video-getting-ready-to-read-1986-vhs-child | My Sesame Street Home Video: Getting Ready to Read (1986, VHS)
+[SERIES] 0 | 1h00 | sesame-street-learn-to-read-abc-1991-uk-vhs | Sesame Street - Learn To Read, ABC (1991 UK VHS)

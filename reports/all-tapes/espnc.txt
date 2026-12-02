@@ -1,4 +1,4 @@
-# Ch 100 ESPN Classic & Sports (espnc): 303 tapes
+# Ch 90 ESPN Classic & Sports (espnc): 303 tapes
 # [flags] views | length | archive id | title
 [LONG] 215138 | 25h31 | wwf-1999-complete-collection | noitcelloC etelpmoC FWW 9991
 [LONG] 140725 | 39h30 | WAR-2000 | WAR - 2000
@@ -47,7 +47,7 @@
 [LONG] 18397 | 38h15 | 1998-11-02 | WAR - 1998
 [LONG] 17998 | 22h10 | re-c-dub-1996-complete | RE-C-DUB 1996 (Complete)
 [LONG] 17639 | 3h51 | 2017.03.08-ucl-r-16-g-2-barcelona-psg-6-2 | UEFA Champions League - Barcelona vs PSG 6-1 - 2017.03.08 - FULL MATCH UHD 4k
-17347 | 1h13 | foxy-oil-wrestling-1987 | Foxy Oil Wrestling (1987)
+[JUNK] 17347 | 1h13 | foxy-oil-wrestling-1987 | Foxy Oil Wrestling (1987)
 16723 | 2h48 | holandavsargentina2022 | 2022 - Países Bajos vs Argentina - Cuartos de Final Mundial Catar 2022 - Relato Pablo Gira
 [LONG] 16671 | 38h18 | REDNUHT-1998 | REDNUHT - 1998
 [LONG] 16377 | 35h29 | 1997-07-21 | WAR - 1997
@@ -91,7 +91,7 @@
 [LONG] 9942 | 21h00 | WWFRawIsWar100493.Commericlas | Wrestling VHS blank recording
 9921 | 7m | viva-las-divas-5 | WWE Smackdown Summer Breakout Bikini Contest
 [LONG] 9838 | 22h06 | re-c-dub-1994-complete | RE-C-DUB 1994 (Complete)
-[LONG] 9757 | 3h26 | uwf-international-strongest-legend-vol-1-and-2-1991-1996 | UWFI 1991-1996 U.W.F. International The Strongest Legend Vol. 1 & 2 (60fps)
+[SERIES,LONG] 9757 | 3h26 | uwf-international-strongest-legend-vol-1-and-2-1991-1996 | UWFI 1991-1996 U.W.F. International The Strongest Legend Vol. 1 & 2 (60fps)
 [LONG] 9642 | 3h07 | wwf-backlash-2002 | 2002 hsalkcaB FWW
 9570 | 2h48 | new-japan-vs-all-japan-full-struggle-vol-2 | NJPW New Century Pro-Wres Top Decisive Battle ~ New Japan VS All Japan Full Struggle Vol. 
 [LONG] 9481 | 23h32 | re-c-dub-1998-complete | RE-C-DUB 1998 (Complete)
@@ -101,13 +101,13 @@
 [LONG] 9202 | 19h21 | war-1994_202302 | WAR - 1994
 9150 | 2h51 | new-japan-vs-all-japan-full-struggle-vol-1 | NJPW New Century Pro-Wres Top Decisive Battle ~ New Japan VS All Japan Full Struggle Vol. 
 [LONG] 9042 | 11h47 | all-the-formula-1-races-from-2019 | All the Formula 1 races from 2019.
-9026 | 47m | sports-illustrated-swimsuit-2002-vhs | Sports Illustrated - 2002 Swimsuit Issue Video (VHS)
+[JUNK] 9026 | 47m | sports-illustrated-swimsuit-2002-vhs | Sports Illustrated - 2002 Swimsuit Issue Video (VHS)
 [LONG] 9019 | 27h44 | wwfshows03 | wwfshows03
 8997 | 2h33 | Breakdown_IYH | Breakdown: In Your House (1998) DVD9
 8957 | 2h55 | 1991nfcchampionshipgamedetroitlionsvs.washingtonredskinspt.1convertvideoonline.com | 1991 NFC Championship Game: Detroit Lions vs. Washington Redskins
 8938 | 59m | amy-baxter-vs-sugar-rae-rene-summer-games-foxy-boxing-vhs-rip | Amy Baxter Vs Sugar Rae Rene Summer Games ( Foxy Boxing) VHS Rip
 [LONG] 8653 | 22h44 | re-c-dub-1999-complete | RE-C-DUB 1999 (Complete)
-8634 | 42m | Mud_Wrestling_in_the_Movies | Mud Wrestling in the Movies
+[JUNK] 8634 | 42m | Mud_Wrestling_in_the_Movies | Mud Wrestling in the Movies
 8515 | 1h26 | ecw-dec-17th-1996 | ECW Holiday Hell '96 *RARE*
 [LONG] 8476 | 9h04 | All-the-Formula-1-races-from-2012 | All the Formula 1 races from 2012
 [LONG] 8470 | 52h52 | 1998-09-14 | ORTIN - 1998
@@ -118,11 +118,11 @@
 [LONG] 8096 | 19h09 | 1995-12-18 | WAR - 1995
 [LONG] 8035 | 6h20 | 1986.03.26-njpw-new-japan-vs-u.-w.-f.-5-vs-5-elimination-match | NJPW The History of New Japan VS U.W.F. (1985~1988)
 8011 | 1h01 | wwf-shawn-michaels-best-hits-from-the-heartbreak-kid | Shawn Michaels: Best Hits from the Heartbreak Kid
-7985 | 58m | co-ed-oil-wrestling | Co-Ed Oil Wrestling
+[JUNK] 7985 | 58m | co-ed-oil-wrestling | Co-Ed Oil Wrestling
 7799 | 2h54 | netherlands-v-argentina-astro-uhd | Netherlands x Argentina | 2022 FIFA World Cup Qatar | 4K
 7727 | 2h08 | new-japan-pro-wrestling-vs-uwf-international | NJPW 1995.9.23 & 10.9 New Japan Pro-Wrestling VS U.W.F. International (VPN)
 [LONG] 7568 | 43h23 | Olympics.2012.BBC | Olympics 2012 BBC
-7565 | 1h08 | Mud_Wrestling_on_TV | Mud Wrestling on TV
+[JUNK] 7565 | 1h08 | Mud_Wrestling_on_TV | Mud Wrestling on TV
 [SERIES] 7493 | 1h57 | mci-vs-rma-full-ucl-2023-btsport-1-1080p | Manchester City vs Real Madrid 4-0 UCL 2023 Full Match 1080p
 7415 | 1h44 | liverpoolvsbarcelona2019 | 2019 - Liverpool vs Barcelona - Semifinal Vuelta - Champions League 2018/19
 [LONG] 7408 | 37h37 | 1997-09-01 | ORTIN - 1997
@@ -149,7 +149,7 @@
 [SERIES,LONG] 6423 | 3h09 | itafra09072006ita | Italy vs France Final FIFA World Cup 2006 Full Match 1080p 50fps Italian Commentary
 [LONG] 6392 | 5h04 | recdub-sc2 | 3 WCE Supercards (RE-C-DUB)
 6389 | 1h53 | barcelonapsgchampionsleague2017 | 2016/17 - Barcelona vs PSG - Octavos de Final Vuelta - Champions League 2016/17
-[LONG] 6314 | 4h08 | uwfi-uwf-vs-new-japan-total-war-vol-1 | UWFI 1995-1996 U.W.F. vs New Japan Total War VOL. 1 (60fps)
+[SERIES,LONG] 6314 | 4h08 | uwfi-uwf-vs-new-japan-total-war-vol-1 | UWFI 1995-1996 U.W.F. vs New Japan Total War VOL. 1 (60fps)
 [LONG] 6238 | 21h14 | re-c-dub-1993-complete | RE-C-DUB 1993 (Complete)
 6216 | 57m | 1976.12.09b-njpw-antonio-inoki-vs-willem-ruska | NJPW 1976.12.9~1979.12.13 Different Seed Martial Arts Battles [Antonio Inoki 30th Annivers
 [JUNK] 6215 | 5m | divas-south-of-the-border-25 | Torrie Wilson Playboy Cover Presentation
@@ -166,8 +166,8 @@
 [SERIES,LONG] 5773 | 3h45 | dvd-transfer-2-sbxxxiii | DVD Transfer 2 (Super Bowl XXXIII)
 5736 | 2h21 | ucl-barcelona-vs-chelsea-2011-2012 | UEFA Champions League 2011/2012 — Barcelona [vs] Chelsea
 [LONG] 5719 | 7h53 | big-van-vader-1986-1992-60fps | Big Van Vader 1986~1992 (60fps)
-5659 | 13m | sports-illustrated-swimsuit-2005-bonus-footage-vhs | Sports Illustrated - 2005 Swimsuit Issue Video Bonus Footage (VHS)
-5610 | 1h11 | sports-illustrated-swimsuit-issue-2007 | Sports Illustrated - 2007 Swimsuit Issue Video (VHS)
+[JUNK] 5659 | 13m | sports-illustrated-swimsuit-2005-bonus-footage-vhs | Sports Illustrated - 2005 Swimsuit Issue Video Bonus Footage (VHS)
+[JUNK] 5610 | 1h11 | sports-illustrated-swimsuit-issue-2007 | Sports Illustrated - 2007 Swimsuit Issue Video (VHS)
 [SERIES,LONG] 5523 | 4h09 | dvd-transfer-51 | DVD Transfer 51 (Mid-Late 2000s NFL Films Recordings)
 [SERIES] 5483 | 1h55 | rma-vs-mci-1-1-ucl-2022-23-l-1-btsport-1-eng-1080p | Real Madrid vs Manchester City Champions League 2022/23 Full Match 1080p
 [SERIES,LONG] 5423 | 6h21 | dvd-transfer-63 | DVD Transfer 63 (January 1988 - includes Star Trek; Super Bowl XXII and WAVY newscast)
@@ -181,7 +181,7 @@
 [LONG] 5154 | 14h36 | total-divas-season-3 | Total Divas Season 3
 [SERIES] 5104 | 2h00 | SavageCareer17 | The “Macho Man” Randy Savage WWF Career 28-DVD Bootleg Set Disc 17
 [LONG] 5073 | 6h09 | just-episodes-of-raw | 6 Hours of Monday Night Raw (2004)
-5061 | 47m | si-swimsuit-97-vhs | Sports Illustrated Swimsuit '97 [1997 VHS]
+[JUNK,SERIES] 5061 | 47m | si-swimsuit-97-vhs | Sports Illustrated Swimsuit '97 [1997 VHS]
 4995 | 57m | backyard-brawling-babes-3 | Backyard Brawling Babes 3
 4990 | 1h19 | wwf-mick-foley-hard-knocks-cheap-pops | Mick Foley: Hard Knocks and Cheap Pops
 [LONG] 4989 | 24h25 | wcw-1995_202506 | WCW (1995) **COMPLETE AS OF JULY 1, 2025**
@@ -216,9 +216,9 @@
 [LONG] 4469 | 3h31 | g1-climax-2001 | NJPW G1 CLIMAX 2001
 4465 | 2h50 | super-warrior-in-tokyo-dome-part-1-and-2 | NJPW '92 SUPER WARRIOR IN TOKYO DOME Part 1 & 2 1/4/92
 4429 | 1h41 | realmadridvsbayern2018 | 2018 - Real Madrid vs Bayern Munich - Semifinal Vuelta - Champions League 2017/18 - Relato
-4427 | 22m | oil-wrestling-event-1980 | Oil Wrestling Event (1980)
+[JUNK] 4427 | 22m | oil-wrestling-event-1980 | Oil Wrestling Event (1980)
 [SERIES] 4423 | 1h53 | SavageCareer01 | The “Macho Man” Randy Savage WWF Career 28-DVD Bootleg Set Disc 1
-4422 | 49m | wild-women-wrestling-roulette-program-2 | Wild Women Wrestling Roulette - Program 2
+[JUNK] 4422 | 49m | wild-women-wrestling-roulette-program-2 | Wild Women Wrestling Roulette - Program 2
 [LONG] 4396 | 6h16 | njpw-treasured-new-japan-vs-uwf-1986-1988 | NJPW Treasured: New Japan VS U.W.F. (1986~1988)
 [LONG] 4393 | 41h00 | 1994-01-29 | thgiN yadrutaS gniltserW pihsnoipmahC dlroW - 1994
 [SERIES,LONG] 4386 | 6h21 | dvd-transfer-48 | DVD Transfer 49 (Mostly Early-Mid 1996)
@@ -228,16 +228,16 @@
 4350 | 1h23 | california-girls-1983-full-movie | California Girls ( 1983) Full Movie
 4318 | 2h24 | the-missing-matches-VHS-rips | The World's Greatest Wrestling Series - VHSRips
 [LONG] 4307 | 14h04 | GrandstandBBC20thMay2001 | BBC Sport 2000-01
-4297 | 1h00 | sports-illustrated-1992-behind-the-scenes-the-official-swimsuit-video-vhs | Sports Illustrated - 1992 Behind The Scenes The Official Swimsuit Video (VHS)
+[JUNK] 4297 | 1h00 | sports-illustrated-1992-behind-the-scenes-the-official-swimsuit-video-vhs | Sports Illustrated - 1992 Behind The Scenes The Official Swimsuit Video (VHS)
 [LONG] 4279 | 4h45 | 1998nbafinalsgame6 | 1998 NBA Finals - Game 6 - Chicago Bulls VS Utah Jazz
-4278 | 1h21 | female-mud-wrestling-championships-1981 | Female Mud Wrestling Championships (1981)
+[JUNK] 4278 | 1h21 | female-mud-wrestling-championships-1981 | Female Mud Wrestling Championships (1981)
 [LONG] 4256 | 17h44 | 01.03.01_202301 | REDNUHT - 2001
 [SERIES] 4177 | 2h00 | SavageCareer22 | The “Macho Man” Randy Savage WWF Career 28-DVD Bootleg Set Disc 22
 [LONG] 4176 | 10h30 | wwemisc | wwemisc
 4167 | 58m | hot-combination | Hot Combination (1989)
 [LONG] 4164 | 9h29 | total-divas-season-4 | Total Divas Season 4
 4151 | 2h49 | jul.-09-2000 | JUL. 09, 2000 WCW Pay Per Views COMPLETE 1983 - 2001 Chasing That W
-[LONG] 4135 | 17h34 | wwemainevent01 | wwemainevent01
+[SERIES,LONG] 4135 | 17h34 | wwemainevent01 | wwemainevent01
 [LONG] 4103 | 5h56 | njpw-rare-selection-1986-1988 | NJPW Rare Selection 1986~1988 (Takada IWGP Jr. era, Sagawa Express Cup Tournament)
 4074 | 1h11 | beautiful-wrestlers-down-for-the-count-1984 | Beautiful Wrestlers Down For The Count (1984)
 4045 | 42m | highlights-of-wrestlemania-1985-dn-02 | Highlights Of Wrestlemania 1985 VHS COLISEUM VIDEO WWF
@@ -247,10 +247,10 @@
 [LONG] 3941 | 3h33 | 99-wrestling-world-in-tokyo-dome-part-1-and-2 | NJPW '99 WRESTLING WORLD in TOKYO DOME PART.1 & 2 1/4/99
 [LONG] 3937 | 7h56 | total-divas-season-2 | Total Divas Season 2
 [LONG] 3914 | 35h56 | wweppv02 | wweppv02
-[LONG] 3905 | 9h13 | BLANKVHSRECORDINGSOFFTV | BLANK VHS RECORDING 1989
+[SERIES,LONG] 3905 | 9h13 | BLANKVHSRECORDINGSOFFTV | BLANK VHS RECORDING 1989
 [LONG] 3905 | 8h54 | wweoriginals | wweoriginals
 3903 | 2h34 | re-c-dub-2001-complete | RE-C-DUB 2001 (Complete)
-3877 | 49m | sports-illustrated-1995-swimsuit-video-vhs | Sports Illustrated - 1995 Swimsuit Issue Video (VHS)
+[JUNK] 3877 | 49m | sports-illustrated-1995-swimsuit-video-vhs | Sports Illustrated - 1995 Swimsuit Issue Video (VHS)
 [LONG] 3866 | 3h14 | wwf-december-2000 | WWF December 2000 (Random & Incomplete) (W.O.C)
 [SERIES] 3864 | 2h00 | SavageCareer27 | The “Macho Man” Randy Savage WWF Career 28-DVD Bootleg Set Disc 27
 3864 | 30m | wc1 | NCW Wrestling Challenge #1
@@ -267,8 +267,8 @@
 [LONG] 3723 | 37h02 | 1999-01-07 | REDNUHT - 1999
 3715 | 1h31 | njpw-new-year-pro-wres-special-five-big-special-matches-1-1-84-60fps | NJPW 1984.1.1 New Year Pro-Wres Special: Five Big Special Matches (60fps)
 3686 | 1h46 | 2017.04.23-la-liga-j-33-madrid-vs-barca | La Liga J33 - Real Madrid vs FC Barcelona 2-3 - 2017.04.23.
-[LONG] 3683 | 3h36 | smw-superbowl-of-wrestling-betamax-workprint | SMW Superbowl Of Wrestling ( Betamax Workprint)
-3681 | 15m | oil-wrestling-from-girls-games-of-summer-edited_202304 | Oil Wrestling From Girls Games Of Summer [edited]
+[SERIES,LONG] 3683 | 3h36 | smw-superbowl-of-wrestling-betamax-workprint | SMW Superbowl Of Wrestling ( Betamax Workprint)
+[JUNK] 3681 | 15m | oil-wrestling-from-girls-games-of-summer-edited_202304 | Oil Wrestling From Girls Games Of Summer [edited]
 3654 | 2h08 | nwa-g1-climax-and-nwa-g1-climax-special-world-pro-wrestling | NJPW NWA G1 Climax & NWA G1 Climax SPECIAL ~ World Pro-Wrestling
 3631 | 5m | divas-south-of-the-border-26 | WWE Divas: South Of The Border (Extras)
 3616 | 1h01 | trashy-ladies-wrestling-1987 | Trashy Ladies Wrestling ( 1987)
@@ -280,7 +280,7 @@
 [LONG] 3557 | 4h32 | fighting-spirit-98-hyper-battle-98-and-antonio-inoki-retirement-match-world-pro-wrestling | NJPW Fighting Spirit '98, Hyper Battle '98 & Antonio Inoki Retirement Match ~ World Pro-Wr
 3542 | 1h41 | ucl-chelsea-vs-barcelona-2011-2012 | UEFA Champions League 2011/2012 — Chelsea [vs] Barcelona
 [LONG] 3496 | 3h53 | WorldCup2014.12Final.NetherlandsArgentinaHDUploadedByKarimHassan | World Cup 2014. 12 Final. Netherlands Argentina HD Uploaded By Karim Hassan
-3477 | 42m | sports-illustrated-swimsuit-issue-2001 | Sports Illustrated - 2001 Swimsuit Issue Video (VHS)
+[JUNK] 3477 | 42m | sports-illustrated-swimsuit-issue-2001 | Sports Illustrated - 2001 Swimsuit Issue Video (VHS)
 3473 | 1h55 | ucl-chelsea-vs-barcelona-2005-2006 | UEFA Champions League 2005/2006 — Chelsea [vs] Barcelona
 3463 | 18m | LastNitroSimulcast | Last WCW Nitro Simulcast with WWF Raw
 3460 | 1h58 | holandamexico2014 | 2014 - Holanda vs México - Octavos De Final - Mundial Brasil 2014
@@ -294,7 +294,7 @@
 3361 | 47m | hellcat-female-mud-wrestlers-1983 | Hellcat Female Mud Wrestlers (1983)
 [LONG] 3334 | 18h25 | 1991.01.05 | Orp gniltserW pihsnoipmahC dlroW - 1991
 [LONG] 3325 | 11h30 | approved_match_picks_07_2024 | APPROVED Wrestling Match Pack (July 2024)
-3323 | 56m | sports-illustrated-swimsuit-2005-vhs | Sports Illustrated - 2005 Swimsuit Issue Video (VHS)
+[JUNK] 3323 | 56m | sports-illustrated-swimsuit-2005-vhs | Sports Illustrated - 2005 Swimsuit Issue Video (VHS)
 [LONG] 3320 | 6h01 | 2025-06-27-14-48-47-1 | ABC (September 1, 2011)/Cartoon Network WOC VHS Recording (Pikachusident's Day) (February 
 3316 | 2h43 | jan.-24-1998 | JAN. 24, 1998 WCW Pay Per Views COMPLETE 1983 - 2001 Chasing That W
 3295 | 1h27 | njpw-shogeki-battle-rush-world-pro-wres-special-in-tokyo-dome | NJPW 1996.1.4 Impact Battle Rush! World Pro-Wrestling Special in Tokyo Dome [1.7OA TV] (60

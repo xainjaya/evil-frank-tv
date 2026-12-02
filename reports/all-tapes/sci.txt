@@ -1,4 +1,4 @@
-# Ch 110 Science TV (sci): 455 tapes
+# Ch 100 Science TV (sci): 457 tapes
 # [flags] views | length | archive id | title
 1321675 | 16m | CaseofSp1940 | Case of Spring Fever, A
 [LONG] 419203 | 20h28 | MIT8.01F99 | MIT 8.01 Physics I: Classical Mechanics, Fall 1999
@@ -38,9 +38,7 @@
 [LONG] 50337 | 8h56 | beakmans-world | Beakman's World
 [LONG] 47500 | 19h40 | MIT5.112F05 | MIT 5.112 Principles of Chemical Science, Fall 2005
 [LONG] 47369 | 4h12 | KhanAcademy_Physics | Physics
-[LONG] 47316 | 9h07 | cosmos.-una-odisea-en-el-espacio-tiempo.-1-de-pie-en-la-via-lactea.-latino | Cosmos. Una Odisea En El Espacio Tiempo. Latino
 46614 | 13m | RealWorldCalculatingShuttleLaunchWindows | Real World: Calculating Shuttle Launch Windows
-46587 | 4m | rvb_e34 | Red vs. Blue - Episode 34 - Aftermath, Before Biology
 45700 | 24m | RealWorldNasaAndTheChesapeakeBay | Real World: NASA and the Chesapeake Bay
 45052 | 15m | NASA_Real_World_Centripetal_Force_HD | Real World: Centripetal Force
 43963 | 15m | RealWorldAnalogTestingInExtremeEnvironmentsneemo | Real World: Analog Testing in Extreme Environments (NEEMO)
@@ -64,7 +62,6 @@
 [LONG] 30657 | 19h34 | MIT3.091F04 | MIT 3.091 Introduction to Solid State Chemistry, Fall 2004
 30393 | 11m | NASA_Launchpad_MSL_HD | Launchpad: Curiosity Goes to Mars
 [SERIES,LONG] 30186 | 10h46 | MagicSchoolBusAllEpisodes | Magic School Bus All episodes (from Discovery Education)
-29678 | 23m | BillNyeTheScienceGuyGenesFULLEPISODE | Bill Nye The Science Guy & Genes [ FULL EPISODE ]
 29256 | 49m | viewfromspace | View From Space
 29236 | 15m | ClaudiusMaximus_-_rdex_2010-05-22 | rdex 2010-05-22
 [SERIES,LONG] 29138 | 10h42 | ready-jet-go-the-full-series | Ready Jet Go! - The Full Series
@@ -88,7 +85,7 @@
 20169 | 16m | youtube-5qPoXmc1lqw | Measuring My Vulva!
 [LONG] 19961 | 10h47 | 26_20200309 | The Magic School Bus (46 Episodes)
 [SERIES,LONG] 19628 | 20h28 | mythbusters-season-6 | Mythbusters - Complete Season 6
-19615 | 1h17 | StanDeyo-TheTechnologyOfTheNewWorldOrder | Stan Deyo - The Technology of the New World Order
+[JUNK] 19615 | 1h17 | StanDeyo-TheTechnologyOfTheNewWorldOrder | Stan Deyo - The Technology of the New World Order
 [LONG] 19322 | 33h34 | MIT2.57S12 | MIT 2.57 Nano-to-Micro Transport Processes, Spring 2012
 [LONG] 19294 | 6h34 | MIT8.224S03 | MIT 8.224 Exploring Black Holes: General Relativity & Astrophysics, Spring 2003
 18746 | 30m | coulombs_law | Coulomb's Law
@@ -102,21 +99,19 @@
 [LONG] 16673 | 19h14 | MIT5.111F05 | MIT 5.111 Principles of Chemical Science, Fall 2005
 [LONG] 16614 | 3h18 | open-osmosis-videos-2015-2018 | Open Osmosis Videos (2015-2018)
 [LONG] 16556 | 5h46 | academictorrents_f24122f15283757aa8a9bf9cb638db266273442d | [Coursera] Exploring Quantum Physics
-[LONG] 16430 | 8h01 | planet_earth_3_bbc | Planet Earth III BBC ★ Nature Series with Subtitles and MKV
+[SERIES,LONG] 16430 | 8h01 | planet_earth_3_bbc | Planet Earth III BBC ★ Nature Series with Subtitles and MKV
 [LONG] 16414 | 13h22 | MIT3.021JS12 | MIT 3.021J Introduction to Modeling and Simulation, Spring 2012
 [LONG] 16301 | 8h14 | MITPE.210S07 | MITPE.210S07
 16088 | 9m | NASA_Launchpad_SageIII_HD | Launchpad: SAGE III Goes to the International Space Station
 15929 | 17m | Dayatthe1928 | Day at the River: A Film Lesson in Nature Study, A
 [LONG] 15869 | 33h53 | MIT8.334S14 | MIT 8.334 Statistical Mechanics II: Statistical Physics of Fields, Spring 2014
-[LONG] 15855 | 11h42 | life_on_earth | Life On Earth ★ BBC Nature series - with MKV Files
+[SERIES,LONG] 15855 | 11h42 | life_on_earth | Life On Earth ★ BBC Nature series - with MKV Files
 15683 | 46m | youtube-ojxqYFL7ius | Youtube: ojxqYFL7ius - Columbine Mass Murder : Documentary on the Infamous Incident at Col
-[LONG] 15640 | 9h05 | cosmospaceodyssey.com | Cosmos 1 temporada A Spacetime Odyssey- Dublado
 [LONG] 15468 | 5h47 | academictorrents_5261e17c70036651d1f83a6ca66c399da33bb46e | [Coursera] Exploring Quantum Physics (University of Maryland, College Park) (eqp)
 15415 | 30m | Everyday_Radioactivity | Everyday Radioactivity
 [LONG] 15357 | 31h48 | MIT8.591JF14 | MIT 8.591J Systems Biology, Fall 2014
 [LONG] 15262 | 3h47 | KhanAcademy_CosmologyandAstronomy | Cosmology and Astronomy
-[LONG] 15108 | 6h04 | planet_earth_2_bbc | Planet Earth II BBC ★ Nature Series with Subtitles and MKV
-[LONG] 14865 | 9h03 | the_planets_bbc | The Planets by BBC (1999) ★ Now With Chapters and MKV
+[SERIES,LONG] 15108 | 6h04 | planet_earth_2_bbc | Planet Earth II BBC ★ Nature Series with Subtitles and MKV
 14834 | 20m | Fire1946 | Fire
 [LONG] 14586 | 4h19 | mitoll-pre-7-01-su-20 | MIT OLL: Getting up to Speed in Biology, Summer 2020
 [LONG] 14438 | 10h12 | 1-the-first-contact | ULTRAMAN COSMOS HDremaster
@@ -125,17 +120,15 @@
 [LONG] 13639 | 8h16 | Karl_Westerberg_Physics_Lectures | Karl Westerberg Physics Lectures
 13079 | 33m | GiftofGr1946 | Gift of Green
 12884 | 2h12 | msbraseason3 | The Magic School Bus Rides Again: Season 3 (Complete)
-[LONG] 12866 | 4h53 | private_life_plants | The Private Life of Plants ★ BBC Nature series - with MKV Files
+[SERIES,LONG] 12866 | 4h53 | private_life_plants | The Private Life of Plants ★ BBC Nature series - with MKV Files
 12833 | 13m | Streamli1936 | Streamlines
-12799 | 31m | The_Magic_School_Bus_Gets_Lost_In_Space_1995_Kidvision_Tape | The Magic School Bus Gets Lost In Space 1995 Kidvision Tape
 [SERIES,LONG] 12699 | 9h40 | CosmosSeason1 | Cosmos season 1 720p
 [LONG] 12513 | 31h29 | the-jolly-heretic-playlist | The Jolly Heretic Playlist
 [SERIES,LONG] 12243 | 21h04 | mythbusters-season-4 | Mythbusters - Complete Season 4
-[LONG] 12092 | 12h04 | the-mechanical-universe-01-the-mechanical-universe_20220819 | The Mechanical Universe Series With Subtitles ★ "Lost" Annenberg Telecourse - With MKV
+[SERIES,LONG] 12092 | 12h04 | the-mechanical-universe-01-the-mechanical-universe_20220819 | The Mechanical Universe Series With Subtitles ★ "Lost" Annenberg Telecourse - With MKV
 [SERIES] 12005 | 2h34 | Aclands.DVD.Atlas..Human.Anatomy.6of6.Internal.Organs..Reproductive.System.Divx6.mp3.wogre_201801 | Aclands. DVD. Atlas. . Human. Anatomy. 6of 6. Internal. Organs.&. Reproductive. System. Di
 [LONG] 11987 | 6h55 | Kroppen | Kroppen TV Series 1981 (The Body)
 [LONG] 11787 | 21h02 | NPTEL-Physics-Electromagnetic_Theory | NPTEL Lectures: Physics - Electromagnetic Theory
-[LONG] 11787 | 12h05 | episode-11-the-persistence-of-memory | Cosmos PBS Carl Sagan
 [LONG] 11658 | 8h16 | Karl_Westerberg_Physics_Lectures_PHYC_4A_Lectures | Karl Westerberg Physics Lectures -- PHYC 4A Lectures
 11490 | 8m | youtube-2t27XL34xlo | physiology of o.r.g.a.s.m in male-3D male Body and Biology
 [LONG] 11200 | 10h48 | ElAutobusMagicoAllepisodes | El Autobus Magico (ripped from Discovery Education)
@@ -150,43 +143,39 @@
 10220 | 47m | worldsincollisionreel1 | Worlds in Collision
 9973 | 1h13 | MichioKakuPhysicsOfTheImpossible | Michio Kaku: Physics of the Impossible
 9928 | 41m | OilforAl1949 | Oil for Aladdin's Lamp (revised version)
+9803 | 1h17 | SpaceSci98 | Space Science
 9689 | 11m | plasma-moon | PLASMA MOON And GREATER WORLD MAP
 [LONG] 9558 | 5h30 | Karl_Westerberg_Physics_Lectures_PHYC2A_Chapter_Reviews | Karl Westerberg Physics Lectures -- PHYC 2A Chapter Reviews
 9521 | 28m | Sciencei1956_11 | Science in Action: The Flow of Heat (Part I)
 [LONG] 9450 | 8h49 | Beakman92 | El Mundo de Beakman (1992)
 9390 | 1h33 | bmsmovies.-chemical.-hearts.-2020.-english.-hdrip.-esubs | @ BMSmovies. Chemical. Hearts. 2020. English. HDRip. ESubs
-[LONG] 9360 | 5h55 | the_brain | The Brain with David Eagleman ★ PBS Documentary Series with Subtitles and MKV
+[SERIES,LONG] 9360 | 5h55 | the_brain | The Brain with David Eagleman ★ PBS Documentary Series with Subtitles and MKV
 [LONG] 9322 | 31h32 | ucberkeley_webcast_itunesu_390697781 | Science Events Video
 [SERIES] 9246 | 2h09 | themagicschoolbuscompleteseries | The Magic School Bus: The Complete Series
-8872 | 44m | the-magic-school-bus-rides-again-goldstealer-special | The Magic School Bus Rides Again Goldstealer Special
 [LONG] 8841 | 10h19 | LeBusMagique | Le Bus Magique
 [LONG] 8644 | 27h54 | naturalscienced_physics | Introduction to Physics
 8640 | 29m | FranckHertzExperiment | Franck-Hertz Experiment
 [LONG] 8568 | 21h07 | MIT5.08JS16 | MIT 5.08J Biological Chemistry II, Spring 2016
 [SERIES] 8423 | 2h30 | Sci.Fi.Science.Physics.of.the.ImpossibleS02E02.GalacticColonization2010.720p.AAC | Sci. Fi. Science. Physics.of.the. Impossible ( S 02 E 02). Galactic Colonization 2010.720p
 [LONG] 8352 | 3h12 | euniverse | Electric Universe (2019)
-[SERIES] 8328 | 1h00 | Cosmos-1980-S01E01-The-Shores-Of-The-Cosmic-Ocean-720p-by-Vaibhav-khade | cosmos 1980 S01E01 ( The Shores Of The Cosmic Ocean ) 720p by Vaibhav khade
-[LONG] 8315 | 11h48 | world-of-chemistry-02-color | World Of Chemistry (Original) ★ "Lost" Annenberg Series
 8299 | 34m | SoundWavesInAir | Sound Waves In Air
-[LONG] 8288 | 7h50 | life_2009_bbc | Life 2009 ★ BBC Nature TV with MKV Files and Subtitles
+[SERIES,LONG] 8288 | 7h50 | life_2009_bbc | Life 2009 ★ BBC Nature TV with MKV Files and Subtitles
 8285 | 1h47 | the-body-1970_202407 | The Body 1970 (Documentary)
 [SERIES,LONG] 8276 | 10h48 | the-magic-school-bus-full-series-via-tubi | The Magic School Bus - Full Series (via Tubi)
 [LONG] 8238 | 5h03 | 1993-09-04_ABC_Beakman__Captain_Planet__Pup_Named__Cowboys_Moo_Mesa__Goof_Troop_ | 1993-09-04 ABC Beakman, Captain Planet, Pup Named, Cowboys Moo Mesa, Goof Troop, Addams, L
 [LONG] 8194 | 19h27 | MIT20.219IAP15 | MIT 20.219 Becoming the Next Bill Nye: Writing and Hosting the Educational Show, IAP 2015
-[LONG] 8164 | 4h36 | the_planets_pbs | The Planets by PBS ★ Solar System Studies
 8160 | 13m | JustinMorganPhysicsLightningTour | Physics Lightning Tour
 [LONG] 8159 | 7h14 | MIT7.013S11 | MIT 7.013 S11 Introductory Biology, Spring 2011
 [SERIES] 8148 | 43m | Cosmos-possible-worlds-s03e05-the-cosmic-connectome-1080p-by-vaibhav-khade | Cosmos Possible Worlds S03E05 ( The Cosmic Connectome ) 1080p by Vaibhav khade
 8074 | 27m | Speaking1951 | Speaking of Rubber (Part I)
 8025 | 59m | The_Science_of_Miracles_Gregg_Braden_2009 | The_Science_of_Miracles_Gregg_Braden_2009
 7946 | 1h15 | ViktorSchauberger-ComprehendAndCopyNature | Viktor Schauberger - Comprehend and Copy Nature
-[LONG] 7813 | 15h51 | carl-sagans-cosmos-episode-7-the-backbone-of-night | Kosmos: History of the Universe
 7801 | 19m | SoundWaves_201501 | Sound Waves
 [SERIES] 7751 | 43m | Cosmos-Possible-Worlds-S03E09-Magic-Without-Lies-1080p-by-Vaibhav-khade | Cosmos Possible Worlds S03E09 ( Magic Without Lies ) 1080p by Vaibhav khade
 7637 | 29m | magic-school-bus-lost-in-space | The Magic School Bus Gets Lost In Space
 7605 | 2h24 | ChemistryBehindTheMagic | Chemistry Behind the Magic: Chemical Demonstrations for the Classroom
 7462 | 58m | Mr-Wizard-1-1-1 | Classic Educational Television: ''Mr. Wizard'' - Types of Rocks
-[LONG] 7364 | 8h17 | the_life_of_birds | The Life Of Birds ★ BBC Nature series - with MKV Files
+[SERIES,LONG] 7364 | 8h17 | the_life_of_birds | The Life Of Birds ★ BBC Nature series - with MKV Files
 7341 | 58m | 02-2_20230227 | The Legend of REYON FLAIR
 [SERIES,LONG] 7336 | 6h07 | dvd-transfer-52 | DVD Transfer 52 (Miscellaneous - Most of 1994 AFC Divisional Playoff Game {Steelers vs. Br
 7330 | 21m | BrianGreene_2012 | Brian Greene: Is our universe the only universe?
@@ -197,13 +186,13 @@
 7122 | 2h28 | video-atlas-of-human-anatomy-tape-2-the-lower-extremity | Video Atlas Of Human Anatomy Tape 2: The Lower Extremity
 7106 | 1h29 | DocumentaryAlbertEinsteinDocumentaryFilms | Albert Einstein's Theory of Relativity
 [LONG] 7050 | 12h28 | ChemistryAndOurUniverse | Chemistry And Our Universe
-6908 | 31m | the-magic-school-bus-gets-ants-in-its-pants-1997-vhs | The Magic School Bus Gets Ants in its Pants [1997 VHS]
+[SERIES] 6908 | 31m | the-magic-school-bus-gets-ants-in-its-pants-1997-vhs | The Magic School Bus Gets Ants in its Pants [1997 VHS]
 [LONG] 6874 | 3h05 | MIT8.701F20 | MIT 8.701 Introduction to Nuclear and Particle Physics, Fall 2020
 6825 | 6m | CirculatorySystem_376 | Circulatory System
 [LONG] 6758 | 12h24 | 1.-periodic-table-1-vt-sir-nirman-batch | Chemistry | Periodic Table | Vishal Tiwari (VT Sir) | Nirman Batch 2023
 6700 | 56m | aseasoninthesun | A Season in the Sun
 6674 | 2h13 | video-atlas-of-human-anatomy-tape-1-the-upper-extremity | Video Atlas Of Human Anatomy Tape 1:The Upper Extremity
-[LONG] 6621 | 11h14 | cycles-of-life-01-the-unity-and-diversity-of-life | Cycles of Life: Exploring Biology ★ "Lost" Telecourse with Closed Captions and MKV
+[SERIES,LONG] 6621 | 11h14 | cycles-of-life-01-the-unity-and-diversity-of-life | Cycles of Life: Exploring Biology ★ "Lost" Telecourse with Closed Captions and MKV
 [LONG] 6592 | 7h52 | sky-at-night-ep-803-mars-planet-of-dreams-10-aug-2020 | BBC Sky.at.Night (Apr 1957-Present)
 [LONG] 6569 | 3h17 | tooter-turtle-mr.-wizard-the-complete-series | The Complete Adventures Of Tooter Turtle & Mr. Wizard
 [LONG] 6502 | 6h57 | translate_lectures_modern_biology | Modern Biology
@@ -228,7 +217,6 @@
 6064 | 13m | QuboOnNBCShelldonAndMagicSchoolBusPartial2011 | Qubo On NBC: Shelldon and Magic School Bus (both are partial) (2011)
 [LONG] 6016 | 22h27 | Wonders_of_Physics | The Wonders of Physics
 [LONG] 6007 | 21h35 | nutrition-and-disease_202311 | Nutrition and Disease
-6003 | 43m | cosmos.-una-odisea-en-el-espacio-tiempo.-5-ocultas-a-plena-luz-del-dia-latino | Cosmos. Una Odisea En El Espacio Tiempo. 5 Ocultas A Plena Luz Del Día [ Latino]
 [LONG] 5994 | 4h07 | bbc-news-stephen-hawking-dies-8-jan-1942-14-mar-2018 | 2. News Items (Astronomy & Physics)
 5970 | 43m | carl-sagan-cosmos-special-edition-1986-ep-01 | Carl Sagan Cosmos Special Edition 1986 Ep 01
 [SERIES] 5962 | 44m | Goldstealer | The Magic School Bus Rides Again - Goldstealer (1080p w/subtitles)
@@ -247,10 +235,8 @@
 5484 | 26m | WatchMrWizard | Watch Mr Wizard
 [LONG] 5452 | 4h19 | MysteriusBhoice | Youtube Channel: MysteriusBhoice
 5429 | 1h20 | clampschool-sailor-moon-cosmos-movie-part-1 | [clampschool] Sailor Moon Cosmos Movie Part 1
-5391 | 39m | cosmos.-una-odisea-en-el-espacio-tiempo.-10-el-visionario-electronico-latino | Cosmos. Una Odisea En El Espacio Tiempo. 10 El Visionario Electrónico [ Latino]
 5309 | 2h40 | william-shakespeares-julius-caesar-bbc | Julius Caesar - Shakespeare
 5301 | 59m | ClimaxAnErrorInChemistry | Climax!: An Error in Chemistry
-5294 | 2h53 | hyperspace-bbc | Hyperspace - with Sam Neill ★ 2001 BBC Series
 5245 | 1h31 | 2070-cosmos-war-of-the-planets | 2070 Cosmos War Of The Planets
 [LONG] 5243 | 3h02 | genesis-paradise-lost_202307 | Genesis - Paradise Lost
 5242 | 51m | MSB_Ralphie_2Mb | The Magic School Bus: Inside Ralphie (EN/ES)
@@ -261,7 +247,6 @@
 5022 | 1h22 | msb94tda_widescreen | The Magic School Bus: Definitive Editions (90s series, 16:9 Widescreen)
 5012 | 11m | Bloodtransfusion-wellcome | Blood transfusion
 4981 | 4m | PaleBlueDot_779 | PALE BLUE DOT
-4980 | 2h00 | eureka-1981 | Eureka! from 1981 ★ "Lost" Elementary Physics and Mechanics Classes
 [LONG] 4970 | 5h45 | MIT_Excitatory_Physics | MIT_Excitatory_Physics
 4894 | 21m | introductiontodevelopment | Introduction to Development
 4798 | 9m | ACGilbertScienceMeansBusiness | A.C. Gilbert - "Science Means Business"
@@ -269,7 +254,6 @@
 4780 | 2h40 | video-atlas-of-human-anatomy-tape-4-the-head-and-neck-part-1 | Video Atlas Of Human Anatomy Tape 4: The Head And Neck, Part 1
 4769 | 57m | MrWizard4 | Classic Educational Television: ''Mr. Wizard'' - Legs and Speed of Animals
 4765 | 2h01 | vintage-vhs-cosmos-carl-sagan-episodes-9-and-10 | [Vintage VHS] Cosmos, Carl Sagan: Episodes 9 and 10
-[LONG] 4745 | 5h22 | MITRES10.S95F20 | MIT RES.10-S95 Physics of COVID-19 Transmission, Fall 2020
 4730 | 20m | solarradiation2theearthsatmosphere | Solar radiation 2: The earth's atmosphere.
 4697 | 24m | nucleartheoryandenergy | Nuclear Theory and Energy
 [SERIES,LONG] 4689 | 4h38 | universe_revealed | Universe Revealed ★ Complete Series with Subtitles, Transcripts, and MKV
@@ -285,21 +269,19 @@
 [LONG] 4428 | 8h40 | Karl_Westerberg_Physics_Lectures_PHYC4C_Lectures | Karl Westerberg Physics Lectures -- PHYC 4C Lectures
 4427 | 45m | cosmos-s01e02-some-of-the-things-that-molecules-do-with-subtitles-by-vaibhav-khade | Cosmos S01E02 Some Of The Things That Molecules Do with subtitles by Vaibhav khade
 4416 | 29m | NasaLaunchpadNeonLights-SpectroscopyInAction | NASA Launchpad: Neon Lights - Spectroscopy in Action
-4406 | 58m | the-magic-school-bus-halloween-VHS | The Magic School Bus: Going Batty/Inside the Haunted House [1996 VHS]
+[SERIES] 4406 | 58m | the-magic-school-bus-halloween-VHS | The Magic School Bus: Going Batty/Inside the Haunted House [1996 VHS]
 [LONG] 4402 | 10h59 | conspiracyoursubvertedhistory | Conspiracy Our Subverted History, Parts 1-7
 4374 | 46m | MIT5.301F12 | MIT ChemLab Boot Camp
 4360 | 57m | IsAnybodyOutThere_201901 | Is Anybody Out There?
 4357 | 51m | MSB_Beach_2Mb | The Magic School Bus: Goes to Mussel Beach (EN/ES)
-[LONG] 4345 | 5h35 | the-astronomers-1991 | The Astronomers ★ Complete PBS Series on Astronomy
-[LONG] 4341 | 3h42 | fabric-cosmos | The Fabric of the Cosmos ★ PBS Science Exploration Mini-Series
 4335 | 36m | Cosmic_Voyage_IMAX_ | Cosmic_Voyage_IMAX_
-[LONG] 4315 | 3h23 | the_brain_teaching_modules | The Brain: Teaching Modules ★ "Lost" Annenberg Series
+[SERIES,LONG] 4315 | 3h23 | the_brain_teaching_modules | The Brain: Teaching Modules ★ "Lost" Annenberg Series
 4300 | 27m | WhyisQMWeird | The Stand-Up Physicist: Why Quantum Mechanics is Weird
 4299 | 1h48 | enemy-mine_202311 | 51451326 - 139145
 4289 | 30m | ancient-greek-harp-meditation | Ancient Greek Harp Meditations
 [LONG] 4288 | 20h12 | academictorrents_7010163eae33fbac6c065095e908c2c49550b931 | MIT OCW 8.02 - Physics II - Electricity and Magnetism
 4267 | 48m | ucberkeley_webcast_ncBvY10anDI | Biology 1A - Lecture 1
-[LONG] 4257 | 6h15 | astronomy-for-you | Astronomy For You ★🥅 Educational Films from the 1950's
+[SERIES,LONG] 4257 | 6h15 | astronomy-for-you | Astronomy For You ★🥅 Educational Films from the 1950's
 4218 | 7m | SuzanneCiani321Contact | Suzanne Ciani On 3-2-1 Contact
 [LONG] 4150 | 6h01 | bob-the-builder-qubo-premiere | Qubo Channel: Premieres of original Bob the Builder and The Magic School Bus Rides Again (
 4136 | 26m | ascentofmantheworldwithinworldpart2 | Ascent of Man: 10--The World With in World
@@ -319,7 +301,6 @@
 3920 | 20m | nationalhealthtest2reproductionandbirth | National Health Test: 2 - Reproduction and Birth
 [LONG] 3872 | 4h06 | InRangeTV_Archive | InRangeTV_Archive
 3869 | 58m | the-ballad-of-big-al_202109 | The Ballad of Big Al
-[LONG] 3859 | 5h41 | CosmosKurdish | زنجیرەی کۆزمۆس بە ژێرنوسی کوردی
 3837 | 14m | youtube-jfxla6Ze5ww | À quoi sert un vagin ? - DBY #35
 [LONG] 3831 | 12h11 | physics-basic-maths-aditya-jain-aj-sir-nirman-batch-neet-2023 | Physics | Basic Maths | Aditya Jain (AJ Sir) | Nirman Batch NEET 2023
 3831 | 2h40 | sailor-moon-cosmos_202401 | Pretty Guardian Sailor Moon Cosmos - The Movie SUB ITA
@@ -328,14 +309,13 @@
 [LONG] 3792 | 32h36 | Jolly_Heretic_Archive | Jolly Heretic talks
 [LONG] 3777 | 8h56 | Karl_Westerberg_Physics_Lectures_PHYC4AL_Lectures | Karl Westerberg Physics Lectures -- PHYC 4AL Lectures
 [LONG] 3765 | 23h18 | NPTEL-Physics-Electronics | NPTEL Lectures: Physics - Electronics
-[LONG] 3761 | 4h07 | PropagandaMasterpiece | "2020: A Propaganda Masterpiece - Mark Crispin Miller | Perspectives on the Pandemic" (202
 [SERIES] 3761 | 2h40 | magic-school-bus-creepy-crawly-fun-dvd-iso | The Magic School Bus Creepy, Crawly Fun! DVD ISO
 3759 | 18m | 6143_Wonder_World_of_Chemistry_A_Film_Story_of_Better_Things_for_Bet_01_19_13_16 | Wonder World of Chemistry: A Film Story of Better Things for Better Living, The
 [LONG] 3758 | 12h59 | Foundations.of.Organic.Chemistry | Foundations of Organic Chemistry
 3752 | 6m | thebeatlesanybodyelsemusicvideohd | The Beatles: Anybody Else (Music Video) HD [Everyday Chemistry]
 3740 | 2h39 | video-atlas-of-human-anatomy-tape-3-the-trunk | Video Atlas Of Human Anatomy Tape 3 The Trunk
 3731 | 1h50 | alexander-the-great-a-military-genius-who-changed-the-world-paved-the-way-for-christianity | Alexander The Great - Military Genius Who Changed the World
-[LONG] 3691 | 11h32 | astronomy-observations-and-theories-01-the-study-of-the-universe | Astronomy: Observations And Theories ★ "Lost" Telecourse
+[SERIES,LONG] 3691 | 11h32 | astronomy-observations-and-theories-01-the-study-of-the-universe | Astronomy: Observations And Theories ★ "Lost" Telecourse
 [LONG] 3660 | 16h25 | NPTEL-ChemBiochem-Advance_Analytical_Course | NPTEL Lectures: Chemistry and Biochemistry - Advance Analytical Course
 3645 | 13m | diffusionandosmosissecondedition | Diffusion and osmosis
 [LONG] 3642 | 11h28 | ultraman-chronicle-d | Ultraman Chronicle D
@@ -347,7 +327,6 @@
 [LONG] 3553 | 9h40 | 20.CosmosS1.14 | Cosmos: A Spacetime Odyssey (2014)
 3549 | 27m | ascentofman10theworldwithinworldpart1_201505 | Ascent of Man: 10--The World Within World Part1
 [LONG] 3541 | 12h40 | TheArtBibleComprisingTheOldAndNewTestamentsWithNumerousIllustrations189614596002627 | Titanic 2
-3534 | 1h31 | The_sourceEpisode14-makerfaire2011-July062011 | the_source Episode 14 - "MakerFaire 2011" - July 06, 2011
 [LONG] 3526 | 16h46 | LawrenceKraussVsUthmanBadarBeliefInGodProhibitiveOrLiberating2012I5ldYU2dBo4 | CaNANDian Youtube Archive
 [SERIES,LONG] 3522 | 10h48 | the-magic-school-bus_202405 | The Magic School Bus - Full Series
 [LONG] 3521 | 12h10 | GreatThinkers2010 | Great Thinkers, Great Theorems (2010)
@@ -377,12 +356,11 @@
 [LONG] 3294 | 6h25 | academictorrents_c5af268ec55cf2d3b439e7311ad43101ba8322eb | Richard Feynman's Lectures on Physics (The Messenger Lectures)
 [JUNK] 3254 | 4m | roosterteeth-26372 | Boob Physics
 3235 | 16m | the-ascent-of-man-ep3 | The Ascent of Man, with Jacob Bronowski — Ep 3 of 13
-3230 | 2h53 | alien_empire | Alien Empire ★ Complete 1996 BBC Series, with MKV and 2 Languages
+[SERIES] 3230 | 2h53 | alien_empire | Alien Empire ★ Complete 1996 BBC Series, with MKV and 2 Languages
 3218 | 51m | MSB_Holiday_2Mb | The Magic School Bus: Holiday Special (EN/ES)
 3217 | 49m | the-ascent-of-man-ep4 | The Ascent of Man, with Jacob Bronowski — Ep 4 of 13
 3209 | 9m | ReadingRocketsMeettheAuthor_BruceDegen | Meet the Author: Bruce Degen
 [LONG] 3201 | 10h23 | mr_wizards_world | Mr Wizard's World
-3201 | 23m | youtube-ODTQZfysM9s | Guardians of the Cosmos - Full Episode HD
 3193 | 27m | TimeAndClocks | Time And Clocks
 [SERIES,LONG] 3185 | 13h17 | mythbusters-season-1 | Mythbusters - Complete Season 1
 3177 | 21m | transuranium_elements_1963 | Transuranium Elements
@@ -390,7 +368,6 @@
 3159 | 30m | RandomEvents | Random Events
 3140 | 16m | 6039_Preface_to_Chemistry_01_39_39_28 | Preface to Chemistry
 [LONG] 3134 | 16h51 | bbcstephenhawkingsuniverseep3cosmicalchemy14sept1997 | 2. Prof. Stephen Hawking Folder
-3133 | 41m | cosmos.-una-odisea-en-el-espacio-tiempo.-7-tiempo-antes-del-tiempo-latino | Cosmos. Una Odisea En El Espacio Tiempo. 7 Tiempo Antes Del Tiempo [ Latino]
 3125 | 45m | the-magic-school-bus-rides-again-in-the-zone | The Magic School Bus Rides Again In The Zone
 3120 | 1h36 | 19.-post-j | 19. Post Jewish World
 3118 | 27m | nightofthesquidreel2 | Night of The Squid
@@ -403,10 +380,9 @@
 [LONG] 3087 | 8h01 | OUBBCS271Ep12Of16SpecialRelativityDiscoveringPhysics | OU S271 (Discovering Physics) (OPEN UNIVERSITY)
 3084 | 11m | KA_The_Periodic_Table_-_Crash_Course_Chemistry_4 | Crash Course Chemistry: Periodic Table of Elements
 3079 | 51m | MSB_Wet_2Mb | The Magic School Bus: Wet All Over (EN/ES)
-[LONG] 3070 | 5h15 | human_the_world_within | Human The World Within ★ PBS Series on the Human Body - with Subtitles and MKV
+[SERIES,LONG] 3070 | 5h15 | human_the_world_within | Human The World Within ★ PBS Series on the Human Body - with Subtitles and MKV
 3063 | 1h00 | MIT3.052S07 | MIT3.052S07
 3052 | 10m | 0055HeavenlyBodies07470800 | Heavenly Bodies
-[LONG] 3050 | 5h32 | space_age | Space Age ★ Complete PBS Mini-Series (1992)
 3046 | 26m | wheredidicomefrom_202406 | Where Did I Come From?
 [LONG] 3036 | 4h32 | crash-course-astronomy-yt | [Crash Course] Astronomy
 3031 | 24m | TheWonderfulWorldOfChemistry-Dupont-1964NewYorkWorldsFair | The Wonderful World of Chemistry - DuPont - 1964 New York World's Fair
@@ -418,16 +394,15 @@
 2986 | 1h01 | Redwood_Center_2016_09_27_Yoshua_Bengio | Yoshua Bengio: Towards bridging the gap between deep learning and biology
 2985 | 1h13 | From_Risk_to_Action_Amharic_DBFadiman_2006 | From RISK to ACTION: Women and HIV/AIDS in Ethiopia (Amharic version)
 [LONG] 2985 | 5h22 | ardechois-coeur-fidele-episodes-01-02-03 | Ardéchois Coeur Fidèle La Totale épisode 1 a 6
-2984 | 49m | the-ascent-of-man-ep8 | The Ascent of Man, with Jacob Bronowski — Ep 8 of 13
 2976 | 22m | LaunchpadTheLighterSide | Launchpad: The Lighter Side
 [LONG] 2966 | 21h48 | NPTEL-Physics-Quantum_Electronics | NPTEL Lectures: Physics - Quantum Electronics
 [SERIES,LONG] 2966 | 7h54 | SpaceCadetsTV | "Space Cadets: Full Series | Channel 4 UK" (2005) 📺
 [LONG] 2955 | 15h31 | 8.ALIPHATICHYDROCARBONS | 8. ALIPHATIC HYDROCARBONS
 2955 | 15m | LyceJoffrePrsentationdescourbesintensitpotentiel | Présentation des courbes intensité/potentiel
 2953 | 51m | MSB_Dough_2Mb | The Magic School Bus: Gets Ready, Set, Dough (EN/ES)
-[LONG] 2943 | 8h10 | tape1-afv | Blank VHS #1 - America's Funniest Home Videos
+[SERIES,LONG] 2943 | 8h10 | tape1-afv | Blank VHS #1 - America's Funniest Home Videos
 2939 | 52m | theascentofman4thehiddenstructure | The Ascent of Man: 4 -- The Hidden Structure
-[LONG] 2921 | 3h43 | SecretsInPlainSight | "Secrets In Plain Sight" (2010) 👁️
+[SERIES,LONG] 2921 | 3h43 | SecretsInPlainSight | "Secrets In Plain Sight" (2010) 👁️
 [LONG] 2912 | 7h40 | 1.MEASUREMENTS | 1. MEASUREMENTS
 [SERIES,LONG] 2904 | 4h43 | ultraman-orb-the-origin-saga-1-12-1080p | Ultraman Orb THE ORIGIN SAGA 1-12 (1080p Eng Sub)
 [SERIES,LONG] 2903 | 20h28 | mythbusters-season-7 | Mythbusters - Complete Season 7 (Collection 1 & 2)
@@ -453,5 +428,32 @@
 [LONG] 2728 | 13h10 | introduction-to-astrophysics | Introduction To Astrophysics
 2727 | 51m | MSB_Ball_2Mb | The Magic School Bus: Plays Ball (EN/ES)
 2722 | 27m | CC1820HAWAIIONE | High Tech Hawaii - Part 1
-2722 | 43m | cosmos.-una-odisea-en-el-espacio-tiempo.-1-de-pie-en-la-via-lactea.-latino_202206 | Cosmos. Una Odisea En El Espacio Tiempo. 01 De Pie En La Vía Láctea. [ Latino]
 2706 | 12m | cosmos-laundromat-first-cycle | Cosmos Laundromat
+2696 | 25m | wfnmband-aocnmb-2025 | WFNMBand AOCNMB 2025
+2684 | 27m | Vectors_201905 | Vectors
+2682 | 41m | scholastic-author-video-fall-2017-for-grades-k-6 | Scholastic Author Video: Fall 2017: For Grades K-6
+2671 | 21m | LaunchpadBernoullisPrincipleOn-boardTheInternationalSpaceStation | Launchpad: Bernoulli's Principle On-Board the International Space Station
+2655 | 29m | TheMillikanExperiment | The Millikan Experiment
+2646 | 51m | MSB_Lunch_2Mb | The Magic School Bus: For Lunch (EN/ES)
+[LONG] 2642 | 3h47 | MIT16.810IAP05 | MIT16.810IAP05
+2636 | 1h29 | ChrisMooreMRIk_space_d | MRI Physics: k-Space
+2630 | 1h29 | UltramanCosmosTheFirstContact_201806 | Ultraman Cosmos The First Contact
+2626 | 1h51 | SurvivalShark | SURVIVAL - Shark!
+2618 | 23m | 2025-07-26-16-16-01 | Bill Nye the Science Guy - Plants Full Disney Educational VHS
+2591 | 51m | MSB_Batty_2Mb | The Magic School Bus: Going Batty (EN/ES)
+2573 | 1h32 | ThePrivilegedPlanet | The Privileged Planet
+2567 | 19m | acid-base_indicators | Acid-Base Indicators
+2565 | 1h45 | Timothy_Leary_Archives_88.dv | Lecture in Los Angeles
+[LONG] 2556 | 8h53 | horizon-29-5-no-ordinary-genius-part-1-richard-feynman-25-jan-1993 | 2. Prof. Richard Feynman Folder
+2550 | 50m | ucberkeley_webcast_V0JRGC0_6FY | Biology 1B - 2015-01-21: Introduction / Fungi
+[LONG] 2543 | 3h06 | ourfascinatinguniverse | Our Fascinating Universe
+2491 | 13m | IntroductionToBiology1952 | Introduction To Biology
+2488 | 51m | MSB_Flexes_2Mb | The Magic School Bus: Flexes Its Muscles (EN/ES)
+2487 | 2h31 | Electromagnetic_Archive | Electromagnetic Influence & Biology
+[LONG] 2484 | 4h01 | yt-theCodyReeder | YouTube Account: theCodyReeder
+2481 | 28m | comet_halley_returns | Comet Halley Returns
+2464 | 29m | balthus-tias-radiance | Balthus Tia's Radiance
+2463 | 4m | ExploringPhysicsAcrossTheUniverse | Exploring Physics Across the Universe
+2460 | 21m | SpeedOfLightInAirAndInWater | Speed Of Light in Air and Water
+2456 | 10m | ElectronsInAUniformMagneticField | Electrons In A Uniform Magnetic Field
+2443 | 5m | NASA_Launchpad_Methane_on_MarsHD | Launchpad: Methane on Mars (Methane on Mars 2.1)

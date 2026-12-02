@@ -1,8 +1,10 @@
-# Ch 55 Shonen Anime (shonen): 453 tapes
+# Ch 55 Shonen Anime (shonen): 455 tapes
 # [flags] views | length | archive id | title
 [LONG] 47076 | 9h36 | anime-kaizoku-dragon-ball-kai-44-a-battle-breaking-all-limits-goku-freeza-and-gi | Dragon Ball Kai Z: Faulconer Edition
 [LONG] 34555 | 8h05 | dragon-ball-z-funimation-faulconer-score | Dragon Ball Z Funimation {Faulconer Score}
 [LONG] 34473 | 9h50 | dni-naruto-kecil-episode-04-subtitle-indonesia | naruto-kecil-subtitle-indonesia
+31217 | 49m | DBZ-los-dos-guerreros-del-futuro-gohan-y-trunks-la-republica-1998-peru | Dragon Ball Z- Los Dos Guerreros Del Futuro, Gohan Y Trunks [La República] [1998] [Perú] [
+[SERIES,LONG] 25974 | 8h53 | dragon-ball-z-kai-nicktoons-collection-episode-1-97 | Dragon Ball Z Kai - Nicktoons Collection (Episode 1-97)
 [LONG] 24453 | 8h14 | ep.8888vbox7 | Naruto Bulgarian voice-over rip collection | Наруто епизоди с българска аудио колекция
 [LONG] 21607 | 9h54 | YuYuHakushoAnimax | Yu Yu Hakusho Animax dub (EP 1-25, 63, 92-93, 110-112)
 [SERIES,LONG] 19775 | 4h15 | se7en-laserdisc_with_grain | Seven (Se7en) Laserdisc
@@ -209,6 +211,7 @@
 8932 | 24m | videoplaytv-dragon-ball-z-episode-93 | [ Videoplaytv] Dragon Ball Z Episode 93
 8927 | 24m | videoplaytv-dragon-ball-z-episode-262 | [ Videoplaytv] Dragon Ball Z Episode 262
 8895 | 24m | videoplaytv-dragon-ball-z-episode-29 | [ Videoplaytv] Dragon Ball Z Episode 29
+8886 | 46m | DBZ-la-batalla-de-freezer-contra-el-padre-de-goku-la-republica-1998-peru | Dragon Ball Z - La Batalla De Freezer Contra El Padre De Goku [La República] [1998] [Perú]
 8876 | 24m | videoplaytv-dragon-ball-z-episode-62 | [ Videoplaytv] Dragon Ball Z Episode 62
 8864 | 24m | videoplaytv-dragon-ball-z-episode-249 | [ Videoplaytv] Dragon Ball Z Episode 249
 8860 | 24m | videoplaytv-dragon-ball-z-episode-272 | [ Videoplaytv] Dragon Ball Z Episode 272
@@ -282,16 +285,18 @@
 [SERIES] 6192 | 1h09 | dbz-movie-8-german-dub | Dragon Ball Z: Broly The Legendary Super Saiyan (German dub, DVD rip)
 [LONG] 6154 | 8h15 | dragon-ball-z-ocean-dub-remastered | Dragon Ball Z - Ocean Dub Remastered
 6125 | 2h42 | home-episode-1-homecomingcoming | Naruto Shippuden Episode 1: Homecoming
+6037 | 29m | naruto-cartoon-network-broadcast-s-04-e-29 | Naruto Cartoon Network - Toonami Broadcast Episode 160 (Season 4 Ep 29) S04E29
 5983 | 24m | videoplaytv-dragon-ball-z-episode-112 | [ Videoplaytv] Dragon Ball Z Episode 112
 5912 | 24m | videoplaytv-dragon-ball-z-episode-06 | [ Videoplaytv] Dragon Ball Z Episode 06
 [SERIES,LONG] 5790 | 10h16 | dragon-ball.-044.0.-dbox.-480p.x-264-i-kaos-v-4-6-c-8747-b-7-curse-of-the-blood-rubies-online-free | Dragon Ball Complete Saga Dub
 5781 | 22m | dragon-ball-z-ep.-213-the-dark-prince-returns | Dragon Ball Z Episode 213 - The Dark Prince Returns
+5778 | 1h00 | DBZ-el-hombre-mas-fuerte-de-este-mundo-la-republica-1998-peru | Dragon Ball Z- El Hombre Más Fuerte De Este Mundo [La República] [1998] [Perú] [VHS-RIP]
 5321 | 24m | videoplaytv-dragon-ball-z-episode-22 | [ Videoplaytv] Dragon Ball Z Episode 22
 [LONG] 5109 | 5h01 | dragon-ball-z-ep-130-the-secret-of-dr.-gero | Dragon Ball Z Ep 130 The Secret Of Dr. Gero
 5088 | 47m | DBGTSpecial_BigGreen | Dragon Ball GT: Four-Star Dragon Ball is the Proof of Courage (AB Groupe "Big Green" dub o
 [LONG] 5073 | 3h37 | dragon-ball-z-ep-219-energy-drain | DBZ World Tournament Saga
 [LONG] 5020 | 8h57 | dragon-ball-z-ep-082-friezas-second-transformation | Dragon Ball Z Ep 082 Frieza's Second Transformation
-4997 | 1h00 | Chrontendo_Vol_12 | Chrontendo Volume 12
+[SERIES] 4997 | 1h00 | Chrontendo_Vol_12 | Chrontendo Volume 12
 [LONG] 4926 | 9h36 | dragon-ball-z-kai-episode-1 | Dragon Ball Z Kai (Yamamoto + The Final Chapters)
 [LONG] 4848 | 4h41 | dragon-ball-z-ep-157-hours-of-temptation | Dragon Ball Z Ep 157 Hours Of Temptation
 4728 | 21m | dragon-ball-z-kai-episode-3-english-dubbed | Dragon Ball Z Kai Episode 3 English Dubbed (Boomerang)
@@ -307,23 +312,30 @@
 [LONG] 3779 | 4h42 | dragon-ball-z-ep-150-up-to-piccolo | Dragon Ball Z Ep 150 Up To Piccolo
 3779 | 24m | dragon-ball-z-episode-001-russian-lectar-ls | Dragon Ball Z: Russian Dub (Level Set Remaster) [Work in Progress]
 3754 | 23m | boruto-naruto-next-generations-episode-246 | Boruto Naruto Next Generations Episode 246
+[SERIES,LONG] 3747 | 6h28 | 20240907_20240907_1011 | TheSchmuckSquad Abridged Anime Parodys
+[LONG] 3504 | 10h01 | etc-dbz-2015-005 | Dragon Ball Z (Cloverway) - Emisiones ETC Chile (2015) 291/291
 3464 | 16m | youtube-TLy4iz42Y5k | Netflix's One Piece: First Season FINALE (Ep8)
 [SERIES] 3339 | 23m | YibisOnePiece766720pE423546E | [yibis] One Piece 766 [ 720p][ E 423546 E]
-[LONG] 3187 | 4h46 | dragonballzabridgedepisode60part3dbza60teamfourstartfs | Dragon Ball Z Abridged Episode 60 Part 3 # DBZA 60 Team Four Star ( TFS)
+[SERIES,LONG] 3187 | 4h46 | dragonballzabridgedepisode60part3dbza60teamfourstartfs | Dragon Ball Z Abridged Episode 60 Part 3 # DBZA 60 Team Four Star ( TFS)
 [SERIES,LONG] 3110 | 5h19 | episode-6_202409 | Bleach: Thousand Year Blood War (Season 1) [480p]
 3102 | 1h48 | dragon-ball-z-ep-199-goku-vs.-pikkon | DBZ Otherworld Saga
+3072 | 43m | DBZ.-vhs-devuelvanme-a-mi-gohan-la-republica-1998-peru | Dragon Ball Z - Devuélvanme A Mi Gohan [La República] [1998] [Perú] [VHS-RIP]
 3019 | 24m | dragon-ball-z-freezer-saga-episode-103-anime-labs-subs | Dragon Ball Z Freezer Saga Episode 103 ( Anime Labs Subs)
 2972 | 44m | Dragon-Ball-GT-A-Heros-Legacy-Portugal-dub | Dragon Ball GT: A Hero's Legacy (Portuguese-Portugal dub)
 [LONG] 2966 | 6h33 | Mv-Tv_201612 | Mv-Tv
+2958 | 45m | dragon-ball-z-el-ultimo-combate-vhs-rip | Dragon Ball Z - El Último Combate [VHS RIP]
 [LONG] 2946 | 8h03 | DragonBallDaimaComplete | Dragon Ball Daima Dub Complete
+2745 | 50m | dragon-ball-z-el-combate-definitivo-vhs | Dragon Ball Z - El Combate Definitivo (Español) [VHS-RIP]
 2723 | 24m | Dragon-Ball-Episode-2-English-Dubbed | Dragon Ball Episode 2 English Dubbed
 [LONG] 2684 | 9h38 | disney-xd-2009-2013-tv-recordings-youtube | Disney XD (2009 - 2014 TV Recordings)
 [SERIES,LONG] 2684 | 3h33 | mqs-dragon-ball-z-064-2022-gma-tv-tagalog-dub-480p | [MQS] Dragon Ball Z Episodes 64 -74 [2022 GMA TV Tagalog Dub] [480p]
 2622 | 24m | dragon-ball-z-androids-saga-episode-120-anime-labs-subs | Dragon Ball Z Androids Saga Episode 120 (Anime Labs Subs)
 2579 | 2h53 | dragon-ball-z-ep-121-welcome-back-goku | Dragon Ball Z Ep 121 Welcome Back Goku
+2551 | 25m | murphy-mitzi-full-episode | Murphy & Mitzi // Full Episode
 2469 | 2h35 | DBBigGreen | Dragon Ball - AB Groupe English dubs of movies 1-3 (produced 2001, aired 2005)
 2461 | 23m | watch-naruto-shippuuden-dub-episode-37 | Watch Naruto Shippuuden ( Dub) Episode 37
 [LONG] 2416 | 20h37 | cartoon-network-toonami-adult-swim-naruto-marathon-november-18-2006-partial-robo_202312 | .
+2378 | 22m | ep-11-remastered | Dragon Ball Z Episode 11 Creative Productions Dub Remaster
 2371 | 25m | one-piece-episode-1 | One Piece Episode 1
 2345 | 5m | hottest-anime-waifus-season-1-episode-1-nami-one-piece | Hottest Anime Waifus - Season 1 Episode 1: Nami(One Piece)
 [LONG] 2331 | 9h41 | som-dragon-ball-dbox-cc-season-one-the-saga-of-goku | Dragon Ball [SoM] DBOX CC- Season One: The Saga of Goku(V2)
@@ -332,6 +344,7 @@
 [SERIES,LONG] 2226 | 3h04 | bluewaterdragonball1 | Various Blue water Dragon Ball episodes.
 [LONG] 2197 | 8h22 | one-piece-episode-9 | One Piece 4kids episodes
 [SERIES,LONG] 2189 | 3h49 | dragon-ball-z-abridged-complete-series | Dragon Ball Z Abridged Complete Series
+2171 | 22m | dragonballzepisode109 | Dragon Ball Z Episode 109 (Edited Toonami broadcast)
 [SERIES,LONG] 2163 | 9h36 | dragon-ball-kai-s-02e-54-do-your-best-kakarot-you-are-no.-1-bluray-1080-p-animerg_202503 | Dragon Ball Z Kai: Faulconer
 2135 | 1h26 | dragon-ball-z-ep-288-hes-always-late | DBZ Peaceful World Saga
 [SERIES,LONG] 2083 | 10h05 | httpsarchive.orgdetails-dragon-ball-z-e-01-27-ultimate-uncut-edition | Dragon Ball Z Episode 1-27 [Ultimate Uncut Edition]
@@ -344,6 +357,8 @@
 1922 | 22m | Produce0_201606 | Dragon Ball Z - Episode 93
 1922 | 2h10 | narutodk | Naruto Dansk Tale
 1910 | 2h21 | dragon-ball-z-ep-71-goku-is-ginyu-and-ginyu-is-goku | Dragon Ball Z Ep 71 Goku Is Ginyu And Ginyu Is Goku
+1896 | 45m | dragon-ball-z-a-descoberta-do-heroi-sic-portugal-tv-rip | Dragon Ball Z - À Descoberta Do Heroi (SIC, Portugal) [TV RIP]
+1893 | 29m | dragon-ball-z-286-bsfuji-hd | Dragon Ball Z, episode 286 (BS Fuji HD broadcast)
 [SERIES] 1880 | 32m | dragon-ball-daima-episode-1-conspiracy-1080p-english-dubb | Dragon Ball Daima Episode 1 (English Dub) [1080p]
 1879 | 59m | 001-sdbh-raditz | 001 SUPER DRAGON BALL HEROES RADITZ
 1867 | 1h07 | dragon-ball-gt-blue-water-dub-remaster-episode-03-imecka-a-planet-of-super-calculating-merchants | Dragon ball gt blue waterdub dragon box remaster
@@ -354,19 +369,22 @@
 [SERIES] 1755 | 22m | one-piece-590-historys-strongest-collaboration-vs.-glutton-of-the-sea-720p-as-web-dl-kai-dubs | One Piece 590 History's Strongest Collaboration Vs. Glutton Of The Sea ( 720p AS WEB DL Ka
 [SERIES] 1734 | 23m | dragon-ball-daima-episode-3-daima-1080p-english-dub | Dragon Ball Daima - Episode 3 - Daima (1080p) [English Dub]
 1725 | 24m | dragon-ball-z-freezer-saga-episode-119-anime-labs-subs | Dragon Ball Z Freezer Saga Episode 119 ( Anime Labs Subs)
-1722 | 22m | 20250303-051224 | 2005 Yu Yu Hakusho -Ep.97 Departing Living World (Cartoon Network)
 1714 | 22m | img-0394_202202 | Dragon Ball Z Ocean Dub Episode 1 (EDITED VERSION)
 [SERIES] 1700 | 23m | RPRipARRGNarutoShippuden312TheOldMasterAndTheDragonsEye720pDualAudioX264ass | [ RPRip ARRG] Naruto Shippuden 312 The Old Master And The Dragon's Eye [ 720p; Dual Audio 
 [LONG] 1699 | 9h36 | dragon-ball-kai-01-op-score | Dragon Ball Kai: Project Kaizoku (ONGOING)
 1689 | 1h29 | dragon-ball-z-ova-plan-to-eradicate-the-saiyans-1993-episode-1 | Dragon Ball Z OVA Plan To Eradicate The Saiyans (1993 & 2010 OVAS) [Eng Subbed]
 1685 | 31m | 1.26.13-dbz-kai | CW Vortexx - Dragon Ball Z Kai (January 26, 2013)
 1647 | 2h38 | dragon-ball-daima_202507 | Dragon Ball 10 - Daima
+1634 | 39m | v-jump-festival-96-vhs-1996 | V-Jump Festival '96 Video [VHS / 1996]
 [SERIES,LONG] 1616 | 3h00 | DBZ-Kai-Nicktoons-Uncensored | DBZ Kai Uncensored Nicktoons 1080p
 [SERIES] 1608 | 47m | taka-naruto-shippuuden-135-136-720p-ecdf-1-eca | [ Taka] Naruto Shippuuden 135 136 [ 720p][ ECDF 1 ECA]
 [SERIES,LONG] 1602 | 9h28 | bleach-episode-05 | Bleach Seasons 1-3 {C_P} & [C-W] Collection
+[LONG] 1601 | 10h14 | etc-dbgt-2015-07 | Dragon Ball GT (Cloverway) - Emisiones ETC Chile (2015) 64/64
 1592 | 19m | dragon-ball-episode-of-bardock | Dragon Ball Episode Of Bardock
 [LONG] 1578 | 10h05 | dbz-the-ultimate-uncut-special-edition | Dragon Ball Z: The Ultimate Uncut Special Edition
 [SERIES,LONG] 1577 | 8h10 | db-daima-e-1-conspiracy-1080p-hdtv-shinny | Dragon Ball DAIMA [Shinny]
+[LONG] 1576 | 9h10 | dragon-ball-z-episodio-200 | Dragon Ball Z TV Globinho 2001 TV-Rip
+1560 | 42m | dbz-batalla-3-superguerrers | Dragon Ball Z: Extreme Battle!! Three Great Super Saiyans (Valencian dub, 1995)
 [SERIES] 1550 | 20m | r2jx264dbz002 | Dragon Ball Z Episode 2 with Fuji Tower Audio
 [LONG] 1497 | 10h01 | dragon-ball-z-257-time-struggle | Dragon Ball Z ocean dub
 1492 | 1h09 | toonami-oct-2005-co | Toonami Oct 2005 CO
@@ -382,11 +400,13 @@
 [SERIES] 1407 | 1h59 | HorribleSubsBorutoNarutoNextGenerations95720p.mp4480 | [ Horrible Subs] Boruto Naruto Next Generations 95 [ 720p].mp 4 480
 1399 | 19m | dbz-kai-98-nicktoons | Dragon Ball Z Kai Episode 98 (February 8, 2013 Nicktoons Airing)
 1370 | 1h33 | Naruto-Shippuden-episode-3-the-results-of-training | Naruto Shippuden Episode 3 The Results Of Training
+1368 | 39m | v-jump-festival-95-video-vhs-1995 | V-Jump Festival '95 Video [VHS / 1995]
 [LONG] 1350 | 9h44 | naruto-cartoon-network-latino | Naruto TV Rip Latino Cartoon Network
 [SERIES,LONG] 1345 | 9h33 | dragon-ball-super-episode-130 | Dragon Ball Super - COMPLETE ''Tournament of Power'' Saga (English Dub) [720p]
 1341 | 25m | dragon-ball-z-ep-261-gotenks-is-awesome | Dragon Ball Z Episode 261 - Gotenks Is Awesome! (Toonami Airing)
 [LONG] 1280 | 10h05 | dragon-ball-103-toonami | Dragon Ball 103-125 ( Toonami)
 1277 | 19m | d0941282 | Dragon Ball Z episode 29 english dub
+[LONG] 1273 | 20h40 | dragon-ball-gt-vhs-pt | Dragon Ball GT (VHS) (PT-PT)
 [SERIES] 1237 | 21m | naruto-episode-2.mp-4-h-264-720p-2 | Naruto Episode 2.mp 4 H 264 720p 2
 1229 | 22m | boruto-episode-01_202209 | Boruto Episode 01
 [LONG] 1203 | 3h34 | dragon-ball-z-ep-114-extreme-measures | Dragon Ball Z Ep 114 Extreme Measures
@@ -394,7 +414,9 @@
 [LONG] 1189 | 6h12 | naruto-hundo-part-2 | [VHS #2] Naruto Hundo Part 2 (2007-08-17)
 1182 | 1h06 | Dragon_Ball_Z_Episode_145 | Dragon Ball Z Episode 145
 [SERIES] 1167 | 23m | taka-naruto-shippuuden-133-720p-dd-74-b-407 | [ Taka] Naruto Shippuuden 133 [ 720p][ DD 74 B 407]
-1162 | 1h33 | naruto-shippuden-o-episode-11-o-audio-track-hindi-official | Naruto Shippuden • Episode 11 ❤️ • Audio Track Hindi # Official
+1162 | 45m | dragon-ball-z-o-desafio-final-sic-portugal-tv-rip | Dragon Ball Z - O Desafio Final (SIC, Portugal) [TV RIP]
+[SERIES] 1162 | 1h33 | naruto-shippuden-o-episode-11-o-audio-track-hindi-official | Naruto Shippuden • Episode 11 ❤️ • Audio Track Hindi # Official
+1159 | 2h02 | 2020-0-1_202407 | Dragon Ball Z (Valencian dub, 1991)
 1158 | 22m | img-0395_202202 | Dragon Ball Z Ocean Dub Episode 2 (EDITED VERSION)
 [SERIES] 1157 | 23m | taka-naruto-shippuuden-142-720p-2978-c-1-be | [ Taka] Naruto Shippuuden 142 [ 720p][ 2978 C 1 BE]
 [LONG] 1156 | 3h30 | dragon-ball-z-gundam-toonami-september-23-24-toonami_202411 | Tapes I Snatched From The Archives
@@ -414,7 +436,7 @@
 [SERIES] 1066 | 23m | dragon-ball-daima-episode-2-glorio-720p-english-dub | Dragon Ball Daima - Episode 2 - Glorio (720p) [English Dub]
 [SERIES] 1063 | 23m | toonworld-4all-naruto-188-720p-bd-x-265-10bit-multi-audio-esub | Toonworld 4all Naruto 188 720p BD X 265 10bit Multi Audio ESub
 [SERIES] 1055 | 1h11 | dragon-ball-daima-episode-11-legend-1080p | Dragon Ball Daima Episode 11-13(1080p)
-1049 | 28m | one-piece-defeat-the-pirate-ganzack | One Piece Defeat The Pirate Ganzack Vhs restoration
+[SERIES] 1049 | 28m | one-piece-defeat-the-pirate-ganzack | One Piece Defeat The Pirate Ganzack Vhs restoration
 1046 | 23m | one-piece-episode-1010-subtitle-bahasa-indonesia | BAJOTZ21 One Piece Episode 1010 Subtitle Bahasa Indonesia
 1045 | 22m | copy_823D9D18-C976-4C6D-BBF7-2494D846D3B9 | Dragon Ball recut - Episode 1 Season 1: Bulma.and.Son.Goku. [Sub]
 1044 | 25m | dragon-ball-episode-50-the-trap-is-sprung | Dragon Ball Episode 50 The Trap Is Sprung
@@ -433,23 +455,3 @@
 949 | 1h04 | toonami-may-20-2006-co | Toonami May 20 2006 CO
 [LONG] 947 | 10h08 | bleach-thousand-year-blood-war-s-17-e-01 | Bl3ach TYBW
 [LONG] 935 | 3h19 | naruto-181-hoshikage-the-buried-truth-c-p | Naruto Cartoon Network TVRips Missing Episodes (99, 178-183, 194-195)
-935 | 11m | super-dragon-ball-heroes-episode-40-subtitle-bahasa-indonesia | BAJOTZ21 Super Dragon Ball Heroes Episode 40 Subtitle Bahasa Indonesia
-933 | 1h29 | one-piece-movie-08-episode-of-arabasta-sabaku-no-ojo-to-kaizoku-tachi-latino | One Piece Movie 08 Episode Of Arabasta Sabaku No Ōjo To Kaizoku Tachi Latino
-932 | 9m | bliptv-20131014-161315-Bigcalwv-Episode001109 | Your Daily Dose of Dragon Balls - Episode 001
-[SERIES] 931 | 47m | dragon-ball-daima-episode-8-tamagami-1080p | Dragon Ball Daima Episode 8-9 (English Sub) [1080p]
-924 | 11m | bliptv-20131012-203559-Animan-BleachMonkeyabridged1479 | Bleach Monkeyabridged #1
-919 | 1h39 | toonami_dbz_2002 | Toonami Dragon Ball Z Marathon 2002
-[SERIES] 918 | 23m | taka-naruto-shippuuden-134-720p-5-f-5-a-06-b-5 | [ Taka] Naruto Shippuuden 134 [ 720p][ 5 F 5 A 06 B 5]
-[SERIES] 916 | 1h00 | naruto.shippuden.s13e13.dubbed.720p.hdtv.x264-w4f | Naruto Shippuden Adult Swim Toonami 2020 TVRips (S13e10, 13, 16)
-913 | 40m | dbz-134-135-indo-dub | Dragon Ball Z Episode 134 & Episode 135 [Indonesian dub ver. Indosiar]
-895 | 1h32 | Naruto-Shippuden-episode-10-sealing-jutsu-nine-phantom-dragons | Naruto Shippuden Episode 10 Sealing Jutsu Nine Phantom Dragons
-895 | 2h03 | vegeta-94s-recordings-tape-24 | Vegeta 94's Recordings Tape 24
-[LONG] 887 | 8h55 | dragon-ball-z-kai-advert | Dragon Ball Z Kai arabic dub 55-96 Toonami Dz
-[SERIES] 886 | 23m | taka-naruto-shippuuden-132-720p-c-883-d-882 | [ Taka] Naruto Shippuuden 132 [ 720p][ C 883 D 882]
-[SERIES] 884 | 47m | taka-naruto-shippuuden-129-130-720p-5262-de-78 | [ Taka] Naruto Shippuuden 129 130 [ 720p][ 5262 DE 78]
-877 | 42m | dragon-ball-z-kai-64-and-65-cut-c-w-official-yamamotos-score-nicktoons-2011 | Dragon Ball Z Kai - 64 & 65 [Cut][C-W] (Official) (Yamamoto's Score)
-[SERIES] 876 | 23m | taka-naruto-shippuuden-113-720p-2-a-44-f-92-f | [ Taka] Naruto Shippuuden 113 [ 720p][ 2 A 44 F 92 F]
-[SERIES] 872 | 23m | taka-naruto-shippuuden-139-720p-b-8046-c-5-c | [ Taka] Naruto Shippuuden 139 [ 720p][ B 8046 C 5 C]
-865 | 2h20 | dbz-kid-buu-regression | Dragon Ball Z - Kid Buu ~ Regression (2002) [Uncut] [ISO]
-864 | 1h33 | naruto-shippuden-o-episode-12-o-audio-track-hindi-official | Naruto Shippuden • Episode 12😐 • Audio Track Hindi # Official
-[LONG] 853 | 3h02 | dbz-marathon | Toonami DBZ President's Day Movie Marathon WOC (02 21 2000) April Fools Day Edition

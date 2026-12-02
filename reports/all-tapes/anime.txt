@@ -1,4 +1,4 @@
-# Ch 50 Anime Network (anime): 458 tapes
+# Ch 50 Anime Network (anime): 456 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 211901 | 7h20 | 17.-ghost-stories-2000-dual-audio-dvdrip-960x-720-10bit-hevc | Ghost Stories (2000) [Dual Audio DVDRip 960x720 10bit HEVC][MeGaTroN]
 [LONG] 206567 | 6h19 | pokemon-kanto-movie-collection | Pokémon - Kanto Movie Collection
@@ -6,6 +6,8 @@
 [SERIES,LONG] 166420 | 8h54 | digimon-frontier-the-complete-collection-edited-version | Digimon Frontier - The Complete Collection (Saban Entertainment - English dub)
 [LONG] 145365 | 8h02 | pokemon-seasons-1-16-finnish | Pokemon Seasons 1 16 ( Finnish)
 [LONG] 102453 | 10h09 | CrCap | Criaturas Cápsulas
+91110 | 1h30 | pokemon-the-banned-episodes-collection | Pokémon - The BANNED Episode Collection
+[SERIES,LONG] 75299 | 10h48 | bobobo-bo_bo-bobo | BoBoBo-Bo Bo-BoBo [Blu-Ray | Dual Audio | Full Anime | 2003]
 [LONG] 65206 | 9h47 | nyanda_kamen | Nyanda Kamen
 [LONG] 53774 | 8h09 | magicaldoremi | Magical DoReMi (4Kids English dub)
 [LONG] 52250 | 9h17 | drslump | Dr. Slump (1981-86)
@@ -13,31 +15,41 @@
 [SERIES,LONG] 47869 | 10h05 | hack-sign-episode-28-unison | .hack//Sign English Dub (Episodes 1-28)
 [LONG] 47596 | 4h44 | getter-robo-G-Getta-robot-ita-tv-anime | Getter Robo G (1975) Italian Dubbing – Getta Robot (1980) / Collection [Toei Animation]
 45774 | 1h09 | alice-in-borderland-OVA | Alice In Borderland OVA English Dub
+[LONG] 44991 | 9h48 | dragon-ball-recut | Dragon Ball Recut (Complete) WITH BROADCAST AUDIO (ドラゴンボール 再編集)
 [SERIES,LONG] 44512 | 9h37 | digimon-adventure-the-complete-collection-filipino-english-dub | Digimon Adventure - The Complete Collection (Filipino-English dub)
 43194 | 23m | serial-experiments-lain-episode-1 | Serial Experiments Lain Episode 1
 [LONG] 42889 | 9h56 | ergo-proxy-9500 | Ergo Proxy
 [LONG] 39774 | 5h32 | the-melancholy-of-haruhi-suzumiya-2006 | The Melancholy Of Haruhi Suzumiya
 [SERIES,LONG] 38482 | 10h05 | ojamajo-doremi-the-complete-collection-1999-2000 | Ojamajo DoReMi - The Complete Collection (1999-2000)
 [LONG] 37046 | 9h17 | nana.-s-01-e-04_202508 | Nana (Anime)
+36960 | 26m | dragon-ball-z-133-148-toonami | Dragon Ball Z Episode 133 - The Monster is Coming (Original Toonami Broadcast)
 [LONG] 35446 | 14h19 | movie-4-celebi-an-encounter-beyond-time-extended-version-2001 | Pocket Monsters Movies (1-9) Japanese W/Subs
 [LONG] 32497 | 10h44 | gatchaman-001_202303 | Science Ninja Team Gatchaman(1972) english subbed
 [LONG] 31470 | 10h04 | 01dvd640x480wmv9 | Yume no Crayon Oukoku (RAW)
 [SERIES,LONG] 30791 | 8h50 | kirby-pt-br-dvd | Kirby Right Back at Ya! Dublado (Qualidade Alta)
+[LONG] 29932 | 9h20 | blue-dragon-tv-rip-collection_202206 | Blue Dragon (TV Rip) Collection
+[SERIES,LONG] 29564 | 9h43 | DBZ-Cloverway-Episodes | Dragon Ball Z (Cloverway LATAM dub) - All Episodes (Original Master Tapes, TV + VHS rips I
 [LONG] 27359 | 5h08 | nazo-no-kanojo-x | Nazo no Kanojo X (Mysterious Girlfriend X) English Dub & Sub
 27173 | 19m | pikachus-vacation | Pokémon - Pikachu's Vacation
 [LONG] 26997 | 10h20 | pm-pocket-monsters-diamond-pearl-601-dp-132-full-battle-shinji-vs-satoshi-part-2 | Pocket Monsters Diamond & Pearl Anime Part 2 Japanese W/Subs
 [LONG] 26295 | 10h18 | pm-pocket-monsters-diamond-pearl-658-dp-189-sinnoh-league-semifinal-darkrai-appe | Pocket Monsters Diamond and Pearl Anime Part 3 Japanese W/Subs
 [LONG] 25166 | 9h48 | RoninWarriorsUSSeries | Ronin Warriors
+[LONG] 23790 | 9h36 | digimon-adventure-espanol-latino-etc-tv-rip-2017 | Digimon Adventure Español Latino (ETC TV Rip)
 22254 | 1h05 | daft-punk-interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem-2-k-remastered | Daft Punk – Interstella 5555 The 5tory Of The 5ecret 5tar 5ystem 2 K Remastered (2024/2/22
+[LONG] 21439 | 9h37 | digimon-adventure-02-espanol-latino-etc-tv-rip-2017 | Digimon Adventure 02 Español Latino (ETC TV Rip)
 [SERIES,LONG] 20054 | 9h25 | the-wonderful-wizard-of-oz-the-complete-collection-cinar-english-dub | The Wonderful Wizard of Oz - The Complete Collection (Cinar - English dub)
 19227 | 23m | lain-7 | KTEH - Serial Experiments Lain Layer 07: Society
+[LONG] 18551 | 9h21 | power-stone | Power Stone
 [LONG] 18485 | 7h19 | glitter-fors-ru | Glitter Force (Russian dub)
 [LONG] 18474 | 8h48 | 20220907_20220907_0542 | Pokémon Season 2 English Dub with English Subtitles
 [LONG] 17751 | 9h42 | time-travel-tondekeman-time-quest-1989-raw-no-subtitles_202108 | Time Travel Tondekeman (Time Quest) (1989) RAW NO SUBTITLES
 [LONG] 17739 | 3h57 | DSACNGN | Dr. Slump & Arale Chan (Nippon Golden Network)
+17232 | 22m | pokemon-episode-1-hd-remaster | Pokémon - Episode 1 (HD Remaster)
 [SERIES,LONG] 16684 | 13h18 | archives-of-evangelion-dvd-box | Archives of Evangelion - DVD Box
 [SERIES,LONG] 16560 | 9h57 | Keroro-S4567 | Keroro Gunso Seasons 4-7 KERORO军曹4-7季
+15982 | 23m | dbz-054-ginyu-assault-toonami-broadcast | Dragonball Z Episode 54 - Ginyu Assault (Toonami Broadcast)
 [LONG] 15417 | 5h04 | pokemon-peliculas-1 | pokemon peliculas 1
+15355 | 21m | pokemon-cyber-soldier-porygon-fandub | Pokemon - Episode 38 - Cyber Soldier Porygon [English Fandub]
 [LONG] 15248 | 9h49 | princess-knight-osamu-tezuka | Princess Knight (1967) - English dub
 [LONG] 14304 | 4h37 | pokemon-temporada1-cap-1-13 | Pokemon Temporada 1 Capitulos 1 - 13
 [SERIES,LONG] 14269 | 9h49 | Keroro-1 | Keroro Gunso 2004 S01 Complete 1080p
@@ -45,89 +57,232 @@
 [SERIES,LONG] 13392 | 3h55 | fourway-farms-channel-4-television | Fourway Farms: The Complete Collection (1993-95)
 [LONG] 13302 | 9h09 | pokemon-season-1 | Pokemon Season 1
 [LONG] 12812 | 12h08 | wonderful_adventures_of_nils_jp | The Wonderful Adventures of Nils (1980)
+12713 | 21m | pokemon-002-pokemon-emergency | Pokémon S1 Episode 002 - Pokemon Emergancy
 12699 | 1h12 | pmd-specials-complete | Pokémon Mystery Dungeon Anime Specials Complete
 [LONG] 12538 | 9h38 | sorcerer-hunters-sub | Sorcerer Hunters (ADV, subtitles)
 [SERIES,LONG] 12301 | 10h18 | hack-roots-episode-25-truth | .hack//Roots English Dub (Episodes 1-26)
+11780 | 20m | dragon-ball-z-episode-169-edited-toonami-broadcast | Dragon Ball Z Episode 169 - Cell Juniors Attack (Original Toonami Broadcast)
 11594 | 2h50 | koni-espanol-latino-tv-rip | Koni (Español Latino) [TV-RIP]
 [LONG] 11497 | 3h42 | pokemon-miscellaneous-stuff | Pokémon - Miscellaneous stuff
+11065 | 27m | dragon-ball-z-150-165-toonami | Dragon Ball Z Episode 150 - The Cell Games (Original Toonami Broadcast)
+10701 | 21m | pokemon-001-pokemon-i-choose-you | Pokémon S1 Episode 001 - Pokemon I Choose You
+10355 | 26m | dragon-ball-z-056-toonami | Dragon Ball Z Episode 56 - Frieza Approaches (Original Toonami Broadcast)
+10250 | 20m | dragon-ball-z-episode-171-edited-toonami-broadcast | Dragon Ball Z Episode 171 - The Unstoppable Gohan (Toonami Broadcast)
+10240 | 22m | dbz-080-transform-at-last-toonami-broadcast | Dragonball Z Episode 80 - Transformed At Last (Toonami Broadcast)
 10211 | 19m | one-piece-you-dirty-rat | One Piece: You Dirty Rat
-[LONG] 9855 | 3h00 | vts-02-1_20211004_2349 | VHS Anime Collection
-9853 | 59m | shinchan-1997-newyear-special | クレヨンしんちゃん 1997年 お正月スペシャル (VHS Rip)
+10147 | 21m | dragon-ball-z-kai-episode-1-english-dubbed_202302 | Dragon Ball Z Kai Episode 1 English Dubbed (Boomerang Broadcast)
+10051 | 22m | dbz-055-incredible-force-toonami-broadcast | Dragonball Z Episode 55 - Incredible Force (Toonami Broadcast)
+[SERIES,LONG] 9855 | 3h00 | vts-02-1_20211004_2349 | VHS Anime Collection
+[SERIES] 9853 | 59m | shinchan-1997-newyear-special | クレヨンしんちゃん 1997年 お正月スペシャル (VHS Rip)
 9732 | 2h03 | vhs-tape-evangelion-copy | VHS Tape - Evangelion! - Copy
+9654 | 1h31 | pokemon_le_film_tvrip | Pokémon Mewtwo strikes back - French dub (Canal+ Bleu TV broadcast)
+[LONG] 9596 | 8h34 | mon-colle-knights-eng-dub-episode-36 | Mon Colle Knights English Dub Eps.1~45 + Extras
 9590 | 23m | 480-one-piece-482 | [ 480] One Piece 482
+9520 | 22m | dbz-081-explosion-of-anger-toonami-broadcast | Dragonball Z Episode 81 - Explosion Of Anger (Toonami Broadcast)
+[LONG] 9288 | 7h32 | PokemonChroniclesCNBR | Pokémon Chronicles - Cartoon Network Brasil 2006 (TV-Rip)
+9219 | 25m | dragon-ball-z-072-087-toonami-c-retro-ccn | Dragon Ball Z Episode 72 - The Ultimate Battle (Original Toonami Broadcast)
 [LONG] 9107 | 3h52 | shinchangermanredub2002tvrip | Shin Chan (German Redub, 2002) [TV RIP]
 [LONG] 8946 | 10h09 | KOTSBE | Kirby of the Stars TBS/CBC Broadcast Episodes
 [LONG] 8914 | 8h21 | kirby-4kids-assorted-collection-vhs | Kirby Right Back At Ya! - Assorted Episode Collection VHS
 [SERIES,LONG] 8886 | 25h40 | 20240229-r-7 | Going Buoy! - The Complete Seasons 18 & 19
 [SERIES] 8730 | 1h48 | pokemonseriescomplete | Pokémon the Series - Episodes 1 - 5
+[LONG] 8614 | 8h51 | NarutoCNBR | Naruto Clássico - Cartoon Network Brasil 2007 (TV-Rip)
 [SERIES,LONG] 8592 | 9h50 | mechander-robo-episode-1-4-english-dub | Mekanda Robo Episodes 1-29 (Fillipino English Dub)
+[LONG] 8429 | 4h58 | vortexx-20140927 | September 27, 2014 - KVCW Channel 33 - The Last Saturday Morning Cartoons Broadcast - Vort
 8411 | 5m | one-piece-episode-939-english-subbedhttpswww.youtube.comwatchvbncqpoow05i | ONE PIECE EPISODE 939 ENGLISH SUBBED
+8344 | 24m | dragon-ball-z-091-106-toonami | Dragon Ball Z Episode 91 - Namek's Explosion... Goku's End? (Original Toonami Broadcast)
+8043 | 55m | dragon-ball-z-174-189-toonami | Dragon Ball Z Episode 174 - Cell Returns! (Original Toonami Broadcast)
 8028 | 2h55 | one-piece-de-red-uno-el-pasado-de-zoro-y-kuina-audio-mexico_20221230 | One Piece De Red Uno El Pasado De Zoro Y Kuina Audio Mexico
 [LONG] 8010 | 8h16 | alknas-alhlk-40 | [TV RIP] HUNT3R X HUNT3R ARABlC DUB (2003) (SPACET00N BROADCAST 2006?)
 7956 | 1h55 | one-piece-red-2022.-anime-flix.app | One Piece RED 2022. Anime FLIX App
 7930 | 1h55 | venuswarsscifichannel | SciFi Channel Saturday Anime - "Venus Wars" 07/13/1996 09:00 EST
+7922 | 27m | dragon-ball-z-111-126-toonami | Dragon Ball Z Episode 111 - The Androids Appear (Original Toonami Broadcast)
+7749 | 24m | dragon-ball-z-214-229-toonami-p | Dragon Ball Z Episode 214 - Vegeta's Pride (Original Toonami Broadcast)
+7745 | 26m | dragon-ball-z-071-086-toonami-c-retro-ccn | Dragon Ball Z Episode 71 - The End of Vegeta (Original Toonami Broadcast)
+[LONG] 7721 | 8h06 | pokemonligaindigocartoonnetworkbr | Pokémon: Liga Índigo - Cartoon Network Brasil 2000 (TV-Rip)
 [LONG] 7701 | 10h04 | mach-go-go-go-restart-01_202209 | Mach Go Go Go (1997)
-[LONG] 7689 | 5h19 | giant-gorg-episode-5-the-island-of-the-god | Giant Gorg Vol 1
+[SERIES,LONG] 7689 | 5h19 | giant-gorg-episode-5-the-island-of-the-god | Giant Gorg Vol 1
+7645 | 25m | dragon-ball-z-070-085-toonami | Dragon Ball Z Episode 70 - The Renewed Goku (Original Toonami Broadcast)
+7585 | 25m | dragon-ball-z-175-190-toonami | Dragon Ball Z Episode 175 - The Horror Wont End (Original Toonami Broadcast)
+7554 | 27m | dragon-ball-z-147-162-toonami | Dragon Ball Z Episode 147 - Trunks Ascends (Original Toonami Broadcast)
+7546 | 27m | dragon-ball-z-140-155-toonami | Dragon Ball Z Episode 140 - Super Vegeta (Original Toonami Broadcast)
 7495 | 1h26 | mnoaaat-msgl-mn-asbys-ton-aal-alnayl-sat-2002 | Archives of Spacetoon broadcasts between 2002-2005 (Post-Pokéban Era)
+7411 | 26m | dragon-ball-z-114-129-toonami | Dragon Ball Z Episode 114 - Upgrade to Super Saiyan (Original Toonami Broadcast)
+7253 | 24m | dragonballzepisode110battleinkamislookouttoonami | Dragon Ball Z - Episode 110 - Battle In Kami's Lookout - Toonami - Cartoon Network - VHS
+7234 | 23m | dbz-088-pathos-of-frieza-toonami-broadcast | Dragonball Z Episode 88 - Pathos of Frieza (Toonami Broadcast)
+7226 | 25m | dragon-ball-z-166-181-toonami | Dragon Ball Z Episode 166 - Faith in a Boy (Original Toonami Broadcast)
+7170 | 49m | dbz-el-regreso-del-guerrero-legandario | Dragon Ball Z (Película) - El Regreso Del Guerrero Legendario [Megavision][TV RIP]
+7035 | 2h25 | DragonBall-VHS-Captures | ドラゴンボール (Various Episodes, VHS Rips)
+6884 | 22m | dbz-092-gokus-alive-toonami-broadcast | Dragonball Z Episode 92 - Goku's Alive! (Toonami Broadcast)
 6868 | 1h24 | lodosswarscifichannel | SciFi Channel Saturday Anime - "Record of Lodoss War" 11/23/1996 9:00 EST
+6837 | 27m | dragon-ball-z-162-177-toonami | Dragon Ball Z Episode 162 - Goku vs Cell (Original Toonami Broadcast)
 [LONG] 6835 | 10h25 | 16-adventure-in-hawaii | Around the World with Willy Fog 1983
+6833 | 22m | dbz-082-nameks-destruction-toonami-broadcast | Dragonball Z Episode 82 - Namek's Destruction (Toonami Broadcast)
+6787 | 22m | dbz-066-deja-vu-toonami-broadcast | Dragon Ball Z Episode 66 - Deja Vu (Toonami Broadcast)
+6772 | 19m | dragon-ball-z-218-233-toonami-p | Dragon Ball Z Episode 218 - The Losses Begin (Toonami Broadcast)
 [LONG] 6747 | 10h04 | cyber-team-in-akihabara | Cyber Team In Akihabara [Locomotion] [TV-RIP]
+6739 | 22m | dbz-060-captain-ginyu...-the-frog-toonami-broadcast | Dragonball Z Episode 60 - Captain Ginyu... The Frog ( Toonami Broadcast)
+6718 | 27m | dragon-ball-z-172-187-toonami | Dragon Ball Z Episode 172 - Cell's Mighty Breakdown (Original Toonami Broadcast)
+6671 | 25m | dragon-ball-z-173-188-toonami | Dragon Ball Z Episode 173 - A Hero's Farewall (Original Toonami Broadcast)
 [SERIES] 6662 | 1h38 | some-stuffs-pocket-monsters-movie-23-koko-1080p-hevc-10-bit-flac-5.1-23-f-0263-d | Pocket Monsters Movie 23: Koko
 [LONG] 6605 | 5h44 | Genma-wars-uncensored | Genma Wars (uncensored)
+6493 | 26m | dbz-065-gohan-attacks-toonami-broadcast | Dragonball Z Episode 65 - Gohan Attacks (Toonami Broadcast)
+[SERIES,LONG] 6491 | 20h03 | digimon-frontier-vol-1-12-2002-2003-japanese-vhs | デジモンフロンティア (Digimon Frontier) Vol. 1-12 (2002-2003 Japanese VHS)
+6452 | 26m | dragon-ball-z-134-149-toonami | Dragon Ball Z Episode 134 - He's Here (Original Toonami Broadcast)
+6405 | 27m | dragon-ball-z-144-159-toonami | Dragon Ball Z Episode 144 - The Last Defense (Original Toonami Broadcast)
+6383 | 22m | 18endb9dm | ポケットモンスター 18「アオプルコのきゅうじつ」 ポケットモンスター 動画 完結 End B 9 DMアニメ
+6351 | 21m | dbz-157-a-new-guardian-toonami-broadcast | Dragon Ball Z Episode 157 - A New Guardian (Toonami Broadcast)
 6298 | 22m | the-flower-angel-ziv-english-dub-ep.-1 | The Flower Angel ZIV English Dub Ep.1
 [LONG] 6284 | 8h19 | f-5-spaceketeers-06 | Force Five - Spaceketeers (Starzinger US dub)
+6238 | 25m | dragon-ball-z-093-108-toonami-full-cycle-c-retro-ccn | Dragon Ball Z Episode 93 - The Heavens Tremble (Original Toonami Broadcast)
+6232 | 27m | dragon-ball-z-112-127-toonami | Dragon Ball Z Episode 112 - A Handy Trick (Original Toonami Broadcast)
+6231 | 26m | dragon-ball-z-149-164-toonami | Dragon Ball Z Episode 149 - Ghosts of Tomorrow (Original Toonami Broadcast)
+6204 | 22m | PokemonAdvancedEP113KoreanDub | Pokemon Advanced Episode 113 (Korean Dub)
+6185 | 27m | dragon-ball-z-142-157-toonami | Dragon Ball Z Episode 142 - Hour of Temptation (Original Toonami Broadcast)
 6163 | 1h27 | y-2meta.com-pokemon-the-movie-zoroark-master-of-illusions-english-dub | PMovie 13: Zoroark Master Of Illusions Dub
+6099 | 1h09 | dbz-el-poder-invencible | Dragon Ball Z (Película) - El poder invencible [TVN][TV RIP]
+6090 | 22m | dbz-061-password-is-porunga-toonami-broadcast | Dragonball Z Episode 61 Password Is Porunga ( Toonami Broadcast)
+[LONG] 6088 | 9h28 | prettycureytv_202311 | Futari wa Precure (Pretty Cure) English Dub (YTV Broadcasts)
 [LONG] 6073 | 9h09 | pocketmonsters-s01-hun | Pokemon Anime S01 Magyar
+6036 | 26m | dragon-ball-z-057-071-toonami | Dragon Ball Z Episode 57 - Goku is Ginyu & Ginyu is Goku (Original Toonami Broadcast)
+6014 | 25m | dragon-ball-z-102-117-toonami | Dragon Ball Z Episode 102 - Krillin's Proposal (Original Toonami Broadcast)
+5999 | 25m | dragon-ball-z-177-192-toonami | Dragon Ball Z Episode 177 - Goku's Noble Decision (Original Toonami Broadcast)
+5980 | 26m | dragon-ball-z-132-147-toonami | Dragon Ball Z Episode 132 - Time Chamber (Original Toonami Broadcast)
+5974 | 27m | dragon-ball-z-137-152-toonami_202107 | Dragon Ball Z Episode 137 - Say Goodbye, 17 (Original Toonami Broadcast)
+5965 | 27m | dragon-ball-z-138-153-toonami | Dragon Ball Z Episode 138 - Sacrifice (Original Toonami Broadcast)
+5892 | 19m | dragonball-z-ep-74-friezas-boast | Dragon Ball Z Episode 74 - Frieza's Boast
+5884 | 25m | dragon-ball-z-135-150-toonami | Dragon Ball Z Episode 135 - Up to Piccolo (Original Toonami Broadcast)
+5863 | 26m | dragon-ball-z-129-144-toonami | Dragon Ball Z Episode 129 - Piccolo's Folly (Original Toonami Broadcast)
+5853 | 26m | dragon-ball-z-139-154-toonami | Dragon Ball Z Episode 139 - Saiyans Emerge (Original Toonami Broadcast)
+5749 | 25m | dragon-ball-z-085-100-cn-c-retro-ccn | Dragon Ball Z Episode 85 - Gohan Returns (Original Toonami Broadcast)
+5741 | 20m | dragon-ball-z-episode-163-edited-toonami-broadcast | Dragon Ball Z Episode 163 - Cell's Bag of Tricks (Toonami Broadcast)
 5734 | 10m | pokemon-ash-mistys-shipping-moments | Pokémon: Ash & Misty's Shipping Moments
 5671 | 52m | pocket-monsters-1997-episode-018-tshs-ao-vhs-fansub-of-original-broadcast | Pocket Monsters (1997) Fansub
+5664 | 22m | dbz-068-another-transformation-toonami-broadcast | Dragonball Z Episode 68 - Another Transformation (Toonami Broadcast)
+5628 | 25m | dragon-ball-z-059-073-toonami | Dragon Ball Z Episode 59 - Gohan, Defeat Your Dad! (Original Toonami Broadcast)
+5621 | 22m | dbz-063-the-fusion-toonami-broadcast | Dragonball Z Episode 63 - The Fusion (Toonami Broadcast)
 5605 | 7m | 23.02.000 | Pokemon BEST Midori Mujirushi OP Hen SHD
 5564 | 7m | pokemon-misty-hates-bugs | Pokémon: Misty HATES Bugs!
+5552 | 24m | dragon-ball-z-178-193-toonami | Dragon Ball Z Episode 178 - One More Wish (Original Toonami Broadcast)
+5549 | 26m | dragon-ball-z-167-182-toonami | Dragon Ball Z Episode 167 - Gohan's Desperate Plea (Original Toonami Broadcast)
+5543 | 26m | dragon-ball-z-143-158-toonami | Dragon Ball Z Episode 143 - Krillin's Decision (Original Toonami Broadcast)
+5516 | 22m | dbz-090-mighty-blast-of-rage-toonami-broadcast | Dragonball Z Episode 90 - Mighty Blast Of Rage (Toonami Broadcast)
+5515 | 27m | dragon-ball-z-160-175-toonami | Dragon Ball Z Episode 160 - The Games Begin (Original Toonami Broadcast)
+5510 | 26m | dragon-ball-z-130-145-toonami | Dragon Ball Z Episode 130 - Laboratory Basement (Original Toonami Broadcast)
+5472 | 21m | dragon-ball-z-kai-episode-2-english-dubbed | Dragon Ball Z Kai Episode 2 English Dubbed (Boomerang Broadcast)
+5450 | 22m | dbz-062-piccolos-return-toonami-broadcast | Dragonball Z Episode 62 - Piccolo's Return (Toonami Broadcast)
+5438 | 48m | 5-dbz-la-fusion-de-goku-y-vegeta | Dragon Ball Z Película - La Fusión De Goku Y Vegeta [Megavision][TV RIP]
+5428 | 23m | dragon-ball-z-109-124-toonami | Dragon Ball Z Episode 109 - Z Warriors Prepare (Original Toonami Broadcast)
+5420 | 26m | dragon-ball-z-113-128-toonami | Dragon Ball Z Episode 113 - Double Trouble for Goku (Original Toonami Broadcast)
+5417 | 22m | dragon-ball-z-123-138-toonami | Dragon Ball Z Episode 123 - Closing In (Original Toonami Broadcast)
+5404 | 22m | PokemonAdvancedEP146KoreanDub | Pokemon Advanced Episode 146 (Korean Dub)
+5399 | 21m | dragon-ball-z-217-232-toonami-p | Dragon Ball Z Episode 217 - Buu is Hatched (Toonami Broadcast)
 5396 | 1h09 | eva2_20220802 | KTEH 2001 Evangelion broadcast
+5345 | 22m | dbz-087-duel-on-a-vanishing-planet-toonami-broadcast | Dragonball Z Episode 87 - Duel On A Vanishing Planet (Toonami Broadcast)
+5345 | 24m | dragon-ball-z-168-183-toonami | Dragon Ball Z Episode 168 - Android Explosion (Original Toonami Broadcast)
+5315 | 26m | dragon-ball-z-148-163-toonami | Dragon Ball Z Episode 148 - Saving Throw (Original Toonami Broadcast)
+[LONG] 5298 | 8h29 | cyborg-009-latino | Cyborg 009 (2001) (Cartoon Network) [TV-RIP]
+5234 | 25m | PokemonAGEP4KoreanDub | Pokemon AG Episode 4 (Korean Dub)
+5230 | 26m | dragon-ball-z-141-156-toonami | Dragon Ball Z Episode 141 - Bow to the Prince (Original Toonami Broadcast)
+5224 | 22m | PokemonAGEP5KoreanDub | Pokemon AG Episode 5 (Korean Dub)
+5208 | 22m | dbz-067-friezas-second-transformation-toonami-broadcast | Dragonball Z Episode 67 - Frieza's Second Transformation (Toonami Broadcast)
+5204 | 21m | dragon-ball-z-124-139-toonami | Dragon Ball Z Episode 124 - Unwelcome Discovery (Original Toonami Broadcast)
+5194 | 22m | dbz-069-dendes-demise-toonami-broadcast | Dragonball Z Episode 69 - Dende's Demise (Toonami Broadcast)
+5189 | 22m | dbz-083-a-final-attack-toonami-broadcast | Dragonball Z Episode 83 - A Final Attack (Toonami Broadcast)
+5185 | 26m | dragon-ball-z-164-179-toonami | Dragon Ball Z Episode 164 - No More Rules (Original Toonami Broadcast)
+5162 | 21m | dragon-ball-z-216-231-toonami | Dragon Ball Z Episode 216 - Magic Ball of Buu (Toonami Broadcast)
+5155 | 28m | dragon-ball-z-125-140-toonami | Dragon Ball Z Episode 125 - Seized With Fear (Original Toonami Broadcast)
 [LONG] 5134 | 6h30 | pokemon-greek-dubbed-vcd | Pokémon (Greek-dubbed VCD)
+5129 | 23m | dragon-ball-z-094-109-toonami | Dragon Ball Z Episode 94 - Black Fog of Terror (Original Toonami Broadcast)
+5128 | 27m | dragon-ball-z-095-110-toonami-rising-sun-c-retro-ccn | Dragon Ball Z Episode 95 - Battle in Kami's Lookout (Original Toonami Broadcast)
 [LONG] 5096 | 3h52 | rainbowman-vhs-rips | 愛の戦士レインボーマン (Various Episodes; VHS Rips)
+5070 | 26m | dragon-ball-z-099-114-toonami | Dragon Ball Z Episode 99 - Extreme Measures (Original Toonami Broadcast)
+5046 | 27m | dragon-ball-z-146-161-toonami | Dragon Ball Z Episode 146 - Vegeta Must Pay (Original Toonami Broadcast)
 [LONG] 4993 | 9h55 | 20230825_20230825_1541 | Sakigake!! Otokojuku (魁！！男塾) TV-rip
+4989 | 27m | dragon-ball-z-128-143-toonami | Dragon Ball Z Episode 128 - His Name is Cell (Original Toonami Broadcast)
+4977 | 1h38 | dragon-ball-z-tv-pt | Dragon Ball Z (TV) (PT-PT)
+[LONG] 4975 | 8h20 | DigimonAdventureJetixBrasil | Digimon Adventure • Digimon 01 - Jetix Brasil 2005 (TV-Rip)
+4972 | 27m | dragon-ball-z-154-169-toonami | Dragon Ball Z Episode 154 - No Worries Here (Original Toonami Broadcast)
 [LONG] 4960 | 9h47 | exiled-destiny-the-law-of-ueki-ep-25-f-0-b-6-ad-17 | The Law Of Ueki Complete Episode [ Exiled Destiny ]
 4930 | 1h53 | vampire-princess-miyu-the-complete-ova-series-1988-89 | Vampire Princess Miyu: The Complete OVA Series (1988-89)
-[LONG] 4928 | 5h19 | giant-gorg-episode-15-journeys-end | Giant Gorg vol 2
+[SERIES,LONG] 4928 | 5h19 | giant-gorg-episode-15-journeys-end | Giant Gorg vol 2
+4857 | 26m | dragon-ball-z-098-113-toonami | Dragon Ball Z Episode 98 - Suicidal Course (Original Toonami Broadcast)
+4833 | 25m | dragon-ball-z-077-092-toonami-c-retro-ccn | Dragon Ball Z Episode 77 - Trump Card (Original Toonami Broadcast)
+4813 | 27m | dragon-ball-z-097-112-toonami-rising-sun-c-retro-ccn | Dragon Ball Z Episode 97 - Call for Restoration (Original Toonami Broadcast)
+4799 | 24m | dragon-ball-z-058-072-toonami | Dragon Ball Z Episode 58 - Calling the Eternal Dragon (Original Toonami Broadcast)
+[SERIES] 4766 | 1h01 | pokemon-en-espanol-1998-vhs | Pokemon en Español [1998 VHS]
 [LONG] 4747 | 9h37 | saber-marionette-j-to-x-locomotiontv-rip | Saber Marionette J to X [Locomotion][TV RIP]
 4731 | 23m | ninjala-anime-episode-1 | Ninjala Anime Episode 1
-4726 | 27m | sailor-stars-episode-196-vhs | 美少女戦士セーラームーンセーラースターズ (Episode 196; VHS Rip)
+[SERIES] 4726 | 27m | sailor-stars-episode-196-vhs | 美少女戦士セーラームーンセーラースターズ (Episode 196; VHS Rip)
 [LONG] 4716 | 6h02 | neoranga-ita | NeoRanga (Doppiaggio Italiano ep.01-24 + Sub ITA ep.25-48) + English + Japanese
 [LONG] 4693 | 8h24 | taro-the-space-alien | Taro the Space Alien (2000)
+4670 | 25m | dragon-ball-z-075-090-toonami-c-retro-ccn | Dragon Ball Z Episode 75 - Bold and Fearless (Original Toonami Broadcast)
+[LONG] 4656 | 4h41 | DragonBall-Betamax-Captures | ドラゴンボール (Various Episodes, Betamax Rips)
+4647 | 25m | dragon-ball-z-101-116-toonami-rising-sun-c-arian | Dragon Ball Z Episode 101 - Brief Chance for Victory (Original Toonami Broadcast)
+4605 | 56m | dragon-ball-z-el-regreso-de-broly | Dragon Ball Z (Película) - El Regreso de Broly [VHS-RIP]
+4585 | 25m | dragon-ball-z-076-091-toonami-c-retro-ccn | Dragon Ball Z Episode 76 - Embodiment of Fire (Original Toonami Broadcast)
 [LONG] 4585 | 4h57 | golgo-13-selection-1971 | Golgo 13 Selection (1971)
+4511 | 27m | dragon-ball-z-165-180-toonami | Dragon Ball Z Episode 165 - The Fight is Over (Original Toonami Broadcast)
+4496 | 19m | dbz-158-dendes-dragon-toonami-broadcast | Dragon Ball Z Episode 158 - Dende's Dragon (Toonami Broadcast)
+4489 | 48m | dbz-la-galaxia-corre-peligro | Dragon Ball Z (Película) - La Galaxia Corre Peligro [Megavision][TV RIP]
+4456 | 26m | dragon-ball-z-096-111-toonami-rising-sun-c-retro-ccn | Dragon Ball Z Episode 96 - Fight With Piccolo (Original Toonami Broadcast)
 4419 | 1h34 | lensman-harmony-gold-w-opening | Lensman: Secret of the Lens (Harmony Gold version)
+4391 | 22m | dbz-078-keep-the-chance-alive-toonami-broadcast | Dragonball Z Episode 78 - Keep The Chance Alive (Toonami Broadcast)
+4337 | 26m | dragon-ball-z-161-176-toonami | Dragon Ball Z Episode 161 - Losers Fight First (Original Toonami Broadcast)
 [LONG] 4300 | 3h15 | aika-locomotion-tv-rip | Aika [Locomotion][TV-RIP]
+[LONG] 4286 | 9h55 | AshitanoNadjaCNBR | Ashita no Nadja - Cartoon Network Brasil 2006 (TV-Rip)
+4275 | 25m | dragon-ball-z-153-168-toonami | Dragon Ball Z Episode 153 - Meet Me In the Ring (Original Toonami Broadcast)
 [LONG] 4271 | 5h33 | pokemon-temporada1-cap-1-13_201611 | Pokemon Temporada 1 Capitulos 14-28
 4249 | 1h39 | watch-pokemon-the-movie-secrets-of-the-jungle-dub-full-movie-online-free-anime-heaven | Pokémon The Movie Secrets Of The Jungle ( Dub)
+4244 | 26m | dragon-ball-z-152-167-toonami | Dragon Ball Z Episode 152 - The Doomsday Broadcast (Original Toonami Broadcast)
+4233 | 22m | dbz-085-gohan-returns-toonami-broadcast | Dragonball Z Episode 84 - Approaching Destruction (Toonami Broadcast)
 4232 | 22m | the-flower-angel-ziv-english-dub-ep.-3 | The Flower Angel ZIV English Dub Ep.3- The Blooming 7-Color Flowers in the Old Castle
 [SERIES,LONG] 4223 | 5h22 | flag-2006 | Flag (2006) [480p] [Dual Audio] [English Subtitles]
 [JUNK] 4216 | 28m | dirty-pair-1985-tshs-episode-01-vhs-rip-original-broadcast-with-subtitled-commercials-b-3-ac-1-a-29 | Dirty Pair ( 1985) [ TSHS] Episode 01 ( VHS Rip) Original Broadcast With Subtitled Commerc
 [SERIES] 4207 | 1h14 | isami-01 | Soar High! Isami Vol. 1 (DVD ISO)
+4156 | 20m | dragon-ball-z-215-230-toonami-p | Dragon Ball Z Episode 215 - The Long Awaited Fight (Toonami Broadcast)
+4146 | 24m | dragon-ball-z-212-227-toonami | Dragon Ball Z Episode 212 - Heart of a Villain (Original Toonami Broadcast)
+4142 | 29m | pokemonepisode0battleaboardthestanne | Pokemon Episode 0 Battle Aboard The St Anne
 [LONG] 4140 | 9h56 | the-melancholy-of-haruhi-suzumiya-full-series | The Melancholy of Haruhi Suzumiya - The Definitive Release
 4126 | 22m | theflowerangelzivenglishdubep2angelandthemagickey | The Flower Angel ZIV English Dub Ep.2
 4103 | 1h35 | pokemon-01-r4br-dvdiso | Pokémon O Filme/Pokémon The First Movie (R4BR DVDISO)
+4102 | 27m | dragon-ball-z-131-146-toonami | Dragon Ball Z Episode 131 - Our Hero Awakes (Original Toonami Broadcast)
 [LONG] 4062 | 5h47 | urusei-yatsura-vhs-rips | うる星やつら (Various Episodes, VHS Rips)
+4049 | 24m | DBZ-EP-1-dub-Indo | Dragon Ball Z (Indosiar, Indonesian dub) - Episode 1 (VHS or VCD? rip)
+4041 | 23m | dragon-ball-z-155-170-toonami | Dragon Ball Z Episode 155 - A Girl Named Lime (Original Toonami Broadcast)
 4007 | 1h29 | pokemon-pelicula-19-movie | pokemon pelicula 19
 [LONG] 4002 | 4h29 | vhs-1997-pt-2 | VHS- KTEH anime and others (ver.2)
-[LONG] 3893 | 10h11 | 00002_20250628 | [BDMV] FAIRY TAIL -Ultimate collection- Vol.5~8
-3875 | 24m | bemubemu-temaru-vhs-rip | べムべムハンター こてんぐテン丸 (Episode 19, VHS Rip)
+3942 | 20m | dragon-ball-z-kai-episode-6-english-dubbed | Dragon Ball Z Kai Episode 6 English Dubbed (Boomerang Broadcast)
+[SERIES,LONG] 3893 | 10h11 | 00002_20250628 | [BDMV] FAIRY TAIL -Ultimate collection- Vol.5~8
+[SERIES] 3875 | 24m | bemubemu-temaru-vhs-rip | べムべムハンター こてんぐテン丸 (Episode 19, VHS Rip)
 3824 | 2h22 | dbz-international-channel | ドラゴンボールZ (International Channel Broadcast; Various Episodes)
 [SERIES,LONG] 3801 | 9h46 | keroro-2_ | Keroro Gunso 2005 S02 Complete 1080p
 [SERIES,LONG] 3706 | 9h52 | keroro-3_ | Keroro Gunso 2006 S03 Complete 1080p
 3696 | 18m | anime-chou-hyakka-pokemon-kingin-zukan | アニメ超百科 ポケモン金銀図鑑スーパーセレクト
 [LONG] 3696 | 10h10 | kamisama-minarai-himitsu-no-cocotama | Kamisama Minarai: Himitsu no Cocotama
+3684 | 21m | dragon-ball-z-kai-episode-5-english-dubbed | Dragon Ball Z Kai Episode 5 English Dubbed (Boomerang Broadcast)
 [SERIES] 3656 | 1h14 | pkmns1e38dvd | Electric Soldier Porygon (DVD Conversion)
+3639 | 46m | dbz-los-rivales-mas-poderosos | Dragon Ball Z (Película) - Los Rivales Mas Poderosos [Megavision][TV RIP]
 3621 | 39m | Ikkyusan1982VHS | Ikkyū-san VHS Rip (early 1980s)
+[LONG] 3500 | 3h42 | toonami-2015 | Toonami for October 6, 2015 (I think?)
+3475 | 22m | dbz-156-memories-of-gohan-toonami-broadcast | Dragon Ball Z Episode 156 - Memories of Gohan (Toonami Broadcast)
 [LONG] 3470 | 9h51 | mondo-tv-kaiketsu-zorro-complete-series-english-dub | Mondo TV's Kaiketsu Zorro [English Dub]
+3466 | 43m | pokemon-mastermind-of-the-mirage-pokemon-ger-dub-tv-rip-part-1 | Pokémon: Mastermind of the Mirage Pokémon [Ger Dub TV-Rip]
+3450 | 26m | dragon-ball-z-159-174-toonami | Dragon Ball Z Episode 159 - The Puzzle of General Tao (Original Toonami Broadcast)
 [LONG] 3382 | 9h47 | tri-zenon | Tri Zenon
-3321 | 25m | babel-II-vhs-rip | バビル２世 (Episode 39; VHS Rip)
+3379 | 1h39 | pokemon-filme-2-vhs-pt | Pokémon 2: O Poder Único (VHS) (PT-PT)
+3375 | 1h37 | pokemon-filme-vhs-pt | Pokémon: O Filme (VHS) (PT-PT)
+[SERIES] 3321 | 25m | babel-II-vhs-rip | バビル２世 (Episode 39; VHS Rip)
 3313 | 2h01 | zeta-1 | Mobile Suit Zeta Gundam Original Japanese Broadcast Airdate (UNKNOWN)
 [SERIES,LONG] 3311 | 15h18 | ronin-warriors-dvds-early-2000s | Ronin Warriors (Samurai Troopers) DVD release from the early 2000s
+[LONG] 3310 | 9h30 | DragonBallSuperCartoonNetworkBR | Dragon Ball Super - Cartoon Network Brasil 2017 (TV-Rip)
 [LONG] 3264 | 9h23 | ge-ge-ge-no-kitaro-latino | Ge Ge Ge No Kitaro (Latino) [TV-RIP]
 [LONG] 3231 | 10h01 | cyborg-009-dublado-episodio-01-o-nascimento | Cyborg 009 (2001) - Dublado (Sem Censura)
-[LONG] 3152 | 10h08 | 00003_20250622 | [BDMV] FAIRY TAIL -Ultimate collection- Vol.1~4
+3227 | 1h14 | jetixbrasil | Intervalos Comerciais da Fox Kids e Jetix Brasil (2003 - 2007)
+3158 | 46m | dbz-el-combate-final | Dragon Ball Z (Película) - El Combate Final [Megavision][TV RIP]
+[SERIES,LONG] 3152 | 10h08 | 00003_20250622 | [BDMV] FAIRY TAIL -Ultimate collection- Vol.1~4
 [LONG] 3141 | 7h57 | KlNKYUU-HASSHlN-SAVER-KlDS-ANIME-UAE-ARABIC-DUB-1996 | KlNKYUU HASSHlN SAVER KlDS (Kids Heroes) Arabic dub (1996)
-3141 | 1h25 | lesmis_202102 | Les Misérables (Jean Valjean Monogatari) Full VHS Rip
+[SERIES] 3141 | 1h25 | lesmis_202102 | Les Misérables (Jean Valjean Monogatari) Full VHS Rip
 3141 | 1h25 | pokemon-pelicula-1 | pokemon pelicula 1
 [LONG] 3132 | 14h51 | super-boy-shadar-ita | Bouken Shounen Shadar (ITA)
 [LONG] 3108 | 7h23 | slayers-next-latino | Slayers Next (Latino) [TV-RIP]
@@ -138,15 +293,20 @@
 3061 | 22m | pretty-cure-dub-ep44 | Futari wa Pretty Cure English Dub Ep. 44: A Holiday Visitor
 3002 | 22m | minkymomo5 | 魔法のプリンセス ミンキー モモ 第5話「ワルガキ王子大混戦」
 [LONG] 2987 | 8h51 | d-0-rag-0-n-b-0-ru-kal-ar-dub-stoon-tv-rip-2018 | [TV-RIP] D0RAG0N B0RU Z KAl - Arabic Dub (2015) - Spacetoon 2018 Reruns
-[LONG] 2951 | 4h44 | 00004_20240414 | [BDMV] Fena Pirate Princess 海賊王女 Kaizoku Oujo [Vol.1-2 Fin]
+[SERIES,LONG] 2951 | 4h44 | 00004_20240414 | [BDMV] Fena Pirate Princess 海賊王女 Kaizoku Oujo [Vol.1-2 Fin]
 2946 | 22m | the-flower-angel-ziv-english-dub-ep.-4 | The Flower Angel ZIV English Dub Ep.4- The Older Sister is the Rose Queen
 [LONG] 2932 | 8h18 | Wings-Of-Dragon-Serbian-Dub-Speed-King-Bungai-Seupideuwang-Beongae-18-Episodes-Zmajeva-Krila | Speed King Bungai / Wings Of Dragon (Seupideuwang Beongae) (스피드왕 번개) (1998)
+2861 | 20m | dragon-ball-z-kai-episode-7-english-dubbed | Dragon Ball Z Kai Episode 7 English Dubbed (Boomerang Broadcast)
 2855 | 1h44 | appleseed-ex-machina-2007 | Appleseed Ex Machina 2007
+2839 | 43m | dragon-ball-z-movie-07-i-tre-super-saiyan-rai-2 | Dragon Ball Z - Movie 07 "I Tre Super Saiyan" TVRip da RAI 2 (Doppiaggio Italiano di Dynam
 2836 | 57m | pikachu-kortfilmer | Pokémon: Pikachu kortfilmer - Film 1-3 [NORSK TALE]
 [SERIES,LONG] 2835 | 7h51 | ninja-hattori-23-24-valencia-480p-30fps-h-264-128kbit-aac | Ninja Hattori-kun (Valencian dub, 1994)
 2811 | 1h37 | pokemon-pelicula-11 | pokemon pelicula 11
+2759 | 20m | dragon-ball-z-kai-episode-8-english-dubbed | Dragon Ball Z Kai Episode 8 English Dubbed (Boomerang Broadcast)
 2739 | 1h39 | pokemon-pelicula-7 | pokemon pelicula 7
 [LONG] 2733 | 10h03 | geisters-fractions-of-the-earth-07-c-8dd-976a | [2001-2002] Geisters_銀河五虎將(ガイスターズ FRACTIONS OF THE EARTH)
+2730 | 57m | dbz-el-hombre-mas-fuerte-de-este-mundo | Dragon Ball Z (Película) - El Hombre mas fuerte de este mundo [Megavision][TV RIP]
+2726 | 21m | dragon-ball-z-kai-episode-11-english-dubbed | Dragon Ball Z Kai Episode 11 English Dubbed (Boomerang Broadcast)
 [SERIES,LONG] 2670 | 4h54 | the-daichis-earth-defence-family-the-complete-series-2001 | The Daichis: Earth Defence Family: The Complete Series (2001)
 2660 | 16m | pokemon-japanese-movie-titles | Pokémon Japanese Movie Titles
 2595 | 1h30 | sailor-moon-promotional-tape-1994-including-dub-previews | Sailor Moon Promotional Tape 1994 Including Dub Previews
@@ -156,22 +316,31 @@
 2500 | 2h50 | pokemon-xy-vol-6 | pokemon xy volumen 6
 [SERIES] 2498 | 1h13 | isami-02 | Soar High! Isami Vol. 2 (DVD ISO)
 2490 | 48m | PKMNS1E38JPandENSubbed | Pocket Monsters s01 e38 - Dennou Senshi Poligon
-[LONG] 2449 | 10h11 | 00002_20250720 | [BDMV] FAIRY TAIL -Ultimate collection- Vol.9~12
+[SERIES,LONG] 2449 | 10h11 | 00002_20250720 | [BDMV] FAIRY TAIL -Ultimate collection- Vol.9~12
+2411 | 56m | dragon-ball-tv-pt | Dragon Ball (TV) (PT-PT)
 2395 | 1h42 | axnbroadcast | Lost Media: Cyber Team in Akihabara and Ghost Sweeper Mikami English Dub on AXN (Southeast
-2383 | 32m | hell-teacher-nube-episode-29-vhs | 地獄先生ぬ～べ～ (Episode 29, VHS Rip)
+[SERIES] 2383 | 32m | hell-teacher-nube-episode-29-vhs | 地獄先生ぬ～べ～ (Episode 29, VHS Rip)
 2368 | 1h20 | dirty-pair-the-movie-locomotion-tv-rip | Dirty Pair The Movie (Subtitulado Español) (Locomotion) [TV-RIP]
+2346 | 2h50 | anime-en-valencia-sakura-la-cacadora-de-cartes-004 | Card Captor Sakura (Valencian dub, 2006)
 2340 | 23m | OpArabOnePiece769HD | [op Arab] One Piece 769 [ HD]
+2314 | 44m | dbz-la-batalla-de-freezer-contra-el-padre-de-goku | Dragon Ball Z (Especial de TV) - La batalla de Freezer contra el padre de Goku [Megavision
 2301 | 58m | ninja-scroll-sci-fi-channel | (INCOMPLETE) Ninja Scroll (Sci-Fi Channel Broadcast; VHS Rip)
 2296 | 1h21 | pokemon-pelicula-6 | pokemon pelicula 6
+[LONG] 2273 | 9h08 | episode-25-the-final-demise-of-the-king-of-destruction_202502 | Transformers: The Headmasters [Omni Dub]
 2267 | 1h20 | pokemon-pelicula-2 | pokemon pelicula 2
 [LONG] 2261 | 9h23 | silverwynd-vision-of-escaflowne-vol-1-ep-01-01-vhsrip | Vision Of Escaflowne (VHS Fansub)
 [SERIES] 2250 | 1h13 | isami-03 | Soar High! Isami Vol. 3 (DVD ISO)
+[LONG] 2242 | 8h24 | AsSuperGatinhasCNBR | As Super Gatinhas - Cartoon Network Brasil 2005 (TV-Rip)
 [LONG] 2232 | 13h27 | bistro-recipe | Kakutou Ryouri Densetsu Bistro Recipe
+2229 | 21m | dragon-ball-z-kai-episode-10-english-dubbed | Dragon Ball Z Kai Episode 10 English Dubbed (Boomerang Broadcast)
 2205 | 1h11 | pokemon-pelicula-16 | Pokemon Pelicula 16
 [LONG] 2196 | 10h06 | cho-kuse-ni-nariso-available-content | Chō Kuse ni Narisō - Available Captures
+2193 | 21m | dragon-ball-z-kai-episode-9-english-dubbed | Dragon Ball Z Kai Episode 9 English Dubbed (Boomerang Broadcast)
+2187 | 21m | dragon-ball-z-kai-episode-2-english-dubbed-cartoon-network | Dragon Ball Z Kai Episode 2 English Dubbed (Cartoon Network Broadcast)
 [LONG] 2184 | 3h35 | nippon-ichi-no-otoko-no-tamashii-1-2 | Nippon-ichi no Otoko no Tamashii [日本一の男の魂] 1-2
 [LONG] 2167 | 4h48 | vdm_at-x_raw | Valkyrie Drive: Mermaid (original AT-X airings)
 2155 | 1h39 | creamy-mami-vhs-rips | 魔法の天使 クリィミーマミ (Various Episodes, VHS Rips)
+2154 | 21m | dragon-ball-z-kai-episode-4-english-dubbed_202302 | Dragon Ball Z Kai Episode 4 English Dubbed (Boomerang Broadcast)
 [LONG] 2151 | 5h25 | americas-greatest-otaku | America's Greatest Otaku - The Complete TV Series (Restored)
 [SERIES,LONG] 2146 | 9h48 | getter-robo-go-tv-anime-toei | Getter Robo Go (ゲッターロボ號) – (1991) [Toei Animation – TV-Anime] (Chinese Sub) [MKV-720p-DVDr
 2090 | 1h19 | ranpou-eps | らんぽう (Various Episodes; Betamax Rips)
@@ -184,21 +353,27 @@
 1942 | 51m | The_Irresponsible_Captain_Tylor_Episodes_3-4 | The Irresponsible Caption Tylor (Episodes 3 and 4)
 1929 | 1h07 | cyborg-009-uhf | Cyborg 009 (UHF English Subtitled US Broadcast; VHS Rips)
 [LONG] 1871 | 9h39 | 30-heroes-have-it-hard-uncut_202509 | Stitch! ~Best Friends Forever~ English Dub Uncut (Work in Progress)
+[LONG] 1866 | 8h32 | DragonBallDaimaAdultSwimBrasil | Dragon Ball Daima - Adult Swim Brasil 2025 (TV-Rip)
+1864 | 21m | dragon-ball-z-kai-episode-3-english-dubbed-cartoon-network-broadcast | Dragon Ball Z Kai Episode 3 English Dubbed ( Cartoon Network Broadcast)
 [SERIES,LONG] 1854 | 10h34 | macross_remaster_project | Super Dimension Fortress Macross (1982) [Waifu2x Remastered 1080p Dual Audio JA + EN subs,
 1854 | 1h15 | pokemon-pelicula-4 | pokemon pelicula 4
 [SERIES,LONG] 1823 | 5h07 | avenger-anime-dvd-remux | [ANIME] Avenger (DVD Remux + Extras)[Dual Audio MKV]
-1816 | 24m | azuki-chan-episode-27-vhs | あずきちゃん (Episode 27; VHS Rip)
+[SERIES] 1816 | 24m | azuki-chan-episode-27-vhs | あずきちゃん (Episode 27; VHS Rip)
 1816 | 19m | ranma-12-ep.-049-n-ranma-se-volvio-mujer-tv-rip | Ranma ½ Ep. 049 - ¿Ranma Se Volvió Mujer? [TV RIP]
-1812 | 24m | honeyhoneyepisode6 | Honey Honey Hamelin's Many Cats Full VHS Rip
+[SERIES] 1812 | 24m | honeyhoneyepisode6 | Honey Honey Hamelin's Many Cats Full VHS Rip
 [SERIES,LONG] 1801 | 5h10 | serial-experiments-lain-1080p-x265-10-bit-dual-audio | Serial Experiments Lain 1080p x265 10 Bit Dual Audio
 1787 | 25m | cowboy-bebop-tv-pt | Cowboy Bebop - Episódio 8 (TV) (PT-PT)
 1787 | 2h36 | momoiro-sisters-eng-sub | [ANIME] Momoiro Sisters (Eng Sub)
 1779 | 21m | 1997-kbhk-sailor-moon-much-ado-about-babysitting | 1997 KBHK Sailor Moon Much Ado About Babysitting
 [LONG] 1771 | 10h01 | arrivano-i-superboys-akakichi-no-irebun-ita | Arrivano i Superboys / Akakichi no Irebun (Doppiaggio Italiano)
+1762 | 21m | PKMN_S21E01_Broadcast_Cartoon_Network_LA_04-06-2018_TVRIP | Pokémon ● S21E01 | Transmisión de Cartoon Network (Latinoamérica) | 04-06-2018 (TVRIP)
 1756 | 1h31 | pokemon-pelicula-10 | pokemon pelicula 10
 1754 | 20m | pokemon-xyz-18 | pokemon xyz 18
 1748 | 1h05 | labyrinth-of-flames-locomotion-rip-subtitulado | Labyrinth Of Flames (Locomotion Rip) (Subtitulado)
+1740 | 20m | dragon-ball-z-kai-episode-12-english-dubbed | Dragon Ball Z Kai Episode 12 English Dubbed (Boomerang Broadcast)
 [LONG] 1724 | 4h51 | hidamari-sketch-tv-broadcast | Hidamari Sketch (TV Broadcast)
+1719 | 39m | dbz-devuelveme-a-mi-gohan | Dragon Ball Z (Película) - ¡¡Devuélveme a mi Gohan!! [Megavision][TV RIP]
+[LONG] 1714 | 8h42 | DBZCN | Dragon Ball Z - Cartoon Network Brasil 2000 (TV-Rip)
 [LONG] 1710 | 10h04 | kodai-ouja-kyouryuu-king | Dinosaur King Original Japanese version
 [LONG] 1697 | 6h08 | 04._20250717 | [BDMV] Odd Taxi
 [LONG] 1681 | 10h44 | magical-girl-lyrical-nanoha-striker-tv | Magical Girl Lyrical Nanoha Strikers (TV Broadcast Version)
@@ -212,29 +387,36 @@
 1550 | 1h18 | pokemon-pelicula-18 | pokemon pelicula 18
 1548 | 1h19 | monday-dramaland-osomatsu-kun | おそ松くん イヤミ・チビ太の板前一本勝負 (Betamax Rip)
 1544 | 21m | pokemon-xyz-capitulo-22 | pokemon xyz capitulo 22
+[LONG] 1539 | 9h55 | DragonBallCNBR | Dragon Ball Clássico - Cartoon Network Brasil 2006 (TV-Rip)
 1521 | 47m | magic-fairy-persia-vhs-rips | 魔法の妖精ペルシャ (Various Episodes; VHS Rips)
 [LONG] 1515 | 5h34 | nanoha-as-tv | Magical Girl Lyrical Nanoha A's (TV Broadcast Version)
 [LONG] 1484 | 6h04 | jan-1999-anime-tape | Jan 1999 Anime - Fuji TV, MBS, WOWOW, TV Tokyo WOC
+1483 | 43m | dbz-los-dos-guerreros-del-futuro-gohan-y-trunks | Dragon Ball Z (Especial de TV) - Los Dos Guerreros Del Futuro Gohan Y Trunks [Megavision][
 [LONG] 1475 | 4h05 | dongfang-ke-er-modeng-xue-yuan_202302 | Oriental Kurhn's Modern Academy (东方可儿摩登学园)
 [SERIES,LONG] 1472 | 9h44 | dr.-slump-arale-chan-cantonese-dvdriptvb-227 | Dr. Slump Arale-chan (Cantonese) [DVDrip][TVB-227]
 [LONG] 1431 | 3h42 | nokotan-rip | NKT but it's the bs ntv airing
+1424 | 21m | PokemonAGEP74KoreanDub | Pokemon AG Episode 74 (Korean Dub)
 [LONG] 1422 | 9h12 | ai-ke-mofa-shaonu | AK Magical Girls (艾可魔法少女)
-1414 | 55m | Super_Dimension_Century_Orguss_Volume_7_Edes_1-2-13_1993 | Super Dimension Century Orguss Volume 7 Edes 1 2 13 1993
+[SERIES] 1414 | 55m | Super_Dimension_Century_Orguss_Volume_7_Edes_1-2-13_1993 | Super Dimension Century Orguss Volume 7 Edes 1 2 13 1993
+[LONG] 1372 | 10h00 | cardcaptorsakuraboomerangbr | Cardcaptor Sakura - Boomerang Brasil 2006 (TV-Rip)
 1368 | 56m | kiteretsu-daihyakka-full-episode | Kiteretsu Daihyakka Full Episode
-1363 | 4m | yat-episode-fragment | (FRAGMENT) YAT安心!宇宙旅行 (Episode 14; VHS Rip)
+[SERIES] 1363 | 4m | yat-episode-fragment | (FRAGMENT) YAT安心!宇宙旅行 (Episode 14; VHS Rip)
 1361 | 1h11 | pokemon-pelicula-15 | pokemon pelicula 15
 1356 | 2h27 | blue-submarine-no.-6-locomotion-rip-latino | Blue Submarine No. 6 (Locomotion Rip) (Latino)
 1354 | 29m | lbx-wars-dub-ep1 | LBX Wars (Danball Senki Wars) English Dub Episode 1
+1343 | 21m | ag-22-ltv | Pokemon AG Episode 22 (Korean Dub)
 [LONG] 1333 | 8h36 | taro-el-extraterrestre | Taro El Extraterrestre [VHSRip]
 [LONG] 1317 | 9h59 | minky-momo-13 | Minky Momo (Valencian dub, 2009)
 [SERIES,LONG] 1308 | 8h31 | 00002_20250923 | [BDMV] Death Note (USA) Blu-ray BOX
 [SERIES] 1303 | 1h26 | GunsmithCatsDVDRipLatino | GC33DLCT
+1302 | 1h25 | pokemon-the-banned-episode-collection-1997-2002 | Pokémon: The BANNED Episode Collection (1997-2002)
 [LONG] 1272 | 8h46 | DEZAKl-REMl-AR-1983-SAUDl-CUT-1984-TV-RIP-2021 | [TV-RIP] OSAMU DEZAKl'S NAKl KO REMl ARABlC DUB (1983) SAUDl TV VERSION THlKRAYAT TV PREMI
 1271 | 1h46 | pokemon-pelicula-9 | pokemon pelicula 9
 1253 | 1h11 | pokemon-pelicula-5 | pokemon pelicula 5
 1245 | 45m | Pokemon-sol-y-Luna1-2 | Pokemon Sol y Luna 1 - 2
 [LONG] 1237 | 5h21 | lime-iro-ryuukitan-X-eng-sub | [ANIME] Lime-iro Ryuukitan X (Eng Sub)
 [LONG] 1233 | 5h40 | cyber-team-in-akihabara-legendado-locomotion-tvrip | Cyber Team In Akihabara Legendado [PT-BR] Locomotion TV-RIP
+[LONG] 1228 | 9h21 | power-stone-1999-DUB-Eng-Ita-Por | Power Stone 1999 [Dub - Eng, Ita, Por]
 [LONG] 1224 | 7h31 | 49_20211231 | [TV RIP] D0R43M0N (ÄABQOOR) ARABlC DUB (1996?)
 [LONG] 1218 | 9h31 | ASTR0GANGER-AR-DUB-80S-DUBAl-ZAMAN-AIRING | ASTR0GANGER ARABIC DUB (1983) (DUBAl ZAMAN BROADCAST)
 [SERIES,LONG] 1213 | 4h22 | sakura-diaries-2000-dvd-release | Sakura Diaries [Dual Audio] [Censored 2000 DVD Release]
@@ -242,7 +424,9 @@
 [LONG] 1204 | 8h04 | doremi-1x-17 | Ojamajo Doremi (Valencian dub, 2003)
 1202 | 1h32 | ani-monday-sci-fi-channel-june-2007 | Ani Monday Sci Fi Channel June 2007 (W.O.C.)
 [SERIES,LONG] 1195 | 5h07 | avenger-dvd | [ANIME] Avenger (DVD ISOs)
+[LONG] 1190 | 6h52 | LoveHinaCartoonNetworkBR | Love Hina - Cartoon Network Brasil 2006 (TV-Rip)
 [LONG] 1187 | 4h47 | 06.-dragon-quest-e-06.-level-6-light-of-hope-1990-english-dub | Dragon Warrior
+[LONG] 1181 | 8h52 | DBZKaiCNBR | Dragon Ball Z Kai - Cartoon Network Brasil 2011 (TV-Rip)
 1171 | 24m | pokemon-sword-shield-111-reunion-mohn-lilie | Pokémon Sword & Shield - 111 ~ Reunion Mohn & Lilie
 [LONG] 1171 | 4h57 | utw-b-gata-h-kei | [UTW] B Gata H Kei (original airings)
 [SERIES] 1158 | 1h29 | armitage-iii-dual-matrix-2002-bdrip | Armitage III Dual-Matrix
@@ -253,208 +437,22 @@
 1114 | 20m | vlc-record-2026-04-10-21h51m35s-program- | Nippon TV broadcast (April 10, 2026; 10:51 PM JPT / 9:51 PM PHT)
 1109 | 1h55 | tenamonya-voyagers-subtitulado-espanol-tv-rip | Tenamonya Voyagers (Subtitulado Español) [TV-RIP]
 1105 | 6m | pkmonaripplleintimesp | Pokemon x Daniel Arsham: A Ripple in Time (English Subtitles)
+1100 | 22m | dragon-ball-gt-episode-26-edited-french-version | Dragon Ball GT - Episode 26 (edited French Version, Mangas Broadcast, REMADE)
 1093 | 1h25 | Pokemon-xyz-vol-3 | Pokemon XYZ 12-13-14-15
 [LONG] 1091 | 9h25 | f-zero-t.-l.o.-f.-s-01-e-46-the-legendary-man | F-Zero: Legend of Falcon
+1084 | 1h51 | transformers-headmasters-dub-episode-21 | Transformers Headmasters
+[LONG] 1076 | 9h31 | RaveMasterCartoonNetworkBR | Rave Master - Cartoon Network Brasil 2006 (TV-Rip)
 [LONG] 1074 | 9h28 | e07_20210820 | [TV RIP] TAKARAJlMA ARABlC DUB (Version 2.0) (DUBAl ZAMAN TV Broadcast)
+[SERIES] 1067 | 47m | pokemon-el-robo-de-totodile-vhs-rip | Pokémon - El Robo De Totodile (VHS RIP)
 [LONG] 1036 | 4h50 | pokemon-peliculas-2_201611 | pokemon 2
 1031 | 1h27 | battle-spirits-bashin-eps-23-27-28 | Battle Spirits Shounen Toppa Bashin - Episode 23, 27 & 28 (Indosiar broadcast)
 1029 | 26m | vskl40final | 【最終回】「 VS騎士ラムネ＆４０炎」＆ 新番組予告「超者ライディーン」
 [LONG] 1028 | 5h28 | narutaru-shadow-star-engdub-sub | [ANIME] Narutaru: Mukuro Naru Hoshi Tama Taru Ko (Dual-Audio)
+1026 | 23m | slayers-episode-3 | (LOST MEDIA FOUND) Slayers Episode 3 Cartoon Network VHS WOC
+1016 | 22m | pokemon-se-2-ep-083-pallet-party-panic | Pokémon EP 81 Pallet Party Panic
+1009 | 21m | PKMN_S21E03_Broadcast_Cartoon_Network_LA_06-06-2018_TVRIP | Pokémon ● S21E03 | Transmisión de Cartoon Network (Latinoamérica) | 06-06-2018 (TVRIP)
 1002 | 1h34 | kinyou-terebi-no-hoshi | 金曜テレビの星! 激突! 私がアニメ王! II
+985 | 50m | 90-legion | Episode 90 | Legion
 969 | 21m | pokemon-xyz-13 | Pokemon XYZ Capitulo 13
+[LONG] 967 | 3h38 | 10000000-5158325847572182-5283591352358665306-n | **MORE EPISODES RECOVERED** The Adventures of Teddy Ruxpin (Arabic) مغامرات تدي راكسبين ال
 [SERIES,LONG] 955 | 8h25 | astro-boy-2003-complete-series | Astro Boy (2003) - The Complete Series (Mill Creek DVD ISOs)
-946 | 16m | pokemon-japanese-movie-titles-color-corrected-in-cinema-scope | Pokemon Japanese Movie Titles Color Corrected & In Cinema Scope
-936 | 48m | nonochan-17 | Nono-chan (Valencian dub, 2006)
-[LONG] 934 | 7h05 | historiasdefantasmascartoonnetworkbr | Histórias de Fantasmas - Cartoon Network Brasil 2005 (TV-Rip)
-930 | 1h27 | gekijoban-dobutsu-no-mori-hdtv-version | Gekijōban Dōbutsu no Mori HDTV version
-929 | 24m | 1986-princess-diana-anime-niji-no-kanata-e-shoujo-diana-monogatari | 1986 Princess Diana Anime - "Niji no Kanata e! Shoujo Diana Monogatari"
-928 | 1h25 | jonthetoonamifan-yu-yu-hakusho-vol.21-vhs | Yu Yu Hakusho Vol. 21 VHS
-[SERIES,LONG] 921 | 10h07 | ojamajo-doremi-the-complete-collection-2000-2001 | Ojamajo DoReMi - The Complete Collection (2000-2001))
-893 | 1h23 | cortos-pikachu | Cortos Pikachu
-886 | 7m | 20jpanimemasterpiecesshinchan | "20 Japanese Anime Masterpieces Chosen by the World" #13: Crayon Shin-chan
-[SERIES] 874 | 49m | untitled-video_202309 | The Alien-a-Thon Episode 6 | Aliens vs. Predator: Requiem (2007)
-[LONG] 870 | 5h09 | wirtualna-lain-hyper-napisy-pl | Wirtualna Lain (Serial Experiments Lain) (Hyper TV) (Polish TV Subtitles) (Napisy PL)
-868 | 1h56 | golden-boy-tv-pt | Golden Boy (TV) (PT-PT)
-868 | 2h04 | wingman-betamax | 夢戦士ウイングマン (Various Episodes; Betamax Rips)
-864 | 21m | MusicFantasia-PrincessSara | ヤマハ音楽教室 ミュージックファンタジア 小公女セーラ
-854 | 2h25 | 00004_20251108_1944 | [BDMV] 進撃の巨人 The Final Season 完結編
-[SERIES] 838 | 1h22 | the-forgotten-hero-of-90s-anime-1080p-30fps-vp-9-128kbit-aac | The Forgotten Hero Of 90s Anime
-[LONG] 834 | 10h35 | runhanikoreananime | Run Hani(1988 South Korean Animated Series)
-819 | 1h12 | superanimeofthecentury | Sekai no Super Anime: Uchū Senkan Yamato, Ginga Tetsudō 999, Soshite Nazo no Onna 1000-nen
-[LONG] 813 | 9h15 | OH4YO-SP4NK-AR-MARKAZ-ARABl-TELEMEDlA-ART33NZ | [TV RIP] OH@YO SP@NK ARABlC DUB (1988) (@RTEENZ BROADCAST)
-808 | 12m | portal-part-3 | Portal Part 3 | Finale
-804 | 2h19 | 200-subscribers-live-stream-fnaf | 200 Subscribers LIVE Stream | FNAF
-775 | 21m | pokemon-xyz-capitulo-23 | pokemon xyz capitulo 23
-770 | 47m | the-horror-of-babylon-episode-38-gyo-2012 | The Horror of Babylon Episode 38 | Gyo (2012)
-[LONG] 765 | 9h40 | 01_20220122 | [ENG SUB/TV RIP] Dallyeola Hani (The Fast Lobna) ARABlC DUB (Early 1990s) (Qatar TV 2016 R
-763 | 23m | pokemon-sword-shield-131 | Pokémon Sword & Shield - 131 ~ Satoshi Vs Dande (3)
-[LONG] 759 | 9h25 | bobobo-bo-bo-bobo-dubbing-pl | BOBOBO-BO BO-BOBO (Polish Dub)
-758 | 2h47 | z-gundam-betamax-captures | 機動戦士Ζガンダム (Various Episodes; Betamax Rips)
-746 | 1h04 | 2022-06-27-19-09-47 | 甲騎兵ガイスト Techno Police 21C tv broadcast. Recorded on Betamax
-[LONG] 742 | 4h44 | witchblade-censored | Witchblade (12 episode sub from Japanese tv broadcast version by Bakakozou Conclave)
-738 | 20m | kinnikuman-ep94 | キン肉マン (Incomplete; Episode 94; Betamax Rip)
-[LONG] 735 | 8h36 | dbz-kai-cw-4kids-ep.-1-prologue-to-battle | Dbz Kai Cw4kids/toonzai/vortexx
-[LONG] 729 | 10h29 | rod-tv-broadcast-version | R.O.D The TV (Japanese Broadcast Version)
-[SERIES] 725 | 23m | RomanceDawnOnePiece8711080pArabicSub | [ Romance Dawn] One Piece 871 [ 1080p] [ Arabic Sub]
-722 | 1h12 | galerians-rion | Galerians Rion
-710 | 5m | gggnk1985-97-fragment | (FRAGMENT) ゲゲゲの鬼太郎 3期 (Episode 97; Poor Quality; Betamax Rip)
-[SERIES,LONG] 708 | 9h33 | dvd-takoyaki-mant-man | ( DVD) Takoyaki Mant Man
-[LONG] 703 | 9h23 | 12.-guerrillas-in-the-jungle | Black Lagoon (English Dub)
-701 | 1h25 | anime-en-valencia-doraemon-i-el-mon-magic-de-les-aus-tv-rip | Doraemon: Nobita and the Winged Braves (Valencian dub, 2010)
-[LONG] 701 | 10h27 | neon-genesis-evangelion-the-baliscon-cut-2025 | Neon Genesis Evangelion - The Baliscon Cut (2025)
-698 | 21m | PokemonTemporada1001ByJesusTorres | Pokemon Temporada 1 001 By Jesús Torres
-683 | 5m | pokemonxyzspecialopeningthemejap.ver | Pokemon+ XYZ+ Special+ Opening+ Theme+ Jap. Ver
-[LONG] 683 | 8h52 | shinzo-complete-english-dubbed | Shinzo (complete english dubbed)
-679 | 1h35 | pokemon-pelicula-14-B | pokemon pelicula 14 b
-[LONG] 677 | 4h47 | ojaru-yukai | Ojarumaru: Maro's Fun World
-677 | 21m | ver-pokemon-batalla-avanzada-capitulo-1-audio-latino-porygon-subs | Ver Pokémon Batalla Avanzada Capítulo 1 Audio Latino Porygon Subs
-660 | 23m | pokemon-sword-shield-130 | Pokémon Sword & Shield - 130 ~ Satoshi Vs Dande (2)
-649 | 19m | PokemonHazteConTodosPokemonTeElijoATiByJesssTorres | Pokemon Hazte Con Todos ¡ Pokemon, Te Elijo A Ti! By Jesús Torres
-[LONG] 649 | 7h22 | granzort-episodio-32-en-valenciano-288p-30fps-h-264-96kbit-aac | Madö King Granzört (Valencian dub, 1993)
-[LONG] 646 | 9h59 | getter-robo-space-robot-ita-tv-anime | Getter Robo (1974) Italian Dubbing – Space Robot (1980) / Collection [Toei Animation]
-[LONG] 642 | 5h15 | kokoro-toshokan-sub | [ANIME] Kokoro Toshokan (sub)
-641 | 2h09 | 00001_202512 | [BDMV] SSSS.Gridman Movie
-[LONG] 633 | 9h17 | detailsc0mbatter-v-the-qulntet-hero-ar-sherif-wahid-1987-tv-rip-dubal | [TV RIP] CH0DENJl R0B0 C0MBATTER V (THE QUlNTET HERO) ARABlC DUB (1987) DUBAl ZAMAN BROADC
-[LONG] 631 | 10h49 | ranma-betamax | らんま⁠1/2 熱闘編 (Various Episodes; Betamax Rips)
-630 | 59m | SS928MAN | SPOOK SHOW 92 8Man
-[LONG] 629 | 6h56 | pokemon-go-to-the-movies | Pokémon Go to the Movies
-[LONG] 629 | 8h29 | shin-chan-ita-primo-ciclo | Shin Chan primo ciclo mediaset (episodi mancanti)
-628 | 49m | DNA2_File_3_Episodes_5_and_6 | DNA2 Episodes 5 and 6
-620 | 11m | space-channel-1997 | VHS TV - SPACE CHANNEL - 1997 - SPACE WARRIORS - WOC
-619 | 24m | tatakae-osper | 戦え! オスパー [Tatakae! Osper] (Fight! Osper) Episode 41
-618 | 21m | pokemon-xyz-12 | Pokemon XYZ Capitulo 12
-602 | 28m | anime-manga-explosion-the-apothecary-diaries-special | ANIME MANGA EXPLOSION The Apothecary Diaries Special (2025)
-601 | 24m | pokemon-sword-shield-134 | Pokémon Sword & Shield - 134 ~ Project Mew (2)
-[LONG] 599 | 9h28 | sandybeII-ar-1983-dub-kw-tv-2020 | [Disorganized TV RIP] HeIIo!! SandybeII ARABlC DUB (1983) (KUWAlT QURAlN TV BROADCASTS, 20
-583 | 45m | pokemon-sol-y-luna-3-4 | pokemon sol y luna 3 y 4
-[LONG] 578 | 11h01 | Les-Freres-Kratt | Les Frères Kratt (Wild Kratts in French) [26 episodes]
-571 | 21m | PKM01OrigenCastellano | Pokemon 01 Origenes
-560 | 21m | pokemon-xyz-capitulo-21 | pokemon xyz capitulo 21
-554 | 58m | castle-in-the-sky-35-years-above-the-clouds | VIRTUAL PANEL THEATER: Castle in the Sky—35 Years Above The Clouds
-554 | 23m | idaten-jump-ep-13-us-dub | Idaten Jump EP 13 ( US Dub)
-550 | 1h36 | g-gundam-prologue | G Gundam Prologue
-[LONG] 527 | 9h01 | PKMLigaLaranjaCNBR | Pokémon: Liga Laranja - Cartoon Network Brasil 2006 (TV-Rip)
-519 | 1h59 | naruto-tv-2007 | Naruto TV Broadcast 2007
-519 | 24m | pokemon-sword-shield-133 | Pokémon Sword & Shield - 133 ~ Project Mew (1)
-507 | 44m | pokemon-anime-s1 | Pokémon S1
-504 | 1h00 | SatoshiSatoshiSatoshi | Satoshi Satoshi Satoshi | 1 HOUR
-503 | 28m | calimero-s-01e-05-two-athletic-meets | Calimero (1974) Episode 05: Two Athletic Meets
-502 | 2h46 | remove-sound-trim | 2 1/2 hours of NHK NO AUDIO tv broadcast. Contains children programs and 94 olympics cover
-494 | 1h25 | maison-ikkoku-betamax-captures | めぞん一刻 (Various Episodes; Betamax Rips)
-492 | 23m | ulikap382261 | 226~ 1
-479 | 24m | pokemon-sol-y-luna-capitulo-7 | pokemon sol y luna capitulo 7
-472 | 5m | DQ-89-Ending-1998-Extended | Yume wo Shinjiite ('98 Extended Version) - Dragon Quest: Legend of the Brave Abel
-[SERIES] 468 | 1h22 | KNT-Thai-EPs-1-4-VHS | Kyatto Ninden Teyandee (Thai dub) - Episodes 1 - 4 (VHS Rip, RARE)
-467 | 16m | Adrien-Le-Sauveur-du-Monde-EP-1-VHS | Adrien Le Sauveur du Monde - Episode 1 (Partial, AB Cartoons Broadcast, VHS Rip, RARE)
-465 | 31m | earthian-international-channel | (INCOMPLETE) Earthian (International Channel Broadcast; VHS Rip)
-[LONG] 460 | 10h29 | princess-resurrection-english-dubbed | Princess Resurrection English Dubbed
-457 | 30m | dr-slump-beta | Dr.スランプ (Various Episodes; Betamax Rips)
-456 | 1h34 | DameOyaji | Dame Oyaji ダメおやじ 1974
-453 | 2h04 | 2022-06-28-17-05-28 | Japanese Samurai Tv drama and cooking papa anime tv broadcast. Recorded on Betamax
-453 | 1h40 | ill-make-ahabit-of-it-vol-1 | Ill Make A Habit Of It, Vol. 1 (Anime Fan-Sub)
-451 | 21m | pokemon-xyz-capitulo-20 | pokemon xyz capitulo 20
-[SERIES] 447 | 20m | Untitled.mp4Muxed | Pokemon XYZ Capitulo 18
-447 | 34m | rekaman-antv-aoyama-gosho-short-story-dubbing-indonesia | Rekaman ANTV - Gosho Aoyama's Short Stories Part II (partial)
-440 | 28m | go-go-go-mach-go-go-go-restart-ep-06-1997.02.13-tv-tokyo-vhs | マッハ Go Go Go ( Mach Go Go Go Restart) EP 06 [ 1997.02.13 TV Tokyo VHS]
-437 | 21m | PokemonTemporada1010ByJesusTorres | Pokemon Temporada 1 010 By Jesús Torres
-434 | 1h49 | 00000_20251006 | [BDMV] コゼットの肖像 Le Portrait de Petit Cossette
-433 | 15m | anime-sanctuaries-wolf-children-kamiichi-toyama | ANIME SANCTUARIES 『Wolf Children』 KAMIICHI, TOYAMA ニッポンアニメ聖地巡礼 / 細田 守『おおかみこどもの雨と雪』富山県中新川郡上
-430 | 21m | PokemonTemporada1008ByJesusTorres | Pokemon Temporada 1 008 By Jesús Torres
-427 | 24m | pokemon-sol-y-luna-5 | pokemon sol y luna capitulo 5
-426 | 2h04 | cartoon-network-2004-02-07-vhs_202603 | Cartoon Network - Saturday, February 7th 2004 VHS
-[LONG] 424 | 10h24 | agatha-christies-great-detectives-poirot-and-marple-2004 | Agatha Christie's Great Detectives Poirot and Marple (2004)
-423 | 22m | PokemonTemporada1018ByJesusTorres | Pokemon Temporada 1 018 By Jesús Torres
-[LONG] 422 | 10h00 | CorrectorYuiCNBR | Corrector Yui - Cartoon Network Brasil 2001 (TV-Rip)
-[LONG] 422 | 9h52 | SPACE-BATTLESHlP-YAMAT0-AR-JORDAN-MEDIA-FUSlON-1979-DUBAl-ZAMAN-2019 | [TV RIP] SPACE BATTLESHlP YAMAT0 ARABlC DUB (1979) DUBAl ZAMAN BROADCAST (2019)
-421 | 28m | anime-manga-explosion-legendary-creator-amano-yoshitaka | ANIME MANGA EXPLOSION Legendary Creator Amano Yoshitaka (2024)
-[LONG] 417 | 5h19 | rumiko-takahashi-anthology-mermaid-forest | Rumiko Takahashi Anthology Mermaid Forest
-412 | 22m | pokemon-anime-s2 | Pokémon S2
-411 | 27m | anime-manga-explosion-classic-tales-reborn-saint-seiya-tougen-anki | ANIME MANGA EXPLOSION Classic Tales Reborn SAINT SEIYA / TOUGEN ANKI (2025)
-407 | 21m | pokemon-xyz-14 | Pokemon XYZ Capitulo 14
-[LONG] 402 | 5h49 | Pocket_uncut_my_take | Pocket Monsters XY/XYZ + Sun & Moon English Dub Uncut (My Take)
-400 | 22m | yattodeta-vhs-ep-52 | Yattodetaman (Episode 52; Rebroadcast; VHS Rip)
-391 | 1h46 | captain-tylor-international-channel | The Irresponsible Captain Tylor (International Channel Broadcast; Various Episodes)
-390 | 50m | padrins-ma-gics-1x-05-anime-en-valencia | The Fairly OddParents (Valencian dub, 2012)
-[SERIES] 389 | 1h03 | bento-beatbox | Bento Beatbox (Anime Network & JRock Revolution) (Episodes 3 & 5 Currently Missing)
-389 | 21m | pokemon-xyz-capitulo-24 | pokemon xyz capitulo 24
-[LONG] 386 | 3h52 | vhs-10-dorifu | Japanese TV 1998
-381 | 23m | OpArabOnePiece769SD | [op Arab] One Piece 769 [ SD]
-373 | 2h25 | miyuki-betamax-captures | みゆき(Various Episodes; Betamax Rips)
-371 | 21m | PokemonTemporada1017ByJesusTorres | Pokemon Temporada 1 017 By Jesús Torres
-370 | 19m | PokemonTemporada1007ByJesusTorres | Pokemon Temporada 1 007 By Jesús Torres
-370 | 23m | PokemonTemporada1038ByJessTorres | Pokemon Temporada 1 038 By Jesús Torres
-366 | 23m | LMDATVRIP | Layton Mystery Tanteisha Katri No Nazotoki File (TV RIP)
-[LONG] 365 | 5h53 | cityanime-rip | CTA but it's the og airing
-[SERIES] 360 | 4m | evangelion-3.0-1.0-720p-24fps-h-264-128kbit-aac | until You come to me
-[LONG] 359 | 9h24 | death-note-pl | Notatnik Śmierci (Death Note) (Polish Voice-over) (Lektor PL)
-358 | 55m | Cazu07251grill21 | 2~ 1
-[LONG] 356 | 9h15 | vampire-princess-miyu-lektor-pl | Vampire Princess Miyu [Lektor PL] [Polish Voice-Over]
-356 | 1h55 | yawara-special | YAWARA! Special ずっと君のことが…。[ 1996.07.19 Nippon TV VHS]
-354 | 21m | PokemonTemporada1002ByJesusTorres | Pokemon Temporada 1 002 By Jesús Torres
-353 | 21m | PokemonTemporada1011ByJesusTorres | Pokemon Temporada 1 011 By Jesús Torres
-[SERIES] 352 | 1h42 | y-2mate.is-yu-yu-hakusho-la-pelicula-en-espanol-latino-vn-oovemm-ws-i-480pp-1697418226 | Yu Yu Hakusho: La Pelicula TVRIP Cartoon Network 2005
-[LONG] 349 | 9h04 | 00-generic-titles-original-blue-card-prints | In The Beginning - EWTN English language version
-[LONG] 348 | 9h28 | PKMLigaJohtoCNBR | Pokémon: Liga Johto - Cartoon Network Brasil 2007 (TV-Rip)
-[LONG] 346 | 5h17 | spoon-subs-hidamari-sketch-x-365-13-640x-480-246-a-0579 | Hidamari Sketch x 365 (TV Broadcast)
-[SERIES,LONG] 344 | 6h33 | cinturo-negre-ginger-yawara-117-val-dvd-vhs-by-angelus-oriol-per-a-ficcioenvalencia | Yawara! A Fashionable Judo Girl! (Valencian dub, 1998)
-[LONG] 343 | 9h59 | monster-by-naoki-urasawa | MONSTER by Naoki Urasawa
-342 | 19m | pokemon-corto-1-hd | pokemon corto 1
-[SERIES,LONG] 340 | 8h00 | shin-chan-dutch-dvd-rips | Shin Chan - All Dutch DVD Rips (NL)
-[LONG] 339 | 10h12 | 1997-1999-hakugei-legend-of-moby-dick__tv | [1997-1999] Hakugei Legend of Moby Dick_白鯨傳說(白鯨伝説)_TV
-338 | 28m | anime-manga-explosion-beastars-special | ANIME MANGA EXPLOSION BEASTARS Special (2024)
-[SERIES,LONG] 338 | 6h58 | s-03-e-01-the-duel-payback | Star Wars: Visions - Full Series
-337 | 6m | pokemon-twilight-wings-02 | Pokémon ~ Twilight Wings - 02
-336 | 27m | slayers_NEXT_ep_24 | Slayers NEXT - Episode 24 VHS Recording
-332 | 21m | Shurato-EP-16-AB-Cartoons-VHS | Tenku Senki Shurato (French dub) - Episode 16 (Partial, AB Cartoons 1998 Broadcast, RARE V
-332 | 24m | pokemon-sol-y-luna-capitulo-6 | pokemon sol y luna capitulo 6
-330 | 24m | pokemon-sword-shield-121 | Pokémon Sword & Shield - 121 ~ Satoshi Summary
-329 | 54m | miracle_threekingdoms_grandmastersway | (1989/1993 - 미라클상사) 삼국지: 대장부의 길 (Miracle Corporation - The Three Kingdoms: 3 - Grandmaster
-324 | 1h20 | PKM2000TCFUN | Pokémon 2000 O Filme - Telecine Fun 2026 (TV-Rip)
-322 | 1h12 | hokuto-no-ken-fist-of-the-north-star-e-1-broadcast-audio | Hokuto No Ken (Fist Of The North Star) E1 Broadcast Audio
-[LONG] 321 | 6h58 | myopic-vhs-no-05 | VHS #5 - Casshan Robot Hunter (Sci-Fi Channel/Saturday Anime)
-319 | 1h53 | pokemon-mystery-dungeon-anime-specials-german-dub-tv-rip | Pokémon Mystery Dungeon Anime Specials [German Dub, TV-Rip]
-319 | 2h58 | steel-angel-kurumi-shiki-espanol-latino | Steel Angel Kurumi Shiki Español Latino
-316 | 21m | PokemonTemporada1040ByJessTorres | Pokemon Temporada 1 040 By Jesús Torres
-315 | 1h09 | hskg26-rip | HSKG26 but it's the og airing
-314 | 20m | PokemonTemporada1003ByJesusTorres | Pokemon Temporada 1 003 By Jesús Torres
-[LONG] 309 | 5h19 | rumiko-takahashi-anthology | Rumiko Takahashi Anthology
-[LONG] 308 | 8h16 | 1988-chinmi__tv | [1988] Chinmi_鐵拳小子(鉄拳チンミ)_TV
-308 | 19m | PokemonTemporada1006ByJesusTorres | Pokemon Temporada 1 006 By Jesús Torres
-306 | 2h03 | akira-tv-rip-latino | Locomotion Akira Tv Rip Latino
-306 | 30m | ninjala-01-tx | Ninjala 01 ( TX)
-305 | 21m | PokemonTemporada1014ByJesusTorres | Pokemon Temporada 1 014 By Jesús Torres
-302 | 28m | anime-manga-explosion-the-rose-of-versailles-special-1 | ANIME MANGA EXPLOSION The Rose Of Versailles Special (2023)
-[SERIES] 301 | 23m | RomanceDawnOnePiece8701080pArabicSubv2 | [ Romance Dawn] One Piece 870 [ 1080p] [ Arabic Sub] [v 2]
-301 | 21m | pokemon-xyz-capitulo-19 | pokemon xyz capitulo 19
-[LONG] 299 | 4h09 | washimo | WASHIMO わしも
-297 | 24m | pokemon-sword-shield-119 | Pokémon Sword & Shield - 119 ~ Koharu Summary
-296 | 21m | PokemonTemporada1029ByJessTorres | Pokemon Temporada 1 029 By Jesús Torres
-294 | 56m | dragon-ball-a-lenda-de-shenlong | Dragon Ball: A Lenda De Shenlong - Cartoon Network Brasil 2006 (TV-Rip)
-288 | 21m | PokemonTemporada1023ByJesusTorres | Pokemon Temporada 1 023 By Jesús Torres
-287 | 21m | PokemonTemporada1020ByJesusTorres | Pokemon Temporada 1 020 By Jesús Torres
-286 | 21m | design-ohne-titel_20240505_1823 | Pokemon S1 E1 italiano
-286 | 2h01 | rinse-repeat-yu-yu-hakusho-the-movie-sci-fi-channel | Rinse Repeat - Yu Yu Hakusho The Movie – Sci Fi Channel Saturday Anime
-285 | 42m | PkmXYZS19E16LM | Pkm XYZ S 19 E 16 LM
-284 | 24m | gboy-13-8mm | (POOR QUALITY) 空想科学世界ガリバーボーイ (Episode 13; 8mm Rip)
-284 | 12m | video-output-ED2DED44-1A44-4165-B321-86C78074CB15-1 | The First Family (Ocean Studios English dub Pilot of “Giatrus, The First Man” anime series
-283 | 21m | PokemonTemporada1039ByJessTorres | Pokemon Temporada 1 039 By Jesús Torres
-282 | 1h46 | ani-net-ah-megami-sama-movie-vhs | [Ani Net] Ah! Megami Sama Movie [VHS]
-[SERIES,LONG] 280 | 9h53 | 7-h-3-816-0-12-266515 | The Big O - season 1-2 (1999 - 2003)
-[LONG] 280 | 5h06 | ii-kinnikuman-nisei-ultimate-muscle-ep-13 | Kinnikuman Nisei: Ultimate Muscle
-277 | 21m | PokemonTemporada1030ByJessTorres | Pokemon Temporada 1 030 By Jesús Torres
-276 | 20m | PokemonAGEP54KoreanDub | Pokemon AG Episode 54 (Korean Dub)
-275 | 21m | PokemonTemporada1005ByJesusTorres | Pokemon Temporada 1 005 By Jesús Torres
-[LONG] 274 | 6h11 | vhs-02-2008-04 | Japanese TV February/March 2008
-273 | 27m | anime-manga-explosion-s-1-e-1-that-time-i-got-rei | ANIME MANGA EXPLOSION That Time I Got Reincarnated as a Slime SPECIAL (2026)
-271 | 23m | PokemonTemporada1019ByJesusTorres | Pokemon Temporada 1 019 By Jesús Torres
-271 | 1h37 | genesis_0_x_jap_vhs | Neon Genesis Evangelion Genesis 0:X - Japanese VHS
-[LONG] 270 | 4h17 | jinki-extend-broadcast | Jinki Extend (Japanese Broadcast Version)
-269 | 23m | PokemonTemporada1015ByJesusTorres | Pokemon Temporada 1 015 By Jesús Torres
-[SERIES,LONG] 269 | 9h02 | azukodub | 아즈망가대왕 (Azumanga Daioh Korean Dub DVD-RIP)
-[LONG] 268 | 3h08 | noche-tematica-la-noche-de-los-manga | Noche Temática - La Noche De Los Manga [TV-RIP]
-267 | 46m | anlyldvti31 | 3~ 1
-266 | 28m | anime-manga-explosion-featured-animation-artist-tachikawa-yuzuru | ANIME MANGA EXPLOSION FEATURED ANIMATION ARTIST Tachikawa Yuzuru (2024)
-266 | 55m | qnbuiollama31 | 3~ 1
-264 | 21m | PokemonTemporada1041ByJessTorres | Pokemon Temporada 1 041 By Jesús Torres
-[LONG] 263 | 7h42 | myopic-vhs-no-08 | VHS #8 - Roujin Z and Project A-Ko (Sci-Fi Channel/Saturday Anime)
-[LONG] 261 | 9h28 | mirmozibangcnbr | Mirmo Zibang! - Cartoon Network Brasil 2005 (TV-Rip)

@@ -1,4 +1,4 @@
-# Ch 114 History & Biography (hist): 301 tapes
+# Ch 104 History & Biography (hist): 301 tapes
 # [flags] views | length | archive id | title
 863427 | 59m | nazi_concentration_camps | Nazi Concentration Camps
 464744 | 18m | Japanese1943 | Japanese Relocation
@@ -37,8 +37,8 @@
 6598 | 46m | omar-series-episode-23-in-urdu-translation | Omar Series - Episode 23 In Urdu Translation
 6432 | 1h48 | zimovanjeujakobsfeldu | Zimovanje U Jakobsfeldu - Winter holiday in Jakobsfeld
 6241 | 58m | a-history-of-horror-episode-1-bbc-documentary-2010 | A History of Horror - Episode 1 (BBC documentary, 2010)
-[LONG] 6119 | 4h53 | vid-20240210-113336 | The Nazis: A Warning From History (1998 UK VHS)
-6095 | 1h32 | full-vhs-mel-brooks-history-of-the-world-part-i-1981-20th-century-fox-video-1982 | FULL VHS: Mel Brooks' History of the World Part I (1981) [20th Century-Fox Video] (1982 Vi
+[SERIES,LONG] 6119 | 4h53 | vid-20240210-113336 | The Nazis: A Warning From History (1998 UK VHS)
+[SERIES] 6095 | 1h32 | full-vhs-mel-brooks-history-of-the-world-part-i-1981-20th-century-fox-video-1982 | FULL VHS: Mel Brooks' History of the World Part I (1981) [20th Century-Fox Video] (1982 Vi
 6028 | 47m | omar-series-episode-24-in-urdu-translation | Omar Series - Episode 24 In Urdu Translation
 5831 | 20m | americanmusicfromfolktojazzandpoppart2 | American music, from folk to jazz and pop.
 5741 | 47m | omar-series-episode-22-in-urdu-translation | Omar Series - Episode 22 In Urdu Translation
@@ -53,19 +53,19 @@
 5181 | 1h29 | vintage-vhs-air-power-allied-victory | [Vintage VHS] Air Power: Allied Victory
 5173 | 1h27 | omar-series-episode-1-in-urdu | Omar Series - Episode 30 in Urdu Translation
 5130 | 2h38 | vintage-vhs-churchill-and-the-generals | [Vintage VHS] Churchill and the Generals
-5119 | 1h51 | BarbaraKirshenblattGimblett7May2013YiddishBookCenter | Barbara Kirshenblatt Gimblett 7May2013 Yiddish Book Center
+[SERIES] 5119 | 1h51 | BarbaraKirshenblattGimblett7May2013YiddishBookCenter | Barbara Kirshenblatt Gimblett 7May2013 Yiddish Book Center
 4915 | 58m | WARInThePacific | WAR In The Pacific
 4748 | 51m | fokker_aircraft_film_dutch | History of Fokker Aircraft Company
 4673 | 28m | history_of_space_travel_13_apollo_soyuz | History of Space Travel, Episode 13: The Mission of Apollo-Soyuz
-4631 | 1h09 | TheTruthAboutTheHolocaust | The Truth About the Holocaust
+[JUNK] 4631 | 1h09 | TheTruthAboutTheHolocaust | The Truth About the Holocaust
 4535 | 1h50 | MadeInRussia-TheHolocaust--CarlosW.Porter | Made in Russia - The Holocaust -- Carlos W. Porter
-4393 | 2h05 | TheLastDaysOfTheBigLie-LastGaspOfTheHolocaustMyths | The Last Days of the Big Lie - Last Gasp of the Holocaust Myths
+[JUNK] 4393 | 2h05 | TheLastDaysOfTheBigLie-LastGaspOfTheHolocaustMyths | The Last Days of the Big Lie - Last Gasp of the Holocaust Myths
 4365 | 20m | 72392IBMDataProcessing | IBM 1401 COMPUTER & DATA PROCESSING FOR THE ROPER CORPORATION 72392
 4350 | 59m | DavidColeAtAuschwitz-TheGround-breakingDocumentary | David Cole at Auschwitz - The Ground-Breaking Documentary
 4223 | 1h58 | vintage-vhs-herman-wouks-war-and-remembrance-day-vii | [Vintage VHS] Herman Wouk's War And Remembrance: Day VII
-3967 | 5m | NotASingleJewDiedInAGasChamber-HiddenHolocaustHistory | Not a Single Jew Died in a Gas Chamber - Hidden Holocaust History
-3885 | 44m | vintage-vhs-history-channel-world-war-ii-the-war-chronicles-volume-6 | [Vintage VHS] History Channel: World War II, The War Chronicles (Volume 6)
-3813 | 1h53 | TheHolocaustLie-ByDavidIrvingHistoricalFactVs.Fiction | The Holocaust Lie - by David Irving: Historical Fact vs. Fiction
+[JUNK] 3967 | 5m | NotASingleJewDiedInAGasChamber-HiddenHolocaustHistory | Not a Single Jew Died in a Gas Chamber - Hidden Holocaust History
+[SERIES] 3885 | 44m | vintage-vhs-history-channel-world-war-ii-the-war-chronicles-volume-6 | [Vintage VHS] History Channel: World War II, The War Chronicles (Volume 6)
+[JUNK] 3813 | 1h53 | TheHolocaustLie-ByDavidIrvingHistoricalFactVs.Fiction | The Holocaust Lie - by David Irving: Historical Fact vs. Fiction
 3801 | 17m | gov.dod.dimoc.52240 | 15 AF HERITAGE - HIGH STRATEGY - BOMBER AND TANKERS TEAM
 [LONG] 3713 | 3h03 | vintage-vhs-history-of-the-english-language-lectures-01-06-professor-seth-lerer-phd-stanford-univ | [Vintage VHS] History of the English Language: Lectures 01-06, Professor Seth Lerer, Ph.D.
 3680 | 1h15 | Papaderos_D_1991 | Papaderos - Alexandros Papaderos, co-founder and president of the Orthodox Academy of Cret
@@ -75,15 +75,15 @@
 3031 | 2h27 | pumpupthevolume02 | Pump Up The Volume - The History Of House Music
 3025 | 53m | LeaKalisch12Apr2019YiddishBookCenter | Lea Kalisch 12Apr2019 YiddishBookCenter
 2987 | 6m | Documented-GermansPunishedGermansForMistreatmentOfJewsInWw-ii | Documented - Germans Punished Germans for Mistreatment of Jews in WW-II
-2931 | 28m | GhastlyOnes | The Video Nasty Project: The Ghastly Ones
+[JUNK] 2931 | 28m | GhastlyOnes | The Video Nasty Project: The Ghastly Ones
 2807 | 2h04 | j-accuse.-1938 | J' Accuse 1938
 2795 | 7m | hitler-addresses-the-reich-labor-service-1934 | Hitler Addresses the Reich Labor Service 1934
-2795 | 1h29 | vintage-vhs-great-battles-of-wwii-victory-in-the-pacific-vol-3-1944-counterattack | [Vintage VHS] Great Battles of WWII, Victory in the Pacific: (Vol 2) 1944: Counterattack
+[SERIES] 2795 | 1h29 | vintage-vhs-great-battles-of-wwii-victory-in-the-pacific-vol-3-1944-counterattack | [Vintage VHS] Great Battles of WWII, Victory in the Pacific: (Vol 2) 1944: Counterattack
 2730 | 2h58 | vintage-vhs-history-of-the-english-language-lectures-07-12-professor-seth-lerer-phd-stanford-univ | [Vintage VHS] History of the English Language: Lectures 07-12, Professor Seth Lerer, Ph.D.
 2728 | 1h31 | JackOtto02.24.07 | Jack Otto - Episode 02.24.2007
 2667 | 1h27 | PaulLempel10May2019YiddishBookCenter | Paul Lempel 10May2019 YiddishBookCenter
 2621 | 21m | 28824behindnazigunsvwr | WORLD WAR II RESTRICTED FILM GERMAN INDUSTRIAL MACHINE "BEHIND NAZI GUNS" 28824
-[LONG] 2597 | 6h25 | bandofbrotherspart12004wljtpbs19911992 | Blank VHS Tape: Band Of Brothers Part 1 & WLJT PBS (2004/1992/1991)
+[SERIES,LONG] 2597 | 6h25 | bandofbrotherspart12004wljtpbs19911992 | Blank VHS Tape: Band Of Brothers Part 1 & WLJT PBS (2004/1992/1991)
 2499 | 44m | breaking-vegas-s-1-e-01-ultimate-cheat | Breaking Vegas S1E01 - Ultimate Cheat
 [LONG] 2471 | 4h55 | and-the-band-played-on-like-new-vhs | And the Band Played On [Like-New VHS]
 2425 | 1h10 | HiddenHolocaustRealities-TheGasChambersProblem | Hidden Holocaust Realities - The Gas Chambers Problem
@@ -100,7 +100,7 @@
 2077 | 6m | TheDemolitionOfOldCharityHospital1937AndInternship1937-38 | The Demolition of Old Charity Hospital, 1937 and Internship 1937-38
 [SERIES,LONG] 2075 | 3h25 | the-battle-of-el-alamein-720p | The Battle Of El Alamein (1969) HD
 [LONG] 2056 | 5h03 | my-vhs-saga-part-69-woc | (My VHS Saga #69) The WB, Cartoon Network, The History Channel, Bravo
-2028 | 2h53 | caught-on-film | Caught On Film (2001 VHS)
+[SERIES] 2028 | 2h53 | caught-on-film | Caught On Film (2001 VHS)
 1944 | 1h15 | CharlotteIserbytFullInterviewTheSecretHistoryOfWesternEducation | Charlotte Iserbyt - Full Interview - The Secret History Of Western Education
 1936 | 43m | a-brief-history-of-hopium_20230505 | A Brief History Of Hopium
 1930 | 1h42 | vintage-vhs-world-war-ii-in-color | [Vintage VHS] World War II in Color
@@ -112,23 +112,23 @@
 1845 | 1h12 | HazelCarr28May2020YiddishBookCenter | Hazel Carr 28May2020 YiddishBookCenter
 1833 | 1h03 | ArnaudBikard8Dec2017YiddishBookCenter | Arnaud Bikard 8Dec2017 YiddishBookCenter
 1819 | 15m | closing-of-1934-6th-nazi-party-conference-nuremberg | Closing Of 1934 6th Nazi Party Conference Nuremberg
-1770 | 2h47 | ManufacturingConsentChomsky | "Manufacturing Consent: Noam Chomsky & the Media" (1992) 📺
+[SERIES] 1770 | 2h47 | ManufacturingConsentChomsky | "Manufacturing Consent: Noam Chomsky & the Media" (1992) 📺
 1742 | 26m | donald-duck-star-classics | Donald Duck (No. C3350)
 1727 | 25m | heil-honey-im-home-1990 | Heil Honey, I'm Home (1990)
-1699 | 6m | ExposingNewWorldOrder--TheHolocaustLie-ZionistsExposed | Exposing New World Order -- The Holocaust Lie - Zionists Exposed
+[JUNK] 1699 | 6m | ExposingNewWorldOrder--TheHolocaustLie-ZionistsExposed | Exposing New World Order -- The Holocaust Lie - Zionists Exposed
 [LONG] 1698 | 6h28 | nerds_2.0.1 | Nerds 2.0.1: A Brief History of the Internet
 1691 | 45m | air-combat-ii-combat-crew | Air Combat II: Combat Crew (1998)
 1682 | 27m | ErnstZundelInterviewsRusselBarton-HiddenHolocaust | Ernst Zundel Interviews Russel Barton - Hidden Holocaust
 1677 | 11m | day-of-freedom-our-armed-forces-p-2-of-2-leni-riefenstahl | Day Of Freedom Our Armed Forces P2 of 2 Leni Riefenstahl
 1674 | 28m | history_of_space_travel_9_debriefing_apollo_8 | History of Space Travel, Episode 9: Debrief Apollo 8
-1662 | 1h38 | ZalmenMlotek28Jan2019YiddishBookCenter | Zalmen Mlotek 28Jan2019 Yiddish Book Center
+[SERIES] 1662 | 1h38 | ZalmenMlotek28Jan2019YiddishBookCenter | Zalmen Mlotek 28Jan2019 Yiddish Book Center
 1626 | 43m | youtube-RNwrhgFrqSU | The Century: America's Time - 1981-1989: A New World
 1623 | 1h26 | NightTracksPartialTape10221988 | Night Tracks Partial Tape 10 22 1988
 1600 | 1h46 | MccaldensBirkenau-TheHiddenHistoryOfTheConcentrationCamp | McCalden's Birkenau - The Hidden History of the Concentration Camp
 1587 | 23m | history_of_flight_mans_reach | History of Flight: A Man's Reach Should Exceed His Grasp
 1578 | 1h30 | wwii-with-walter-cronkite-the-pacific-campaign | World War II with Walter Cronkite: The Pacific Campaign (1982)
 1537 | 28m | history_of_space_travel_8_legacy_of_gemini | History Of Space Travel, Episode 8: Legacy of Gemini
-1491 | 15m | HitlerWorkedWithTheZionists | Hitler Worked WITH the Zionists
+[JUNK] 1491 | 15m | HitlerWorkedWithTheZionists | Hitler Worked WITH the Zionists
 1491 | 13m | Mark_Hall-Patton_of_Pawn_Stars_Fame_Retiring_as_Museums_Administrator | Mark Hall-Patton of ‘Pawn Stars’ Fame Retiring as Museums Administrator
 1491 | 1h06 | OrevReenaKatz29Oct2020YiddishBookCenter | Orev Reena Katz 29Oct2020 YiddishBookCenter
 1466 | 27m | ErnstZundelAndJohnBall-AboutSchindlersList | Ernst Zundel and John Ball - About Schindler's List
@@ -137,9 +137,9 @@
 1442 | 28m | history_of_space_travel_4_freedom_seven | History Of Space Travel, Episode 4: Freedom 7
 1437 | 1h40 | rockets-history-channel | Rockets! History Channel Documentary [VHS Rip]
 1436 | 1h50 | MadeInRussia-TheHolocaust--ByCarlosW.Porter | Made in Russia - The Holocaust -- by Carlos W. Porter
-1435 | 8m | HolocaustLies-ByThreeBrotherscousinsWhoAllstokedOvens | Holocaust Lies - by Three Brothers (cousins) who All 'Stoked Ovens'
+[JUNK] 1435 | 8m | HolocaustLies-ByThreeBrotherscousinsWhoAllstokedOvens | Holocaust Lies - by Three Brothers (cousins) who All 'Stoked Ovens'
 1427 | 4m | hitler-greets-farmers-and-hitler-youth-1934-leni-riefenstahl | Hitler Greets Farmers and Hitler Youth 1934 Leni Riefenstahl
-[LONG] 1416 | 4h38 | youtube-t1XTDpouggk | Deutschland radio 1939 - relax/study to | Wunschkonzert für die Wehrmacht 📻 Old aesthetic
+[SERIES,LONG] 1416 | 4h38 | youtube-t1XTDpouggk | Deutschland radio 1939 - relax/study to | Wunschkonzert für die Wehrmacht 📻 Old aesthetic
 1408 | 24m | HistoryOfTheGospelLighthouse | History Of The Gospel Lighthouse (1990)
 1388 | 11m | hitler-reviews-military-and-wehrmacht-calvary-1934 | Hitler Reviews Military And Wehrmacht Calvary 1934
 1379 | 4m | TheHolocaustAnddeathByDieselEngine | The Holocaust and 'Death by Diesel Engine'
@@ -154,8 +154,8 @@
 1289 | 1h29 | dina-lidakinoshita25may2019yiddishbookcenter | Dina Lida Kinoshita 25May2019 YiddishBookCenter
 1279 | 28m | history_of_space_travel_3_astronauts_project_mercury | History of Space Travel, Episode 3: Astronauts U.S. Project Mercury
 1265 | 1h24 | IreneKronhillPletka25Sep2019YiddishBookCenter | Irene Kronhill Pletka 25Sep2019 YiddishBookCenter
-1256 | 1h48 | vintage-vhs-great-battles-of-wwii-victory-in-the-pacific-vol-4-1945-the-end-approaches | [Vintage VHS] Great Battles of WWII, Victory in the Pacific: (Vol 4) 1945: The End Approac
-1250 | 15m | Holocaust_Survivors | Holohoax Survivors Who Tell The Truth
+[SERIES] 1256 | 1h48 | vintage-vhs-great-battles-of-wwii-victory-in-the-pacific-vol-4-1945-the-end-approaches | [Vintage VHS] Great Battles of WWII, Victory in the Pacific: (Vol 4) 1945: The End Approac
+[JUNK] 1250 | 15m | Holocaust_Survivors | Holohoax Survivors Who Tell The Truth
 1240 | 1h59 | DavidIrvingsRealHistoryConference-CincinnatiUsa1999 | David Irving's Real History Conference - Cincinnati USA 1999
 1225 | 1h55 | MiriamHoffman10Feb2020YiddishBookCenter | Miriam Hoffman 10Feb2020 YiddishBookCenter
 1193 | 4m | HolocaustFakerExplainsHimself-AdmittedLieWillBeMadeAMovieAnyway | Holocaust Faker Explains himself - Admitted Lie will be Made a Movie Anyway
@@ -189,7 +189,7 @@
 994 | 20m | SCV1_4 | World War II: Soviet War Stories - Part 4: Around the Soviet Union
 984 | 28m | history_of_space_travel_14_teacher_lesson_guide | History Of Space Travel, Episode 14: Teacher Silent Video Lesson Guide
 978 | 25m | xd-37054-the-supermarket-a-great-american-invention-vwr | " THE SUPERMARKET — A GREAT AMERICAN INVENTION " 1980 HISTORY OF GROCERY STORES & FOOD SAL
-969 | 1h03 | RestorationRetrospectivesJonesLibrary | Restoration Retrospectives: Giving New Life to the Art at The Jones Library
+[SERIES] 969 | 1h03 | RestorationRetrospectivesJonesLibrary | Restoration Retrospectives: Giving New Life to the Art at The Jones Library
 968 | 43m | TheBattleForTheHolocaust-HenryKissingerNormanFinkelstein | The Battle For The Holocaust - Henry Kissinger, Norman Finkelstein
 955 | 43m | modern-marvels-howard-hughes-tech-2004 | Modern Marvels: Howard Hughes Tech (History Channel, 2004)
 949 | 28m | ebert-roeper-best-of-2005 | Ebert & Roeper Best of 2005
@@ -203,14 +203,14 @@
 895 | 2h28 | Europa34 | EUROPA. L'ULTIMA BATTAGLIA (2 di 5)
 889 | 9m | ARC-38933 | November/December 1942 Newsreel: Libya Campaign; Alaska Highway; Carrier Attacked; USS Bel
 889 | 9m | hitler-arrives-in-nuremberg-1934-leni-riefenstahl | Hitler Arrives in Nuremberg 1934 Leni Riefenstahl
-888 | 1h18 | GeorgBrinkmann26Jul2017YiddishBookCenter | Georg Brinkmann 26Jul2017 Yiddish Book Center
+[SERIES] 888 | 1h18 | GeorgBrinkmann26Jul2017YiddishBookCenter | Georg Brinkmann 26Jul2017 Yiddish Book Center
 888 | 2h05 | VHSTapesTheSchoolLibraryCollectionWBLAHS | VHS Tapes: The School Library collection (WBLAHS)
 877 | 1h04 | AnyaBroytman20Jul2016YiddishBookCenter | Anya Broytman 20Jul2016 YiddishBookCenter
 870 | 40m | the-listener-s-salon-unpacking-desire-evolution-and-cosmic-t-1 | The Listener's Salon: A Curated Audiobook Society Blueprint
 867 | 4m | HolocaustExtortionRacket-ThePoliticalKidnappingImprisonmentAndTorture | Holocaust Extortion Racket - The Political Kidnapping Imprisonment and Torture of Ernst Zu
 854 | 2h45 | stalingrad-the-documentary-2003 | Stalingrad - The Documentary (2003)
 843 | 8m | youtube-H7shoyOv5xo | Dolphin Productions - "Demo Reel" (1978)
-840 | 46m | gothic-cathedrals-1995-vhs | Modern Marvels - Gothic Cathedrals [1995 VHS]
+[SERIES] 840 | 46m | gothic-cathedrals-1995-vhs | Modern Marvels - Gothic Cathedrals [1995 VHS]
 [LONG] 834 | 6h11 | c-3-hbow-indy | VHS 1998 FXM HBO3 HBOW history channel movies margie stealing beauty independence day
 830 | 1h30 | NightTracksTape2131988 | Night Tracks Tape 2 13 1988
 819 | 2h43 | AndysTape23 | Andy's Night Tracks Collection Tape # 23
@@ -220,12 +220,12 @@
 793 | 47m | ancient-mysteries-new-investigations-of-the-unsolved-the-great-pyramids | Ancient Mysteries New Investigations Of The Unsolved The Great Pyramids
 [LONG] 785 | 4h20 | 1986-showtime-henry-osgood-hbo-the-belz-comic-relief-history-of | 1986 - Showtime - Henry Osgood - HBO - The Belz, Comic Relief - History of White People in
 [SERIES,LONG] 785 | 20h51 | colditz-1972-uncompressed | Colditz (1972) - Uncompressed DVD Rip
-783 | 51m | war-chronicles-vol.-3 | War Chronicles Vol. 3
+[SERIES] 783 | 51m | war-chronicles-vol.-3 | War Chronicles Vol. 3
 777 | 51m | SCV1_1 | World War II: Soviet War Stories - Part 1: The Great Exploit
 770 | 28m | history_of_space_travel_6_friendship_seven_pt_2 | History of space travel: Episode 5, Friendship 7 part 2
-761 | 1h31 | TheOfficialHistoryOfManchesterUnitedUKVHS1988Video | The Official History Of Manchester United UK VHS 1988 Video
+[SERIES] 761 | 1h31 | TheOfficialHistoryOfManchesterUnitedUKVHS1988Video | The Official History Of Manchester United UK VHS 1988 Video
 [LONG] 755 | 6h13 | wr-5-2-tbssting | VHS september october november 1997 history channel TBS superstation USA war and remembran
-750 | 50m | war-chronicles-vol.-4 | War Chronicles Vol. 4
+[SERIES] 750 | 50m | war-chronicles-vol.-4 | War Chronicles Vol. 4
 741 | 17m | KA_David_Christian_-_The_history_of_our_world_in_18_minutes | The History of Everything: TED
 740 | 40m | vintage-vhs-keeping-the-hunters-flying-featuring-warbirds-of-world-war-ii | [Vintage VHS] Keeping The Hunters Flying, Featuring Warbirds of World War II
 733 | 4m | youtube-G7TZt5kXKU4 | World War II in Colour - Legendary NA P51 Mustang & Consolidated B24 Liberator in Motion
@@ -251,7 +251,7 @@
 653 | 1h05 | IsakPilstorp25Jun2018YiddishBookCenter | Isak Pilstorp 25Jun2018 YiddishBookCenter
 649 | 1h15 | LeonidRoytman4Sep2022YiddishBookCenter | Leonid Roytman 4Sep2022 YiddishBookCenter
 643 | 2h19 | variety-of-history-channel-military-channel-nightline-in-somalia | VHS Recordings: Variety Of History Channel, Military Channel, Nightline
-640 | 1h30 | the-official-history-of-manchester-united-fc-1988-uk-vhs | The Official History Of Manchester United FC (1988 UK VHS)
+[SERIES] 640 | 1h30 | the-official-history-of-manchester-united-fc-1988-uk-vhs | The Official History Of Manchester United FC (1988 UK VHS)
 639 | 1h21 | UlianaGabara18Feb2021YiddishBookCenter | Uliana Gabara 18Feb2021 YiddishBookCenter
 638 | 1h56 | the-hunt-for-john-wilkes-booth-history-channel-vhs-recording | The Hunt For John Wilkes Booth (VHS Recording, 2008)
 636 | 4m | 24622IdentificationOfAircraft | WWII IDENTIFICATION OF ENEMY AIRCRAFT FILM GERMAN LUFTWAFFE JUNKERS JU-52 TRANSPORT 24622
@@ -271,7 +271,7 @@
 [LONG] 578 | 6h06 | all-captain-pikant-videos | All Captain Pikant Videos
 578 | 1h10 | youtube-K0tVVnXfn4 | Jeff Mills on His DJ Style, Minimal Techno and Early Productions | Red Bull Music Academy
 569 | 26m | a-brief-history-of-deep-branch | A Brief History Of Deep Branch Baptist Church
-567 | 1h01 | vintage-vhs-history-channel-world-war-ii-the-war-chronicles-volume-1 | [Vintage VHS] History Channel: World War II, The War Chronicles (Volume 1)
+[SERIES] 567 | 1h01 | vintage-vhs-history-channel-world-war-ii-the-war-chronicles-volume-1 | [Vintage VHS] History Channel: World War II, The War Chronicles (Volume 1)
 559 | 1h12 | RitaRubinstein5Mar2019YiddishBookCenter | Rita Rubinstein 5Mar2019 YiddishBookCenter
 [LONG] 554 | 3h10 | calauem_001703 | PBS History of Jazz (Tape 56)
 553 | 1h22 | Entertaining.the.Troops | Entertaining the Troops: American Entertainers in World War II
@@ -295,7 +295,7 @@
 498 | 1h26 | vintage-vhs-air-power-the-nazi-war-machine | [Vintage VHS] Air Power: The Nazi War Machine
 497 | 1h07 | HadasKalderon13Jun2014YiddishBookCenter | Hadas Kalderon 13Jun2014 YiddishBookCenter
 497 | 1h38 | vintage-vhs-herman-wouks-war-and-remembrance-day-v | [Vintage VHS] Herman Wouk's War And Remembrance: Day V
-495 | 1h43 | hovemind_202410 | A History of Violence (2006 VHS) Version 2
+[SERIES] 495 | 1h43 | hovemind_202410 | A History of Violence (2006 VHS) Version 2
 491 | 1h30 | mega-disasters-the-1906-san-francisco-earthquake | Mega Disasters (The 1906 San Francisco Earthquake) VHS Recording
 487 | 13m | TheHistoryOfFreeRadioBerkeley | The History Of Free Radio Berkeley
 [SERIES] 478 | 4m | de-oldify-japanese-surrender-part-2-2-sept-1080p-s-1945 | The Japanese Surrender aboard the USS Missouri in 1945 in color! [HD restored & AI coloriz

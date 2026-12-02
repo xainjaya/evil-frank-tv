@@ -1,4 +1,4 @@
-# Ch 160 BBC, ITV & Irish TV (bbc): 683 tapes
+# Ch 150 BBC, ITV & Irish TV (bbc): 683 tapes
 # [flags] views | length | archive id | title
 [LONG] 382608 | 6h14 | FawltyTowers | Fawlty Towers Series
 [SERIES,LONG] 272809 | 15h16 | blackadder-remastered | Blackadder Remastered: The Ultimate Collection [PAL DVD ISO]
@@ -16,7 +16,6 @@
 [LONG] 75681 | 14h24 | only-fools-series-5-uncut | Only Fools & Horses Series 5 And Specials (Uncut)
 [LONG] 67660 | 10h21 | classicwhos01-26-1963 | Classic Who - The Hartnell and Troughton years (1963-69)
 [LONG] 51507 | 11h12 | i-claudius-hail-who-ep-10 | I CLAUDIUS BBC TV SERIES
-44738 | 49m | tokyo-bound-bondage-mistresses-of-japan-channel-4-30.12.00 | Tokyo Bound: Bondage Mistresses Of Japan - Channel 4, UK (2000/12/30)
 [LONG] 39301 | 5h45 | only-fools-series-7 | Only Fools & Horses Series 7 (Uncut)
 [LONG] 34702 | 18h57 | life-on-mars_202210 | Life on Mars
 [LONG] 33962 | 10h14 | Season_1 | Complete Doctor Who: Season 1
@@ -24,17 +23,19 @@
 [LONG] 33699 | 4h32 | doctor-who-2005-s6 | Doctor Who(2005) Season 6 Part 1
 [LONG] 29537 | 12h13 | 1-tv-vhs-rip | Eastenders 1985
 29451 | 2h02 | basic-instinct-vhs-recording | Basic Instinct VHS Recording
+[LONG] 27429 | 4h50 | only-fools-specials-1 | Only Fools & Horses Specials 1991-1993 (Uncut)
 [SERIES,LONG] 27075 | 3h25 | leagueofgentlemen | The League of Gentlemen: The Complete Collection (DVD ISO PAL)
+24620 | 2h55 | only-fools-specials-2 | Only Fools & Horses 1996 Specials (Uncut)
 [LONG] 19826 | 12h56 | topofthepops | Top Of The Pops (1965-2008)
-[LONG] 18139 | 11h56 | living-planet | The Living Planet ★ BBC Nature series - with MKV Files
+[SERIES,LONG] 18139 | 11h56 | living-planet | The Living Planet ★ BBC Nature series - with MKV Files
 [LONG] 16225 | 16h23 | Achachaslide | BBC
 [LONG] 15968 | 7h43 | mrbeanvhscollection | Mr. Bean VHS Collection
-14207 | 2h43 | vid-20230630-114748 | The Chronicles of Narnia: The Lion, The Witch and The Wardrobe (1995 UK VHS)
+[SERIES] 14207 | 2h43 | vid-20230630-114748 | The Chronicles of Narnia: The Lion, The Witch and The Wardrobe (1995 UK VHS)
 [LONG] 14012 | 13h00 | 15-storeys-high-2002-04 | 15 Storeys High (2002–04) BBC - all 12 eps
 [LONG] 13694 | 10h34 | The_Seventh_Doctor | Complete Doctor Who: The Seventh Doctor (OUT OF DATE)
-13382 | 1h21 | vid-20221128-100633 | Only Fools and Horses: The Jolly Boys' Outing (1994 UK VHS)
+[SERIES] 13382 | 1h21 | vid-20221128-100633 | Only Fools and Horses: The Jolly Boys' Outing (1994 UK VHS)
 [LONG] 13221 | 10h03 | Season_8 | Complete Doctor Who: Season 8
-[LONG] 12474 | 6h09 | early-2000s-british-television-7-sky-one-channel-4-e4-movies-nostalgic-adverts-more-pal-vhs | Early 2000s British Television #7 (Sky One, Channel 4, E4, movies, nostalgic adverts & mor
+[SERIES,LONG] 12474 | 6h09 | early-2000s-british-television-7-sky-one-channel-4-e4-movies-nostalgic-adverts-more-pal-vhs | Early 2000s British Television #7 (Sky One, Channel 4, E4, movies, nostalgic adverts & mor
 [SERIES,LONG] 11956 | 3h35 | tugs-the-complete-collection-1989 | TUGS - The Complete Collection (1989)
 [SERIES] 11841 | 52m | blakes-7-season-1-of-4-disc-3-of-4-dvd | Blake's 7 - Season 1 of 4 - Disc 3 of 4 - DVD
 [LONG] 11759 | 6h19 | fawlty-towers-vhs-set-bbc-video-cbs-fox-1986 | Fawlty Towers VHS set (BBC Video + CBS FOX) (1986)
@@ -45,33 +46,25 @@
 [LONG] 9577 | 5h58 | class_2016 | Class (2016)
 [SERIES,LONG] 9470 | 5h55 | come-outside-complete-series | Come Outside - Complete Series
 [LONG] 9432 | 20h27 | Ballykissangel | Ballykissangel
-[JUNK] 9284 | 1h26 | vid-20220324-173618 | Naked Video (1990 UK VHS)
+[JUNK,SERIES] 9284 | 1h26 | vid-20220324-173618 | Naked Video (1990 UK VHS)
 [LONG] 9234 | 6h04 | planet-earth-II-2016-bbc | Planet Earth II (2016 TV documentary series)
-9176 | 1h03 | bbc_20200406 | New Toybox UK VHS (2001)
-9114 | 1h28 | blackadder-goes-forth-captain-cook-1990-uk-vhs | Blackadder Goes Forth Captain Cook (1990 UK VHS)
-[LONG] 9097 | 3h23 | TheVelvetClawEp3Of7StrengthInNumbers_201901 | BBC The Velvet Claw (with Derek Jacobi) (1992)
+[SERIES] 9176 | 1h03 | bbc_20200406 | New Toybox UK VHS (2001)
+[SERIES] 9114 | 1h28 | blackadder-goes-forth-captain-cook-1990-uk-vhs | Blackadder Goes Forth Captain Cook (1990 UK VHS)
 9081 | 1h37 | doctor-who-s19-e02 | Classic Doctor Who - S19E02 Four to Doomsday
-8942 | 14m | BbcNews1958 | BBC News (1958)
-[LONG] 8886 | 4h50 | last-of-the-summer-wine-series-19 | Last of the Summer Wine (Series 19)
-8838 | 1h20 | only-fools-and-horses-dates-1998-uk-vhs | Only Fools And Horses Dates (1998 UK VHS)
-[LONG] 8746 | 12h10 | bbc-life-sense-ep-4-of-6-life-soul | BBC SuperSense/LifeSense/SuperNatural (1988/1991/1999)
-8716 | 50m | the-day-the-universe-changed-s01e05-the-way-we-are | The Day The Universe Changed - S01E05 - Infinitely Reasonable
+[SERIES] 8838 | 1h20 | only-fools-and-horses-dates-1998-uk-vhs | Only Fools And Horses Dates (1998 UK VHS)
 [LONG] 8658 | 12h42 | doctor-who-years-vhs-collection_202405 | Doctor Who Years VHS Collection
-8633 | 2h56 | vid-20230922-144532 | The Complete Absolutely Fabulous: Series One (1995 UK VHS)
-[LONG] 8622 | 3h25 | yt-TheButler191 | YouTube Account - TheButler191
+[SERIES] 8633 | 2h56 | vid-20230922-144532 | The Complete Absolutely Fabulous: Series One (1995 UK VHS)
+[SERIES,LONG] 8622 | 3h25 | yt-TheButler191 | YouTube Account - TheButler191
 8619 | 1h14 | time-masters-1982-les-maitres-du-temps-english-dubbed-version-for-the-bbc-moebius-80s | Time Masters Les Maitres du temps 1982 Dubbed Version
 [SERIES] 8465 | 1h24 | MicroMen720p2009 | Micro Men ( 2009)
 [LONG] 8434 | 6h10 | les-miserables-ep1-6 | Les Misérables «悲慘世界»
-8274 | 2h25 | vid-20230319-133639 | Only Fools and Horses: Miami Twice (1998 UK VHS)
+[SERIES] 8274 | 2h25 | vid-20230319-133639 | Only Fools and Horses: Miami Twice (1998 UK VHS)
 [SERIES] 8225 | 1h27 | walking-with-dinosaurs-the-complete-series-tape-one-1999-uk-vhs | Walking With Dinosaurs The Complete Series Tape One (1999 UK VHS)
-[LONG] 8163 | 5h48 | FrenchExperience2Ep10 | BBC - French Experience I & II (Audio/Video) (1992)
-8084 | 1h24 | the-box-of-delights-part-1-1989-uk-vhs | The Box Of Delights Part 1 (1989 UK VHS)
-[LONG] 8052 | 7h52 | last-of-the-summer-wine-s-9-e-14-big-day-at-dream-acres | Last of the Summer Wine (Series 9)
+[SERIES] 8084 | 1h24 | the-box-of-delights-part-1-1989-uk-vhs | The Box Of Delights Part 1 (1989 UK VHS)
 [SERIES,LONG] 8044 | 8h44 | the-story-of-tracy-beaker-all-episodes | The Story Of Tracy Beaker All Episodes
-8041 | 50m | the-day-the-universe-changed-s01e06-the-way-we-are | The Day The Universe Changed - S01E06 - Credit Where Its Due
-7982 | 1h33 | vid-20221127-174549 | Only Fools and Horses: To Hull and Back (1995 UK VHS)
+[SERIES] 7982 | 1h33 | vid-20221127-174549 | Only Fools and Horses: To Hull and Back (1995 UK VHS)
 7973 | 1h25 | BoysFromBrazil | Boys From Brazil: The Official BBC History Of The Brazilian World Cup Team
-[LONG] 7886 | 6h36 | vid-20231108-124912 | The Human Body (1998 UK VHS)
+[SERIES,LONG] 7886 | 6h36 | vid-20231108-124912 | The Human Body (1998 UK VHS)
 7806 | 50m | the-day-the-universe-changed-s01e09-the-way-we-are | The Day The Universe Changed - S01E09 - Making Waves
 7686 | 32m | theblackadder | The Black Adder (formerly unaired Blackadder pilot episode)
 7683 | 1h13 | JoniMitchellAndJamesTaylor1970BBCConcert | Joni Mitchell And James Taylor 1970 BBC Concert
@@ -81,7 +74,7 @@
 7243 | 14m | watch_with_mother_rag_tag_and_bobtail_snowballs | Watch with Mother - Rag, Tag and Bobtail (Snowballs)
 [LONG] 7168 | 4h26 | freddie-mercury-tribute-concert | The Freddie Mercury Tribute Concert 1992 (Complete BBC2 Broadcast 20/04/1992)
 [LONG] 7075 | 5h25 | doctor-who-flux | Doctor Who(2005) Season 13 (Flux)
-7030 | 1h28 | the-complete-bottom-series-one-part-one-1994-uk-vhs | The Complete Bottom Series One Part One (1994 UK VHS)
+[SERIES] 7030 | 1h28 | the-complete-bottom-series-one-part-one-1994-uk-vhs | The Complete Bottom Series One Part One (1994 UK VHS)
 [LONG] 6971 | 4h55 | last-of-the-summer-wine-s-8-e-08-uncle-of-the-bride | Last of the Summer Wine (Series 8 )
 [SERIES] 6965 | 2h20 | hallo-aus-berlin | Hallo Aus Berlin (complete series)
 [SERIES,LONG] 6925 | 16h22 | hamish-macbeth-1995-97 | Hamish Macbeth (1995 - 97) Complete Series
@@ -91,7 +84,6 @@
 [SERIES,LONG] 6741 | 3h24 | blakes-7-season-3-of-4-disc-1-of-4-dvd | Blake's 7 - Season 3 of 4 - Disc 1 of 4 - DVD
 6728 | 50m | the-day-the-universe-changed-s01e10-the-way-we-are | The Day The Universe Changed - S01E10 - Worlds Without End
 [LONG] 6564 | 6h22 | bbcwildlifespecialep01greatwhitesharkthetruestoryofjaws14apr1995sept1997 | BBC Wildlife Special (14 Apr 1995 - Present)
-6559 | 26m | JukeBoxJury29thOctober | Juke Box Jury - 29th October 1960
 6502 | 1h34 | uncle-buck-1989-from-bbc-one-on-new-years-day-2005 | Uncle Buck (1989) From BBC One On New Year's Day 2005
 6417 | 13m | watch_with_mother_rag_tag_and_bobtail | Watch with Mother - Rag, Tag and Bobtail
 6330 | 29m | eurotrash-2000 | Eurotrash (Tape 63) 2000
@@ -109,30 +101,31 @@
 5501 | 2h05 | only-fools-and-horses-1991 | Only Fools and Horses: The Second Time Around (1991)
 5476 | 18m | cbeebies-sign-zone-tweenies-s-07-episode-51-what-makes-spring | CBeebies | Sign Zone: Tweenies S07 Episode 51 (What Makes Spring?)
 [SERIES] 5397 | 1h27 | walking-with-beasts-the-complete-series-tape-two-2001-uk-vhs | Walking With Beasts The Complete Series Tape Two (2001 UK VHS)
-5252 | 1h28 | doctor-who-more-than-30-years-in-the-tardis-1994-uk-vhs | Doctor Who More Than 30 Years In The Tardis (1994 UK VHS)
+[SERIES] 5252 | 1h28 | doctor-who-more-than-30-years-in-the-tardis-1994-uk-vhs | Doctor Who More Than 30 Years In The Tardis (1994 UK VHS)
 5242 | 1h56 | BehindtheMaskTheIRAandSinnFein | Behind the Mask : The IRA and Sinn Fein
 5235 | 48m | weirdweekendss1e2 | Louis Theroux's Weird Weekends S1E2
-5219 | 2h26 | bbc-shakespeare-measure-for-measure-1990-uk-vhs | BBC Shakespeare Measure For Measure (1990 UK VHS)
+[SERIES] 5219 | 2h26 | bbc-shakespeare-measure-for-measure-1990-uk-vhs | BBC Shakespeare Measure For Measure (1990 UK VHS)
 [LONG] 5141 | 9h27 | DoctorWhoT11Dual | Doctor Who - Temporada 11 [DUAL]
 [LONG] 4970 | 3h00 | the-biggest-ever-bbc-childrens-collection | The Biggest Ever BBC Children's Collection VHS UK (1996)
 [LONG] 4951 | 11h24 | DoctorWhoT10Dual | Doctor Who - Temporada 10 [DUAL]
-4920 | 1h23 | video.-guru-20201108-135803841 | BBC Children's Excellent Favourites (UK VHS 2001)
-4884 | 1h29 | a-bit-of-fry-and-laurie-1991-uk-vhs | A Bit Of Fry And Laurie (1991 UK VHS)
-4862 | 1h02 | vid-20230201-110727 | Only Fools and Horses: Time On Our Hands (1997 UK VHS)
+[SERIES] 4920 | 1h23 | video.-guru-20201108-135803841 | BBC Children's Excellent Favourites (UK VHS 2001)
+[SERIES] 4884 | 1h29 | a-bit-of-fry-and-laurie-1991-uk-vhs | A Bit Of Fry And Laurie (1991 UK VHS)
+[SERIES] 4862 | 1h02 | vid-20230201-110727 | Only Fools and Horses: Time On Our Hands (1997 UK VHS)
 [LONG] 4808 | 4h47 | death-of-yugoslavia-full-bbc-documentary-series | Death of Yugoslavia | Full BBC Documentary Series
 [SERIES] 4797 | 57m | fimblesletsfindthefimblesukdvd2003 | Fimbles: Let's Find The Fimbles (UK DVD 2003)
 [LONG] 4746 | 4h45 | bucky-ohare-and-the-toad-wars | Bucky O'Hare and the Toad Wars
 4694 | 31m | in-the-night-garden-makka-pakka-washes-faces-full-episode | In The Night Garden: Makka Pakka Washes Faces FULL Episode VHS Recording
-4687 | 1h27 | the-goodies-kitten-kong-1994-uk-vhs | The Goodies Kitten Kong (1994 UK VHS)
-4687 | 1h23 | the-saga-of-noggin-the-nog-tales-of-the-northlands-1990-uk-vhs | The Saga Of Noggin The Nog - Tales Of The Northlands (1990 UK VHS)
-4637 | 2h58 | vid-20220507-093630 | The Complete Bottom: Series One (1994 UK VHS)
+[SERIES] 4687 | 1h27 | the-goodies-kitten-kong-1994-uk-vhs | The Goodies Kitten Kong (1994 UK VHS)
+[SERIES] 4687 | 1h23 | the-saga-of-noggin-the-nog-tales-of-the-northlands-1990-uk-vhs | The Saga Of Noggin The Nog - Tales Of The Northlands (1990 UK VHS)
+[SERIES] 4637 | 2h58 | vid-20220507-093630 | The Complete Bottom: Series One (1994 UK VHS)
 [SERIES] 4504 | 1h20 | 2023-10-03-15-30-15_202310 | Balamory,Mysteries with PC Plum (UK DVD 2003)
 [LONG] 4399 | 10h05 | doctorwhot12dual | Doctor Who - Temporada 12 [DUAL]
-4393 | 2h05 | bbc-shakespeare-the-tempest-1988-uk-vhs | BBC Shakespeare The Tempest (1988 UK VHS)
-4347 | 1h41 | the-goodies-and-the-beanstalk-1992-uk-vhs | The Goodies And The Beanstalk (1994 UK VHS)
-4343 | 1h10 | animal-farm-1986-uk-vhs | Animal Farm (1986 UK VHS)
-4333 | 1h33 | allo-allo-the-early-years-volume-1-1996-uk-vhs | Allo' Allo' The Early Years Volume 1 (1996 UK VHS)
-4332 | 1h36 | the-hitchhikers-guide-to-the-galaxy-part-one-1992-uk-vhs | The Hitchhiker's Guide To The Galaxy Part One (1992 UK VHS)
+[SERIES] 4393 | 2h05 | bbc-shakespeare-the-tempest-1988-uk-vhs | BBC Shakespeare The Tempest (1988 UK VHS)
+[SERIES] 4347 | 1h41 | the-goodies-and-the-beanstalk-1992-uk-vhs | The Goodies And The Beanstalk (1994 UK VHS)
+[SERIES] 4343 | 1h10 | animal-farm-1986-uk-vhs | Animal Farm (1986 UK VHS)
+[SERIES] 4333 | 1h33 | allo-allo-the-early-years-volume-1-1996-uk-vhs | Allo' Allo' The Early Years Volume 1 (1996 UK VHS)
+[SERIES] 4332 | 1h36 | the-hitchhikers-guide-to-the-galaxy-part-one-1992-uk-vhs | The Hitchhiker's Guide To The Galaxy Part One (1992 UK VHS)
+4317 | 49m | casualty-s-01-e-01-gas-h-264-512x-384 | BBC Casualty Series 1 Episode 1 ‘Gas’
 [LONG] 4307 | 14h04 | GrandstandBBC20thMay2001 | BBC Sport 2000-01
 [LONG] 4197 | 10h10 | Season_14 | Doctor Who: Season 14 (Not complete yet)
 4187 | 1h41 | the-greatest-bbc-childrens-video-ever-vhs-uk-1995-remake_202103 | The Greatest BBC Children's Video Ever! VHS UK (1995) Remake
@@ -140,7 +133,7 @@
 [LONG] 4142 | 10h20 | Loose-Cannon-Early-Releases | Loose Cannon Early Releases (1998)
 [SERIES] 4074 | 1h00 | balamory-dancing-party-uk-dvd-2004 | Balamory, Dancing Party (UK DVD 2004)
 [SERIES] 4065 | 1h00 | balamory-days-out-uk-dvd-2004 | Balamory Days Out (UK DVD 2004)
-4055 | 2h38 | lost_worlds_vanished_lives | Lost Worlds Vanished Lives ★ Complete BBC series with Subtitles and MKV
+[SERIES] 4055 | 2h38 | lost_worlds_vanished_lives | Lost Worlds Vanished Lives ★ Complete BBC series with Subtitles and MKV
 4034 | 1h10 | hammer-house-of-mystery-and-suspense-paint-me-a-murder-1984-thriller-murder-mys | Hammer House Of Mystery And Suspense - Paint Me A Murder ( 1984 THRILLER Murder Mys)
 3964 | 52m | wallace-e-gromit-pantaloni-gita | Wallace & Gromit: I pantaloni sbagliati - Una fantastica gita (VHS BMG Video - 1994) (1° d
 3954 | 1h36 | the-quatermass-experiment-2005 | The Quatermass Experiment (2005)
@@ -149,82 +142,83 @@
 3919 | 2h10 | cancer-doesnt-scare-me-anymore | Lorraine Day, M.D. - Cancer Doesn't Scare Me Anymore
 [LONG] 3901 | 11h54 | Season_25 | Complete Doctor Who: Season 25
 [LONG] 3881 | 5h48 | BBCNaturalHistoryNight02TheFlightOfTheCondorAWildlifeExplorationOfTheAndes | BBC Natural History Night (with David Attenborough & Friends) (27 Dec 1997)
-3880 | 2h29 | bbc-shakespeare-macbeth-1988-uk-vhs | BBC Shakespeare Macbeth (1988 UK VHS)
-3846 | 1h25 | vid-20220427-144624 | Steptoe and Son: The Stepmother (1992 UK VHS)
-3771 | 1h18 | vid-20230602-103301 | Only Fools and Horses: A Royal Flush (1998 UK VHS)
+[SERIES] 3880 | 2h29 | bbc-shakespeare-macbeth-1988-uk-vhs | BBC Shakespeare Macbeth (1988 UK VHS)
+[SERIES] 3846 | 1h25 | vid-20220427-144624 | Steptoe and Son: The Stepmother (1992 UK VHS)
+[SERIES] 3771 | 1h18 | vid-20230602-103301 | Only Fools and Horses: A Royal Flush (1998 UK VHS)
 3739 | 2h43 | bbc-toybox-great-adventures | BBC Toybox Great Adventures VHS UK (2001/2002)
 3725 | 30m | BBC_Top_of_the_Pops_1979_01_04 | BBC Top of the Pops 1979-01-04
 [JUNK] 3714 | 1h38 | naked-hollywood-4-million-dollars-is-cheap-1991 | Naked Hollywood - 1991
-3677 | 1h01 | vid-20230512-145008 | William's Wish Wellingtons: William Hood (1996 UK VHS)
-3643 | 1h58 | vid-20230202-090335 | Only Fools and Horses: Homesick (1992 UK VHS)
-3633 | 2h30 | vid-20221129-090126 | Only Fools and Horses: Chain Gang (1994 UK VHS)
+[SERIES] 3677 | 1h01 | vid-20230512-145008 | William's Wish Wellingtons: William Hood (1996 UK VHS)
+[SERIES] 3643 | 1h58 | vid-20230202-090335 | Only Fools and Horses: Homesick (1992 UK VHS)
+[SERIES] 3633 | 2h30 | vid-20221129-090126 | Only Fools and Horses: Chain Gang (1994 UK VHS)
 3598 | 48m | youtube-ReOiQr6a9rs | Green Day - The Early Years (2017 Documentary)
-3592 | 45m | tweenies-song-time-1999-uk-vhs | Tweenies Song Time (1999 UK VHS
-3555 | 1h03 | vid-20230201-090044 | Only Fools and Horses: Heroes and Villains (1997 UK VHS)
-3524 | 1h24 | hancock-the-lift-1985-uk-vhs | Hancock The Lift (1985 UK VHS)
-3506 | 1h06 | vid-20231213-132318 | Only Fools and Horses: Mother Nature's Son (1999 UK VHS)
-3505 | 53m | agatha-christies-miss-marple-a-murder-is-announced-part-1-1997-uk-vhs | Agatha Christie's Miss Marple A Murder Is Announced Part 1 (1997 UK VHS)
+[SERIES] 3592 | 45m | tweenies-song-time-1999-uk-vhs | Tweenies Song Time (1999 UK VHS
+[SERIES] 3555 | 1h03 | vid-20230201-090044 | Only Fools and Horses: Heroes and Villains (1997 UK VHS)
+[SERIES] 3524 | 1h24 | hancock-the-lift-1985-uk-vhs | Hancock The Lift (1985 UK VHS)
+[SERIES] 3506 | 1h06 | vid-20231213-132318 | Only Fools and Horses: Mother Nature's Son (1999 UK VHS)
+[SERIES] 3505 | 53m | agatha-christies-miss-marple-a-murder-is-announced-part-1-1997-uk-vhs | Agatha Christie's Miss Marple A Murder Is Announced Part 1 (1997 UK VHS)
 3466 | 11m | BREMA_Colour_TV | BBC/BREMA Colour Television Receiver Film
+3465 | 30m | EastEnders1987Episode | EastEnders (1987 Episode)
 [SERIES,LONG] 3439 | 4h55 | dino-babies-season-1 | Dino Babies - The Complete Season 1
 3432 | 2h49 | brass.eye.ep7 | Brass Eye (1997)
-3417 | 2h54 | vid-20220505-144657 | The Complete Bottom: Series Two (1995 UK VHS)
+[SERIES] 3417 | 2h54 | vid-20220505-144657 | The Complete Bottom: Series Two (1995 UK VHS)
 [LONG] 3399 | 4h31 | bringing-it-all-back-home-TVSeries-1990 | Bringing It All Back Home (1990, BBC)
-3374 | 2h57 | vid-20250416-094802 | The Complete Blackadder the Third: The Historic Third Series (1992 UK VHS)
-3368 | 1h00 | vid-20230531-130959 | Only Fools and Horses: The Frog's Legacy (1996 UK VHS)
+[SERIES] 3374 | 2h57 | vid-20250416-094802 | The Complete Blackadder the Third: The Historic Third Series (1992 UK VHS)
+[SERIES] 3368 | 1h00 | vid-20230531-130959 | Only Fools and Horses: The Frog's Legacy (1996 UK VHS)
 [LONG] 3363 | 11h44 | bread-series-uncut | Bread Series 1 & 2 Uncut
 3357 | 1h58 | bestinfilmthegreatestmoviesofourtime | Best In Film: The Greatest Movies Of Our Time
-[LONG] 3351 | 4h56 | vid-20230113-091100 | The Human Animal (1995 UK VHS)
-3344 | 1h05 | video.-guru-20201121-113224281 | CBeebies - The best of Pre-school television (UK VHS 2002)...Revisited
+[SERIES,LONG] 3351 | 4h56 | vid-20230113-091100 | The Human Animal (1995 UK VHS)
+[SERIES] 3344 | 1h05 | video.-guru-20201121-113224281 | CBeebies - The best of Pre-school television (UK VHS 2002)...Revisited
 [LONG] 3341 | 3h03 | the-lost-world-2001-bbc | The Lost World (2001 TV miniseries/film)
-3318 | 1h26 | comedy-greats-the-two-ronnies-2000-uk-vhs | Comedy Greats The Two Ronnies (2000 UK VHS)
+[SERIES] 3318 | 1h26 | comedy-greats-the-two-ronnies-2000-uk-vhs | Comedy Greats The Two Ronnies (2000 UK VHS)
 3313 | 15m | cbeebies-numberjacks-3-good-things | CBeebies | Numberjacks S 01 Episode 22 ( 3 Good Things)
-3309 | 1h55 | vid-20230309-143653 | Only Fools and Horses: The Yellow Peril (1991 UK VHS)
-3305 | 1h29 | video.-guru-20201106-214249687 | BBC Children's Amazing Favourites (UK VHS 1998)
+[SERIES] 3309 | 1h55 | vid-20230309-143653 | Only Fools and Horses: The Yellow Peril (1991 UK VHS)
+[SERIES] 3305 | 1h29 | video.-guru-20201106-214249687 | BBC Children's Amazing Favourites (UK VHS 1998)
 [SERIES] 3284 | 1h02 | tweenies-party-games-laughs-and-giggles_202406 | Tweenies, Party Games Laughs And Giggles (UK DVD 2003)
 3233 | 1h01 | BBC_Top_of_the_Pops_1979_12_25 | BBC Top of the Pops 1979-12-25
 3231 | 40m | BBC_Top_of_the_Pops_1979_06_14 | BBC Top of the Pops 1979-06-14
 [LONG] 3203 | 11h43 | DoctorWhoT3Dual | Doctor Who - Temporada 3 [DUAL]
 3200 | 26m | Ivanhoe | Ivanhoe - Murder at the Inn
-3198 | 1h37 | the-hitchhikers-guide-to-the-galaxy-part-two-1992-uk-vhs | The Hitchhiker's Guide To The Galaxy Part Two (1992 UK VHS)
+[SERIES] 3198 | 1h37 | the-hitchhikers-guide-to-the-galaxy-part-two-1992-uk-vhs | The Hitchhiker's Guide To The Galaxy Part Two (1992 UK VHS)
 3194 | 48m | youtube-8BoKjQfMihs | Wittgenstein: A Wonderful Life (1989)
-3147 | 2h27 | vid-20221130-133627 | The Very Best of Only Fools and Horses: Yuppy Love (1992 UK VHS)
+[SERIES] 3147 | 2h27 | vid-20221130-133627 | The Very Best of Only Fools and Horses: Yuppy Love (1992 UK VHS)
 [SERIES] 3139 | 56m | fimblesgetthefimblingfeelingukdvd2003 | Fimbles: Get The Fimbling Feeling (UK DVD 2003)
 3133 | 2h32 | it-takes-a-worried-man-1981-season-1-of-3-xvid-avi | It Takes a Worried Man - 1981 - Season 1 of 3 - XviD AVI
-3121 | 1h31 | fawlty-towers-the-germans-vhs-uk-full-tapes-1984-version | Fawlty Towers The Germans (1984 UK VHS)
+[SERIES] 3121 | 1h31 | fawlty-towers-the-germans-vhs-uk-full-tapes-1984-version | Fawlty Towers The Germans (1984 UK VHS)
 [LONG] 3097 | 7h27 | bbcnaturalhistorynight02namibstrangecreaturesoftheskeletoncoast | BBC Natural History Night (with David Attenborough) (28 Dec 1996)
-3084 | 1h27 | vid-20220331-150728 | Keeping Up Appearances: Rural Retreat (1995 UK VHS)
+[SERIES] 3084 | 1h27 | vid-20220331-150728 | Keeping Up Appearances: Rural Retreat (1995 UK VHS)
 [LONG] 3074 | 4h53 | the-private-life-of-plants-s-01e-03 | The Private Life of Plants (1995)
-3066 | 1h49 | the-chronicles-of-narnia-the-voyage-of-the-dawn-treader-1990-uk-vhs | The Chronicles Of Narnia The Voyage Of The Dawn Treader (1990 UK VHS)
+[SERIES] 3066 | 1h49 | the-chronicles-of-narnia-the-voyage-of-the-dawn-treader-1990-uk-vhs | The Chronicles Of Narnia The Voyage Of The Dawn Treader (1990 UK VHS)
 [SERIES] 3064 | 1h01 | balamory-whats-the-story-miss-hoolie-uk-dvd | Balamory, What's The Story Miss Hoolie (UK DVD 2004)
-3025 | 1h37 | vid-20240502-141112 | The Hitch Hikers Guide to the Galaxy: Part One (1992 UK VHS)
+[SERIES] 3025 | 1h37 | vid-20240502-141112 | The Hitch Hikers Guide to the Galaxy: Part One (1992 UK VHS)
 3019 | 2h46 | an-adventure-in-space-and-time-2023 | An Adventure In Space And Time (2013) ( 2023)
-[LONG] 3017 | 6h43 | africa_2013 | Africa ★ BBC Wildlife Series with Subtitles, Extras, and MKV
-3009 | 1h42 | porridge-1990-uk-vhs | Porridge ( 1990 UK VHS)
+[SERIES,LONG] 3017 | 6h43 | africa_2013 | Africa ★ BBC Wildlife Series with Subtitles, Extras, and MKV
+[SERIES] 3009 | 1h42 | porridge-1990-uk-vhs | Porridge ( 1990 UK VHS)
 3003 | 1h50 | glastonbury-2024-coldplay | Glastonbury 2024 - Coldplay
 [LONG] 3000 | 8h41 | DHT13DUAL | Doctor Who - Temporada 13 DUAL
 2996 | 1h38 | crime-traveller-1997-time-travel-bbc-pts-1-2-dsc-1 | Crime Traveller (1997 Time Travel BBC Pts 1-2)
-2988 | 2h56 | vid-20220503-091628 | The Complete Bottom: Series Three (1996 UK VHS)
+[SERIES] 2988 | 2h56 | vid-20220503-091628 | The Complete Bottom: Series Three (1996 UK VHS)
 2984 | 9m | tweenies_202006 | Tweenies - Neidio (WELSH/CYMRAEG, INCOMPLETE) (2001)
 2979 | 1h46 | BBCDocumentaryOnTheLifeOfQueenElizabethIICirca1997 | BBC Documentary On The Life Of Queen Elizabeth II ( Circa 1997)
-[LONG] 2966 | 3h00 | the-league-of-gentlemen-the-entire-second-series-2001-uk-vhs | The League Of Gentlemen The Entire Second Series (2001 UK VHS)
+[SERIES,LONG] 2966 | 3h00 | the-league-of-gentlemen-the-entire-second-series-2001-uk-vhs | The League Of Gentlemen The Entire Second Series (2001 UK VHS)
 2958 | 31m | BBC_Top_of_the_Pops_1979_11_01 | BBC Top of the Pops 1979-11-01
-2956 | 1h28 | vid-20220330-144419 | Keeping Up Appearances: Sea Fever (1994 UK VHS)
+[SERIES] 2956 | 1h28 | vid-20220330-144419 | Keeping Up Appearances: Sea Fever (1994 UK VHS)
 [LONG] 2927 | 3h57 | bbc-hindi-urdu-bol-chaal-ep-02-of-10-1989 | BBC - Hindi Urdu Bol Chaal (1989)
 2926 | 36m | BBC_Top_of_the_Pops_1979_03_01 | BBC Top of the Pops 1979-03-01
 [LONG] 2893 | 10h08 | doctor-who-season-4-1966-1967 | Doctor Who Season 4 (1966-1967)
 [LONG] 2889 | 5h04 | Wildlife100Ep11Of12AmbushAtMasaiMarafrom19821993 | BBC Wildlife 100 - Best of Wildlife on One (1993)
-2880 | 56m | the-good-life-1983-uk-vhs | The Good Life (1983 UK VHS)
+[SERIES] 2880 | 56m | the-good-life-1983-uk-vhs | The Good Life (1983 UK VHS)
 2878 | 1h34 | bbc-childrens-tv-favourites | BBC Children's TV Favourites VHS UK (1995/1996)
 [LONG] 2863 | 3h20 | cbeebies-bbc-playtime-collection-vhs-uk-2004 | CBeebies BBC Playtime Collection VHS UK (2004)
-2848 | 1h02 | here-comes-the-teletubbies-1997-uk-vhs | Here Comes The Teletubbies (1997 UK VHS)
-2832 | 52m | reddwarfsmegupsfullukvhstape1994_202003 | Red Dwarf Smeg Ups (1994 UK VHS)
+[SERIES] 2848 | 1h02 | here-comes-the-teletubbies-1997-uk-vhs | Here Comes The Teletubbies (1997 UK VHS)
+[SERIES] 2832 | 52m | reddwarfsmegupsfullukvhstape1994_202003 | Red Dwarf Smeg Ups (1994 UK VHS)
 2804 | 54m | arena-the-confessions-of-robert-crumb | Arena - The Confessions Of Robert Crumb
 [SERIES,LONG] 2794 | 3h21 | the-complete-young-ones-series-1-vol.-01-full-uk-vhs-tape-1992 | The Complete Young Ones Series 1 Boxset (1992 UK VHS)
-2771 | 1h18 | the-two-ronnies-by-the-sea-and-the-picnic-1990-uk-vhs | The Two Ronnies By The Sea And The Picnic (1990 UK VHS)
+[SERIES] 2771 | 1h18 | the-two-ronnies-by-the-sea-and-the-picnic-1990-uk-vhs | The Two Ronnies By The Sea And The Picnic (1990 UK VHS)
 2748 | 1h31 | the-accountant-1989 | Screen One: The Accountant (S1 EP3, 24 Sept 1989)
-2745 | 1h31 | vid-20230131-090230 | Only Fools and Horses: Big Brother (1991 UK VHS)
-2741 | 2h00 | blakes-7-the-beginning-1985-uk-vhs | Blake's 7 The Beginning (1985 UK VHS)
-2741 | 1h28 | vid-20220328-172859 | Keeping Up Appearances: How To Enhance Your Husband's Retirement (1993 UK VHS)
+[SERIES] 2745 | 1h31 | vid-20230131-090230 | Only Fools and Horses: Big Brother (1991 UK VHS)
+[SERIES] 2741 | 2h00 | blakes-7-the-beginning-1985-uk-vhs | Blake's 7 The Beginning (1985 UK VHS)
+[SERIES] 2741 | 1h28 | vid-20220328-172859 | Keeping Up Appearances: How To Enhance Your Husband's Retirement (1993 UK VHS)
 2732 | 34m | BBC_Top_of_the_Pops_1979_11_29 | BBC Top of the Pops 1979-11-29
 2723 | 49m | tweenies-song-time-1999 | Tweenies - Song Time! VHS (1999)
 [SERIES] 2710 | 1h40 | tweenies-ready-to-play-song-time-uk-dvd-2000 | Tweenies, Ready To Play & Song Time! (UK DVD 2000)
@@ -232,34 +226,33 @@
 2689 | 2h24 | jam-s-01e-04 | JAM (2002)
 2681 | 2h58 | the-very-best-of-bbc-comedy-tape-one-vhs-uk-1994 | The Very Best Of BBC Comedy : Tape One VHS UK (1994)
 2680 | 34m | BBC_Top_of_the_Pops_1979_09_20 | BBC Top of the Pops 1979-09-20
-2680 | 1h29 | vid-20231213-121327 | Only Fools and Horses: Fatal Extraction (1999 UK VHS)
+[SERIES] 2680 | 1h29 | vid-20231213-121327 | Only Fools and Horses: Fatal Extraction (1999 UK VHS)
 [SERIES] 2678 | 2h47 | top.-gear.-uk.-complete.-576-1080p.-ac-3.x-265-ipso-2 | Top. Gear. UK. Complete. 576 1080p. AC 3.x 265 IPSO ( 2)
-2677 | 1h27 | blackadder-goes-forth-private-plane-1990-uk-vhs | Blackadder Goes Forth Private Plane (1990 UK VHS)
+[SERIES] 2677 | 1h27 | blackadder-goes-forth-private-plane-1990-uk-vhs | Blackadder Goes Forth Private Plane (1990 UK VHS)
 2672 | 12m | travelog-channel-4-bratislava | Travelog (Channel 4) Bratislava
 2672 | 1h40 | vlc-record-2024-07-25-21h36m59s-dvd____E__- | Shallow Grave VHS (1995) (USA)
 [LONG] 2663 | 3h14 | blackadder-pilot | Blackadder: The Lost Pilot (Best Quality + Documentary) + A Cunning Story
 2661 | 1h32 | bbc-childrens-recorder-favourites | BBC Children's Recorder Favourites VHS UK (1997)
-2659 | 1h39 | vid-20221127-160501 | Only Fools and Horses: Chance of a Lunchtime (1995 UK VHS)
-2651 | 1h26 | hancock-the-blood-donor-1985-uk-vhs | Hancock The Blood Donor (1985 UK VHS)
-2649 | 1h15 | vid-20230818-145137 | The Tripods 1 (1994 UK VHS)
-2648 | 1h41 | the-hounds-of-the-baskervilles-2003-uk-vhs | The Hounds Of The Baskervilles (2003 UK VHS)
-2646 | 1h58 | bbc-shakespeare-hamlet-prince-of-denmark-part-1-1990-uk-vhs | BBC Shakespeare Hamlet Prince Of Denmark Part 1 (1990 UK VHS)
-2646 | 1h02 | vid-20230201-100418 | Only Fools and Horses: Modern Men (1997 UK VHS)
+[SERIES] 2659 | 1h39 | vid-20221127-160501 | Only Fools and Horses: Chance of a Lunchtime (1995 UK VHS)
+[SERIES] 2651 | 1h26 | hancock-the-blood-donor-1985-uk-vhs | Hancock The Blood Donor (1985 UK VHS)
+[SERIES] 2649 | 1h15 | vid-20230818-145137 | The Tripods 1 (1994 UK VHS)
+[SERIES] 2648 | 1h41 | the-hounds-of-the-baskervilles-2003-uk-vhs | The Hounds Of The Baskervilles (2003 UK VHS)
+[SERIES] 2646 | 1h58 | bbc-shakespeare-hamlet-prince-of-denmark-part-1-1990-uk-vhs | BBC Shakespeare Hamlet Prince Of Denmark Part 1 (1990 UK VHS)
+[SERIES] 2646 | 1h02 | vid-20230201-100418 | Only Fools and Horses: Modern Men (1997 UK VHS)
 2618 | 10m | assaulted-nuts-1985 | Assaulted Nuts (TV Series 1985)
 2613 | 2h55 | life-in-the-freezer-bbc | Life in the Freezer (1993 TV documentary miniseries)
-2587 | 2h49 | bbc-shakespeare-romeo-and-juilet-1988-uk-vhs | BBC Shakespeare Romeo And Juilet (1988 UK VHS)
-2576 | 1h58 | vid-20230202-110307 | Only Fools and Horses: May the Force Be With You (1992 UK VHS)
+[SERIES] 2576 | 1h58 | vid-20230202-110307 | Only Fools and Horses: May the Force Be With You (1992 UK VHS)
 2572 | 58m | FrontlineApartheid | Apartheid : Part V
 [LONG] 2572 | 7h36 | RussianLanguageAndPeopleEp15SchoolChildren | BBC - Russian Language And People (Audio/Video) (1980)
 [LONG] 2567 | 14h54 | i-love-the-80s-bbc-2001-mp4 | I Love The 80's - BBC 2001 - MP4
-2561 | 1h33 | fawlty-towers-basil-the-rat-vhs-uk-full-tapes-1984-version | Fawlty Towers Basil The Rat (1984 UK VHS)
-2539 | 2h28 | bbc-shakespeare-henry-iv-part-1-1989-uk-vhs | BBC Shakespeare Henry IV Part 1 (1989 UK VHS)
+[SERIES] 2561 | 1h33 | fawlty-towers-basil-the-rat-vhs-uk-full-tapes-1984-version | Fawlty Towers Basil The Rat (1984 UK VHS)
+[SERIES] 2539 | 2h28 | bbc-shakespeare-henry-iv-part-1-1989-uk-vhs | BBC Shakespeare Henry IV Part 1 (1989 UK VHS)
 [SERIES] 2537 | 2h17 | walking-with-dinosaurs-the-complete-series-tape-two-1999-uk-vhs | Walking With Dinosaurs The Complete Series Tape Two (1999 UK VHS)
-2531 | 39m | CaptainPugwashSeafaringTales1990UKVHS | Captain Pugwash: Seafaring Tales (1990 UK VHS)
+[SERIES] 2531 | 39m | CaptainPugwashSeafaringTales1990UKVHS | Captain Pugwash: Seafaring Tales (1990 UK VHS)
 2531 | 2h28 | doctor-who-the-sea-devils | Doctor Who - The Sea Devils
 [SERIES] 2525 | 2h27 | monty-python-holy-grail-special-edition-dvd-iso | Monty Python and the Holy Grail Special Edition DVD ISO
 2520 | 48m | clive-sinclair-portrait-of-an-inventor | Clive Sinclair: The Anatomy of an Inventor (1989)
-2515 | 1h40 | tweenies-enchanted-toyshop-2001-uk-vhs | Tweenies Enchanted Toyshop (2001 UK VHS)
+[SERIES] 2515 | 1h40 | tweenies-enchanted-toyshop-2001-uk-vhs | Tweenies Enchanted Toyshop (2001 UK VHS)
 2508 | 56m | TigerswithBobHoskins | Tigers
 [LONG] 2508 | 11h33 | the-lime-grove-story-1991 | The Lime Grove Story (BBC2, 1991)
 2501 | 33m | EyewitnessWeather1996 | Eyewitness - Weather
@@ -267,62 +260,64 @@
 [SERIES,LONG] 2483 | 14h26 | out-of-the-unknown-1965-s-1e-4-colorized-576p-sd | Out of the Unknown - Seasons 1 and 2 (incomplete) (colorized) (1965, BBC, sci-fi)
 2465 | 2h04 | tvs-100-greatest-episodes-feat.-mork-and-mindy-taxi-mary-tyler-moore-bob-newhart | TV's 100 Greatest Episodes Feat. Mork And Mindy, Taxi, Mary Tyler Moore, Bob Newhart (VHS)
 2451 | 39m | BBC_Top_of_the_Pops_1979_12_06 | BBC Top of the Pops 1979-12-06
-2437 | 2h07 | vid-20230320-150927 | Only Fools and Horses: Rodney Come Home (1999 UK VHS)
-2435 | 1h21 | the-box-of-delights-part-2-1989-uk-vhs | The Box Of Delights Part 2 (1989 UK VHS)
+[SERIES] 2437 | 2h07 | vid-20230320-150927 | Only Fools and Horses: Rodney Come Home (1999 UK VHS)
+[SERIES] 2435 | 1h21 | the-box-of-delights-part-2-1989-uk-vhs | The Box Of Delights Part 2 (1989 UK VHS)
 2430 | 1h26 | OFAH-25-12-89-BBC1 | The Jolly Boys Outing (25/12/89 original BBC1 broadcast)
 [LONG] 2423 | 9h34 | DoctorWhoT1 | Doctor Who - Temporada 1 [DUAL]
 2410 | 2h28 | whoops-apocalypse-tv-show-1982-xvid-avi | Whoops Apocalypse - TV Show - 1982 - XviD AVI
 2405 | 35m | youtube-mE2iIq2eVO8 | Green Day: LIVE at Milton Keynes (First Day) Audio
-2401 | 59m | tweenies-animal-friends-2000-uk-vhs | Tweenies Animal Friends (2000 UK VHS)
-2392 | 2h47 | the-little-polar-bear-the-ice-floe-bbcv-5386-1994-uk-vhs | The Little Polar Bear - The Ice Floe (BBCV 5386) 1994 UK VHS
-2390 | 2h59 | the-league-of-gentlemen-the-entire-first-series-2000-uk-vhs | The League Of Gentlemen The Entire First Series (2000 UK VHS)
+[SERIES] 2402 | 2h56 | bluey-season-1-and-2-tagalog-dubbed-tv5-hd-tvrip | Bluey - Season 1 and 2 (Tagalog Dubbed) [TV5 HD TVRip]
+[SERIES] 2401 | 59m | tweenies-animal-friends-2000-uk-vhs | Tweenies Animal Friends (2000 UK VHS)
+[SERIES] 2392 | 2h47 | the-little-polar-bear-the-ice-floe-bbcv-5386-1994-uk-vhs | The Little Polar Bear - The Ice Floe (BBCV 5386) 1994 UK VHS
+[SERIES] 2390 | 2h59 | the-league-of-gentlemen-the-entire-first-series-2000-uk-vhs | The League Of Gentlemen The Entire First Series (2000 UK VHS)
 [LONG] 2389 | 4h54 | wild-australasia-2003-bbc | Wild Australasia [Wild Down Under originally titled in the UK] (2003)
+[LONG] 2369 | 3h43 | episode-1-new-blood | Walking with Dinosaurs 1999
 2362 | 35m | BBC_Top_of_the_Pops_1979_02_01 | BBC Top of the Pops 1979-02-01
 [SERIES,LONG] 2359 | 3h57 | vid-20230323-122859 | Yes Prime Minister: The Complete Series Two (1992 UK VHS)
 [SERIES,LONG] 2352 | 3h30 | the-complete-young-ones-series-2-full-uk-vhs-tape-1992 | The Complete Young Ones Series 2 Boxset (1992 UK VHS)
 2349 | 2h19 | doctor-who-dreamland-series | Doctor Who, Dreamland, Series
 2348 | 46m | bbchorizon1996insidethesarcophagus | BBC Horizon 1996 Inside the Sarcophagus
 2337 | 2h27 | it-takes-a-worried-man-1983-season-3-of-3-xvid-avi | It Takes a Worried Man - 1983 - Season 3 of 3 - XviD AVI
-2336 | 1h14 | WatchWithMother1987UKVHS | Watch With Mother (1987 UK VHS)
-2335 | 1h29 | the-six-wives-of-henry-viii-anne-boleyn-1989-uk-vhs | The Six Wives Of Henry VIII Anne Boleyn (1989 UK VHS)
+[SERIES] 2336 | 1h14 | WatchWithMother1987UKVHS | Watch With Mother (1987 UK VHS)
+[SERIES] 2335 | 1h29 | the-six-wives-of-henry-viii-anne-boleyn-1989-uk-vhs | The Six Wives Of Henry VIII Anne Boleyn (1989 UK VHS)
 2332 | 1h27 | doctor-who-the-war-machines-tv-vhs-copy | Doctor Who The War Machines TV VHS COPY
-2328 | 1h30 | red-dwarf-1-byte-01-the-end-full-uk-vhs-tape-1993 | Red Dwarf I: Byte One - The End (1993 UK VHS)
-2323 | 1h47 | the-secret-garden-1989-uk-vhs | The Secret Garden (1989 UK VHS)
-2320 | 2h36 | vid-20230702-120347 | The Chronicles of Narnia: The Silver Chair (1995 UK VHS)
+[SERIES] 2328 | 1h30 | red-dwarf-1-byte-01-the-end-full-uk-vhs-tape-1993 | Red Dwarf I: Byte One - The End (1993 UK VHS)
+[SERIES] 2323 | 1h47 | the-secret-garden-1989-uk-vhs | The Secret Garden (1989 UK VHS)
+[SERIES] 2320 | 2h36 | vid-20230702-120347 | The Chronicles of Narnia: The Silver Chair (1995 UK VHS)
 [LONG] 2317 | 6h00 | bbc-spanish-espana-viva-10 | BBC - España Viva (1987)
-2317 | 1h23 | the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-part-1-1990-uk-vhs | The Chronicles Of Narnia The Lion, The Witch And The Wardrobe Part 1 (1990 UK VHS)
-2312 | 1h52 | bbc-shakespeare-a-midsummer-nights-dream-1988-uk-vhs | BBC Shakespeare A Midsummer Night's Dream (1988 UK VHS)
-[LONG] 2311 | 3h18 | sacred-weeds-salvia-divinorum | Sacred Weeds ★ a BBC Channel 4 Documentary Series
-[LONG] 2308 | 3h18 | vid-20230429-130313 | Neverwhere (1996 UK VHS)
-2304 | 53m | dance-with-the-teletubbies-1997-uk-vhs | Dance With The Teletubbies (1997 UK VHS)
+[SERIES] 2317 | 1h23 | the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-part-1-1990-uk-vhs | The Chronicles Of Narnia The Lion, The Witch And The Wardrobe Part 1 (1990 UK VHS)
+[SERIES] 2312 | 1h52 | bbc-shakespeare-a-midsummer-nights-dream-1988-uk-vhs | BBC Shakespeare A Midsummer Night's Dream (1988 UK VHS)
+[SERIES,LONG] 2311 | 3h18 | sacred-weeds-salvia-divinorum | Sacred Weeds ★ a BBC Channel 4 Documentary Series
+[SERIES,LONG] 2308 | 3h18 | vid-20230429-130313 | Neverwhere (1996 UK VHS)
+[SERIES] 2304 | 53m | dance-with-the-teletubbies-1997-uk-vhs | Dance With The Teletubbies (1997 UK VHS)
 2298 | 39m | BBC_Top_of_the_Pops_1979_05_17 | BBC Top of the Pops 1979-05-17
-2298 | 1h22 | noddy-2-on-1 | Noddy: 2 on 1 (1998 UK VHS)
+[SERIES] 2298 | 1h22 | noddy-2-on-1 | Noddy: 2 on 1 (1998 UK VHS)
 [LONG] 2287 | 4h43 | ItalianissimoEp2InFamigliaEFraAmici | BBC - Italianissimo I & II (Audio/Video) (1992)
 2283 | 40m | BBC_Top_of_the_Pops_1979_05_31 | BBC Top of the Pops 1979-05-31
 2275 | 2h55 | it-takes-a-worried-man-1983-season-2-of-3-xvid-avi | It Takes a Worried Man - 1983 - Season 2 of 3 - XviD AVI
 2270 | 41m | BBC_Top_of_the_Pops_1979_07_19 | BBC Top of the Pops 1979-07-19
 [LONG] 2263 | 12h11 | east-enders.-1988-09-15.-pdtv.x-264-ss | East Enders. 1988 09 15. PDTV.x 264 SS
-2260 | 1h31 | till-death-us-do-part-1991-uk-vhs | Till Death Us Do Part (1991 UK VHS)
-2259 | 57m | vid-20230704-100105 | The Chronicles of Narnia: Prince Caspian (1990 UK VHS)
-2254 | 1h38 | fawlty-towers-the-psychiatrist-vhs-uk-full-tapes-1984-version | Fawlty Towers The Psychiatrist (1984 UK VHS)
+[SERIES] 2260 | 1h31 | till-death-us-do-part-1991-uk-vhs | Till Death Us Do Part (1991 UK VHS)
+[SERIES] 2259 | 57m | vid-20230704-100105 | The Chronicles of Narnia: Prince Caspian (1990 UK VHS)
+[SERIES] 2254 | 1h38 | fawlty-towers-the-psychiatrist-vhs-uk-full-tapes-1984-version | Fawlty Towers The Psychiatrist (1984 UK VHS)
 2248 | 40m | BBC_Top_of_the_Pops_1979_08_30 | BBC Top of the Pops 1979-08-30
-2236 | 1h21 | vid-20221128-112853 | Only Fools and Horses: Dates (1996 UK VHS)
-2230 | 1h46 | bbc-shakespeare-othello-part-one-1990-uk-vhs | BBC Shakespeare Othello Part One (1990 UK VHS)
-2229 | 46m | the-goodies-and-the-beanstalk-1983-uk-vhs | The Goodies And The Beanstalk (1983 UK VHS)
-2225 | 56m | video.-guru-20201218-113528322 | BBC Children's Funtime Collection (UK VHS 1997)
+[SERIES] 2236 | 1h21 | vid-20221128-112853 | Only Fools and Horses: Dates (1996 UK VHS)
+[SERIES] 2230 | 1h46 | bbc-shakespeare-othello-part-one-1990-uk-vhs | BBC Shakespeare Othello Part One (1990 UK VHS)
+[SERIES] 2229 | 46m | the-goodies-and-the-beanstalk-1983-uk-vhs | The Goodies And The Beanstalk (1983 UK VHS)
+[SERIES] 2225 | 56m | video.-guru-20201218-113528322 | BBC Children's Funtime Collection (UK VHS 1997)
 2209 | 10m | tikkabilla-body-clothes-holidays-and-jelly | Tikkabilla: Body, Clothes, Holidays and Jelly (incomplete)
-2198 | 2h00 | vid-20220429-091437 | Red Dwarf VII: EXtended (1997 UK VHS)
+[SERIES] 2198 | 2h00 | vid-20220429-091437 | Red Dwarf VII: EXtended (1997 UK VHS)
 [SERIES] 2195 | 1h42 | tweenies-fizz-uk-dvd-2005 | Tweenies, Fizz! (UK DVD 2005)
 2184 | 37m | BBC_Top_of_the_Pops_1979_04_05 | BBC Top of the Pops 1979-04-05
 2180 | 40m | BBC_Top_of_the_Pops_1979_11_15 | BBC Top of the Pops 1979-11-15
 2155 | 39m | BBC_Top_of_the_Pops_1979_07_12 | BBC Top of the Pops 1979-07-12
 2153 | 37m | BBC_Top_of_the_Pops_1979_01_18 | BBC Top of the Pops 1979-01-18
-2144 | 2h35 | vid-20230601-110722 | The Very Best of Only Fools and Horses: Danger UXD (1993 UK VHS)
-2143 | 2h27 | bbc-toybox-annual-adventures-2002-uk-vhs | BBC Toybox Annual Adventures UK VHS (2002)
+[SERIES] 2144 | 2h35 | vid-20230601-110722 | The Very Best of Only Fools and Horses: Danger UXD (1993 UK VHS)
+[SERIES] 2143 | 2h27 | bbc-toybox-annual-adventures-2002-uk-vhs | BBC Toybox Annual Adventures UK VHS (2002)
 [LONG] 2140 | 4h39 | Suenos2AC1aUnit1Track1... | BBC - Suenos I & II (Audio/Video) (1995)
 [LONG] 2139 | 10h44 | survivors-series-2 | Survivors - Series 2
 2136 | 33m | BBC_Top_of_the_Pops_1979_04_26 | BBC Top of the Pops 1979-04-26
-2128 | 1h23 | open-all-hours-original-1984-uk-vhs | Open All Hours (Original 1984 UK VHS)
+[SERIES] 2128 | 1h23 | open-all-hours-original-1984-uk-vhs | Open All Hours (Original 1984 UK VHS)
 2124 | 2h44 | qvo-vadis-film-recorded-from-bbc-1-in-the-90s | Qvo Vadis Film (Recorded From BBC 1 In The 90s)
 2115 | 35m | BBC_Top_of_the_Pops_1979_06_28 | BBC Top of the Pops 1979-06-28
 2114 | 37m | BBC_Top_of_the_Pops_1979_10_11 | BBC Top of the Pops 1979-10-11
@@ -333,353 +328,358 @@
 [SERIES,LONG] 2097 | 6h47 | s-club-7-miami-7 | S Club 7 - Miami 7 Complete Series
 [LONG] 2092 | 13h31 | bbc-video-world-2-07-part-3-horizon-food-irradiation-apr-1990 | BBC Video World (VHS Tapes)
 2088 | 37m | BBC_Top_of_the_Pops_1979_10_25 | BBC Top of the Pops 1979-10-25
-2083 | 1h58 | vid-20230603-114006 | Only Fools and Horses: The Long Legs of the Law (1991 UK VHS)
+[SERIES] 2083 | 1h58 | vid-20230603-114006 | Only Fools and Horses: The Long Legs of the Law (1991 UK VHS)
 2077 | 31m | BBC_Top_of_the_Pops_1979_12_13 | BBC Top of the Pops 1979-12-13
-2075 | 1h28 | dads-army-my-british-buddy-1994-uk-vhs | Dad's Army My British Buddy (1994 UK VHS)
+[SERIES] 2075 | 1h28 | dads-army-my-british-buddy-1994-uk-vhs | Dad's Army My British Buddy (1994 UK VHS)
 2067 | 33m | EyewitnessSkeleton1997 | Eyewitness - Skeleton
-2059 | 1h02 | bbc-childrens-favourites-with-toybox-magazine-2000-uk-vhs...-revisited | BBC Children’s Favourites With Toybox Magazine (UK VHS 2000)...Revisited
+[SERIES] 2059 | 1h02 | bbc-childrens-favourites-with-toybox-magazine-2000-uk-vhs...-revisited | BBC Children’s Favourites With Toybox Magazine (UK VHS 2000)...Revisited
 [LONG] 2046 | 3h53 | torchwood-bbc-2006 | Torchwood - BBC Three - October 22nd 2006 -29th October (5th to 12th November)
 2040 | 1h39 | crime-traveller-1997-time-travel-bbc-pts-3-4 | Crime Traveller (1997 Time Travel, BBC Pts 3 4)
 2026 | 34m | BBC_Top_of_the_Pops_1979_04_12 | BBC Top of the Pops 1979-04-12
 2016 | 2h53 | the-day-today-5 | The Day Today (1994)
-2012 | 1h27 | vid-20240131-144457 | The Vicar of Dibley: The New Girl in Town (1995 UK VHS)
+[SERIES] 2012 | 1h27 | vid-20240131-144457 | The Vicar of Dibley: The New Girl in Town (1995 UK VHS)
 1996 | 1h37 | crime-traveller-1997-time-travel-bbc-pts-7-8 | Crime Traveller (1998 Time Travel, BBC Pts 7 and 8)
-1994 | 1h06 | vid-20230408-134338 | Shooting Stars: Unpicked and Plucked (1997 UK VHS)
+[SERIES] 1994 | 1h06 | vid-20230408-134338 | Shooting Stars: Unpicked and Plucked (1997 UK VHS)
 1991 | 1h05 | 101GreatGoals_201307 | 101 Great Goals
 1984 | 40m | BBC_Top_of_the_Pops_1979_05_24 | BBC Top of the Pops 1979-05-24
-1972 | 2h44 | vid-20240420-114616 | The Box of Delights (1995 UK VHS)
-1967 | 51m | tweenies-song-time-is-fab-a-rooney-2001-uk-vhs | Tweenies Song Time Is Fab A Rooney (2001 UK VHS)
-1934 | 1h31 | harry-enfield-and-chums-1995-uk-vhs | Harry Enfield And Chums (1995 UK VHS)
+[SERIES] 1972 | 2h44 | vid-20240420-114616 | The Box of Delights (1995 UK VHS)
+[SERIES] 1967 | 51m | tweenies-song-time-is-fab-a-rooney-2001-uk-vhs | Tweenies Song Time Is Fab A Rooney (2001 UK VHS)
+[SERIES] 1934 | 1h31 | harry-enfield-and-chums-1995-uk-vhs | Harry Enfield And Chums (1995 UK VHS)
 1932 | 33m | BBC_Top_of_the_Pops_1979_03_29 | BBC Top of the Pops 1979-03-29
 1930 | 1h33 | bbc-horizon-richard-dawkins | BBC Horizion Richard Dawkins
-1925 | 1h26 | spike-milligan-in-the-best-of-q-1986-uk-vhs | Spike Milligan In The Best Of Q (1986 UK VHS)
+[SERIES] 1925 | 1h26 | spike-milligan-in-the-best-of-q-1986-uk-vhs | Spike Milligan In The Best Of Q (1986 UK VHS)
 [LONG] 1923 | 7h16 | w1a_20210728 | W1A
-1921 | 1h10 | animal-farm-1993-reissue-uk-vhs | Animal Farm (1993 Reissue UK VHS)
-1921 | 1h18 | the-chorincles-of-narnia-the-silver-chair-part-one-1991-uk-vhs | The Chronicles Of Narnia The Silver Chair Part One (1991 UK VHS)
+[SERIES] 1921 | 1h10 | animal-farm-1993-reissue-uk-vhs | Animal Farm (1993 Reissue UK VHS)
+[SERIES] 1921 | 1h18 | the-chorincles-of-narnia-the-silver-chair-part-one-1991-uk-vhs | The Chronicles Of Narnia The Silver Chair Part One (1991 UK VHS)
 1919 | 49m | dr-who-terror-tyrant | Doctor Who - The Reign of Terror - The two missing episodes animated
 [LONG] 1918 | 4h36 | spider-im-only-scary-cos-im-hairy-bbcv-4753-1992-uk-vhs | Spider! - I'm Only Scary ' Cos I'm Hairy (1991) . BBC
 1909 | 2h08 | elizabeth-vhs-recording | Elizabeth VHS Recording
 1905 | 38m | BBC_Godzilla_King_of_the_Monsters_1998 | BBC Godzilla King of the Monsters 1998
 [LONG] 1903 | 21h41 | maigret-the-classic-bbc-series-s-01-e-10-on-holiday-episode-10-of-13 | 𝕄𝕒𝕚𝕘𝕣𝕖𝕥 𝕋𝕙𝕖 ℂ𝕝𝕒𝕤𝕤𝕚𝕔 𝔹𝔹ℂ 𝕊𝕖𝕣𝕚𝕖𝕤 (576p)
 [LONG] 1900 | 19h29 | bbcthegreatschampionsofnature2anathistpresentersaug1998 | BBC The Greats (from the Learning Zone) (1998)
-1892 | 2h28 | vid-20230601-160228 | The Very Best of Only Fools and Horses: Tea For Three (1992 UK VHS)
-1891 | 53m | agatha-christies-miss-marple-a-murder-is-announced-part-2-1997-uk-vhs | Agatha Christie's Miss Marple A Murder Is Announced Part 2 (1997 UK VHS)
-1889 | 1h30 | citizen-smith-the-partys-over-1991-uk-vhs | Citizen Smith The Party's Over (1991 UK VHS)
-1887 | 1h23 | open-all-hours-1990-uk-vhs | Open All Hours (1990 UK VHS)
+[SERIES] 1892 | 2h28 | vid-20230601-160228 | The Very Best of Only Fools and Horses: Tea For Three (1992 UK VHS)
+[SERIES] 1891 | 53m | agatha-christies-miss-marple-a-murder-is-announced-part-2-1997-uk-vhs | Agatha Christie's Miss Marple A Murder Is Announced Part 2 (1997 UK VHS)
+[SERIES] 1889 | 1h30 | citizen-smith-the-partys-over-1991-uk-vhs | Citizen Smith The Party's Over (1991 UK VHS)
+[SERIES] 1887 | 1h23 | open-all-hours-1990-uk-vhs | Open All Hours (1990 UK VHS)
 [LONG] 1887 | 7h06 | the-lenny-henry-show-1987-88-sitcom | The Lenny Henry Show (1987–88 incarnation, as a sitcom - all 12 eps
-1884 | 1h34 | tweenies-everybody-panto-2002-uk-vhs | Tweenies Everybody Panto (2002 UK VHS)
+[SERIES] 1884 | 1h34 | tweenies-everybody-panto-2002-uk-vhs | Tweenies Everybody Panto (2002 UK VHS)
 [SERIES] 1881 | 1h27 | walking-with-beasts-the-complete-series-tape-one-2001-uk-vhs | Walking With Beasts The Complete Series Tape One (2001 UK VHS)
 [SERIES] 1877 | 1h00 | balamory-jump-with-josie-uk-dvd-2005 | Balamory Jump With Josie (UK DVD 2005)
-1876 | 1h30 | the-six-wives-of-henry-viii-catherine-of-aragon-1989-uk-vhs | The Six Wives Of Henry VIII Catherine Of Aragon (1989 UK VHS)
+[SERIES] 1876 | 1h30 | the-six-wives-of-henry-viii-catherine-of-aragon-1989-uk-vhs | The Six Wives Of Henry VIII Catherine Of Aragon (1989 UK VHS)
 [LONG] 1874 | 16h30 | Newsnight2018 | Newsnight - 2018
 1868 | 36m | BBC_Top_of_the_Pops_1979_09_06 | BBC Top of the Pops 1979-09-06
 1865 | 35m | BBC_Top_of_the_Pops_1979_05_10 | BBC Top of the Pops 1979-05-10
-1864 | 1h32 | fawlty-towers-the-kipper-and-the-corpse-vhs-uk-full-tapes-1984-version | Fawlty Towers The Kipper And The Corpse (1984 UK VHS)
+[SERIES] 1864 | 1h32 | fawlty-towers-the-kipper-and-the-corpse-vhs-uk-full-tapes-1984-version | Fawlty Towers The Kipper And The Corpse (1984 UK VHS)
 [LONG] 1862 | 15h23 | mostannoyingpeoplebbc3_1 | The Most Annoying People 2007/08/10/11 -- BBC Three Lost Media
-1852 | 1h00 | vid-20221010-100327 | Spider! (1992 UK VHS)
+[SERIES] 1852 | 1h00 | vid-20221010-100327 | Spider! (1992 UK VHS)
 1851 | 34m | BBC_Top_of_the_Pops_1979_02_08 | BBC Top of the Pops 1979-02-08
-1849 | 1h30 | dads-army-the-deadly-attachment-1990-uk-vhs | Dad's Army The Deadly Attachment (1990 UK VHS)
-1849 | 1h28 | the-complete-bottom-series-one-part-two-1994-uk-vhs | The Complete Bottom Series One Part Two (1994 UK VHS)
+[SERIES] 1849 | 1h30 | dads-army-the-deadly-attachment-1990-uk-vhs | Dad's Army The Deadly Attachment (1990 UK VHS)
+[SERIES] 1849 | 1h28 | the-complete-bottom-series-one-part-two-1994-uk-vhs | The Complete Bottom Series One Part Two (1994 UK VHS)
 1848 | 35m | BBC_Top_of_the_Pops_1979_10_04 | BBC Top of the Pops 1979-10-04
-1843 | 1h34 | vid-20230308-145802 | 'Allo 'Allo: The Early Years - Volume One (1996 UK VHS)
+[SERIES] 1843 | 1h34 | vid-20230308-145802 | 'Allo 'Allo: The Early Years - Volume One (1996 UK VHS)
 [SERIES] 1841 | 2h03 | rex-the-runt-the-complete-series-1-2001-uk-vhs | Rex The Runt The Complete Series 1 (2001 UK VHS)
-1820 | 2h56 | vid-20220414-144650 | The Complete One Foot in the Grave: Series One (1994 UK VHS)
-[LONG] 1819 | 3h13 | pole-to-pole-with-michael-palin-part-one-1992-uk-vhs | Pole To Pole With Michael Palin Part One (1992 UK VHS)
-1818 | 1h06 | video.-guru-20201107-124345274 | BBC Children's Brilliant Favourites (UK VHS 1999)
-[LONG] 1814 | 3h06 | bbc-shakespeare-king-lear-1988-uk-vhs | BBC Shakespeare King Lear (1988 UK VHS)
+[SERIES] 1820 | 2h56 | vid-20220414-144650 | The Complete One Foot in the Grave: Series One (1994 UK VHS)
+[SERIES,LONG] 1819 | 3h13 | pole-to-pole-with-michael-palin-part-one-1992-uk-vhs | Pole To Pole With Michael Palin Part One (1992 UK VHS)
+[SERIES] 1818 | 1h06 | video.-guru-20201107-124345274 | BBC Children's Brilliant Favourites (UK VHS 1999)
+[SERIES,LONG] 1814 | 3h06 | bbc-shakespeare-king-lear-1988-uk-vhs | BBC Shakespeare King Lear (1988 UK VHS)
 1807 | 37m | BBC_Top_of_the_Pops_1979_03_15 | BBC Top of the Pops 1979-03-15
 1802 | 1h29 | doctor-who-the-hartnell-years-bbc-vhs | Doctor Who The Hartnell Years bbc Vhs
-[LONG] 1801 | 4h13 | vid-20230118-130718 | The Complete Match of the Day: 60s, 70s and 80s (1992 UK VHS)
+[SERIES,LONG] 1801 | 4h13 | vid-20230118-130718 | The Complete Match of the Day: 60s, 70s and 80s (1992 UK VHS)
 1799 | 1h29 | doctor-who-the-war-games-in-colour | Doctor Who The War Games In Colour
-1789 | 1h39 | vid-20220421-144739 | Harry Enfield and Chums 1997 (1996 UK VHS)
-1788 | 1h05 | teletubbies-big-hug-1999-uk-vhs | Teletubbies Big Hug (1999 UK VHS)
-1787 | 59m | BillAndBenFlowerPotMen1989UKVHS | Bill and Ben Flower Pot Men (1989 UK VHS)
-[JUNK] 1782 | 1h14 | vid-20220312-145704 | Naked Video 2 (1991 UK VHS)
-1761 | 2h41 | the-tenant-of-wildfell-hall-1996-uk-vhs | The Tenant Of Wildfell Hall (1996 UK VHS)
-1761 | 2h56 | vid-20250421-090429 | The Complete Blackadder Goes Forth: The Historic Fourth Series (1992 UK VHS)
+[SERIES] 1789 | 1h39 | vid-20220421-144739 | Harry Enfield and Chums 1997 (1996 UK VHS)
+[SERIES] 1788 | 1h05 | teletubbies-big-hug-1999-uk-vhs | Teletubbies Big Hug (1999 UK VHS)
+[SERIES] 1787 | 59m | BillAndBenFlowerPotMen1989UKVHS | Bill and Ben Flower Pot Men (1989 UK VHS)
+[JUNK,SERIES] 1782 | 1h14 | vid-20220312-145704 | Naked Video 2 (1991 UK VHS)
+[SERIES] 1761 | 2h41 | the-tenant-of-wildfell-hall-1996-uk-vhs | The Tenant Of Wildfell Hall (1996 UK VHS)
+[SERIES] 1761 | 2h56 | vid-20250421-090429 | The Complete Blackadder Goes Forth: The Historic Fourth Series (1992 UK VHS)
 1758 | 39m | BBC_Top_of_the_Pops_1979_03_09 | BBC Top of the Pops 1979-03-09
-1748 | 52m | agatha-christies-miss-marple-the-body-in-the-library-part-2-1997-uk-vhs | Agatha Christie's Miss Marple The Body In The Library Part 2 (1997 UK VHS)
+[SERIES] 1748 | 52m | agatha-christies-miss-marple-the-body-in-the-library-part-2-1997-uk-vhs | Agatha Christie's Miss Marple The Body In The Library Part 2 (1997 UK VHS)
+1743 | 15m | nick-jr.-uk-rainbow-episode | Nick Jr. UK (Nick Jr. Classics): Rainbow Episode
 1737 | 35m | BBC_Top_of_the_Pops_1979_02_15 | BBC Top of the Pops 1979-02-15
-1719 | 53m | BBCV6984 | Noddy's Bouncing Ball and other stories (2000 UK VHS)
+[SERIES] 1719 | 53m | BBCV6984 | Noddy's Bouncing Ball and other stories (2000 UK VHS)
 [LONG] 1718 | 11h10 | DoctorWhoT5 | Doctor Who - Temporada 5 [DUAL]
+[SERIES,LONG] 1718 | 10h09 | episode-1-welcome-to-the-future-the-future-is-wild-2002 | The Future Is Willd: Complete series + Animal Planet Version
 1715 | 2h57 | vhs-tape-two-episodes-of-battlestar-galactica-wmfe-great-railway-journeys-of-the | VHS Tape - Two Episodes of Battlestar Galactica - WMFE - Great Railway Journeys of the Wor
 1711 | 2h54 | the-bbc-comedy-collection-vhs-uk-1999 | The BBC Comedy Collection VHS UK (1999)
 1702 | 1h58 | bbc-animal-crime-scene-ep-4-of-5-african-assassin-1-sept-2005 | BBC Animal Crime Scene (David Attenborough) (2005)
 [LONG] 1699 | 10h42 | the-peter-principle-series | The Boss / The Peter Principle (1995-2000) UK sitcom
 [LONG] 1691 | 16h40 | DoctorWhoTemp4Dual | Doctor Who - Temporada 4 [DUAL]
-1690 | 1h08 | tweenies-songs-and-surprises-2001-uk-vhs | Tweenies Songs And Surprises (2001 UK VHS)
 1687 | 32m | youtube-saxhV4gzm5c | Out of the Trees (1975), by Graham Chapman & Douglas Adams
 1681 | 2h30 | count-dracula-1977 | Count Dracula (1977)
 1679 | 2h56 | ghosts-in-the-machine-2009 | Ghosts in the Machine (2009)
-1672 | 59m | AndyPandy1988UKVHS | Andy Pandy (1988 UK VHS)
+[SERIES] 1672 | 59m | AndyPandy1988UKVHS | Andy Pandy (1988 UK VHS)
 1670 | 2h54 | bbc-heavenly-bodies-ep-1-of-6-the-moon-22-jan-1995 | BBC Heavenly Bodies (with Peter Davison) (1995)
-[LONG] 1670 | 3h38 | bbcv-5984b_202007 | The Final Cut (1997 UK VHS)
-1667 | 1h14 | hotel-du-lac-1988-uk-vhs | Hotel Du Lac (1988 UK VHS)
+[SERIES,LONG] 1670 | 3h38 | bbcv-5984b_202007 | The Final Cut (1997 UK VHS)
+[SERIES] 1667 | 1h14 | hotel-du-lac-1988-uk-vhs | Hotel Du Lac (1988 UK VHS)
 [SERIES] 1665 | 14m | holiday-reps-s-01-e-02-20th-november-1997-uk-horizons-repeat | Holiday Reps - S01E02 - 20th November 1997 (UK Horizons repeat)
 [SERIES] 1663 | 1h55 | teletubbies-here-come-the-teletubbies-and-dance-with-the-teletubbies-uk-dvd-2000 | Teletubbies, Here come the Teletubbies and Dance with the Teletubbies (UK DVD 2000)
-1658 | 2h42 | bbc-shakespeare-julius-ceaser-1990-uk-vhs | BBC Shakespeare - Julius Caesar (1990 UK VHS)
-1658 | 1h29 | red-dwarf-1-byte-02-confidence-paranoia-full-uk-vhs-tape-1993 | Red Dwarf I: Byte Two - Confidence & Paranoia (1993 UK VHS)
+[SERIES] 1658 | 2h42 | bbc-shakespeare-julius-ceaser-1990-uk-vhs | BBC Shakespeare - Julius Caesar (1990 UK VHS)
+[SERIES] 1658 | 1h29 | red-dwarf-1-byte-02-confidence-paranoia-full-uk-vhs-tape-1993 | Red Dwarf I: Byte Two - Confidence & Paranoia (1993 UK VHS)
 1658 | 3h00 | the-bbc-shakespeare-macbeth-1988-pal-vhs | The BBC Shakespeare: Macbeth (1988) (PAL VHS)
 [SERIES] 1650 | 59m | balamory-musical-stories-uk-dvd-2005-720p | Balamory, Musical Stories (UK DVD 2005)
-1649 | 2h05 | vid-20230131-103458 | Only Fools and Horses: The Second Time Around (1991 UK VHS)
-1647 | 49m | vid-20230410-141738 | Camberwick Green 1: Mickey Murphy The Baker (1989 UK VHS)
-[JUNK] 1640 | 1h28 | are-you-being-served-dear-sexy-knickers-1991-uk-vhs | Are You Being Served Dear Sexy Knickers (1991 UK VHS)
+[SERIES] 1649 | 2h05 | vid-20230131-103458 | Only Fools and Horses: The Second Time Around (1991 UK VHS)
+[SERIES] 1647 | 49m | vid-20230410-141738 | Camberwick Green 1: Mickey Murphy The Baker (1989 UK VHS)
+[JUNK,SERIES] 1640 | 1h28 | are-you-being-served-dear-sexy-knickers-1991-uk-vhs | Are You Being Served Dear Sexy Knickers (1991 UK VHS)
 [LONG] 1636 | 3h35 | videoplayback_20180521_1449 | BBC VHS
-1631 | 2h47 | vid-20231029-110559 | The Borrowers: Series One (1993 UK VHS)
+[SERIES] 1631 | 2h47 | vid-20231029-110559 | The Borrowers: Series One (1993 UK VHS)
 [SERIES] 1629 | 1h18 | balamory-mysteries-with-pc-plum-uk-dvd-2003 | Balamory, Mysteries With PC Plum (UK DVD 2003)
 [LONG] 1626 | 8h33 | monkey-dust-s-02e-06.ws.divx | Monkey Dust
-1624 | 57m | the-magic-roundabout-1989-uk-vhs | The Magic Roundabout (1989 UK VHS)
+[SERIES] 1624 | 57m | the-magic-roundabout-1989-uk-vhs | The Magic Roundabout (1989 UK VHS)
 [LONG] 1623 | 3h14 | falling-for-a-dancer-1998-episode-1 | Falling For A Dancer 1998
 [SERIES,LONG] 1623 | 3h21 | quatermass-ii-1955-episode-2-colorized-576p-sd | Quatermass II - Complete Season 1 (colorized) (BBC Sci-fi Series, 1955, sci-fi, imdb score
 1622 | 1h55 | hunters-in-the-wild-ep-3-the-company-of-killers-anthony-hopkins-1993 | BBC Hunters In The Wild (1993)
-1620 | 1h41 | the-best-of-the-lenny-henry-show-1990-uk-vhs | The Best Of The Lenny Henry Show (1990 UK VHS)
+[SERIES] 1620 | 1h41 | the-best-of-the-lenny-henry-show-1990-uk-vhs | The Best Of The Lenny Henry Show (1990 UK VHS)
 1617 | 2h52 | doctor-who-ambassadors-of-death | Doctor Who - The Ambassadors of Death
-1613 | 1h31 | tricks-tapes-only-fools-and-horses-series-two-part-one-full-vhs | (Tricks Tapes) Only Fools And Horses - Series Two Part One - Full VHS
+[SERIES] 1613 | 1h31 | tricks-tapes-only-fools-and-horses-series-two-part-one-full-vhs | (Tricks Tapes) Only Fools And Horses - Series Two Part One - Full VHS
 1608 | 1h29 | antigone-at-the-barbican-2015 | Antigone At The Barbican (2015)
-1596 | 1h43 | porridge-no-way-out-1997-uk-vhs | Porridge No Way Out (1997 UK VHS)
-1594 | 1h59 | blakes-7-orac-1986-uk-vhs | Blake's 7 Orac (1986 UK VHS)
+[SERIES] 1596 | 1h43 | porridge-no-way-out-1997-uk-vhs | Porridge No Way Out (1997 UK VHS)
+[SERIES] 1594 | 1h59 | blakes-7-orac-1986-uk-vhs | Blake's 7 Orac (1986 UK VHS)
 [JUNK] 1594 | 21m | redlightzone-lesbiansunclothed-1995-channel4 | Red Light Zone " Lesbians Unclothed" 1995? Channel 4 (missing Start)( Tape 35)
 1593 | 1h00 | bbc-child-of-our-time-2005-episode-1 | BBC ONE: Child Of Our Time - State of Play
-1589 | 1h31 | the-six-wives-of-henry-viii-jane-seymour-1989-uk-vhs | The Six Wives Of Henry VIII Jane Seymour (1989 UK VHS)
-1583 | 1h16 | TheVeryBestOfWatchWithMother1993UKVHS | The Very Best of Watch With Mother (1993 UK VHS)
-1581 | 1h30 | all-creatures-great-and-small-the-homecoming-1991-uk-vhs | All Creatures Great And Small The Homecoming (1991 UK VHS)
+[SERIES] 1589 | 1h31 | the-six-wives-of-henry-viii-jane-seymour-1989-uk-vhs | The Six Wives Of Henry VIII Jane Seymour (1989 UK VHS)
+[SERIES] 1583 | 1h16 | TheVeryBestOfWatchWithMother1993UKVHS | The Very Best of Watch With Mother (1993 UK VHS)
+[SERIES] 1581 | 1h30 | all-creatures-great-and-small-the-homecoming-1991-uk-vhs | All Creatures Great And Small The Homecoming (1991 UK VHS)
 [SERIES] 1581 | 1h41 | tweenies-ready-to-play-song-time-uk-dvd-2000_202511 | Tweenies, Ready To Play & Song Time (UK DVD 2000)
 [LONG] 1580 | 9h50 | survivors-series-3 | Survivors - Series 3
-1578 | 55m | vid-20220314-180054 | Red Dwarf: Smeg Outs (1995 UK VHS)
+1579 | 1h06 | img-4718 | My Little Pony Fan Est 2004 VHS Reviews Episode 15 Ready to play with the tweenies
+[SERIES] 1578 | 55m | vid-20220314-180054 | Red Dwarf: Smeg Outs (1995 UK VHS)
 [LONG] 1572 | 7h23 | speaking-our-language-ep-08-telling-the-time | BBC - Speaking Our Language [Scottish Gaelic] (1993)
 1564 | 2h24 | 7.-dirty-work-and-a-close-shave | Thomas & Friends Series 2 Original Master Reconstruction (UK, 1986 SL/VC/ITV) (HAPPY 1ST Y
 [SERIES,LONG] 1564 | 6h41 | out-of-the-unknown-1969-s-3e-3-in-color-sd | Out of the Unknown - Seasons 3 and 4 (incomplete) (in color) (1969-1971, BBC, sci-fi)
-1561 | 2h44 | bbc-shakespeare-henry-v-1990-uk-vhs | BBC Shakespeare Henry V (1990 UK VHS)
+[SERIES] 1561 | 2h44 | bbc-shakespeare-henry-v-1990-uk-vhs | BBC Shakespeare Henry V (1990 UK VHS)
 [SERIES] 1555 | 2h53 | vid-20230901-150148 | The Smell of Reeves and Mortimer: The Complete Series Two (1996 UK VHS)
 1554 | 5m | doctorwhothegunfightersomnibus30thofjuly1988 | Doctor Who - The Gunfighters Omnibus
 [LONG] 1548 | 12h43 | comics-britannia-season-2007 | Comics Britannia Season (BBC Four, 2007)
 [SERIES] 1548 | 2h10 | video.-guru-20210106-123940984 | BBC Children's Best Friends (UK VHS/DVD 2005)
 [LONG] 1545 | 3h03 | sitcoms-from-the-bbc-vhs-uk-1994 | Sitcoms From The BBC VHS UK (1994)
-1545 | 1h43 | vid-20230219-153850 | I'm Alan Partridge: Basic Alan (1998 UK VHS)
-1544 | 1h26 | blackadder-the-third-sense-and-senility-1988-uk-vhs | Blackadder The Third Sense And Senility (1988 UK VHS)
+[SERIES] 1545 | 1h43 | vid-20230219-153850 | I'm Alan Partridge: Basic Alan (1998 UK VHS)
+[SERIES] 1544 | 1h26 | blackadder-the-third-sense-and-senility-1988-uk-vhs | Blackadder The Third Sense And Senility (1988 UK VHS)
 [SERIES] 1543 | 1h31 | the-fall-and-rise-of-reginald-perrin-the-complete-series-one-tape-one-1997-uk-vhs | The Fall And Rise Of Reginald Perrin The Complete Series One Tape One (1997 UK VHS)
-[LONG] 1542 | 8h44 | the-africans | The Africans: A Triple Heritage ★ Full BBC and PBS Series with MKV and Subtitles and Book
-1541 | 41m | vid-20230608-110202 | Noddy 3: Noddy and the Milkman (1993 UK VHS)
-1540 | 2h27 | the-golden-years-of-tv-comedy-1971-1996-uk-vhs | The Golden Years Of TV Comedy 1971 (1996 UK VHS)
+[SERIES,LONG] 1542 | 8h44 | the-africans | The Africans: A Triple Heritage ★ Full BBC and PBS Series with MKV and Subtitles and Book
+[SERIES] 1541 | 41m | vid-20230608-110202 | Noddy 3: Noddy and the Milkman (1993 UK VHS)
+[SERIES] 1540 | 2h27 | the-golden-years-of-tv-comedy-1971-1996-uk-vhs | The Golden Years Of TV Comedy 1971 (1996 UK VHS)
 [SERIES] 1536 | 1h38 | tweenies-lets-all-make-music-uk-dvd-2004 | Tweenies, Let's All Make Music (UK DVD 2004)
 [SERIES,LONG] 1535 | 5h14 | iPod-Doctor-Who-1963-S1 | Doctor Who (1963) S01E1-13 (VHS) | iPod Classic Formatted
-1530 | 1h38 | playdays2on1daysonthemovedaysbytheseacompletevhs | Playdays: 2 On 1 - Days On The Move/Days By The Sea (1997 UK VHS)
+[SERIES] 1530 | 1h38 | playdays2on1daysonthemovedaysbytheseacompletevhs | Playdays: 2 On 1 - Days On The Move/Days By The Sea (1997 UK VHS)
 1529 | 23m | doctor-who-dimensions-in-time-3-d-sbs-cross-eye | Doctor Who: Dimensions In Time 3D — Full with Extras (Pulfrich Conversion to Full SBS • 4:
-[LONG] 1525 | 6h00 | vid-20220909-090118 | The Trials of Life (1991 UK VHS)
-1524 | 1h00 | 02.-curse-of-fatal-death-part-2 | Doctor Who: Curse of Fatal Death: Full VHS
-1521 | 1h31 | up-pompeii-the-legacy-1991-uk-vhs | Up Pompeii The Legacy (1991 UK VHS)
+[SERIES,LONG] 1525 | 6h00 | vid-20220909-090118 | The Trials of Life (1991 UK VHS)
+[SERIES] 1524 | 1h00 | 02.-curse-of-fatal-death-part-2 | Doctor Who: Curse of Fatal Death: Full VHS
+[SERIES] 1521 | 1h31 | up-pompeii-the-legacy-1991-uk-vhs | Up Pompeii The Legacy (1991 UK VHS)
 1517 | 59m | ivor-the-engine-and-the-dragons-vhs | Ivor The Engine And The Dragons VHS
 1502 | 2h23 | 1.-thomas-and-gorden-and-edward-and-gorden | Thomas & Friends Series 1 Original Master Reconstruction (UK, 1984/85 Guild/VC/ITV) (HAPPY
 1493 | 28m | boyonaskateboard | Boy on a skateboard
 1487 | 1h29 | paula-rego-secrets-and-stories-2017-bbc | Paula Rego, Secrets & Stories 2017 BBC
 1487 | 2h56 | the-very-best-of-bbc-comedy-tape-two-vhs-uk-1994 | The Very Best Of BBC Comedy : Tape Two VHS UK (1994)
-[LONG] 1485 | 3h45 | vid-20240316-105942 | Walking With Dinosaurs (1999 UK VHS)
-1471 | 1h30 | vid-20230921-162341 | Absolutely Fabulous: Hospital (1994 UK VHS)
+[SERIES,LONG] 1485 | 3h45 | vid-20240316-105942 | Walking With Dinosaurs (1999 UK VHS)
+[SERIES] 1471 | 1h30 | vid-20230921-162341 | Absolutely Fabulous: Hospital (1994 UK VHS)
 1468 | 1h27 | bbc-talk-spanish-vc-1a | BBC - Talk Spanish (1998)
 [SERIES] 1468 | 1h58 | teletubbies-2-on-1-uk-dvd-2000 | Teletubbies, Here come the Teletubbies and Dance with the Teletubbies (UK DVD 2000)
-[LONG] 1466 | 6h35 | vid-20231111-123833 | The Planets (1999 UK VHS)
-1465 | 1h27 | red-dwarf-2-byte-01-kryten-1992-uk-vhs | Red Dwarf II: Byte One - Kryten (1992 UK VHS)
+[SERIES,LONG] 1466 | 6h35 | vid-20231111-123833 | The Planets (1999 UK VHS)
+[SERIES] 1465 | 1h27 | red-dwarf-2-byte-01-kryten-1992-uk-vhs | Red Dwarf II: Byte One - Kryten (1992 UK VHS)
 1456 | 2h04 | vhs-tape-1999-kdfw-24-kera-two-episodes-of-robot-wars-ktvt-the-score | VHS Tape - 1999 - KDFW - 24 - KERA - Two Episodes of Robot Wars - KTVT - The Score
 1455 | 1h00 | DolphinsCloseEncounters | Dolphins : Close Encounters
-1452 | 1h06 | the-official-granada-tv-manchester-time-capsule-1999-uk-vhs | The Official Granada TV Manchester Time Capsule (1999 UK VHS)
-1451 | 1h30 | vid-20240301-142424 | The Tony Ferrino Phenomenon (1997 UK VHS)
-1446 | 1h39 | vid-20230302-132402 | Up Pompeii: Vestal Virgins (1991 UK VHS)
+[SERIES] 1452 | 1h06 | the-official-granada-tv-manchester-time-capsule-1999-uk-vhs | The Official Granada TV Manchester Time Capsule (1999 UK VHS)
+[SERIES] 1451 | 1h30 | vid-20240301-142424 | The Tony Ferrino Phenomenon (1997 UK VHS)
+[SERIES] 1446 | 1h39 | vid-20230302-132402 | Up Pompeii: Vestal Virgins (1991 UK VHS)
 1445 | 1h06 | s-01-e-01-contact | S01E01 Contact
-1442 | 36m | the-first-snow-of-winter-1998-uk-vhs | The First Snow Of Winter (1998 UK VHS)
+[SERIES] 1442 | 36m | the-first-snow-of-winter-1998-uk-vhs | The First Snow Of Winter (1998 UK VHS)
+1441 | 2h03 | img-6673_202212 | My Little Pony Fan Est 2004 VHS Reviews Episode 19 Tweenies Merry Tweenie Christmas
 1439 | 58m | Sharon-and-Ozzy-Osbourne-Coming-Home-Documentary-BBC | Sharon and Ozzy Osbourne : Coming Home Documentary (BBC)
 1438 | 1h02 | 10-basic-tape-1 | How To Use Your Computer - Basic BBC Micro Computer - Tape 1 (1983) Full Video
 1437 | 2h17 | aliens-in-the-family-1987 | Aliens In The Family (1987, BBC)
-1434 | 1h10 | WatchWithMotherTheNextGenerationVHS1989 | Watch With Mother: The Next Generation (1989 UK VHS)
-1429 | 2h00 | barney-bbcv-4272-1989-uk-vhs | Barney Gets Into Mischief (BBCV 4272) 1989 UK VHS
+[SERIES] 1434 | 1h10 | WatchWithMotherTheNextGenerationVHS1989 | Watch With Mother: The Next Generation (1989 UK VHS)
+[SERIES] 1429 | 2h00 | barney-bbcv-4272-1989-uk-vhs | Barney Gets Into Mischief (BBCV 4272) 1989 UK VHS
 [LONG] 1425 | 5h36 | vhs-tape-kcet-bob-marley-and-the-wailers-the-jimi-hendrix-experience-american-la | VHS Tape - KCET - Bob Marley and the Wailers, The Jimi Hendrix Experience American Landing
 1424 | 2h53 | incredible-journeys-ep-4-of-6-a-butterflys-relay-andrew-sachs-jan-1997 | BBC Incredible Journeys (narrated by Andrew Sachs) (1997)
-1420 | 1h17 | WatchWithMother21989UKVHS | Watch With Mother 2 (1989 UK VHS)
-1419 | 2h28 | the-very-best-of-only-fools-and-horses-tea-for-three | The Very Best Of Only Fools And Horses - Tea For Three (1992 VHS)
+[SERIES] 1420 | 1h17 | WatchWithMother21989UKVHS | Watch With Mother 2 (1989 UK VHS)
+[SERIES] 1419 | 2h28 | the-very-best-of-only-fools-and-horses-tea-for-three | The Very Best Of Only Fools And Horses - Tea For Three (1992 VHS)
 1416 | 2h11 | itv1-2002-space-jam-vhs | ITV1 Tyne Tees 29/12/2002 | Space Jam (1996), Coronation Street | Channel 4 12/2002 | Ivor
 [LONG] 1415 | 7h11 | the-funeral-of-princess-diana-6th-september-1997 | The Funeral Of Princess Diana 6th September 1997 (7 Hours Of News Footage By ITV News)
-1415 | 2h52 | vid-20220518-144411 | The Complete Last of the Summer Wine: Series One (1993 UK VHS)
-1409 | 42m | CaptainPugwash2TheFlyingBuccaneer1991UKVHS | Captain Pugwash 2: The Flying Buccaneer (1991 UK VHS)
+[SERIES] 1415 | 2h52 | vid-20220518-144411 | The Complete Last of the Summer Wine: Series One (1993 UK VHS)
+[SERIES] 1409 | 42m | CaptainPugwash2TheFlyingBuccaneer1991UKVHS | Captain Pugwash 2: The Flying Buccaneer (1991 UK VHS)
 [LONG] 1409 | 11h51 | mongrels-2010 | Mongrels (2010)
-1407 | 1h31 | hi-de-hi-1988-uk-vhs_202204 | Hi De Hi (1988 UK VHS)
+[SERIES] 1407 | 1h31 | hi-de-hi-1988-uk-vhs_202204 | Hi De Hi (1988 UK VHS)
 [SERIES] 1404 | 59m | balamory-rain-or-shine-uk-dvd-2005 | Balamory, Rain Or Shine (UK DVD 2005)
-1403 | 1h44 | shoestring-1991-uk-vhs | Shoestring (1991 UK VHS)
-1402 | 1h31 | vid-20220331-174125 | The Fast Show (1995 UK VHS)
-1394 | 2h00 | ballet-shoes-1989-uk-vhs | Ballet Shoes (1989 UK VHS)
+[SERIES] 1403 | 1h44 | shoestring-1991-uk-vhs | Shoestring (1991 UK VHS)
+[SERIES] 1402 | 1h31 | vid-20220331-174125 | The Fast Show (1995 UK VHS)
+[SERIES] 1394 | 2h00 | ballet-shoes-1989-uk-vhs | Ballet Shoes (1989 UK VHS)
 [SERIES] 1394 | 1h37 | wallace-gromit-3-cracking-adventures-uk-dvd-2000 | Wallace & Gromit, 3 Cracking Adventures! (UK DVD 2000)
 1393 | 25m | Secret_Life_Of_Machines_201 | Secret Life Of Machines 201: The Car
-1390 | 51m | tweenies-colours-are-magic-2001-uk-vhs | Tweenies Colours Are Magic (2001 UK VHS)
-1385 | 1h29 | blackadder-the-third-dish-and-dishonesty-1988-uk-vhs | Blackadder The Third Dish And Dishonesty (1988 UK VHS)
+[SERIES] 1390 | 51m | tweenies-colours-are-magic-2001-uk-vhs | Tweenies Colours Are Magic (2001 UK VHS)
+[SERIES] 1385 | 1h29 | blackadder-the-third-dish-and-dishonesty-1988-uk-vhs | Blackadder The Third Dish And Dishonesty (1988 UK VHS)
 1382 | 56m | glastonbury-2024-two-door-cinema-club | Glastonbury 2024 - Two Door Cinema Club
-1379 | 2h40 | vid-20230101-143313 | Little Lord Fauntleroy (1995 UK VHS)
-1377 | 1h29 | yes-prime-minister-official-secrets-1991-uk-vhs | Yes Prime Minister Official Secrets (1991 UK VHS)
+[SERIES] 1379 | 2h40 | vid-20230101-143313 | Little Lord Fauntleroy (1995 UK VHS)
+[SERIES] 1377 | 1h29 | yes-prime-minister-official-secrets-1991-uk-vhs | Yes Prime Minister Official Secrets (1991 UK VHS)
 [LONG] 1373 | 3h55 | east-enders-1987-08-04-pdtv.x-264-ss | EastEnders August 1987
 1372 | 27m | wkrp-in-cincinnati-with-ad-breaks | WKRP In Cincinnati Season 2 Episode 8 “The Patter Of Little Feet”, Thames Television (UK) 
-1370 | 1h34 | vid-20230128-090302 | Dave Allen (1994 UK VHS)
-1366 | 54m | the-good-life-1989-uk-vhs-reissue | The Good Life (1989 UK VHS Reissue)
+[SERIES] 1370 | 1h34 | vid-20230128-090302 | Dave Allen (1994 UK VHS)
+[SERIES] 1366 | 54m | the-good-life-1989-uk-vhs-reissue | The Good Life (1989 UK VHS Reissue)
 [LONG] 1362 | 3h13 | logo-evolution-01-universal-pictures-1914-present | Redlion517's Logo Evolution (More Complete)
 1355 | 34m | 2020-12-05-20-13-33 | Eyewitness Bird [1994]
 [LONG] 1349 | 10h05 | rarer-official-and-unofficial-doctor-who | Rarer Doctor Who Media (Official & Unofficial)
-1345 | 1h38 | bbc-shakespeare-hamlet-prince-of-denmark-part-2-1990-uk-vhs | BBC Shakespeare Hamlet Prince Of Denmark Part 2 (1990 UK VHS)
-1345 | 1h31 | silas-marner-1988-uk-vhs | Silas Marner (1988 UK VHS)
+[SERIES] 1345 | 1h38 | bbc-shakespeare-hamlet-prince-of-denmark-part-2-1990-uk-vhs | BBC Shakespeare Hamlet Prince Of Denmark Part 2 (1990 UK VHS)
+[SERIES] 1345 | 1h31 | silas-marner-1988-uk-vhs | Silas Marner (1988 UK VHS)
 1341 | 1h26 | the-whale-bbc-animal-planet | The Whale (2013 TV film)
-1341 | 56m | vid-20230726-095757 | Harry Enfield Presents Kevin's Guide to Being a Teenager (2000 UK VHS)
-1339 | 1h29 | shadowlands-1987-uk-vhs | Shadowlands (1987 UK VHS)
-[LONG] 1337 | 6h08 | AprilSpring1998ShowsTape | Blank VHS Tape: Pathfinder (Mars) - Switch Movie, Merlin (1998)
-1334 | 1h28 | the-six-wives-of-henry-viii-catherine-parr-1989-uk-vhs | The Six Wives Of Henry VIII Catherine Parr (1989 UK VHS)
-1327 | 2h40 | the-best-of-some-mothers-do-ave-em-1995-uk-vhs | The Best Of Some Mother's Do Ave Em (1995 UK VHS)
+[SERIES] 1341 | 56m | vid-20230726-095757 | Harry Enfield Presents Kevin's Guide to Being a Teenager (2000 UK VHS)
+[SERIES] 1339 | 1h29 | shadowlands-1987-uk-vhs | Shadowlands (1987 UK VHS)
+[SERIES,LONG] 1337 | 6h08 | AprilSpring1998ShowsTape | Blank VHS Tape: Pathfinder (Mars) - Switch Movie, Merlin (1998)
+[SERIES] 1334 | 1h28 | the-six-wives-of-henry-viii-catherine-parr-1989-uk-vhs | The Six Wives Of Henry VIII Catherine Parr (1989 UK VHS)
+[SERIES] 1327 | 2h40 | the-best-of-some-mothers-do-ave-em-1995-uk-vhs | The Best Of Some Mother's Do Ave Em (1995 UK VHS)
 1324 | 1h52 | 20040406-1340-channel4-wuthering-heights-1939 | [2004-04-06] Wuthering Heights (1939) [Channel 4 (UK)] [Teletext Included]
-1324 | 41m | screeny-movie-19-apr-2021-at-18.26.54 | Kevin Turvey: The Man Behind the Green Door (1993 UK VHS)
+[SERIES] 1324 | 41m | screeny-movie-19-apr-2021-at-18.26.54 | Kevin Turvey: The Man Behind the Green Door (1993 UK VHS)
 1321 | 1h10 | edinburgh-military-tattoo-2000 | Edinburgh Military Tattoo 2000
-1321 | 1h28 | some-mothers-do-ave-em-have-a-break-take-a-husband-full-uk-vhs-tape | Some Mother's Do 'Ave Em Have A Break Take A Husband (1991 UK VHS)
+[SERIES] 1321 | 1h28 | some-mothers-do-ave-em-have-a-break-take-a-husband-full-uk-vhs-tape | Some Mother's Do 'Ave Em Have A Break Take A Husband (1991 UK VHS)
 1315 | 1h36 | vlc-record-2024-07-24-15h57m47s-dvd____E__- | My Beautiful Laundrette VHS (1986) (USA)
 1305 | 2h08 | uncle-vanya-1970 | Uncle Vanya (1970) BBC Play of the Month
-1302 | 2h30 | the-bestest-bbc-childrens-video-ever-1996-uk-vhs | The Bestest BBC Children's Video Ever! UK VHS (1996)
+[SERIES] 1302 | 2h30 | the-bestest-bbc-childrens-video-ever-1996-uk-vhs | The Bestest BBC Children's Video Ever! UK VHS (1996)
 [SERIES,LONG] 1302 | 3h34 | vid-20220502-091516 | The Fall and Rise of Reginald Perrin: The Complete Series One (1997 UK VHS)
 [LONG] 1299 | 17h44 | wolf-hall-the-mirror-and-the-light-s-02-e-01-wreckage-1 | 𝓦𝓸𝓵𝓯 𝓗𝓪𝓵𝓵
-1298 | 1h29 | blackadder-2-parte-the-seconde-1989-uk-vhs | Blackadder 2 Parte The Seconde (1989 UK VHS)
-1298 | 1h29 | the-saga-of-noggin-the-nog-the-omruds-and-the-firecake-1991-uk-vhs | The Saga Of Noggin The Nog - The Omruds And The Firecake (1991 UK VHS)
-1287 | 41m | vid-20230608-101746 | Noddy 2: Noddy and the Kite (1993 UK VHS)
-1283 | 1h22 | the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-part-2-1990-uk-vhs | The Chronicles Of Narnia The Lion, The Witch And The Wardrobe Part 2 (1990 UK VHS)
-1280 | 1h30 | vid-20230531-144433 | Only Fools and Horses: Strained Relations (1997 UK VHS)
-1271 | 1h34 | blinky-bill-the-movie-1994-uk-vhs | Blinky Bill The Movie (1994 UK VHS)
+[SERIES] 1298 | 1h29 | blackadder-2-parte-the-seconde-1989-uk-vhs | Blackadder 2 Parte The Seconde (1989 UK VHS)
+[SERIES] 1298 | 1h29 | the-saga-of-noggin-the-nog-the-omruds-and-the-firecake-1991-uk-vhs | The Saga Of Noggin The Nog - The Omruds And The Firecake (1991 UK VHS)
+[SERIES] 1287 | 41m | vid-20230608-101746 | Noddy 2: Noddy and the Kite (1993 UK VHS)
+[SERIES] 1283 | 1h22 | the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-part-2-1990-uk-vhs | The Chronicles Of Narnia The Lion, The Witch And The Wardrobe Part 2 (1990 UK VHS)
+[SERIES] 1280 | 1h30 | vid-20230531-144433 | Only Fools and Horses: Strained Relations (1997 UK VHS)
+[SERIES] 1271 | 1h34 | blinky-bill-the-movie-1994-uk-vhs | Blinky Bill The Movie (1994 UK VHS)
 [LONG] 1271 | 9h18 | the-roads-to-freedom-series-1-07.-episode-7-m-0019tq-2-original | The Roads To Freedom BBC 1970
-1271 | 1h45 | vid-20230304-131813 | Filthy Rich and Catflap (1993 UK VHS)
-1270 | 1h36 | all-creatures-great-and-small-the-last-furlong-1996-uk-vhs | All Creatures Great And Small The Last Furlong (1996 UK VHS)
+[SERIES] 1271 | 1h45 | vid-20230304-131813 | Filthy Rich and Catflap (1993 UK VHS)
+[SERIES] 1270 | 1h36 | all-creatures-great-and-small-the-last-furlong-1996-uk-vhs | All Creatures Great And Small The Last Furlong (1996 UK VHS)
 [LONG] 1266 | 5h51 | our-zoo-bbc | Our Zoo BBC
 1262 | 1h37 | crime-traveller-1997-time-travel-bbc-pts-5-6 | Crime Traveller (1998 Time Travel, BBC Pts 5 and 6)
 [LONG] 1260 | 3h25 | bread-series-3 | Bread Series 3 (Uncut)
 [LONG] 1256 | 7h29 | BravoProfilesDollyParton1999 | Dolly Parton Documentaries & Retrospectives
-1255 | 1h29 | vid-20230216-144212 | Chef!: Personnel (1993 UK VHS)
-1253 | 58m | vid-20221023-090134 | Clangers (1990 UK VHS)
-1250 | 1h43 | all-creatures-great-and-small-horse-sense-1996-uk-vhs | All Creatures Great And Small Horse Sense (1996 UK VHS)
+[SERIES] 1255 | 1h29 | vid-20230216-144212 | Chef!: Personnel (1993 UK VHS)
+[SERIES] 1253 | 58m | vid-20221023-090134 | Clangers (1990 UK VHS)
+[SERIES] 1250 | 1h43 | all-creatures-great-and-small-horse-sense-1996-uk-vhs | All Creatures Great And Small Horse Sense (1996 UK VHS)
 [SERIES] 1249 | 2h54 | ntnocn_S2 | NOT THE NINE O'CLOCK NEWS - S2 (DVD)
-1248 | 46m | the-new-adventures-of-skippy-1995-uk-vhs | The New Adventures Of Skippy (1995 UK VHS)
-1245 | 1h42 | the-best-of-whats-left-of-but-also-the-video-1990-uk-vhs | The Best Of What's Left Of But Also The Video (1990 UK VHS)
+[SERIES] 1248 | 46m | the-new-adventures-of-skippy-1995-uk-vhs | The New Adventures Of Skippy (1995 UK VHS)
+[SERIES] 1245 | 1h42 | the-best-of-whats-left-of-but-also-the-video-1990-uk-vhs | The Best Of What's Left Of But Also The Video (1990 UK VHS)
 1242 | 59m | ivor-the-engine-and-the-elephants-vhs | Ivor The Engine And The Elephants VHS
 1239 | 2h10 | bbc-one-01-01-1999-chitty-chitty-bang-bang-vhs | BBC One 01/01/1999 | Chitty Chitty Bang Bang (1968), Continuity
-[LONG] 1239 | 3h00 | david-copperfield-2000-uk-vhs | David Copperfield (2000 UK VHS)
-1239 | 1h31 | it-aint-half-hot-mum-the-jungle-patrol-1991-uk-vhs | It Ain't Half Hot Mum The Jungle Patrol (1991 UK VHS)
+[SERIES,LONG] 1239 | 3h00 | david-copperfield-2000-uk-vhs | David Copperfield (2000 UK VHS)
+[SERIES] 1239 | 1h31 | it-aint-half-hot-mum-the-jungle-patrol-1991-uk-vhs | It Ain't Half Hot Mum The Jungle Patrol (1991 UK VHS)
 [LONG] 1237 | 4h35 | wottunsorted4 | What's On The Tapes? Random UK TV VHS Rips (Part 4)
 [LONG] 1236 | 13h17 | DoctorWhoExtrasDual | Doctor Who - Extras [DUAL]
-1232 | 2h48 | bbc-shakespeare-the-merry-wives-of-windsor-1990-uk-vhs | BBC Shakespeare The Merry Wives Of Windsor (1990 UK VHS)
-1232 | 1h30 | yes-prime-minister-the-key-1990-uk-vhs | Yes Prime Minister The Key (1990 UK VHS)
+[SERIES] 1232 | 2h48 | bbc-shakespeare-the-merry-wives-of-windsor-1990-uk-vhs | BBC Shakespeare The Merry Wives Of Windsor (1990 UK VHS)
+[SERIES] 1232 | 1h30 | yes-prime-minister-the-key-1990-uk-vhs | Yes Prime Minister The Key (1990 UK VHS)
 [JUNK] 1231 | 1h11 | sex-n-death-1999 | Sex 'n' Death (1999)
 1230 | 1h23 | unbroadcastable-have-i-got-news-for-you-1995-pal-vhs | Unbroadcastable: Have I Got News For You (1995) (PAL VHS)
 [LONG] 1226 | 3h43 | bbc-one-2008-05-indiana-jones-vhs | BBC One 04/05/2008 | Raiders of the Lost Ark (1981) | 11/05/2008 | Indiana Jones and the T
 1225 | 49m | Hyperland1990 | Hyperland ( 1990)
-1220 | 2h59 | elizabeth-r-part-one-1995-uk-vhs | Elizabeth R Part One (1995 UK VHS)
-1218 | 1h39 | doomwatch-the-plastic-eaters-tomorrow-the-rat-1991-uk-vhs | Doomwatch The Plastic Eaters Tomorrow The Rat (1991 UK VHS)
+[SERIES] 1220 | 2h59 | elizabeth-r-part-one-1995-uk-vhs | Elizabeth R Part One (1995 UK VHS)
+[SERIES] 1218 | 1h39 | doomwatch-the-plastic-eaters-tomorrow-the-rat-1991-uk-vhs | Doomwatch The Plastic Eaters Tomorrow The Rat (1991 UK VHS)
 1218 | 29m | oh-no-not-them-the-unaired-us-version-of-the-young-ones-1989 | Oh No, Not Them! - The Unaired US Version Of The Young Ones 1989
-[LONG] 1217 | 3h57 | vid-20230329-124223 | In the Footsteps of Alexander the Great (1997 UK VHS)
+[SERIES,LONG] 1217 | 3h57 | vid-20230329-124223 | In the Footsteps of Alexander the Great (1997 UK VHS)
 [LONG] 1216 | 7h21 | land-of-the-eagle-ep-2-of-8-confronting-the-wilderness-apr-1997 | BBC Land Of The Eagle (1990)
 1212 | 57m | MeerkatsUnitedandTheBeeTeam | Meerkats United and The Bee Team
-1210 | 1h27 | are-you-being-served-big-brother-1991-uk-vhs | Are You Being Served Big Brother (1991 UK VHS)
+[SERIES] 1210 | 1h27 | are-you-being-served-big-brother-1991-uk-vhs | Are You Being Served Big Brother (1991 UK VHS)
 1210 | 1h33 | death-to-the-daleks-movie | Doctor Who: Death to the Daleks (Movie)
 1208 | 1h01 | 11-basic-tape-2 | How To Use Your Computer - Basic BBC Micro Computer - Tape 2 (1983) Full Video
 1208 | 36m | filthy-rich-and-catflap-episode-6-uncut-reconstruction | Filthy, Rich And Catflap Episode 6 Uncut Reconstruction
-1208 | 59m | readers-digest-natures-great-events-the-great-milestones-1996 | Reader's Digest: Nature's Great Events - The Great Milestones (1996, UK VHS release)
+[SERIES] 1208 | 59m | readers-digest-natures-great-events-the-great-milestones-1996 | Reader's Digest: Nature's Great Events - The Great Milestones (1996, UK VHS release)
 1206 | 1h20 | bbc-childrens-television-favourites-1995-uk-vhs | BBC Children’s Television Favourites VHS UK (1995)
-1204 | 1h16 | vid-20230409-155930 | Eastenders: Happy 15th Birthday (2000 UK VHS)
-1203 | 1h48 | the-fall-and-rise-of-reginald-perrin-1983-uk-vhs | The Fall And Rise Of Reginald Perrin (1983 UK VHS)
+[SERIES] 1204 | 1h16 | vid-20230409-155930 | Eastenders: Happy 15th Birthday (2000 UK VHS)
+[SERIES] 1203 | 1h48 | the-fall-and-rise-of-reginald-perrin-1983-uk-vhs | The Fall And Rise Of Reginald Perrin (1983 UK VHS)
 1203 | 2h45 | vhs-tape-2005-ifc-dogtown-and-z-boys-kcpq-trading-spouses-news-break-komo-news-break-invasion.mp4 | VHS Tape - 2005 - IFC - Dogtown and Z-Boys - KCPQ Trading Spouses, News Break - KOMO - New
-1202 | 1h30 | the-six-wives-of-henry-viii-catherine-howard-1989-uk-vhs | The Six Wives Of Henry VIII Catherine Howard (1989 UK VHS)
-1197 | 45m | vid-20230410-133131 | Trumpton 1: The Greenhouse (1989 UK VHS)
-1195 | 43m | JoshuaJones21993UKVHS | Joshua Jones 2 (1993 UK VHS)
+[SERIES] 1202 | 1h30 | the-six-wives-of-henry-viii-catherine-howard-1989-uk-vhs | The Six Wives Of Henry VIII Catherine Howard (1989 UK VHS)
+[SERIES] 1197 | 45m | vid-20230410-133131 | Trumpton 1: The Greenhouse (1989 UK VHS)
+[SERIES] 1195 | 43m | JoshuaJones21993UKVHS | Joshua Jones 2 (1993 UK VHS)
 1195 | 47m | Micro_Live_s01e02_1984-11-09_BBC_GB | Micro Live - s01e02 (1984-11-09)(BBC)(GB).avi
 1193 | 2h16 | the-very-best-of-bbc-toybox-vhs-uk-2001 | The Very Best Of BBC Toybox VHS UK (2001)
 1187 | 24m | ancientlives1thevillageofthecraftsman | Ancient Lives: 1 -- The Village of the Craftsman
-1183 | 1h54 | the-golden-years-of-tv-comedy-1975-1996-uk-vhs | The Golden Years Of TV Comedy 1975 (1996 UK VHS)
-1176 | 51m | agatha-christies-miss-marple-the-body-in-the-library-part-1-1997-uk-vhs | Agatha Christie's Miss Marple The Body In The Library Part 1 (1997 UK VHS)
+[SERIES] 1183 | 1h54 | the-golden-years-of-tv-comedy-1975-1996-uk-vhs | The Golden Years Of TV Comedy 1975 (1996 UK VHS)
+[SERIES] 1176 | 51m | agatha-christies-miss-marple-the-body-in-the-library-part-1-1997-uk-vhs | Agatha Christie's Miss Marple The Body In The Library Part 1 (1997 UK VHS)
 [SERIES] 1175 | 36m | tweenies-music-is-poparooney-uk-dvd-2003 | Tweenies, Music Is Poparooney (UK DVD 2003)
 [SERIES] 1173 | 1h02 | teletubbies-again-again-uk-dvd-2004 | Teletubbies, Again Again! (UK DVD 2004)
-1171 | 1h04 | blackadder-back-and-forth-2000-uk-vhs_202401 | Blackadder Back And Forth (2000 UK VHS)
-1169 | 2h53 | sense-and-sensibility-1990-uk-vhs | Sense And Sensibility (1990 UK VHS)
-1168 | 1h59 | vid-20220512-093154 | Eastenders: The Den and Angie Years (1994 UK VHS)
-1164 | 1h00 | AndyPandy2TalesFromTheToybox1990UKVHS | Andy Pandy 2: Tales From The Toybox (1990 UK VHS)
-1164 | 1h01 | vid-20250316-095658 | William's Wish Wellingtons: William and Barksure (1995 UK VHS)
-1163 | 1h28 | vid-20220506-144721 | Yes Minister: The Compassionate Society (1996 UK VHS)
-1161 | 1h29 | double-scotch-and-wry-1987-uk-vhs | Double Scotch And Wry (1987 UK VHS)
+[SERIES] 1171 | 1h04 | blackadder-back-and-forth-2000-uk-vhs_202401 | Blackadder Back And Forth (2000 UK VHS)
+[SERIES] 1169 | 2h53 | sense-and-sensibility-1990-uk-vhs | Sense And Sensibility (1990 UK VHS)
+[SERIES] 1168 | 1h59 | vid-20220512-093154 | Eastenders: The Den and Angie Years (1994 UK VHS)
+[SERIES] 1164 | 1h00 | AndyPandy2TalesFromTheToybox1990UKVHS | Andy Pandy 2: Tales From The Toybox (1990 UK VHS)
+[SERIES] 1164 | 1h01 | vid-20250316-095658 | William's Wish Wellingtons: William and Barksure (1995 UK VHS)
+[SERIES] 1163 | 1h28 | vid-20220506-144721 | Yes Minister: The Compassionate Society (1996 UK VHS)
+[SERIES] 1161 | 1h29 | double-scotch-and-wry-1987-uk-vhs | Double Scotch And Wry (1987 UK VHS)
 [LONG] 1161 | 3h27 | mother-love.-s-01-e-01 | Mother Love
 [LONG] 1159 | 4h12 | The_Young_Ones_VHS_Tape | The Young Ones VHS Tape
-1157 | 1h27 | porridge-a-day-out-1991-uk-vhs | Porridge A Day Out (1991 UK VHS)
+[SERIES] 1157 | 1h27 | porridge-a-day-out-1991-uk-vhs | Porridge A Day Out (1991 UK VHS)
 [SERIES] 1156 | 1h20 | balamory-archives-inventions-uk-dvd-2004 | Balamory, Archive's Inventions (UK DVD 2004)
-1156 | 1h44 | vid-20230214-191123 | Moonbase 3: Volume 1 (1994 UK VHS)
+[SERIES] 1156 | 1h44 | vid-20230214-191123 | Moonbase 3: Volume 1 (1994 UK VHS)
 [LONG] 1155 | 3h41 | NYbritcoms | Various British Sitcoms on NY Pubic TV, early 90s
-1153 | 2h06 | hancock-the-train-journey-1999-uk-vhs | Hancock The Train Journey (1999 UK VHS)
+[SERIES] 1153 | 2h06 | hancock-the-train-journey-1999-uk-vhs | Hancock The Train Journey (1999 UK VHS)
 1153 | 1h25 | title_t00_202205 | dr who silver nemesis the extended version bbc vhs
-1153 | 1h51 | to-the-manor-born-series-1-part-1-1994-uk-vhs | To The Manor Born Series 1 Part 1 (1994 UK VHS)
-1152 | 2h55 | vid-20220412-145450 | The Complete One Foot in the Grave: Series Four (1995 UK VHS)
-1149 | 1h29 | red-dwarf-2-byte-02-stasis-leak-1992-uk-vhs | Red Dwarf II: Byte Two - Stasis Leak (1992 UK VHS)
-1149 | 1h24 | red-dwarf-3-byte-01-backwards-1991-uk-vhs | Red Dwarf III: Byte One - Backwards (1991 UK VHS)
-1140 | 1h31 | the-six-wives-of-henry-viii-anne-of-cleves-1989-uk-vhs | The Six Wives Of Henry VIII Anne Of Cleves (1989 UK VHS)
+[SERIES] 1153 | 1h51 | to-the-manor-born-series-1-part-1-1994-uk-vhs | To The Manor Born Series 1 Part 1 (1994 UK VHS)
+[SERIES] 1152 | 2h55 | vid-20220412-145450 | The Complete One Foot in the Grave: Series Four (1995 UK VHS)
+[SERIES] 1149 | 1h29 | red-dwarf-2-byte-02-stasis-leak-1992-uk-vhs | Red Dwarf II: Byte Two - Stasis Leak (1992 UK VHS)
+[SERIES] 1149 | 1h24 | red-dwarf-3-byte-01-backwards-1991-uk-vhs | Red Dwarf III: Byte One - Backwards (1991 UK VHS)
+[SERIES] 1140 | 1h31 | the-six-wives-of-henry-viii-anne-of-cleves-1989-uk-vhs | The Six Wives Of Henry VIII Anne Of Cleves (1989 UK VHS)
 1136 | 1h06 | img-1775_202310 | Trainlover16 VHS Reviews episode 23- Balamory: What’s the story, Miss Hoolie?
 1136 | 2h59 | magic-grandad-1993-2009 | Magic Grandad (Watch) - Series 1-4 (1993 - 94, 2001 - 03)
-1134 | 1h55 | allo-allo-flight-of-fancy-1998-uk-vhs | Allo' Allo' Flight Of Fancy (1998 UK VHS)
-1132 | 2h31 | the-witches-and-the-grinnygog | The Witches And The Grinnygog (VHS Rip)
+[SERIES] 1134 | 1h55 | allo-allo-flight-of-fancy-1998-uk-vhs | Allo' Allo' Flight Of Fancy (1998 UK VHS)
+[SERIES] 1132 | 2h31 | the-witches-and-the-grinnygog | The Witches And The Grinnygog (VHS Rip)
 [LONG] 1130 | 10h49 | 00-la-invasion-en-navidad | Doctor Who - Temporada 2 [DUAL]
-1124 | 2h38 | bbc-video-world-vol-1-issue-11 | BBC Video World Vol. 1 Issue 11, August 1989 (Entire Program)
-1124 | 1h37 | the-best-of-monty-pythons-flying-circus-volume-1-1999-uk-vhs | The Best Of Monty Python's Flying Circus Volume 1 (1999 UK VHS)
+[SERIES] 1124 | 2h38 | bbc-video-world-vol-1-issue-11 | BBC Video World Vol. 1 Issue 11, August 1989 (Entire Program)
+[SERIES] 1124 | 1h37 | the-best-of-monty-pythons-flying-circus-volume-1-1999-uk-vhs | The Best Of Monty Python's Flying Circus Volume 1 (1999 UK VHS)
 1123 | 1h10 | img-1776_20231027 | Trainlover16 VHS Reviews episode 43 Balamory Panto and other stories
 [SERIES,LONG] 1121 | 13h01 | top-gear-s21 | Top Gear: The Complete Season 21
 1118 | 51m | a-horseman-riding-by-ep-02-1902-the-party | A Horseman Riding By (1978 Ep02) 1902 The Party
-1118 | 19m | bbc-video-world-vol-1-no-17-current-affairs | BBC Video World Vol. 1 No. 17, Current Affairs Segment (November 1989)
+[SERIES] 1118 | 19m | bbc-video-world-vol-1-no-17-current-affairs | BBC Video World Vol. 1 No. 17, Current Affairs Segment (November 1989)
 1117 | 44m | the-weakest-link-golden-oldies | The Weakest Link - Golden Oldies
-1117 | 1h17 | vid-20220313-145308 | The Dangerous Brothers Present World of Danger (1991 UK VHS)
-1116 | 2h30 | the-missing-postman-1997-uk-vhs_202206 | The Missing Postman (1997 UK VHS)
-1115 | 1h01 | BillAndBen2TalesFromTheBottomOfTheGardenVHS1990 | Bill and Ben Flower Pot Men 2: Tales From The Bottom Of The Garden (1990 UK VHS)
-1115 | 59m | great-railway-journeys-of-the-world-confessions-of-a-train-spotter | Great Railway Journeys of the World: Confessions of a Train Spotter (1988 UK VHS)
+[SERIES] 1117 | 1h17 | vid-20220313-145308 | The Dangerous Brothers Present World of Danger (1991 UK VHS)
+[SERIES] 1116 | 2h30 | the-missing-postman-1997-uk-vhs_202206 | The Missing Postman (1997 UK VHS)
+[SERIES] 1115 | 1h01 | BillAndBen2TalesFromTheBottomOfTheGardenVHS1990 | Bill and Ben Flower Pot Men 2: Tales From The Bottom Of The Garden (1990 UK VHS)
+[SERIES] 1115 | 59m | great-railway-journeys-of-the-world-confessions-of-a-train-spotter | Great Railway Journeys of the World: Confessions of a Train Spotter (1988 UK VHS)
 1114 | 1h54 | sharpes-rifles-carlton-1996 | Sharpe's Rifles (Carlton 1996)
-1111 | 2h31 | bbc-shakespeare-henry-iv-part-2-1989-uk-vhs | BBC Shakespeare Henry IV Part 2 (1989 UK VHS)
-1109 | 2h31 | all-creatures-great-and-small-bulldog-breed-1996-uk-vhs | All Creatures Great And Small Bulldog Breed (1996 UK VHS)
+[SERIES] 1111 | 2h31 | bbc-shakespeare-henry-iv-part-2-1989-uk-vhs | BBC Shakespeare Henry IV Part 2 (1989 UK VHS)
+[SERIES] 1109 | 2h31 | all-creatures-great-and-small-bulldog-breed-1996-uk-vhs | All Creatures Great And Small Bulldog Breed (1996 UK VHS)
 [LONG] 1101 | 10h57 | DoctorWho-T6-Dual | Doctor Who - Temporada 6 [DUAL]
 1101 | 10m | moving-pictures-nbk | Natural Born Killers - Oliver Stone (1995) BBC 2 Moving Pictures
 1101 | 51m | my-cousin-rachel-1983-03-07-bbc-uk-pt-1-4-..-51.00m | My Cousin Rachel (1983 03 07, BBC, UK, Pt 1 4 .. 51.00m)
-1101 | 50m | the-snowman-1986-uk-vhs-marks-and-spencers-version | The Snowman (1986 UK VHS) (Marks And Spencers Version)
-1100 | 1h58 | blakes-7-aftermath-1986-uk-vhs | Blake's 7 Aftermath (1986 UK VHS)
-[LONG] 1097 | 3h13 | pole-to-pole-with-michael-palin-part-two-1992-uk-vhs | Pole To Pole With Michael Palin Part Two (1992 UK VHS)
+[SERIES] 1101 | 50m | the-snowman-1986-uk-vhs-marks-and-spencers-version | The Snowman (1986 UK VHS) (Marks And Spencers Version)
+[SERIES] 1100 | 1h58 | blakes-7-aftermath-1986-uk-vhs | Blake's 7 Aftermath (1986 UK VHS)
+[SERIES,LONG] 1097 | 3h13 | pole-to-pole-with-michael-palin-part-two-1992-uk-vhs | Pole To Pole With Michael Palin Part Two (1992 UK VHS)
 [LONG] 1095 | 4h54 | bbc-most-annoying-people-2009 | BBC Most Annoying People 2009
 1095 | 5m | itv-merger-october-2003-channel-4-news | ITV Merger October 2003
-1095 | 2h09 | mansfield-park-part-one-1986-uk-vhs | Mansfield Park Part One (1986 UK VHS)
-1092 | 1h59 | blakes-7-duel-1986-uk-vhs | Blake's 7 Duel (1986 UK VHS)
-1091 | 1h02 | vid-20221010-090030 | Funnybones: Bumps in the Night (1992 UK VHS)
-1091 | 1h04 | weakest-link-insults-exits-vhs | The Weakest Link - Insults & Exits (2001 UK VHS)
-1089 | 1h06 | stoppit-and-tidyup-1988-uk-vhs | Stoppit And Tidyup (1988 UK VHS)
+[SERIES] 1095 | 2h09 | mansfield-park-part-one-1986-uk-vhs | Mansfield Park Part One (1986 UK VHS)
+[SERIES] 1092 | 1h59 | blakes-7-duel-1986-uk-vhs | Blake's 7 Duel (1986 UK VHS)
+[SERIES] 1091 | 1h02 | vid-20221010-090030 | Funnybones: Bumps in the Night (1992 UK VHS)
+[SERIES] 1091 | 1h04 | weakest-link-insults-exits-vhs | The Weakest Link - Insults & Exits (2001 UK VHS)
+[SERIES] 1089 | 1h06 | stoppit-and-tidyup-1988-uk-vhs | Stoppit And Tidyup (1988 UK VHS)
 [LONG] 1088 | 12h00 | uk-cardiac-arrest | Cardiac Arrest (TV series)
-1085 | 1h27 | blackadder-2-parte-the-firste-1989-uk-vhs | Blackadder 2 Parte The Firste (1989 UK VHS)
+[SERIES] 1085 | 1h27 | blackadder-2-parte-the-firste-1989-uk-vhs | Blackadder 2 Parte The Firste (1989 UK VHS)
 [SERIES,LONG] 1083 | 9h31 | mighty-boosh-s-2-3-Disc-Set-Complete | THE MIGHTY BOOSH SEASON 2-3 DISC SET
-1075 | 1h39 | bbc-shakespeare-othello-part-two-1990-uk-vhs | BBC Shakespeare Othello Part Two (1990 UK VHS)
-1073 | 1h29 | comedy-greats-morecambe-and-wise-1999-uk-vhs | Comedy Greats Morecambe And Wise (1999 UK VHS)
-1071 | 1h28 | citizen-smith-guess-whos-coming-to-dinner-1991-uk-vhs | Citizen Smith Guess Who's Coming To Dinner (1991 UK VHS)
-[LONG] 1070 | 3h02 | vid-20230716-154819 | Poldark: Part One (1993 UK VHS)
-1062 | 2h00 | 1990-a-new-world-order-bbc-1991 | 1990 - A New World Order?
+[SERIES] 1075 | 1h39 | bbc-shakespeare-othello-part-two-1990-uk-vhs | BBC Shakespeare Othello Part Two (1990 UK VHS)
+[SERIES] 1073 | 1h29 | comedy-greats-morecambe-and-wise-1999-uk-vhs | Comedy Greats Morecambe And Wise (1999 UK VHS)
+[SERIES] 1071 | 1h28 | citizen-smith-guess-whos-coming-to-dinner-1991-uk-vhs | Citizen Smith Guess Who's Coming To Dinner (1991 UK VHS)
+[SERIES,LONG] 1070 | 3h02 | vid-20230716-154819 | Poldark: Part One (1993 UK VHS)
+[JUNK] 1062 | 2h00 | 1990-a-new-world-order-bbc-1991 | 1990 - A New World Order?
 1061 | 59m | 2021-04-21-16-53-24 | Reader's Digest El Fascinante Mundo de los Animales - Praderas y Desiertos
 1061 | 2h58 | bread-series-4 | Bread Series 4 (Uncut)
-1061 | 2h07 | vid-20231215-105800 | Red Dwarf VIII: Byte One - Back in the Red (1999 UK VHS)
+[SERIES] 1061 | 2h07 | vid-20231215-105800 | Red Dwarf VIII: Byte One - Back in the Red (1999 UK VHS)
 1060 | 2h26 | BBCTheWildWestEp3TheBanditTheBuildernarratedByBobPeck1994 | BBC The Wild West (1994)
 [LONG] 1059 | 10h55 | DoctorWhoT7Dual | Doctor Who - Temporada 8 [DUAL]
 1058 | 49m | Micro_Live_s01e06_1985-03-08_BBC_GB | Micro Live - s01e06 (1985-03-08)(BBC)(GB).avi
 1056 | 49m | hairy-jeremy-12-animated-adventures-as-seen-on-bbc-tv-1995-bbc-vhsrip | Hairy Jeremy: 12 Animated Adventures As Seen On BBC TV (1995 BBC VHSrip)
-1049 | 1h30 | scotch-and-wry-1986-uk-vhs | Scotch And Wry (1986 UK VHS)
+[SERIES] 1049 | 1h30 | scotch-and-wry-1986-uk-vhs | Scotch And Wry (1986 UK VHS)
 1047 | 30m | dads-army-room-at-the-bottom | Dad's Army : 1969-10-16 : Room At The Bottom (in Colour)
-1047 | 40m | vid-20230410-150748 | Chigley 1: A Present for Lord Belborough (1989 UK VHS)
+[SERIES] 1047 | 40m | vid-20230410-150748 | Chigley 1: A Present for Lord Belborough (1989 UK VHS)
 1046 | 2h27 | doctor-who-the-invasion-tv-vhs-copy | Doctor Who The Invasion TV VHS Copy
-1043 | 1h26 | dads-army-asleep-in-the-deep-1987-uk-vhs_202109 | Dad's Army Asleep In The Deep (1987 UK VHS)
+[SERIES] 1043 | 1h26 | dads-army-asleep-in-the-deep-1987-uk-vhs_202109 | Dad's Army Asleep In The Deep (1987 UK VHS)
 1042 | 58m | the-bee-gees-at-the-bbc...-and-beyond | The Bee Gees At The BBC... And Beyond
 1041 | 20m | cbeebies-balamory-fish-supper-december-2007 | Cbeebies: Balamory - Fish Supper (Saturday 29th December 2007)
-1041 | 52m | myfriendangelmouse | My Friend Angelmouse (2000 UK VHS)
+[SERIES] 1041 | 52m | myfriendangelmouse | My Friend Angelmouse (2000 UK VHS)
 [SERIES] 1041 | 1h10 | something-special-pets-and-other-animals-uk-dvd | Something Special, Pets And Other Animals (UK DVD 2005)
 [SERIES] 1040 | 1h18 | big-cook-little-cook-welcome-to-our-cafe-uk-dvd-2005 | Big Cook Little Cook, Welcome To Our Cafe (UK DVD 2005)
 [LONG] 1040 | 3h06 | dumbo-later-jools-holland-rem-1998-vhs | Tyne Tees Television (ITV) c. 12/1998 | Dumbo (1940) | Channel 4 c. 11/1998 | Canon for Co
-1039 | 43m | vid-20220928-120823 | The Further Adventures of SuperTed 3: The Mystictae Mystery (1991 UK VHS)
+[SERIES] 1039 | 43m | vid-20220928-120823 | The Further Adventures of SuperTed 3: The Mystictae Mystery (1991 UK VHS)
 1036 | 11m | OCt252007BBCworldnews | OCt 25 2007 BBC world news
 1035 | 59m | 2021-04-21-15-42-13 | Reader's Digest El Fascinante Mundo de los Animales - Selvas de Lluvia y Bosques
-1035 | 53m | star-hill-ponies-nicked-knickers-and-other-stories-1999-uk-vhs | Star Hill Ponies: Nicked Knickers And Other Stories (1999 UK VHS)
+[SERIES] 1035 | 53m | star-hill-ponies-nicked-knickers-and-other-stories-1999-uk-vhs | Star Hill Ponies: Nicked Knickers And Other Stories (1999 UK VHS)
 1035 | 1h11 | the-last-days-of-marilyn-monroe-1985 | The Last Days Of Marilyn Monroe - Marilyn Monroe
-1033 | 1h24 | vid-20220418-172937 | Red Dwarf V: Byte Two - Quarantine (1994 UK VHS)
-1032 | 59m | postman-pats-big-video-1988-uk-vhs | Postman Pat's Big Video (1988 UK VHS)
-1032 | 1h29 | vid-20221028-103328 | Dad's Army: Mum's Army (1991 UK VHS)
+[SERIES] 1033 | 1h24 | vid-20220418-172937 | Red Dwarf V: Byte Two - Quarantine (1994 UK VHS)
+[SERIES] 1032 | 59m | postman-pats-big-video-1988-uk-vhs | Postman Pat's Big Video (1988 UK VHS)
+[SERIES] 1032 | 1h29 | vid-20221028-103328 | Dad's Army: Mum's Army (1991 UK VHS)
 [SERIES] 1031 | 1h07 | tikkabilla-jive-uk-dvd-2005 | Tikkabilla, Tikkabilla Jive! (UK DVD 2005)
 [SERIES] 1030 | 2h17 | something_special_hello_mr_tumble | Something Special: Hello Mr Tumble! (2010 UK DVD)
-1030 | 1h40 | the-blackadder-the-foretelling-1990-uk-vhs | The Blackadder The Foretelling (1990 UK VHS)
-[LONG] 1030 | 3h52 | vid-20220515-091916 | The Nature of Australia (1989 UK VHS)
-1028 | 1h53 | fawlty-towers-the-germans-1998-uk-vhs | Fawlty Towers The Germans (1998 UK VHS)
+[SERIES] 1030 | 1h40 | the-blackadder-the-foretelling-1990-uk-vhs | The Blackadder The Foretelling (1990 UK VHS)
+[SERIES,LONG] 1030 | 3h52 | vid-20220515-091916 | The Nature of Australia (1989 UK VHS)
+[SERIES] 1028 | 1h53 | fawlty-towers-the-germans-1998-uk-vhs | Fawlty Towers The Germans (1998 UK VHS)
+[SERIES] 1025 | 2h44 | around-the-world-in-80-days-with-michael-palin-part-one-1993-uk-vhs | Around The World In 80 Days With Michael Palin Part One (1993 UK VHS)
+1025 | 1h06 | my-movie-3-540p-30_202406 | My Little Pony Fan Est 2004 VHS Reviews Episode 47 Tweenies It’s Messy Time

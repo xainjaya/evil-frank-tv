@@ -1,4 +1,4 @@
-# Ch 90 MTV & Music TV (mtv): 302 tapes
+# Ch 80 MTV & Music TV (mtv): 302 tapes
 # [flags] views | length | archive id | title
 [LONG] 223797 | 5h40 | wondershowzen | Wonder Showzen Episodes
 [SERIES,LONG] 208334 | 4h09 | aeonfluxfullseries | Æon Flux Full Series
@@ -7,35 +7,35 @@
 [LONG] 141577 | 5h10 | xxam-maxximized | Xxam Maxximized (1995)
 [SERIES,LONG] 129572 | 8h14 | vivalabam | Viva La Bam complete series
 [SERIES,LONG] 109499 | 8h43 | celebrity_deathmatch_season1 | Celebrity DeathMatch Season 1-6
-87561 | 2h55 | mtvs-the-maxx-original-uncensored-restoration-cut | MTV's The Maxx (Original Uncensored Restoration Cut)
+[SERIES] 87561 | 2h55 | mtvs-the-maxx-original-uncensored-restoration-cut | MTV's The Maxx (Original Uncensored Restoration Cut)
 [SERIES,LONG] 85778 | 4h37 | spider-man-the-new-animated-series-2003-the-complete-series-hd | Spider-Man; The New Animated Series (2003) The Complete Series HD
 [LONG] 76195 | 3h51 | 1981.08.01_MTV_First_Four_Hours_12am_Saturday_August_1st_1981 | MTV: The First Four Hours (12am Saturday, August 1, 1981)
 [SERIES,LONG] 73745 | 8h41 | liquid-television-complete | Liquid Television - Complete Series
 [LONG] 57260 | 4h51 | beavis-and-butthead-king-turd-collection | Beavis and Butthead - King Turd Collection
 [LONG] 36127 | 5h01 | 1984.10.31_MTV_Halloween_Special_5_Hours_with_Guest_VJ_Elvira_October_31st_1984 | MTV: Halloween Special: 5 Hours with Guest VJ Elvira (October 31st, 1984)
-33350 | 2h15 | TheVistaGroup-_AdultFootageandMTVMusicVideos1990s | 1990s VHS • Adult Footage and MTV Music Videos 60 FPS
+[JUNK] 33350 | 2h15 | TheVistaGroup-_AdultFootageandMTVMusicVideos1990s | 1990s VHS • Adult Footage and MTV Music Videos 60 FPS
 31007 | 1h11 | learydvd_5_guest_on_mtv | Timothy Leary as Guest on MTV
-[LONG] 29021 | 4h53 | vts-01-1_20201024 | MTV: Elvira Halloween Special
+[SERIES,LONG] 29021 | 4h53 | vts-01-1_20201024 | MTV: Elvira Halloween Special
 28299 | 1h21 | volcano-high-mtv_202311 | Volcano High (2003 MTV Dub)
-[LONG] 26525 | 7h11 | vts-01-1_20201015_1811 | MTV January 1986 Recordings
-25505 | 1h44 | vts-01-1_20201110 | MTV 1993 Top 100 46-31 WOC
+[SERIES,LONG] 26525 | 7h11 | vts-01-1_20201015_1811 | MTV January 1986 Recordings
+[SERIES] 25505 | 1h44 | vts-01-1_20201110 | MTV 1993 Top 100 46-31 WOC
 [SERIES] 25025 | 2h43 | freaked_1993_DVD | Freaked (1993) 2005 DVD
-24296 | 1h59 | the-maxx-1996-vhs | The Maxx [1996 VHS]
-21784 | 1h10 | Invincible-MTV-2008 | Invincible MTV 2008 Motion Comic TV Series Volume 1-4
+[SERIES] 24296 | 1h59 | the-maxx-1996-vhs | The Maxx [1996 VHS]
+[SERIES] 21784 | 1h10 | Invincible-MTV-2008 | Invincible MTV 2008 Motion Comic TV Series Volume 1-4
 [LONG] 20859 | 5h29 | mtvs-oddities-inside-the-head | MTV's Oddities:The Head
-[LONG] 19016 | 3h53 | vts-01-1_20201018_0452 | MTV: 08-28-1987
+[SERIES,LONG] 19016 | 3h53 | vts-01-1_20201018_0452 | MTV: 08-28-1987
 17936 | 1h08 | NirvanaUncutUnplugged | Nirvana Uncut Unplugged (VHS Bootleg Rip)
 [SERIES,LONG] 17750 | 3h30 | bamsunholyunion_202507 | Bam's Unholy Union complete series
 17487 | 1h28 | 06-its-a-miserable-life | Beavis & Butthead Holiday Specials: Halloween, Thanksgiving, & Christmas
-15624 | 1h55 | vts-01-1_20201020_1822 | MTV Top 100 Music Videos 1989 (94-75)
-13800 | 2h59 | vts-01-1_20201102_2133 | MTV: 1984-03-28
+[SERIES] 15624 | 1h55 | vts-01-1_20201020_1822 | MTV Top 100 Music Videos 1989 (94-75)
+[SERIES] 13800 | 2h59 | vts-01-1_20201102_2133 | MTV: 1984-03-28
 [LONG] 13011 | 8h04 | dead-at-21 | Dead At 21 (1994)
 [LONG] 12423 | 16h44 | live-aid-mtv | LIVE AID on MTV Full Broadcast
 12191 | 1h58 | 80s-video-collection | MTV 80's Video Collection
 11814 | 53m | 1984.10.00_Halloween_Thriller_Special_with_Vincent_Price_October_1984 | Halloween Thriller Special with Vincent Price
 11648 | 31m | 1989.10.31_MTV_Presentation_The_Rocky_Horror_Video_Show_hosted_by_Richard_OBrien | MTV Presentation: The Rocky Horror Video Show hosted by Richard O'Brien October 31st,1989
 11438 | 2h45 | elviras-halloween-special-1986 | Elvira's (2nd MTV) Halloween Special
-10987 | 2h01 | NirvanaUnpluggedVHSPremiere | The TV Premiere of Nirvana's MTV Unplugged Performance (VHS Rip)
+[SERIES] 10987 | 2h01 | NirvanaUnpluggedVHSPremiere | The TV Premiere of Nirvana's MTV Unplugged Performance (VHS Rip)
 [SERIES,LONG] 10923 | 9h45 | RemoteControlJanuary19901080p30fpsH264128kbitAAC | MTV's Remote Control
 10520 | 2h06 | vhs-tape-music-videos-from-mtv-and-vh1-80s-90s | VHS Tape - Music Videos from MTV and VH1 - 80s & 90s
 [LONG] 10320 | 26h21 | bbkingturdfixed | Beavis & Butthead - Complete King Turd Collection w/ Fixed Torrent!
@@ -46,7 +46,7 @@
 9624 | 2h05 | mtv-1295 | MTV (December 1995)
 [LONG] 9224 | 6h22 | the-rwrr-challenge-battle-of-the-sexes-2 | The RW/RR Challenge: Battle of the Sexes 2
 [LONG] 9197 | 4h01 | vh-1-classic-videos | VH1 Classic Videos
-9107 | 2h57 | vts-01-1_20200423_1708 | Various Television Recordings (1989)
+[SERIES] 9107 | 2h57 | vts-01-1_20200423_1708 | Various Television Recordings (1989)
 [LONG] 9057 | 6h00 | mtv-spring-break-2000 | MTV Spring Break 2000
 [LONG] 9028 | 3h03 | 1983.07.16_MTV_3_Hours_with_VJ_Martha_Quinn_Sunday_July_16th_1983 | MTV: 3 Hours with VJ Martha Quinn (July 16th, 1983)
 9025 | 2h18 | 1989.06.18_MTV_2_Hours_Sunday_June_18th_1989 | MTV 2 Hours
@@ -61,10 +61,10 @@
 8057 | 2h01 | 1985.07.13_LIVE_AID_30_Part_03_11am_1pm_Est | MTV Live Aid (Part 3: 11am-1pm EST) (July 13, 1985)
 [LONG] 8028 | 5h01 | 5HoursOfTheMTVElvura1984HalloweenSpecialOriginalAirdateOctober31st19840BNbwBVdiSvdZHVzaUl3S1VmVkU | MTV Elvira Halloween Special October 31 1984
 7975 | 2h54 | 1984.01.08_MTV_3_Hours_with_VJ_JJ_Jackson_January_8th_1984 | MTV: 3 Hours with VJ J.J. Jackson (January 8th, 1984)
-7700 | 1h29 | vts-01-1_202012 | VHS Tape - VH1 - Music Videos - A-Z - MTV Unplugged - Stone Temple Pilots - The Cranberrie
+[SERIES] 7700 | 1h29 | vts-01-1_202012 | VHS Tape - VH1 - Music Videos - A-Z - MTV Unplugged - Stone Temple Pilots - The Cranberrie
 7646 | 2h00 | 1985.07.13_LIVE_AID_30_Part_02_9am_11am_Est | MTV Live Aid (Part 2: 9am-11am EST) (July 13, 1985)
 7533 | 1h33 | 1989.06.17_MTV_90_Minutes_Saturday_June_17th_1989 | MTV: 90 Minutes (Saturday June 17th 1989)
-[LONG] 7504 | 6h23 | vts-01-1_20201020 | MTV: August 1984 Recordings
+[SERIES,LONG] 7504 | 6h23 | vts-01-1_20201020 | MTV: August 1984 Recordings
 7483 | 1h35 | 1991.08.11_MTV_120_Minutes_with_Dave_Kendall_August_11th_1991 | MTV: 120 Minutes with Dave Kendall (August 11th, 1991)
 7377 | 46m | 1985.10.00_MTV_Heavy_Metal_Mania_with_Guest_VJ_Paul_Stanley_of_KISS_October_1985 | MTV Heavy Metal Mania with Guest VJ Paul Stanley of KISS
 7349 | 2h04 | 1985.12.31_MTV_Top_100_Videos_of_1985_Part_4_038-019_December_31st_1985 | MTV Top 100 Videos of 1985 (Part 4) #038-#019
@@ -99,7 +99,7 @@
 6512 | 1h00 | 1983.05.27_MTV_Guest_VJ_Hour_with_Dan_Aykroyd_May_27th_1983 | MTV: Guest DJ: Dan Aykroyd
 6488 | 2h00 | 1985.12.31_MTV_Top_100_Videos_of_1985_Part_5_018-003_December_31st_1985 | MTV Top 100 Videos of 1985 (Part 5) #018-#003
 6474 | 2h43 | 1985.06.28_MTV_3_Hours_with_VJs_Nina_Blackwood_Mark_Goodman_June_28th_1985 | MTV 3 Hours with VJs Nina Blackwood & Mark Goodman
-[LONG] 6394 | 3h04 | vts-01-1_20201102_1953 | MTV: 1983-11-02
+[SERIES,LONG] 6394 | 3h04 | vts-01-1_20201102_1953 | MTV: 1983-11-02
 6382 | 1h38 | dr.-demento-mtv-top-twenty-countdown-from-1987 | Dr. Demento MTV Top Twenty Countdown From 1988
 6360 | 58m | 1985.09.19_MTV_Heavy_Metal_Mania_with_The_Scorpions_Day_on_the_Green_September_1 | MTV Heavy Metal Mania with The Scorpions Day on the Green
 6331 | 1h53 | 1986.07.22_MTV_1_Hours_with_Guest_VJs_Moody_Blues_GTR_July_22nd_1986 | MTV 1 Hour with Guest VJs Moody Blues & GTR
@@ -112,7 +112,7 @@
 6212 | 51m | 1989.10.31_MTV_Headbangers_Halloween_Post_Music_Videos_October_31st_1989 | MTV Headbanger's Halloween Post Music Videos
 [LONG] 6204 | 5h33 | vhs-tape-56-1988-mtv-new-years-eve-ball-1989-american-music-awards-ufo-live-the-misdemeanor-tour | VHS Tape - 56 - 1988 MTV New Year's Eve Ball, 1989 American Music Awards, UFO Live The Mis
 6184 | 1h59 | 1983.10.20_MTV_2_Hours_with_VJ_Martha_Quinn_October_20th_1983 | MTV: 2 Hours with VJ Martha Quinn (October 20th, 1983)
-[LONG] 6179 | 3h52 | vts-01-1_20201018_1847 | MTV: 1984-02-25
+[SERIES,LONG] 6179 | 3h52 | vts-01-1_20201018_1847 | MTV: 1984-02-25
 6172 | 17m | 1985.12.31_MTV_Top_100_Videos_of_1985_Part_6_002-001_December_31st_1985 | MTV Top 100 Videos of 1985 (Part 6) #002-#001
 [LONG] 6149 | 4h03 | 1985.07.13_LIVE_AID_30_The_MTV_Broadcast_OZ_For_Africa_Full_4_hour_concert_Austr | LIVE AID 30 - The MTV Broadcast OZ For Africa Full 4 hour concert (Australia) Part 1
 6148 | 1h00 | 1991.08.18_MTV_120_Minutes_with_Dave_Kendall_August_18th_1991 | MTV - 120 Minutes with Dave Kendall (August 18th, 1991)
@@ -121,7 +121,7 @@
 [LONG] 6134 | 3h09 | 1985.07.25_MTV_3_Hours_with_VJ_Alan_Hunter_July_25th_1985 | MTV 3 Hours with VJ Alan Hunter
 6133 | 1h24 | road-rules-maximum-velocity-tour | Road Rules: Maximum Velocity Tour
 [LONG] 6119 | 4h01 | mtv-sept-22-1992-1 | MTV Sept 22 1992 WOC
-6103 | 2h46 | vts-01-2_202010 | MTV: May 4th to May 5th, 1983
+[SERIES] 6103 | 2h46 | vts-01-2_202010 | MTV: May 4th to May 5th, 1983
 6072 | 1h55 | 1990.11.23_MTV_Thanksgiving_VJ_Reunion_Weekend_2_More_Hours_Part_1_November_23rd | MTV Thanksgiving VJ Reunion Weekend (Part 1)
 6066 | 2h09 | 1986.01.11_MTV_2_Hours_with_VJs_Alan_Hunter_and_Martha_Quinn_January_11th_1986 | MTV 2 Hours with VJs Alan Hunter and Martha Quinn
 6055 | 52m | 1985.04.03_MTV_2_Hours_Heavy_Metal_Mania_with_Guest_VJs_Scorpions_No_Commercials | MTV: 2 Hours Heavy Metal Mania with Guest VJs Scorpions
@@ -176,19 +176,19 @@
 5386 | 1h02 | 1983.00.00_MTV_1_Hour_Encore_Presentation_with_Guest_VJ_Eddie_Murphy_1983 | MTV: Encore Presentation with Guest VJ Eddie Murphy
 5350 | 2h09 | mtv-movie-awards-2003 | MTV Movie Awards 2003
 5340 | 1h01 | 1982.09.09_MTV_6_Hours_with_JJ_Jackson_Part_2_September_9th_1982 | MTV: 6 Hours with J.J. Jackson (Part 2) (September 9th, 1982)
-5336 | 1h09 | vts-01-1_20201016_1905 | MTV 1982-02-13
+[SERIES] 5336 | 1h09 | vts-01-1_20201016_1905 | MTV 1982-02-13
 5335 | 1h24 | 1990.00.00_MTV_1.5_Hours_with_VJ_Riki_Rachman_Head_Bangers_Ball_1990 | MTV 1.5 Hours with VJ Riki Rachman: Head Banger's Ball
 [LONG] 5317 | 3h00 | 1988.08.20-mtv-headbangers-ball-hosted-by-adam-curry-august-20th-1988 | 1988.08.20 - MTV Headbangers Ball - Hosted by Adam Curry - August 20th, 1988
 5258 | 2h56 | 1990.06.16-mtv-headbangers-ball-mtv-headbangers-ball-riki-rachtmans-birthday-epi | 1990.06.16 - MTV Headbangers Ball - MTV Headbangers Ball - Riki Rachtman's Birthday Episod
 5255 | 1h02 | 1982.09.09_MTV_6_Hours_with_JJ_Jackson_Part_3_September_9th_1982 | MTV: 6 Hours with J.J. Jackson (Part 3) (September 9, 1982)
-[LONG] 5224 | 6h02 | vts-01-1_20201022 | MTV: 1984-11-24
+[SERIES,LONG] 5224 | 6h02 | vts-01-1_20201022 | MTV: 1984-11-24
 5211 | 1h01 | 1984.12.01_MTV_VJ_JJ_Jackson_Hour_2_December_1st_1984 | MTV: VJ J.J. Jackson (Hour 2) (December 1st, 1984)
 5184 | 59m | 1985.12.00_MTV_Guest_VJ_Hour_with_Paul_Stanley_December_1985 | MTV Guest VJ Hour with Paul Stanley
 5182 | 2h48 | top-100-80s-music-videos-16-to-1-and-other-stuff-at-end-of-tape-mtv-1989-12 | top 100 80s music videos 16 to 1 and other stuff at end of tape mtv 1989 12
 5173 | 49m | 1986.01.21_MTV_Guest_VJ_Hour_with_Steven_Wright_January_21st_1986 | MTV Guest VJ Hour with Steven Wright
 5161 | 43m | oasis-mtv-live-unplugged-1996 | Oasis MTV Live Unplugged (1996) VHS-Rip
 5153 | 2h03 | vhs-tape-654-music-63-mtv-various-music-videos-february-25-1992-34th-annual-gram | VHS Tape - 654 - Music 63 - MTV - Various Music Videos - February 25, 1992 34th Annual Gra
-[LONG] 5115 | 3h02 | vts-01-1_20201017_1841 | MTV 05-03-1984
+[SERIES,LONG] 5115 | 3h02 | vts-01-1_20201017_1841 | MTV 05-03-1984
 5036 | 2h54 | 3HoursOfMTVMusicTelevisionFromJanuary8th1984HostedByVJJ.J.Jackson1PEwARpnDF83MnDTX8vIJDaX7lUB7CPbz | MTV January 8, 1984
 [LONG] 5010 | 3h02 | mtv-1997-video-1 | MTV 1997 VHS Video 1
 5003 | 59m | Britney_and_Melissas_Total_Male_Makeover_MTV_1999-09-24 | Britney Spears' & Melissa Joan Hart's Total Male Makeover (1999) WOC
@@ -198,24 +198,24 @@
 4805 | 1h21 | 1981-mtv-w-elo-concert-special-plus-videos | MTV NOV. 1981 W/ ELO CONCERT SPECIAL PLUS VIDEOS 1 1/2 HOURS
 [LONG] 4669 | 4h21 | 1990.05.19-mtv-headbangers-ball-decade-of-metal-marathon-hosted-by-riki-rachtman | 1990.05.19 - MTV Headbangers Ball - Decade Of Metal Marathon Hosted by Riki Rachtman With 
 [SERIES,LONG] 4667 | 15h02 | mtvamp-complete | MTV - AMP (S1, Episodes 5-26, EP 25 Missing)
-4627 | 1h02 | vts-01-1_20201016_1928 | MTV 1984-04-29
+[SERIES] 4627 | 1h02 | vts-01-1_20201016_1928 | MTV 1984-04-29
 4613 | 2h54 | 1988.09.03-mtv-headbangers-ball-hosted-by-axl-rose-slash-of-guns-n-roses-september-3rd-1988 | 1988.09.03 - MTV Headbangers Ball - Hosted by Axl Rose & Slash of Guns N' Roses - Septembe
-4558 | 1h01 | vts-01-1_20201015_1758 | MTV 07-04-1982
-4512 | 2h05 | aladdin_wp_2 | Aladdin Workprint (1992)
+[SERIES] 4558 | 1h01 | vts-01-1_20201015_1758 | MTV 07-04-1982
+[SERIES] 4512 | 2h05 | aladdin_wp_2 | Aladdin Workprint (1992)
 4501 | 2h08 | 1992.08.22-mtv-headbangers-ball-hosted-by-riki-rachtman-with-gwar-ministry-august-22nd-1992 | 1992.08.22 - MTV Headbangers Ball - Hosted by Riki Rachtman With GWAR & Ministry - August 
 [LONG] 4474 | 3h01 | 1993.07.31-mtv-headbangers-ball-on-the-road-with-alice-in-chains-action-park-nj-july-31st-1993 | 1993.07.31 - MTV Headbangers Ball - On the Road with Alice in Chains (Action Park, NJ) - J
 4376 | 2h03 | 120MinutesQ101Twisted5 | 120 Minutes: Q101 Twisted 5 (1998)
 4375 | 1h52 | mtv-singled-out-marathon-dec.-1996 | MTV (December 1998) Singled Out Marathon
 [LONG] 4370 | 3h02 | mtv-headbangers-ball-3-hours-riki-rachtman-hosts-banging-in-the-new-year-with-sl | 1992.01.04 - MTV Headbangers Ball - 3 Hours - Riki Rachtman Hosts Banging In the New Year 
 [LONG] 4355 | 3h04 | mtv-1997-vhs-video-2 | MTV 1996 1997 VHS VIDEO
-4305 | 1h14 | vts-01-1_20201102_0727 | Duran Duran MTV Unplugged debut airing / partial episode "The Jon Stewart Show" WOC Dec 15
+[SERIES] 4305 | 1h14 | vts-01-1_20201102_0727 | Duran Duran MTV Unplugged debut airing / partial episode "The Jon Stewart Show" WOC Dec 15
 4271 | 1h25 | 1989.12.30-mtv-headbangers-ball-hosted-by-adam-curry-adams-last-show-december-30th-1989 | 1989.12.30 - MTV Headbangers Ball - Hosted by Adam Curry (Adam's Last Show) - December 30t
 [SERIES] 4268 | 2h36 | s-01-e-11-episode-11 | The Maxx (1995) Complete Series
 4263 | 2h03 | SmokesVHSTape181 | Tape #181: MTV; KWWL (Jul. 29, 1986; Jul. 28, 1988)
 4246 | 2h10 | 1987.10.24-mtv-headbangers-ball-hosted-by-smash-with-guns-n-roses-october-24th-1987 | 1987.10.24 - MTV Headbangers Ball - Hosted by Smash With Guns N' Roses - October 24th, 198
 4224 | 56m | mtv-hour-one-mtv-classic-08-01-2016 | MTV Hour One
 4220 | 1h57 | 1994.05.15-mtv-120-minutes-guest-host-henry-rollins | 1994.05.15 MTV 120 Minutes (guest Host Henry Rollins)
-[LONG] 4218 | 3h01 | vts-01-1_20201014_2131 | MTV: 1984-12-01
+[SERIES,LONG] 4218 | 3h01 | vts-01-1_20201014_2131 | MTV: 1984-12-01
 4202 | 2h32 | OCTOBER31st1989MTVHeadbangersHalloweenWithAliceCooperU0026IggyPopFULL2HOURSHOW0B | MTV Halloween October 31 1989
 4189 | 1h59 | 2HOURSOFMTVMusicTelevisionFromThursdayOct.20th1983WithVJMarthaQuinn0B1gBXsEPmkRLVFVXUUo5WWQ0cTA | MTV October 20, 1983
 [JUNK,LONG] 4170 | 7h31 | MTVAmp1997 | MTV AMP episodes from 1997 (+ commercials)
@@ -224,16 +224,16 @@
 3977 | 1h16 | nirvana-live-loud | NIRVANA Live & Loud
 3957 | 52m | mtv-world-premiere-michael-jacksons-captain-eo-vh-1-mtv-programming-woc-07-1995 | MTV World Premiere Michael Jackson's Captain EO + VH 1 & MTV Programming [ WOC, 07 1995]
 [SERIES] 3946 | 1h13 | iso-alice-in-chains-mtv-unplugged | Alice In Chains MTV Unplugged [DVD ISO]
-[LONG] 3937 | 9h59 | vts-01-1_20201122 | The MTV Reunion Weekend (11-23-1990-11-24-1990 WOC)
+[SERIES,LONG] 3937 | 9h59 | vts-01-1_20201122 | The MTV Reunion Weekend (11-23-1990-11-24-1990 WOC)
 [LONG] 3931 | 6h10 | television-mtv-headbangers-ball-1992-part-1 | Television - MTV - Headbangers Ball - 1992 (multiple recording dates)
 [LONG] 3854 | 50h06 | yo-mtv-raps-91-95 | YO! MTV Rap's 1991-1995
 [LONG] 3852 | 5h45 | woodstock-94-mtv-coverage | Woodstock 94 MTV Coverage (1994-08-12 - 1994-008-14)
-3838 | 2h10 | vts-01-1_20220901_1846 | MTV (November 23, 1991) Headbangers Ball (partial)
+[SERIES] 3838 | 2h10 | vts-01-1_20220901_1846 | MTV (November 23, 1991) Headbangers Ball (partial)
 3833 | 1h37 | mtv-movie-awards-2000-two | MTV Movie Awards 2000
 3827 | 1h51 | 11993BethlehamPennsylvaniaWithSNL1992And93WithMTVNewsSpecial | Nirvana 11-9-93 Bethlehem, Pennsylvania With SNL 1992 And 93 With MTV News Special (VHS Bo
 3747 | 25m | LiquidTelevision101 | Liquid Television ep1.01
 3722 | 1h27 | Mtvdecember1985 | MTV Top 20 Video Countdown: 12-13-1985
-3709 | 1h01 | vts-01-1_20201014_2225 | MTV: 1984-02-26
+[SERIES] 3709 | 1h01 | vts-01-1_20201014_2225 | MTV: 1984-02-26
 [LONG] 3685 | 3h50 | 1987.04.18-mtv-headbangers-ball-hosted-by-lemmy-kilmister-phil-philthy-animal-ta | 1987.04.18 - MTV Headbangers Ball Hosted by Lemmy Kilmister & Phil Philthy Animal Taylor o
 3668 | 2h01 | vhs-tape-music-videos-from-mtv-mtv2-vh1-night-tracks-80s-90s | VHS Tape - Music Videos from MTV, MTV|2, VH1 & Night Tracks - 80s & 90s
 [LONG] 3648 | 4h34 | the-head-1994 | The Head (1994)
@@ -253,15 +253,15 @@
 3438 | 1h49 | MV-in-VCD-MPEG | Collection of Music Videos in VCD format
 3409 | 1h45 | 9.19.85FullEpisodeOfMTVsHeavyMetalManiaHostedByTheScorpions0B0I3IHaljoWIbUxEenlhbFh2MWc | MTV Heavy Metal Mania
 3406 | 23m | LiquidTelevision201 | Liquid Television ep2.01
-3399 | 42m | VTS011_20180805 | VTS 01 1
+[SERIES] 3399 | 42m | VTS011_20180805 | VTS 01 1
 3393 | 2h01 | 20240809_20240809_2112 | MTV )March 2000) NSYNC and must videos
 3382 | 2h54 | mtv-1981-08-29 | MTV: 1981-08-29
 3379 | 2h03 | mtv-nightshift-b-b-1995 | MTV (1995) Nightshift Beavis & Butthead
-3361 | 1h12 | vts-01-1_20201014_2203 | MTV: 01-08-1984
+[SERIES] 3361 | 1h12 | vts-01-1_20201014_2203 | MTV: 01-08-1984
 3356 | 2h45 | the_john_stewart_show_1993-1995 | The Jon Stewart Show (1993-1995)
 3348 | 1h29 | 1993.09.05-mtv-120-minutes-hosted-by-they-might-be-giants-september-5th-1993 | 1993.09.05 - MTV 120 Minutes Hosted by They Might be Giants - September 5th, 1993
 3333 | 58m | 1HOUROfMTVMusicTelevisionFromJune22nd1985WithVJAlanHunter0BBrOL6PdPa0g4Y2k0d3dZNjA | MTV June 22, 1985
-3330 | 2h01 | vts-01-1_20201020_1731 | MTV Various Recordings (1983-1986)
+[SERIES] 3330 | 2h01 | vts-01-1_20201020_1731 | MTV Various Recordings (1983-1986)
 [LONG] 3314 | 9h59 | mtv-11-24-90-disc-1 | MTV (November 24, 1990) 5 DVDs
 [SERIES] 3312 | 1h26 | Title01_20180307 | Def Leppard Rock Of Ages: The DVD Collection
 3266 | 1h57 | 1992.12.20-mtv-120-minutes-the-top-20-alternative-videos-of-1992-with-guest-host | 1992.12.20 - MTV 120 Minutes The Top 20 Alternative Videos of 1992 with Guest Host Iggy Po
@@ -271,15 +271,15 @@
 3223 | 2h55 | 1995.00.00-yo-mtv-raps-tape-14-1995 | 1995.00.00 - Yo! MTV Raps - Tape 14 of 14 - 1995
 [LONG] 3220 | 4h07 | beavis-butthead-november-1997 | MTV Beavis & Butt-Head Marathon WOC - November 1997
 3216 | 1h07 | 1HOUROfMTVMusicTelevisionFromJune1986HostedByVJMarkGoodmanIncludesInterviewWithD | MTV June 1986
-[LONG] 3216 | 10h58 | vts-00-2 | MTV (October 9, 1988)
+[SERIES,LONG] 3216 | 10h58 | vts-00-2 | MTV (October 9, 1988)
 [JUNK,LONG] 3189 | 4h07 | EidSeimmocYouTubeCommercialBreakVideos | EidSeimmoc YouTube Commercial Break Videos
 3128 | 1h07 | Title0101_201905 | The Best Of David Bowie 1980/1987
 3120 | 1h13 | mtv-1982-12-21-martha-quinn | MTV 1982-12-21
 [LONG] 3095 | 3h24 | mtv-movie-awards-1996-two | MTV Movie Awards 1996
 [LONG] 3079 | 4h03 | JUNE86TheMTVNewVideoHourHostedByVJMarthaQuinn0BzYihG0PSp3dMmMzZ215UDlPbEE | MTV The New Video Hour (1986-1987)
-[LONG] 3077 | 15h22 | missing_202403 | MTV's The State (1994) - 'The TapeFace Collection' - (ORIGINAL VHS & Restoration Project a
+[SERIES,LONG] 3077 | 15h22 | missing_202403 | MTV's The State (1994) - 'The TapeFace Collection' - (ORIGINAL VHS & Restoration Project a
 3069 | 1h26 | 1987.08.22-mtv-headbangers-ball-hosted-by-kevin-seal-with-jack-russell-michael-l | 1987.08.22 - MTV Headbangers Ball - Hosted by Kevin Seal With Jack Russell & Michael Lardi
-3033 | 2h48 | SmokesVHSTape520 | Tape #520 Full Rip
+[SERIES] 3033 | 2h48 | SmokesVHSTape520 | Tape #520 Full Rip
 [LONG] 3011 | 3h23 | 3HOURSOFMTVMUSICTELEVISIONCHRISTMASDAY1985WITHVJSNINABLACKWOODANDMARTHAQUINN0BXc | MTV December 25,1985
 3007 | 1h19 | mtv1983thrillerpremiere | MTV 12/2/83 + 1/19/84 "THRILLER" WORLD PREMIERE & THE MAKING OF THRILLER 1 HOUR 19 MIN
 3003 | 2h03 | mtv-120-min-5.16.1993 | MTV 120 (May 16, 1993)
@@ -296,9 +296,9 @@
 2881 | 2h05 | Title01_201802 | MTV Top 100 Videos Of 1985 Part 1
 [LONG] 2867 | 3h35 | mtv-movie-awards-2002-two | MTV Movie Awards 2002
 [LONG] 2850 | 4h07 | ClassicDope14 | Classic Dope 14
-2819 | 2h40 | vts-01-1_20220903_1716 | Headbangers Ball (Febuary 15, 1992)
+[SERIES] 2819 | 2h40 | vts-01-1_20220903_1716 | Headbangers Ball (Febuary 15, 1992)
 [LONG] 2798 | 6h01 | MTV-12-82-6-HOURS | MTV 12/82 6 HOURS
 [LONG] 2793 | 3h01 | monsters-of-rock-sunday-12-16-90 | MTV (December 16, 1990) Monsters Of Rock Sunday
 2779 | 2h01 | 1987.12.05-mtv-headbangers-ball-hosted-by-robin-mccauley-michael-schenker-of-mcc | 1987.12.05 - MTV Headbangers Ball - Hosted by Robin McCauley & Michael Schenker of McCaule
 [SERIES] 2757 | 34m | 1991-01-24-gb-london-mtv-unplugged-v01-720p | The Cure - MTV Unplugged (9 Songs Live & Acoustic) ~ 1991
-[LONG] 2746 | 3h43 | vts-00-1_202208 | MTV (December 8, 1985)
+[SERIES,LONG] 2746 | 3h43 | vts-00-1_202208 | MTV (December 8, 1985)

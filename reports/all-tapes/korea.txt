@@ -1,12 +1,10 @@
-# Ch 163 East & Southeast Asia TV (korea): 1134 tapes
+# Ch 153 East & Southeast Asia TV (korea): 1134 tapes
 # [flags] views | length | archive id | title
 147041 | 45m | mkkm-01-sp | MKKM 01 SP
 [LONG] 128275 | 19h20 | MBC-Omar-Series | Omar (سلسلة عمر الفاروق) with English Subtitles
-98755 | 50m | PenTorUncensored27Dec2017 | Pen Tor Uncensored 27 Dec 2017
 74408 | 1h35 | so-wayre-02-cancion | SO WAYRE 02 Cancion
 68913 | 1h42 | ce94_20200508 | ce94
 64141 | 1h44 | Bupphesanniwat7Mar2018 | Bupphesanniwat 7 Mar 2018
-[JUNK] 62471 | 1h24 | d3cbd5f97c48971a994e9102f634814a | d3cbd5f97c48971a994e9102f634814a
 62131 | 1h47 | daughter-of-darkness_202204 | Daughter Of Darkness
 61179 | 1h36 | mhil-14-mlat | MHIL 14 MLAT
 59966 | 1h38 | mhil-15-end-sp | MHIL 15 END SP
@@ -39,7 +37,6 @@
 38912 | 1h31 | mkkm-18-sp | MKKM 18 SP
 38382 | 1h34 | in-the-mood-for-love-2000-hk-wong-kar-wai-vhs-rip | In The Mood For Love 2000 HK Wong Kar Wai VHS Rip
 38103 | 1h30 | cancion-so-wayre-11 | CANCION SO WAYRE 11
-[LONG] 37930 | 26h36 | 1997.-happy-together | Filmography: Wong Kar-wai
 37592 | 1h48 | RaroengFai4Dec2017 | Raroeng Fai 4 Dec 2017
 37415 | 1h45 | Bupphesanniwat22Mar2018_20180323 | Bupphesanniwat 22 Mar 2018
 36698 | 1h46 | RaroengFai5Dec2017 | Raroeng Fai 5 Dec 2017
@@ -47,7 +44,7 @@
 35636 | 46m | mkkm-07-sp | MKKM 07 SP
 35182 | 45m | mkkm-06-sp | MKKM 06 SP
 35077 | 44m | mkkm-26-end-sp | MKKM 26 END SP
-[JUNK] 33774 | 59m | 5e9267e498163dba4b199b488d24df21 | 5e9267e498163dba4b199b488d24df21
+[JUNK,SERIES] 33774 | 59m | 5e9267e498163dba4b199b488d24df21 | 5e9267e498163dba4b199b488d24df21
 32917 | 2h58 | tfmt-15-cred_202012 | TFMT 15 Cred
 32369 | 1h46 | Bupphesanniwat28Mar2018_201803 | Bupphesanniwat 28 Mar 2018
 32351 | 44m | mkkm-24-sp | MKKM 24 SP
@@ -65,8 +62,9 @@
 30336 | 45m | mkkm-25-sp | MKKM 25 SP
 [SERIES] 29931 | 1h45 | the.-young.-master.-1980.-chinese.-1080p.-blu-ray.-h-264.-aac-vxt | The Young Master - (Blu-ray) 1980
 29781 | 45m | mkkm-23-sp | MKKM 23 SP
+29562 | 1h33 | spike-drink-gang_202206 | Spike Drink Gang 迷魂黨
 28938 | 1h30 | pmook-08 | PMOOK 08
-[JUNK] 28684 | 1h03 | 1d65cdf392fb77290d5eb863deeea2a2 | 1d65cdf392fb77290d5eb863deeea2a2
+[JUNK,SERIES] 28684 | 1h03 | 1d65cdf392fb77290d5eb863deeea2a2 | 1d65cdf392fb77290d5eb863deeea2a2
 28186 | 1h33 | SampathanHuachai20May2018_20180521 | Sampathan Huachai 20 May 2018
 27934 | 1h44 | PhoYungLungMaiWang29Dec2017 | Pho Yung Lung Mai Wang 29 Dec 2017
 27766 | 1h48 | Bupphesanniwat5Apr2018_201804 | Bupphesanniwat 5 Apr 2018
@@ -133,7 +131,6 @@
 19227 | 1h45 | Bupphesanniwat1Mar2018_201803 | Bupphesanniwat 1 Mar 2018
 19067 | 1h33 | PhloengPhranang11Mar2017_20170311 | Phloeng Phranang 11 Mar 2017
 18735 | 1h30 | tfmt-12-cred | TFMT 12 Cred
-18734 | 44m | PenTorUncensored15Nov2017 | Pen Tor Uncensored 15 Nov 2017
 18711 | 1h07 | 18-again-episode-1 | 18 Again Episode 1
 18549 | 1h23 | jsjl-5-sp | JSJL+ 5+ SP
 18392 | 54m | ChaiMaiChingYingThae28Dec2017 | Chai Mai Ching Ying Thae 28 Dec 2017
@@ -176,8 +173,7 @@
 16948 | 1h22 | rhry-10-sp | RHRY 10 SP
 16925 | 1h22 | rhrs-11-sp | RHRS 11 SP
 16911 | 1h21 | rr-03-sp | RR 03 SP
-[JUNK] 16906 | 1h24 | b1b229d08b10b4d13f2531155ba3de43 | b1b229d08b10b4d13f2531155ba3de43
-[SERIES] 16903 | 1h50 | the-broken-arrow | The Broken Arrow DVDRip
+[JUNK,SERIES] 16906 | 1h24 | b1b229d08b10b4d13f2531155ba3de43 | b1b229d08b10b4d13f2531155ba3de43
 16819 | 53m | YungMomTheSeries7Oct2017 | Yung Mom The Series 7 Oct 2017
 16818 | 1h34 | KuuZaRodZaap10Apr2017_201704 | Kuu Za Rod Zaap 10 Apr 2017
 16727 | 1h29 | KuuZaRodZaap14Mar2017 | Kuu Za Rod Zaap 14 Mar 2017
@@ -217,6 +213,7 @@
 15508 | 1h22 | rhrs-09-SP | RHRS 09-SP
 15475 | 1h23 | wwh-17-sp | WWH 17 SP
 15444 | 1h22 | rhrs-13-sp | RHRS 13 SP
+15427 | 1h37 | chungking-express.espa | Chungking Express (Español)
 15416 | 1h44 | RakKanPanLaWan24Nov2017_201711 | Rak Kan Pan La Wan 24 Nov 2017
 15314 | 1h23 | jsjl-04-sp | JSJL+ 04+ SP
 15138 | 1h34 | KuuZaRodZaap20Mar2017 | Kuu Za Rod Zaap 20 Mar 2017
@@ -455,7 +452,6 @@
 8389 | 47m | ChaiMaiChingYingThae4Dec2017 | Chai Mai Ching Ying Thae 4 Dec 2017
 8363 | 1h15 | ThepPaButNakSu9Mar2018 | Thep Pa But Nak Su 9 Mar 2018
 8359 | 54m | MaiThongKhamMorum23Dec2017 | Mai Thong Kham Morum 23 Dec 2017
-8353 | 58m | TheFaceThailandSeason325Feb2017 | The Face Thailand Season 3 25 Feb 2017
 8334 | 1h33 | NamSoSai12May2017 | Nam So Sai 12 May 2017
 8329 | 1h35 | MuePrapChaoHuachai29Jul2017HD | Mue Prap Chao Huachai 29 Jul 2017 HD
 8322 | 1h20 | MiYie29Apr2018 | Mi Yie 29 Apr 2018
@@ -729,7 +725,6 @@
 6557 | 1h31 | LaOngDao2Nov2017_201711 | La Ong Dao 2 Nov 2017
 6553 | 1h32 | MaeAiSaUen5Mar2018_201803 | Mae Ai Sa Uen 5 Mar 2018
 6545 | 55m | TheCrime2May2018 | The Crime 2 May 2018
-6532 | 37m | PenTorUncensored1Nov2017 | Pen Tor Uncensored 1 Nov 2017
 6531 | 2h38 | new-police-story_202409 | New Police Story 2004 OOP DVDISO
 6526 | 1h34 | ChatLamSee25Apr2018 | Chat Lam See 25 Apr 2018
 6522 | 1h32 | RatNawiThirak26Aug2017_201708 | Rat Nawi Thirak 26 Aug 2017
@@ -770,7 +765,6 @@
 6339 | 1h32 | LepKhrut23May2018_201805 | Lep Khrut 23 May 2018
 6336 | 1h33 | SanehaMaya24Apr2018_201804 | Saneha Maya 24 Apr 2018
 6331 | 29m | TheEmpressofChina21Aug2017 | The Empressof China 21 Aug 2017
-6322 | 1h35 | a-better-tomorrow-1986-full-movie-english-subtitle | A Better Tomorrow (1986) full movie-English Subtitle
 6312 | 43m | lua-han-hoa-yeu-thuong-tap-15 | Lửa Hận Hóa Yêu Thương - Tập 15
 6309 | 45m | irresistible-e-02n | Irresistible E 02n
 6304 | 1h34 | MahaHin5Jan2018 | Maha Hin 5 Jan 2018
@@ -844,7 +838,7 @@
 5972 | 1h32 | EvilEyes16Aug2017 | Evil Eyes 16 Aug 2017
 5967 | 1h47 | PlerngBoon14Sep2017_201709 | Plerng Boon 14 Sep 2017
 5966 | 1h42 | NgoenPakPhi20Mar2018 | Ngoen Pak Phi 20 Mar 2018
-5965 | 1h30 | thekungfurobbershitmaninthehandofbuddharestorationv1 | TheKungFuRobber's Hitman In The Hand Of Buddha Restoration [ V1]
+[SERIES] 5965 | 1h30 | thekungfurobbershitmaninthehandofbuddharestorationv1 | TheKungFuRobber's Hitman In The Hand Of Buddha Restoration [ V1]
 5961 | 45m | 30KamLungJaew15Jan2018 | 30 Kam Lung Jaew 15 Jan 2018
 5954 | 1h00 | SaneNangKwuen6May2018 | Sane Nang Kwuen 6 May 2018
 5953 | 44m | KhunmaeSuamroi29Mar2018_201803 | Khunmae Suamroi 29 Mar 2018
@@ -1010,7 +1004,7 @@
 5360 | 31m | TheEmpressofChina26Sep2017 | The Empressof China 26 Sep 2017
 5353 | 29m | TheEmpressofChina9Aug2017 | The Empressof China 9 Aug 2017
 5351 | 1h43 | BuangHong14Mar2017 | Buang Hong 14 Mar 2017
-5350 | 8m | HMJapanHongKongT98636 | Home Movie: 98636: Japan, Hong Kong, Thailand, Norway
+[SERIES] 5350 | 8m | HMJapanHongKongT98636 | Home Movie: 98636: Japan, Hong Kong, Thailand, Norway
 5350 | 45m | KaHonMaHoRaTuk23Apr2018_201804 | Ka Hon Ma Ho Ra Tuk 23 Apr 2018
 5340 | 30m | TheEmpressofChina8Aug2017 | The Empressof China 8 Aug 2017
 5328 | 30m | TheEmpressofChina4Aug2017 | The Empressof China 4 Aug 2017
@@ -1047,7 +1041,7 @@
 5227 | 50m | RueanBenchaPhit25Jan2018_201801 | Ruean Bencha Phit 25 Jan 2018
 5225 | 59m | TheFaceThailandSeason322Apr2017 | The Face Thailand Season 3 22 Apr 2017
 5220 | 48m | RueanBenchaPhit21Feb2018_201802 | Ruean Bencha Phit 21 Feb 2018
-5219 | 7m | HMJapanHongKongB98650 | Home Movie: 98650: Japan, Hong Kong, Bangkok, Philippines
+[SERIES] 5219 | 7m | HMJapanHongKongB98650 | Home Movie: 98650: Japan, Hong Kong, Bangkok, Philippines
 5217 | 32m | TheEmpressofChina13Jul2017 | The Empressof China 13 Jul 2017
 5214 | 1h18 | MiYie17Mar2018 | Mi Yie 17 Mar 2018
 5212 | 1h43 | ChuamongTongMon18Feb2018 | Chuamong Tong Mon 18 Feb 2018
@@ -1116,7 +1110,6 @@
 5023 | 31m | TheEmpressofChina8Nov2017 | The Empressof China 8 Nov 2017
 5018 | 42m | SaphaiKafak2Feb2018 | Saphai Kafak 2 Feb 2018
 5018 | 1h43 | jackie-chans-twin-dragons-full-movie-english-sub | Jackie Chan's Twin Dragons [ English Sub ]
-5018 | 1h46 | the-killer-full-movie | John Woo's The Killer Full Movie
 5017 | 52m | sb-20-sd | SB 20 SD
 5016 | 1h17 | LostLoveIntimes29Jan2018 | Lost Love Intimes 29 Jan 2018
 5015 | 53m | RueanBenchaPhit27Feb2018_201802 | Ruean Bencha Phit 27 Feb 2018
@@ -1132,5 +1125,12 @@
 4979 | 45m | DawJaratFa4Apr2018_201804 | Daw Jarat Fa 4 Apr 2018
 4977 | 1h33 | GoldenTulip26Nov2017 | Golden Tulip 26 Nov 2017
 4977 | 1h43 | KomFaek24Apr2018_201804 | Kom Faek 24 Apr 2018
-4976 | 44m | PenTorUncensored29Nov2017_201711 | Pen Tor Uncensored 29 Nov 2017
 4967 | 1h32 | PhringKhonRoengMueang10May2017_201705 | Phring Khon Roeng Mueang 10 May 2017
+4967 | 30m | TheEmpressofChina20Sep2017 | The Empressof China 20 Sep 2017
+4966 | 1h32 | EvilEyes20Sep2017 | Evil Eyes 20 Sep 2017
+4965 | 1h33 | swr-14-sp | SWR 14 SP
+4956 | 1h02 | SaneNangKwuen20May2018 | Sane Nang Kwuen 20 May 2018
+4953 | 1h12 | LostLoveIntimes16Jan2018 | Lost Love Intimes 16 Jan 2018
+4951 | 1h35 | MueNueaMek15Jun2017 | Mue Nuea Mek 15 Jun 2017
+4947 | 1h26 | krsc-02-listo-con-raw-es-ok | KRSC 02 LISTO CON RAW ES Ok
+4946 | 1h12 | LostLoveIntimes30Jan2018 | Lost Love Intimes 30 Jan 2018

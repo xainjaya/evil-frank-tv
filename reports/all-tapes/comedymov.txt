@@ -1,15 +1,12 @@
-# Ch 39 Comedy & Teen Movies (comedymov): 305 tapes
+# Ch 39 Comedy & Teen Movies (comedymov): 291 tapes
 # [flags] views | length | archive id | title
 143176 | 1h13 | SWINGPARADEOF1946 | Swing Parade of 1946
 139258 | 20h54 | marx_brothers_202101 | Marx Brothers - Films
-130293 | 3h33 | columbine-high-school-cafeteria-cctv-videotape-full-april-20-1999 | Columbine High School Cafeteria CCTV Videotape [Full] (April 20, 1999)
+[JUNK] 130293 | 3h33 | columbine-high-school-cafeteria-cctv-videotape-full-april-20-1999 | Columbine High School Cafeteria CCTV Videotape [Full] (April 20, 1999)
 108223 | 1h16 | youtube-K5zgJ_oWgAE | ASAP Rocky Grows Up: Three Kids, Two Movies & One New Album, ‘Don’t Be Dumb’ | Exclusive I
 86012 | 5h08 | StepUp20061080pX264SciencefunMux | Step Up ( 2006) 1080p X 264 [ Sciencefun Mux]
 80840 | 2h14 | Little.Women.2019.1080p.BluRay.DTS.x264-KASHMiR | Little Women 2019 1080p BluRay DTS x264-KASHMiR
 76133 | 4h32 | mario_movie_1993 | Super Mario Bros. (1993)
-73051 | 52m | UnforgottenCrime | Unforgotten Crime
-72935 | 1h06 | 12KidDynamite | 12 Kid Dynamite
-72903 | 1h35 | sanjuro_202012 | Sanjuro
 72117 | 1h05 | heading_for_heaven | Heading for Heaven
 70863 | 1h32 | women_in_the_night | Women In the Night
 70206 | 51m | MoochGoestoHollywood | Mooch Goes to Hollywood
@@ -65,7 +62,7 @@
 55710 | 1h00 | police_patrol | Police Patrol
 55414 | 1h31 | his_girl_friday_ipod | His Girl Friday iPod
 55326 | 1h32 | GodsMustBeCrazy3CrazySafari | The Gods Must Be Crazy 3 - Crazy Safari
-54831 | 1h14 | devil-in-miss-jonas-the-der-teufel-in-miss-jonas-1976 | Devil In Miss Jonas, The, Der Teufel In Miss Jonas 1974
+[JUNK] 54831 | 1h14 | devil-in-miss-jonas-the-der-teufel-in-miss-jonas-1976 | Devil In Miss Jonas, The, Der Teufel In Miss Jonas 1974
 54703 | 3h04 | the_eagle | The Eagle
 52958 | 2h10 | dreaming_out_loud | Dreaming Out Loud
 52719 | 1h05 | 10SmartAlecks | 10 Smart Alecks
@@ -74,14 +71,12 @@
 51662 | 44h24 | rocky-1976_202310 | 70's
 51317 | 1h28 | TheRockyHorrorPictureShow2016 | The Rocky Horror Picture Show (2016)
 51212 | 51m | AmericanAristocracy | American Aristocracy
-51190 | 58m | TheHypnoticEyeEpisode7 | The Hypnotic Eye episode 7
 50920 | 58m | ArenHaunLostintheWash | Lost in the Wash
 50764 | 1h26 | SomethingtoSingAbout | Something to Sing About
 50551 | 1h36 | teenage-kicks-2016-movie | Teenage Kicks (Full Movie)
 49715 | 2h09 | Murder_by_Invitation_1941 | Murder by Invitation
 49638 | 1h17 | TeenageThunder | Teenage Thunder
 48933 | 1h27 | breakfast_in_hollywood | Breakfast in Hollywood
-48185 | 57m | CountrockulasTheaterForTheInsaneEpisode4 | Countrockula's Theater for the Insane episode 4
 48000 | 1h02 | 02BoysOfTheCity | 02 Boys Of The City
 47397 | 1h27 | house_20210324 | House
 47266 | 1h03 | 05FlyingWild | 05 Flying Wild
@@ -143,24 +138,19 @@
 28699 | 1h25 | Palooka | Palooka
 28688 | 1h03 | thethreeagesbusterkeaton | The Three Ages - Buster Keaton
 28542 | 53m | Kid_Sister_1945 | The Kid Sister
-28475 | 1h47 | 2960-picardia-mexicana-tvrip-1978-lat-mx-v.mkv | Picardia Mexicana ( 1978)
 28224 | 1h31 | AreYouBeingServed1977 | Are You Being Served: The Film (1977)
 28034 | 1h03 | TheFlyingDeucesVideoQualityUpgrade | THE FLYING DEUCES video quality upgrade
 27390 | 1h28 | les-vacances-de-monsieur-hulot | Monsieur Hulot's Holiday (1953)
 27328 | 1h16 | ladies-doctor-il-ginecologo-della-mutua-1977-renzo-montagnani-paola-senatore-mas | Ladies Doctor, Il Ginecologo Della Mutua
-27303 | 18h56 | weakestlinkepisodes | Weakest Link USA Episodes - The Complete Collection
 27147 | 1h35 | dicktator.-the-1974-paul-daniels-yolanda-beckham-linda-york-ann-perry-vickie-cri | The Dicktator 1974
 27093 | 1h05 | heading_for_heaven_ipod | Heading for Heaven iPod
 [JUNK] 26608 | 1h26 | italian-sex-sesso-in-testa-1974 | Italian Sex, Sesso In Testa 1974
 26545 | 1h28 | spaghetti-a-mezzanotte-1981-barbara-bouchet-lino-banfi-alida-chelli-teo-teocil-u | Spaghetti A Mezzanotte 1988
 26489 | 1h09 | mr_wise_guy | Mr. Wise Guy
-26338 | 1h32 | ScenesOfCityLife-dushifengguang | Scenes of City Life - 都市风光
-26239 | 1h25 | PotoGoldvostfr | Pot o Gold (Vostfr)
 26014 | 1h48 | la-strada-1954 | La Strada 1954
 25311 | 1h24 | carry-on-camping | Carry On Camping
 25284 | 1h10 | WheresThatFire1940 | Where's That Fire (1940)
 25259 | 1h18 | HerFavoritePatient | Her Favorite Patient
-25172 | 1h42 | la-dentelliere | La Dentellière
 25125 | 1h01 | letsgocollegiate | Let's Go Collegiate
 25104 | 1h13 | OurHospitality_29 | Our Hospitality
 25078 | 1h08 | Woman_in_the_Dark_1934 | Woman in the Dark
@@ -208,7 +198,6 @@
 18361 | 1h22 | madame-and-her-niece-madame-und-ihre-nichte | Madame And Her Niece, Madame Und Ihre Nichte
 18340 | 1h37 | malizia-malicious-1973-laura-antonelli-turi-ferro-alessandro-momo-tina-aumont-an | Malizia, Malicious 1973
 18329 | 59m | TheWildRide_755 | The Wild Ride
-18317 | 1h25 | BusterKeatonsShorts2 | Buster Keatons Shorts 2
 18195 | 1h01 | TheGngsAllThere | The Gang's All Here
 18164 | 1h12 | FitForAKingcomplete | Fit For A King (complete)
 18141 | 1h31 | at-last-at-last-la-moglie-vergine-the-virgin-wife-1975 | At Last, At Last, La Moglie Vergine, The Virgin Wife 1975
@@ -230,7 +219,6 @@
 17162 | 1h44 | amoflad | A Matter of Life and Death
 17050 | 1h34 | the-abominable-dr.-phibes | The Abominable Dr. Phibes
 16933 | 1h31 | yt-1s.com-el-hijo-del-pueblo-1974-widescreen-version-720p | El Hijo Del Pueblo (1974)
-16758 | 1h23 | LieutenantKizhe1934Restored | Lieutenant Kizhe restored
 16684 | 1h05 | MakeaMillion | Make a Million
 16648 | 1h07 | Flaming_Urge_1953 | The Flaming Urge
 16615 | 1h29 | TeenageWolfpack | Teenage Wolfpack
@@ -244,13 +232,12 @@
 16172 | 1h43 | the-end-of-summer | The End Of Summer
 16144 | 1h11 | BeesInParadise1944 | Bees In Paradise (1944)
 15857 | 52m | 170003_202005 | Home movie: 170003: 1940s California road trip, landscapes, agriculture, blimps
-15700 | 50m | columbine-high-school-shootings-april-20-1999 | Columbine High School Shootings (April 20, 1999)
+[JUNK] 15700 | 50m | columbine-high-school-shootings-april-20-1999 | Columbine High School Shootings (April 20, 1999)
 15578 | 2h13 | rain.-man.-1988.720p.x-264.-dd.-5.1-ni-x | Rain Man 1988 720P DD
 15533 | 1h35 | my-sister-in-law-la-pretora-1976-edwige-fenech-raf-luca-giancarlo-dettori-marina | My Sister In Law, La Pretora
 15530 | 1h10 | TeenageZombiesVideoQualityUpgrade | TEENAGE ZOMBIES video quality upgrade
 15485 | 1h36 | AssortedSilentComedyShorts4 | Assorted Silent Comedy Shorts 4
 15226 | 1h12 | the-invisible-woman-1940_202105 | The Invisible Woman ( 1940)
-15224 | 1h39 | 2961-picardia-mexicana-2-1980-tvrip-lat-mx-v.mkv | Picardia Mexicana 2 ( 1980)
 15203 | 1h29 | AssortedSilentComedyShorts3 | Assorted Silent Comedy Shorts 3
 15161 | 1h10 | TheBigNoiseLaurelAndHardyFilm | The Big Noise = Laurel And Hardy Film
 15121 | 1h26 | carry-on-behind | Carry On Behind
@@ -300,7 +287,6 @@
 12287 | 2h09 | late-autumn_202108 | Late Autumn
 12265 | 1h16 | CollegeDays | The Freshman (College Days) (1925)
 12050 | 1h11 | TheTalkOfHollywood1929NatCarrFayMarbeHopeSutherlandMarkSandrich | The Talk Of Hollywood 1929 Nat Carr, Fay Marbe, Hope Sutherland, Mark Sandrich
-12002 | 1h29 | les-vieux-de-la-vieille-1960 | Les Vieux De La Vieille (1960)
 11996 | 2h06 | its_a_joke_son_ipod | It's a Joke Son iPod version
 11927 | 1h19 | komm-nach-wien-ich-zeig-dir-was-1970 | Komm Nach Wien Ich Zeig Dir Was! 1970
 11694 | 1h03 | TheUndertakerAndHisPals | The Undertaker And His Pals

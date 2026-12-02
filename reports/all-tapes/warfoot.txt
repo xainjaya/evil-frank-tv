@@ -1,4 +1,4 @@
-# Ch 120 War Footage (warfoot): 1018 tapes
+# Ch 110 War Footage (warfoot): 996 tapes
 # [flags] views | length | archive id | title
 13506502 | 37m | Doctorin1946 | Doctor in Industry (Part I)
 1134333 | 36m | TheLastBomb1945 | The Last Bomb
@@ -7,8 +7,7 @@
 [LONG] 259774 | 11h59 | documentary-europa-the-last-battle_202112 | Documentary Europa The Last Battle
 227357 | 26m | gov.archives.arc.13196 | BATTLE OF MIDWAY
 197462 | 27m | gov.archives.arc.37058 | The story of Hoover Dam
-192311 | 31m | LaLiberationdeParis1944 | La Liberation de Paris
-169391 | 1h53 | LeonardNimoy15Oct2013YiddishBookCenter | Leonard Nimoy 15Oct2013 Yiddish Book Center
+[SERIES] 169391 | 1h53 | LeonardNimoy15Oct2013YiddishBookCenter | Leonard Nimoy 15Oct2013 Yiddish Book Center
 163528 | 52m | gov.archives.arc.65988 | NORMANDY, THE AIRBORNE INVASION OF FORTRESS EUROPE
 [LONG] 139078 | 19h21 | ElleryQueenSeries | Ellery Queen Series
 123843 | 58m | ddtv_40_china_presenting_river_elegy | China: Presenting River Elegy
@@ -30,7 +29,7 @@
 74502 | 2h35 | MartialLaw911 | Martial Law 9/11: Rise Of The Police State
 73994 | 19m | 1944-06-06_Eve_of_Battle | Eve of Battle, 1944/06/06
 73645 | 27m | ddtvshock1 | Shocking and Awful - The Real Face of Occupation
-[LONG] 73449 | 11h31 | french_in_action | French in Action - The Capretz Method ★ "Lost" Annenberg Language Series
+[SERIES,LONG] 73449 | 11h31 | french_in_action | French in Action - The Capretz Method ★ "Lost" Annenberg Language Series
 73244 | 12m | gov.chappm.pandemic | Pandemic Flu: Taking Action
 66275 | 56m | gov.hhs.cms.006719 | We Heard the Bells: The Influenza of 1918
 64493 | 52m | WorldatW1942 | World at War (Part I)
@@ -54,7 +53,7 @@
 40043 | 29m | Dividean1943 | Divide and Conquer (Part I)
 39571 | 41m | thunderbolt | Thunderbolt
 [LONG] 39391 | 3h55 | vincit-omnia-veritas | Der Zweite Dreißigjährige Krieg Komplett, ALLE 3 Teile + Zusatzmaterial
-38695 | 6m | Gregg_Arthur_Subic_Bay_1966 | [Vietnam War home movie of Subic Bay, Philippines re-supply trip, 1966-67]
+[SERIES] 38695 | 6m | Gregg_Arthur_Subic_Bay_1966 | [Vietnam War home movie of Subic Bay, Philippines re-supply trip, 1966-67]
 38180 | 1h21 | loosechangedeutsch | Loose Change 2
 [LONG] 37628 | 8h53 | thmtr | The Impartial Truth (Telegram, BitChute)
 [LONG] 37238 | 27h06 | nova-pbs-documentaries | PBS Content (Nova Episodes, Documentaries)
@@ -75,7 +74,7 @@
 30516 | 30m | ItsEvery1945 | It's Everybody's War
 30441 | 15m | ABCsofHa2001 | ABC's of Happiness
 30275 | 9m | gov.archives.arc.12126 | Killed Or Be Killed
-30040 | 1h57 | AV_126_127-BOYS_FOR_SALE | Alternative Views #126,127: BOYS FOR SALE (PARTS I&II)
+[SERIES] 30040 | 1h57 | AV_126_127-BOYS_FOR_SALE | Alternative Views #126,127: BOYS FOR SALE (PARTS I&II)
 29421 | 13m | 82164-udey-saipan-action | RAW COMBAT FOOTAGE FROM SAIPAN WWII COLOR FOOTAGE (SILENT FILM) 82164
 [LONG] 29143 | 3h16 | USS_Whipple_DD-217 | My Favorite USS Whipple Internet Links
 28871 | 43m | RadioatW1944 | Radio at War
@@ -126,7 +125,6 @@
 20196 | 55m | theworldatwar20genocide19441945 | The World at War 20 -- Genocide, 1944-1945
 20164 | 2h17 | DeadEnd1937 | Stalingrad (1993) English Subtitles
 20101 | 52m | uncovered_interviews | Uncovered: The War on Iraq - Interviews
-19897 | 59m | dn2007-0924_vid | Democracy Now! Monday, September 24, 2007
 19622 | 19m | PET1002_R-6 | [Miscellaneous Stock Shots]
 19524 | 21m | StopThatTank | Stop That Tank!
 19404 | 2h11 | ltmmsnafu | Looney Tunes WW2/Misc. Shorts (Snafu, Mr. Hook, Quick Facts, etc.)
@@ -135,18 +133,16 @@
 19085 | 1h48 | ukraine-war-combat-footage | Russo-Ukrainian War Combat Footage Playlist
 18781 | 28m | gov.archives.arc.13042 | Aerial Torpedo Attach - High Speed Hig Altitude
 [LONG] 18607 | 28h06 | surrenderofgermanuboats1945 | War Cinema III
-[LONG] 18525 | 11h02 | a-biography-of-america | A Biography of America (Original) ★ "Lost" Annenberg Media
 [LONG] 18444 | 15h50 | bbc-the-great-war-full-collection | BBC The Great War Full Collection
 18425 | 26m | WarNeurosesNetleyHospital1917-wellcome | War Neuroses : Netley Hospital,1917
 17552 | 1h14 | youtube-nHI-2XUqxY4 | EUROPA - The Last Battle Part 1
 17527 | 1h28 | MiracleAtMidnight1998-90Mins | Miracle at Midnight (1998 - 90 Mins)
-17441 | 6m | UniversalNewsreelVolume35Release201-01-1962 | Universal Newsreel Volume 35, Release 2, 01/01/1962
+[SERIES] 17441 | 6m | UniversalNewsreelVolume35Release201-01-1962 | Universal Newsreel Volume 35, Release 2, 01/01/1962
 17439 | 24m | gov.dod.dimoc.21569 | ASSEMBLING THE DEEP SEA OUTFIT
 [LONG] 17287 | 5h33 | the-seventies | The Seventies
 17281 | 4m | 1967-06-06_Mid-East | Mid-East. Israeli-Egyptian Battle Erupts, 1967/06/06
-[LONG] 17223 | 10h48 | american-cinema-06-the-hollywood-style | American Cinema ★ The Complete "Lost" Annenberg Series
 16944 | 39m | TheArmy-NavyScreenMagazine55 | The Army-Navy Screen Magazine 55
-16936 | 59m | AV_179-THE_WAR_GAME-_THE_REALITY_OF_NUCLEAR_WAR | Alternative Views #179: THE WAR GAME: THE REALITY OF NUCLEAR WAR
+[SERIES] 16936 | 59m | AV_179-THE_WAR_GAME-_THE_REALITY_OF_NUCLEAR_WAR | Alternative Views #179: THE WAR GAME: THE REALITY OF NUCLEAR WAR
 16920 | 49m | sir_no_sir | Sir! No Sir! - The Suppressed Story of the GI Movement to End the War in Vietnam
 16907 | 42m | TothePeo1944 | To the People of the United States
 16880 | 20m | When_I_Came_Home | When I Came Home2004
@@ -154,51 +150,48 @@
 16568 | 10m | SoTheyTe1916 | So They Tell Me
 16473 | 2h48 | a-bridge-too-far-dirk-bogarde-1977 | A Bridge Too Far [Dirk Bogarde] [1977]
 16432 | 21m | PossiblyToda | Spain in Revolt (Part III)
-[JUNK] 16409 | 2h25 | TheMalteseFalcon1941HumphreyBogartPeterLorrie | The Rape of Nanking
 16396 | 41m | gov.archives.arc.36068 | The Nazis Strike
 16382 | 2h38 | asfarasmyfeetwillcarrymegermanww2filmenglishsubs | As Far As My Feet Will Carry Me (German WW 2 Film) English Subs
-16225 | 59m | dn2008-0228_vid | Democracy Now! Thursday, February 28, 2008
 16105 | 16m | HitlerLives | Hitler Lives
 15905 | 58m | gov.ntis.ava04168vnb1 | Let There Be Light
-15757 | 49m | NewsMaga00_3 | News Magazine of the Screen, The (Vol. 4, Issue 2)
+[SERIES] 15757 | 49m | NewsMaga00_3 | News Magazine of the Screen, The (Vol. 4, Issue 2)
 15752 | 26m | twenty-five_hour_day | Twenty-Five Hour Day
 15706 | 7m | 1941-12-24_Big_News_of_1941 | Big News of 1941 - The Editors of Universal Newsreel present dramatic highlights of an epo
 15636 | 1h30 | HellStorm_201505 | Hell Storm
-15423 | 42m | NewsMaga00 | News Magazine of the Screen, The (Vol. 1, Issue 6)
+[SERIES] 15423 | 42m | NewsMaga00 | News Magazine of the Screen, The (Vol. 1, Issue 6)
 15376 | 32m | AmericaG1918_3 | America Goes Over (Part III)
 15261 | 16m | GiBillOfRigh | Gi Bill Of Rights
 15222 | 1h25 | faces-of-war | Faces of War
 [LONG] 14948 | 5h31 | tsmvww2_201912 | The Secret Masonic Victory of WW2 | Full Documentary by Dennis Wise (COMPLETE VERSION)
 14944 | 15m | linktv_globalpulse20090212 | Pakistan: Obama’s Vietnam?
 14900 | 7m | 1944-12-07_Allied_Vise_Tightens_On_Rhineland | Allied Vise Tightens On Rhineland, 1944/12/07
-14851 | 48m | NewsMaga00_2 | News Magazine of the Screen, The (Vol. 2, Issue 9)
+[SERIES] 14851 | 48m | NewsMaga00_2 | News Magazine of the Screen, The (Vol. 2, Issue 9)
 14690 | 9m | FourMethodsOfFlushRiveting | Four Methods of Flush Riveting
 14653 | 20m | Safeguar1941 | Safeguarding Military Information
 14515 | 57m | scm-385081-awpt-memoryofthecampsgraphic | AwPT - Memory of the Camps Graphic!
 14400 | 44m | tobacco_ndo23e00 | Virginia Slims ads
 14334 | 36m | VictoryThroughAirPower1943 | Victory Through Air Power
-14314 | 12m | 010054-001_202005 | Home movie: 010054_001: 1940s Great Lakes recreations and Ohio parade
+[SERIES] 14314 | 12m | 010054-001_202005 | Home movie: 010054_001: 1940s Great Lakes recreations and Ohio parade
 14251 | 35m | AmericaG1918_4 | America Goes Over (Part IV)
 14234 | 30m | ArmyPictorialServiceSignalCorpsTheAtomStrikes | The Atom Strikes!
-14149 | 6m | EvaBraunHomeMoviesPart1HitlerNazisInColor | Eva Braun Home Movies, part 1: Hitler, Nazis, color film
-14070 | 6m | 200-UN-35-53 | Universal Newsreel Volume 35, Release 53, 06/28/1962
+[SERIES] 14149 | 6m | EvaBraunHomeMoviesPart1HitlerNazisInColor | Eva Braun Home Movies, part 1: Hitler, Nazis, color film
+[SERIES] 14070 | 6m | 200-UN-35-53 | Universal Newsreel Volume 35, Release 53, 06/28/1962
 13868 | 31m | WhatMake1944 | What Makes a Battle?
 13607 | 1h03 | gov.archives.arc.36072 | The Battle of China
 13404 | 11m | The_Mosh_Continues | The Mosh Continues
 13282 | 58m | scm-377843-c4ifordec17wstewwebbandmikeha | C4I for Dec 17, w/ Stew Webb and Mike Harris - WOW!!
 13256 | 20m | ArmBehin1942 | Arm Behind the Army, The
-[LONG] 13245 | 11h28 | western-tradition-01-the-dawn-of-history | The Western Tradition ★ "Lost" Annenberg Series now with MKV
+[SERIES,LONG] 13245 | 11h28 | western-tradition-01-the-dawn-of-history | The Western Tradition ★ "Lost" Annenberg Series now with MKV
 13219 | 26m | insearchofancientastronautsreel1 | In Search of Ancient Astronauts
 13202 | 13m | DontKillYourFriends | Don't Kill your Friends
 13101 | 15m | Not_This_War_USA2006 | Not This War (USA 2006)
 13068 | 41m | AllOutfo1943 | All Out for Victory
 12888 | 1h52 | HeartsAndMinds1974 | Hearts and Minds - Vietnam War Documentary -1974
 12796 | 21m | AstheTwi1943 | As the Twig Is Bent...
-12787 | 15m | us_news_review_issue_5 | U.S. News Review: Issue 5
+[SERIES] 12787 | 15m | us_news_review_issue_5 | U.S. News Review: Issue 5
 [LONG] 12730 | 12h14 | it-aint-half-hot-mum-s-06-e-04-the-dhobi-wallahs | It Ain't Half Hot Mum (complete)
 12691 | 19m | gov.archives.arc.36813 | INTERNATIONAL MORSE CODE, HAND SENDING
 12616 | 56m | theworldatwar24thebombfebruarysept1945reel2 | The World at War 24 - The Bomb, February - Sept 1945
-12588 | 59m | dn2007-0920_vid | Democracy Now! Thursday, September 20, 2007
 12544 | 1h36 | LittleCaesar1931P2 | Little Caesar (1931) Edward G. Robinson
 12408 | 7m | 1944-12-20_Allies_Fight_Fierce_Nazi_Counter-Blow | Allies Fight Fierce Nazi Counter-Blow,1944/12/20
 12348 | 1h47 | FlightCommander1930AkaTheDawnPatrolDouglasFairbanksJrHowardHawks | Flight Commander ( 1930) Aka The Dawn Patrol Douglas Fairbanks Jr Howard Hawks
@@ -210,7 +203,6 @@
 11830 | 5m | after_math_a | AfterMath: Unanswered Questions from 9/11 (1)
 11796 | 10m | OrlyYadinSylvieBringasSilence | Silence
 11725 | 17m | Manpower1943 | Manpower
-11631 | 59m | dn2008-0314_vid | Democracy Now! Friday, March 14, 2008
 11601 | 53m | america5gonewestreel1 | America:5 -- Gone West
 11594 | 6m | 1945-04-05_Air_Army_Invades_Germany | Air Army Invades Germany, 1945/04/05
 11530 | 12m | EnemyWeapons | Enemy Weapons - German Infantry Small Arms
@@ -218,20 +210,17 @@
 11493 | 1h08 | SCHOOLFORDANGERVideoQualityUpgrade | SCHOOL FOR DANGER video quality upgrade
 11434 | 1h50 | private-snafu-collection | Private Snafu
 11399 | 7m | RookieRevue1941WW2Cartoon | Rookie Revue (1941) WW 2 Cartoon
-11324 | 59m | dn2003-1202_vid | Democracy Now! Tuesday, December 2, 2003
 11133 | 10m | ASC-139 | Historical World War I Films
 11059 | 17m | OurJobInJapan1945 | Our Job In Japan
 11010 | 56m | theworldatwar5barbarossajunedecember1941reel2 | The World at War: 5--Barbarossa, June-December 1941
-10911 | 45m | NewsMaga_5 | News Magazine of the Screen, The (Vol. 5, Issue 10; Summer Review 1955)
+[SERIES] 10911 | 45m | NewsMaga_5 | News Magazine of the Screen, The (Vol. 5, Issue 10; Summer Review 1955)
 [LONG] 10835 | 12h11 | vietnam-a-television-history-01 | Vietnam - A Television History (1983) Uncut VHS
 10781 | 1h05 | ResistingEnemyInterrogation1944 | Resisting Enemy Interrogation
 10769 | 1h32 | gov.ntis.ava11757vnb1 | Target for Today
-10654 | 59m | dn2007-0912_vid | Democracy Now! Wednesday, September 12, 2007
 10564 | 27m | gov.archives.111-tv-468 | The General George S. Patton Story
 10491 | 2h28 | all-quiet-on-the-western-front-2022_202303 | All Quiet On The Western Front 2022
 [LONG] 10481 | 3h52 | KillerTanksTheKV | Killer Tanks of WW2
 10479 | 11m | WorldWarIFilms | World War I Films
-10377 | 55m | MoscowStrikesBack | Moscow Strikes Back
 10376 | 10m | gov.archives.arc.44360 | DIE DEUTSCHE WOCHENSCHAU
 [LONG] 10235 | 19h10 | Sahara1943_201901 | Bogie at the Show
 10123 | 36m | ThatBoyJ1944 | That Boy Joe
@@ -241,14 +230,13 @@
 9815 | 10m | YourJobInGermany1945 | Your Job In Germany
 9758 | 20m | NormandyInvasion | Normandy Invasion
 9661 | 20m | gov.archives.arc.47097 | LIBRARY OF CONGRESS
-9655 | 1h27 | DanOpatoshu12March2014YiddishBookCenter | Dan Opatoshu 12March2014 Yiddish Book Center
+[SERIES] 9655 | 1h27 | DanOpatoshu12March2014YiddishBookCenter | Dan Opatoshu 12March2014 Yiddish Book Center
 9622 | 27m | gov.archives.arc.1938171 | Fall of Saigon
 9578 | 27m | MrandMrs1945 | Mr. and Mrs. America
 9464 | 40m | 201381_Communists_on_Campus | Communists on Campus
 9406 | 56m | theworldatwar3francefallsmayjune1940 | The World at War 3 -- France Falls, May - June 1940
 [SERIES,LONG] 9405 | 3h15 | HellInThePacific2001Part1Inferno | Hell In The Pacific (2001) Full Series
 [LONG] 9387 | 21h29 | tenko-s-02-e-01 | Tenko (complete)
-9360 | 26m | VAS_23_Target_Suribachi | Target Suribachi
 9359 | 13m | gov.dod.dimoc.23421 | BATTLE, THE
 9327 | 55m | Scvtv20-ymboxing20112844 | SCVTV.com 4/30/2011 Armed Forces Boxing Championship: 132-lb Weight Class
 9316 | 1h18 | the-yesterday-machine-1965-time-travel-sci-fi-cult-cinema-classics | The Yesterday Machine (1965 Time Travel Sci Fi)
@@ -258,11 +246,7 @@
 9239 | 4m | iraqlaptop | Iraq War Laptop Dump
 [LONG] 9185 | 3h53 | TheGulfWar | The Gulf War
 9144 | 1h21 | thetrueglory1945restored | Battle for Iwo Jima (1945) COLOR
-9135 | 25m | VAS_14_Roman_Renaissance | Roman Renaissance
-9133 | 26m | VAS_26_Design_For_Peace | Design For Peace
 9129 | 16m | 24sGetBack | 24´s Get Back
-9114 | 26m | VAS_16_Killers_And_The_Kill | Killers and the Kill
-9069 | 26m | VAS_25_Suicide_For_Glory | Suicide For Glory
 [LONG] 9062 | 5h49 | the-secret-war-documentary | The Secret War (TV Series) Documentary
 9040 | 55m | theworldatwar4alonemay1940-may1941reel1 | The World at War: 4 Alone May 1940 -- May 1941
 9021 | 57m | Scvtv20-ymboxing20111772 | SCVTV.com 4/30/2011 Armed Forces Boxing Championship: 114 & 123-lb Weight Classes
@@ -272,20 +256,18 @@
 8998 | 1h01 | lureoftheislands1942robertlowery | Lure of the Islands (1942)
 8914 | 12m | BrothersInArms-ECo.502ndPir101stAirBorneDivision | Brothers In Arms - E Co., 502nd PIR, 101st Air Borne Division
 8891 | 1h43 | wwi_20210205 | The WW1 Conspiracy (Full Documentary | 2018)
-8763 | 59m | dn2007-0913_vid | Democracy Now! Thursday, September 13, 2007
 8647 | 35m | BaptismOfFire | Baptism of Fire
-[LONG] 8645 | 11h06 | a_biography_of_america | A Biography of America (Alternate) ★ "Lost" Annenberg Series with Transcripts and Guide Bo
+[SERIES,LONG] 8645 | 11h06 | a_biography_of_america | A Biography of America (Alternate) ★ "Lost" Annenberg Series with Transcripts and Guide Bo
 8617 | 16m | francisco_daum.ww2interview17 | Did you see cruelty towards civilians?
 8585 | 26m | theshockofthenewthemechanicalparadisepart1_201505 | The Shock of the New: The Mechanical Paradise.
 8583 | 41m | 201360_202146_The_Winter_Soldier_Investigation | The Winter Soldier Investigation
 8558 | 2h58 | 01thepacificineruption | CRUSADE IN THE PACIFIC
 [LONG] 8545 | 12h06 | europa-the-last-battle-part-1_202405 | movies EUROPA – The Last Battle ~ The Full Documentary (2017)
-8541 | 26m | VAS_13_Melanesian_Nightmare | Melanesian Nightmare
 8467 | 2h05 | midway-1976_202011 | Battle of Midway
 8445 | 57m | scm-476089-hellstorm-therealgenocideofna | Hellstorm - The Real Genocide of Nazi Germany 2 of 2
 [SERIES,LONG] 8433 | 7h12 | dvd-transfer-55 | DVD Transfer 55 (Miscellaneous Recordings from approx. May 1995 - including most of Honey,
 8425 | 5m | war03_003_Patriot_Video_3_Into_Iraq | Patriot Video 3 Into Iraq
-8411 | 23m | 0097_News_Magazine_of_the_Screen_The_Vol_4_Issue_3_09_21_33_00 | News Magazine of the Screen, The (Vol. 4, Issue 3)
+[SERIES] 8411 | 23m | 0097_News_Magazine_of_the_Screen_The_Vol_4_Issue_3_09_21_33_00 | News Magazine of the Screen, The (Vol. 4, Issue 3)
 8370 | 19m | RecognitionoftheJapaneseZeroFighter | Recognition of the Japanese Zero Fighter
 8321 | 53m | america10thepromisefulfilledandthepromisebrokenreel2 | America: 10--The Promise Fulfilled and the Promise Broken
 [LONG] 8292 | 15h55 | TheUnknownWar | The Unknown War
@@ -294,7 +276,6 @@
 8233 | 4m | ADC-3419a | Athens, Greece, 11/29/1944
 8225 | 29m | gov.archives.arc.2569797 | Big Picture: The Hidden War in Vietnam
 8206 | 8m | ThePacificTheWarriorsThatHboForgot | THE PACIFIC: The Warriors That HBO Forgot - Black Soldiers In the Pacific
-8145 | 20m | gov.dod.dimoc.26966 | STAFF FILM REPORT 66-17A
 8138 | 8m | RingofSt1941 | Ring of Steel
 8135 | 1h30 | hellstorm-documentary | Hellstorm - genocidul împotriva poporului german
 8098 | 31m | ThesePeo1944 | These People
@@ -305,7 +286,6 @@
 8026 | 8m | NewsOfTheDay1943 | Newsreels: News Of The Day 1943
 7997 | 1h20 | ImpartialTruth | Impartial Truth
 7994 | 31m | 0771_Communism_12_01_27_28 | Communism
-7980 | 59m | dn2007-0122_vid | Democracy Now! Monday, January 22, 2007
 [SERIES,LONG] 7904 | 13h59 | adam-adamant-lives-complete-series-1966 | Adam Adamant Lives! - Complete Series 1966
 [LONG] 7852 | 3h39 | 8thFighter19431944 | 8th Fighter Command Operations, 1943-1944
 7747 | 9m | ItsYourWarToo | It's Your War Too
@@ -314,11 +294,9 @@
 7667 | 8m | WwiiBasicTraining | WWII Basic Training
 7658 | 56m | theworldatwarIIredstarthesovietunion | The World at War: Part 2 Red Star, The Soviet Union 1941 - 1943
 7657 | 26m | HereIsCh1944_2 | Here Is China (Part II)
-[LONG] 7647 | 8h05 | frozen-planet | Frozen Planet ★ BBC Nature Series with Subtitles, MKV, 2 Languages
 7635 | 9m | 0378_Today-and_Yesterday_Newsreel_1929 | Today -and Yesterday Newsreel (1929)
 7583 | 21m | gov.archives.arc.43889 | DIE DEUTSCHE WOCHENSCHAU, NO. 699
 7575 | 31m | theshockofthenewcultureasnaturepart2_201505 | The Shock of the New: Culture as Nature.
-7540 | 1h59 | dn2003-0404_vid | Democracy Now! Friday, April 4, 2003
 7536 | 8m | HealthForTheAmericasPlanningForGoodEating | Health For The Americas: Planning for Good Eating
 7519 | 55m | theworldatwar2distantwarseptember1939may1940 | The World at War 2 -- Distant War, September 1939 - May 1940
 7495 | 24m | 83454-david-plen-7-pt-1-mos-vwr | " VIETNAM WAR RAW FOOTAGE 1967 " TAN TRU MEKONG DELTA U.S. ARMY HOSPITAL CORPS 83454
@@ -337,50 +315,43 @@
 7014 | 15m | DoubleActionRevolverShooting1956 | 1956 FBI Training Film "Fundamentals Of Double Action Revolver Shooting"
 7006 | 2h15 | NaziKommando1976 | Nazi Kommando (1976) WW2 Thriller
 6977 | 2h23 | grave-of-the-fireflies_202508 | Grave Of The Fireflies (1988) (.iso)
-6935 | 1h52 | ColonialWilliamsburgEarlyStories2008 | The Colonial Williamsburg Foundation Archive Series: Early Stories of the Restoration (200
-6880 | 34m | gov.dod.dimoc.26968 | STAFF FILM REPORT 66-19A
+[SERIES] 6935 | 1h52 | ColonialWilliamsburgEarlyStories2008 | The Colonial Williamsburg Foundation Archive Series: Early Stories of the Restoration (200
 6861 | 54m | theworldatwar22japanreel2 | The World at War 22 -- Japan
-6831 | 9m | EvaBraunHomeMoviesPart4HitlerColorFilm | Eva Braun Home Movies, part 4: Hitler, color film
+[SERIES] 6831 | 9m | EvaBraunHomeMoviesPart4HitlerColorFilm | Eva Braun Home Movies, part 4: Hitler, color film
 6795 | 37m | Doctorin1946_2 | Doctor in Industry (Part II)
 [LONG] 6791 | 19h47 | wwtgr | The Third Reich, Germany, WWII color(ized) footage
 [LONG] 6781 | 4h15 | vietnam-in-hd | Vietnam In HD (Documentary Series)
 [LONG] 6732 | 5h51 | last-of-the-summer-wine-series-21 | Last of the Summer Wine (Series 21)
 6731 | 8m | HealthForTheAmericasCleanlinessBringsHealth | Health For The Americas: Cleanliness Brings Health
-6715 | 59m | dn2007-1018_vid | Democracy Now! Thursday, October 18, 2007
 6694 | 1h21 | Kampf_um_Norwegen_-_Feldzug_1940 | Kampf um Norwegen - Feldzug 1940
 [LONG] 6686 | 13h32 | homefront-season-2-of-2-1991-mp4 | Homefront - Season 2 of 2 - 1991 - MP4
 6667 | 13m | gov.frb.pa.today | The Fed Today
 6660 | 22m | CloseHar1942 | Close Harmony
 6660 | 58m | sniper_inside_the_crosshairs | Sniper: Inside the Crosshairs
-6635 | 47m | NewsMaga_4 | News Magazine of the Screen, The (Vol. 4, Issue 4)
+[SERIES] 6635 | 47m | NewsMaga_4 | News Magazine of the Screen, The (Vol. 4, Issue 4)
 6623 | 8m | hitler-delivers-speech-at-nuremberg-night-rally-1934 | Hitler Delivers Speech at Nuremberg Night Rally 1934
 6616 | 2h24 | wings-1927 | Wings (1927)
 6608 | 56m | theworldatwar18occupationholland19401944reel2 | The World at War 18 -- Occupation, Holland 1940-1944
 6587 | 53m | america13themoreabundantlifereel2 | America:13 the More Abundant Life
 6580 | 14m | VietnamFirefightLiveRecording | Vietnam Firefight Live Recording
-6559 | 24m | 0069_News_Magazine_of_the_Screen_The_Vol_2_Issue_9_05_21_25_00 | News Magazine of the Screen, The (Vol. 2, Issue 9)
-6530 | 1h58 | dn2006-0517_vid | Democracy Now! Wednesday, May 17, 2006
+[SERIES] 6559 | 24m | 0069_News_Magazine_of_the_Screen_The_Vol_2_Issue_9_05_21_25_00 | News Magazine of the Screen, The (Vol. 2, Issue 9)
 6507 | 15m | Rifle-U.S.Cal.30M1 | Rifle - U.S. Cal. .30 M1 - Principles of Operation
 6473 | 30m | theworldatwar6banzaijapanreel1 | The World at War: 6 -- Banzai! Japan 1931-1942
 6446 | 1h13 | TheBattleOfTheSomme1916Film | Battle Of The Somme (1916)
 6441 | 1h06 | VictoryThroughAirPower1942 | Victory Through Air Power 1942
-6430 | 1h58 | dn2005-1121_vid | Democracy Now! Monday, November 21, 2005
 6430 | 25m | scm-335798-c4iforjuly9part1-news | C4I for July 9, Part 1 -News
 6372 | 2h17 | DarlingLili | darling lili
-6350 | 59m | dn2007-0726_vid | Democracy Now! Thursday, July 26, 2007
 6341 | 10m | NPC-10134 | 1942 Captured Japanese Newsreel: Pearl Harbor, Hong Kong
 6331 | 55m | theworldatwarpart1newgermany | The World at War: Part 1--A New Germany 1933-1939
 6328 | 11m | bliptv-20131014-061143-BookwormReviews-AllQuietOnTheWesternFront573 | All Quiet On The Western Front
 6311 | 36m | 201372_News_Footage_1954_Can_2 | [News Footage 1954 (Can 2)]
 6254 | 56m | theworldatwar19pincersaugust1944march1945 | The World at War 19 -- Pincers, August 1944 - March 1945
-6215 | 59m | dn2008-0513_vid | Democracy Now! Tuesday, May 13, 2008
 6186 | 22m | gov.archives.arc.44362 | DIE DEUTSCHE WOCHENSCHAU, ca. 1943 - ca. 1944
 [SERIES] 6175 | 1h43 | x-olympia2-1080p | Olympia Part Two Festival of Beauty 1938 1080p
 6108 | 31m | gov.ntis.ava08194vnb1 | Why Vietnam?
 6101 | 26m | ddr-ajah-6-322 | Archival footage of World War II (1 of 2)
-6072 | 34m | 170002-001 | Home movie: 170002_001: 1940s California Bay Area family local life and trip to Puerto Ric
+[SERIES] 6072 | 34m | 170002-001 | Home movie: 170002_001: 1940s California Bay Area family local life and trip to Puerto Ric
 6067 | 1h08 | HowtoflytheP-47 | How to Fly the P-47
-6061 | 59m | dn2007-1011_vid | Democracy Now! Thursday, October 11, 2007
 6049 | 18m | Know_Your_Enemy-The_Vietcong | Know Your Enemy: The Vietcong
 6047 | 6m | I-Would-Have-Been-A-Soldier-In-Occupied-Paris.Sam-Hyde | "I Would Have Been A Soldier In Occupied Paris" | Sam Hyde
 6004 | 33m | 74182StoryOfWillowRun | BUILDING THE B-24 BOMBER DURING WWII " STORY OF WILLOW RUN " 74182
@@ -389,7 +360,6 @@
 5932 | 19m | PET997_R-2B | [Army Base, Soldiers Marching, Drills, etc.]
 5893 | 10m | gov.archives.arc.39053 | U.S. TROOPS RETURN TO CORREGIDOR [ETC]
 5873 | 30m | 75754TheAirForceNowPt28 | C-130 MILITARY AIRLIFT COMMAND VIETNAM WAR AIRFORCE NOW 75754
-[LONG] 5873 | 12h41 | world-of-abnormal-psychology-01-looking-at-abnormal-behavior | World Of Abnormal Psychology (Original) ★ "Lost" Annenberg Series in HD1080
 5855 | 46m | HandToHandCombatInThreeParts | Hand To Hand Combat In Three Parts
 5839 | 48m | 85814TripToWhere | “ TRIP TO WHERE ” 1968 US NAVY DRUG SCARE FILM DANGERS OF HALLUCINOGENIC DRUG USE & ABUSE 
 5839 | 28m | HowtoFlytheB-17_FlightOperations | How to Fly the B-17: Flight Operations
@@ -399,7 +369,6 @@
 5790 | 6m | 1956-05-21_Armed_Forces_display_US_Might | Armed Forces display U.S. Might On Observance Day, 1956/05/21
 5766 | 1h15 | TunisianVictory1944 | Tunisian Victory
 [LONG] 5730 | 3h04 | 08marenostrum | VICTORY AT SEA
-5730 | 20m | gov.dod.dimoc.26980 | STAFF FILM REPORT 66-28A
 5715 | 4m | Time_Again | Time and Time Again
 5692 | 8m | network_2005 | network_2005
 5671 | 9m | albert-einstein-e-tesla-2 | Guerra das mentes e os gênios indomáveis!
@@ -417,7 +386,7 @@
 5469 | 4m | PrivateSnafu-TheChowHound1944 | Private Snafu - The Chow Hound
 5469 | 21m | winning_against_odds | Winning Against Odds
 5443 | 8m | HealthForTheAmericasEnvironmentalSanitation | Health For The Americas: Environmental Sanitation
-5394 | 57m | AV_010-GARY_SHAW_and_THE_KENNEDY_ASSASSINATION | Alternative Views #010: GARY SHAW & THE KENNEDY ASSASSINATION
+[SERIES] 5394 | 57m | AV_010-GARY_SHAW_and_THE_KENNEDY_ASSASSINATION | Alternative Views #010: GARY SHAW & THE KENNEDY ASSASSINATION
 5357 | 5m | for-whom-the-bells-tolls | For Whom The Bells Tolls
 5350 | 8m | foneyfables1942_201908 | Foney Fables (1942)
 5346 | 14m | operationbaker | Operation Baker
@@ -437,7 +406,6 @@
 5095 | 12m | ConscientiousObjectorAidanDelgado | Conscientious Objector Aidan Delgado
 5093 | 39m | youtube-ajp0_NjvMZE | EUROPA - The Last Battle Part 3
 5089 | 28m | AxisWarHeroesJoachimPeiper | Axis War Heroes Joachim Peiper
-5051 | 30m | gov.dod.dimoc.26977 | STAFF FILM REPORT 66-25A
 [SERIES,LONG] 5016 | 5h45 | city-beneath-the-sea-1962 | City Beneath The Sea - Complete Series 1962
 4974 | 36m | B-29FlightProcedure | B-29 Flight Procedure and Combat Crew Functioning
 4971 | 7m | AC-130_Gunship_Ops_in_Afghanistan | AC-130_Gunship_Ops_in_Afghanistan_LowResolution
@@ -453,13 +421,12 @@
 4915 | 58m | WARInThePacific | WAR In The Pacific
 4910 | 4m | PrivateSnafu-TargetSnafu1944 | Private Snafu - Target Snafu
 4909 | 8m | thegreatwar_showcase | The Great War Showcase Video 1
-4898 | 49m | HOLOCAUSTHOAXExposed2013 | HOLOCAUST HOAX Exposed - NEW Proof 2013
+[JUNK] 4898 | 49m | HOLOCAUSTHOAXExposed2013 | HOLOCAUST HOAX Exposed - NEW Proof 2013
 4894 | 58m | scm-320670-c4iforjune11-recallpetitions | C4I for June 11 - Stew is serious - file Recall Petitions
 4893 | 5m | 1942-10-19_Big_Convoy_To_Russia | Big Convoy To Russia Beats Off Nazis, 1942/10/19
 4891 | 6m | 1956-10-24_Freedom_Road | Freedom Road. Hungarian Patriots force Red Retreat, 1956/10/24
 4886 | 1h40 | BehindTheWars | Behind The Scenes of World Wars
 4884 | 30m | RAW_FOOTAGE_Hexayurt_Roof_Cone_Combined_Endeavor | Hexayurt Roof Cone Assemby at Operation Combined Endeavor
-4879 | 32m | gov.dod.dimoc.26961 | STAFF FILM REPORT 66-12A
 4843 | 2h55 | milosevictrial021302t1 | Milosevic Trial ICTY 02-13-2002 part 1
 [LONG] 4841 | 6h32 | the-greatest-story-never-told-adolf-hitler_202106 | The Greatest Story Never Told Adolf Hitler
 [LONG] 4837 | 21h48 | the-world-at-war-1973-s-01-e-20-genocide-1941-1945 | The.World.At.War (1973 Thames TV)
@@ -481,35 +448,32 @@
 4666 | 2h24 | Fhrerbunker1981 | Führerbunker (1981) Anthony Hopkins
 4666 | 12m | StrictlyGi1943 | Strictly GI (1943)
 4659 | 1h09 | gov.ntis.ava20001vnb1 | African Americans in World War II: Legacy of Patriotism and Valor
-4631 | 1h09 | TheTruthAboutTheHolocaust | The Truth About the Holocaust
+[JUNK] 4631 | 1h09 | TheTruthAboutTheHolocaust | The Truth About the Holocaust
 4631 | 47m | gov.archives.arc.645746 | Hallucination Training Film: Counterguerrilla Training
 [SERIES,LONG] 4614 | 3h56 | herbs-adventures-of-parsley-1968-71 | The Herbs (1968) & The Adventures of Parsley (1970 - 71) Complete Series
 4608 | 24m | karlmarxthespectreofmarxismreel2 | Karl Marx: The Spectre of Marxism
-4593 | 59m | dn2007-0103_vid | Democracy Now! Wednesday, January 3, 2007
 4586 | 25m | IAmNotAlone_201411 | ''Telephone Time'' - I Am Not Alone
 4578 | 7m | GermanNewsreelU-boats | German Newsreel: U-Boats
 [LONG] 4570 | 3h05 | 15dday | VICTORY AT SEA
 4560 | 55m | blown.-up-ammo-depot-chernihiv-near-the-railway-station-of-the-armed-forces-of-ukraine | Archive of Russian Invasion of Ukraine From February 2022-present
 4535 | 1h50 | MadeInRussia-TheHolocaust--CarlosW.Porter | Made in Russia - The Holocaust -- Carlos W. Porter
-4534 | 28m | gov.dod.dimoc.26972 | STAFF FILM REPORT 66-21A
 4523 | 58m | scm-332582-c4iforjuly22013julyheatandfir | C4I July 2, 2013, July's hot for fireworks!
 [LONG] 4498 | 5h50 | AdolfHitlerTheGreatestStoryNeverTold_20170128 | Adolf Hitler The Greatest Story Never Told
-4497 | 26m | gov.dod.dimoc.26969 | STAFF FILM REPORT 66-2A
 4488 | 35m | snowshoefilms_EllenMariani_MarianivsGWBush | Ellen Mariani vs George W. Bush
 4488 | 1h04 | upenn-f16-0736_1945_China | [China trip]
 4483 | 1h08 | BPR-915 | The German Army In Action 1944
 4476 | 56m | theworldatwar14itsalovelydaytomorrowburma19421944reel2 | It's a lovely day tomorrow: Burma, 1942-1944
 4472 | 4m | PrivateSnafu-Censored1944 | Private Snafu - Censored!
 [LONG] 4460 | 14h58 | shoah-1985-documentary | Shoah (1985)
-4454 | 21m | 0094_News_Magazine_of_the_Screen_The_Vol_1_Issue_6_06_34_16_00 | News Magazine of the Screen, The (Vol. 1, Issue 6)
+[SERIES] 4454 | 21m | 0094_News_Magazine_of_the_Screen_The_Vol_1_Issue_6_06_34_16_00 | News Magazine of the Screen, The (Vol. 1, Issue 6)
 4454 | 11m | 20584GermanV2RocketTestsMos | CAPTURED GERMAN V-2 ROCKET FOOTAGE - Henrich Himmler 20584
 4450 | 18m | 76694-russian-film-battle-of-kursk | 1943 BATTLE OF KURSK EASTERN FRONT WEHRMACHT VS. RED ARMY TANK BATTLE (in RUSSIAN) 76694
 4446 | 47m | TheJewishGasChamberHoax | The Jewish Gas Chamber Hoax
 4426 | 10m | GuiltyMen | Guilty Men
 4418 | 6m | 1967-02-28_Viet_Sweep | Viet Sweep. Troops Take Cong Stronghold, 1967/02/28
 4411 | 25m | fromcradletoclasroompart2 | From Cradle to Classroom: Part 2
-[LONG] 4396 | 11h54 | economics-usa | Economics U$A II - 21st Century Edition ★ "Lost" Annenberg Media Series
-4393 | 2h05 | TheLastDaysOfTheBigLie-LastGaspOfTheHolocaustMyths | The Last Days of the Big Lie - Last Gasp of the Holocaust Myths
+[SERIES,LONG] 4396 | 11h54 | economics-usa | Economics U$A II - 21st Century Edition ★ "Lost" Annenberg Media Series
+[JUNK] 4393 | 2h05 | TheLastDaysOfTheBigLie-LastGaspOfTheHolocaustMyths | The Last Days of the Big Lie - Last Gasp of the Holocaust Myths
 4392 | 10m | 77494Poland | POLAND 1936 DOCUMENTARY FILM WARSAW JEWISH NEIGHBORHOOD 77494
 4392 | 38m | LSD1967 | LSD
 4392 | 1h40 | TheCourtMartialOfBillyMitchell1955 | Court Martial of Billy Mitchell
@@ -525,7 +489,7 @@
 [LONG] 4260 | 22h38 | the-world-at-war-1973_202512 | The World At War 1973 Series
 [LONG] 4248 | 10h26 | zoomer-historian-archive | The Complete Zoomer Historian Archive
 4243 | 19m | gov.archives.arc.39983 | BODY SEARCH, ca. 1942 - ca. 1945
-[LONG] 4223 | 11h40 | economics-usa-01-resources-and-scarcity | Economics U$A I ★ "Lost" Annenberg Telecourse with Closed Captions and MKV
+[SERIES,LONG] 4223 | 11h40 | economics-usa-01-resources-and-scarcity | Economics U$A I ★ "Lost" Annenberg Telecourse with Closed Captions and MKV
 4221 | 2h11 | 22thefateofeurope | VICTORY AT SEA
 4204 | 32m | theshockofthenewlandscapeofpleasurepart2_201504 | The Shock of the New: The Landscape of Pleasure part 2
 4193 | 10m | 17784pinupgirlsvwr | " PIN UP GIRL " CLASSIC WWII ILLUSTRATION W/ ARTIST RUSSELL PATTERSON MODEL AGENCY COVER G
@@ -546,13 +510,11 @@
 4086 | 2h58 | 08warinthenorth | CRUSADE IN THE PACIFIC
 4084 | 7m | 70752FlashesOfAction | " FLASHES OF ACTION " AMAZING MOMENTS OF WORLD WAR I COMBAT CAUGHT ON CAMERA 70752
 [SERIES,LONG] 4070 | 19h39 | highway-to-heaven | Highway To Heaven 1984-1989 Season 1-5
-4068 | 59m | dn2007-0823_vid | Democracy Now! Thursday, August 23, 2007
 4066 | 28m | theshockofthenewviewfromtheedgepart2_201504 | The Shock of the New: View From the Edge
 4062 | 22m | gov.archives.arc.40119 | STRATEGIC SERVICE TRANSMITTER-RECEIVER NUMBER I (SSTR-1)
 4055 | 30m | theshockofthenewthethresholdoflibertypart1_201505 | The Shock of the New: The Threshold of Liberty part 1
 4043 | 25m | MotionPicture0064 | Winter Soldier Investigation Americal Division
 4040 | 30m | 18294-chlorine-and-the-firefighter-vwr | " CHLORINE AND THE FIREFIGHTER " CHLORINE GAS LEAK EMERGENCY TRAINING FILM 18294
-[LONG] 4039 | 7h34 | american-passages-01-native-voices | American Passages (Original) ★ "Lost" Annenberg Telecourse
 4038 | 5m | 81844ManFromLoxVwr | INFAMOUS LIQUID OXYGEN HANDLING SCARE FILM "THE MAN FROM LOX" 81844
 4030 | 4m | PrivateSnafu-ThreeBrothers1944 | Private Snafu - Three Brothers
 4024 | 1h15 | ektham-naheloz-2-2023 | Al Qassam video archive
@@ -564,20 +526,20 @@
 3974 | 13m | lightningwarinthemiddleeast | The Lightning war in the Middle East.
 3973 | 34m | TroopCarrierAirplanes-CockpitProcedure | How to Fly: Troop Carrier Airplanes - Cockpit Procedure
 3972 | 9m | KillOrBeKilled | Kill Or Be Killed
-3967 | 5m | NotASingleJewDiedInAGasChamber-HiddenHolocaustHistory | Not a Single Jew Died in a Gas Chamber - Hidden Holocaust History
+[JUNK] 3967 | 5m | NotASingleJewDiedInAGasChamber-HiddenHolocaustHistory | Not a Single Jew Died in a Gas Chamber - Hidden Holocaust History
 3964 | 12m | gov.archives.arc.604487.2 | B-17G Bomber "Bit O' Lace", compiled 1944 - 1945 (Reel 2 of 3)
 3935 | 4m | PrivateSnafu-HotSpot1945 | Private Snafu - Hot Spot
 3907 | 37m | IntroductionToTheP-39 | Introduction to the P-39
 3903 | 39m | TheStoryOfTheFourteenthAirForce | The Story of the Fourteenth Air Force
 3903 | 56m | theworldatwar17morningjuneaugust1944reel1 | The World at War: 17 -- Morning, June - August 1944
 3899 | 5m | HCTWW2 | Dramatic World War II Combat Footage From The Eastern Front 1941-1942 Hell On Earth
-3885 | 44m | vintage-vhs-history-channel-world-war-ii-the-war-chronicles-volume-6 | [Vintage VHS] History Channel: World War II, The War Chronicles (Volume 6)
+[SERIES] 3885 | 44m | vintage-vhs-history-channel-world-war-ii-the-war-chronicles-volume-6 | [Vintage VHS] History Channel: World War II, The War Chronicles (Volume 6)
 [LONG] 3878 | 13h07 | ted-tv-series-complete-series-2024-2026 | Ted 2012 Movie Comedy/Fantasy Ted 2 2015 Movie Comedy, Peacock Original Series Ted TV Seri
 3860 | 55m | NavyBlues | Navy Blues
 3859 | 56m | theworldatwar15homefiresbritain19401944 | The World at War:15 Home Fires, Britain 1940 - 1944
 3850 | 28m | gov.dod.dimoc.25139 | AMERICAN NAVY IN VIETNAM, THE
 3839 | 13m | 1938-11-15-UfA-Tonwoche-428 | 1938-11-15 - UfA-Tonwoche Nr. 428
-3813 | 1h53 | TheHolocaustLie-ByDavidIrvingHistoricalFactVs.Fiction | The Holocaust Lie - by David Irving: Historical Fact vs. Fiction
+[JUNK] 3813 | 1h53 | TheHolocaustLie-ByDavidIrvingHistoricalFactVs.Fiction | The Holocaust Lie - by David Irving: Historical Fact vs. Fiction
 [LONG] 3810 | 9h52 | the-visitor-series | The Visitor Series
 3801 | 17m | gov.dod.dimoc.52240 | 15 AF HERITAGE - HIGH STRATEGY - BOMBER AND TANKERS TEAM
 3794 | 33m | WMARReel649 | Reel 649
@@ -607,14 +569,10 @@
 [LONG] 3580 | 3h55 | apocalypse-world-war-one-2014-x1411 | Apocalypse - World War One 2014
 3580 | 41m | cbpf_00001 | Vietnam Day Berkeley
 3568 | 57m | TheWarWeLeftBehind | The War We Left Behind
-3568 | 1h58 | dn2006-0821_vid | Democracy Now! Monday, August 21, 2006
 [LONG] 3560 | 17h09 | Ken-Burns-The-Vietnam-War | Ken Burns: The Vietnam War
-3559 | 23m | gov.dod.dimoc.26979 | STAFF FILM REPORT 66-27A
 3558 | 49m | 20141212NewWorldNextWeek213 | New World Next Week: Episode213 - Torture Report, Sony Hack, Oakland Undercover
 3555 | 7m | ourwar2 | British Officer steps on IED placed by Taliban, requiring immediate Medevac during intense
 3553 | 7m | gov.archives.arc.44317.1 | SIEG IM WESTERN (Reel 1 of 12)
-3550 | 59m | dn2008-0317_vid | Democracy Now! Monday, March 17, 2008
-3549 | 59m | dn2004-1119_vid | Democracy Now! Friday, November 19, 2004
 [LONG] 3546 | 6h32 | TheGreatestStoryNeverTold_201906 | The Greatest Story Never Told
 3539 | 1h02 | OtherLossesAFilmByJamesBacque_201901 | Other Losses A Film By James Bacque
 3532 | 27m | 91964-life-in-the-thirties-vwr | " LIFE IN THE THIRTIES " 1930s DOCUMENTARY FILM GREAT DEPRESSION, NEW DEAL, DUST BOWL, FDR
@@ -630,7 +588,6 @@
 3442 | 1h27 | the-battle-for-marjah | The Battle For Marjah
 3437 | 5m | HCT6juyt | World War II Intense Combat Footage
 [LONG] 3437 | 3h51 | last-of-the-summer-wine-series-16 | Last of the Summer Wine (Series 16)
-3431 | 29m | gov.dod.dimoc.26957 | STAFF FILM REPORT 66-1
 3413 | 18m | BaggioVietnampart1 | Vietnam part 1
 3399 | 21m | 88614-chinese-civil-war-stock-footage | 1950s CHINESE CIVIL WAR DOCUMENTARY MAO ZEDONG VS. CHIANG KAI-SHEK KMT VS CCP ARMY 88614
 [LONG] 3399 | 8h47 | wwii_in_hd | History - WWII in HD
@@ -639,12 +596,10 @@
 3379 | 30m | 200353_The_Bridge | The Bridge
 3370 | 13m | 31434WestfrontWWINewsreelRexfer | WWI GERMAN WESTERN FRONT NEWSREEL 1914-1918 FIRST WORLD WAR 31434
 3361 | 30m | theveryremarkableyamatofamilypart2_201505 | The Very Remarkable Yamato Family.
-3360 | 24m | gov.dod.dimoc.26973 | STAFF FILM REPORT 66-22A
 3350 | 6m | 84584-the-fight-for-stalingrad-german-film-mos-vwr | 1942 GERMAN NEWSREEL BATTLE OF STALINGRAD OPERATION BARBAROSSA EASTERN FRONT 84584
 3332 | 19m | USAF-11022 | Stock Footage From "The Last Bomb," 1944-1945
 3331 | 2h04 | 13-nights-of-halloween-night-4-the-walking-dead-the-final-season | 13 Nights of Halloween: Night 4 - The Walking Dead: The Final Season
 3326 | 10m | NPC-4977 | Japanese Soldiers In Manchuria WW2
-[LONG] 3324 | 10h41 | a-family-at-war-series-1-episode-11-of-13 | A Family At War (S01)
 3306 | 10m | gov.archives.arc.39075 | JAPAN SURRENDERS
 3305 | 18m | 55024AfganistanDreams | SOVIET INVASION OF AFGHANISTAN USSR PROPAGANDA FILM 55024
 3297 | 11m | TheFinishedFighter | The Finished Fighter
@@ -656,31 +611,25 @@
 3279 | 28m | gov.dod.dimoc.25243 | SMALL BOAT NAVY, THE
 3277 | 7m | InfantryWeaponsandtheireffects | Infantry weapons and their effects
 3268 | 8m | CapturedNorthKoreanCombatFootage | Captured North Korean Combat Footage
-[LONG] 3265 | 9h08 | a-science-odyssey | A Science Odyssey ★ "Lost" PBS Science History Series
 3262 | 23m | BaggioVietnampart2_0 | Vietnam part 2
-3258 | 28m | gov.dod.dimoc.26967 | STAFF FILM REPORT 66-18A
 3256 | 41m | 20111207BobTuskin | on 'the bob tuskin show' - december 7, 2011
-[JUNK] 3251 | 45m | sexinthevietnamwarbyhistorydubbedandsubtitledinkorean | 섹스 & 히스토리 : 전쟁야사 7부 베트남전 Sex in the Vietnam War (by History) [dubbed and subtitled In Kore
 3249 | 43m | wbmisc-publicdomain | Miscellaneous Warner Bros. cartoons in the public domain
 3239 | 16m | EF-257 | The March of Time - Ireland
 3239 | 28m | VietnamTheBattleOfKheSanh | Vietnam: The Battle Of Khe Sanh
 3237 | 17m | homefront1917to1919wartransformsamericanlife | Home front, 1917-1919: war transforms American life
 3224 | 34m | TheJapaneseArmyAndNavy | The Japanese Army and Navy
-[LONG] 3221 | 13h50 | 12_20250425 | Семнадцать мгновений весны / Seventeen Moments of Spring
 3221 | 1h37 | youtube-S4xUS8IVTEY | Sink the Bismarck! (1960) - a gripping wartime British naval drama
 3217 | 7m | NegroPilots | Negro Pilots
 3200 | 55m | NotJustPassingThrough | Not Just Passing Through
 [LONG] 3199 | 6h23 | TheGreatestStoryNeverToldAdolfHitlerTheFullDocumentary | The Greatest Story Never Told Adolf Hitler ( The Full Documentary)
 3197 | 2h44 | effects-of-the-atomic-bomb-on-hiroshima-and-nagasaki | Effects of the Atomic Bomb on Hiroshima and Nagasaki
 3190 | 13m | 27424CrackThatTank | "CRACK THAT TANK" RESTRICTED WWII INFANTRY TRAINING FILM 1943 ANTI-TANK WARFARE 27424
-3180 | 31m | gov.dod.dimoc.26971 | STAFF FILM REPORT 66-2OA
 3174 | 13m | 79084FightingMenKeepItClean | U.S. Army WWII Rifle Cleanliness Combat Training Film M-1 Garand 1943 79084
 3170 | 13m | 80534F14OneOfAKind | GRUMMAN F-14 TOMCAT AIR TO AIR COMBAT PROMOTIONAL FILM 80534
 3163 | 2h02 | 1.-beneath-hill-60 | Beneath Hill 60
 3160 | 14m | gov.archives.arc.653944 | The Hollow Coin
 3152 | 5m | ProjectTower1945 | Project Tower - Trinity A-Bomb Camera
 [SERIES,LONG] 3152 | 12h27 | bearcats-the-complete-series-1971 | Bearcats - The Complete Series 1971
-3150 | 1h56 | godard-ivens-klein-lelouch-marker-resnais-varda-loin-du-vietnam-com-legendas-em-pt-br | Loin Du Vietnam Godard Ivens Klein Lelouch Marker Resnais Varda
 3140 | 19m | F6FHellcat_PilotInstruction | F6F Hellcat: Pilot Instruction
 3138 | 32m | 78344ThisIsParrisIsland | U.S. MARINE CORPS THIS IS PARRIS ISLAND 1960s BOOT CAMP FILM 78344
 3137 | 20m | gov.archives.arc.2894 | CONQUEST BY AIR
@@ -689,19 +638,17 @@
 3115 | 14m | 201153_Battle_of_the_United_States | Battle of the United States
 [SERIES,LONG] 3114 | 20h37 | the-a-team-tv-series-1983-1987-complete-series-tv-pg | The A-Team TV Series 1983–1987 Complete Series TV-PG
 3112 | 8m | 83474-david-plen-9-mos-vwr | VIETNAM WAR RAW FOOTAGE CAPTURED VIET CONG ARMS CACHE & TUNNEL COMPLEX ENTRANCE (SILENT) 8
-3110 | 59m | dn2007-0404_vid | Democracy Now! Wednesday, April 4, 2007
 [LONG] 3103 | 3h16 | vhs-tape-october-1990-wesh-three-quantum-leap-episodes-nbc-news-at-this-hour-night-court | VHS Tape - October 1990 - WESH - Three Quantum Leap Episodes, NBC News at This Hour, Night
 3090 | 43m | VetsSpeakOut | Vets Speak Out, 10/29/05
 3088 | 20m | PET997_R-1 | [Army Base, Mess Hall, Soldiers Marching, Drills]
 3084 | 16m | Unit_Training_Film_1 | Unit Training Film 1, Warm Moving Bodies
 3069 | 2h07 | 22surrenderoccupation | CRUSADE IN THE PACIFIC
 3066 | 14m | gov.archives.arc.12080 | SHOOTING FOR SURVIVAL, ca. 1960 - ca. 1969
-3065 | 2h56 | AV_175_176_177-LIES_AGREED_UPON-_GEORGE_SELDES_AND_THE_AMERICAN_PRESS | Alternative Views #175,176,177: LIES AGREED UPON: GEORGE SELDES AND THE AMERICAN PRESS (PA
+[SERIES] 3065 | 2h56 | AV_175_176_177-LIES_AGREED_UPON-_GEORGE_SELDES_AND_THE_AMERICAN_PRESS | Alternative Views #175,176,177: LIES AGREED UPON: GEORGE SELDES AND THE AMERICAN PRESS (PA
 3064 | 53m | WarInTheGulfVolumeOneDesertShieldWeaponsOfTheGulfWarVideoOrdnance | War In The Gulf Volume One - Desert Shield Weapons Of The Gulf War (VHS)
 [SERIES] 3064 | 13m | youtube-wKJ8PmeOKKU | Adolf Hitler's 50th Birthday Military Parade - 20/04/1939 HD 1080p
 3063 | 16m | gov.archives.arc.654133 | Turkey
 3054 | 23m | gov.dod.dimoc.30144 | THE BIG PICTURE - COMMAND DECISION: THE INVASION OF SOUTHERN FRANCE
-3031 | 1h03 | war-in-ukraine-go-pro-series-01-12-2023 | War in Ukraine: GoPro Series
 [LONG] 3030 | 4h02 | TheRiseOfTheNaziPartyPt.1 | The Rise Of The Nazi Party Pt. 1
 [SERIES,LONG] 3029 | 9h07 | peacock-original-series-ted-tv-series-complete-series-2024-2026-fantasy-comedy_202605 | Peacock Original Series Ted TV Series Complete Series 2024–2026 Fantasy Comedy Television 
 3028 | 16m | youtube-02iLNTZRO1o | War in Syria 2015 - FSA Close Combat Footage During Firefights and Clashes in Darayya City
@@ -721,7 +668,6 @@
 2955 | 5m | 55604-russian-wwii-fillm | SOVIET RED ARMY ASSAULT ON BERLIN, GERMANY APRIL 1945 SURRENDER OF GERMANY FALL OF BERLIN 
 2943 | 4m | ADC-4360a | Wöbbelin Concentration Camp, Ludwigslust, Germany, 05/05/1945
 2942 | 5m | PrivateSnafu-Outpost1944 | Private Snafu - Outpost
-2926 | 17m | gov.dod.dimoc.27007 | STAFF FILM REPORT 66-5A
 2922 | 1h16 | TF-25 | U.S. Army Training Film - Bayonet Training, 1938
 2919 | 9m | NPC-2704 | Landings And Take Offs Aboard USS Enterprise (CV-6), 1941 - 1942
 2918 | 13m | EF-105 | The March of Time - Brazil
@@ -731,11 +677,10 @@
 [SERIES,LONG] 2909 | 6h32 | adolf-hitler-the-greatest-story-never-told-documentary-full | Adolf Hitler: The Greatest Story Never Told (Full documentary, 1080p, Eng sub)
 2907 | 30m | theshockofthenewthethresholdoflibertypart1_20150518 | The Shock of the New: The Threshold of Liberty: Part 2
 2902 | 27m | gov.archives.arc.36901 | FUNDAMENTALS OF RIFLE MARKSMANSHIP
-2898 | 1h48 | DeOcculting-LasVegasShooting | "De-Occulting the Las Vegas Shooting" (2017) 👁️
+[SERIES] 2898 | 1h48 | DeOcculting-LasVegasShooting | "De-Occulting the Las Vegas Shooting" (2017) 👁️
 2895 | 1h30 | milosevictrial021202t1p1 | Milosevic Trial ICTY 02-12-2002 part 1
 2891 | 28m | ActionatAnguar | Action at Anguar
 2890 | 9m | TwoDownandOnetoGo | Two Down and One to Go
-2884 | 59m | dn2007-0323_vid | Democracy Now! Friday, March 23, 2007
 2881 | 1h04 | GhostsOnTheLoose1943THEEASTSIDEKIDS | Ghosts On The Loose (1943) The East Side Kids
 2881 | 1h58 | TheRoaringTwenties1939_201901 | The Last Tommy (WW1)
 2877 | 35m | gov.dod.dimoc.20377 | BATTLE OF SAN PIETRO
@@ -764,7 +709,6 @@
 2749 | 58m | scm-332586-july4special-declaration-past | July 4 Special - Declarations - a Revered Past and a future foretold?
 2744 | 39m | TheFredLeuchterReport | The Fred Leuchter Report
 2731 | 28m | theshockofthenewviewfromtheedgepart2_20150427 | The Shock of the New: View From the Edge part 2
-2728 | 1h31 | JackOtto02.24.07 | Jack Otto - Episode 02.24.2007
 2721 | 16m | 79574F14ProgressReport5TheOperationalTomcatRexfer | F-14 TOMCAT PROGRESS REPORT #5 THE OPERATIONAL TOMCAT 79574
 2720 | 10m | NPC-4951 | Gun Camera Views Of P-38 In Attacks On Italy; Fighter Kills On D-Day
 2717 | 19m | AFVNRadioAndTelevisionStationApril081970 | AFVN Radio And Television Station
@@ -781,25 +725,23 @@
 2670 | 1h46 | EUROPATheLastBattlePart4_201906 | EUROPA - The Last Battle (2017) - Part 4
 2664 | 1h19 | Ancientjewishliestheeternaljew1 | BANNED: Ancient Jewish Lies & The Eternal Jew
 2662 | 1h31 | milosevictrial121102t1 | Milosevic Trial ICTY 12-11-2002 part 1
-2661 | 1h12 | EugeneOrenstein26august2011YiddishBookCenter | Eugene Orenstein 26August2011 Yiddish Book Center
+[SERIES] 2661 | 1h12 | EugeneOrenstein26august2011YiddishBookCenter | Eugene Orenstein 26August2011 Yiddish Book Center
 2659 | 8m | KokodaFrontLine | Kokoda Front Line!
 2656 | 28m | gov.dod.dimoc.30126 | BATTLE OF NORTH AFRICA, PART 1
-2655 | 1h19 | PaulAzaroff10feb2015YiddishBookCenter | Paul Azaroff 10Feb2015 Yiddish Book Center
+[SERIES] 2655 | 1h19 | PaulAzaroff10feb2015YiddishBookCenter | Paul Azaroff 10Feb2015 Yiddish Book Center
 2654 | 37m | TF1-3354 | The B-29 Flight Engineer
 2644 | 1h19 | HerveRyssenTheJewsTheRussianRevolution | Hervé Ryssen - The Jews & The ((( Russian))) Revolution NEW DOCUMENTARY
 2631 | 1h02 | EUROPATheLastBattlePart2 | EUROPA The Last Battle (2)
 2631 | 1h02 | MaryPickford3 | Little American (1917, WW1, Mary Pickford)
 2627 | 8m | 85834-fighting-men-how-to-get-killed | WWII ARMY GROUND FORCES TRAINING FILM " HOW TO GET KILLED IN ONE EASY LESSON " 1943 85834
-2626 | 26m | gov.dod.dimoc.26962 | STAFF FILM REPORT 66-13A
 2623 | 1h40 | HellOnTheEasternFrontWW2Movie | Hell On The Eastern Front (WW 2 Movie)
 2622 | 1h58 | youtube-_Iw-1bOQNIA | Naudet Brothers 9/11 Documentary (Full)
 2621 | 21m | 28824behindnazigunsvwr | WORLD WAR II RESTRICTED FILM GERMAN INDUSTRIAL MACHINE "BEHIND NAZI GUNS" 28824
 2618 | 1h01 | TheWorldWarTheJewsLost191919391 | BANNED: The World War the Jews LOST! (1919-1939)
 [LONG] 2617 | 21h08 | ba-baa_blacksheep_Lando18 | Baa Baa Black Sheep (complete TV series)
-[LONG] 2597 | 6h25 | bandofbrotherspart12004wljtpbs19911992 | Blank VHS Tape: Band Of Brothers Part 1 & WLJT PBS (2004/1992/1991)
+[SERIES,LONG] 2597 | 6h25 | bandofbrotherspart12004wljtpbs19911992 | Blank VHS Tape: Band Of Brothers Part 1 & WLJT PBS (2004/1992/1991)
 2594 | 19m | 23554MarinesTakeTarawaColorRetransferWarp | WITH THE MARINES AT TARAWA 1945 ACADEMY AWARD WINNING DOCUMENTARY 23554
 [LONG] 2587 | 11h59 | europa-the-last-battle_202006 | EUROPA The Last Battle
-2587 | 20m | gov.dod.dimoc.26983 | STAFF FILM REPORT 66-3OA
 2585 | 15m | gg-49955-john-craig-phillippines-footage-mos-vwr | 1940 FOOTAGE OF JOHN D. CRAIG'S TRIP TO THE PHILIPPINES GOLD MINING OPERATIONS GG 49955
 2581 | 18m | BaggioVietnampart3THEEND | Vietnam part 3 THE END
 2581 | 7m | DaffyDuckVs.TheNazis1943 | Daffy Duck vs.The Nazis (1943)
@@ -816,14 +758,13 @@
 2530 | 6m | a-body-cam-war-footage-of-dpr-and-foreign-volunteers-gunfight-against-ukrainian-army-.-360p | A Body Cam War Footage Of DPR And Foreign Volunteers Gunfight Against Ukrainian Army .( 36
 2526 | 33m | The_Undefeated | The Undefeated
 2526 | 1h18 | victoryatsea | Victory at Sea
-[LONG] 2523 | 7h34 | american-passages | American Passages (Alternate) ★ "Lost" Annenberg Telecourse
+[SERIES,LONG] 2523 | 7h34 | american-passages | American Passages (Alternate) ★ "Lost" Annenberg Telecourse
 2521 | 2h25 | lddnf | English Subtitles - Léon Degrelle, Autoportrait D'un Fasciste I & II
 2518 | 25m | america11thearsenalreel2 | America: 11--The Arsenal
-2517 | 2h42 | YvetteChaveMarrin11Mar2018YiddishBookCenter | Yvette (Chave) Marrin 11Mar2018 Yiddish Book Center
+[SERIES] 2517 | 2h42 | YvetteChaveMarrin11Mar2018YiddishBookCenter | Yvette (Chave) Marrin 11Mar2018 Yiddish Book Center
 2507 | 8m | 22914-german-gun-camera-mos-vwr | GERMAN GUN CAMERA FOOTAGE LUFTWAFFE FIGHTER ACES VS. SOVIET FIGHTERS & B-17 BOMBER AIRCRAF
 2507 | 13m | 78594AircraftFamiliarizationF8U1P | U.S. Navy Vought F8U Crusader 1P Reconnaissance Aircraft Familiarization 78594
 2500 | 11m | SubmarinePhysicalPrinciples | PHYSICAL PRINCIPLES OF THE SUBMARINE HOW DOES A SUBMARINE WORK 2008
-2499 | 21m | gov.dod.dimoc.26958 | STAFF FILM REPORT 66-1OA
 2497 | 8m | KLx1MBvW9oY1NnIb098TCneA0rJUMF | SOVIET ATOMIC BOMB & HYDROGEN BOMB TESTS SEMIPALATINSK TEST SITE LAKE CHAGAN NUCLEAR XD300
 2494 | 18m | 21344BattleOfMidway | JOHN FORD'S BATTLE OF MIDWAY 1942 WWII U.S. NAVY FILM *RESTORED VERSION* 21344
 2489 | 4m | HCTedfc | The German Soldier - To The Bitter End (Combat Footage)
@@ -841,7 +782,6 @@
 2447 | 21m | AShipIsBorn | A Ship Is Born
 2445 | 28m | AmericanSoldierinAction | American Soldier in Combat
 2440 | 2h59 | norman-mccabe | Norman McCabe Warner Brothers Direction Colection
-2439 | 16m | gov.dod.dimoc.26981 | STAFF FILM REPORT 66-29A
 2438 | 12m | JimiHendrixmachineGunrequiemForFredHamptonAndMarkClark | Jimi Hendrix "Machine Gun" (Requiem for Fred Hampton and Mark Clark)
 2436 | 20m | 0069_News_Magazine_of_the_Screen_April_05_00_27_00 | [News Magazine of the Screen, April]
 2431 | 1h29 | milosevictrial021202t1p2 | Milosevic Trial ICTY 02-12-2002 part 2
@@ -853,12 +793,10 @@
 2417 | 26m | gov.archives.arc.1661968 | Death of a Regime
 2417 | 1h55 | vintage-vhs-battlefield-the-battle-of-midway | [Vintage VHS] Battlefield: The Battle of Midway
 [LONG] 2416 | 6h32 | GreatestStoryNeverTold_201809 | Adolf Hitler: The Greatest Story Never Told [Sous-Titres FR]
-2416 | 1h20 | impartial-truth-adolf-hitler-a-last-appeal-to-reason-Arabic-subtitle | Adolf Hitler - A Last Appeal To Reason. With Arabic translation. (أدولف هتلر- أخر نداء للع
-2414 | 51m | youtube-LC6_NNjZENU | World War II In Colour: Episode 1 - The Gathering Storm (WWII Documentary)
 2409 | 11m | gov.archives.arc.38686 | WOMEN IN DEFENSE
 [LONG] 2408 | 5h09 | studs-lonigan-1979 | Studs Lonigan TV Mini-Series (1979)
 2406 | 4m | AmazingRealCombatFootageFromWW2_201504 | Amazing Real Combat Footage From WW 2
-2404 | 22m | 29112VietnamHomeMovies | VIETNAM WAR in LAOS HOME MOVIES SHOT BY MEMBER OF THE RAVENS KRT BOMBING HO CHI MINH TRAIL
+[SERIES] 2404 | 22m | 29112VietnamHomeMovies | VIETNAM WAR in LAOS HOME MOVIES SHOT BY MEMBER OF THE RAVENS KRT BOMBING HO CHI MINH TRAIL
 2404 | 57m | DoubleACS_IS1918 | Inside Scoop 1918
 2402 | 19m | safety_at_sea | Safety at sea - Dangerous Goods at sea part two
 [LONG] 2400 | 29h54 | 01-world-war-i | World War I
@@ -870,7 +808,6 @@
 2377 | 2h45 | the-great-escape-1963 | Dramatic POW Escape
 2375 | 52m | vietnamjournalofawar | Vietnam: Journal of a War
 2369 | 9m | gov.archives.arc.44358.1 | BILDER VOM EINSATZ DER LUFTWAFFE IM POLENFELDZUR (Reel 1 of 2)
-2364 | 46m | youtube-h_LwdbFDuH0 | Apocalypse: The Second World War - Episode 1: Hitler's Rise To Power (WWII Documentary)
 [LONG] 2361 | 4h20 | Apocalypse-World_War_I | Apocalypse-World_War_I
 2358 | 11m | hitler-addresses-sa-and-ss-troops-new-party-flags-consecrated-1934 | Hitler Addresses SA and SS Troops New Party Flags Consecrated 1934
 2356 | 10m | NPC-3408 | "Out Takes And Supplements From "Attack In The Pacific" AFIF-3
@@ -878,18 +815,17 @@
 2353 | 28m | 81964USArmyReadyToStrike | U.S. ARMY 25th INFANTRY DIVISION IN VIETNAM 1966-68 "READY TO STRIKE" 81964
 2353 | 30m | ThisIsThePhilippines1945 | This is the Philippines
 2347 | 1h05 | TheStrangeCaseOfDoctorRX1942 | The Strange Case Of Doctor RX (1942)
-2347 | 1h02 | vid-20220613-093809 | Europa: La última batalla - Segunda parte - con subtítulos en español
 2345 | 7m | gov.archives.arc.44317.2 | SIEG IM WESTERN (Reel 2 of 12)
 2335 | 9m | NPC-10131 | Japanese Imperial Navy, WWII
 2334 | 14m | 28232BKnowYourEnemyJapan | KNOW YOUR ENEMY JAPAN! WWII TRAINING & PROPAGANDA FILM 28232B
 2331 | 13m | WereInTheArmyNow | We're In The Army Now
 2329 | 1h44 | LionsOfTobruk1970WW2Action | Lions Of Tobruk (1970) WW 2 Action
-2329 | 1h23 | WeNeedToTalkAboutTheJews | "We Need To Talk About The Jews" (2018) ✡️
+[SERIES] 2329 | 1h23 | WeNeedToTalkAboutTheJews | "We Need To Talk About The Jews" (2018) ✡️
 2329 | 1h49 | tobruk-1967_202011 | Battle of Tobruk
 2326 | 2h45 | dahboo77 | DAHBOO77
 2322 | 14m | OperationVittles | Operation Vittles
 2321 | 17m | CollectingAndReportingEnemyInformationbyFighterPilots | Collecting And Reporting Enemy Information by Fighter Pilots
-2319 | 1h00 | NewsReviewNumberTwoTheWar19411944 | News Review Number Two: The War 1941-1944
+[SERIES] 2319 | 1h00 | NewsReviewNumberTwoTheWar19411944 | News Review Number Two: The War 1941-1944
 2317 | 31m | report-from-vietnam-feburary-27-1968 | Report From Vietnam (CBS News, Feburary 27, 1968)
 2314 | 26m | betweenthewarsradioracismandforeignpolicy_20150427 | Radio, racism and foreign policy
 2313 | 7m | gov.archives.arc.27343 | Stock Footage of Saigon
@@ -915,7 +851,6 @@
 2262 | 44m | ImperialMarinesInShanghai | Imperial Japanese Marines In Shanghai 1943
 2257 | 1h01 | 21154TheFightingLady | "THE FIGHTING LADY" *RESTORED VERSION* USS YORKTOWN IN WWII EDWARD STEICHEN DOCUMENTARY 21
 2256 | 22m | DiaryofaSergeant | Diary of a Sergeant
-2255 | 54m | TheWorldAtWarEpisode16InsideTheReichGermany1940-1944 | The World At War Episode 16 Inside The Reich Germany ( 1940– 1944)
 2255 | 58m | scm-546033-c4ifeb23chiptatumscalia | C4I Feb 23 Chip Tatum Scalia
 2249 | 30m | howtocureinflationpart2_201505 | Free to Choose.
 2248 | 2h08 | WhenTrumpetsFade1998WW2 | When Trumpets Fade (1998) WW2
@@ -928,7 +863,6 @@
 [LONG] 2238 | 17h15 | Ken-Burns-The-Vietnam-War-X | Ken Burns: The Vietnam War (Explicit Language)
 2235 | 20m | TheAmericanSceneNumber11LibraryOfCongress | The American Scene Number 11: Library of Congress
 2235 | 19m | TheCaseoftheTremendousTrifle | The Case of the Tremendous Trifle
-2234 | 1h57 | dn2006-1219_vid | Democracy Now! Tuesday, December 19, 2006
 2234 | 58m | scm-374865-c4i-fornov26wrichsheridanandp | C4I-for Nov 26 w Rich Sheridan and Prof Bill Black - on Money!
 [SERIES] 2228 | 16m | world-war-one-footage-1080p | World War One
 2226 | 13m | 22684AmericaGoesOverPt1Mos | WORLD WAR I DOCUMENTARY AMERICA GOES OVER REEL 1 22684
@@ -946,19 +880,15 @@
 2178 | 10m | 79034UnitedStatesCoastGuardFilmIce | UNITED STATES COAST GUARD INTERNATIONAL ICE PATROL & ICE BREAKERS 79034
 2172 | 12m | NPC-47448 | Sea Air Land (SEAL) Team One 1970-05-29
 2164 | 28m | destinationamerica4everythingisbetterinamericareel1 | Destination America: 4--Everything is Better in America
-2162 | 1h58 | dn2006-0712_vid | Democracy Now! Wednesday, July 12, 2006
 2162 | 29m | japanese-air-force-in-china-1940-rare-propaganda | Japanese Air Force In China (1940) Rare Propaganda
-2161 | 24m | gov.dod.dimoc.20203 | AIR FORCE NEWS REVIEW 142 -- AIR FORCE 20 - 1947 -1967
+[SERIES] 2161 | 24m | gov.dod.dimoc.20203 | AIR FORCE NEWS REVIEW 142 -- AIR FORCE 20 - 1947 -1967
 2159 | 58m | scm-252714-c4iformay7patricianewsandlest | C4I for May 7 Patricia News and Lester!
 2158 | 9m | CombatReport | Combat Report
 2157 | 43m | ForGodAndCountry | For God and Country
-2157 | 59m | dn2004-0430_vid | Democracy Now! Friday, April 30,2004
 2154 | 26m | destinationamerica4everythingisbetterinamericareel2 | Destination America: 4--Everything is Better in America
 [LONG] 2152 | 18h11 | 1x-01-pilot_202508 | American Dreams (2002-2005)
 2150 | 48m | the-sensational-seventies-1971 | The Sensational Seventies: 1971 (1979)
-[LONG] 2147 | 9h13 | episode-1-long-long-holiday | The Long Long Holiday
 [SERIES,LONG] 2141 | 4h01 | hacksaw.-ridge.-2016.1080p.-blu-ray.x-264-yts.-ag_202402 | Hacksaw Ridge and The Conscientious Objector
-2141 | 51m | youtube-TUanLhJ3IJA | World War II In Colour: Episode 2 - Lightning War (WWII Documentary)
 2140 | 21m | LC-53854 | Operation Holly, Bob Hope USO Christmas Show, 12/22/1968 - 12/28/1968
 2140 | 53m | MotionPicture0087.01a | The Selling of the Pentagon
 2138 | 11m | 59004GreatestDramaMisterNewYork | THE GREATEST DRAMA "MISTER NEW YORK" GROVER WHALEN BIOGRAPHY 59004
@@ -979,7 +909,7 @@
 2109 | 9m | gov.archives.arc.38661 | ALUMINUM
 2104 | 58m | PentagonInc | Pentagon, Inc.
 2103 | 1h44 | triumphdeswillens1935triumphofthewill_201908 | Triumph Des Willens (1935)
-2102 | 19m | gov.fdr.43 | World War II U.S. News Review
+[SERIES] 2102 | 19m | gov.fdr.43 | World War II U.S. News Review
 2097 | 30m | 201375_While_Brave_Men_Die | "While Brave Men Die..."
 2097 | 14m | 25472TheNavyAshoreInVietnam | THE NAVY ASHORE IN VIETNAM VIETNAM WAR FILM 25472
 2097 | 17m | USAF-11078 | Hiroshima, Way Of Life, 03/22/1946 - 04/08/1946
@@ -999,7 +929,6 @@
 2062 | 5m | gov.archives.arc.43528.1 | German newsreel excerpts (Reel 1 of 2)
 2060 | 29m | TF73856PhysicalFitness1967 | U.S. Army training film "Physical Fitness" 1967
 2055 | 28m | gov.archives.arc.2569481 | Big Picture: The Work Horse of the Western Front
-2054 | 32m | 01HowToSwimInTenEasyLessons | The Army-Navy Screen Magazine 03
 2053 | 22m | StrategicServicesTransmitterReceiverNumber1 | Strategic Services Transmitter Receiver Number 1
 [SERIES,LONG] 2050 | 3h56 | dvd-transfer-104 | DVD Transfer 104 (Super Bowl XXVI)
 2049 | 25m | palladiothearchitectreel2_201504 | Palladio, the architect and his influence in America
@@ -1016,5 +945,54 @@
 2031 | 27m | 5CitiesOfJune | Five Cities Of June
 2029 | 35m | 67884-revolution-underway-vwr | " REVOLUTION UNDERWAY " 1960s ANTI-COMMUNIST, ANTI-SUBVERSION, ANTI-BLACK POWER PROPAGANDA
 2029 | 11m | gov.archives.li.127-r-6323 | footage from the National Archives.of Vietnam
-2028 | 2h53 | caught-on-film | Caught On Film (2001 VHS)
+[SERIES] 2028 | 2h53 | caught-on-film | Caught On Film (2001 VHS)
 [SERIES,LONG] 2027 | 4h42 | the-houndcats-1972 | The Houndcats - Complete Series 1972
+2025 | 1h35 | DevilsKeep1983Part1 | Devil's Keep (1983) WW2 Film
+2024 | 31m | 30264TheGoldenTwentiesRexferVwr | A CHRONICLE OF THE AMERICA'S JAZZ AGE "THE GOLDEN 20s" DOCUMENTARY 30264
+2022 | 1h13 | la-casa-lobo | La Casa Lobo
+2020 | 27m | ErnstZundelAnti-german-hate-propaganda-in-wwii | Ernst Zundel Anti-German-Hate-Propaganda-in-WWII
+2020 | 1h46 | milosevictrial121002t1 | Milosevic Trial ICTY 12-10-2002 part 1
+[SERIES] 2019 | 1h37 | DeutscherAmaturkriegWW22 | Deutscher Amaturkrieg (WW2) German Amateur Film of WW2
+2019 | 2h45 | j-accuse.-1919 | J' Accuse 1919
+2018 | 14m | focusonsouthvietnam | Viet Nam--why [motion picture] : a timely report
+[LONG] 2018 | 3h00 | tus-2017_202111 | Finnish-Russian War Film (English Subtitles)
+2013 | 22m | 55924TheyKnowWhatTheyWant | ZENITH COLOR TELEVISION W/ REMOTE CONTROL 1960s PROMOTIONAL FILM 55924
+2009 | 8m | 54074YourTrafficOfficer | 1940s LAPD POLICE MOTORCYLE PATROLMAN RECRUITMENT FILM HARLEY DAVIDSON PANHEAD MOTORCYCLE 
+2004 | 10m | PricesUnlimited | Prices Unlimited
+2003 | 2h51 | longest-day-1962_202011 | Story of the D-Day Landings
+1998 | 15m | a-few-quick-facts | A Few Quick Facts
+[SERIES,LONG] 1997 | 4h12 | death-a-personal-understanding-01-what-is-death | Death: A Personal Understanding (Original) ★ The "Lost" Annenberg Series
+[LONG] 1992 | 4h22 | TheWehrmacht01AttackOnEurope | The Wehrmacht ● 01 Attack On Europe
+1991 | 28m | gov.archives.arc.2569609 | Big Picture: New German Army
+1990 | 15m | the-newsroom-why-america-is-not-the-greatest-country-anymore_202205 | The Newsroom WHY AMERICA IS NOT THE GREATEST COUNTRY ANYMORE
+1986 | 16m | MN-3383A | The Butterfly Bomb -- 4 Pound Fragmentation Bomb (M83)
+1986 | 58m | scm-265770-c4iformay14richsstewwandpatri | C4I for May 14, Rich S., Stew W. and Patricia 2
+1985 | 16m | USAF-11081 | British Commonwealth Occupation Force In Japan, 11/08/1945 - 06/04/1946
+1984 | 23m | 24692nuremburg | "NUREMBERG: IT'S LESSON FOR TODAY" WWII NUREMBERG WAR CRIME TRIALS DOCUMENTARY FILM Short 
+1983 | 9m | 19904technicolortestfilmvwr | "TECHNICOLOR FOR INDUSTRIAL FILMS" 1940 TECHNICOLOR PROCESS PROMOTIONAL FILM 19904
+1982 | 37m | TF1-4727 | The B-47: Pilot's Familiarization
+1980 | 31m | 77314-the-village-that-refuses-to-die-pt-1 | VIETNAM WAR DOCUMENTARY THE VILLAGE THAT REFUSES TO DIE PART 1 77314
+1980 | 5m | CommandmentsForHealthCleaningMessGear1945 | Private McGillicuddy - Commandments For Health: Cleaning Mess Gear
+1978 | 7m | StrictlyGi | The Army-Navy Screen Magazine 37 (partial)
+1976 | 19m | gov.archives.arc.34383 | COMBAT ACTIVITIES OF THE 1/501 BDE, 101ST ABN DIV (FIRE DROP); ETC
+1976 | 1h29 | videoplayback_20181119_0719 | Nothing But The Truth (1941) Bob Hope, Paulette Goddard
+1975 | 13m | 83414-david-plen-2-mos-vwr | 1967 VIETNAM WAR DAILIES 9TH INFANTRY DIVISION MEKONG DELTA PATROL OPERATIONS 83414
+1974 | 22m | iran-iraq-war-footage | Iran-Iraq War footage
+1972 | 9m | 71022GermanySurrenders | SURRENDER OF NAZI GERMANY NEWSREEL WWII 1945 71022
+1963 | 2h24 | Midnight1934HumphreyBogart_201901 | World War I Documentary
+1963 | 8m | gov.archives.arc.44172 | MAY DAY 1950
+1962 | 8m | gov.ntis.ava10767vnb1 | Hell for Leather
+1960 | 4m | HCTBattleOfTheBulge | Battle Of The Bulge 1944-1945 (Combat Footage)
+1959 | 8m | 30772TDRDroneServiceTests | U.S. Navy TDR-1 Drone Operational Test In South Pacific 30772
+1954 | 21m | 78814BombersOverNorthAfrica | WWII ARMY AIR FORCE FILM BOMBERS OVER NORTH AFRICA 78814
+[LONG] 1954 | 3h46 | AdolfHitlerVsTheJewWorldOrder_201601 | Adolf Hitler Vs The Jew World Order
+1953 | 12m | 74212GermanFilmHitlerHitlerInBerlin | "GERMANY AWAKE!" 1933 DOCUMENTARY ADOLF HITLER AS CHANCELLOR OF GERMANY NAZI PARTY REEL 4 
+1953 | 1h31 | TalkingItThrough020213 | Martin Luther King in Lodi: Stories and Visions (Parts One and Two) (Talking It Through)
+[LONG] 1953 | 5h47 | nybc-online-course-lecture-series-02 | An-sky: Jewish Writer, Russian Revolutionary
+[SERIES] 1945 | 2h47 | the-phoenix-and-the-carpet-complete-series-1997 | The Phoenix And The Carpet - Complete Series 1997
+1944 | 2h33 | imperialjapaneseculture | Japan's War in Colour
+1942 | 42m | F14TOMCATMiGKILLER | F-14 TOMCAT MiG KILLER
+[LONG] 1941 | 21h27 | Upstairs_Downstairs | Upstairs Downstairs
+1938 | 24m | fourstarplayhouse-thefiringsquad | ''Four Star Playhouse'' - The Firing Squad
+1938 | 22m | gov.archives.arc.34215 | 101ST ABN DIVISION RETURNS TO A SHAU VALLEY
+1936 | 43m | a-brief-history-of-hopium_20230505 | A Brief History Of Hopium

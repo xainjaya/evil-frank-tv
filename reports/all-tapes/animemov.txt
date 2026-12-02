@@ -1,4 +1,4 @@
-# Ch 53 Anime Movies & Ghibli (animemov): 569 tapes
+# Ch 53 Anime Movies & Ghibli (animemov): 568 tapes
 # [flags] views | length | archive id | title
 [LONG] 1005897 | 5h09 | anpanman-episodes-1-600 | Anpanman Episodes (1-600)
 [LONG] 840339 | 4h46 | anpanman-episodes-601-present | Anpanman Episodes (601-Present)
@@ -9,7 +9,7 @@
 118274 | 1h50 | nonton-whisper-of-the-heart-1995 | Nonton Whisper Of The Heart ( 1995)
 117061 | 1h31 | ninja-scroll_202207 | Ninja Scroll 1993
 92600 | 1h26 | totoro-fox-dub | My Neighbor Totoro Fox/Streamline dub VHS recording
-[LONG] 78723 | 5h05 | mario-anime-movie-4k-restoration | Super Mario Bros. - The Great Mission to Rescue Princess Peach [4K 16mm Restoration]
+[SERIES,LONG] 78723 | 5h05 | mario-anime-movie-4k-restoration | Super Mario Bros. - The Great Mission to Rescue Princess Peach [4K 16mm Restoration]
 74974 | 1h22 | Perfect_Blue_Movie | Perfect Blue Movie
 67955 | 13m | MTKBSubs | Mei and the Kittenbus (With Subtitles)
 67629 | 2h13 | princess-mononoke_202404 | Princess Mononoke
@@ -52,7 +52,7 @@
 18904 | 1h37 | Warriors_of_the_Wind_1990 | Warriors of the Wind 1990
 18114 | 1h07 | travelingfantasiesdvd | Traveling Fantasies (Fruits Version 1)
 [SERIES,LONG] 17738 | 3h32 | choujin-densetsu-urotsukidouji-1989-bdrip-1920x-1080p-x-265-hevc-dts-hd-max-2-2. | [sxales]Choujin Densetsu Urotsukidouji (1989)( Dual Audio)
-17447 | 13m | doraemon-traffic-safety-16mm | Doraemon Traffic Safety (1981) - 16mm Restoration
+[SERIES] 17447 | 13m | doraemon-traffic-safety-16mm | Doraemon Traffic Safety (1981) - 16mm Restoration
 17176 | 2h04 | ngockhai | 紅の豚
 16566 | 1h30 | from-up-on-poppy-hill-dub | From Up On Poppy Hill Dub
 [LONG] 15394 | 10h40 | guguganmoanime | Gu-Gu Ganmo (1984-1985 anime)
@@ -63,6 +63,7 @@
 14814 | 2h06 | 20.-se-levanta-el-viento | 20. Se Levanta El Viento
 14592 | 1h52 | orphan-iquix-kaisei-yakyoku-01-vhs-5-c-4-fbe-63 | Nightsong of splendor (1989)
 [SERIES] 13795 | 2h00 | doukyuusei-ova-ldrip | Doukyuusei: Natsu no Owari (OVA, 1994/1995, Pink Pineapple) (LaserDisc Rip)
+13571 | 1h27 | mi-vecino-totoro-1988-doblaje-latino-original-extras | Mi Vecino Totoro (1988) - Doblaje Latino Original + Extras
 13362 | 1h42 | redline_202305 | Redline
 13227 | 1h49 | youtube-j88zbhXC6oE | Youtube: j88zbhXC6oE - Fist of the North Star (full film)
 13058 | 1h30 | malice-doll-chapters | Malice@Doll All 3 Chapters (Sub)
@@ -74,7 +75,7 @@
 11734 | 26m | wtvnj-Saturday_Morning_Cartooning_-_My_Neighbor_Totoro | Saturday Morning Cartooning: My Neighbor Totoro
 11600 | 1h01 | mario-anime | (English Dubbed) Super Mario Bros.: The Great Mission to Rescue Princess Peach!
 [LONG] 11535 | 20h27 | RobotechTheMovie | Robotech The Movie & Friends
-11457 | 2h36 | rolw1 | Record of Lodoss War Vol. 1 (Animated)
+[SERIES] 11457 | 2h36 | rolw1 | Record of Lodoss War Vol. 1 (Animated)
 [SERIES] 11177 | 1h57 | nausicaa.-of.-the.-valley.-of.-the.-wind.-1984.-japanese.-1080p. | 風の谷のナウシカ
 10730 | 1h45 | the-castle-of-cagliostro_202311 | The Castle Of Cagliostro VHS Animaze Dub 2000
 10637 | 1h00 | 2022-06-18-22-52-14 | VHS Sailor Moon Super S: Black Dream Hole English Dubbed
@@ -82,14 +83,15 @@
 [SERIES] 10502 | 2h04 | castle-in-the-sky | Castle in the Sky (English Dub) (DVD ISO)
 10320 | 2h13 | armitage-iii | Armitage III (English Dubbed)
 10315 | 1h59 | howls-moving-castle_202506 | Howls Moving Castle
+[LONG] 10094 | 8h10 | transformers-the-headmasters-english-dub | Transformers - The Headmasters (Omni Productions English Dub)
 9996 | 1h34 | flowerangel1985_201912 | Flower Angel (Harmony Gold English dub of Hana no Ko Lunlun) 1985 HD Remastered
-9740 | 15m | ikkyuu-san-1981-restoration | Ikkyuu-san: It's Spring, Mischievous Princess! / 一休さん　春だ！やんちゃ姫 [1981, Full Short, 35mm Res
+[SERIES] 9740 | 15m | ikkyuu-san-1981-restoration | Ikkyuu-san: It's Spring, Mischievous Princess! / 一休さん　春だ！やんちゃ姫 [1981, Full Short, 35mm Res
 [LONG] 9643 | 5h03 | crying-freeman | Crying Freeman (Manga UK Dub)
 9616 | 1h42 | ponyo_202505 | Ponyo
 9605 | 2h04 | english-sub-bdrom-castle-in-the-sky-1986 | [English Sub]『天空の城ラピュタ』(1986)
 9253 | 2h24 | nausicaa-do-vale-do-vento-r4br-dvdiso | Nausicaä do Vale do Vento (R4BR DVDISO)
 [LONG] 9242 | 10h25 | CY1990 | Corrector Yui
-9043 | 2h28 | sci-bots-vol.-1-to-3-remastered-krypton-force-spacekeeters-sf-saiyuki-starzinger-toei | Sci-Bots Vol. 1-3 - "Spaceketeers" (The English-dub of SF Saiyuki Starzinger)
+[SERIES] 9043 | 2h28 | sci-bots-vol.-1-to-3-remastered-krypton-force-spacekeeters-sf-saiyuki-starzinger-toei | Sci-Bots Vol. 1-3 - "Spaceketeers" (The English-dub of SF Saiyuki Starzinger)
 [LONG] 8997 | 6h28 | fight-iczer-1-tokubetsu-hen-dccf-7-d-23 | [JPSDR] Fight!! Iczer One OAVs + Movie
 8627 | 45m | lonely-chaser-kineko-video-kenny-lauderdale-california-crisis | [ Lonely Chaser, Kineko Video, & Kenny Lauderdale] California Crisis
 [LONG] 8398 | 4h31 | sekai-douwa-anime | Sekai Douwa Anime Zenshuu - Anime
@@ -98,7 +100,7 @@
 7952 | 1h47 | NightOnTheGalacticRailroadEngDub | Night On The Galactic Railroad Eng Dub
 7880 | 1h59 | o-castelo-animado-2004 | O Castelo Animado ( 2004)
 [LONG] 7830 | 10h20 | uncut-pokemon-xy-125-the-winding-woods...-the-dawn-of-evolution | Pokemon XY (English Dub With Japanese Music)
-7800 | 1h35 | little-nemo-1989-japanese-version-towa-video-1989 | Full VHS Tape: Little Nemo (1989, Japanese Version) - TOWA VIDEO (1989)
+[SERIES] 7800 | 1h35 | little-nemo-1989-japanese-version-towa-video-1989 | Full VHS Tape: Little Nemo (1989, Japanese Version) - TOWA VIDEO (1989)
 7734 | 1h55 | scifi-saturday-anime-project-ako | Saturday Anime - Project A-ko 01/04/1997
 7592 | 1h58 | 6.-recuerdos-del-ayer | 6. Recuerdos Del Ayer
 7527 | 1h33 | el-mundo-secreto-de-arriety | El Mundo Secreto De Arriety
@@ -110,7 +112,7 @@
 [SERIES] 7122 | 2h16 | vhs-tape-space-battleship-yamato-laserdisc-copy | VHS Tape - 宇宙戦艦ヤマト 劇場版 - Space Battleship Yamato - Laserdisc Copy
 [LONG] 7104 | 4h20 | Sakura-Mail-ITA | Sakura Mail (ITA)
 7089 | 40m | 10000000-992169245550555-1995227381982674671-n | Kagirinaki Rakuen (Limitless Paradise)
-6803 | 1h21 | horus-prince-of-the-sun-new-restoration | Horus - Prince Of The Sun (2023 Restoration)
+[SERIES] 6803 | 1h21 | horus-prince-of-the-sun-new-restoration | Horus - Prince Of The Sun (2023 Restoration)
 6656 | 1h29 | wickedcity_201907 | The Wicked City
 6649 | 50m | cyber-city-oedo-808-OVA | Cyber City Oedo 808 [OVA] (English Dub) Home Video Master Transfer (Betacam)
 6624 | 1h29 | end-of-evangelion-vhs | End Of Evangelion VHS rip
@@ -126,6 +128,7 @@
 6185 | 38m | martinheideggerhayaomiyazakicuckphilosophy | Martin Heidegger & Hayao Miyazaki Cuck Philosophy
 6109 | 2h54 | angel-cop | Angel Cop (Manga UK Dub)
 [SERIES,LONG] 6092 | 12h37 | gintama-720p-complete | Gintama (720p) (Complete Series + Movies)
+6025 | 25m | digimon-adventure-1999-japanese-vhs | デジモンアドベンチャー (Digimon Adventure) (1999 Japanese VHS)
 5942 | 59m | youtube-zCZUtKTqKUo | Battle Royal High School OVA (1987, HD, Eng Dub, Smuggler Encode, Brock Domesday Rip)
 5928 | 1h39 | goku-midnight-eye | Goku Midnight Eye (Manga UK Dub)
 5922 | 1h39 | reireigigolo | Rei Rei / The Gigolo Double Feature Presentation
@@ -137,7 +140,7 @@
 5758 | 2h23 | storydive-anime-playlist | StoryDive Anime Playlist
 [LONG] 5661 | 3h43 | project-a-ko_202306 | Project A-Ko Movies ENG
 [SERIES] 5598 | 57m | devilman.-ave.-demoniaca.-sirene.-1990.1080p.-ao.-web-dl.-aac-2.0.x-264-wks | Devilman Ave Demoniaca Sirene / Demon Bird (1990)
-5540 | 1h29 | wrath-of-the-ninja-1989-vhs | Wrath Of The Ninja - 1989 [1998 VHS]
+[SERIES] 5540 | 1h29 | wrath-of-the-ninja-1989-vhs | Wrath Of The Ninja - 1989 [1998 VHS]
 [SERIES] 5473 | 2h25 | ocean-waves-english-dub-720p | Studio Ghibli Ocean Waves English Fan Dub
 5448 | 1h42 | force-five-grandizer-movie | Force Five - Grandizer: The Movie
 [SERIES] 5446 | 2h54 | copy-of-videophobia.-2019.-subbed.-720p.-web.x-264-gooz | Videophobia (2019)
@@ -159,7 +162,7 @@
 [SERIES] 4794 | 1h33 | porco-rosso-1992-1080p-aac | Porco Rosso (1992) - Español Latino (Spanish Dub, Zima)
 4716 | 1h34 | OdinPhotonSpaceSailerStarlight | Odin Photon Space Sailer Starlight
 [SERIES] 4672 | 2h47 | zillion-dub-hd | Zillion Episodes 1-5 & Burning Night OVA (English Dub HD Semi-Restoration)
-4658 | 1h04 | final-fantasy-ova-vhs-01 | Final Fantasy: Legend of the Crystals Volume 1 VHS (English Dub)
+[SERIES] 4658 | 1h04 | final-fantasy-ova-vhs-01 | Final Fantasy: Legend of the Crystals Volume 1 VHS (English Dub)
 [SERIES] 4656 | 1h25 | dragons-heaven-dvd-and-remux | Dragon's Heaven DVD ISO And Remux
 4652 | 1h48 | hitsuji-no-uta-movie-sub | Hitsuji No Uta J-Movie (Eng sub)
 4651 | 1h30 | WeeWendy_201808 | Wee Wendy
@@ -171,14 +174,14 @@
 [SERIES] 4369 | 1h19 | birth-1984-dual-dvd-2-hd | Birth (1984)(Dual)[DVD 2 HD]
 [LONG] 4368 | 27h15 | studio-ghibli-storyboard-films-hayao-miyazki | Studio Ghibli - storyboard films - Hayao Miyazki
 4359 | 1h20 | y-2-mate.is-gullivers-travels-beyond-the-moon-it-uoju-pbai-i-360p-1645753489307 | Gulliver's Travels Beyond The Moon
-4354 | 9m | bliptv-20131013-033333-Animan-TheAnimeEmpirePrincessMononokeReview988 | The Anime Empire - Princess Mononoke Review
+[SERIES] 4354 | 9m | bliptv-20131013-033333-Animan-TheAnimeEmpirePrincessMononokeReview988 | The Anime Empire - Princess Mononoke Review
 [LONG] 4353 | 7h12 | Teknoman-US-UPN-KIDS-complete | Teknoman (US, UPN Kids) Syndicated Episodes
 4308 | 1h01 | 2022-06-01-18-41-55 | VHS Dragon Half Parts 1 and 2 ADV
 4181 | 1h05 | sol-bianca-vhs-1 | Sol Bianca VHS (English Subtitled)
 4169 | 2h21 | vhs-tape-999-sayonara-ginga-tetsudo-999-andromeda-shuchakueki-adieu-galaxy-expre | VHS Tape - さよなら銀河鉄道９９９　－アンドロメダ終着駅－ Sayonara Ginga Tetsudo 999 Andromeda Shuchakueki - Adie
 4159 | 1h39 | silent-service-1995-vhs | Silent Service 1995 [1998 VHS DUB]
 4150 | 1h58 | 3x-3-eyes_202207 | 3x3 Eyes (Streamline Dub)
-4139 | 26m | dr-slump-and-arale-chan-hoyoyo-follow-the-rescued-shark | Dr. Slump and Arale-chan: Hoyoyo!! Follow the Rescued Shark... (Toei Video VHS rip)
+[SERIES] 4139 | 26m | dr-slump-and-arale-chan-hoyoyo-follow-the-rescued-shark | Dr. Slump and Arale-chan: Hoyoyo!! Follow the Rescued Shark... (Toei Video VHS rip)
 4112 | 41m | kek-1 | The Adventures Of Kekkou Kamen 1 UK DUB VHS RAW
 4099 | 47m | makyou-gaiden-le-deus-LD | Makyou Gaiden Le Deus (LD Rip + Subs)
 4086 | 42m | youtube-JSvg6QLA6E8 | NINETEEN19 OVA ᴴᴰ, 1990 HD, Full Eng Sub CC (V2 𝙎𝙢𝙪𝙜𝙜𝙡𝙚𝙧 𝙇𝘿 𝙍𝙞𝙥)
@@ -216,13 +219,15 @@
 3530 | 1h41 | forcefivegaikingmovie | Force Five Gaiking (Movie Version) VHSRip
 3528 | 58m | iczelion | Iczer-Girl Iczelion (OVA)[Eng Sub]
 [SERIES,LONG] 3519 | 3h30 | cat-girl-nuku-nuku-dvdrips | All Purpose Cultural Cat Girl Nuku Nuku: The Complete Anime Collection (1992-98)
-3476 | 1h06 | final-fantasy-ova-vhs-2 | Final Fantasy: Legend of the Crystals Volume 2 VHS (English Dub)
+[SERIES] 3476 | 1h06 | final-fantasy-ova-vhs-2 | Final Fantasy: Legend of the Crystals Volume 2 VHS (English Dub)
 [SERIES] 3470 | 44m | vhs-tape-cybernetics-guardian-laserdisc-copy | VHS Tape - 聖獣機サイガード - Cybernetics Guardian - Laserdisc Copy
 3464 | 2h09 | cyber-city-oedo-808 | Cyber City Oedo 808 (Manga UK Dub)
 3423 | 1h42 | nicky-la-aprendiz-de-bruja_202308 | Nicky La Aprendiz De Bruja
 3418 | 1h26 | battle-for-the-moon-station-dallos | Battle For The Moon Station Dallos
+3378 | 43m | youtube-3jXRi3ncJbs | The Making of Nadia
 [SERIES] 3373 | 1h04 | galaxy-fraulein-yuna-japanese-laserdisc | Galaxy Fraulein Yuna (Japanese Laserdisc)
 3371 | 55m | sol-bianca-vhs-2 | Sol Bianca 2 VHS (English Subtitled)
+3319 | 2h04 | spirited-away-2001-japanese | Spirited Away (千と千尋の神隠し) Japanese (2001)
 [SERIES] 3282 | 1h26 | my-neighbor-totoro-1080p-movie | My Neighbor Totoro [ 1080p Dual Audio ]
 3280 | 11m | PocketJapanEpisode06TokyoKichijojiGhibliMuseumMitaka | POCKET JAPAN Episode 06 : Tokyo, Kichijoji & Ghibli Museum, Mitaka
 3269 | 1h18 | TechnoPolice21C1982EnglishDubbedAnimationEarlyJapaneseAnime | Techno Police 21 C 1982 English Dubbed Animation Early Japanese Anime
@@ -242,16 +247,17 @@
 2977 | 2h13 | princess-mononoke-english | Princess Mononoke Dubbed
 2976 | 2h22 | green-legend-ran | Green Legend Ran (English Dubbed)
 [SERIES] 2949 | 2h08 | tetsuwan-birdy-90s-ova-collection | Tetsuwan Birdy OVA DVD Collection / Extras
-2941 | 1h20 | the-mouse-and-his-child-ai-restoration | The Mouse And His Child - AI Restoration
+[SERIES] 2941 | 1h20 | the-mouse-and-his-child-ai-restoration | The Mouse And His Child - AI Restoration
 [LONG] 2935 | 3h05 | moldiver | Moldiver (English Dubbed)
 [SERIES] 2903 | 27m | vts-01-1_20230131 | The Death Lullaby (1985) [DVDrip]
 2900 | 1h13 | ken-the-great-bearfist-ken-rattvisans-kampe-1986 | Ken: The Great Bearfist | (Ken: Rättvisans Kämpe) Obscure Swedish dub of Fist of the North
 2895 | 1h36 | TimeFighters | Timefighters in the Land of Fantasy
-2892 | 1h01 | 0x-01-tranzor-z-the-movie | Tranzor Z: The Movie (VHS Rip)
+[SERIES] 2892 | 1h01 | 0x-01-tranzor-z-the-movie | Tranzor Z: The Movie (VHS Rip)
 2891 | 2h53 | gen-13-vhs-sp-hi-fi-nv-hs-950-mxo-2-50fps | Gen 13 Movie HQ VHS Rip
 [LONG] 2878 | 16h26 | aviao-aviaozinho-ghibli-colecao-dedublagens-brasileiras-dub-br | Studio Ghibli - Coleção de Dublagem Brasileira
 2860 | 1h25 | les-miserables-toei | Les Miserables (Toei)
 2853 | 1h50 | 1-2.compressed | [Eng Ver.] Yoshifumi Kondō's Animation (1995)
+[LONG] 2849 | 11h48 | episode-9_202609 | Puella Magi Madoka Magica: VHS Edition
 2839 | 57m | landlock-1995-vhs-dub | Landlock (1995) [1998 VHS DUB]
 [LONG] 2836 | 3h30 | gundamf91-cantonese | 機動戰士高達F91
 2833 | 1h59 | GundamCCA-Cantonese-1 | 機動戰士高達 馬沙之反擊
@@ -262,7 +268,7 @@
 2789 | 1h51 | Nausicaa-cantonese-dub | Nausicaa of the Valley of the Wind Cantonese Version 風之谷 (1988年 香港粵語配音版陣容)
 2788 | 2h25 | 3x-3-eyes-legend-of-the-divine-demon | 3x3 Eyes Legend Of The Divine Demon (Manga UK Dub)
 [LONG] 2769 | 4h20 | macross-7-english-sub-hardsub-1994-1997-encore-dynamite-movie-plus | Macross 7 (English Sub) (Hardsub) (1994-1997) + Encore + Dynamite + Movie + Plus + OST
-2730 | 42m | the-protectors-vital-element-krypton-force-vhs-remastered | The Protectors Vol. 1 - Vital Element (The English-dub of "Gaiking")
+[SERIES] 2730 | 42m | the-protectors-vital-element-krypton-force-vhs-remastered | The Protectors Vol. 1 - Vital Element (The English-dub of "Gaiking")
 2725 | 1h25 | rg-veda | RG Veda (Manga UK Dub)
 2708 | 1h05 | max-et-compagnie-le-film | Kimagure Orange Road Movie 1 - French dub (AB version)
 2700 | 1h10 | sanctuary-english | Sanctuary OVA English Dub VHS Rip
@@ -283,18 +289,21 @@
 2540 | 1h05 | aladdin-and-the-wonderful-lamp | Aladdin and the Wonderful Lamp / Sekai Meisaku Dōwa: Aladdin to Mahō no Lamp (Frontier Ent
 2495 | 11m | 2_20220819 | パンダコパンダ 雨ふりサーカスの巻 (中編) (1973)
 2478 | 10m | ano-ko-ni-1000-ova-eng-sub | [ANIME] Ano Ko ni 1000% (Eng Sub)
+2468 | 53m | youtube-fJpqTqK7LpQ | RARE NICKELODEON Pinwheel Full Episode (Tape from Early 1986)
 2436 | 1h44 | force-five-danguard-ace-the-movie-vhsrip | Force Five - Danguard Ace, The Movie (VHS)
 [LONG] 2435 | 6h59 | clashofthebionoids1sml | Clash of the Bionoids
 2424 | 1h53 | hitsuji-no-uta-04 | Hitsuji no Uta (OVA)[2003](Eng Sub)
 2410 | 2h03 | 271353-c-8a-96984-2768-457c-94aa-acc-6fb-06ebfe-mxui-2375428-1fichier | El niño y la garza
-2399 | 29m | nihon-no-obakebanashi-01 | 日本のおばけ話 01 (Anime OVA; Raw VHS Rip)
+[SERIES] 2399 | 29m | nihon-no-obakebanashi-01 | 日本のおばけ話 01 (Anime OVA; Raw VHS Rip)
 2344 | 1h01 | gauche-the-cellist-1982 | Gauche The Cellist (1982)
-2310 | 1h34 | warriors-of-the-wind-the-luckykennedy-restoration_202304 | Warriors Of The Wind ( The Luckykennedy Restoration)
+[SERIES] 2310 | 1h34 | warriors-of-the-wind-the-luckykennedy-restoration_202304 | Warriors Of The Wind ( The Luckykennedy Restoration)
 [SERIES] 2305 | 2h31 | angelique-2004 | Angelique / アンジェリーク [DVD x265 10bit AC3]
+[LONG] 2303 | 9h54 | dragon-ball-z-filmes-cassetes-pt | Dragon Ball Z - Filmes (VHS) (PT-PT)
 2286 | 1h22 | moj-sasiad-totoro-dubbing-pl-canal | Mój Sąsiad Totoro (My Neighbor Totoro) (Polish Dub) [Dubbing PL][Canal+]
 2283 | 1h05 | five-star-stories-1989-ova-subtitled | [1989] Five Star Stories OVA (English Subtitled)
 2279 | 2h04 | el-castillo-en-el-cielo | El Castillo En El Cielo
 2265 | 1h57 | 1894-2.compressed | 劇場版 風の谷のナウシカ (1984)
+2250 | 2h41 | dragon-ball-filmes-cassetes-pt | Dragon Ball - Filmes (VHS) (PT-PT)
 2244 | 1h07 | youtube-EALBe_cxoDI | Discovering The Lost Saint Seiya Cartoon | The Secret Stories of Saint Seiya Part 2
 [SERIES] 2240 | 25m | final-panzer-dragoon-1080p-master | Panzer Dragoon OVA 1080p Remaster
 [LONG] 2217 | 5h34 | dallos-best-film-video | Dallos
@@ -309,16 +318,17 @@
 2106 | 47m | arr-gu-gu-ganmo-gu-gu-1985 | Gu Gu Ganmo (1985 film)
 2094 | 27m | genesis-00-the-light-from-the-darkness | Neon Genesis Evangelion Genesis 0:0 The Light From The Darkness VHS RAW
 2077 | 1h57 | phantom-quest-corp | Phantom Quest Corp. (English Dubbed)
-2070 | 1h26 | my-neighbor-totoro-disney-dub-with-fox-intro-outro | My Neighbor Totoro Disney Dub with Fox Intro + Outro Songs
+[SERIES] 2070 | 1h26 | my-neighbor-totoro-disney-dub-with-fox-intro-outro | My Neighbor Totoro Disney Dub with Fox Intro + Outro Songs
 2064 | 25m | action-sakuga-mad_202503 | Action アクション Sakuga 作画 MAD
 2062 | 1h42 | gowcaizer-ova-dub | Voltage Fighter Gowcaizer (dubbed ova version)
 [LONG] 2045 | 8h58 | f-5-danguard-ace-240p-disk-1-eps-2-3-4-8-11-12-raw-ep-1-as-bonus | Force Five - Danguard Ace (DVDISO)
 2021 | 1h10 | never-ending-man-hayao-miyazaki-documentary | Never Ending Man Hayao Miyazaki Documentary
+2018 | 10m | behind-the-microphone-of-the-wind-rises-english-dub | Behind the microphone of The Wind Rises' English dub
 2010 | 1h15 | rail-of-the-star | Rail Of The Star (English Dubbed) ADV Films
 2005 | 5m | youtube-KJA4tV2oyCE | My VHS Anime Collection
 1980 | 2h12 | castle-in-the-sky_202509 | Laputa: Castle in the Sky 2003 English Dub
 [SERIES] 1970 | 1h18 | 720p-1971.compressed | [ 720p ] どうぶつ宝島 劇場版 (1971)
-1968 | 1h38 | killersromancemovie | Simon Yam's Killer's Romance 1990 (Full VHS from Sunny Video)
+[SERIES] 1968 | 1h38 | killersromancemovie | Simon Yam's Killer's Romance 1990 (Full VHS from Sunny Video)
 1947 | 31m | ocawi-Two_Tickets_Please_Ep._16_-_The_Boy_and_the_Heron_Poor_Things_Grave_of_the_Fireflies | Two Tickets Please! Ep. 16: The Boy and the Heron, Poor Things, & Grave of the Fireflies
 [SERIES,LONG] 1941 | 38h14 | doraemon-movies-01-25-1980-2004-dvd-iso | Doraemon Movies 01-25 (1980-2004) [DVD ISO]
 1921 | 1h11 | noroinoonepiece-ova-sub-eng-pol-chi | [ANIME] 内田春菊の呪いのワンピース (Uchida Shungicu no Noroi no One-Piece) (ENG + Polish + Chi Subs)
@@ -338,7 +348,7 @@
 [SERIES] 1820 | 49m | the-kabocha-wine-movie | The Kabocha Wine: Ore to Aitsu no Shinkon Ryokou!? [576p AMZN WEBDL]
 1820 | 23m | you-cut-20220910-010610281 | Saint Seiya Deutsch TVrip
 [LONG] 1797 | 3h50 | kishin-corps | Kishin Corps (English Dubbed)
-1796 | 59m | 2022-07-03-16-06-18 | VHS Giant Robo: The Night The Earth Stood Still Volume 1 US Renditions
+[SERIES] 1796 | 59m | 2022-07-03-16-06-18 | VHS Giant Robo: The Night The Earth Stood Still Volume 1 US Renditions
 [SERIES] 1754 | 1h01 | GoshuTheCellist | 大提琴手 Goshu the Cellist DVD Video
 1729 | 14m | youtube-GKyXMKISgC8 | Beyond Ghibli - A look at Japan's best anime directors
 1722 | 10m | youtube-QG8eorUhwuw | 【Speedpaint】Princess Mononoke (Studio Ghibli)
@@ -350,7 +360,7 @@
 1667 | 26m | macron-1-bftu | Macron 1: Battle For The Universe...
 1661 | 1h10 | puss-in-boots-travels-around-the-world-1976-1988-vhs | Puss In Boots Travels Around The World (1976) 1988 VHS
 1649 | 1h05 | zeguy_202207 | Zeguy (Manga UK Dub)
-1640 | 24m | little-women-episode-4-eng | Lousia May Alcott's Little Women: The Other Beth (1981 English Dub; Episode 4; VHS Rip)
+[SERIES] 1640 | 24m | little-women-episode-4-eng | Lousia May Alcott's Little Women: The Other Beth (1981 English Dub; Episode 4; VHS Rip)
 [SERIES,LONG] 1629 | 11h04 | sakura-wars-the-full-series | Sakura Wars - The Full Series
 [SERIES] 1621 | 4m | opening-to-kikis-delivery-service-1999-vhs-mexican-copy | Opening To Kiki’s Delivery Service 1999 VHS ( Mexican Copy)
 1615 | 45m | lemnear | 1995 Subtitled VHS - Legend of Lemnear
@@ -364,6 +374,7 @@
 1555 | 1h19 | the-80s_mecha_anime | Mecha Anime of The 80s
 1553 | 38m | look-a-like-and-also-a-few-other-things | Look-a-Like (and also a few other things)
 [SERIES] 1549 | 1h59 | o.-castelo.-andante.-1080p.x-254 | Castelo Andante (Howl's moving castle)
+1545 | 19m | explanation-of-cg | How to Move Howl's Castle
 1543 | 1h25 | spacecruiseryamatovhsrip | Space Cruiser Yamato (1977) - English Dub PAL VHSrip
 1542 | 42m | debutante-detective-corps-1996-vhs-english-dub | Debutante Detective Corps ( 1996, VHS, English Dub)
 1537 | 29m | elf-17-ova-1987 | Elf-17
@@ -404,7 +415,7 @@
 1328 | 59m | namakemono-ga-miteta | Namakemono ga Miteta (ナマケモノが見てた)
 1327 | 51m | Magic_Knights_Rayearth_OVA_2 | Magic Knights Rayearth OVA 2
 1311 | 49m | 10-years-with-hayao-miyazaki-ep-4-no-cheap-excuses | 10 Years with Hayao Miyazaki Ep 4, No Cheap Excuses
-1302 | 10m | dokidoki-gakuen-kessen | ドキドキ学園 決戦!! 妖奇大魔城 (Anime OVA; Raw VHS Rip)
+[SERIES] 1302 | 10m | dokidoki-gakuen-kessen | ドキドキ学園 決戦!! 妖奇大魔城 (Anime OVA; Raw VHS Rip)
 1298 | 2h51 | visitor-1998-full-movie-vhs-cut_202207 | Visitor (1998)
 1297 | 55m | alita-angel-de-combate-VHS-RIP | Alita Ángel De Combate (Español) [VHS-RIP]
 1296 | 1h25 | jnglikou97 | Jungle de Ikou 1997 (OVAS)
@@ -461,6 +472,7 @@
 1062 | 44m | 2022-06-03-20-30-54 | VHS The Humanoid U.S.Manga 1991
 1056 | 2h05 | spirited-away-2001_202604 | Spirited Away (2001)
 [LONG] 1049 | 4h00 | genesis-0-x-ep-21-24_202501 | [VHS RAW] 新世紀エヴァンゲリオン Genesis 0-13, 14 and X (EP 21~26 + THE END OF EVANGELION Home Releas
+[SERIES] 1047 | 5m | gmodoldruritaniavhs | Gmod Old Ruritania VHS
 1045 | 1h31 | toki-no-tabibito-time-stranger-1986-english-subs | Toki No Tabibito - Time Stranger (1986) - English Subs
 1037 | 17m | hacker-mind-extended-cut | Hacker Mind Extended Cut
 1037 | 4m | laputa-castle-in-the-sky-textless-credits | Laputa: Castle in the Sky textless credits
@@ -473,6 +485,7 @@
 999 | 41m | nippon-tv-special-making-of-spirited-away | Making of Spirited Away
 [SERIES,LONG] 998 | 3h16 | 10-ans-avec-Hayao-Miyazaki-S01-2019-VOSTFR-BDMV-1080p-AVC-MaitreAnonyme | 10.ans.avec.Hayao.Miyazaki.S01.2019.VOSTFR.BDMV.1080p.AVC-MaitreAnonyme
 997 | 4m | youtube-0YWxUTvaJ0E | The Best Moment In 'Spirited Away' Is A Scene Where Nothing Happens | 10 Minutes Of Perfec
+984 | 31m | little-ova-7-the-little-twins-japan-dub | 小さな双子 OVA エピソード 7 The little twins Japan dub
 978 | 1h12 | futari-wa-pretty-cure-max-heart-the-movie-2005-japanese-vhs | 映画 ふたりはプリキュア Max Heart (Futari wa Pretty Cure Max Heart: The Movie) (2005 Japanese VHS)
 [LONG] 976 | 9h24 | el-increible-castillo-vagabundo_202504 | Studio Ghibli
 976 | 11m | youtube-SLZJGZ9IzUw | Watching Anime Made Me Gay? - MGTOW
@@ -485,11 +498,14 @@
 947 | 1h43 | philharmonie-de-paris-joe-hisaishi-in-concert-princess-mononoke-suite-ponyo-woma | Philharmonie De Paris：JOE HISAISHI IN CONCERT – '' Princess Mononoke'' Suite & '' Ponyo'' 
 940 | 5m | BiliBili-BV1Bb4y1t7Xj_p1-1X6B1VB | 【Animenz】人生的旋转木马 - 哈尔的移动城堡 钢琴改编 P1 Merry-go-round of life (youtube)
 938 | 11m | creating-nausicaa | Creating Nausicaä [retrospective of Nausicaä of the Valley of the Wind]
+936 | 48m | nonochan-17 | Nono-chan (Valencian dub, 2006)
 931 | 1h07 | ruriiro-princess-ova-raw | [ANIME] るり色プリンセス (Ruriiro Princess) [RAW]
+930 | 1h27 | gekijoban-dobutsu-no-mori-hdtv-version | Gekijōban Dōbutsu no Mori HDTV version
 928 | 12m | youtube-kt3qZYUPi2Y | Doctor who anime Full
 927 | 9m | youtube-IKVT90nR2uM | Howl's moving castle | Speedpaint
 924 | 12m | azumanga-daioh-is-the-perfect-comfort-anime | Azumanga Daioh Is The Perfect Comfort Anime
 921 | 55m | 2399-days-with-hayao-miyazaki-studio-ghibli_202504 | 2399 Days With Hayao Miyazaki & Studio Ghibli | The Boy and the Heron Documentary
+[SERIES,LONG] 921 | 10h07 | ojamajo-doremi-the-complete-collection-2000-2001 | Ojamajo DoReMi - The Complete Collection (2000-2001))
 918 | 24m | s-01.-e-01_20250222 | [S01.E01]『フリクリ』 "フリクリ　カノジョハ宇宙(ソラ)カラフッテキタ!?" (2000)
 917 | 4m | yukis-sun-pilot | Yuki's Sun Pilot
 914 | 44m | orphan-mikeneko-holmes-vhs-6-f-73-b-857.-480 | Mikeneko Holmes - The Lord of Ghost Castle OVA (English Sub)
@@ -500,7 +516,7 @@
 [SERIES] 900 | 2h13 | princess-mononoke-buena-vista-dvd-italian | Princess Mononoke Buena Vista DVD ITALIAN
 897 | 25m | foxwood-tales | Foxwood Tales OVA 2 - フォックスウッドものがたり
 [LONG] 896 | 6h01 | asunaro-anime-club-july-1995-264i | Asunaro Anime Club July 1995 264i
-896 | 52m | priness-army-ova-sub | [ANIME] ぷりんせすARMY ウエディング★COMBAT (Princess Army -Wedding Combat-) [Eng Sub]
+[SERIES] 896 | 52m | priness-army-ova-sub | [ANIME] ぷりんせすARMY ウエディング★COMBAT (Princess Army -Wedding Combat-) [Eng Sub]
 890 | 1h16 | i-am-a-cat | I Am a Cat (Wagahai wa Neko de Aru) (吾輩は猫である) 1982 VHS
 [SERIES] 882 | 1h17 | queen-emeraldas-vhs-sub-espanol-720p-21778-fd-6 | Queen Emeraldas [VHS] [Sub Español] [720p]
 879 | 54m | doraemon-1996-sp | 友情一番! ドラえもん スペシャル (8mm Rip)
@@ -520,18 +536,21 @@
 [SERIES,LONG] 835 | 9h40 | saier-dark-dream-shin-tenchi-muyo-02-dvd-h-264-hi-10p-ac-3-aac-chap-6528-cd-5-b | Tenchi In Tokyo
 834 | 4m | Jihaku | Jihaku
 834 | 7m | behind-the-microphone-of-the-only-yesterday-english-dub | Behind the Microphone of the Only Yesterday English dub
+[LONG] 834 | 10h35 | runhanikoreananime | Run Hani(1988 South Korean Animated Series)
 [LONG] 834 | 7h56 | studio_ghibli_movies | Studio Ghibli Movies
 821 | 1h15 | el-regreso-del-gato-espanol-latino | El Regreso Del Gato (Doblaje Español Latino)
 820 | 26m | youtube-ozZ15lm0WFA | A Brief Guide to Collecting Anime VHS Tapes
 812 | 59m | area88_ep2 | Area 88 Episode 2 [Central Park Media/Audioworks dub]
 811 | 1h22 | tai-chi-anime-legend-of-crystania-movie | [Tai Chi Anime] Legend Of Crystania Movie (VHS Fansub)
 808 | 46m | The-Hard-Bounty-Hunter | The Hard-Bounty Hunter (1996)
+808 | 12m | portal-part-3 | Portal Part 3 | Finale
+804 | 2h19 | 200-subscribers-live-stream-fnaf | 200 Subscribers LIVE Stream | FNAF
 794 | 2h04 | ghiblicast-my-neighbor-totoro-1988 | GHIBLICAST My Neighbor Totoro ( 1988)
 [LONG] 790 | 10h36 | UruseiYatsuraVHS | うる星やつら Urusei Yatsura 1981 Chinese VHS Collection
 788 | 2h04 | akira-1988-the-ultimate-collection | Akira (1988) - The Ultimate Collection
 787 | 27m | ashita-kirarin | Ashita Kirarin (あした・きらりん)
 787 | 16m | month-of-mayazaki-grave-of-the-fireflies | Month Of Mayazaki Grave Of The Fireflies
-787 | 1h42 | urusei-yatsura-movie-1-only-you-uk-vhs-ripmpg_202512 | Urusei Yatsura Movie 1 Only You (UK VHS Rip)
+[SERIES] 787 | 1h42 | urusei-yatsura-movie-1-only-you-uk-vhs-ripmpg_202512 | Urusei Yatsura Movie 1 Only You (UK VHS Rip)
 784 | 27m | fireemblemovaepisode2 | Fire Emblem Episode 2 Soldier in Scarlet (Laserdisk Rip)
 784 | 16m | youtube-2fPz7kGduT4 | With Eyes Unclouded - How Studio Ghibli Inspired Breath of the Wild
 781 | 1h21 | lostinthemoonlight2016 | Lost in the Moonlight 2016 (The Korean Spirited Away)
@@ -539,33 +558,13 @@
 775 | 59m | slayers-return | Slayers Return (Spanish Fan-Subtitled) [VHS RIP]
 773 | 12m | anime-dr.-who | Anime Dr. Who
 770 | 5m | from-up-on-poppy-hill-music-video | From Up on Poppy Hill music video
+770 | 47m | the-horror-of-babylon-episode-38-gyo-2012 | The Horror of Babylon Episode 38 | Gyo (2012)
 766 | 35m | cosmos-pink-shock-vhs-decode-640x-480-lonely-chaser-kenny-lauderdale | Cosmos Pink Shock ( VHS Decode) 640x 480 [ Lonely Chaser, Kenny Lauderdale]
 759 | 9m | behind-the-microphone-of-the-howls-moving-castle-english-dub | Behind the microphone of the Howl's Moving Castle English dub
 756 | 1h32 | tetsu-no-otome-jun-ova | Tetsu No Otome Jun（Iron Virigin Jun) OVA [鉄の処女 JUN] AVI + MKV [Japanese Audio + English Su
+746 | 1h04 | 2022-06-27-19-09-47 | 甲騎兵ガイスト Techno Police 21C tv broadcast. Recorded on Betamax
 744 | 1h43 | kiki-entregas-a-domicilio_202506 | Kiki Entregas A Domicilio
 744 | 1h31 | orphan-zetsuai-1989-ld-dbebe-429 | Zetsuai 1989
 [LONG] 738 | 9h24 | onegai-teacher-full-series | Please Teacher - BD + OVAs
 736 | 52m | sonic-ova-korean | Sonic the Hedgehog OVA Korean Dub (소닉 vs 로봇소닉)
 736 | 15m | youtube-es8iacHu1PA | The Philosophy of Miyazaki – Wisecrack Edition
-733 | 5m | youtube-lB4PRX737-0 | Merry-Go-Round of Life - Howl's Moving Castle [Piano] / Joe Hisaishi
-732 | 18m | youtube-psoXSB0xa7o | This series drove Japanese editors to tears
-731 | 7m | interview-with-diana-wynne-jones-on-howls-moving-castle | Interview with Diana Wynne Jones on Howl's Moving Castle
-[LONG] 730 | 3h31 | bad-boys-boogie-buccigiri-ova-collection | Bad Boys Boogie/Bucchigiri OVA Collection
-730 | 1h01 | explorer-woman-ray_202308 | Explorer Woman Ray - Subtitled
-729 | 1h24 | tai-chi-anime-legend-of-crystania-ova-1-vhsrip | [Tai Chi Anime] Legend Of Crystania OVA 1-2 (VHS Fansub)
-726 | 2h27 | wamdec-2002 | Complete Broadcasts: STAND BY ME + GET REEL—WAM!—c. December 2002
-725 | 1h43 | studio-ghibli-nicky-la-aprendiz-de-bruja-5-espanol-latino-rave-zarlon | Nicky La Aprendiz De Bruja
-722 | 34m | cat-returns-uk-version-t-04 | The Making of the Cat Returns
-722 | 1h59 | macross-plus-the-movie | Macross Plus The Movie Sub VHS
-719 | 1h06 | genmu-senki-leda-wendros-swedish-dub | Genmu Senki Leda (Wendros Swedish Dub)
-715 | 8m | rewinding-tlk-1-12-20th-in-2025-with-bonus-sfxs | Timon and Pumbaa Rewind The Lion King 1½ (20th Anniversary Special, 2012 Re-Release, 2025 
-703 | 19m | princess-mononoke-in-the-usa | Princess Mononoke in the USA
-702 | 1h46 | porco-rosso-norsk | Porco Rosso (Norsk)
-699 | 1h58 | bdrom-english-sub | 高畑 勲『おもひでぽろぽろ』(English Sub) (1991)
-[LONG] 694 | 3h07 | huledrengen-rai-vhs | Huledrengen Rai VHS
-[SERIES] 694 | 1h31 | scy-ninja-scroll-bd-1080p-hi-10-flac-d-3-b-6-e-613-1.-360 | [ SCY] Ninja Scroll ( BD 1080p Hi 10 FLAC) [ D 3 B 6 E 613] ( 1). 360
-691 | 57m | SPOOKSHOW62WhoAreYou | SPOOK SHOW 62 Who Are You
-689 | 1h00 | lake-fansub-soratobu-yuureisen-movie | [Lake Fansub] Soratobu Yuureisen - Movie
-686 | 1h47 | sonic-ova-4k-remaster | Sonic The Hedgehog - The Movie 4K Remastered
-681 | 2h24 | prezohspiritedaway | [VOD: 1/16/2026] Prezoh and Aksel watch "Spirited Away (2001)" (2026)
-679 | 59m | iria-zeiram-the-animation-vol.-2-english-dubbed-vhs | Iria: Zeiram The Animation Vol. 2 (English Dubbed) [VHSRip]

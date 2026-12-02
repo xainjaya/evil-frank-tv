@@ -1,15 +1,14 @@
-# Ch 165 European TV (fr): 395 tapes
+# Ch 155 European TV (fr): 390 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 109628 | 15h58 | ley-y-orden-unidad-de-victimas-especiales-01x-18-canal-de-chat | Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p
 97070 | 1h37 | la-haine-1995_202211 | La Haine (1995)
-96304 | 20m | 20240711_20240711_0141 | Demain Président du 11 avril 2017 François Asselineau TF1
 [JUNK] 96160 | 4m | pubertet-2-8-pupper-puberty-breasts | Puberteta: Prsi
 [JUNK] 94551 | 6m | pubertet-6-8-jentetiss-og-mensen-puberty-vagina-and-m | Puberteta: Vagina in menstruacija
 [JUNK] 93390 | 43m | FKK_FreiKoerperKultur_Als-die-Nackten-an-die-Ostsee-kamen_2011 | FKK FreiKörperKultur - Als die Nackten an die Ostsee kamen • Unsere Geschichte • 2011 NDR
 [JUNK] 91898 | 5m | pubertet-3-8-guttetissen-puberty-the-penis | Puberteta: Penis
 [LONG] 64609 | 19h41 | integrale_des_emissions_de_META_TV_TEPA_telechargement_metatv | intégrale des émissions de Méta TV (Tépa, Patrick D'Hondt, résistance, France, Français)
+[SERIES,LONG] 63969 | 10h18 | 01.dvdripsvat.en | The Nine Lives of Nestor Makhno (2006 tv series) (EN subtitles)
 [LONG] 61201 | 16h04 | nana-tour-with-svt | Nana Tour With Svt
-60790 | 14m | 15-minuter-pa-teckensprak-farre-personer-med-dovblindhet-far-ledsagning | 15 Minuter På Teckenspråk Färre Personer Med Dövblindhet Får Ledsagning
 57949 | 1h31 | Zwenigora | Zwenigora (Звенигора)
 [JUNK] 56621 | 6m | pubertet-8-8-hvorfor-kommer-vi-i-puberteten-whats-the-deal-with-puberty | Zakaj puberteta?
 [SERIES] 48670 | 2h22 | IdiISmotriAKAComeAndSee.1985.720p.BluRay.AVCMfcorrea | Idi I Smotri (Come And See, Ven y mira). 1985.720p.
@@ -17,19 +16,16 @@
 [LONG] 44515 | 3h31 | nu-pogodi-complete | Nu Pogodi- Complete Era
 [JUNK] 43176 | 4m | pubertet-4-8-har-pa-kroppen-puberty-body-hair | Puberteta: Dlake
 [JUNK] 41215 | 5m | pubertet-1-8-hvordan-starter-det-puberty-how-does-it-start | Puberteta: Kako se začne?
-41134 | 2h01 | Mauzer_Archive | Mauzer Archive
 38831 | 52m | nuit_nue_canal_plus | Canal+ - La Nudité toute nue - 2007
 [LONG] 38299 | 3h47 | ENDCIV_Resist_or_Die | END:CIV Resist or Die
 38098 | 1h49 | dead-mans-bluff-zhmurki | Dead Man's Bluff (Zhmurki/Жмурки)
+37195 | 26m | SmartTV95 | Smart TV
 35945 | 27m | 20221002-Madicken-1.-Du-ar-inte-klok-Madicken | 20221002-Madicken-1.-Du-ar-inte-klok-Madicken
-[LONG] 34539 | 8h09 | 20150820OperacijaOluja9510647s640x480dMK2pUiOr74 | Kocayine's youtube channel archive, featuring Yugoslav War propaganda music videos
 [LONG] 31473 | 3h08 | LeRomanDeRenard_1930 | Le Roman De Renard / The Tale of the Fox (1930)
 [LONG] 30224 | 10h07 | trio_nrk | Trio (Sesong 1-3)
 29065 | 1h36 | calmos-1976-audio-track-2 | Calmos / Calm Down (1976)
-[SERIES] 28944 | 1h59 | nestormakhnopayasansdukraine | Nestor Makhno Paysan d'Ukraine / Peasant from Ukraine (1996) (EN, NL subtitles) [1080p ups
 [LONG] 28224 | 23h30 | 3ommarol_Ard | عمار الأرض
 [JUNK] 27808 | 5m | pubertet-7-8-kviser-og-svette-puberty-zits-and-sweat | Puberteta: Mozolji in znoj
-[LONG] 27549 | 43h33 | a-hundred-italian-films-to-be-saved | A hundred Italian films to be saved
 27516 | 1h18 | TemptationOfB.russianScienceFictionFilmEnglishSubtitles | Temptation of B. aka Iskushenie B. [Russian Science Fiction Film English Subtitles]
 26182 | 1h23 | CordkillersEp203 | Cordkillers Ep 203
 [JUNK] 26157 | 5m | pubertet-5-8-kroppsvekst-og-stemmeskifte-puberty-growth-and-voice-change | Puberteta: Rast in sprememba glasu
@@ -70,13 +66,13 @@
 15136 | 2h04 | UlisseIlPiacereDellaScopertaAlessandroMagnoQuandoUnUomoDiventaLeggenda | Ulisse Il Piacere Della Scoperta Alessandro Magno Quando Un Uomo Diventa Leggenda
 15019 | 1h13 | CordkillersEp18 | Cordkillers Ep 18
 14905 | 6m | france_2_bel_et_bien_viviane_tiar_naturisme | France 2 - Bel et bien - Viviane Tiar naturisme - 2024
-14877 | 6m | UniversalNewsreelVolume35Release6007-23-1962 | Universal Newsreel Volume 35, Release 60, 07/23/1962
+[SERIES] 14877 | 6m | UniversalNewsreelVolume35Release6007-23-1962 | Universal Newsreel Volume 35, Release 60, 07/23/1962
 14872 | 17m | VasilisaTheBeautifull1977VasilisaPrekrasnayaENES | Vasilisa The Beautiful 1977 Vasilisa Prekrasnaya
 14807 | 24m | 20220602-Emil-i-Lonneberga-Avsnitt-2 | 20220602-Emil-i-Lonneberga-Avsnitt-2
 14777 | 1h13 | 1967_20211029 | Viy (Вий), 1967 (rus. with eng. subtitles)
 14732 | 2h04 | lallee-du-roi-part-2 | Françoise Chandernagor - L'allée Du Roi Partie 2 - French TV 1995
 [JUNK,LONG] 14663 | 3h00 | mslohigiaa | My Sex Life... or How I Got Into an Argument (1996)
-[LONG] 14644 | 9h43 | south-park-la-serie-vf | South Park ☆ La Série ☆ VF ☆ 1997-2024
+[SERIES,LONG] 14644 | 9h43 | south-park-la-serie-vf | South Park ☆ La Série ☆ VF ☆ 1997-2024
 14283 | 2h53 | Edgar-Wallace_Der-Hexer_Neues-vom-Hexer_Krimi-Klassiker | Edgar Wallace • Der Hexer/ Neues vom Hexer • Krimi-Klassiker
 14282 | 26m | 20221009-Madicken-2.-Den-stora-avlusningen | 20221009-Madicken-2.-Den-stora-avlusningen
 [LONG] 14200 | 5h06 | michel-aus-loenneberga-1974-tv | Michel aus Lönneberga (1974)
@@ -91,23 +87,23 @@
 [SERIES,LONG] 13391 | 9h40 | code-lyoko-s-05-e-123-the-trap | Code Lyoko & Code Lyoko Evolution - Full Series
 13266 | 24m | 20220616-Emil-i-Lonneberga-Avsnitt-6 | 20220616-Emil-i-Lonneberga-Avsnitt-6
 [LONG] 13164 | 5h05 | TPMP201906191500k | TPMP 20190619 1500k
-13135 | 1h12 | bear-nella-grande-casa-blu-volume-6 | Bear Nella Grande Casa Blu - Volume 6 "Siamo Tutti Speciali"
+[SERIES] 13135 | 1h12 | bear-nella-grande-casa-blu-volume-6 | Bear Nella Grande Casa Blu - Volume 6 "Siamo Tutti Speciali"
 13074 | 24m | 20220606-Emil-i-Lonneberga-Avsnitt-3 | 20220606-Emil-i-Lonneberga-Avsnitt-3
 [LONG] 12936 | 4h24 | bauhaus_un-temps-nouveau_zdf_arte_2019 | Bauhaus • Un temps nouveau • arte ZDF 2019
 12839 | 1h00 | CordkillersEp72 | Cordkillers Ep 72
 12716 | 1h36 | la-cage-aux-folles-1978 | La Cage Aux Folles ( 1978)
 [LONG] 12697 | 5h40 | guds-tre-flickor-avsnitt-2 | Guds Tre Flickor - Alla avsnitt
-12578 | 43m | Unter-Gangstern_Albanische-Mafia_ZDF_2019 | Albanische Mafia • Unter Gangstern • ZDF 2019
 [SERIES,LONG] 12554 | 4h58 | rvbcomplete-bdrip-av1 | Red vs. Blue Complete BDRip+Web Extras SVT-AV1 10-Bit OPUS Audio
 12477 | 8m | mariage-naturiste-a-agde-ya-pas-photo-tf-1 | TF1 - Ya Pas Photo - Tout nus et tout mariés
 [SERIES,LONG] 12427 | 17h17 | iron-chef-s01-vostfr-1080p-hdlight-x265_ | Iron Chef S01 VOSTFR 1080p HDLight x265
 [JUNK] 12324 | 46m | svtplay-ePvA5D4 | Ron Jeremy: Porrkungens fall - 1. Kungen på tronen
 12219 | 44m | Der_glaeserne_Deutsche | Der gläserne Deutsche - Wie Bürger ausgespäht werden
 12117 | 1h56 | animales-nocturnos | ANIMALES NOCTURNOS
+11996 | 26m | ar_cc161_foreign_language_software | Foreign Language Software - Arabic
 [LONG] 11919 | 37h03 | classical-2-l-the-nordic-sound-audiophile-reference-recordings | SACD 5.1 Classical Music Albums
 11873 | 24m | 20220630-Emil-i-Lonneberga-Avsnitt-10 | 20220630-Emil-i-Lonneberga-Avsnitt-10
 11849 | 41m | STEp72 | STEp 72
-11833 | 1h33 | you-the-living-2007 | You, the Living (2007)
+11797 | 1h29 | les-vieux-de-la-vieille-1960 | Les Vieux De La Vieille (1960)
 11726 | 26m | 20220821-Madicken-1.-Sommardag-pa-Junibacken | 20220821-Madicken-1.-Sommardag-pa-Junibacken
 11631 | 58m | lovethosetrains | Love those Trains
 11590 | 58m | 20210203-Uppdrag-granskning-Stockholms-ensammaste-man- | 20210203-Uppdrag-granskning-Stockholms-ensammaste-man-
@@ -134,13 +130,13 @@
 10114 | 24m | 20220627-Emil-i-Lonneberga-Avsnitt-9 | 20220627-Emil-i-Lonneberga-Avsnitt-9
 9958 | 33m | youtube-IHwRicTIMxw | Youtube: IHwRicTIMxw - Winnie the Pooh 123s Full
 9948 | 1h34 | eaux-profondes | Eaux profondes
+9884 | 1h43 | les-barbouzes-1964 | Les Barbouzes (1964)
 [LONG] 9821 | 12h04 | die-sendung-mit-der-maus-various-episodes-from-1995-2000 | Die Sendung mit der Maus - Various Episodes from 1995-1999
 9737 | 1h42 | le-petit-monde-de-don-camillo-1-1952 | Le Petit Monde De Don Camillo (1952)
 9735 | 1h29 | Tatort_Im-Schmerz-geboren_hr_2014 | Im Schmerz geboren • Reihe Tatort • ARD 2014
 [LONG] 9723 | 3h28 | DocteurLaPelucheS01 | Docteur-La-Peluche-S01
 9718 | 27m | ARDMediathek-Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNTVjN2ZhZWYtMDg0OS00Mzk3LWJmYjYtMjVlM2E0OWY0NzJl | Der Tatortreiniger: Folge 1: Ganz normale Jobs (S01/E01)
 9678 | 56m | algerian | Algeria : La Guerre d'Algerie part 1
-9665 | 2h10 | 2030_Aufstand-der-Alten_ZDF-2007 | 2030 Aufstand der Alten • Utopischer Film • ZDF 2007
 9646 | 2h41 | shin-chan-ita-mediaset | Shin-Chan primo ciclo italiano mediaset sat-rip (ITA)
 [LONG] 9622 | 33h24 | REUP_TPMP_S02 | TPMP_S02
 [JUNK] 9557 | 20m | lbry-7ec721d0fb71a06b6e17972bbb92e0bae4f997d8 | Chica Sexy con Tinelli
@@ -223,6 +219,7 @@
 6550 | 1h39 | le-poulpe | Le Poulpe - 1998
 6543 | 2h01 | z_20230909 | Z
 6525 | 1h14 | DzigaVertovASixthPartOfTheWorld1926 | A Sixth Part Of The World
+6504 | 1h43 | 1966DioComeTiAmoLegInternetArchive | Dio, Come Ti Amo (1966) - LEGENDADO PT-BR
 [LONG] 6497 | 9h21 | 001aktenzeichenxyvom20.oktober1967 | Aktenzeichen XY ungelöst, Folge 1 bis 10
 [LONG] 6452 | 36h39 | tatorte_2007 | Tatorte 2007
 6436 | 4m | 20231226-Lokala-Nyheter-Helsingborg-26-dec-18-10 | 20231226-Lokala-Nyheter-Helsingborg-26-dec-18-10
@@ -230,7 +227,7 @@
 6371 | 26m | 20221016-Madicken-3.-Ibland-upp--ibland-ner | 20221016-Madicken-3.-Ibland-upp--ibland-ner
 6365 | 58m | 20210124-Tunna-bla-linjen-Avsnitt-3 | 20210124-Tunna-bla-linjen-Avsnitt-3
 6352 | 42m | 20221016-Landet-runt-16-okt-02-00 | 20221016-Landet-runt-16-okt-02-00
-6350 | 1h42 | MarvinZuckerman17Jan2013YiddishBookCenter | Marvin Zuckerman 17Jan2013 Yiddish Book Center
+[SERIES] 6350 | 1h42 | MarvinZuckerman17Jan2013YiddishBookCenter | Marvin Zuckerman 17Jan2013 Yiddish Book Center
 6249 | 26m | ForeignL | Foreign Language Software
 [JUNK] 6237 | 43m | Unter-Nackten_Tantra-und-die-Suche-nach-Wandel_WDR-2019 | Unter Nackten • Tantra und die Suche nach Wandel • WDR 2019
 [LONG] 6234 | 39h39 | REUP_TPMP_S03 | TPMP_S03
@@ -248,7 +245,7 @@
 [LONG] 6107 | 9h14 | trt-eba-tv-videolar-din-ogretimi-genel-mudurlugu-2020-2021 | TRT EBA TV VİDEOLAR Din Öğretimi Genel Müdürlüğü 2020-2021
 6098 | 19m | RIKKITIKKITAVI1965CartoonUSSRwithENGLISHSubtitle | RIKKI TIKKI TAVI, 1965, Cartoon, USSR (with ENGLISH Subtitles)
 [LONG] 6047 | 5h22 | blauvogel-serie-1994-german | Blauvogel (1994) 12-teilige Serie (German)
-6040 | 19m | HM_Levy_collection_Norway_Sweden_Soviet_Union | [Home Movies: Levy collection: Norway, Sweden, Soviet Union]
+[SERIES] 6040 | 19m | HM_Levy_collection_Norway_Sweden_Soviet_Union | [Home Movies: Levy collection: Norway, Sweden, Soviet Union]
 6026 | 2h10 | Obiknoveny_faschizm | Obiknoveny_faschizm
 [LONG] 6016 | 3h01 | well-just-you-wait-nu-pogodi-episode1-18-english-subtitles | Well! Just You Wait! (Nu Pogodi/Ну, погоди!) [Episode1-18] (English Subtitles)
 [JUNK] 6014 | 1h19 | uppdrag-granskning-hart-sex | Uppdrag Granskning Hårt Sex
@@ -351,10 +348,9 @@
 [LONG] 4586 | 36h37 | tatorte_2013 | Tatorte 2013
 [LONG] 4584 | 10h29 | herokids-tve | Hero Kids
 4575 | 1h35 | the-very-late-afternoon-of-a-faun-1983 | The Very Late Afternoon Of A Faun (1983)
-4571 | 1h41 | youtube-kwYApqSdHbc | Derrick Rose's INCREDIBLE MVP Season 🌹
+[SERIES] 4571 | 1h41 | youtube-kwYApqSdHbc | Derrick Rose's INCREDIBLE MVP Season 🌹
 [JUNK] 4540 | 1h19 | Film_Oswald-Kolle_Ein-Leben-fuer-Liebe-und-Sex_WDR-2002 | Oswald Kolle - Ein Leben für Liebe und Sex • WDR 2002
 [LONG] 4535 | 17h33 | 20240505_20240505_1428 | Canal Nou (Various DVBrips, 2010)
-4505 | 1h13 | Baltiytsi | Baltiytsi (Балтийцы)
 [LONG] 4505 | 36h48 | tatorte_2011 | Tatorte 2011
 4498 | 41m | RakRai6Dec2017 | Rak Rai 6 Dec 2017
 4486 | 5m | mansfield_202406 | Primitive Love (1964) Italian Mondo/Comedy With Jayne Mansfield
@@ -373,7 +369,7 @@
 4359 | 1h24 | UnDosTresAlEsconditeIngls_201809 | Un, Dos, Tres, Al Escondite Inglés
 4349 | 28m | Napoleon06UnCaidRespectueux | Napoléon 06 Un Caïd Respectueux
 4347 | 1h35 | larks-on-a-string | Larks on a String (1990)
-4339 | 1h58 | only-fools-rare-sketches | Only Fools & Horses rare sketches
+[SERIES] 4339 | 1h58 | only-fools-rare-sketches | Only Fools & Horses rare sketches
 4329 | 41m | RakRai1Dec2017_201712 | Rak Rai 1 Dec 2017
 4327 | 1h49 | liberte-egalite-choucroute-1984 | Liberté, Egalité, Choucroute 1984
 [LONG] 4302 | 4h10 | a-collection-of-5-greek-dubbed-cartoons-on-video-cd-vcd | A Collection of 5 Greek-dubbed Cartoons on Video CD (VCD)
@@ -392,6 +388,5 @@
 4174 | 41m | RakRai11Dec2017 | Rak Rai 11 Dec 2017
 [SERIES,LONG] 4148 | 32h24 | Disney.Klassiker.Mega-pack.SWEDISH.SWESUB.DVDRip | Disney Klassiker Megapack SWEDISH DVDRip
 4132 | 1h29 | Edgar-Wallace_Der-gruene-Bogenschuetze_Krimi-Klassiker_BRD-1961 | Edgar Wallace • Der grüne Bogenschütze • Krimi-Klassiker • BRD 1961
-[SERIES] 4120 | 1h12 | el-planeta-salvaje | El Planeta Salvaje (Sub Español) 1080p
 4095 | 1h28 | Tatort_Murot-und-das-Murmeltier_ARD_2019 | Murot und das Murmeltier • Reihe Tatort • ARD 2019
 [LONG] 4095 | 36h39 | tatorte_2009 | Tatorte 2009

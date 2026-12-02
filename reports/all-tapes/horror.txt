@@ -1,4 +1,4 @@
-# Ch 32 Horror Movies (horror): 689 tapes
+# Ch 32 Horror Movies (horror): 652 tapes
 # [flags] views | length | archive id | title
 171067 | 1h45 | young.-frankenstein.-1974.1080p.-brrip.x-264.-yify-62553139-alq-13 | Young. Frankenstein 1974
 165593 | 3h03 | Nosferatu1922 | Nosferatu (1922)
@@ -14,8 +14,6 @@
 80743 | 1h45 | frankenstein-yunior-young-frankenstein-1974 | Frankenstein Yunior - Young Frankenstein (1974)
 78439 | 30h18 | anime-stuff-two_20210613 | Anime Stuff Two
 76096 | 2h02 | full-spectrum-horror-salo-120-days-of-sodom-480p | Full Spectrum Horror: Salo: 120 Days of Sodom
-73538 | 1h19 | The_Bat.mpeg | The Bat
-72982 | 1h10 | The_Death_Kiss | The Death Kiss
 71976 | 1h16 | mad_monster | Mad Monster, The
 71726 | 1h35 | NightOfTheLivingDead1968-Restored | Night of the Living Dead (1968) - restored
 71021 | 1h20 | CreatureOfDestruction | Creature Of Destruction
@@ -61,8 +59,6 @@
 55391 | 1h32 | TheDrillerKillerwithSpanishSubtitles | The Driller Killer (with spanish subtitles)
 55146 | 1h05 | TheDrumsofJeopardy | The Drums of Jeopardy
 55008 | 2h34 | Stalker_20161028 | Andrei Tarkovsky: "Stalker"
-54156 | 52m | TheHypnoticEyeEpisode4 | The Hypnotic Eye Episode 4
-53783 | 53m | CountrockulasTheaterForTheInsaneHalloweenEpisode9 | Countrockula's Theater for the Insane! Halloween Episode 9
 53577 | 1h30 | SnakePeople | Snake People
 53381 | 3h02 | The_Vampire_Bat_1933 | The Vampire Bat
 52958 | 1h30 | thehowling1981_202002 | The Howling ( 1981)
@@ -80,19 +76,14 @@
 49565 | 2h45 | violence-jack-all-ovas | VIOLENCE JACK ALL OVAs(1986-1990) WIDESCREEN
 49257 | 1h02 | TheInvisibleGhost | Invisible Ghost
 49111 | 1h33 | TheRevengeOfDr.X | The Revenge Of Dr. X
-49088 | 59m | TheHypnoticEyeEpisode9 | The Hypnotic Eye episode 9
-48918 | 1h10 | ElDoctorFrankenstein1931 | El Doctor Frankenstein -1931- español
 48317 | 2h58 | ShockerInternetDriveIn-Week17maniacMayhem_175 | Shocker Internet Drive In - Week 17: "Maniac Mayhem"
 48200 | 1h27 | DevilTimesFive_977 | Devil Times Five
 48142 | 50m | mysterious_mr_wong | Mysterious Mr. Wong, The
 48060 | 59m | VODO268ZombiePix | Zombie Pix / VODO / 268
 47742 | 52m | CountrockulasTheaterForTheInsaneShow8 | Countrockula's Theater for the Insane! show #8
 47288 | 1h03 | CurseOfTheAztecMummylaMaldicionDeLaMomiaAzteca1957-English | Curse of the Aztec Mummy (La Maldicion De La Momia Azteca) 1957 - English
-47185 | 1h40 | daughters-of-darkness-1971 | Daughters Of Darkness (1971) Escravas do Desejo
 46950 | 1h31 | the-house-on-the-edge-of-the-park-1980 | The House On The Edge Of The Park( 1980)
-46728 | 58m | TheHypnoticEyeEpisode5 | The Hypnotic Eye episode 5
 46485 | 1h30 | DestroyAllMonstersRedMenace | Destroy All Monsters (AIP version - HD reconstruction)
-46023 | 50m | CountrockulasTheaterForTheInsaneEpisode5 | Countrockula's Theater for the Insane episode 5
 45452 | 1h18 | KeepMyGraveOpen_1976 | Keep My Grave Open
 45175 | 1h32 | sisters.-1972.720p.-blu-ray.x-264-838479055489 | Sisters (1972)
 45031 | 1h42 | videoplayback_20180203_1534 | The Mountain of the Cannibal God
@@ -101,7 +92,6 @@
 43913 | 1h11 | WhitePongo | White Pongo
 43639 | 1h27 | SistersofDeath | Sisters of Death
 43033 | 56m | curious-george-a-halloween-boo-fest-2013-universal-dvd-video | Curious George: A Halloween Boo Fest (DVD)
-42692 | 57m | new-video_20230625 | Episode 79 | Lolita (1962 & 1997) [video version]
 42611 | 1h15 | TheHumanMonster720p1939 | The Human Monster
 42199 | 1h23 | The_Cat_and_the_Canary | The Cat and the Canary
 42145 | 1h20 | jess-franco-5557 | Jess Franco 5557
@@ -122,14 +112,12 @@
 37440 | 1h20 | SantaClausConquerstheMartians1964 | Santa Claus Conquers the Martians
 37370 | 37h30 | filmography-alfred-hitchcock | Filmography: Alfred Hitchcock
 37350 | 1h23 | AssignmentTerrorakaDraculaVs.Frankenstein-PaulNaschy | Dracula vs. Frankenstein (aka Assignment: Terror ) - Widescreen
-37341 | 1h58 | song_at_midnight | Song at Midnight (夜半歌聲)
 36984 | 1h09 | wolf-man-1941 | The Wolf Man 1941 colorized (Lon Chaney Jr)
 36938 | 1h44 | pagkasuklam | Repulsion
 36713 | 1h13 | ATOMAGESPIDERISLAND | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: ATOM AGE VAMPIRE & HORRORS OF SPIDER ISLAND
 36202 | 1h10 | house-of-frankenstein-1944_202106 | House Of Frankenstein 1944
 36127 | 5h01 | 1984.10.31_MTV_Halloween_Special_5_Hours_with_Guest_VJ_Elvira_October_31st_1984 | MTV: Halloween Special: 5 Hours with Guest VJ Elvira (October 31st, 1984)
 36105 | 1h33 | TheDemon_201609 | The Demon
-36003 | 35h09 | draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm | Early HD videos
 35970 | 1h13 | BloodThirst1971 | BLOOD THIRST
 35752 | 1h26 | AdultVintage-VenusInFurs-1969 | Adult Vintage - Venus In Furs - 1969 - Full Movie
 35717 | 16h22 | 6.-nostalghia | Andrei Tarkovsky: The Complete Filmography
@@ -161,7 +149,6 @@
 29636 | 1h31 | scars-of-dracula_202107 | Scars of Dracula
 29552 | 2h11 | mcjuggernuggetscollection | McJuggerNuggets Psycho Series Collection
 29490 | 1h26 | click-the-calendar-girl-killer-1990-dona-speir-tracy-dali-diana-karanikas-hoke-h | Click, The Calendar Girl Killer 1990 Dona Speir, Tracy Dali, Diana Karanikas, Hoke Howell,
-29434 | 59m | Groovie-Goolies-Collection | The Groovie Goolies Archive
 29228 | 1h04 | TheFaceAtTheWindow | The Face at the Window
 29214 | 56m | The_Night_of_Counting_the_Years_DVD | The Night of Counting the Years (DVD)
 29065 | 1h26 | ChamberOfHorrors | Chamber of Horrors
@@ -196,6 +183,7 @@
 24611 | 22h32 | kolchak-the-night-stalker-complete-series-1972 | Kolchak - The Night Stalker - Complete Series 1972
 24278 | 1h32 | 860-werewolf-of-washington | 860 Werewolf Of Washington
 24147 | 1h16 | bride-of-frankenstein-1935-colorized-movie-720p-hd_202303 | Bride of Frankenstein (restored, colorized) (1935, horror, imdb score: 7.8)
+24095 | 1h39 | suspiria_1977 | Suspiria (1977)
 24034 | 1h13 | TheDevilsPartner1958 | The Devil's Partner (1958)
 24001 | 1h13 | TERRORDEMENTIA13 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE TERROR & DEMENTIA 13
 23832 | 1h22 | ManInTheAttic | Man in the Attic
@@ -274,9 +262,7 @@
 17009 | 1h25 | mil-gritos-tiene-la-noche-19820 | Mil Gritos Tiene La Noche ( 1982)
 16911 | 1h32 | tales.-from.-the.-crypt.-1972 | Tales from the Crypt (1972)
 16846 | 2h13 | CBSLATEMOVIE810425DraculaAD1972 | CBS LATE MOVIE 81 04 25 Dracula AD 1972
-16812 | 1h30 | TheReturnOfTheLivingDead | The Return Of The Living Dead
 16567 | 1h26 | tsobmc5534511475 | The Strangler of Blackmoor Castle
-16534 | 1h11 | LaNoviaDeFrankenstein1935 | La Novia De Frankenstein -1935- español
 16425 | 1h39 | son-of-frankenstein-1939-resored-movie-720p-hd | Son of Frankenstein (restored) (1939, horror, imdb score: 7.1)
 16402 | 1h03 | 2035-mark-of-the-vampire | 2035 Mark Of The Vampire
 16393 | 1h23 | sangreenlanoche | Sangre En La Noche
@@ -287,9 +273,7 @@
 15886 | 1h28 | simpsons-halloween-specials-fox-no-woc-1993-10 | simpsons halloween specials fox no woc 1993 10
 15844 | 1h13 | WEREWOLFWASHINGTONGRAVEVAMPIRE | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: WEREWOLF OF WASHINGTON & GRAVE OF THE VAMPIRE
 15793 | 1h09 | HowItConqueredTheWorld | It Conquered the World
-15730 | 1h59 | natural-born-killer-b | Natural Born Killer 天生殺人狂 (1994) 港版VCD
 15686 | 5h20 | rosario-vampire-1-13-ep-english-dubbed-1080p-full-screen | Rosario + Vampire 1 13 Ep English DUBBED 1080p Full Screen
-15536 | 1h14 | dra-cula.-esp.-mp-4. | DRÁCULA. 1931. HD. Español.
 15466 | 59m | Vance_Capley_Spook_Show_ep14 | Spook Show ep 14
 15456 | 1h08 | MANOSBLOODYPITHORROR | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR
 [JUNK] 15450 | 1h30 | ZombieStrippersSpanish | Zombie Strippers ( Spanish)
@@ -301,7 +285,6 @@
 15128 | 2h21 | ScaryNightAtTheBijudoubleFeature | SCARY NIGHT AT THE BIJOU (double feature)
 15092 | 1h11 | JerryWarrensTerrorOfTheBloodhunters1962 | Jerry Warren's TERROR OF THE BLOODHUNTERS (1962)
 15063 | 1h20 | tarantula_202106 | Tarantula
-14959 | 1h17 | shekilledinecstasy1970vose | She Killed In Ecstasy ( 1970) VOSE
 14939 | 13h50 | marmars-halloween | MarMar's Halloween
 14907 | 1h30 | y-2-mate.is-stagefright-1987-full-movie.-cw-jff-wtx-u-8-m-720p-1628488874807 | Stage Fright(1987)
 14781 | 1h11 | invisible-man-1933-english | Invisible Man ( 1933) English FULL HD
@@ -313,20 +296,17 @@
 14398 | 2h30 | countdracula | Count Dracula (BBC - 1977)
 14362 | 1h28 | y-2-mate.is-maniac-1980-blab-pc-0i-oz-a-720p-1629087076705 | Maniac (1980) Italian dub
 14347 | 1h03 | NosferatuSilent | Nosferatu ( Silent)
-[JUNK] 14337 | 1h19 | naked-blood | Splatter: Naked Blood 女虐 悪魔の悦び
 14326 | 1h20 | IEatYourSkinMpeg | I Eat Your Skin MPEG
 14324 | 1h42 | sweet-home-the-mamiya-house-1988 | Sweet Home ( The Mamiya House) [1988]
 14289 | 33h00 | filmography-herschell-gordon-lewis | Filmography: Herschell Gordon Lewis
 14164 | 1h31 | The.Sadist.1961 | The Sadist
 14135 | 1h37 | mr-vampire-1985 | Mr Vampire 1985
-14081 | 1h30 | lady-in-a-cage-1964 | Lady In A Cage (1964)
 14050 | 5h24 | ShockerInternetDriveInWeek1 | Shocker Internet Drive In Week 1
 14048 | 54m | shocking-menu-3 | Shocking Menu 3
 14040 | 1h21 | vampire-hunter-d-english-dubbed-version | Vampire Hunter D English Dubbed Version
 14026 | 3h00 | 1TheFemaleVampireEnglishSubs | The Female Vampire (Zan-e Khoon-asham)
 13998 | 9h39 | 02killerjoe_201908 | 02 Killer Joe
 13926 | 2h02 | namnlos-1_202407 | Interview with the Vampire. The Vampire Chroncle 1994 Anne Rise
-13913 | 1h50 | la-condesa-negra-female-vampire-francia-belgica-1975-subtitulada-en-espanol-audio-in-englis | La Comtesse Noire (La Comtesse aux Seins Nus/Les Avaleuses/Female Vampire/The Bare-Breaste
 13844 | 58m | killer-whales-wolves-of-the-sea | National Geographic—Killer Whales: Wolves of the Sea (1993)
 13784 | 1h12 | BeginningoftheEnd_201509 | Beginning of the End
 13605 | 57m | TheApe1940_461 | The Ape (1940)
@@ -342,7 +322,6 @@
 13256 | 1h14 | thelostboysact1 | flying vampire twinks act 1
 13224 | 58h27 | toon-in-with-me-doughnuthole-run-ii-and-the-great-summer-campout | Footage for Pooh's Adventures Classic Halloween Remake Double Feature
 13221 | 4h43 | the-evil-dead-ultimate-edition-DVD | The Evil Dead Ultimate Edition NTSC DVD
-13180 | 1h41 | vampire-hunter-d-bloodlust-2000-legendado | Vampire Hunter D - Bloodlust (2000) Legendado
 13162 | 1h17 | the-invisible-mans-revenge | The Invisible Man's Revenge
 13126 | 1h00 | la-venere-d-ille-1981 | Venus of Ille (1981)
 13109 | 1h23 | the.angry.red.planet.1959 | Th Angry Red Planet (1959)
@@ -379,11 +358,9 @@
 11750 | 1h36 | NightOfTheLivingDead1968ColorizedGeorgeA.Romero | Night Of The Living Dead ( 1968 Colorized George A. Romero)
 11741 | 1h28 | childs-play-1988-vhs-rip | CHILDS PLAY 1988 VHS RIP
 11723 | 1h01 | shocking-menu-2 | Shocking Menu 2
-11719 | 2h03 | ichi-the-killer-2001_202401 | Ichi The Killer ( 2001) (Sub Español)
 11716 | 38h41 | frankenstein-movies | Frankenstein Movies
 11700 | 1h37 | VampireHunterDBloodlust_201612 | Vampire Hunter D Bloodlust
 11695 | 1h32 | embrace.of.the.-vampire.-1995.1080p.-blu-ray.x-264.-yify_202204 | Embrace.of.the. Vampire. 1995.1080p. Blu Ray.x 264. YIFY
-11592 | 9h50 | cacador-de-vampiro-d | Vampire Hunter D (1985) + Vampire Hunter D: Bloodlust (2000) [Kunio Urameshi & Dream Anime
 11534 | 3h20 | 1FangsEnglishSubs | Anyab (Fangs) (Egyptian Rocky Horror)
 11520 | 1h28 | NosferatuLeVampire | Nosferatu Le Vampire (1922)
 11438 | 2h45 | elviras-halloween-special-1986 | Elvira's (2nd MTV) Halloween Special
@@ -391,7 +368,6 @@
 11353 | 2h21 | BLOODLUSCARNIVALSOULS | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: BLOODLUST & CARNIVAL OF SOULS
 11291 | 37h17 | 1987.-dark-tower | Filmography: Freddie Francis
 11259 | 1h55 | dhm.mkv-only.-lovers.-left.-alive.-2013 | DHV.MKV.0nly.Lovers.Left.Alive. 2013
-11251 | 1h10 | frankenstein-1931-doblada-al-espanol | Frankenstein ( 1931) Doblada Al Español FULL HD
 11245 | 1h37 | Mister_Vampire_English_Subtitled_Chinese_Horror | Mister Vampire English Subtitled Chinese Horror
 11226 | 1h36 | zombie-1979-001 | ZOMBIE (1979)
 11205 | 1h29 | big-scare-the-tender-dracula-1974 | Big Scare, The, Tender Dracula 1974
@@ -405,7 +381,6 @@
 10858 | 1h05 | the.-black.-cat.-1934 | The Black Cat (1934)
 10839 | 1h30 | MultipleManiacsVz | Multiple Maniacs Vz
 10834 | 1h01 | she-wolf-of-london-1946_202106 | She-Wolf of London - 1946
-10805 | 1h33 | my.-bloody.-valentine.-1981.1080p.-br-rip.x-264.-yify | My Bloody Valentine, Versión original subtitulada español, ingles
 10794 | 1h40 | DeepRed256K | Deep Red 256 K Stream
 10776 | 2h26 | DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: NIGHTMARE CASTLE and CEMETARY OF THE LIVING DEAD
 10644 | 1h25 | AssignmentTerror1970 | Assignment: Terror (AKA Dracula vs. Frankenstein) 1970
@@ -438,12 +413,10 @@
 9730 | 1h35 | reincarnation-2005 | Reincarnation [2005]
 9720 | 1h08 | the.-pearl.-of.-death.-1944 | The Pearl of Death (1944)
 9715 | 1h31 | the-vampire-lovers-1970_202406 | The Vampire Lovers (1970)
-9617 | 57m | SpookShowEpisode13UnluckyForSome | SPOOK SHOW EPISODE 13 Unlucky For Some
 9585 | 1h33 | halloween-ii-1987-mca-vhs-rip | HALLOWEEN II 1987 MCA VHS RIP
 9566 | 18h31 | saga-viernes-13-microhd-1080-px | Saga Viernes 13
 9561 | 1h29 | the-victim-1980 | The Victim (1980)
 9547 | 34h53 | filmography-mario-bava | Filmography: Mario Bava
-9371 | 1h34 | nosferatu1922legendadootimaqualidade | Nosferatu 1922 Legendado (Ótima Qualidade)
 9362 | 1h29 | cannibal-2006 | Cannibal 2006
 9342 | 51m | MurderatDawn | Murder at Dawn
 9288 | 1h08 | i.walked.with.a.zombie. | I. Walked.with.a. Zombie.
@@ -451,7 +424,7 @@
 9152 | 1h34 | blood-from-the-mummys-tomb-1971 | Blood From The Mummy's Tomb (1971)
 9143 | 2h14 | Vlad_Tepes_1979_ron | Vlad Țepeș
 9110 | 1h19 | the.-addiction.-1995.-abel.-ferrara.-dvdrip-psy-co-sys | The Addiction (1995) Abel Ferrara
-9096 | 3h11 | Halloween.2018.1080p.WEBDL.H264.AC3EVOEtHD.mkv | XYZJerZmp192KolMovz
+[JUNK] 9096 | 3h11 | Halloween.2018.1080p.WEBDL.H264.AC3EVOEtHD.mkv | XYZJerZmp192KolMovz
 9091 | 1h34 | halloween-iii_202403 | Halloween III
 9091 | 1h35 | the-killer_202302 | TheKiller
 9060 | 3h00 | ShockerInternetDriveIn-Week37summerSpaghettiDoubleFeature | Shocker Internet Drive In - Week 37: "Summer Spaghetti" Double Feature
@@ -483,7 +456,6 @@
 8597 | 1h29 | CountSchlockulasShockShowVolume12 | Count Schlockula's Shock Show Volume 12
 8573 | 4h50 | 1BandhDarwazaEnglishSubs | Bandh Darwaza (The Closed Door) ( English Subs)
 8546 | 1h24 | killer-bean-forever-4-k-official-full-movie_202103 | Killer Bean Forever 4 K Official FULL MOVIE
-8536 | 51m | some-mothers-2 | Some Mothers Do 'Ave 'Em Series 2 & Christmas Specials
 8513 | 58m | tom-and-jerry-halloween-special | TOM AND JERRY HALLOWEEN SPECIAL (1987)
 8508 | 1h18 | izbavitelj-1976 | Izbavitelj (1976)
 8446 | 1h23 | countess-perverse-1973 | Countess Perverse (1973) (french+subs)
@@ -504,7 +476,6 @@
 8174 | 1h27 | a-disney-halloween-the-best-of-wdp-10-29-1987 | A Disney Halloween (1983) - As It Premiered on The Best Of Walt Disney Presents on the Dis
 8085 | 1h50 | ShockerInternetDriveInWeek10-ChristmasSpecial | Shocker Internet Drive In Week 10 - Christmas Special
 8058 | 1h36 | the-devil-rides-out-1968 | The Devil Rides Out (1968)
-8057 | 1h24 | LaMascaraDelDemonio1960 | La Mascara Del Demonio -1960- español
 8036 | 1h45 | y-2-mate.is-the-dead-are-alive-the-etruscan-kills-again-letrusco-uccide-ancora-1 | The Dead Are Alive!(1972)
 8029 | 1h43 | waxworks_1929 | Waxworks
 8028 | 5h01 | 5HoursOfTheMTVElvura1984HalloweenSpecialOriginalAirdateOctober31st19840BNbwBVdiSvdZHVzaUl3S1VmVkU | MTV Elvira Halloween Special October 31 1984
@@ -529,7 +500,6 @@
 7594 | 1h32 | orca-77 | Orca
 7534 | 1h45 | maniac-1980-special-edition | MANIAC (1980) SPECIAL EDITION
 7501 | 1h26 | honor-student-2019-thriller | Honor Student (2019 THRILLER!)
-[JUNK] 7492 | 1h40 | 00008-2-1_202603 | SF・SEX／異星人のえじき (1975) Jesus Franco
 7492 | 1h13 | BillyTheKidVs.Dracula | Billy The Kid Vs. Dracula
 7432 | 1h42 | Killer.JoeVose | Killer. Joe Vose
 7431 | 1h10 | note57 | Not of This Earth
@@ -623,13 +593,11 @@
 6175 | 1h20 | the.-strange.-door.-1951 | The Strange Door (1951)
 6171 | 1h11 | TheMonsterofPiedrasBlancas1959 | The Monster of Piedras Blancas
 6167 | 1h22 | frankenstien1970 | Frankenstein 1970
-6121 | 1h17 | le-couteau-sous-la-gorge-1986-brrip-oldies | Le Couteau Sous La Gorge (1986) / Legenda PT-Br
 6111 | 17h22 | frankenhole-halloween-2011-4 | Random [adult swim] recordings and lost media Part 3
 6097 | 2h42 | vampire-hunter-d-1985 | Vampire Hunter D movies
 6083 | 1h16 | devil-girl-from-mars-1954 | Devil Girl From Mars ( 1954)
 6078 | 1h29 | vampyros-lesbos-1971 | Vampyros Lesbos (1971)
 6075 | 1h59 | monster-vision-friday-the-13th-part-1 | Friday The 13th TNT Monstervision WOC
-6069 | 1h05 | girl_hell_1999 | Girl Hell 1999 (1999)
 6062 | 3h02 | vampire-hunter-d-complete-collection-dvd-012026 | Vampire Hunter D: Complete Collection [DVD ISO]
 6059 | 1h17 | dr.-cyclops | Dr. Cyclops
 6027 | 1h43 | dead.-of.-night.-1945 | Dead Of Night (1945)
@@ -637,7 +605,6 @@
 6001 | 1h26 | American_Werewolf_In_London_1988-11_USA_Network_WOC_incomplete | American Werewolf In London 1988 11 USA Network WOC incomplete
 5999 | 1h33 | NosferatuInVenice | Nosferatu In Venice
 5995 | 1h32 | dracula-has-risen-from-the-grave-1968_202406 | Dracula Has Risen From The Grave 1968
-5963 | 1h29 | SantoYBlueDemonContraLosMonstruos | Santo y Blue Demon Contra Los Monstruos (subtítulos en inglés)
 5959 | 1h22 | santoeneltesorodedracula1968 | Santo En El Tesoro De Dracula ( 1968)
 5948 | 2h49 | ShockerInternetDriveIn-Week57wickedWinterWomenDoubleFeature | Shocker Internet Drive In - Week 57: "Wicked Winter Women" Double Feature
 5946 | 1h13 | 1942kidglovekillerlaultimaprueba | 1942 - Kid Glove Killer - La úItima prueba - Fred Zinnemann
@@ -652,7 +619,6 @@
 5766 | 1h16 | IBuryTheLiving720p1958 | I Bury the Living
 5752 | 1h35 | y-2-mate.is-ultimo-deseo-hd-1976-con-nadiuska-gd-0-ay-7k-2wx-e-720p-1628558015960 | Último deseo(1976)
 5748 | 17h59 | oldvideomanscariest | Old Video Man's Scariest Movies Archive
-5746 | 2h26 | HorrorHabitHS1 | The HorrorHabit Roku Channel 2017 Halloween Special - episode #1
 5742 | 57m | thomas-halloween-adventures | Thomas & Friends: Thomas' Halloween Adventures (Original 2006 Release)
 5740 | 1h41 | evil-dead-trap-3-1993 | Evil Dead Trap 3 - Broken Love Killer (1993) (DVDRip)
 5739 | 1h23 | PsychoFromTXVHSripRomppainenT3 | Psycho From TX VHSrip [ Romppainen][ T 3]
@@ -662,16 +628,13 @@
 5687 | 1h39 | y-2-mate.is-nightkill-1980-full-movie.-r-ksrnsq-y-8-io-720p-1628487642371 | Nightkill(1980)
 5657 | 1h31 | zombie-flesh-eaters-1979_202512 | Zombie Flesh Eaters 1979
 5654 | 1h33 | tales-from-the-darkside-1990_202511 | Tales from the Darkside
-5638 | 1h29 | dimensiones-ocultas-pelicula-completa-1988 | DON'T PANIC/DIMENSIONES OCULTAS (1988) Español Latino
 5636 | 9h42 | dracula-collection-1970-1979 | Dracula Movie Collection 1970 - 1979
 5628 | 1h33 | the-new-york-ripper-1982_202407 | The New York Ripper 1982
 5619 | 6h11 | house-of-the-damned_202310 | Halloween Horror Show Movies
 5611 | 1h36 | a-nightmare-on-elm-3-street-dream-warriors | A Nightmare On Elm 3 Street Dream Warriors
-5611 | 1h23 | abbot.costello-meet-frankenstein-legendado | Abbot and Costello Meet Frankenstein, legendas em português
-5606 | 1h50 | ep-345-pe | El Retrato de Dorian Gray. HD (Español)
 5592 | 1h29 | LadyFrankensteinGermanExtendedCut_Silent_ | Lady Frankenstein German Widescreen Extended Cut
 5583 | 1h05 | WaroftheSatellites | War of the Satellites
-5553 | 1h51 | estacion-zombie-2-peninsula | Esta+++ció+++n Z++om+++bie ++2: Pení+++n+su+++la
+[JUNK] 5553 | 1h51 | estacion-zombie-2-peninsula | Esta+++ció+++n Z++om+++bie ++2: Pení+++n+su+++la
 5543 | 1h40 | daughters-of-darkness-les-levres-rouges-1971 | Daughters Of Darkness, Les Levres Rouges 1971
 5529 | 1h36 | diary.-of.-a.-madman.-1963 | Diary Of A Madman (1963)
 5505 | 1h21 | scream-of-fear | Scream Of Fear

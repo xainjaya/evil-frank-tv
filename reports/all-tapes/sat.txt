@@ -1,8 +1,7 @@
-# Ch 13 Saturday Morning Cartoons (sat): 795 tapes
+# Ch 12 Saturday Morning Cartoons (sat): 794 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 658737 | 8h34 | digimon-digital-monsters-the-complete-collection-saban-entertainment-edited-version | Digimon: Digital Monsters - The Complete Collection (Saban Entertainment - English dub)
 [SERIES,LONG] 148407 | 8h31 | freakazoid_202210 | Freakazoid! Complete Season 1-2 (1995-1997)
-91110 | 1h30 | pokemon-the-banned-episodes-collection | Pokémon - The BANNED Episode Collection
 [LONG] 80944 | 13h25 | pkmn-vhs-movies | Pokemon Movies American Retail VHS Tapes
 [LONG] 78179 | 9h30 | pocket-monsters-038-il-038-dennou-senshi-porigon-272817-c-9 | [stitchix] Pokemon / Pocket Monsters (001-276) RAW
 53897 | 2h00 | PokemonMovie2000WGN10222006 | Pokemon the Movie 2000 WGN 10.22.06
@@ -11,17 +10,15 @@
 [SERIES,LONG] 43502 | 10h04 | mega-man-the-complete-tv-series-collection | Mega Man - The Complete TV Series Collection
 [LONG] 39740 | 19h35 | pokemon-fr-vhs | POKÉMON FR VHS
 [LONG] 36918 | 8h52 | power-rangers-wild-force_202209 | Power Rangers Wild Force
-32720 | 2h46 | Fox_Kids_Animaniacs_WOC_1994-12 | Fox Kids Animaniacs WOC 1994 12
 [SERIES] 32498 | 2h15 | pokemon-jackie-chan-adventures-xiaolin-showdown-teen-titans-kids-wb-2001-2003-dvd-woc-recordings | Pokemon Jackie Chan Adventures Xiaolin Showdown Teen Titans Kids WB 2001-2003 DVD WOC Reco
-25682 | 1h20 | tinytoonadventureshowispentmyvacationN2KMaster | Tiny Toon Adventures How I Spent My Vacation (BEST COPY ONLINE)
 24841 | 1h49 | poke-mon-the-movie-2000-vhs-rip | POKéMON The Movie 2000 VHS Rip
 [LONG] 23524 | 8h46 | james-bond-jr.-season-1-tv-show-1991-mkv | James Bond Jr. - Season 1 - TV Show - 1991 - MKV
 22695 | 1h45 | vhs-tape-wgn-wb-sunday-night-event-4-episodes-of-batman-beyond | VHS Tape - WGN - WB Sunday Night Event - 4 Episodes of Batman Beyond
 [SERIES,LONG] 22015 | 4h36 | Waynehead1996 | Waynehead - Full Series
 21876 | 1h56 | ABC_CBS_NBC_Saturday_Morning_Cartoons_2-10-79_WOC | ABC CBS NBC Saturday Morning Cartoons 2-10-79 WOC
 [LONG] 21604 | 4h32 | 2003FoxBoxTape | Fox Box Tape (2003)
-21411 | 2h30 | vts-01-1_20201011 | CBS Primetime 05-09-1981 The Exorcist WOC
-[LONG] 20628 | 7h41 | h_r_pufnstuf | H.R. Pufnstuf ★ Complete TV Series
+[SERIES] 21411 | 2h30 | vts-01-1_20201011 | CBS Primetime 05-09-1981 The Exorcist WOC
+[SERIES,LONG] 20628 | 7h41 | h_r_pufnstuf | H.R. Pufnstuf ★ Complete TV Series
 19709 | 1h30 | PowerRangersInSpacePsychoRangerSagaVHS | Power Rangers In Space Psycho Ranger Saga VHS
 19314 | 1h19 | batmanbeyond-themovie-ultimate | Batman Beyond: The Movie - Ultimate Edition (1999)
 19123 | 1h52 | sesong-2-adventures-in-the-orange-islands | Sesong 2: Adventures in the Orange Islands
@@ -30,10 +27,8 @@
 [SERIES,LONG] 16338 | 10h47 | shinchanvitelloisos_202112 | Shin Chan "Vitello Dub" DVD ISOs (English, Greek, Dutch)
 15967 | 2h00 | abc-sat-morning-4-3-93-woc-d-1 | /3ABC Saturday Morning Cartoons (April 3, 1993 Disc 1/3
 15630 | 1h55 | poke-mon-the-first-movie-vhs-rip | POKéMON The First Movie VHS Rip
-15355 | 21m | pokemon-cyber-soldier-porygon-fandub | Pokemon - Episode 38 - Cyber Soldier Porygon [English Fandub]
 [LONG] 15143 | 3h57 | 1993-12-25_Fox_Kids_Block | 1993 12 25 Fox Kids Block
 [LONG] 14743 | 9h56 | v0ltr0n-arabic-dub-jordan-1993_202105 | VoItron (1984) ARABlC DUB (1993)
-14409 | 2h40 | pokemon-banned-episode-collection | Pokemon Lossless Banned Episodes Collection
 13855 | 2h39 | kids-wb-pokemon-destiny-deoxy-movie-woc | Kids WB Pokemon: Destiny Deoxy Movie WOC (2005)
 13448 | 2h00 | abc-sat-morning-4-3-93-woc-d-2 | ABC Saturday Morning Cartoons (April 3, 1993) 2/3
 [LONG] 13376 | 5h21 | fox-kids-power-rangers-and-others | Fox Kids TV Power Rangers WOC
@@ -53,7 +48,6 @@
 [LONG] 10009 | 5h00 | disneysonesaturdaymorningonabc2000 | Disney's One Saturday Morning on ABC 2000
 9959 | 1h34 | my-vhs-saga-part-63 | (My VHS Saga #63) Turbo: A Power Rangers Movie - Direct Ticket Airing
 [LONG] 9778 | 4h31 | pokemonupnpremiere | Pokemon Syndication Premiere Airings (UPN 38) (1998)
-[LONG] 9596 | 8h34 | mon-colle-knights-eng-dub-episode-36 | Mon Colle Knights English Dub Eps.1~45 + Extras
 9596 | 59m | vhs-mastermind-of-mirage-stereo-audio | [VHS] Mastermind Of Mirage Pokemon
 9577 | 34m | CampCandyMusicVideo | VHS Footage of Fox Family and Kids WB - 1999/2000 - Rare Camp Candy Music Video
 [LONG] 9371 | 6h10 | 2023-07-24-02-25-51 | 90s Animated kid TV shows VHS
@@ -61,61 +55,56 @@
 8990 | 2h04 | 20241005_20241005_1128 | Saturday Morning Cartoons (1993)
 8884 | 1h48 | kids-wb-2-k-3 | Kids' WB (June 14, 2003)
 [LONG] 8679 | 8h38 | tattooed-teenage-alien-fighters-from-beverly-hills-ep-09-the-quitter | Tattooed Teenage Alien Fighters From Beverly Hills
-[SERIES,LONG] 8368 | 8h27 | the-tick-1994-season-3-episode-03-sidekicks-dont-kiss-1080p-hd-upscale | The Tick
 8332 | 1h38 | mighty-morphin-power-rangers-the-movie-complete-vhs-foxvideo-20th-century-fox-home-entertainment | Mighty Morphin Power Rangers: The Movie Complete VHS FOXVideo & 20th Century FOX Home Ente
 8224 | 1h25 | fox-kids | Saturday Morning Cartoons: Fox Kids X-Men Block
-8220 | 43m | pokemon-pikachus-winter-vacation-2001-uk-vhs | Pokemon - Pikachu's Winter Vacation (2001 UK VHS)
-8206 | 1h09 | vts-01-1_20220914_0945 | Ducktales (Feburary 6 & 9, 1989)
+[SERIES] 8220 | 43m | pokemon-pikachus-winter-vacation-2001-uk-vhs | Pokemon - Pikachu's Winter Vacation (2001 UK VHS)
+[SERIES] 8206 | 1h09 | vts-01-1_20220914_0945 | Ducktales (Feburary 6 & 9, 1989)
 8104 | 1h30 | fox-kids-spring-1998-partial-2 | Fox Kids Spring 1998 VHS Partial 2
 7916 | 40m | batmanbeyond-rebirth-restored | Batman Beyond: The Movie - The Bat VHS Cut (1999)
 [LONG] 7904 | 3h59 | VHSFoxMMPRWOC | VHS Fox Kids WOC
 [JUNK] 7801 | 2h04 | my-great-game-my-great-capture-2020-05-06-23-17-42 | 1999 WB Kids Pokemon Indigo League with commercials VHS
 [LONG] 7472 | 34h18 | cfmikami-xhgc | Grabaciones VHS Cazafantasmas Mikami (XHGC Canal 5 1998)
-7439 | 24m | denji-sentai-megaranger-ep-01-1997.02.14-asahi-tv-vhs | 電磁戦隊メガレンジャー ( Denji Sentai Megaranger) EP 01 [ 1997.02.14 Asahi TV VHS]
-7388 | 1h10 | vts-01-1_20230923_1422 | Saturday Morning Cartoons Ducktales (Feburay 3, 1989)
+[SERIES] 7388 | 1h10 | vts-01-1_20230923_1422 | Saturday Morning Cartoons Ducktales (Feburay 3, 1989)
 [LONG] 7315 | 3h29 | ABCKidsSeptember202003 | ABC Kids September 20, 2003
 7290 | 1h08 | poke-friends-1998 | Pokemon: Poke-Friends (Full 1998 Pioneer Entertainment VHS Tape)
-7241 | 1h25 | 2_20250113_20250113_2202 | Animaniacs Wakko’s Wish 1999 VHS
 7168 | 1h31 | box-front_202402 | Pokemon the First Movie Bootleg Camrip
 7167 | 10m | a-dive-into-the-guts-of-existence_202405 | A Dive into the Guts of Existence (Brasil, 1996, Petter Baiestorf)
-7110 | 1h08 | pokemon-volume-14-2000-full-vhs | Pokémon: Volume 14 (2000, Full VHS)
+[SERIES] 7110 | 1h08 | pokemon-volume-14-2000-full-vhs | Pokémon: Volume 14 (2000, Full VHS)
 [SERIES,LONG] 6994 | 4h47 | sydney-sailboat-complete-series | Sydney Sailboat (Complete Series)
-6982 | 1h08 | pokemon-volume-13-2000-full-vhs | Pokémon: Volume 13 (2000, Full VHS)
+[SERIES] 6982 | 1h08 | pokemon-volume-13-2000-full-vhs | Pokémon: Volume 13 (2000, Full VHS)
 6963 | 1h37 | poke-mon-3-the-movie-vhs-rip_202208 | POKéMON 3 The Movie VHS Rip
 6922 | 1h26 | pokemonlivehd | Pokémon Live - México, 2001
-6901 | 1h08 | pokemon-volume-11-1999-full-vhs | Pokémon: Volume 11 (1999, Full VHS)
-6719 | 1h08 | pokemon-volume-15-2000-full-vhs | Pokémon: Volume 15 (2000, Full VHS)
-6641 | 2h02 | vts-02-1_202210 | CBS Saturday Morning Cartoons (April 14, 1984)
-6603 | 1h08 | pokemon-volume-12-1999-full-vhs | Pokémon: Volume 12 (1999, Full VHS)
-6571 | 1h31 | beetleborgs-metallix-the-movie-1997-vhs | Beetleborgs Metallix: The Movie [1997 VHS]
+[SERIES] 6901 | 1h08 | pokemon-volume-11-1999-full-vhs | Pokémon: Volume 11 (1999, Full VHS)
+[SERIES] 6719 | 1h08 | pokemon-volume-15-2000-full-vhs | Pokémon: Volume 15 (2000, Full VHS)
+[SERIES] 6641 | 2h02 | vts-02-1_202210 | CBS Saturday Morning Cartoons (April 14, 1984)
+[SERIES] 6603 | 1h08 | pokemon-volume-12-1999-full-vhs | Pokémon: Volume 12 (1999, Full VHS)
+[SERIES] 6571 | 1h31 | beetleborgs-metallix-the-movie-1997-vhs | Beetleborgs Metallix: The Movie [1997 VHS]
 6495 | 2h03 | fox-box-10-12-2002 | Fox Box (October 12, 2002)
 6480 | 1h00 | abc-sat-morning-4-3-93-woc-d-3 | ABC Saturday Morning (April 3, 1993) 3/3
 [LONG] 6477 | 4h30 | ABCKidsSnowDayDecember62003 | ABC Kids Snow Day December 6, 2003
-6418 | 34m | timon-pumbaa-wild-adventures-vol3 | Timon & Pumbaa's Wild Adventures Volume 3 True Guts
+[SERIES] 6418 | 34m | timon-pumbaa-wild-adventures-vol3 | Timon & Pumbaa's Wild Adventures Volume 3 True Guts
 6406 | 1h26 | fox-kids-january-1998_202110 | Fox Kids January 1998 VHS recording
 [LONG] 6287 | 4h06 | road-runner-vs-coyote-the-big-game-xxviii-batman-pokemon-batman-beyond-men-in-bl | Road Runner Vs Coyote The Big Game XXVIII Batman Pokemon Batman Beyond Men in Black The Se
 [JUNK] 6281 | 2h13 | pass-4 | VHS - 2 Hours of Commercials - (Years 2000 to 2009?) Kids WB, TNT, TBS, TV Land, Disney Ch
-[LONG] 6278 | 4h03 | ocwoc-012a-pinky-the-brain-animaniacs-x-2-kids-wb-1997_202412 | Saturday Morning Cartoons CN/WB (1997 2003_
 [LONG] 6264 | 6h56 | secret-galaxy-it-came-from-the-1980s-playlist | Secret Galaxy: It Came from the 1980s Playlist
-6244 | 1h31 | pokemon-volume-17-2000-full-vhs | Pokémon: Volume 17 (2000, Full VHS)
+[SERIES] 6244 | 1h31 | pokemon-volume-17-2000-full-vhs | Pokémon: Volume 17 (2000, Full VHS)
 [LONG] 6158 | 3h53 | PokemonAndJudgeShowWB | Pokemon Episodes And Judge Mathis Broadcasts Kids' WB 54 WNUV Baltimore (VHS Rip)
-6090 | 39m | x-men-nightofthesentinels | X-Men: Night Of The Sentinels (1992) (Restored Edition)
-6073 | 1h08 | pokemon-volume-16-2000-full-vhs | Pokémon: Volume 16 (2000, Full VHS)
-6015 | 1h07 | pokemon-volume-19-2000-full-vhs | Pokémon: Volume 19 (2000, Full VHS)
-6011 | 1h09 | pokemon-volume-20-2000-full-vhs | Pokémon: Volume 20 (2000, Full VHS)
+[SERIES] 6073 | 1h08 | pokemon-volume-16-2000-full-vhs | Pokémon: Volume 16 (2000, Full VHS)
+[SERIES] 6015 | 1h07 | pokemon-volume-19-2000-full-vhs | Pokémon: Volume 19 (2000, Full VHS)
+[SERIES] 6011 | 1h09 | pokemon-volume-20-2000-full-vhs | Pokémon: Volume 20 (2000, Full VHS)
 5955 | 22m | AlvinAndTheChipmunks80sAlvinInAnalysisS6E11 | Alvin And The Chipmunks (80s)- Alvin In Analysis (S6E11)
 5782 | 21m | pryde-of-the-x-men_202404 | X-Men: Pryde Of The X-Men
 [LONG] 5758 | 10h24 | VitelloShinChanPart0102VHSRIPS | JETIX AND FOX KIDS UK
-5709 | 1h09 | pokemon-volume-18-2000-full-vhs | Pokémon: Volume 18 (2000, Full VHS)
-5687 | 2h02 | pokemonstagefight | Blank VHS Tape: Pokemon, Detention, Mickey's Christmas Carol, Jingle Bell Rock (1999/1995)
+[SERIES] 5709 | 1h09 | pokemon-volume-18-2000-full-vhs | Pokémon: Volume 18 (2000, Full VHS)
+[SERIES] 5687 | 2h02 | pokemonstagefight | Blank VHS Tape: Pokemon, Detention, Mickey's Christmas Carol, Jingle Bell Rock (1999/1995)
 5684 | 48m | youtube-qCI5NoYes9Q | Saturday Supercade FULL BROADCAST (Restored)
-5650 | 1h57 | spider-man-tuvs | Spider-Man: The Ultimate Villain Showdown (2002 VHS)
+[SERIES] 5650 | 1h57 | spider-man-tuvs | Spider-Man: The Ultimate Villain Showdown (2002 VHS)
 [LONG] 5564 | 8h41 | fox-kids-and-fox-familys-25-days-of-christmas-holiday-spectacular-1998-2002-part-2 | Fox Kids And Fox Family's 25 Days Of Christmas Holiday Spectacular | 1998-2002 | Part 2
 [LONG] 5359 | 5h17 | pete-and-pete-s3-digital | The Adventures of Pete & Pete - ACTUALLY DIGITAL Season 3 (Master Encodes)
 5326 | 21m | pokemon-beauty-and-the-beach_202210 | RECONSTRUCTED - Pokémon Beauty And The Beach (WB Airing)
 5200 | 2h10 | power-rangers-pokemon-megaman-yu-gi-oh-kids-wb-saturday-morning-cartoons-august-2003-woc | Power Rangers Pokemon MegaMan Yu Gi Oh Kids WB Saturday Morning Cartoons August 2003 WOC
-5158 | 2h10 | vts-01-1_20221001_1437 | USA Cartoon Express 1/2
-5087 | 1h09 | pokemon-volume-25-2001-full-vhs | Pokémon: Volume 25 (2001, Full VHS)
+[SERIES] 5158 | 2h10 | vts-01-1_20221001_1437 | USA Cartoon Express 1/2
+[SERIES] 5087 | 1h09 | pokemon-volume-25-2001-full-vhs | Pokémon: Volume 25 (2001, Full VHS)
 5077 | 2h06 | transformers-rid-2-k-1 | Fox Kids (Fall 2001)
 [LONG] 5040 | 5h33 | pokemon-marathon-for-archive | Pokemon Marathon For Archive
 5033 | 2h02 | kidswbcbs | Kids WB 1999 & Christmas Specials From December 1995 VHS Backup (HQ ISO)
@@ -124,22 +113,19 @@
 4965 | 1h41 | turbo-a-power-rangers-movie_202406 | Turbo A Power Rangers Movie VHS Copy
 4932 | 21m | ElectricSoliderPorygonFanDub | Electric Soldier Porygon (Fandub)
 4879 | 2h01 | saturday-morning-cartoons-mid.-sept.-1991-beanie-and-cecil-superman-new-adventur | Saturday Morning Cartoons (mid. Sept. 1991) Beanie And Cecil Superman New Adventures Of Mi
-4875 | 1h07 | pokemon-volume-21-2000-full-vhs | Pokémon: Volume 21 (2000, Full VHS)
-4874 | 1h09 | pokemon-volume-23-2000-full-vhs | Pokémon: Volume 23 (2000, Full VHS)
+[SERIES] 4875 | 1h07 | pokemon-volume-21-2000-full-vhs | Pokémon: Volume 21 (2000, Full VHS)
+[SERIES] 4874 | 1h09 | pokemon-volume-23-2000-full-vhs | Pokémon: Volume 23 (2000, Full VHS)
 4838 | 22m | pryde-of-the-x-men | Pryde Of The X-Men
-4835 | 1h09 | pokemon-volume-24-2000-full-vhs | Pokémon: Volume 24 (2000, Full VHS)
-4834 | 1h09 | pokemon-volume-26-2001-full-vhs | Pokémon: Volume 26 (2001, Full VHS)
-4778 | 1h09 | pokemon-volume-22-2000-full-vhs | Pokémon: Volume 22 (2000, Full VHS)
-4766 | 1h01 | pokemon-en-espanol-1998-vhs | Pokemon en Español [1998 VHS]
+[SERIES] 4835 | 1h09 | pokemon-volume-24-2000-full-vhs | Pokémon: Volume 24 (2000, Full VHS)
+[SERIES] 4834 | 1h09 | pokemon-volume-26-2001-full-vhs | Pokémon: Volume 26 (2001, Full VHS)
+[SERIES] 4778 | 1h09 | pokemon-volume-22-2000-full-vhs | Pokémon: Volume 22 (2000, Full VHS)
 4750 | 1h29 | my-vhs-saga-part-62 | (My VHS Saga #62) Mighty Morphin Power Rangers: The Movie - Direct Ticket Airing
 4748 | 13m | ASneakPeekAtPokemon1998 | A Sneak Peek at Pokemon!
 4721 | 1h14 | MightyMorphinPowerRangersLive | Mighty Morphin Power Rangers Live
 [LONG] 4682 | 3h05 | PowerRangersPlaybackVHS1Part1 | Power Rangers Playback VHS 1 Part 1
 4648 | 1h00 | mewtwo-returns-norsk_202107 | Film 3,5: Mewtwo Returns
-4633 | 1h01 | 63.-bram-stokers-dracula-1992_202303 | Episode 63 | Bram Stoker's Dracula (1992) [video version]
-4559 | 37m | warner-home-video_20220501 | Animaniacs Sing Along Mostly In Toon ( 1996 VHS)
 [SERIES] 4556 | 1h47 | untitled-project_20230829 | Pokemon Heroes VHS
-4523 | 1h55 | blank-vhs-ygo | BLANK VHS Kids WB Yu-Gi-Oh! Finale (WOC)
+[SERIES] 4523 | 1h55 | blank-vhs-ygo | BLANK VHS Kids WB Yu-Gi-Oh! Finale (WOC)
 [LONG] 4514 | 4h01 | 2000-fox-kids-digimon-the-good-the-bad-and-the-digi-digithon-pt-01 | FoxKids Digimon The Good, the Bad, and the Digidestined Marathon WOC
 [LONG] 4497 | 4h43 | benji-tv-fence-4-x-05-81876-4 | Benji Zax and the Alien Prince
 [LONG] 4473 | 3h09 | Houston-Saturday-Morning | Houston, TX Saturday Morning Cartoons - March (?) & September 1988
@@ -154,9 +140,9 @@
 4287 | 1h07 | fox-kids-spring-1998-vhs-partial-3 | Fox Kids Spring 1998 VHS Partial 3
 [LONG] 4197 | 5h38 | fox-kids-sept-21st-1992 | Fox Kids - Batman The Animated Series (UNSCOPED) [Sep 1992]
 4178 | 28m | dr.-seuss-the-cat-in-the-hat-sing-along-1997-vhs | Dr. Seuss The Cat In The Hat Sing Along ( 1997 VHS)
-4174 | 28m | ZombieFleshEaters | The Video Nasty Project: Zombie Flesh Eaters
-4171 | 1h04 | pokemon-vol1 | Pokemon Volume 1 I Choose You! Pikachu!
-4139 | 1h02 | digimon-digital-monsters-volume-1-1999-vhs | Digimon: Digital Monsters - Volume 1 (1999 VHS)
+[JUNK] 4174 | 28m | ZombieFleshEaters | The Video Nasty Project: Zombie Flesh Eaters
+[SERIES] 4171 | 1h04 | pokemon-vol1 | Pokemon Volume 1 I Choose You! Pikachu!
+[SERIES] 4139 | 1h02 | digimon-digital-monsters-volume-1-1999-vhs | Digimon: Digital Monsters - Volume 1 (1999 VHS)
 [LONG] 4135 | 4h00 | fox-box-feb-8-2003-woc-pt-01 | Fox Box Feb 8 2003 WOC
 4132 | 1h51 | digimon-s-1-e-15-the-dark-network-of-etemon | Digimon Fox Kids VHS Recordings Part 1 (WOC, KCBA Fox Kids, 1999)
 4103 | 1h39 | pokemon-ofilme | Pokémon O Filme: Mewtwo Contra-Ataca (1998) (VHSRip)
@@ -164,15 +150,15 @@
 4074 | 22m | mighty-morphin-power-rangers-no-clowning-around-vhs | Mighty Morphin Power Rangers No Clowning Around VHS
 4034 | 1h17 | PokeLagartithVHS | Pokemon Lagartith VHS
 4028 | 2h00 | my-vhs-saga-part-70-woc | (My VHS Saga #70) FOX Family - Goosebumps Marathon (WOC)
-4009 | 1h08 | 2022-12-04-23-07-33 | Pokemon Battle Tournament (1999) (VHS Rip)
-3964 | 1h08 | pokemon-volume-9-1999-full-vhs | Pokémon: Volume 9 (1999, Full VHS)
+[SERIES] 4009 | 1h08 | 2022-12-04-23-07-33 | Pokemon Battle Tournament (1999) (VHS Rip)
+[SERIES] 3964 | 1h08 | pokemon-volume-9-1999-full-vhs | Pokémon: Volume 9 (1999, Full VHS)
 [LONG] 3926 | 5h34 | batman-feb-1-12-1993 | Fox Kids - Batman The Animated Series (UNSCOPED) [Feb 1993]
-3834 | 1h08 | pokemon-volume-8-1999-full-vhs | Pokémon: Volume 8 (1999, Full VHS)
+[SERIES] 3834 | 1h08 | pokemon-volume-8-1999-full-vhs | Pokémon: Volume 8 (1999, Full VHS)
 3820 | 1h31 | mewtwo-slar-tilbake | Film 1 - Mewtwo Slår Tilbake
 [LONG] 3769 | 4h48 | Camerons-VHS-Tape-Collection | Cameron's VHS Tape Collection
 3766 | 1h49 | dish-on-demand-pkmn-movie-2k | Dish on Demand - Pokemon the Movie 2000
 3756 | 1h20 | pkmn-vhs-movie-04-demo | Pokemon 4Ever American VHS Demo
-3714 | 1h08 | pokemon-volume-10-1999-full-vhs | Pokémon: Volume 10 (1999, Full VHS)
+[SERIES] 3714 | 1h08 | pokemon-volume-10-1999-full-vhs | Pokémon: Volume 10 (1999, Full VHS)
 3712 | 2h48 | 87-toonz | Saturday Morning Cartoonz 1987 W/O/C
 3706 | 1h29 | 1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland | Tiny Toon (August 1992)
 3699 | 20m | mighty-morphin-power-rangers-green-with-evil-part-5-vhs | Mighty Morphin Power Rangers Green With Evil Part 5 VHS
@@ -182,24 +168,19 @@
 [LONG] 3591 | 6h42 | 01-irritable-bow-wow-syndrome | Men in Black Episodes / VHS Capture / February 26, 2001
 3585 | 2h15 | pokemon-totally-togepi | Pokémon Totally Togepi (Full 2000 VHS)
 3551 | 24m | galaxy-high-ep-1 | Galaxy High Ep1 "Welcome To Galaxy High" (1986)
-3546 | 1h08 | pokemon-volume-7-1999-full-vhs | Pokémon: Volume 7 (1999, Full VHS)
+[SERIES] 3546 | 1h08 | pokemon-volume-7-1999-full-vhs | Pokémon: Volume 7 (1999, Full VHS)
 3515 | 2h35 | fox-kids-pokemon-digimon | 2.5 Hours of Pokemon & Digimon on Fox Kids (W.O.C.)
-[LONG] 3475 | 5h51 | blankvhslate19992k1 | Blank VHS (Fall 1999/December 8, 2001)
+[SERIES,LONG] 3475 | 5h51 | blankvhslate19992k1 | Blank VHS (Fall 1999/December 8, 2001)
 [SERIES,LONG] 3393 | 9h33 | pocket-1_20240825 | Pocket Monsters Pokemon Anime (Episodes 1-38) - Japanese original from 1997
 3388 | 24m | x-men-pryde-of-the-x-men-1989 | X-Men: Pryde of the X-Men
-3379 | 1h39 | pokemon-filme-2-vhs-pt | Pokémon 2: O Poder Único (VHS) (PT-PT)
-3375 | 1h37 | pokemon-filme-vhs-pt | Pokémon: O Filme (VHS) (PT-PT)
 3336 | 1h41 | tape-8-90s-cartoons | Random 90's Cartoons Mostly FOX Kids
 3334 | 2h01 | tmnt-on-prime-australia-3-24-90 | TMNT On Prime (Australia 3 24 90)
 3312 | 40m | MMPR6UdenReklamer | Mighty Morphin' Power Rangers VHS 6 (Dansk)
-3307 | 2h42 | NTVCartoonsTape-BatmanTinyToons | NTV Cartoons Tape W/O/C (2 HOURS PLUS) Batman and Tiny Toon Adventures
 [SERIES] 3304 | 1h55 | batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503 | Saturday Morning Cartoons (September 6, 1992) Batman The Animated Series WOC 1992 09 12 Th
-3300 | 29m | full-vhs-fox-kids-video-highlights-1997-true-hq-edited | FULL VHS: Fox Kids Video Highlights (1997) [True HQ]
+[SERIES] 3300 | 29m | full-vhs-fox-kids-video-highlights-1997-true-hq-edited | FULL VHS: Fox Kids Video Highlights (1997) [True HQ]
 [SERIES] 3280 | 18m | pokemon-safari-so-good-vhs-dvd-2003 | Pokemon Safari, So Good! VHS/DVD 2003
-3267 | 1h23 | vts-01-1_20221002_2024 | USA Cartoon Express THE FUNTASTIC WORLD OF HANNAH-BARBERA (1990)
+[SERIES] 3267 | 1h23 | vts-01-1_20221002_2024 | USA Cartoon Express THE FUNTASTIC WORLD OF HANNAH-BARBERA (1990)
 3261 | 47m | foxkidsmightymorphinpowerrangersmorphinwarswocmay221999incomplete | FOX Kids Mighty Morphin' Power Rangers Morphin' Wars WOC May 29, 1999 Incomplete
-3254 | 23m | riders-in-the-sky-06-sourdoughs-surprise | Riders In The Sky (1991) Episode 6: Sourdough's Surprise
-3227 | 1h14 | jetixbrasil | Intervalos Comerciais da Fox Kids e Jetix Brasil (2003 - 2007)
 3221 | 22m | pokemon-battle-aboard-the-st.-anne-original-airing | Pokémon S01E15 - Battle Aboard The St. Anne (Original Preview Airing)
 3220 | 1h27 | pokemon-3-unowns-fortrollning-2001 | Pokémon 3 - Unowns Förtrollning
 [LONG] 3199 | 3h06 | pokemon-greek-vhsrip | Pokémon - Greek-dubbed VHSrips (Audio Visual Enterprises)
@@ -207,37 +188,34 @@
 3147 | 22m | vintage-vhs-mighty-morphin-power-rangers-day-of-the-dumpster | [Vintage VHS] Mighty Morphin Power Rangers: Day of the Dumpster
 [LONG] 3141 | 6h02 | my-vhs-saga-part-1-woc | (My VHS Saga #1) 6 Hours Of Pokemon Episodes From Kids WB (WOC)
 [LONG] 3116 | 4h05 | pokemon-kids-wb-december-1999 | Pokémon on Kids WB WOC VHS Recording (December 1999)
-3107 | 1h41 | blank-vhs-power-rangers | BLANK VHS Power Rangers (WOC)
+[SERIES] 3107 | 1h41 | blank-vhs-power-rangers | BLANK VHS Power Rangers (WOC)
 3082 | 25m | PKMNMasterQuestandTCG2004 | Pokemon Master Quest and Pokemon Trading Card Game 2004
 [SERIES,LONG] 3080 | 5h46 | fox-kids-escaflowne-edited-volume-1-dragons-and-destiny-vhs-2000-eps-2-5 | FOX Kids - Escaflowne Edited Volume 1-4 Collection VHS (2000) (Episodes 2-14)
 3063 | 11m | RichieRichBusyButlerS4E12 | Richie Rich- Busy Butler (S4E12)
-3036 | 40m | x-men-nightofthesentinels-halloween92cut | X-Men: Night Of The Sentinels - The Halloween ‘92 Cut (1992)
 [LONG] 3025 | 5h32 | vhs4_2006-11-0 | [VHS #4] Smallville, Xiaolin Showdown, Avatar The Last Airbender, Dragon Ball Z, Winx Club
-3016 | 39m | timon-pumbaas-wild-adventures-true-guts-1996-vhs | Timon & Pumbaa's Wild Adventures Volume 3: True Guts (1996) VHS
+[SERIES] 3016 | 39m | timon-pumbaas-wild-adventures-true-guts-1996-vhs | Timon & Pumbaa's Wild Adventures Volume 3: True Guts (1996) VHS
 3014 | 1h00 | vhs-000-01.2-monster-rancher-pokemon-woc-2000 | Monster Rancher & Pokemon Kids WB ( WOC) [ 2000]
 3003 | 40m | powerrangerspowerplaybackyellowrangeradventurevhs_201912 | Power Rangers Power Playback Yellow Ranger Adventure VHS
 2990 | 1h45 | vintage-vhs-power-rangers-turbo | [Vintage VHS] Power Rangers: Turbo
 [LONG] 2969 | 6h12 | 20250628_20250628_1435 | Saturday Morning Cartoons Toonage and more
 2966 | 57m | thomas-and-friends-misty-island-rescue-abc-kids-airing-2017 | Thomas And Friends: Misty Island Rescue (ABC Kids airing, 2017)
-2965 | 46m | 9-13540-8 | Animaniacs: The Warners Escape VHS (08-24-94) (USA)
-2963 | 44m | full-vhs-space-goofs-cartoon-tales-volume-2-fox-kids-video-1998-canadian-vhs | FULL VHS: Space Goofs - Cartoon Tales Volume 2 [Fox Kids Video] (1998 Canadian VHS)
+[SERIES] 2963 | 44m | full-vhs-space-goofs-cartoon-tales-volume-2-fox-kids-video-1998-canadian-vhs | FULL VHS: Space Goofs - Cartoon Tales Volume 2 [Fox Kids Video] (1998 Canadian VHS)
 2952 | 1h02 | upnkidsbigbadbeetleborgsrecordedseptember1998 | UPN Kids Big Bad Beetleborgs Recorded September 1998
 2902 | 32m | PowerRangersInSpaceVHSPart21998 | Power Rangers In Space VHS Part 2 1998
 [LONG] 2889 | 4h43 | the-wuzzles-1985 | The Wuzzles (1985)
 2880 | 41m | MMPRKarateClub1994 | MMPR Karate Club
 2864 | 1h37 | Den-enes-kraft | Film 2: Den Enes Kraft
 2863 | 2h05 | CryForTheStrangersCBSSaturdayNightMovieDec.111982 | Cry For The Strangers CBS Saturday Night Movie Dec. 11, 1982
-2810 | 1h10 | PokemonRentabanV1 | Pokemon Rentaban Pre-Porygon volume 1
+[SERIES] 2810 | 1h10 | PokemonRentabanV1 | Pokemon Rentaban Pre-Porygon volume 1
 2806 | 48m | PowerRangersPlaybackVHS2Part3 | Power Rangers Playback VHS 2 Part 3
 2772 | 1h39 | kids-wb-and-fox-kids-june-2000 | Kids WB and Fox Kids ~ June 2000
-2750 | 2h10 | vts-01-1_20221001_1526 | Saturday Morning Cartoons (Feburary 12, 1989)
+[SERIES] 2750 | 2h10 | vts-01-1_20221001_1526 | Saturday Morning Cartoons (Feburary 12, 1989)
 [JUNK] 2743 | 10m | capture-a-1369 | KNDO/NBC commercials, 11/30/1991 part 1 (Saturday Morning)
 2730 | 1h56 | 01TheAdventureBegins | Pretty Piggies
 2728 | 39m | PowerRangersPlaybackVHS2Part1 | Power Rangers Playback VHS 2 Part 1
-[LONG] 2705 | 7h35 | donkeykongdubladoptbr | Donkey Kong Country - Episódios Dublados - Português Brasil
 [JUNK] 2698 | 8m | cbs-commercials-from-june-29-1985 | CBS commercials from June 29, 1985
 2647 | 23m | reboot-s1-ep1 | REBOOT S1 EP1 "The Tearing" (1994)
-2640 | 46m | goosebumps-the-haunted-mask-1997-uk-vhs | Goosebumps The Haunted Mask (1997 UK VHS)
+[SERIES] 2640 | 46m | goosebumps-the-haunted-mask-1997-uk-vhs | Goosebumps The Haunted Mask (1997 UK VHS)
 2638 | 15m | pokemontoysruspromotionaltape1998 | Pokémon Toys "R" Us Promotional Tape (1998)
 [LONG] 2629 | 7h47 | 1991-12-23-tiny-toons-prom-ise-her-anything-wtxf-fox-29-philadelphia-no-ads | Tiny Toons (December 1992)
 2621 | 2h31 | yugioh-kirby-sonic-x-showdown-and-more | Yugioh, Kirby, Sonic X, Showdown And More
@@ -245,15 +223,14 @@
 2607 | 1h06 | ramblin-rod-92 | Ramblin Rod 92
 2533 | 58m | vintage-vhs-power-rangers-lightspeed-rescue-the-queens-wrath | [Vintage VHS] Power Rangers Lightspeed Rescue: The Queen's Wrath
 2488 | 2h01 | videoplayback_20230810_1325 | CBS 1990 Saturday Morning Cartoons
-2472 | 1h08 | pokemon-volume-1-1998-full-vhs | Pokémon: Volume 1 (1998, Full VHS)
+[SERIES] 2472 | 1h08 | pokemon-volume-1-1998-full-vhs | Pokémon: Volume 1 (1998, Full VHS)
 [SERIES,LONG] 2463 | 4h55 | hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv | Hey Vern, It's Ernest! Complete Series from DVD
 2462 | 1h59 | vampire-hunter-d-sci-fi-channel-05-17-1997 | Vampire Hunter D Sci Fi Channel 05 17 1997 VHS WOC
-2446 | 1h14 | pokemon-volume-01-i-choose-you-pikachu-full-vhs-tape-uk-2001-version | Pokemon Volume 01 I Choose You Pikachu (2001 UK VHS)
-2442 | 1h08 | pokemon-volume-6-1999-full-vhs | Pokémon: Volume 6 (1999, Full VHS)
-2440 | 1h24 | SmokesVHSTape632 | Tape #632
+[SERIES] 2446 | 1h14 | pokemon-volume-01-i-choose-you-pikachu-full-vhs-tape-uk-2001-version | Pokemon Volume 01 I Choose You Pikachu (2001 UK VHS)
+[SERIES] 2442 | 1h08 | pokemon-volume-6-1999-full-vhs | Pokémon: Volume 6 (1999, Full VHS)
+[SERIES] 2440 | 1h24 | SmokesVHSTape632 | Tape #632
 2436 | 22m | mighty-morphin-power-rangers-day-of-the-dumpster | Mighty Morphin Power Rangers Day Of The Dumpster
 2402 | 28m | 1991-11-15-tiny-toons-the-return-to-the-acme-acres-zone-wgnx-tv-46-atlanta | Tiny Toons The Return To The Acme Acres Zone ( WGNX TV 46 Atlanta)
-[SERIES] 2402 | 2h56 | bluey-season-1-and-2-tagalog-dubbed-tv5-hd-tvrip | Bluey - Season 1 and 2 (Tagalog Dubbed) [TV5 HD TVRip]
 2399 | 2h28 | kids-wb-and-fox-mixer | Kids WB and Fox Box VHS Recording
 2384 | 1h18 | pokemon-mewtwo-strikes-back.-shogakukan.-1998 | Pokemon Mewtwo Strikes Back.Shogakukan.1998
 2377 | 49m | pikachus-rescue-adventure-japanese-vhs | Pokemon (Pocket Monsters) Pikachu's Rescue Adventure (The Pikachu Expedition) (Japanese VH
@@ -270,93 +247,82 @@
 2206 | 46m | the-warner-bros.-story-no-guts-no-glory-75-years-of-blockbusters-1998-vhs-full-warner-bros. | The Warner Bros. Story: No Guts, No Glory: 75 Years Of Blockbusters 1998 VHS FULL
 [LONG] 2193 | 6h04 | block-of-saturday-morning-cartoons-real-ghostbusters-premiere | Block of Saturday Morning Cartoons - Real Ghostbusters Premiere
 2139 | 51m | beverly-hills-teens | Beverly HIlls Teens: The Rich Kids on the Block (Animated)
-2139 | 29m | pikachus-winter-vacation-japanese-vhs | Pokemon (Pocket Monsters) ピカチュウのふゆやすみ (Pikachu's Winter Vacation) (Japanese VHS)
 [LONG] 2127 | 3h34 | august-2024-tape-finds-4-fox-kids-saturday-morning-cartoons-2-25-1995-beavis-and | USA Network/Fox/MTV WOC VHS Recording (December 1994-February 1995) ( Part 1 2)
 2110 | 58m | vintage-vhs-power-rangers-lost-galaxy | [Vintage VHS] Power Rangers Lost Galaxy
 2098 | 1h01 | saturday-morning-cartoons_202404 | Saturday Morning Cartoons VHS
 [JUNK] 2078 | 14m | capture-a-4701 | KTRV/Fox Kids commercials, 12/2/2000 part 2
 2073 | 1h58 | my-vhs-saga-part-2_woc | (My VHS Saga #2) 4 Episodes Of Goosebumps
-2065 | 1h08 | PokemonVolume3VHS | Pokémon Volume 3: The Sisters of Cerulean City VHS
+[SERIES] 2065 | 1h08 | PokemonVolume3VHS | Pokémon Volume 3: The Sisters of Cerulean City VHS
 2063 | 22m | princess-tenko-preview_202103 | "Let the Magic Begin" Princess Tenko TV Premiere Special Preview
 2059 | 2h02 | fox20060511that70sshowxmenfinalgoodbye | FOX That '70s Show Finale- 2006-05-11
-2057 | 2h00 | vts-01-1_20250118 | ABC's One Saturday Morning (August 1998)
+[SERIES] 2057 | 2h00 | vts-01-1_20250118 | ABC's One Saturday Morning (August 1998)
 [LONG] 2035 | 3h05 | pokemon-mewtwo-aterkomsten | Pokémon - Mewtwo Återkomsten
 2035 | 1h06 | vintage-vhs-pokemon-jigglypuff-pop | [Vintage VHS] Pokemon: Jigglypuff Pop
-2021 | 1h08 | pokemon-volume-5-1999-full-vhs | Pokémon: Volume 5 (1999, Full VHS)
-2015 | 40m | x-men-nightofthesentinels-halloween92cut-2025 | X-Men: Night Of The Sentinels - The Halloween '92 Cut (2025 Version)
-2009 | 1h36 | vts-01-1_20220914_0301 | Ducktales (June 6-7, 1989)
+[SERIES] 2021 | 1h08 | pokemon-volume-5-1999-full-vhs | Pokémon: Volume 5 (1999, Full VHS)
+[SERIES] 2009 | 1h36 | vts-01-1_20220914_0301 | Ducktales (June 6-7, 1989)
 [LONG] 2000 | 3h29 | my-vhs-saga-part-6-woc | (My VHS Saga #6) FOX Kids' Halloweekend WOC
 1984 | 13m | bliptv-20131012-213309-Agonybooth-MisterTMissionOfMercySaturdayMorningGlory7725 | Mister T "Mission of Mercy" Saturday Morning Glory #7
 1974 | 1h50 | usa-cartoon-express-superfriends-batman-hulk-hogans-rockn-wrestling-superboy-1990s-woc | USA Cartoon Express Superfriends, Batman, Hulk Hogan's Rock'n' Wrestling, Superboy ( 1990s
-[LONG] 1968 | 6h10 | randomshowsonoldvhs | Random Shows from a VHS Tape Recorded in 1997
 1959 | 1h51 | 20250222_20250222_1608 | Saturday Morning Cartoons X Men WOC Deadly Reunions (WPGH Pittsburgh) (January 23, 1993)
 1940 | 1h39 | pokemon-2-vhs-vf | Pokémon the Movie 2000 - French dub (VHS)
 [SERIES,LONG] 1924 | 3h54 | a-look-inside-the-war-on-pokemon-1080p-30fps-h-264-128kbit-aac | Hazel Archive (2)
-1924 | 48m | new-video_20230728 | Episode 84 | A Return to Salem's Lot (1987) [video version]
 1915 | 1h46 | shaman-turtles-funky-and-sonic | Fox Box VHS - Shaman, Turtles, Funky and Sonic
 [JUNK] 1902 | 58m | 2025-03-22-13-00-50 | 1999 Pinky and the Brain Full Broadcast Kids WB Network VHS Commercials Cartoon
 1884 | 28m | pokemon-cards-on-shop-at-home-1999 | Pokemon Cards On Shop At Home (1999)
 1882 | 42m | 3-wnew-charmkins-popeye-april-1985-bd-60-1 | The Charmkins & Popeye Cartoons - WNEW-TV 5 (April 1985) [W/C]
 1877 | 1h49 | pokemon-recorded-vhs-tape-from-gmtv-and-smtv-in-2000s-part-2 | Pokemon Recorded VHS Tape From GMTV And SMTV In 2000s (Part 2)
 [LONG] 1871 | 9h51 | copy_A4C8863B-166A-45E2-B4D5-BD4EB390825E | Alvin & The Chipmunks (1983) IN THE CORRECT FORMAT
-1868 | 2h04 | vts-01-1_20221001_1427 | NBC Saturday Morning (November 11, 1981) woc
-1849 | 1h08 | pokemon-volume-4-1999-full-vhs | Pokémon: Volume 4 (1999, Full VHS)
+[SERIES] 1868 | 2h04 | vts-01-1_20221001_1427 | NBC Saturday Morning (November 11, 1981) woc
+[SERIES] 1849 | 1h08 | pokemon-volume-4-1999-full-vhs | Pokémon: Volume 4 (1999, Full VHS)
 1834 | 1h04 | vintage-vhs-pokemon-johto-league-champions-the-moonlight-showdown | [Vintage VHS] Pokemon: Johto League Champions, The Moonlight Showdown
 1828 | 1h39 | pokemon-3-vhs-vf | Pokémon the Movie 3 - French dub (VHS)
-1813 | 1h08 | pokemon-volume-3-1999-full-vhs | Pokémon: Volume 3 (1999, Full VHS)
-1809 | 23m | NBAInsideStuffFullEpisode | NBA Inside Stuff Full Episode
-1801 | 1h19 | digimon-vol-01 | Digimon Vol 01
+[SERIES] 1813 | 1h08 | pokemon-volume-3-1999-full-vhs | Pokémon: Volume 3 (1999, Full VHS)
+[SERIES] 1801 | 1h19 | digimon-vol-01 | Digimon Vol 01
 1778 | 44m | NBC_Saturday_Morning_Preview_1978_VHSRip | NBC Saturday Morning Preview 1978
 [LONG] 1754 | 4h09 | yard-sale-tape-finds-august-2024-pack-1 | SURPRISE Yard Sale WOC Tape Finds Pack #1 (1995-1996)
 [SERIES] 1745 | 7m | opening-to-batman-beyond-rotj-2000-vhs | Opening To Batman Beyond Return of the Joker 2000 VHS
-1743 | 1h08 | pokemon-volume-2-1999-full-vhs | Pokémon: Volume 2 (1999, Full VHS)
+[SERIES] 1743 | 1h08 | pokemon-volume-2-1999-full-vhs | Pokémon: Volume 2 (1999, Full VHS)
 [JUNK] 1736 | 14m | capture-a-5779 | KXVO/Fox Kids commercials, October 1999 part 1
-1736 | 56m | vts-01-1_20240824 | Saturday Morning Cartoons (1985) The Loony Tunes Comedy Hour woc
+[SERIES] 1736 | 56m | vts-01-1_20240824 | Saturday Morning Cartoons (1985) The Loony Tunes Comedy Hour woc
 [LONG] 1722 | 5h18 | pete-and-pete-season3-vhs | The Adventures of Pete & Pete Season 3 (VHSrips v1)
 1712 | 2h01 | vhs.com-para-dee | VHS Airings
-1711 | 1h17 | digimon-vol-02 | Digimon Vol 02
+[SERIES] 1711 | 1h17 | digimon-vol-02 | Digimon Vol 02
 1710 | 1h44 | 20240713_20240713_0953 | Foc,WB and UPN Saturday Morning Cartoons (1990s-2000s) X Men, Tick, Superman, Hulk
 1708 | 29m | mighty-morphin-power-rangers-alphas-magical-christmas-vhs-1994 | Mighty Morphin Power Rangers: Alpha's Magical Christmas (VHS, 1994)
 1707 | 1h59 | 2000.06.03-wabc-two-recordings-of-the-bugs-bunny-tweety-show-school-house-rocky- | WABC Saturday Morning Cartoons (June 3 and 10,, 2000) Two Recordings Of The Bugs Bunny & T
 [SERIES,LONG] 1701 | 9h07 | rambo_the_force_of_freedom | Rambo: The Force of Freedom (1986) [Complete Series]
-[LONG] 1693 | 4h25 | you-cut-20231012-214855121 | VHS Tape: CN Saturday Mornings: December 18, 2010 [Volume 2]
 1682 | 18m | pokemon-gold-and-silver-encyclopedia.-super-select.-shogakukan | Pokemon Gold And Silver Encyclopedia.Super Select.Shogakukan
 [LONG] 1661 | 52h37 | 2021-03-03-09-35-18-2002-vhs-recording-dragonball-commander-red-arc-pokemon-seas | 2021 03 03 09 35 18 2002 Vhs Recording Dragonball Commander Red Arc Pokemon Season 1 Yu Gi
 1654 | 57m | power-rangers-karate-club | Power Rangers Karate Club
 [JUNK] 1646 | 10m | capture-a-4700 | KTRV/Fox Kids commercials, 12/2/2000 part 1
 1645 | 1h27 | sat-toonz-1986-1987 | Saturday Morning Toonz 1986/1987 Channel Flipz
-1640 | 50m | ocwoc-034b-animaniacs-the-car-pool-the-sunshine-squirrels-segments-kids-wb-1998 | Saturday Morning Cartoons Animaniacs The Car Pool; The Sunshine Squirrels + Segments ( Kid
 [SERIES] 1639 | 5m | youtube-OInY70cbvOY | Youtube: OInY70cbvOY - Opening To Pokemon 3:The Movie 2001 VHS
 1635 | 1h50 | usa-cartoon-express-new-adventures-of-superman-s-1-e-16-aquaman-s-1-e-23-superfr | USA Cartoon Express New Adventures Of Superman S 1 E 16, Aquaman S 1 E 23, Superfriends S 
 1626 | 1h41 | mega-man-nt-warrior-vhs-broadcasts | Mega Man NT Warrior VHS Recording
-1618 | 1h00 | mon-colle-knights-premiere | Mon Colle Knights (Fox Kids Premiere; VHS Rip)
+[SERIES] 1618 | 1h00 | mon-colle-knights-premiere | Mon Colle Knights (Fox Kids Premiere; VHS Rip)
 [JUNK] 1607 | 8m | youtube-qXx_iBjFpfU | ABC Network - Saturday Morning Cartoons - "Some Commercial Breaks & Schoolhouse Rock" (7/1
 [SERIES] 1595 | 13m | youtube-ssMiLn8P7Jg | Youtube: ssMiLn8P7Jg - Opening to Digimon: The Movie 2001 VHS
-1560 | 1h57 | vts-01-1_20240928_1620 | ABC Saturday Saturday Morning Cartoons (May 22, 1993) 1/2
+[SERIES] 1560 | 1h57 | vts-01-1_20240928_1620 | ABC Saturday Saturday Morning Cartoons (May 22, 1993) 1/2
 1545 | 2h14 | fox-kids-mighty-morphin-power-rangers-woc-4-episodes | Fox Kids Mighty Morphin Power Rangers WOC( 4 Episodes)
 1525 | 4m | fox-kids-uk-pre-launch-1996-10-18_202208 | Fox Kids UK Pre Launch Continuity October 18th 1996
 [LONG] 1511 | 4h12 | reboot_202202 | Reboot WOC 90s
 [LONG] 1503 | 7h20 | part-3-pokemon-recordings | (UPDATED) collection 2 uk Pokemon tv Recordings (sky one,citv)
-1500 | 58m | vts-01-1_20250621 | Saturday Morning Cartoons (September 1999)
-1498 | 46m | abtal-allyzr-alhlk-alaol | [VHS RAW] The Bots Master (RARE VENUS ARABIC DUB)
+[SERIES] 1500 | 58m | vts-01-1_20250621 | Saturday Morning Cartoons (September 1999)
 [LONG] 1495 | 4h07 | 20250607_20250607_1335 | ABC Saturday Morning Cartoons (1985)
 [LONG] 1495 | 8h11 | my-vhs-saga-part-68-woc | (My VHS Saga #68) NBC, Bravo, ESPN2, ABC Family, SOAPnet, Oxygen
 1485 | 2h01 | MurderByNaturalCausesCBSSaturdayNightMovieFeb.171979 | Murder By Natural Causes CBS Saturday Night Movie ( Feb. 17, 1979)
 [LONG] 1485 | 6h00 | vhs6_2005-03-00 | [VHS #6] Inuyasha, Trigun, Megaman, Yu-Gi-Oh!, Smallville, Pokemon (2005-03-00) [SOC]
-1483 | 46m | animaniacs-the-movie | Animaniacs - Wakko's Wish (Valencian dub, 2006)
-1465 | 42m | mighty-morphin-power-rangers-vol.-01-day-of-the-dumpster-and-high-five-1994-uk-vhs | Mighty Morphin Power Rangers Vol. 01 Day Of The Dumpster And High Five (1994 UK VHS)
+[SERIES] 1465 | 42m | mighty-morphin-power-rangers-vol.-01-day-of-the-dumpster-and-high-five-1994-uk-vhs | Mighty Morphin Power Rangers Vol. 01 Day Of The Dumpster And High Five (1994 UK VHS)
 1454 | 22m | pokemon-the-first-movie-behind-the-scenes-2000 | Pokemon The First Movie - UK - Behind The Scenes VHS
 1443 | 1h57 | fox-kids-part-1-early-90s-woc-mp-4 | Fox Kids Network WOC VHS Recording (May 1995)
 [JUNK] 1440 | 12m | capture-a-4702 | KTRV/Fox Kids commercials, 12/2/2000 part 3
-1429 | 20m | powerrangersseason3episode16arangercatastrophepart1 | Power Rangers Season 3 Episode 16 "I'm Dreaming of a White Ranger"
 [JUNK] 1429 | 1h00 | youtube-JYYzz8BUg9E | Saturday Supercade [1983] (Potato Quality) (Commercials Included)
 [LONG] 1425 | 5h20 | my-vhs-saga-part-5-woc | My VHS Saga #5) FOX Kids Episodes of Goosebumps and Eerie, Indiana (WOC)
 [SERIES] 1425 | 13m | opening-and-closing-to-turbo-a-power-rangers-movie-1997-vhs_202404 | Opening and Closing to Turbo: A Power Rangers Movie 1997 VHS
-1421 | 44m | mighty-morphin-power-rangers-black-ranger-adventure-2002-uk-vhs_202403 | Mighty Morphin Power Rangers - Black Ranger Adventure (2002 UK VHS)
+[SERIES] 1421 | 44m | mighty-morphin-power-rangers-black-ranger-adventure-2002-uk-vhs_202403 | Mighty Morphin Power Rangers - Black Ranger Adventure (2002 UK VHS)
 1402 | 2h29 | pokemon-summer-break-2003 | Pokemon Summer Break 2003
-1396 | 1h57 | vts-01-3_20240907 | ABC Saturday Morning Cartoons (Febuary 6, 1993) 2/2
+[SERIES] 1396 | 1h57 | vts-01-3_20240907 | ABC Saturday Morning Cartoons (Febuary 6, 1993) 2/2
 1387 | 31m | vintage-vhs-mighty-morphin-power-rangers-bloom-of-doom-power-ranger-music-video---fight | [Vintage VHS] Mighty Morphin Power Rangers: Bloom of Doom; Power Ranger Music Video - "Fig
-1379 | 45m | animaniacs-the-warners-escape-1994-vhs_202501 | Animaniacs The Warners Escape ( 1994 VHS)
 1377 | 2h04 | fox-kids-november-20-1995 | Fox Kids ~ November 20, 1995
 [JUNK] 1375 | 15m | capture-a-2447 | KTRV/Fox Kids commercials, 10/21/2000 part 1
 1359 | 2h02 | tape-2_202301 | Home Recorded VHS Tape #2 (READ DESCRIPTION)
@@ -364,67 +330,58 @@
 1354 | 26m | pichu-pikachus-winter-vacation-2001-we-are-the-pichu-brothers-japanese-vhs | Pokemon (Pocket Monsters) Pichu & Pikachu's Winter Vacation 2001 - We're The Pichu Brother
 [LONG] 1349 | 3h14 | cardcaptors-lost-episodes | Cardcaptors - The Lost USA Episodes
 1343 | 41m | pound-puppies-1985-tv-special-fhe-1986-vhs-rip-h-264_202502 | Pound Puppies (1986)
-1335 | 21m | vr-troopers-brothers | Vr Troopers || Season 1 Episode 6 || "Oh Brother"
 [LONG] 1309 | 35h44 | fox-kids-cool-yule-holiday-spectacular-part-1 | Fox Kids,Fox Box,4Kids TV Cool Yule Holiday Spectacular
-1303 | 1h48 | vintage-vhs-power-rangers-dino-thunder-day-of-the-dino-volume-1 | [Vintage VHS] Power Rangers Dino Thunder: Day of the Dino (Volume 1)
+[SERIES] 1303 | 1h48 | vintage-vhs-power-rangers-dino-thunder-day-of-the-dino-volume-1 | [Vintage VHS] Power Rangers Dino Thunder: Day of the Dino (Volume 1)
 [LONG] 1302 | 4h04 | pokemon-tag-vhs | Pokemon Tag (VHS-Aufnahme RTL2 10.11.2006)
-1300 | 1h00 | vts-01-1_20221001_1315 | Saturday Morning Cartoons (April 6, 1986) G.I. Joe
-1294 | 24m | all.-that.-s-03-e-17.354.-monica.-vhs-rip-xvi-d-all-that-123456 | All That Season 3 Episode 18
+[SERIES] 1300 | 1h00 | vts-01-1_20221001_1315 | Saturday Morning Cartoons (April 6, 1986) G.I. Joe
 1293 | 1h07 | powerrangers19941018woc | Fox Kids/WAWS Channel 30 WOC VHS Recording (October 18, 1994)
-1285 | 1h55 | vts-01-1_20220811_2311 | NBC Saturday Morning Cartoons (October 24, and 31, 1981) Space Stars WOC
+[SERIES] 1285 | 1h55 | vts-01-1_20220811_2311 | NBC Saturday Morning Cartoons (October 24, and 31, 1981) Space Stars WOC
 1281 | 1h51 | 20240803_20240803_0314 | ABC Saturday Morning Cartoons (Febuary 6, 1993_
 1281 | 2h51 | saturdaymorning-90s-cartoonnetworkfull-broadcast-flin | SATURDAYMORNING' 90s CARTOONS
-1256 | 57m | digimon-digital-monsters-volume-2-2000-vhs | Digimon: Digital Monsters - Volume 2 (2000 VHS)
-1255 | 30m | Smoke-CASTLECARTOONSBUGSBUNNYVOL2-1987 | Castle Cartoons: Bugs Bunny Volume 2 (1987)
+[SERIES] 1256 | 57m | digimon-digital-monsters-volume-2-2000-vhs | Digimon: Digital Monsters - Volume 2 (2000 VHS)
+[SERIES] 1255 | 30m | Smoke-CASTLECARTOONSBUGSBUNNYVOL2-1987 | Castle Cartoons: Bugs Bunny Volume 2 (1987)
 1254 | 48m | pikachu-pichu-japanese-vhs | Pokemon (Pocket Monsters) Pikachu & Pichu (Japanese VHS)
 1247 | 42m | power-rangers-3-d | Power Rangers 3 D
-1245 | 1h23 | vts-01-1_20221001_1446 | USA Cartoon Express 2/2
+[SERIES] 1245 | 1h23 | vts-01-1_20221001_1446 | USA Cartoon Express 2/2
 [JUNK] 1239 | 8m | capture-a-5780 | KXVO/Fox Kids commercials, October 1999 part 2
 [SERIES] 1232 | 1h00 | pokemon-volume-3-2007-full-dvd-greek-dub | Pokémon: Volume 3 (2007, Full DVD) (Greek dub)
-1230 | 39m | pokemon-pikachus-winter-vacation-2001-full-vhs | Pokémon: Pikachu's Winter Vacation (2001, Full VHS)
+[SERIES] 1230 | 39m | pokemon-pikachus-winter-vacation-2001-full-vhs | Pokémon: Pikachu's Winter Vacation (2001, Full VHS)
 1229 | 1h15 | tv-stream-abc-cbs-kids-2001-pt-1 | TV Stream ABC CBS Kids ( 2001) Pt 1
-1224 | 32m | new-video_20230223_1951 | Bonus Episode | Bambi Meets Godzilla (1969) & Godzilla vs. Bambi: The Movie (2020) [video 
 [SERIES] 1220 | 59m | pokemon-volume-6-2007-full-dvd-greek-dub | Pokémon: Volume 6 (2007, Full DVD) (Greek dub)
 [LONG] 1219 | 4h02 | 1993-wsb-tv-abc-saturday-morning-cartoons-woc | 1993 WSB-TV ABC Saturday Morning Cartoons WOC
 1216 | 1h35 | vintage-vhs-power-rangers-lost-galaxy-the-power-of-teamwork-overcomes-all | [Vintage VHS] Power Rangers Lost Galaxy: The Power of Teamwork Overcomes All
+[JUNK] 1210 | 17m | youtube-Eg1UCGj6pZ0 | YTV / Kids WB 1999 - Commercials, Zone Segments
 [LONG] 1209 | 5h52 | my-vhs-saga-part-67-woc | (My VHS Saga #67) Sci-Fi, SOAPnet, ABC Family
-1200 | 1h14 | digimon-digital-monsters-revenge-of-the-digital-world-2002-canadian-vhs | Digimon: Digital Monsters - Revenge of the Digital World (2002 Canadian VHS)
+[SERIES] 1200 | 1h14 | digimon-digital-monsters-revenge-of-the-digital-world-2002-canadian-vhs | Digimon: Digital Monsters - Revenge of the Digital World (2002 Canadian VHS)
 1194 | 2h03 | unc-tv-may-17-1997 | UNC-TV Saturday Morning Tape Recording - May 17, 1997
 [SERIES,LONG] 1193 | 23h28 | hey-vern-its-ernest-dvd-isos | Hey Vern, It's Ernest! Complete Series DVD ISOs
 1191 | 2h46 | power-rangers-wild-force-super-rtl-18.10.-27.12.2003 | Power Rangers Wild Force ( Super RTL 18.10. 27.12.2003)
-1190 | 58m | new-video_20230608 | Bonus Episode | The Boogeyman (2023) [video version]
 1190 | 1h22 | pokemon-recorded-vhs-tape-from-gmtv-and-smtv-in-2000s-part-1 | Pokemon Recorded VHS Tape From GMTV And SMTV In 2000s (Part 1)
 1183 | 23m | pikachus-winter-vacation-2-2000-vhs | Pokémon: Pikachu's Winter Vacation 2 2000 VHS
-1182 | 2h15 | mary-kate-and-ashley-que-divertida-es-la-neu-babala-valencia-catala | Mary-Kate and Ashley in Action! (Valencian dub, 2009)
 [SERIES] 1167 | 59m | pokemon-volume-1-2007-full-dvd-greek-dub | Pokémon: Volume 1 (2007, Full DVD) (Greek dub)
 [JUNK] 1161 | 6m | capture-a-913 | KAYU/Fox Kids commercials, March 1995
 [LONG] 1159 | 6h25 | prestonsarchivestashdvd1 | PRESTON'S ARCHIVE STASH 2006 You Get Everything on This Disc 90s Saturday Morning Edition 
 [LONG] 1157 | 4h33 | saturday-morning-cartoons-and-live-action-shows-tape-feb-21-2004-woc | Saturday Morning WOC Mixtape (February 21, 2004)
 [JUNK] 1155 | 8m | capture-a-5781 | KXVO/Fox Kids commercials, October 1999 part 3
-1146 | 57m | digimon-digital-monsters-volume-3-2000-vhs | Digimon: Digital Monsters - Volume 3 (2000 VHS)
-1143 | 1h57 | vts-01-2_20250719 | ABC Saturday Morning Cartoons (June 19, 1993) @/3
+[SERIES] 1146 | 57m | digimon-digital-monsters-volume-3-2000-vhs | Digimon: Digital Monsters - Volume 3 (2000 VHS)
+[SERIES] 1143 | 1h57 | vts-01-2_20250719 | ABC Saturday Morning Cartoons (June 19, 1993) @/3
 [LONG] 1142 | 9h02 | fox-box-rec-1 | Fox Box Recordings
-1140 | 1h22 | digimon-digital-monsters-the-birth-of-guilmon-2002-vhs | Digimon: Digital Monsters - The Birth of Guilmon (2002 VHS)
+[SERIES] 1140 | 1h22 | digimon-digital-monsters-the-birth-of-guilmon-2002-vhs | Digimon: Digital Monsters - The Birth of Guilmon (2002 VHS)
 [SERIES] 1140 | 1h07 | me-eloise-ep-11-little-miss-christmas-part-1-720p-50-wr | Me, Eloise! - Little Miss Christmas
 1134 | 1h30 | power-rangers-food-ons-etc | Power Rangers, Fighting Foodons VHS Rip
 1130 | 13m | a-sneak-peek-at-pokemon-1998-toys-r-us | A Sneak Peek At Pokémon 1998 Toys R Us
 [JUNK] 1126 | 19m | kwb062904 | Kids' WB! Ch. 38 Commercial Breaks (June 29, 2004)
-1124 | 59m | digimon-digital-monsters-a-new-digitude-2001-vhs | Digimon: Digital Monsters - A New Digitude (2001 VHS)
+[SERIES] 1124 | 59m | digimon-digital-monsters-a-new-digitude-2001-vhs | Digimon: Digital Monsters - A New Digitude (2001 VHS)
 1123 | 1h05 | spooky-saturday-1 | Spooky Saturday 1
-[LONG] 1119 | 5h45 | cn-travel-channel-woc-tape-2008-and-2011 | Cartoon Network (February 24, 2008) and Travel Channel (July 1, 2011)
 [JUNK] 1116 | 10m | capture-a-2396 | KTRV/Fox Kids commercials, 8/4/2001 part 1
 1115 | 1h35 | mighty-morphin-power-rangers-la-pelicula | Mighty Morphin Power Rangers La Película
-1109 | 1h01 | scary-saturday-2 | Scary Saturday Vol2
+[SERIES] 1109 | 1h01 | scary-saturday-2 | Scary Saturday Vol2
 [LONG] 1106 | 4h48 | theweekendersseason2 | The Weekenders Season 2
 [JUNK,LONG] 1096 | 3h45 | fox-54-vhs | FOX 54 Kids Club/90's cartoon collection, original broadcast w/ commercials.
 [JUNK] 1090 | 18m | capture-a-2448 | KTRV/Fox Kids commercials, 10/21/2000 part 2
-[LONG] 1089 | 8h31 | pokemon-episodes-on-wgn-america-august-1999_202311 | Pokémon Episodes On WGN America / VHS Capture / 1999 & 2000 Recordings + Pokemon: Orange I
-[SERIES] 1086 | 1h27 | generation.-x.-1996.-tvrip.-720p.-upscale.x-265.-qaac-cklicious | Generation. X. 1996. TVRip. 720p. Upscale.x 265. QAAC CKlicious{CKLICIOUS}
-1086 | 1h55 | vts-02-1_202408 | ABC Saturday Morning Cartoons (Febuary 27, 1993 1/1
-1085 | 45m | goosebumps-night-of-the-living-dummy-iii-1997-uk-vhs | Goosebumps Night Of The Living Dummy III (1997 UK VHS)
+[SERIES] 1086 | 1h55 | vts-02-1_202408 | ABC Saturday Morning Cartoons (Febuary 27, 1993 1/1
+[SERIES] 1085 | 45m | goosebumps-night-of-the-living-dummy-iii-1997-uk-vhs | Goosebumps Night Of The Living Dummy III (1997 UK VHS)
 [SERIES] 1072 | 59m | pokemon-volume-2-2007-full-dvd-greek-dub | Pokémon: Volume 2 (2007, Full DVD) (Greek dub)
-1067 | 47m | pokemon-el-robo-de-totodile-vhs-rip | Pokémon - El Robo De Totodile (VHS RIP)
-1065 | 37m | 2_20240323_20240323_1737 | Animaniacs Mostly In Toon High Quality
 [JUNK] 1065 | 4m | capture-a-4574 | KOMO/ABC commercials, 11/2/1985 (Saturday Morning)
 1060 | 21m | GoldieGoldAndActionJackTheReturnOfManBeastEp.12 | Goldie Gold and Action Jack- The Return of Man Beast (Ep. 12)
 [JUNK] 1059 | 11m | capture-a-2397 | KTRV/Fox Kids commercials, 8/4/2001 part 2
@@ -444,72 +401,61 @@
 [LONG] 1026 | 3h33 | january-1987-various-saturday-morning-cartoon-blocks | January 16th & 17th, 1987 -- Various Saturday Morning Cartoon Blocks W/O/C
 [LONG] 1023 | 3h01 | abc-kids-final-broadcast-august-27-2011-full-tape | ABC Kids Final Broadcast ( August 27, 2011) ( Full Tape)
 [LONG] 1016 | 4h31 | hypernauts-1996 | Hypernauts (1996)
-[LONG] 1008 | 6h00 | pokemon-episode-e | pokemon uk (citv/smtv/gmtv) episode tv recordings collection
-1004 | 1h56 | 1996-02-24-kids-wb-sylvester-tweety-mysteries-pinky-the-brain-freakazoid-earthwo | 1996 02 24 Kids WB Sylvester & Tweety Mysteries, Pinky & The Brain, Freakazoid, Earthworm 
-995 | 1h16 | digimon-digital-monsters-the-emperors-last-stand-2001-vhs | Digimon: Digital Monsters - The Emperor's Last Stand (2001 VHS)
+[SERIES] 995 | 1h16 | digimon-digital-monsters-the-emperors-last-stand-2001-vhs | Digimon: Digital Monsters - The Emperor's Last Stand (2001 VHS)
 983 | 30m | 1991-bill-ted-excellent-adv-toon-mp-4 | 1990 Bill & Ted Excellent Adventures Animated Series S1 E7
 982 | 59m | power-rangers-lightspeed-rescue_202406 | Power Rangers Lightspeed Rescue VHS Copy
 [SERIES] 979 | 1h09 | pokemon-le-retour-de-mewtwo-2000-vfq-480p-vhs-wmtorrent | Pokémon Le Retour De Mewtwo ( 2000) VFQ 480p VHS WMTorrent
 [SERIES] 973 | 1h00 | pokemon-volume-4-2007-full-dvd-greek-dub | Pokémon: Volume 4 (2007, Full DVD) (Greek dub)
 960 | 59m | fox-kids-96-97-tape-part-1 | FOX Kids 1996/1997 Tape (Part 1)
 [JUNK] 954 | 55m | the-balloonatiks-christmas-without-a-claus-1996-with-original-commercials | The Balloonatiks: Christmas Without A Claus (1996)
-950 | 11m | SpaceAce1984DangerousDecoyEpisode3_201906 | Space Ace (1984)- Dangerous Decoy (Episode 3)
 944 | 35m | television-wttg-fox-kids-1995-03-10 | Television - WTTG (Fox Kids) - 1995-03-10
 [JUNK] 941 | 8m | capture-a-1370 | KNDO/NBC commercials, 11/30/1991 part 2 (Saturday Morning)
 929 | 21m | P.J.Funnybunny1988. | P. J. Funnybunny
-928 | 2h02 | tape-1_202301 | Home Recorded VHS Tape #1
+[SERIES] 928 | 2h02 | tape-1_202301 | Home Recorded VHS Tape #1
 [LONG] 917 | 9h01 | prtf-pre-911 | Power Rangers Time Force Pre-911 Fox Kids airings
 914 | 39m | brum-to-the-rescue-vhs-1993-recreation | Brum To The Rescue VHS 1993 (ABC Kids)
 908 | 51m | pokemon-i-choose-you-pikachu-promotional-tape | Pokemon I Choose You! Pikachu! Promotional Tape
 907 | 2h23 | fat-albert-1 | Fat Albert Cartoon no woc
 [JUNK,LONG] 905 | 3h30 | sequence-1-1 | 3.5 Hours of Las Vegas, NV Commercials from 1991 to 2001
-898 | 58m | vts-01-1_20250719 | CBS Saturday Morning Cartoons (June 19, 1993( 3/3
+[SERIES] 898 | 58m | vts-01-1_20250719 | CBS Saturday Morning Cartoons (June 19, 1993( 3/3
 894 | 1h23 | 20250314_20250314_2306 | Fox Saturday Morning Cartoons (March 10, 1989) Ducktales
 894 | 2h44 | kids-wb-feb-22-2003-part-4 | Kids Wb Feb 22, 2003 Part 4
-893 | 2h54 | saturday-morning-cartoons-angry-beavers-nickelodeon | Saturday Morning Cartoons Angry Beavers Nickelodeon
 887 | 7m | channel-5-april-2nd-2006 | Channel 5 (2nd April 2006 - Abandoned Recording!)
 [LONG] 886 | 10h23 | pokemon-2000-pirate-vhsrip | Pirate VHSrip
 [JUNK] 881 | 6m | capture-a-4887 | KAPP/ABC commercials, 12/26/1987 (Saturday Morning)
-877 | 1h51 | vts-01-3_202409 | ABC Saturday Morning Cartoons *Febuary 3, 1993) 1/2
+[SERIES] 877 | 1h51 | vts-01-3_202409 | ABC Saturday Morning Cartoons *Febuary 3, 1993) 1/2
 869 | 1h00 | mewtwon-paluu | Mewtwon Paluu (Mewtwo Returns Finnish dub)
-868 | 2h10 | vts-01-1_20220924_1540 | Saturday Morning Cartoons (Feburay 2, 1989) Marvel Action Universe
+[SERIES] 868 | 2h10 | vts-01-1_20220924_1540 | Saturday Morning Cartoons (Feburay 2, 1989) Marvel Action Universe
 [LONG] 860 | 8h21 | Dungeons_and_Dragons | Dungeons and Dragons (Complete)
 [JUNK] 856 | 15m | capture-a-4703 | KTRV/Fox Kids commercials, 12/2/2000 part 4
-847 | 24m | all.-that.-s-02-e-14.229.-deborah.-cox.-vhs-rip.-aac.-2.0.-h.-264-meredith-vintage-at | All That Season 2 Episode 14
-847 | 45m | double-dare-the-inside-scoop | Double Dare The Inside Scoop or Double Dare The Inside Slop
 [JUNK] 846 | 28m | teennick-commercial-breaks-july-28-29-2014 | Teennick/Hub Network Commercial Breaks (July 28-29, 2014)
 [LONG] 840 | 4h25 | vhs-tape-cartoons-1993-wofl-seven-episodes-of-batman-the-animated-series-wkcf-de_202504 | Saturday Morning Cartoons (1993) WOFL Seven Episodes Of Batman The Animated Series WKCF De
 [LONG] 837 | 10h33 | David_The_Gnome | David the Gnome (Complete)
 835 | 36m | theatrical-opening-logos-from-all-thl-pokemon-films | Theatrical Opening Logos From All THL Pokemon Films (Internet Archive Exclusive)
 833 | 1h00 | american-bandstand-abc-saturday-morning-aired-december-26th-1981 | American Bandstand ABC Saturday Morning Aired ( December 26th 1981)
-828 | 56m | digimon-digital-monsters-the-digidestined-child-2000-vhs | Digimon: Digital Monsters - The Digidestined Child (2000 VHS)
+[SERIES] 828 | 56m | digimon-digital-monsters-the-digidestined-child-2000-vhs | Digimon: Digital Monsters - The Digidestined Child (2000 VHS)
 810 | 47m | fox-box-002-part-1 | Fox Box VHS Recording 02
-810 | 2h10 | vts-01-1_20250222_1327 | Saturday Morning Cartoons
+[SERIES] 810 | 2h10 | vts-01-1_20250222_1327 | Saturday Morning Cartoons
 [LONG] 807 | 3h58 | 20250201_20250201_1357 | ABC Saturday Morning Block Ghostbusters, Beetlejuice, New Kids, Bugs & Tweety, Little Rosi
 804 | 2h59 | vortexx-5355a | (Bad Video Quality) Vortexx on The CW #5355a
-803 | 1h07 | fox-peter-pan-vol-1-pal-vhs | Twentieth Century Fox's Peter Pan & The Pirates: Volume 1 (UK VHS Capture)
+[SERIES] 803 | 1h07 | fox-peter-pan-vol-1-pal-vhs | Twentieth Century Fox's Peter Pan & The Pirates: Volume 1 (UK VHS Capture)
 790 | 1h56 | 20240727_20240727_0627 | ABC Saturday Morning Cartoons (March 26, 1983) WOC
 783 | 1h14 | tweetys-high-flying-adventures-screeing-copy-vhs | Tweety's High Flying Adventures Screeing Copy Vhs
 [JUNK] 782 | 15m | capture-a-4704 | KTRV/Fox Kids commercials, 12/2/2000 part 5
 780 | 21m | 1983-abc-saturday-morn-prevue | 1983 ABC Saturday Morning Prevue Special
 774 | 49m | partial-fox-kids-block-of-power-rangers-woc | Fox Kids (WEMT Fox 39) WOC VHS Recording (Feb. 28 - Mar. 1 1994)
-774 | 44m | spooktacular.new.adventures.of.casper.vol.4.vhs.1997 | The Spooktacular New Adventures of Casper, Volume 4 [VHS]
+[SERIES] 774 | 44m | spooktacular.new.adventures.of.casper.vol.4.vhs.1997 | The Spooktacular New Adventures of Casper, Volume 4 [VHS]
 766 | 2h36 | funky-cops-marathon | Funky Cops - the Marathon
 [JUNK] 765 | 5m | capture-a-3857 | KXRM/Fox Kids commercials, February 1994
 762 | 1h09 | vhs-discovery-kids-fox-kids-cartoon-network | Discovery Kids - Fox Kids - Cartoon Network - Argentina VHS Rip
 756 | 24m | wmv-165557 | Christmas Comes To PacLand (1982)
-753 | 57m | digimon-digital-monsters-battle-with-piedmon-2001-vhs | Digimon: Digital Monsters - Battle with Piedmon (2001 VHS)
-745 | 1h09 | digimonvhs-xhgc | Digimon Adventure español latino capturas VHS (XHGC Canal 5 2000)
-[LONG] 741 | 3h52 | 2016-teen-nick | TeenNick/The Splat WOC VHS Recording (May 2016, Part 1)
-737 | 24m | all.-that.-s-02-e-20.235.-iv.-xample.-vhs-rip.-aac.-2.0.-h.-264-racelympics-at | All That Season 2 Episode 20
-[SERIES,LONG] 735 | 8h23 | anime-en-valencia-pokemon-dvdrip-dual-255 | Pokémon (Valencian dub, 2008)
+[SERIES] 753 | 57m | digimon-digital-monsters-battle-with-piedmon-2001-vhs | Digimon: Digital Monsters - Battle with Piedmon (2001 VHS)
 [LONG] 734 | 4h50 | theweekendersseason3 | The Weekenders Season 3
 732 | 28m | 1991-02-17a-tiny-toons-the-acme-bowl-wcax-tv-3-cbs-vermont | Tiny Toons The Acme Bowl ( WCAX TV 3 CBS Vermont) (Feburary 17, 1991)
 732 | 1h09 | fox-kids-96-97-tape-part-2 | FOX Kids 1996/1997 tape (Part 2)
 [LONG] 731 | 7h47 | vortexx-5153b | (Bad Video Quality) Vortexx on The CW #5153b
 730 | 2h01 | my-vhs-saga-part-11-woc | (My VHS Saga #11) 5 Episodes Of Power Rangers Zeo (WOC)
-724 | 42m | double-dare-the-messiest-moments | Double Dare The Messiest Moments
-724 | 7m | the-cure-mint-car-in-between-days-live-on-nbc-saturday-night-live-1996-05-11-v01 | The Cure 'Mint Car' + 'In Between Days' Live | 1996 'Saturday Night Live' NBC 🇺🇸
+[SERIES] 724 | 7m | the-cure-mint-car-in-between-days-live-on-nbc-saturday-night-live-1996-05-11-v01 | The Cure 'Mint Car' + 'In Between Days' Live | 1996 'Saturday Night Live' NBC 🇺🇸
 723 | 20m | 20210211-012848 | Power Rangers VHS Collection
 720 | 18m | FudgeTVStarS1E5 | Fudge- TV Star (S1E5)
 719 | 29m | garfield-10-21-89_202412 | Garfield and Friends (October 19, 1989)
@@ -525,31 +471,24 @@
 694 | 20m | FudgeHowMr.TurtleGotHisNameS1E2 | Fudge- How Mr. Turtle Got His Name (S1E2)
 [JUNK,LONG] 693 | 9h27 | fox-kids-holiday-spectacular-saturday-morning-cartoons-1996-full-episodes-with-commercials-part-2 | Fox Kids Saturday Morning Holiday Spectacular Edition| 1996 | Full Episodes with Commercia
 686 | 54m | abc-kids-cbs-kids-woc-1992 | Abc Kids Cbs Kids Woc 1992
-[LONG] 682 | 19h40 | mighty-morphin-power-rangers-UKtapes | Mighty Morph'n Power Rangers UK VHS Tapes
+[SERIES,LONG] 682 | 19h40 | mighty-morphin-power-rangers-UKtapes | Mighty Morph'n Power Rangers UK VHS Tapes
 [LONG] 678 | 5h58 | are-you-afraid-of-the-dark-6hrs-woc-1999 | Are You Afraid Of The Dark 6hrs WOC ( 1999)
 [SERIES,LONG] 677 | 3h25 | 1991-02-10a-tiny-toons-looking-out-for-the-little-guy-wcax-tv-3-cbs-vermont_202508 | Tiny Toon Mega Pack #2 (February 1991)
 675 | 26m | UNGODLYGOOSEBUMPS | UNGODLY GOOSEBUMPS
 [LONG] 671 | 3h53 | 2024-03-28-17-54-20 | VHS - Various Cartoons Mostly TMNT's Part I - WXTX FOX 54 - WRBL 3
-671 | 42m | mighty-morphin-power-rangers-vol.-01-day-of-the-dumpster-and-high-five-1994-uk-vhs_202403 | Mighty Morphin Power Rangers - Volume 01 - Day Of The Dumpster And High Five (1994 UK VHS)
+[SERIES] 671 | 42m | mighty-morphin-power-rangers-vol.-01-day-of-the-dumpster-and-high-five-1994-uk-vhs_202403 | Mighty Morphin Power Rangers - Volume 01 - Day Of The Dumpster And High Five (1994 UK VHS)
 [JUNK] 668 | 4m | capture-a-4575 | KOMO/ABC commercials, 11/9/1985 (Saturday Morning)
 663 | 10m | a-dive-into-the-guts-of-existence_202604 | A Dive Into The Guts Of Existence (1996)
 663 | 1h31 | pokemon-2000-beauty-at-the-beach-tape | VHS Tape: Kids WB Pokemon 2000 (Beauty And The Beach Tape)
-[LONG] 662 | 6h42 | pokemon-vhs-pt | Pokémon (VHS) (PT-PT)
 662 | 28m | youtube-k7P6Fk5PdzI | 1987 NBC Saturday morning preview special
-658 | 2h54 | saturdaymorningcartoonsvol.-132-christmas-specials | 📺 SATURDAYMORNINGCARTOONSVol. 132🎄 Christmas Specials🎄
+[SERIES] 658 | 2h54 | saturdaymorningcartoonsvol.-132-christmas-specials | 📺 SATURDAYMORNINGCARTOONSVol. 132🎄 Christmas Specials🎄
 [JUNK] 653 | 8m | capture-a-4513 | KOMO/ABC commercials, 5/9/1998 part 2 (Saturday Morning)
-651 | 29m | saved-by-the-bell-running-zach-season-2-episode-13-1990 | Saved by the Bell – Running Zack (Season 2, Episode 13, 1990 Broadcast)
 [LONG] 650 | 4h22 | beast-wars-1999 | Beast Wars WOC 1999
-649 | 12m | dk-supercade-s2ep3-ptbr | Donkey Kong (Saturday Supercade) - El Donkey Kong (Dublagem Herbert Richers, gravação em V
-648 | 23m | bonus-episode-all-that-you-love-will-be-carried-away-video-version | Bonus Episode - All That You Love Will Be Carried Away [video version]
 645 | 48m | fox-kids-96-97-tape-part-3 | FOX Kids 1996/1997 tape (Part 3)
 [SERIES,LONG] 645 | 11h15 | vortexx-sources | (Bad Video Quality) Vortexx on The CW "Sources" DVD w/ WWE Saturday Morning Slam
 633 | 20m | medi-evil-part-4 | MediEvil (1998) Part 4 | Promoted to Upstairs B*tch
-633 | 31m | new-video_20230511 | The Blob-a-Thon Episode 2 | Beware! The Blob (1972) [video version]
 633 | 55m | wanted-99-on-video-animation-previews-bandai-entertainment-viz-video-pioneer-anime-vhs | Wanted ' 99 Animation Previews Bandai Entertainment + Viz Video + Pioneer Anime VHS
-630 | 39m | treehouse-of-horror...of-babylon-episode-i-not-it-2022-video-version | Treehouse of Horror...of Babylon | Episode I - Not It (2022) [video version]
-[LONG] 629 | 5h46 | 1162348-001-tape-1_202406 | Cardcaptors Episodes / VHS Capture / March 26, 2001
-627 | 2h27 | vts-01-1_20240824_1511 | Saturday Morning Cartoons (early 1984)
+[SERIES] 627 | 2h27 | vts-01-1_20240824_1511 | Saturday Morning Cartoons (early 1984)
 626 | 1h51 | pokemon-the-movie-2000-vhs | Pokemon The Movie 2000 (VHS)
 [LONG] 626 | 6h09 | tape-4-jake-1 | Fox Kids/Fox Family WOC VHS Recording (August-September 2001)
 [JUNK] 619 | 23m | 1986-saturday-morning-abc | 1986 ABC Saturday Morning Commercial Block
@@ -563,21 +502,17 @@
 [LONG] 603 | 6h08 | pokemon-tape | Pokemon Tape
 [LONG] 603 | 3h30 | vortexx-1113a | (Bad Video Quality) Vortexx on The CW #1113a
 [LONG] 600 | 3h11 | 20250301_20250301_1602 | ABC Saturday Morning (October 30, 1982)
-[LONG] 600 | 8h58 | pokemon-season-1-indigo-league-swedish | Pokémon: Indigo League (Säsong 1) - Svenskt tal
 [LONG] 598 | 5h07 | Cadillacs_and_Dinosaurs | Cadillacs and Dinosaurs (Complete)
 [SERIES,LONG] 598 | 5h09 | pete-and-pete-season-3-v2-dvd | The Adventures of Pete & Pete Season 3 (VHSrips v2 Homebrew DVD)
-[LONG] 596 | 4h19 | vts-01-1_20250719_1444 | Saturday Morning Cartoons Silverhawk M.A.S.K
+[SERIES,LONG] 596 | 4h19 | vts-01-1_20250719_1444 | Saturday Morning Cartoons Silverhawk M.A.S.K
 591 | 2h25 | 20240817_20240817_0503 | Disney Afternoon and Fox Power Rangers (June 1994) woc
-[SERIES] 591 | 27m | e3-2003-capcom-b-roll-vhs-2003 | E3 2003 Capcom B-Roll [VHS - 2003]
 [LONG] 589 | 6h09 | old-cartoons-woc-vol.-268-toon-disney-2004-6-hours-h-264 | Old Cartoons Woc Vol. 268 Toon Disney ( 2004; 6 Hours) H 264
-583 | 22m | pkmnxhgc | Pokémon Español Latino episodio 7 (XHGC Canal 5 1999)
-581 | 52m | vts-01-1_20240824_0715 | ABC Saturday Morning Cartoons (October 2, 1982)
+[SERIES] 581 | 52m | vts-01-1_20240824_0715 | ABC Saturday Morning Cartoons (October 2, 1982)
 578 | 11m | youtube-qJi3OI-qCMk | Youtube: qJi3OI-qCMk - Saturday Supercade (Kangaroo) - Tail of the Cowardly Lion
 573 | 1h19 | pokemon-digimon-kids-wb-1999 | Pokemon & Digimon on Kids WB (August 1999) W.O.C.
-573 | 1h51 | vts-01-3_20240803 | ABC Saturday Morning Cartoons (Febuary 6, 1993) Disk 2/3
+[SERIES] 573 | 1h51 | vts-01-3_20240803 | ABC Saturday Morning Cartoons (Febuary 6, 1993) Disk 2/3
 570 | 1h26 | 1995-fox-halloween-bash | 1995 Fox Halloween Bash
 570 | 2h00 | 20250517_20250517_1417 | ABC CBS Saturday Morning Garfield And Friends, TMNT iSeptember 1990)
-[LONG] 570 | 6h40 | ocwoc-009-mighty-morphin-power-rangers-x-2-on-fox-kids-muppet-babies-on-nickelodeon-1995 | Saturday Morning Cartoons
 568 | 2h33 | s-1.-e-5-travis-paints-the-town-l-spud-in-the-clouds-l-travis-and-scoops-race-day | Bob the Builder - The Kids' WB Series (Weekends)
 567 | 1h36 | abc-kids-favourites | ABC Kids Favourites VHS
 566 | 1h37 | pryde-of-the-x-men-release-by-best-film-and-video-8bit-apple-pro-res-interlaced-pcm | Pryde Of The X Men (VHS rips)
@@ -586,64 +521,57 @@
 560 | 1h21 | steven-spielberg-presents-tiny-toon-adventures-how-i-spent-my-vacation-full-leng | Steven Spielberg Presents Tiny Toon Adventures How I Spent My Vacation Full Lenght Screeni
 559 | 1h47 | pokemon-the-first-movie-mewtwo-strikes-back-vhs | Pokemon The First Movie: Mewtwo Strikes Back (VHS)
 [LONG] 556 | 8h00 | joanne-collins-vhs-batch-01-march-26-1994-sat-morning-Cartoons | Joanne Collins VHS Batch 01 March 26 1994 Saturday Morning Cartoons
-551 | 29m | detention-premiere-vhs-capture-september-11-1999_202406 | Detention Premiere / VHS Capture / September 11, 1999
 545 | 1h02 | 2003.02.27-cartoon-network-giant-robot-week-dai-guard-gigantor-robotech_202505 | 2003.02.27 Cartoon Network Giant Robot Week Dai Guard, Gigantor, Robotech
-542 | 11m | godzilla-01998-vhs-adverts-intro | 'Godzilla' (01998) VHS Adverts + Intro
+[SERIES] 542 | 11m | godzilla-01998-vhs-adverts-intro | 'Godzilla' (01998) VHS Adverts + Intro
 [SERIES] 542 | 17m | opening-and-closing-to-shes-all-that-1999-vhs | Opening and Closing to She's All That 1999 VHS
-541 | 33m | 57.-victor-frankenstein-2015_202301 | Episode 57 | Victor Frankenstein (2015) [video version]
 [LONG] 537 | 6h08 | 20250412_20250412_0409 | Toon Disney (2004; 6 More Hours) H 264
 537 | 1h24 | 7sep-1985-smurfs | NBC Saturday Morning Cartoons: The Smurfs
 536 | 31m | pokemon-in-store-38281-vhs | Pokémon In-Store Video 9/9/98 Part# 38281 VHS
 532 | 48m | goosebumps-haunted-mask-vhs-1996-1 | Goosebumps The Haunted Mask vhs (1996)
 526 | 1h55 | 20250607_20250607_1023 | Saturday Morning Cartoons Tiny Toons Pledge Day (missing First Few Minutes) ( Fox 5 WTTG W
-525 | 1h57 | vts-01-4_202504 | ABC Saturday Morning Cartoons (April 3, 1993)
+[SERIES] 525 | 1h57 | vts-01-4_202504 | ABC Saturday Morning Cartoons (April 3, 1993)
 520 | 2h02 | saturday-morning-martoons-october-16-1994 | Saturday Morning Martoons (October 16, 1994)
 519 | 2h57 | anamainiacs-vhs-tape | Kids WB WPIX 11 WOC VHS Recording (February-March 1999)
-517 | 2h04 | vts-01-1_20250118_1522 | Saturday Morning (April 21, 1984)
+[SERIES] 517 | 2h04 | vts-01-1_20250118_1522 | Saturday Morning (April 21, 1984)
 [LONG] 516 | 4h07 | 20250803_20250803_1559 | NBC Saturday Night Live Tom Hanks Steven Wright Damon Waybes Musical Guest ( November 23, 
-508 | 1h28 | vts-01-1_20250405_1311 | Saturday Morning Cartoons (June 1, 1989) Ducktales
+[SERIES] 508 | 1h28 | vts-01-1_20250405_1311 | Saturday Morning Cartoons (June 1, 1989) Ducktales
 507 | 11m | youtube-oF_u9u94pCo | WGN Channel 9 - "The Archies" (Excerpt, 5/6/1978)
-505 | 58m | vts-01-1_20250405 | ABC Saturday Morning Cartoons (April 3, 1993) 2/2
+[SERIES] 505 | 58m | vts-01-1_20250405 | ABC Saturday Morning Cartoons (April 3, 1993) 2/2
 [LONG] 501 | 8h06 | vortexx-1517a | (Bad Video Quality) Vortexx on The CW #1517a
 [SERIES] 500 | 5m | img-8460 | Opening to Animaniacs Helloooo, Holidays! 1994 VHS
 499 | 26m | my-vhs-saga-part-52-promotional | (My VHS Saga #52) Pokemon Trading Card Game Training Promotional Video
 498 | 7m | toonsylvania-doom-with-a-view | Toonsylvania-Doom With A View (Spanish Copy with English Dub)
-498 | 1h57 | vts-01-1_20250322 | ABC Saturday Morning (June 5, 1993) 1/2
-497 | 1h30 | vts-01-1_20240914_0458 | ABC Saturday Morning Cartoons (March 12, 1983)
+[SERIES] 498 | 1h57 | vts-01-1_20250322 | ABC Saturday Morning (June 5, 1993) 1/2
+[SERIES] 497 | 1h30 | vts-01-1_20240914_0458 | ABC Saturday Morning Cartoons (March 12, 1983)
 495 | 30m | 1991-02-10b-tiny-toons-who-bopped-bugs-bunny-wcax-tv-3-cbs-vermont | Tiny Toons Who Bopped Bugs Bunny ( WCAX TV 3 CBS Vermont) (Feburary 10, 1991(
 [LONG] 494 | 4h58 | power-rangers-time-force-all-uncensored-episodes | Power Rangers Time Force All Uncensored Episodes
-492 | 1h30 | 39.-the-only-good-indians-video-version | The Horror of Babylon Episode 39 | The Only Good Indians [video version]
 490 | 1h44 | 20240706_20240706_1247 | Saturday Morning Cartoons: X Men, Tick, Superman, Hulk ATL 36 Fox Kids UPN Kids Kids WB Sa
-490 | 48m | the-wiggles-here-comes-the-big-red-car-2006-aus-vhs | The Wiggles - Here Comes The Big Red Car 2006 AUS VHS
+[SERIES] 490 | 48m | the-wiggles-here-comes-the-big-red-car-2006-aus-vhs | The Wiggles - Here Comes The Big Red Car 2006 AUS VHS
 [LONG] 488 | 3h35 | 01-virtual-crossfire-syndrome | Men in Black Episodes / VHS Capture / March 26, 2001
 488 | 1h31 | pokemon-3-master-qc | Pokémon Le Film 3 - Le Sort des Unown (Master Québécois)
-[SERIES,LONG] 488 | 9h19 | pokemon-sesong-1-norsk | Pokémon Sesong 1, Episode 1-52, Norsk dub
 [LONG] 487 | 4h59 | vortexx-5153d | (Bad Video Quality) Vortexx on The CW #5153d
 485 | 1h14 | BecomingAMasterTheUltimatePokemonExperience-2VHSs | Becoming A Master - The Ultimate Pokemon Experience - Unauthorized Documentary Two-Tape Se
 484 | 22m | peter-pan-the-pirates-ghost-ship-vhs | Fox's Peter Pan & The Pirates: Ghost Ship (US VHS Capture)
 482 | 1h29 | bbc-one-2003-12-22-mmpr-the-movie-vhs | BBC One 22/12/2003 | Mighty Morphin' Power Rangers: The Movie (1996) | VHS Rip
-482 | 2h08 | what-a-girl-wants-the-n-broadcast-2006 | What A Girl Wants The N Broadcast 2006
 481 | 1h23 | 20250531_20250531_0954 | NBC Saturday Morning Cartoons Ducktales (February 22, 1989)
 479 | 2h01 | 20240706_20240706_1406 | Saturday Morning Cartoons (October 30, 1982)
 479 | 1h00 | benji-zax-and-the-alien-prince-13-decoy-droid-part-1 | Benji Zax and the Alien Prince (Hungarian Dub)
 [LONG] 477 | 3h29 | vortexx-1113b | (Bad Video Quality) Vortexx on The CW #1113b
 473 | 47m | goosebumps-the-haunted-mask-2 | Goosebumps The Haunted Mask 2
-473 | 1h57 | vts-01-1_20250322_1125 | ABC Saturday Morning Cartoons (June 5, 1993) 2/2
-472 | 24m | vts-01-1_20250412saturday-morning | He Man and The Masters of The Universe (November 4, 1985)
+[SERIES] 473 | 1h57 | vts-01-1_20250322_1125 | ABC Saturday Morning Cartoons (June 5, 1993) 2/2
+[SERIES] 472 | 24m | vts-01-1_20250412saturday-morning | He Man and The Masters of The Universe (November 4, 1985)
 470 | 2h04 | fox-kids-1992-12 | Fox Kids (December 1992)
 [SERIES,LONG] 468 | 4h01 | vortexx-unknown | (Bad Video Quality) Vortexx on The CW - "Unknown" DVD
 [LONG] 466 | 3h29 | nbc-saturday-night-live-demi-moore-johnny-clogg-savuka-november-12-1988-daviid-l | NBC Saturday Night Live Demi Moore Johnny Clogg & Savuka ( November 12, 1988) ~ Daviid Let
 462 | 30m | 1991-02-10b-tiny-toons-who-bopped-bugs-bunny-wcax-tv-3-cbs-vermont_202504 | 1991 02 10b Tiny Toons Who Bopped Bugs Bunny ( WCAX TV 3 CBS Vermont)
 462 | 37m | kootie-pie-rocks-remastered-and-uncut-hd-15 | The Adventures of Super Mario Bros 3 Cartoon - Kootie Pie Rocks [Original 1990 NBC Broadca
 461 | 1h09 | ocwoc-015b-x-men-the-adventures-of-batman-and-robin-fox-kids-1995 | Saturday Morning Cartoons (1995)
-[SERIES,LONG] 460 | 8h42 | mary-kate-i-ashley-en-accio-disc-1-01-18 | Mary-Kate and Ashley in Action! (Valencian dub, DVD version)
 [LONG] 460 | 4h18 | x-men-woc-1992-11-20-night-of-the-sentinels-part-1-and-2-wpgh-pittsburgh | Saturday Morning Cartoons X-Men Mini Pack #1 (1993-1995)
-460 | 48m | youtube-b45uOx99ke0 | CBS Saturday Supercade - Full Broadcast Restored - 9/17/83 (reupped)
 [LONG] 458 | 10h26 | vortexx-1113c | (Bad Video Quality) Vortexx on The CW #1113c
-454 | 1h37 | pocket-monsters-volume-1-japanese-vhs | Pokémon / Pocket Monsters: The Orange Islands Edition - Volume 1 (2000 Japanese VHS)
+[SERIES] 454 | 1h37 | pocket-monsters-volume-1-japanese-vhs | Pokémon / Pocket Monsters: The Orange Islands Edition - Volume 1 (2000 Japanese VHS)
 [LONG] 454 | 6h12 | teennick-september-9-2015 | Teennick September 6 2015
 452 | 2h57 | 2025-10-08-07-27-16 | VHS - Cats,Power Rangers,Garfield,Bonanza,Super Mario World and more
-[LONG] 452 | 3h54 | thundercats-1990-volume-1 | Thundercats 1990 Volume 1
+[SERIES,LONG] 452 | 3h54 | thundercats-1990-volume-1 | Thundercats 1990 Volume 1
 448 | 23m | abc-saturday-morning-preview-1990 | ABC Saturday Morning Preview - Jaleel White, Reginald VelJohnson
 448 | 22m | peter-pan-the-pirates-demise-of-hook-vhs | Fox's Peter Pan & The Pirates: Demise of Hook (US VHS Capture)
 446 | 1h32 | blood-guts-bullets-octane-1999-vhs-rip | BLOOD GUTS BULLETS & OCTANE 1999 VHS RIP
@@ -651,9 +579,9 @@
 445 | 19m | FudgeSavingUpIsHardToDoS1E3 | Fudge- Saving Up Is Hard To Do (S1E3)
 445 | 1h18 | loquendo-josue-yrion-completo-edicion-original-2009-2013-360p-30fps-h-264-128kbit-aac | LOQUENDO Josué Yrión Completo ( Edición Original 2009 - 2013)
 443 | 2h01 | saturday-morning-june-7-1986 | NBC Saturday Morning Cartoons (June 7, 1986) WOC
-436 | 41m | vts-01-1_20250201_0628 | CBS Saturday Morning Cartoons (April 12, 1980)
+[SERIES] 436 | 41m | vts-01-1_20250201_0628 | CBS Saturday Morning Cartoons (April 12, 1980)
 434 | 1h15 | ultimate-pokemon-trading-training-strategies | Ultimate Pokemon Trading & Training Strategies
-432 | 1h01 | sega-saturn-promotional-vhs-of-1995 | Sega Saturn Magazine (UK) (1995 UK VHS)
+[SERIES] 432 | 1h01 | sega-saturn-promotional-vhs-of-1995 | Sega Saturn Magazine (UK) (1995 UK VHS)
 [SERIES] 428 | 18m | opening-and-closing-to-x-men-2002-indian-vcd-english-both-discs | Opening and Closing to X-Men 2002 Indian VCD (English, Both Discs)
 428 | 22m | peter-pan-the-pirates-hooks-deadly-game-part-I-vhs | Fox's Peter Pan & The Pirates: Hook's Deadly Game, Part I (US VHS Capture)
 [LONG] 427 | 6h08 | old-cartoons-woc-vol.-269-toon-disney-2004-6-more-hours-h-264_202507 | Old Cartoons Woc Vol. 269 Toon Disney ( 2004; 6 More Hours) H 264
@@ -665,21 +593,18 @@
 417 | 1h31 | the-secret-of-the-sword_202501 | The Secret of The Sword (1985)
 416 | 1h58 | 90s-cartoons-33-x-men-tick-fox-kids-saturday-morning-woc-raw-capture | 90s Cartoons 33 – X Men, Tick – Fox Kids Saturday Morning WOC – Raw Capture
 [LONG] 410 | 5h04 | teennick-december-22-2014 | Teennick December 22 2014
-407 | 23m | img-1708_202402 | Mortadelo e Salaminho - Episódio: O Mágico Magio (dublado, PT-BR)
 405 | 1h52 | vhs-tv-fox-kids-monkey-magic-woc | VHS TV - FOX KIDS - MONKEY MAGIC - U'S PLACE 1998 - WOC
 401 | 47m | goosebumps-night-in-terror-tower | Goosebumps Night In Terror Tower
 [LONG] 401 | 4h10 | saturday-morning-cartoons-assorted-vhs-usa-network-early-1990s | Saturday Morning Cartoons - vhs copy - USA Network - Early 1990s
 [LONG] 400 | 3h04 | pycha_202512 | pycha videója
-400 | 2h04 | vts-01-1_20250531 | Nbc Saturday Morning Cartoons (November 14, 1981)
+[SERIES] 400 | 2h04 | vts-01-1_20250531 | Nbc Saturday Morning Cartoons (November 14, 1981)
 392 | 44m | 20250503_20250503_1818 | 1991 03 03a Tiny Toons No Toon Is An Island ( WCAX TV 3 CBS Vermont)
-392 | 1h34 | pocket-monsters-volume-6-japanese-vhs | Pokémon / Pocket Monsters: The Orange Islands Edition - Volume 6 (2000 Japanese VHS)
+[SERIES] 392 | 1h34 | pocket-monsters-volume-6-japanese-vhs | Pokémon / Pocket Monsters: The Orange Islands Edition - Volume 6 (2000 Japanese VHS)
 392 | 23m | youtube-B9iWw9699eQ | CFRN and ITV Edmonton Saturday morning ads, 1993 - Toys, Cartoons, Cereal!
-[SERIES] 391 | 2h02 | 1080p-castellano-episodio-06-remaster-by-behindthe-roto | Las Aventuras de Sonic El Erizo (Aosth) HD Incompleto Doblaje Castellano, Créditos a Tails
-[LONG] 391 | 3h11 | Digimon-1-fox-kids-tvlat | Digimon Adventure (VHS RIP Fox Kids Latinoamerica)
+[JUNK] 390 | 22m | youtube-R9TX2ht14oI | YTV 1999 - Commercials, Host Segments, Amanda Marshall
 389 | 2h11 | 20250412_20250412_0744 | Fox Kids Saturday Morning Block Eek, Bobby's World, Thunderbirds, Tiny Toons, Taz Mania ( 
 389 | 7m | chicago-2002-overture-and-all-that-jazz-vhs-capture | [Chicago 2002] Overture / All That Jazz (VHS Capture)
-389 | 1h36 | vts-01-1_20240921 | Saturday Morning Cartoons (June 6, 1989) Ducktales
-388 | 1h54 | are-you-afraid-of-the-dark-the-tale-of-cutters-treasure-vhs-source | Are You Afraid of the Dark?: The Tale of Cutter's Treasure VHS
+[SERIES] 389 | 1h36 | vts-01-1_20240921 | Saturday Morning Cartoons (June 6, 1989) Ducktales
 388 | 2h02 | cbs-saturday-morning-1984-04-14 | CBS Saturday Morning (April 14, 1984(
 383 | 20m | ETalkX2 | E Talk Daily – X-men 2 – X2
 379 | 1h55 | space-stars-1981-woc-1_202507 | NBC Saturday Morning Cartoons Space Stars (1981)
@@ -687,111 +612,185 @@
 [LONG] 377 | 3h29 | vortexx-1517b | (Bad Video Quality) Vortexx on The CW #1517b
 [LONG] 373 | 9h32 | vortexx-1113d | (Bad Video Quality) Vortexx on The CW #1113d
 372 | 2h11 | fox-kids-saturday-morning-block-eek-bobbys-world-thunderbirds-tiny-toons-taz-mania-1994-h-264_202505 | ABC Saturday Morning (February 1987)
-371 | 2h41 | power-rangers-vhs-pt | Power Rangers (VHS) (PT-PT)
 [LONG] 370 | 5h14 | 20250719_20250719_0910 | CBS Saturday Morning Cartoons Dungeons and Dragons Mega
 366 | 1h02 | 2003.02.27-cartoon-network-giant-robot-week-dai-guard-gigantor-robotech | Cartoon Network Giant Robot Week Dai Guard, Gigantor, Robotech (February 23, 2003)
 [LONG] 365 | 10h07 | fox-kids-and-fox-familys-25-days-of-christmas-holiday-spectacular-1998-2002-part-1 | Fox Kids And Fox Family's 25 Days Of Christmas Holiday Spectacular | 1998-2002 | Part 1
-[LONG] 361 | 4h21 | destinys-vpk-graduation-fresno-vacation-1995-the-wb-january-10th-2004 | Full VHS Tape #03: Destiny's VPK Graduation, Fresno Vacation 1995, The WB (January 13th, 2
+[SERIES,LONG] 361 | 4h21 | destinys-vpk-graduation-fresno-vacation-1995-the-wb-january-10th-2004 | Full VHS Tape #03: Destiny's VPK Graduation, Fresno Vacation 1995, The WB (January 13th, 2
 360 | 55m | youtube-sFf27s0xKC0 | Bay City Rollers Meet the Saturday Superstars (moldy tape) 9/8/78
-359 | 1h16 | vts-01-1_20250524 | FOX Saturday Morning Cartoons Ducktales Horse Scents (April 12, 1989
-358 | 2h10 | vts-01-1_20250621_0835 | Saturday Morning Cartoons (February 25, 1989)
+[SERIES] 359 | 1h16 | vts-01-1_20250524 | FOX Saturday Morning Cartoons Ducktales Horse Scents (April 12, 1989
+[SERIES] 358 | 2h10 | vts-01-1_20250621_0835 | Saturday Morning Cartoons (February 25, 1989)
 [LONG] 356 | 5h26 | Mega_Drive_111_Animaniacs_and_SNES_273_Ganbare_Goemon_3 | Mega Drive [111] Animaniacs & SNES [273] Ganbare Goemon 3 Shishi Juurokubee no Karakuri Ma
 356 | 1h50 | pokemon-marathon-top-20-1999 | Partial Recording Of The Top 20 Pokéthon Countdown / VHS Capture / September 11, 1999
-351 | 24m | vts-01-1_20240817 | Saturday Morning (November 4, 1986)
-[LONG] 350 | 8h39 | pokemon-adventures-in-the-orange-islands-sasong-2-svenskt-tal_202606 | Pokémon: Adventures in the Orange Islands (Säsong 2) - Svenskt tal
+[SERIES] 351 | 24m | vts-01-1_20240817 | Saturday Morning (November 4, 1986)
 348 | 1h53 | cbs-saturday-morning-november-2-1985 | CBS Saturday Morning November 2, 1985
 [LONG] 346 | 5h14 | 1985-07-06-dungeons-and-dragons-day-of-the-dungeon-maser-cbs-wcau-tv-10-philadelphia | Saturday Morning Cartoons (March 16, 1985)
 [LONG] 338 | 8h22 | the-hub-5 | (Bad Quality Video) The Hub #5 - 8 Hours w/ Commericals
 337 | 2h18 | fox-kids-halloween-2001 | Fox Kids Saturday Morning - Halloween 2001-2002
-335 | 1h23 | vts-01-1_20250705_1417 | Saturday Morning Cartoons (April 5, 1989)
-335 | 1h59 | vts-01-1_20250705_1603 | The Challenge of the Gobots (October 2, 1985)
+[SERIES] 335 | 1h23 | vts-01-1_20250705_1417 | Saturday Morning Cartoons (April 5, 1989)
+[SERIES] 335 | 1h59 | vts-01-1_20250705_1603 | The Challenge of the Gobots (October 2, 1985)
 [LONG] 334 | 5h21 | pokemon-recorded-vhs-tape-from-gmtv-and-smtv-in-2000s | Pokemon Recorded VHS Tape From GMTV And SMTV (2000s)
 333 | 1h22 | 20250802_20250802_1535 | Saturday Morning Cartoons Donkey Kong (1982)
 332 | 1h14 | pokemon-the-first-movie-yt | Pokémon: The First Movie (Pokémon TV YouTube upload)
-331 | 22m | img-1734_202402 | Mortadelo e Salaminho - Episódio: A Bola Catastrófica (dublado, PT-BR)
 [SERIES] 331 | 8m | videoplayback-1_20260419_1449 | Opening to Animaniacs: Wakko's Wish 1999 VHS
 329 | 1h01 | youtube-HX0_Mwl_JZ4 | ITV Edmonton Saturday morning ads, 1994 - Toys, Cartoons, Cereal!
 327 | 1h03 | the-devil-haunts-me-part-6 | The Horror of Babylon Plays The Devil Haunts Me | Part 6
 326 | 1h38 | power-rangers-the-movie-vhs-uk-re-d-x | Power Rangers The Movie Censored VHS UK
 [SERIES] 326 | 6m | screen-20250826-125856 | Opening to Animaniacs Wakko's Wish 1999 VHS
 324 | 1h44 | 20240810_20240810_1448 | Saturday Morning Cartoons 00 X Men, Tick, Superman, Hulk ATL 36 Fox Kids UPN Kids Kids WB
-324 | 1h31 | vts-01-1_20250222 | Saturday Morning Cartoons (March 3, 1989)
+[SERIES] 324 | 1h31 | vts-01-1_20250222 | Saturday Morning Cartoons (March 3, 1989)
 324 | 34m | youtube-c_L8VnYp7jE | Insider's Guide to Pokémon Tournaments (1999)
 322 | 28m | 1990-09-14-tiny-toons-the-looney-beginning-wbbm-2-cbs-chicago | Tiny Toons The Looney Beginning (September 14, 1990) WBBM 2 CBS Chicago)
 322 | 48m | animaniacs-you-will-buy-this-video | Animaniacs You Will Buy This Video
-322 | 1h45 | episode-29-video | The Horror of Babylon Episode 29 | Mermaid Saga [video version]
 322 | 22m | peter-pan-the-pirates-hook-deadly-game-part-ii-vhs | Fox's Peter Pan & The Pirates: Hook's Deadly Game, Part II (US VHS Capture)
 321 | 14m | dead-space-part-1 | Dead Space Part 1 | The Space Age is NOT Inclusive
-319 | 1h48 | Fox-Kids-Special-Presentation-Dark-Water | Fox Kids Special Presentation - Dark Water
 [LONG] 316 | 5h32 | variousfull | VHS - "Various Cartoons Mostly TMNT's" (WRBL 3, WXTX FOX 54) 1990-1995
 315 | 31m | 1998-recess-vhs | 1998 Recess VHS Recording
-313 | 1h37 | pocket-monsters-volume-4-japanese-vhs | Pokémon / Pocket Monsters: The Orange Islands Edition - Volume 4 (2000 Japanese VHS)
+[SERIES] 313 | 1h37 | pocket-monsters-volume-4-japanese-vhs | Pokémon / Pocket Monsters: The Orange Islands Edition - Volume 4 (2000 Japanese VHS)
 311 | 28m | 1991-02-10a-tiny-toons-looking-out-for-the-little-guy-wcax-tv-3-cbs-vermont | Tiny Toons Looking Out For The Little Guy (WCAX TV 3 CBS Vermont) (February 10, 1990)
 310 | 7m | abc-kids-2006 | Requested Video: Partial recording of Proud Family on ABC Kids Summer 2006
-310 | 23m | img-1711_202402 | Mortadelo e Salaminho - Episódio: O Caso dos Terroristas (dublado, PT-BR)
 [SERIES,LONG] 310 | 16h41 | tnsc-15-cd | (Bad Video Quality) A "TNSC" DVD Containing - TMNT Fast Forward, Ground for Life & Pop-Up 
 307 | 47m | x-men-woc-1994-11-12-the-dark-phoenix-saga-part-i-dazzled-wtxf-philadelphia | Saturday Morning Cartoons (November 12, 1994) X- Men
 301 | 1h18 | pokemon-celebi-a-timeless-encounter.-shogakukan.-2001 | Pokemon Celebi A Timeless Encounter.Shogakukan.2001
 301 | 1h01 | vortexx-1517c | (Bad Video Quality) Vortexx on The CW #1517c
-298 | 9m | rusty-lake-hotel-part-3 | Rusty Lake Hotel | Episode 3 "The Most Sexualized Pigeon"
-297 | 1h40 | vts-01-1_20241221_1659 | Saturday Morning Christmas Special (1988)
+[SERIES] 297 | 1h40 | vts-01-1_20241221_1659 | Saturday Morning Christmas Special (1988)
 296 | 30m | fox-kids-1999-preview-audio-fixed | Fox Kids 1999 Fall Preview Lineup
 295 | 1h55 | space-stars-1981-woc-2 | Saturday Morning Cartoons (1981) Two hours woc
-293 | 39m | 2022-03-24 | (مطاردات الثعالب) (Foxes Hijinks) (OG Title: idfk) ARABlC DUB
 292 | 1h19 | 2025-08-24-07-12-24 | 1998 Animorphs The Invasion Series Part 1 VHS The Invasion Begins
 290 | 1h16 | ninja-turtles-the-nex-mutation-east-meets-west-1998-fox-kids-video-vhs-rip | NINJA TURTLES THE NEX MUTATION EAST MEETS WEST 1998 FOX KIDS VIDEO VHS RIP
 [SERIES] 288 | 4m | screen-20250826-124810 | Opening to Animaniacs Helloooo, Holidays! 1994 VHS
-288 | 24m | vts-01-1_20240928_1422 | Saturday Morning Cartoons (November 3, 1985) reup
-288 | 24m | vts-01-1_20250510_2120 | WNEW Saturday Morning Cartoons (November 9 198)
-287 | 38m | the-wish-kid-haunted-house-for-sale-2025-hd-9 | The Wish Kid (90's Dic Cartoon) Episode 3 - Haunted House for Sale (Remastered and Uncut)
+[SERIES] 288 | 24m | vts-01-1_20240928_1422 | Saturday Morning Cartoons (November 3, 1985) reup
+[SERIES] 288 | 24m | vts-01-1_20250510_2120 | WNEW Saturday Morning Cartoons (November 9 198)
 282 | 1h44 | 90s-cartoons-00-x-men-tick-superman-hulk-atl-36-fox-kids-upn-kids-kids-wb-saturd | 90s Cartoons 00 X Men, Tick, Superman, Hulk ATL 36 Fox Kids UPN Kids Kids WB Saturday Sund
 281 | 54m | mmpr-lost-syndication-finale | MMPR Lost Syndication Finale
-279 | 19m | mmpr-pilot-with-adrian-carrs-original-opening-sync-fixed | MMPR PILOT with Adrian Carr's original opening sync fixed
-277 | 1h55 | vts-01-1_20241221 | Saturday Morning Cartoons (December 19, 1981)
+[SERIES] 277 | 1h55 | vts-01-1_20241221 | Saturday Morning Cartoons (December 19, 1981)
 275 | 1h05 | 20250426_20250426_0847 | Fox Saturday Morning Cartoons (October 11, 1987)
-275 | 1h02 | pokemon-vol.-1-greek-vhsrip | Pokémon: I Choose You! Pikachu! (2000, Full VHS) (Greek dub)
-275 | 1h47 | vts-01-1_20250719_0347 | CBS WUSI Saturday Morning Cartoons Robotech (1985) WOC
+[SERIES] 275 | 1h02 | pokemon-vol.-1-greek-vhsrip | Pokémon: I Choose You! Pikachu! (2000, Full VHS) (Greek dub)
+[SERIES] 275 | 1h47 | vts-01-1_20250719_0347 | CBS WUSI Saturday Morning Cartoons Robotech (1985) WOC
 274 | 12m | bliptv-20131011-081602-Agonybooth-SpiderManRocketRacerSaturdayMorningGlory3430 | Spider-Man "Rocket Racer" - Saturday Morning Glory #3
 274 | 43m | power-rangers-in-3d-vhs | Power Rangers In 3D: Power Rangers Triple Force ( VHS)
-[LONG] 274 | 6h32 | vts-01-1_20261003_1324 | MeTV Toons/Kids WB/Nickelodeon WOC VHS Recording (December 13, 1999/March 2022/February 26
-270 | 22m | img-1782_202402 | Mortadelo e Salaminho - Episódio: O Caso da Estátua da Liberdade (dublado, PT-BR)
+[SERIES,LONG] 274 | 6h32 | vts-01-1_20261003_1324 | MeTV Toons/Kids WB/Nickelodeon WOC VHS Recording (December 13, 1999/March 2022/February 26
 [SERIES] 270 | 4m | screen-20250826-131621 | Closing to Animaniacs Wakko's Wish 1999 VHS
 269 | 54m | tiswas-s-04-e-34-29.04.78-poor-quality | Tiswas S 04 E 34 29.04.78 POOR QUALITY
 268 | 1h09 | pokemon-voyage-a-johto-02 | Pokémon Voyage À Johto: Le Gardien de Minuit
-267 | 9m | start-of-pokemon-fighting-tournament-volume-10-uk-vhs | Start Of Pokemon Fighting Tournament Volume 10 UK VHS
+[SERIES] 267 | 9m | start-of-pokemon-fighting-tournament-volume-10-uk-vhs | Start Of Pokemon Fighting Tournament Volume 10 UK VHS
 [LONG] 266 | 6h18 | 20231118_20231118_0410 | Saturday Morning Cartoons (March 7 1986) On WLYH Carebears Movie II Funhouse X 4 Cops X 2 
 265 | 31m | 20250531_20250531_1400 | Prime TV TMNT (October 16, 1992)
-264 | 1h02 | pokemon-vol.-2-greek-vhsrip | Pokémon: The Mystery of Mount Moon (2000, Full VHS) (Greek dub)
+[SERIES] 264 | 1h02 | pokemon-vol.-2-greek-vhsrip | Pokémon: The Mystery of Mount Moon (2000, Full VHS) (Greek dub)
 264 | 23m | the-real-ghostbusters-the-halloween-door_202510 | The Real Ghostbusters - The Halloween Door
-264 | 2h12 | vts-01-1_20261027_0642 | Fox Kids WOC VHS Recording (February 12/19 2000)
+[SERIES] 264 | 2h12 | vts-01-1_20261027_0642 | Fox Kids WOC VHS Recording (February 12/19 2000)
 [SERIES] 263 | 23m | power-rangers-alphas-magical-christmas-vhs-1994-480p | Power Rangers Alpha's Magical Christmas VHS ( 1994) ( 480p)
 262 | 28m | witchhbw | W.I.T.C.H. Happy Birthday Will (ABC Kids airing)
 261 | 1h24 | fox-kids-2004-hero-turtles-the-next-mutation-unchain-my-heart-vhs | Fox Kids 03/2004 | Hero Turtles: The Next Mutation - Unchain My Heart | VHS Rip
-259 | 24m | img-1799_202402 | Mortadelo e Salaminho - Episódio: Há um Traidor na CIA (dublado, PT-BR)
 256 | 44m | abc-kids-rollercoaster-16th-oct-2008 | Abc Kids Rollercoaster 16th Oct 2008
 255 | 1h10 | vhs-tape-pocket-monsters-raikou-legend-of-thunder | VHS Raikou Legend Of Thunder (Shogakukan Video)
-254 | 1h47 | vts-01-1_20241123 | Saturday Morning Cartoons (Robotach (1985)
-252 | 1h32 | power-rangers-filme-vhs-pt | Power Rangers: O Filme (VHS) (PT-PT)
+[SERIES] 254 | 1h47 | vts-01-1_20241123 | Saturday Morning Cartoons (Robotach (1985)
 251 | 29m | hammerman-s01-e07-lights-camera-hammer-woc | Hammerman - S01E07 Lights, Camera, Hammer! [WOC]
 251 | 2h52 | nbc-9-89-and-10-89 | NBC Saturday Morning Cartoons (September and October 1989)
-[LONG] 251 | 3h03 | saturday-morning-cartoons-vol.-65 | Saturday Morning Cartoons Vol. 65
+[SERIES,LONG] 251 | 3h03 | saturday-morning-cartoons-vol.-65 | Saturday Morning Cartoons Vol. 65
 250 | 22m | tracking-control-screen-warning-screen-bbc-video-1998-merged | Pokemon Pikachu Party VHS Prototype BBC Video 1998
 249 | 1h14 | my-vhs-saga-part-55-promotional | (My VHS Saga #55) Becoming A Master: The Ultimate Pokemon Experience - Unauthorized Docume
-249 | 1h02 | pokemon-vol.-3-greek-vhsrip | Pokémon: The Sisters of Cerulean City (2000, Full VHS) (Greek dub)
-248 | 2h04 | vts-01-1_20250208 | Saturday Morning Cartoons (November 14, 1981)
+[SERIES] 249 | 1h02 | pokemon-vol.-3-greek-vhsrip | Pokémon: The Sisters of Cerulean City (2000, Full VHS) (Greek dub)
+[SERIES] 248 | 2h04 | vts-01-1_20250208 | Saturday Morning Cartoons (November 14, 1981)
 247 | 2h54 | x-men-woc-1992-11-20-night-of-the-sentinels-part-1-and-2-wpgh-pittsburgh_202411 | X-Men Mini pack #1
-245 | 2h54 | saturday-morning-cartoons-vol.-122 | SATURDAY MORNING CARTOONS Vol. 122
-245 | 1h13 | x-men-special-edition-herrscher-uber-gut-und-bose-1-4-de-vhs-rip | X Men Special Edition ( Herrscher Über Gut Und Böse 1 - 4) (DE, VHS Rip)
+[SERIES] 245 | 2h54 | saturday-morning-cartoons-vol.-122 | SATURDAY MORNING CARTOONS Vol. 122
+[SERIES] 245 | 1h13 | x-men-special-edition-herrscher-uber-gut-und-bose-1-4-de-vhs-rip | X Men Special Edition ( Herrscher Über Gut Und Böse 1 - 4) (DE, VHS Rip)
 241 | 1h23 | the-advanced-pokemon-masters-guide-vhs | The Advanced Pokemon Master's Guide 2 Tape Set (VHS)
 240 | 45m | dd_20250331 | Double Dare: The Inside Scoop (1988) VHS
 237 | 22m | mm-power-rangers-happy-birthday-zack | MM Power Rangers Happy Birthday, Zack-VHS Copy
 237 | 1h52 | pokemon-special-retour-a-lecole-5-aventures-abracadabrantes-french-canadian-pokemon-dub | Pokémon Spécial retour à l'école 5 aventures abracadabrantes [French Canadian Pokémon Dub]
 237 | 15m | waynehead-pinky-brain | "Waynehead" and "Pinky & The Brain" on Kids WB (Incomplete) (W.O.C.)
-236 | 4m | pocket-monsters-2-gold-and-silver-1996 | Pocket Monsters 2 Gold Version Nintendo SpaceWorld 1997 B-Roll Footage
+[SERIES] 236 | 4m | pocket-monsters-2-gold-and-silver-1996 | Pocket Monsters 2 Gold Version Nintendo SpaceWorld 1997 B-Roll Footage
 235 | 5m | space-goofs-the-making-of | Space Goofs AKA Home To Rent: The Making Of (1996, Slightly Restored)
 234 | 28m | 1990-09-14-tiny-toons-the-looney-beginning-wbbm-2-cbs-chicago_202502 | Tiny Toons The Looney BeginningWBBM 2 CBS Chicago ( September 14, 1990)
 233 | 1h13 | pete-and-pete-s03e04-cleaned-up | The Adventures of Pete & Pete Season 3 - Cleaned Up Masters
 [LONG] 227 | 3h12 | 2023-07-25-17-13-36 | 90s Animated tv shows 2
 227 | 39m | copy_314406B2-7B49-4513-ACB4-6F6B15AE7CB1 | Thomas & Friends: The Gallant Old Engine & Other Thomas Stories 2000 VHS (Warner Home Vide
 224 | 27m | Pee-Wees-Playhouse-First-TV-Broacast-9-13-86 | Pee-Wee's Playhouse - First TV Broadcast - 9-13-86
-223 | 30m | guys-next-door-girl-talk-season-1-episode-3 | Guys Next Door – S01E03 – Girl Talk [NBC Broadcast, 1990]
+[SERIES] 221 | 2h29 | saturday-morning-cartoons-vol.-99 | Saturday Morning Cartoons Vol. 99
+[SERIES] 220 | 2h57 | saturday-morning-cartoons-vol.-117 | SATURDAY MORNING CARTOONS Vol. 117
+218 | 2h03 | sky-1-pokemon-aug-2000 | Pokemon on Sky One - August 2000 (VHS Recording)
+217 | 22m | princess-tenko-preview | "Let the Magic Begin" Princess Tenko TV special Preview
+[SERIES] 216 | 45m | SaturdayMorningLive | Saturday Morning Live: A Collection of Drama Sketches (VHS)
+211 | 1h49 | 20250802_20250802_1522 | Saturday Morning Cartoons Challenge of the GoBots (January 23, 1985_
+208 | 30m | 1991-11-22-tiny-toons-henny-youngman-day-wgnx-tv-46-atlanta | Tiny Toons Henny Youngman Day ( WGNX TV 46 Atlanta) )November 22, 1991)
+206 | 15m | 6.-tommy | Mighty Morphin Power Rangers Special Feature Interviews
+205 | 5m | ads-vhs-pokemon | Ads Vhs Poke'mon
+204 | 15m | turkey-toonz-2 | Turkey Toonz 2
+203 | 25m | 1985-03-16-dungeons-and-dragons-city-at-the-edge-of-midnight-cbs-wcau-tv-10-philadelphia | CBS Saturday Morning Cartoons Dungeons And Dragons ' City At The Edge Of Midnight' ( CBS W
+202 | 1h03 | nbc-saturday-night-12-22-84-double-trouble-gimme-a-break | NBC Saturday Night 12/22/84 - Double Trouble, Gimme A Break
+[SERIES] 202 | 43m | power-rangers-speedy-vol-25 | Mighty Morphin Power Rangers Speedy Vol 25
+202 | 13m | turkey-toons-1 | Turkey Toons 1
+[SERIES] 202 | 1h55 | vts-01-1_20240907 | NBC Saturday Morning Cartoon (October 3 and 10, 1981)
+202 | 1h57 | x-men-special-edition-im-land-der-dinosaurier-12-unberechenbare-phonix-1-4 | X-Men Special Edition (Im Land der Dinosaurier 1&2, Unberechenbare Phönix 1-4) (DE, VHS Ri
+200 | 53m | mighty-morphin-power-rangers-the-white-ranger-series-vhs | Mighty Morphin Power Rangers - The White Ranger Series (VHS)
+[SERIES] 199 | 6m | img-7792_202301 | End of Pokemon Totally Togepi UK VHS
+[SERIES] 199 | 2h32 | saturday-morning-cartoons-vol.-66 | Saturday Morning Cartoons Vol. 66
+197 | 28m | 1995-10-21-phantom-2040-matter-over-mind-woc-wkbt-tv-8-la-crosse-wi | Saturday Morning Cartoons (October 10, 1995)Phantom 2040 Matter Over Mind WOC ( WKBT TV 8 
+195 | 2h01 | 20250426_20250426_0757 | NBC Saturday Morning Cartoons (June 7, 1986) 1/2
+195 | 54m | youtube-H8U8Rbxdfuw | Bandai 1995 Toy Fair Exhibition
+[SERIES] 194 | 1h07 | flint-the-time-detective-dvd-1 | Flint: The Time Detective - The Blast From The Past (2000 DVD, The Right Stuf Internationa
+194 | 1h34 | zeo-quest-final | Zeo Quest
+193 | 22m | pocket-monsters-001-pokemon-kimi-ni-kimeta-first-ed-raw-vhs-winx-bloom-1980-cf-1-a-8-d-6-b | Pocket Monsters 001 Pokemon! Kimi Ni Kimeta! ( First Ed) [ RAW VHS Winx Bloom 1980][ CF 1 
+193 | 31m | wvue-news-8-saturday-morning-most-of-it-dec-26-1992-fadf | WVUE News 8 Saturday Morning 1992
+[LONG] 191 | 4h59 | Popcornarchive-vortexxCwSaturdayMorningCartoons2014 | Vortexx CW Saturday Morning Cartoons 2014
+[SERIES] 191 | 1h29 | vts-01-1_20250503_1047 | FOX Saturday Morning Cartoons Ductales (February 9,1989)
+[LONG] 186 | 7h12 | 2023-07-27-00-52-00 | 90s animated TV SHOWS VHS 3
+185 | 21m | vhs-apollo-four-forty-charlies-angels-2000 | VHS APOLLO FOUR FORTY Charlie's Angels 2000
+[LONG] 184 | 5h00 | 80s-90s-shows-stuff | 1992 NBC Saturday Morning
+184 | 12m | bliptv-20131012-092731-Agonybooth-TeenageMutantNinjaTurtlesHATESaturdayMorningGlory8460 | Teenage Mutant Ninja Turtles "H.A.T.E." Saturday Morning Glory #8
+[SERIES,LONG] 182 | 9h19 | s-01e-35-doubled-agent | Inspector Gadget (1983-1986) Complete Series
+[SERIES] 182 | 9m | yt-1z.net-x-men-2000-end-credits-dvs-480p | X-Men (2000) End Credits (DVS)
+181 | 15m | bliptv-20131011-234050-Agonybooth-SuperSecretNextVideo560 | Transformers "The Girl Who Loved Powerglide" - Saturday Morning Glory #2
+178 | 57m | space-stars-1981-woc-1 | Space Stars 1981 Woc 1
+[SERIES] 176 | 5m | opening-to-x-men-2000-dvd-true-hq_202508 | Opening to X-Men 2000 DVD [True HQ]
+[SERIES,LONG] 174 | 9h31 | s-01-ep-01-more-than-meets-the-eye-part-1 | The Transformers (1984-1987) Complete Series [DVD Rip]
+173 | 2h02 | wvue-news-8-saturday-morning-august-29-1992-f | WVUE News 8 Saturday Morning August 29 1992 F
+171 | 10m | frogger-the-blackboard-bungle-subtitled | Frogger "The Blackboard Bungle" (Subtitled - Saturday Supercade)
+171 | 58m | pokemon-n1-yo-te-elijo-pikachu | Pokemon N°1 - Yo Te Elijo! Pikachu! - VHS Rip
+170 | 29m | im-dreaming-of-a-white-ranger-holiday-premiere-version | I'm Dreaming of a White Ranger - Holiday Premiere Version
+[JUNK] 170 | 5m | wmwb-69-kids-wb-commercial-breaks-5-11-2002-saturday-morning | WMWB-69/Kids' WB Commercial Breaks(5/11/2002)(Saturday Morning)
+[SERIES] 167 | 2h19 | saturday-morning-cartoons-vol.-63 | Saturday Morning Cartoons Vol. 63
+165 | 54m | are-you-afraid-of-the-dark-nightmare-tales | Are You Afraid Of The Dark Nightmare Tales
+164 | 59m | 1997-10-31-beetleborgs-power-rangers-wocvhs | 1997-10-31 - Beetleborgs Power Rangers (WOC)[VHS]
+[SERIES] 162 | 19m | vhs-asi-se-hizo-pokemon-la-pelicula.-suplemento-revista-mega-top-ano-2000-480p-2 | VHS ' Así Se Hizo Pokémon La Película'. Suplemento Revista Mega TOP ( Año 2000)
+[LONG] 161 | 6h09 | 721_20261021 | 721 1994 HBO Aspen Comedy Festival, CBS The Choice Movie 1996 American Journal Simpsons, F
+159 | 41m | dspr-happy-holidays-special | Dino Squad Power Rangers Happy Holidays Special
+[SERIES] 157 | 2h58 | saturday-morning-cartoons-vol.-101 | Saturday Morning Cartoons Vol. 101
+[SERIES] 157 | 2h31 | saturday-morning-cartoons-vol.-105 | Saturday Morning Cartoons Vol. 105
+153 | 31m | mowgil-the-new-adventures-of-the-jungle-book-on-fox-kids | Mowgli The New Adventures of The Jungle Book on Fox Kids - Full Ep
+[SERIES] 152 | 2h55 | satutrday-morning-cartoons-vol.-118 | SATURDAY MORNING CARTOONS Vol. 118
+[LONG] 151 | 4h00 | fox-kids-fox-abc-may-1994-vhs-recording | May 1994 VHS Recording of Fox Kids - Fox - ABC
+150 | 32m | one-saturday-morning-preview-1999-fixed-audio | One Saturday Morning Fall Preview 1999 Lineup
+[SERIES] 149 | 43m | tiny-toons-night-ghoulery-ntsc-1 | Tiny Toons Night Ghoulery Full VHS warner home video
+149 | 43m | wivb-tv-cbs-july-11-1995 | WIVB TV CBS July 11 1995
+[SERIES] 148 | 2h54 | saturday-morning-cartoons-vol.-116 | SATURDAY MORNING CARTOONS Vol. 116
+[LONG] 147 | 15h48 | beany-and-cecil-vhs-collection | Beany And Cecil VHS Collection
+147 | 27m | snow-white_1997 | Snow White (1997 Fox Kids Video release)
+[LONG] 146 | 5h02 | 0prah_Ellen_The-Critic_Animainiacs_Spring-1995 | Oprah, Ellen, The Critic, Animaniacs, More! Spring 1995
+145 | 1h55 | 1987-09-12-nbc-saturday-morning-cartoons-woc | NBC Saturday Morning Cartoons 1987 WOC Fraggles Alvin & The Chipmunks The New Archies Rick
+[SERIES] 142 | 4m | img-7787_202301 | End of Pokemon Seaside Pikachu UK VHS
+141 | 2h03 | nbc-saturday-night-live-september-26-1998-cameron-diaz-smashing-pumpkins-comedy-showcase | NBC Saturday Night Live ( September 26, 1998) Cameron Diaz ~ Smashing Pumpkins ~ Comedy Sh
+[SERIES] 141 | 2h53 | saturday-morning-cartoons-vol.-114 | SATURDAY MORNING CARTOONS Vol. 114
+141 | 22m | x-men-pryde-of-the-x-men-vhs-1989-pilot | X Men Pryde Of The X Men (VHS, 1989 PILOT)
+[SERIES] 137 | 2h27 | saturday-morning-cartoons-vol.-95 | Saturday Morning Cartoons Vol. 95
+[SERIES] 135 | 48m | the-best-of-snl-the-mr.-bill-collection-1993-vhs | The Best Of SNL: The Mr. Bill Collection (1993 VHS)
+[SERIES,LONG] 134 | 3h06 | saturday-morning-cartoons-vol.-120 | SATURDAY MORNING CARTOONS Vol. 120
+[SERIES] 133 | 2h55 | saturday-morning-cartoons-vol.-90 | Saturday Morning Cartoons Vol. 90
+132 | 4m | pokemon-fever-1999 | You are a Nintendo Star in “POKéMON Fever” (1999)
+131 | 1h41 | calauem_000325 | Young Saints and All That Jazz: The Jazz Migration
+131 | 2h09 | fox-kids-saturday-morning-broadcast-november-10-2001 | Fox Kids Saturday Morning Broadcast November 10, 2001 WOC
+130 | 15m | nintendo-64-96-97-new-software-lineup-vhs-preservation | Nintendo 64 '96~'97 New Software Lineup - VHS Preservation [md1pyvRxz3k]
+[SERIES] 127 | 1h15 | mighty-morphin-power-rangers-thai-vol-15 | Mighty Morphin Power Rangers Thai Vol 15
+127 | 49m | vintage-vhs-all-that-bach-a-celebration | [Vintage VHS] All That Bach: A Celebration
+126 | 29m | 0625-1_202607 | Sonic the hedgehog SatAM Dulcy ABC saturday morning WOC
+124 | 12m | super-mario-bros-super-show-ita-1x-12-ritorno-a-casa | Super Mario Bros Super Show Ita 1x 12 Ritorno A Casa
+[SERIES] 124 | 1h55 | vts-01-1_20240921_1408 | Saturday Morning Cartoons (October 10, 1981) Space Stars
+123 | 29m | captain-n-the-game-master_202502 | Captain N The Game Master
+123 | 6m | fox-kids-uk-continuity-1998-2000 | Fox Kids UK Continuity 1998-2000
+[SERIES] 122 | 2h27 | saturday-morning-cartoons-vol.-100 | Saturday Morning Cartoons Vol. 100
+[SERIES,LONG] 122 | 3h01 | saturday-morning-cartoons-vol.-121 | SATURDAY MORNING CARTOONS Vol. 121
+[SERIES,LONG] 120 | 8h50 | dino-squad-101-extremlym | DinoSquad (TV Series) Full Series (2007-2008)
+[SERIES] 120 | 2h54 | saturday-morning-cartoons-vol.-113 | Saturday Morning Cartoons Vol. 113
+[SERIES] 120 | 4m | tilted-kilt-talk-flirty-to-me-phoenix-fan-fest-1080p | Tilted Kilt: Talk Flirty to Me - Phoenix Fan Fest
+119 | 1h44 | cartoon-network-broadcast-july-11-2015-saturday-morning-part-1 | Cartoon Network Broadcast ( July 11, 2015) Saturday Morning Part 1
+[LONG] 118 | 9h39 | mega-man-ruby-spears-latin-spanish | Mega Man (Ruby Spears, Latin Spanish Dub

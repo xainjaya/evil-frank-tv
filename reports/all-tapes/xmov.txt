@@ -1,170 +1,125 @@
-# Ch 82 Christmas Movies (xmov): 168 tapes
+# Ch 71 Christmas Movies & Cartoons (xmov): 123 tapes
 # [flags] views | length | archive id | title
-496 | 2h30 | 001-merril-mc-kay-xmas-concerts | Manitoba Home Movie Archives - Donated and Filmed by Merril & Rick MacKay
-494 | 25m | a-chritsmas-carol-cc | A Christmas Carol 1971 color corrected - Richard Williams
-494 | 4m | youtube-oRmR8RZKt1E | George Michael on Freedom
-[SERIES,LONG] 491 | 6h18 | dvd-transfer-138 | DVD Transfer 138 (Mostly Adelphia Cable Recordings Taped in December 1994)
-487 | 2h31 | cbs-mrs-santa-clause-1997-walker-epi-run | VHS CBS 1997 Mrs Santa Claus Walker Texas Ranger Episode
-480 | 12m | chi_000043 | [Christmas] 1947, La Quinta
-[LONG] 477 | 5h20 | White_Christmas_VHS_Tape | White Christmas VHS Tape
-468 | 33m | 1.-opening-to-beauty-and-the-beast-the-enchanted-christmas-1997-vhs | Beauty and the Space Ranger The Enchanted Christmas (1997 VHS)
-447 | 1h30 | david-copperfield-vhs-goodtimes-home-video-platinum-series | David Copperfield VHS GoodTimes Home Video Platinum Series
-446 | 56m | hcftt-swe-1999-vhs | Happy Christmas from the Teletubbies (FULL 1999 SWEDISH VHS)
-442 | 1h01 | XmasBalls_189 | Xmas Balls
-[JUNK] 427 | 18m | capture-a-3654 | ESPN commercials, Christmas Eve 1986
-[SERIES] 427 | 52m | the-snowman-father-christmas-uk-dvd-2000 | The Snowman & Father Christmas (UK DVD 2000)
+[LONG] 29839 | 11h22 | all-dogs-go-to-heaven-the-series-full | All Dogs Go to Heaven
+[SERIES,LONG] 7976 | 6h21 | dvd-transfer-72 | DVD Transfer 72 (TV Land Leave It to Beaver Fandemonium Marathon - Father's Day Weekend 20
+[SERIES] 5706 | 7m | opening-to-shrek-2001-vhs-first-version | Opening To Shrek 2001 VHS
+[SERIES,LONG] 4855 | 4h42 | sleeping-beauty-2003-dvd | All Animated VHS and DVD Posters
+4576 | 1h02 | TheNewSolarSystemAnEpicAdventure | The New Solar System: An Epic Adventure (VHS)
+[LONG] 4245 | 5h48 | the-littlest-pet-shop-e-16-for-the-love-of-lovas-obedience-school | Littlest Pet Shop (1995)
+[LONG] 3021 | 4h42 | VolodyaGaivaronskiSpeechon18August44ED | Speech on 18 August 44 ED
+2068 | 1h27 | jachtvakantie-spanje | Hunting Holiday in Spain
+[SERIES,LONG] 1692 | 6h21 | dvd-transfer-122 | DVD Transfer 122 (Religious Kids' Shows and The Oksana Baiul Story)
+[SERIES] 1616 | 29m | disneys-cartoon-classics-starring-mickey-and-minnie-1988-uk-vhs | Disney's Cartoon Classics Starring Mickey And Minnie (1988 UK VHS)
+1266 | 6m | silvery-moon | Silvery Moon
+[SERIES] 763 | 1h07 | bob-and-margaret-foot-and-mouth-1999-uk-vhs | Bob And Margaret Foot And Mouth (1999 UK VHS)
+[LONG] 652 | 4h51 | mickey-and-the-beanstalk-1993-vhs_202609 | All Animated VHS and DVDS
+[SERIES,LONG] 620 | 4h21 | dvd-transfer-165 | DVD Transfer 165 (May 27, 2023 PlutoTV Recordings)
+554 | 2h00 | wishin-and-hopin-premiere-broadcast | Complete Broadcast: WISHIN' AND HOPIN'—Lifetime—December 6, 2014
+458 | 52m | how-the-grinch-stole-chistmas-1999-screeing-copy-vhs | How The Grinch Stole Chistmas! 1999 Screeing Copy VHS
+[SERIES] 457 | 22m | the-city-that-forgot-about-christmas-full-vhs | The City That Forgot About Christmas [Full VHS]
+455 | 12m | youtube-cvewZBhcpp4 | WGN Channel 9 - Family Classics Holiday Party -"Meet Me In St. Louis" (Open, Breaks, & End
+454 | 56m | hcftt-swe-1999-vhs | Happy Christmas from the Teletubbies (FULL 1999 SWEDISH VHS)
+450 | 28m | kidsongs-we-wish-you-a-merry-christmas-1992-vhs-record | Kidsongs - We Wish You a Merry Christmas! (1992; VHS Record)
+[SERIES] 446 | 52m | the-snowman-father-christmas-uk-dvd-2000 | The Snowman & Father Christmas (UK DVD 2000)
+439 | 1h01 | XmasBalls_189 | Xmas Balls
+436 | 1h30 | david-copperfield-vhs-goodtimes-home-video-platinum-series | David Copperfield VHS GoodTimes Home Video Platinum Series
+[SERIES] 436 | 14m | the-nightmare-before-christmas-part-01-this-is-halloween | The Nightmare Before Christmas (1994 VHS)
+[SERIES] 432 | 1h00 | christmas-cartoons-1990-simitar-entertainment-vhsrip_202601 | Christmas Cartoons (1990, Full VHS)
+[SERIES] 426 | 8m | opening-to-dr-seuss-how-the-grinch-stole-christmas-also-includes-horton-hears-a-who-vhs_202601 | Opening To Dr Seuss' How The Grinch Stole Christmas! (Also Includes Horton Hears A Who!) V
 424 | 1h42 | miracle-down-under-1987-movie-with-dee-wallace | Miracle Down Under (1987 movie with Dee Wallace)
+420 | 1h24 | unclewaldo | Hoppity Hooper (1964-1967)
 414 | 1h38 | extremecinemathereffullepisode | Extreme Cinema Show 301 The Ref Christmas Special
-412 | 25m | a-christmas-carol-1971- | A Christmas Carol
-408 | 30m | VaultingEpisode41 | Vaulting - Ernest Saves Christmas
-404 | 1h47 | the-presidents-christmas-tree | Kazuyoshi Okuyama's The President's Christmas Tree
 404 | 1h57 | youtube-Nt4wzWeWAcI | CBS Special Movie - "A Christmas Without Snow" - WBBM-TV (Complete Broadcast, 12/9/1980) �
-389 | 52m | the-ghosts-of-oxford-street | The Ghosts of Oxford Street (1991) Malcolm McLaren - Full Show
-388 | 27m | mwf-125-four-fashion-horses | Four Fashion Horses and Amore Store
-[LONG] 386 | 5h42 | my-movie-2_20241225_1117 | CBeebies Countdown to Christmas 2024 VHS Homemade
-[JUNK,LONG] 384 | 3h00 | soundof-music-1989-christmas | The Sound of Music with Commercials (Christmas Day 1989 Broadcast)
-[SERIES] 381 | 4m | img-8195 | Opening to Franklin's Christmas Gift 2001 VHS
-[JUNK] 377 | 17m | capture-a-5016 | TBS commercials, Christmas Eve 1987 part 2
-372 | 2h40 | hogfather | Hogfather (2006) Complete Miniseries
+403 | 25m | a-christmas-carol-1971- | A Christmas Carol
+392 | 52m | the-ghosts-of-oxford-street | The Ghosts of Oxford Street (1991) Malcolm McLaren - Full Show
+[LONG] 390 | 5h42 | my-movie-2_20241225_1117 | CBeebies Countdown to Christmas 2024 VHS Homemade
+[SERIES] 384 | 4m | img-8195 | Opening to Franklin's Christmas Gift 2001 VHS
+381 | 2h40 | hogfather | Hogfather (2006) Complete Miniseries
+380 | 1h52 | simple-gifts-animated-christmas-special | Simple Gifts - Animated Christmas Special
+370 | 1h03 | frosty2_1 | Frosty the Snowman, Frosty Returns
 [SERIES] 365 | 6m | videoplayback_20250805_2219 | Opening to My Little Pony: A Very Minty Christmas 2005 DVD
-364 | 1h55 | burgettstownpa92homevideo | 92/93 Home Movie from Burgettstown, PA
 361 | 1h16 | zw-late-1960s-christmas-home-movie | Christmas in the 1960s!
+[SERIES] 360 | 1h55 | burgettstownpa92homevideo | 92/93 Home Movie from Burgettstown, PA
+360 | 1h03 | mikki-hiiri-olipa-kerran-joulu | Mikki Hiiri – Olipa kerran joulu
+359 | 6m | ginger-nutts-christmas-circus-1949_202412 | Ginger Nutt's Christmas Circus Cartoon 1949 D.D.Teoli Jr. A.C.
 355 | 39m | youtube-JTMhuDZ0Af8 | ABC Network - Benji's Very Own Christmas Story - WPVI Channel 6 (Complete Broadcast, 12/7/
-[LONG] 349 | 4h30 | abc-cbs-wlky-abc-saturday-night-movie-ernest-saves-christmas-december-14-1991-cb | ABC CBS WLKY ABC Saturday Night Movie Ernest Saves Christmas ( December 14, 1991) ~ CBS Tu
-[LONG] 346 | 3h18 | bbc-comedy-christmas-crackers-tape-one-vhs-uk-2000 | BBC Comedy Christmas Crackers : Tape One VHS UK (2000)
-345 | 1h03 | mikki-hiiri-olipa-kerran-joulu | Mikki Hiiri – Olipa kerran joulu
-331 | 49m | the-berenstain-bears-christmas-tree-meet-bigpaw-double-feature-vhs-goodtimes-ent | The Berenstain Bears Christmas Tree Meet Bigpaw Double Feature VHS GoodTimes Entertainment
-329 | 11m | 1999-adverts-a-christmas-carol-1984-tv | 1999 Adverts - A Christmas Carol (1984, TV)
-329 | 1h02 | a-joyful-christmas-and-santas-surprise-vhs | A Joyful Christmas And Santa's Surprise (1998 VHS)
-[LONG] 329 | 3h26 | christmas-eve-at-the-drive-in-night-of-the-comet-annihilator | Christmas Eve At The Drive In Night Of The Comet & Annihilator
-[SERIES] 325 | 1h11 | dvd-transfer-221 | DVD Transfer 221 (The Christmas Story Keepers; VHS Rip)
-[JUNK] 318 | 12m | capture-a-4997 | KIMA/CBS commercials, Christmas Day 1992 part 1
-316 | 9m | lumieres-once-upon-a-christmas-part-05 | Lumiere's Once Upon a Christmas (2000 VHS)
-315 | 27m | capture-a-4690 | Home Movie: Disneyland, Christmas Fantasy Parade, December 2000 part 2/2
-[JUNK] 313 | 27m | homealonecomm | KRON(NBC) commercials November 25 1993
+[LONG] 348 | 4h30 | abc-cbs-wlky-abc-saturday-night-movie-ernest-saves-christmas-december-14-1991-cb | ABC CBS WLKY ABC Saturday Night Movie Ernest Saves Christmas ( December 14, 1991) ~ CBS Tu
+[SERIES] 345 | 46m | max-fleischers-cartoon-capers-1986-full-vhs | Max Fleischer's Cartoon Capers (1986, Full VHS)
+344 | 49m | the-berenstain-bears-christmas-tree-meet-bigpaw-double-feature-vhs-goodtimes-ent | The Berenstain Bears Christmas Tree Meet Bigpaw Double Feature VHS GoodTimes Entertainment
+343 | 7m | the-little-king-christmas-night-1933 | The Little King Christmas Night Cartoon 1933 D.D.Teoli Jr. A.C.
+343 | 59m | wonderful-world-of-disney-1993 | Wonderful World Of Disney: Mickey's Christmas Carol 1993 Airing
+342 | 27m | april-and-the-sandman-vhs-family-home-entertainment | April And The Sandman VHS Family Home Entertainment
+[LONG] 341 | 3h18 | bbc-comedy-christmas-crackers-tape-one-vhs-uk-2000 | BBC Comedy Christmas Crackers : Tape One VHS UK (2000)
+[SERIES] 326 | 1h02 | a-joyful-christmas-and-santas-surprise-vhs | A Joyful Christmas And Santa's Surprise (1998 VHS)
+[LONG] 322 | 3h26 | christmas-eve-at-the-drive-in-night-of-the-comet-annihilator | Christmas Eve At The Drive In Night Of The Comet & Annihilator
+[SERIES] 321 | 9m | lumieres-once-upon-a-christmas-part-05 | Lumiere's Once Upon a Christmas (2000 VHS)
+[SERIES] 318 | 1h11 | dvd-transfer-221 | DVD Transfer 221 (The Christmas Story Keepers; VHS Rip)
+316 | 22m | 140914224809 | Finley-Holiday Films Video Library: Bryce, Zion, & The North Rim of The Grand Canyon
+[SERIES] 315 | 27m | capture-a-4690 | Home Movie: Disneyland, Christmas Fantasy Parade, December 2000 part 2/2
 305 | 30m | 1994-disney-channel-merry-christmas-scrolling | 1994 "Disney" Channel Merry Christmas Message Scrolling (Video Toaster Fun)
-294 | 14m | 1.-opening-to-mickeys-once-upon-a-christmas-2000-vhs | Kion and Bunga's Once Upon a Christmas (2000 VHS)
+[SERIES] 300 | 25m | santa-clause-songs-full-vhs | Santa Clause Songs [Full VHS]
+298 | 2h11 | masters_of_the_universe_movies | 2 1985 MOTU movies (TSOTS and A Christmas Special)
+[SERIES] 294 | 14m | 1.-opening-to-mickeys-once-upon-a-christmas-2000-vhs | Kion and Bunga's Once Upon a Christmas (2000 VHS)
+294 | 5m | TheMakingofTheNightmareBeforeChristmasFeaturette1993 | The Making of The Nightmare Before Christmas Featurette (1993)
 292 | 17m | Part2BobbieWebbAndJonHammondKPOORadioBroadcast | Part 2 Bobbie Webb And Jon Hammond KPOO Radio Broadcast
-292 | 5m | TheMakingofTheNightmareBeforeChristmasFeaturette1993 | The Making of The Nightmare Before Christmas Featurette (1993)
-291 | 2h11 | masters_of_the_universe_movies | 2 1985 MOTU movies (TSOTS and A Christmas Special)
-285 | 22m | kion-and-bungas-once-upon-a-christmas-part-06 | Kion and Bunga's Once Upon a Christmas (1999 VHS)
-[SERIES] 283 | 1h01 | noddy-saves-christmas-uk-dvd-2004 | Noddy: Saves Christmas UK DVD (2004)
-[JUNK] 282 | 13m | capture-a-4974 | KIMA/CBS commercials, Christmas Eve 1987 part 1
-274 | 34m | 2013-12-26-itv-adverts | ITV Boxing Day Adverts and Continuity (26th December 2013)
-[LONG] 274 | 3h26 | bbc-comedy-christmas-crackers-tape-two-vhs-uk-2000 | BBC Comedy Christmas Crackers : Tape Two VHS UK (2000)
+[SERIES] 289 | 22m | kion-and-bungas-once-upon-a-christmas-part-06 | Kion and Bunga's Once Upon a Christmas (1999 VHS)
+[SERIES] 287 | 1h01 | noddy-saves-christmas-uk-dvd-2004 | Noddy: Saves Christmas UK DVD (2004)
+[SERIES] 284 | 30m | videotoons-volume-five-1989-full-vhs | Videotoons: Volume Five (1989, Full VHS)
+[SERIES] 277 | 4m | screen-20250827-084058 | Opening to How the Grinch Stole Christmas! 2000 VHS (2001 Reprint)
 273 | 1h58 | christmas-on-division-street-cbs-broadcast-december-1993-woc | Christmas On Division Street CBS Broadcast December 1993 WOC
-272 | 1h52 | a-christmas-carol-1984-cbs-broadcast-1986 | A Christmas Carol 1984 CBS Broadcast 1986
-[JUNK] 262 | 9m | youtube-PEb9IkxmOXI | WFLD Channel 32 - Happy Days Again - "Christmas Time" (Commercial Breaks, 12/23/1984)
-261 | 1h34 | the-teddy-bear-collection | The Teddy Bear Scare, Christmas, & Picnic (Movie Collection)
-254 | 28m | vctv7bc-Valemount_Live_Episode_54_It_s_a_wonderful_life | Valemount Live Episode 54 It's a wonderful life
+271 | 1h52 | a-christmas-carol-1984-cbs-broadcast-1986 | A Christmas Carol 1984 CBS Broadcast 1986
+[LONG] 271 | 3h26 | bbc-comedy-christmas-crackers-tape-two-vhs-uk-2000 | BBC Comedy Christmas Crackers : Tape Two VHS UK (2000)
+267 | 58m | mr-magoos-christmas-carol-cartoon-1989-woc | Mr Magoo's Christmas Carol Cartoon 1989 WOC
+267 | 8m | rudolph-the-red-nosed-reindeer-1948-philip-l-oro-print | Rudolph the Red-Nosed Reindeer (1948, Philip L'Oro print)
+267 | 1h34 | the-teddy-bear-collection | The Teddy Bear Scare, Christmas, & Picnic (Movie Collection)
+[SERIES] 262 | 2h57 | bork003-olive-v1 | Olive, the Other Reindeer (1999) - Extended Cut - Custom SD Blu-ray [The Borkworks Collect
+261 | 30m | uav-holiday-classics-collection | UAV Holiday Classics Collection 1991
+260 | 17m | dead-space-part-6 | Dead Space Part 6 | Finale
+260 | 1h45 | san-jose-holiday-parade-2002 | The San Jose Holiday Parade 2002
 250 | 32m | youtube-NmZDFhdyIhg | CBS Network - Phyllis - "The Christmas Party" - KNXT Channel 2 (Complete Broadcast, 12/20/
-248 | 1h27 | holiday-affair-vhs-feature-films-for-families | Holiday Affair VHS Feature Films For Families
-237 | 14m | the-nightmare-before-christmas-part-01-this-is-halloween | The Nightmare Before Christmas (1994 VHS)
-235 | 52m | good-king-memorex-BBC-1979 | Good King Memorex (1979)
-[JUNK] 227 | 12m | capture-a-4964 | KAPP-35 (ABC) commercials, 12/23/1989 and Disney Channel intershow from Christmas 1989
+242 | 1h35 | christmas-cartoon-adventures | Christmas Cartoon Adventures (1995)
+240 | 1h27 | holiday-affair-vhs-feature-films-for-families | Holiday Affair VHS Feature Films For Families
+[SERIES] 233 | 1h25 | robin-hood-1991-vhs_202512 | All Animated TV and Movies and Live Action and VHS and Laserdiscs and DVD Capture (Merry C
+230 | 52m | good-king-memorex-BBC-1979 | Good King Memorex (1979)
 227 | 6m | youtube-4gIe3VSIW7U | WLS Channel 7 - Christmas Comes To Pacland (Opening, 1982)
-216 | 1h25 | a-christmas-carol-charles-dickens-vci-classics-1992-ia-copy | A Christmas Carol, Charles Dickens, VCI Classics (1992 release)
-216 | 1h33 | the-christmas-box-vhs-cabin-fever-entertainment | The Christmas Box VHS Cabin Fever Entertainment
-216 | 28m | youtube-C6Id57xrnU8 | WMAQ Channel 5 - On Q - "A Christmas Special" (Complete Broadcast, 12/14/1979) 📺 🎄 🎁
-209 | 28m | santa-claus-1925-kleinschmidt | 'Santa Claus' (1925) Kleinschmidt D.D.Teoli Jr. A.C.
-207 | 29m | a-message-from-santa_202408 | A MESSAGE FROM SANTA (1991 VHS)
+[SERIES] 216 | 28m | youtube-C6Id57xrnU8 | WMAQ Channel 5 - On Q - "A Christmas Special" (Complete Broadcast, 12/14/1979) 📺 🎄 🎁
+215 | 1h25 | a-christmas-carol-charles-dickens-vci-classics-1992-ia-copy | A Christmas Carol, Charles Dickens, VCI Classics (1992 release)
+213 | 46m | the-story-of-santa | The Story Of Santa (1996)
+212 | 28m | santa-claus-1925-kleinschmidt | 'Santa Claus' (1925) Kleinschmidt D.D.Teoli Jr. A.C.
+211 | 1h33 | the-christmas-box-vhs-cabin-fever-entertainment | The Christmas Box VHS Cabin Fever Entertainment
+[SERIES] 207 | 29m | a-message-from-santa_202408 | A MESSAGE FROM SANTA (1991 VHS)
 207 | 50m | youtube-gGHhM62pU0k | WFLD Channel 32 - Bill Jackson's "Please Open Before Christmas" (1968)
-206 | 40m | 2020-027-16-dave-hunt | Manitoba Home Movie Archives - Donated by the Hunt Family - Filmed by Dave Hunt
 [SERIES] 204 | 1h00 | y-2mate.com-full-vhs-paramount-home-video-christmas-1987-promotional-cassette-480p | FULL VHS: Paramount Home Video - Christmas 1987 Promotional Cassette
-[LONG] 202 | 3h03 | ch-09-12-13-2022-07-57-pm | Complete Broadcasts: O HOLY NIGHT—CHRISTMAS WITH THE TABERNACLE CHOIR/IN A DIFFERENT KEY—K
-202 | 1h34 | christmas-evil-1980_202512 | Christmas Evil (1980)
-201 | 49m | youtube-Saskg4mTtwM | WLS-TV - Fahey Flynn Presents Seven's Greetings - Channel 7 Christmas Special (1972) 📺 🎄
-199 | 43m | my-movie_202506 | Barney: Waiting for Santa 1997 VHS
-[JUNK] 196 | 10m | wrgb-1985 | WRGB Commercial Breaks (December 9, 1985)
-[JUNK] 195 | 7m | youtube-ejSiXEMZUkA | CTV CFRN Edmonton commercials, December 1995
-194 | 30m | family-home-entertainment-a-very-mirthworm-christmas-vhs | Family Home Entertainment A Very Mirthworm Christmas VHS
-[SERIES] 193 | 9m | screen-20250827-095831 | Opening to Mickey's Magical Christmas Snowed in at the House of Mouse 2001 VHS
-191 | 20m | beauty-and-the-dog-the-enchanted-christmas-part-02-looking-for-webby | Beauty and the Dog: The Enchanted Christmas (1997 VHS)
-183 | 50m | beauty-and-the-dragon-the-enchanted-christmas-part-01-celebrating-christmas-valkas-story | Beauty and the Dragon: The Enchanted Christmas (1997 VHS)
-[JUNK] 182 | 25m | youtube-Yx_xtxUXfrc | ITV Edmonton commercials, Dec. 1992
-180 | 54m | santa-claus-is-coming-to-town-1993-vhs_202607 | Santa Claus Is Coming To Town 1993
+[LONG] 201 | 3h03 | ch-09-12-13-2022-07-57-pm | Complete Broadcasts: O HOLY NIGHT—CHRISTMAS WITH THE TABERNACLE CHOIR/IN A DIFFERENT KEY—K
+[SERIES] 201 | 9m | screen-20250827-095831 | Opening to Mickey's Magical Christmas Snowed in at the House of Mouse 2001 VHS
+[SERIES] 201 | 49m | youtube-Saskg4mTtwM | WLS-TV - Fahey Flynn Presents Seven's Greetings - Channel 7 Christmas Special (1972) 📺 🎄
+200 | 43m | my-movie_202506 | Barney: Waiting for Santa 1997 VHS
+199 | 1h34 | christmas-evil-1980_202512 | Christmas Evil (1980)
+196 | 54m | santa-claus-is-coming-to-town-1993-vhs_202607 | Santa Claus Is Coming To Town 1993
+193 | 30m | family-home-entertainment-a-very-mirthworm-christmas-vhs | Family Home Entertainment A Very Mirthworm Christmas VHS
+[SERIES] 187 | 20m | beauty-and-the-dog-the-enchanted-christmas-part-02-looking-for-webby | Beauty and the Dog: The Enchanted Christmas (1997 VHS)
 179 | 2h00 | a-christmas-memory-tv-movie-december-21-1997 | A Christmas Memory TV Movie December 21 1997
-179 | 25m | a-pink-christmas.-mgm.-1978.1989 | A Pink Christmas.MGM.1978.1989
-179 | 1h18 | dot-and-santa-claus-vhs-cbs-fox-video | Dot And Santa Claus VHS CBS/FOX Video Playhouse Video
-174 | 53m | a-matter-of-principle-1983 | A Matter Of Principle (1983) D.D.Teoli Jr. A.C.
-[JUNK] 170 | 12m | capture-a-4992 | TBS commercials, Christmas Eve 1990
-170 | 27m | madelines-christmas-full-1990-golden-book-video-vhs_202506 | Madeline's Christmas (Full 1990 Golden Book Video VHS)
-168 | 52m | an-irish-christmas-a-musical-celebration-1988-vhs | An Irish Christmas A Musical Celebration 1988 VHS D.D.Teoli Jr. A.C.
-168 | 36m | fisher-price-little-people-christmas-discoveries-2000-vhs-paramount-home-entertainment-reprint | Fisher Price Little People Christmas Discoveries ( 2000) VHS ( Paramount Home Entertainmen
-168 | 1h32 | nights-below-station-street-1997 | Nights Below Station Street (1997)
-168 | 48m | pikachus-summer-vacation-and-christmas-in-jura.-shogakukan.-1998 | Pikachu's Summer Vacation! And Christmas In Jura.Shogakukan.1998
+178 | 27m | madelines-christmas-full-1990-golden-book-video-vhs_202506 | Madeline's Christmas (Full 1990 Golden Book Video VHS)
+[SERIES] 176 | 50m | beauty-and-the-dragon-the-enchanted-christmas-part-01-celebrating-christmas-valkas-story | Beauty and the Dragon: The Enchanted Christmas (1997 VHS)
+176 | 1h18 | dot-and-santa-claus-vhs-cbs-fox-video | Dot And Santa Claus VHS CBS/FOX Video Playhouse Video
+175 | 25m | a-pink-christmas.-mgm.-1978.1989 | A Pink Christmas.MGM.1978.1989
+173 | 53m | a-matter-of-principle-1983 | A Matter Of Principle (1983) D.D.Teoli Jr. A.C.
+173 | 31m | vhs-the-wish-that-changed-christmas | VHS The Wish That Changed Christmas
+[SERIES] 170 | 28m | youtube-OEOnlYhlB_Y | WBBM Channel 2 - A Merry Olde Christmas (Complete Broadcast, 12/22/1984) 📺
+169 | 1h32 | nights-below-station-street-1997 | Nights Below Station Street (1997)
+[SERIES] 167 | 2h06 | BlankVHS-Disney-Pluto-Frosty-the-Snowman-Knight-Rider-mid-1980s | Blank VHS: Disney - Pluto / "Frosty the Snowman" / Knight Rider (mid-1980s)
+166 | 36m | fisher-price-little-people-christmas-discoveries-2000-vhs-paramount-home-entertainment-reprint | Fisher Price Little People Christmas Discoveries ( 2000) VHS ( Paramount Home Entertainmen
 166 | 1h02 | youtube-JLfu_LQx_s0 | WTTW Channel 11 - Kup's Show - "Crawford / A Christmas Carol" (Complete Broadcast, 12/16/1
-165 | 5m | a-christmas-story-1983-home-video-intro | A Christmas Story (1983) - Home Video Intro
+165 | 52m | an-irish-christmas-a-musical-celebration-1988-vhs | An Irish Christmas A Musical Celebration 1988 VHS D.D.Teoli Jr. A.C.
 165 | 44m | youtube-sB_iCpVIE5A | San Diego Christmas Memories 1950s-2000s
-161 | 1h36 | one-christmas-1994-1999-vhs-rip | One Christmas ( 1994) ( 1999 VHS Rip)
-[SERIES] 157 | 7m | screen-20250827-102709 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
+[SERIES] 163 | 1h36 | one-christmas-1994-1999-vhs-rip | One Christmas ( 1994) ( 1999 VHS Rip)
+161 | 29m | frosty-1999-vhs-avon-copy_202607 | Frosty 1999 VHS
+[SERIES] 160 | 5m | a-christmas-story-1983-home-video-intro | A Christmas Story (1983) - Home Video Intro
+[SERIES] 160 | 5m | km_20240804-5_720p_25f_20240804_181032 | Maisy Mouse (1999) S1 - S3:"The Christmas Tree!"
+[SERIES] 160 | 7m | screen-20250827-102709 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
+159 | 23m | frosty-2 | Frosty Returns
+153 | 1h27 | screen-two-mothertime-1997 | Screen Two - Mothertime (1997)
 [SERIES] 153 | 4m | y-2mate.com-opening-and-closing-to-ill-be-home-for-christmas-wdhe-vhs-new-zealand-2004-retail-1080p | Opening and Closing To "I'll Be Home for Christmas" (WDHE) VHS New Zealand (2004) Retail
-141 | 1h33 | the-night-they-saved-christmas-1984_202512 | The Night They Saved Christmas ( 1984)
-140 | 1h27 | screen-two-mothertime-1997 | Screen Two - Mothertime (1997)
-[JUNK] 138 | 8m | capture-a-4975 | KIMA/CBS commercials, Christmas Eve 1987 part 2
-138 | 1h12 | feeders-2-slay-bells-1998 | Feeders 2: Slay Bells (1998)
-137 | 6m | youtube-QJO8xS_z3Oo | WLS Channel 7 - AM Chicago - "Christmas Eve Show" (Excerpt, 1979)
-[JUNK] 133 | 29m | youtube-2d34uV0dqT0 | CTV (Edmonton) Ads and Commercials - December 1992
-131 | 20m | dancing-puppets-christmas | Dancing Puppets and Christmas Music (1990s) New York Public Access TV Show - Found Footage
-[SERIES] 130 | 8m | screen-20250827-103711 | Closing to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
-128 | 41m | my-movie-2_202510 | Barney: Waiting for Santa (1990) (1990 Original VHS)
-126 | 1h33 | ernest-saves-xmas-93 | Ernest Saves christmas
-[SERIES] 118 | 11m | screen-20250826-191749 | Opening to Disney Very Merry Christmas Sing Along Songs 2002 VHS
-[LONG] 117 | 6h09 | cbs-nbc-fox-vhs-rip-90-s | Cbs Nbc Fox Vhs Rip 90s
-116 | 1h59 | an-american-christmas-carol-1979-abc-broadcast-1984 | An American Christmas Carol ( 1979) NJ9 Broadcast 1984
-[JUNK] 116 | 22m | youtube-wXSEsppaFK0 | CTV CFRN Edmonton commercials, December 1996
-[JUNK] 114 | 25m | cmt-commercial-breaks-christmas-day-2013 | CMT Commercial Breaks(Christmas Day 2013)
-110 | 15m | my-craft-show-1.10 | My Craft Show - Making Christmas Cards (1990s) New York Public Access TV Show
-107 | 27m | Seg383ChristmasCollection2009TamaraLynnScottMedSif | SEG 383 Christmas Collection 2009 Tamara Lynn Scott Med Sif
-106 | 5m | 20240801_20240801_2129 | KOVR-TV Daily News Reel: December 12, 1975
-106 | 27m | flash-december-1986 | Flash! A Magazine Show For Kids (Unknown Episode, December 1986)
-105 | 43m | my-movie_202510 | Barney: Waiting for Santa (1990) (1997 Lyrick Studios VHS)
-105 | 6m | santa-aids-macys | Out In The 90s - Santa Protests in Macy's (1991) New York Public Access TV
-[JUNK] 104 | 21m | youtube-lpvx2NIuBRY | CTV CFRN Edmonton commercials, Dec. 1997
-103 | 12m | 1.-opening-to-mickeys-magical-christmas-2001-vhs | Lumiere's Magical Christmas (2001 VHS)
-[JUNK] 102 | 22m | youtube-j_jZumjG9AE | TSN Canada commercials, late Dec. 1997
-100 | 16m | ALCF_Schmidt_0001 | [Home Movie: William Schmidt Collection, circa 1959, Jim as a Baby, Minot, ND]
-98 | 1h33 | the-story-lady-vhs-feature-films-for-families | The Story Lady VHS Feature Films For Families
-95 | 8m | youtube-w6FEUbbUuvQ | WSNS Channel 44 - The Good Time Bunch Christmas Special (Part 3, 1977)
-92 | 29m | dickens-classics-1993-vhs | Dickens' Classics (1993 VHS)
-[SERIES] 91 | 11m | screen-20250825-190952 | Opening to Sonic Christmas Blast 2001 VHS
-89 | 8m | kion-and-bungas-magical-christmas-part-01-2001-vhs | Kion and Bunga's Magical Christmas
-89 | 4m | youtube-n0aFNbDthy4 | WSNS Channel 44 - The Good Time Bunch Christmas Special (Part 1, 1977)
-78 | 22m | comatx-MHParade_presented_by_H-E-B_Dallas_Cowboys_celebrities_Christmas_in_the_Park_entertainment | MHParade, presented by H-E-B, Dallas Cowboys celebrities, Christmas in the Park entertainm
-76 | 9m | youtube-XZ1uRWZtf3E | KHQ-TV Q6 Spokane ads, December 1987
-75 | 1h52 | abc-thursday-night-movie-the-night-they-saved-christmas | ABC Thursday Night Movie: The Night They Saved Christmas
-75 | 31m | fndxmas-98-video-glide-movie | Found vhs tape 1997-98
-[LONG] 71 | 3h17 | sbs-christmas-1 | SBS Christmas 1
-67 | 10m | days-before-christmas | Days Before Christmas (1992)
-65 | 55m | h-012-p | Series I--Personal--Early Life--Family Home Movies (1973-1984)
-64 | 1h49 | cleveland-memories | Cleveland Memories - 1996 WVIZ Documentary
-62 | 28m | vw-from-the-vault-112-ornament-collecting | Vast Wasteland From The Vault 112 - Ornament Collecting
-58 | 1h41 | yandere-simulator-ayano-in-1980s-twilight-christmas-v-78hjum | Yandere Simulator - Ayano in 1980s: Twilight (Christmas)
-57 | 1h11 | a-christmas-carol-1938-colorized-tnt-1990_202610 | A Christmas Carol (1938) Colorized TNT (1990 VHS)
-57 | 1h24 | mcp-122-yellow-submarine-bbc-1979 | MCP-122 - Yellow Submarine BBC Broadcast Christmas 1979 (2015)
-[LONG] 56 | 6h11 | christmas_in_washington_1989 | Christmas in Washington TV Special 1989 + Two Channel 6 Denver Pledge Drives + Show Boat
-[JUNK] 54 | 27m | youtube-xel8IUo3I7k | A-Channel Edmonton commercials, December 2000
-52 | 20m | csmha_000408 | Christmas interview at Flower View Gardens
-[JUNK] 51 | 14m | lifetime-movie-network-commercial-breaks-christmas-eve-2003 | Lifetime Movie Network Commercial Breaks(Christmas Eve 2003)
-49 | 20m | NerdlabPresentsCaesersChristmasParty | Nerdlab Presents Caesers Christmas Party
-47 | 1h23 | beyond-tomorrow-1940-vhs-mp4 | Beyond Tomorrow (1940) VHS MP4
-47 | 7m | hcgga-2021_Henry_County_Employee_Christmas | 2021 Henry County Employee Christmas
-[LONG] 46 | 6h13 | every-christmas-fam-guy-office | Merry Christmas Marathon (VHS)
-45 | 18m | dni.ncaa.CVI-SUR_R_2388-UMHB | Christmas Festival (Vol. II)
-45 | 23m | yes-virginia-there-is-a-santa-claus-1974_202608 | Yes, Virginia, There Is A Santa Claus (1974) VHS Remux
-[JUNK] 44 | 5m | meet-the-santas-on-hallmark-commercial-breaks | Meet The Santas - Hallmark Channel WOC
-43 | 1h59 | 2014_Mountain_View_Tree_Lighting | 2014 Mountain View Tree Lighting
-42 | 11m | youtube-hbkmhMohG0w | A Very Neon Retro Christmas At The Theater | Retail Archaeology
-41 | 20m | dni.ncaa.CVI-SUR_R_2387-UMHB | Christmas Festival (Vol. I)
-[JUNK] 40 | 4m | deck-the-halls-commercial-breaks | Deck The Halls (2005) Lifetime WOC
-37 | 18m | dni.ncaa.CVI-SUR_R_2390-UMHB | Christmas Festival (Vol. IV)
-35 | 7m | 1992-adverts-the-night-they-saved-xmas | 1992 Adverts The Night They Saved Xmas
-35 | 14m | my-craft-show-1.14 | My Craft Show - Gingerbread Christmas (1990s) New York Public Access TV Show
-34 | 18m | dni.ncaa.CVI-SUR_R_2389-UMHB | Christmas Festival (Vol. III)
-[LONG] 31 | 4h37 | die-hard-watchalong-w-shu-yamino-pomu-rainpuff | 【DIE HARD WATCHALONG W/ SHU YAMINO】THE MOST CHRISTMAS MOVIE【NIJISANJI EN Pomu Rainpuff】
-31 | 17m | my-craft-show-1.11 | My Craft Show - Christmas On The Farm (1990s) New York Public Access TV Show
-30 | 1h35 | christmas-without-snow-1980 | Christmas Without Snow (1980)
-[JUNK] 30 | 12m | usa-network-commercial-breaks-christmas-day-1986 | USA Network Commercial Breaks(Christmas Day 1986)
-27 | 7m | my-craft-show-1.29 | My Craft Show - Christmas Cards (1990s) New York Public Access TV Show
-24 | 10m | my-craft-show-1.12 | My Craft Show - More Christmas On The Farm (1990s) New York Public Access TV Show
-20 | 6m | itv-adverts-alf-xmas-special-1989 | ITV Adverts ALF Xmas Special (1989)
+[SERIES] 150 | 24m | cranberry-christmas-2008-720p-hdtv-dd-5.1-mpeg-2-troll-hd | Cranberry Christmas (2008 ABC Family animated Christmas special) [720p HDTV]
+142 | 1h33 | the-night-they-saved-christmas-1984_202512 | The Night They Saved Christmas ( 1984)
+[SERIES] 140 | 30m | christmas-classics-volume-2 | Christmas Classics Volume 2

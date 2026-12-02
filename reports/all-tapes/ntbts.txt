@@ -18,7 +18,7 @@
 395 | 2h06 | ntbts-e-07-the-battle-of-the-bands_202608 | Nirvana The Band The Show WEBSERIES
 192 | 8m | spautx-SXSW_2023_BlackBerry_Red_Carpet_Premiere | SXSW 2023 - 'BlackBerry' Red Carpet Premiere
 [SHORT] 191 | 1m | turner_video_7248 | Operation Avalanche
-[SHORT] 172 | 3m | blackberry-press-materials | BlackBerry 🍁 Press Materials [View File List]
+[SERIES,SHORT] 172 | 3m | blackberry-press-materials | BlackBerry 🍁 Press Materials [View File List]
 153 | 56m | jay-baruchel-glenn-howerton-matt-johnson-blackberry-talks-at-google | Jay Baruchel, Glenn Howerton & Matt Johnson ｜ Blackberry ｜ Talks at Google
 128 | 29m | black-berry-director-matt-johnson-tells-us-what-happens-when-an-outsider-filmmaker-goes-mainstream | BlackBerry Director Matt Johnson Tells Us What Happens When An Outsider Filmmaker Goes Mai
 125 | 39m | ccff-2023-matt-johnson-q-a-for-blackberry | CCFF 2023 - Matt Johnson Q&A for "Blackberry"
@@ -26,5 +26,5 @@
 [SHORT] 79 | 3m | ntbts-the-banner-vfx-breakdown | NTBTS The Banner VFX Breakdown
 [SHORT] 49 | 2m | youtube-B_qnI1WrlnU | Update Day - Nirvana The Band The Show
 20 | 9m | nirvanna-the-band-on-mega-64-expo-2023-live | Nirvanna The Band On Mega 64 Expo 2023 Live
-12 | 5m | ntbtstmbts01 | ntbtstmtbts01
+[SERIES] 12 | 5m | ntbtstmbts01 | ntbtstmtbts01
 0 | 16m | matt-and-jay-play-video-games-ca.-2008 | NTBTS: Matt and Jay Play Video Games (ca. 2008)

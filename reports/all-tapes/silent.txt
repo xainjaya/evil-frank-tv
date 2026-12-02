@@ -1,8 +1,7 @@
-# Ch 37 Silent Film, Serials & Shorts (silent): 571 tapes
+# Ch 37 Silent Film, Serials & Shorts (silent): 570 tapes
 # [flags] views | length | archive id | title
 508880 | 20m | CC_1916_10_02_ThePawnshop | Charlie Chaplin's " The Pawnshop"
 428334 | 20m | CC_1916_09_04_TheCount | Charlie Chaplin's "The Count"
-411212 | 1m | JaneyReynolds | Janey Reynolds!!!
 388215 | 19m | CC_1916_05_15_TheFloorwalker | Charlie Chaplin's "The Floorwalker"
 375878 | 19m | CC_1916_12_04_TheRink | Charlie Chaplin's "The Rink"
 361620 | 7m | DaffyDuckAndTheDinosaur1939 | Merrie Melodies - Daffy Duck And The Dinosaur (1939)
@@ -12,7 +11,6 @@
 [JUNK] 342549 | 2m | VintageStripper_831 | vintage stripper
 337500 | 13m | CC_1914_08_31_TheGoodforNothing | Charlie Chaplin's "The Good For Nothing"
 336796 | 16m | disorder_in_the_court | Disorder in the Court
-317674 | 27m | RenatZarbailovMyLoveEpisode1 | My Love (Episode 1)
 315678 | 12m | CC_1914_08_13_CharliesRecreation | Charlie Chaplin's "Charlie's Recreation"
 314097 | 5m | CC_1914_02_07_KidsAutoRaceAtVenice | Charlie Chaplin's "Kids Auto Race At Venice"
 310053 | 16m | sing_a_song_of_six_pants | Sing A Song of Six Pants
@@ -86,8 +84,6 @@
 109152 | 9m | war_babies | War Babies
 108752 | 2h49 | walt-disneys-silly-symphonies-the-complete-collection-1929-39 | Walt Disney's Silly Symphonies - The Complete Collection (1929-39)
 107620 | 39m | MudandSand | Mud and Sand
-105148 | 31m | RenatZarbailovMyLoveEpisode6 | My Love (Episode 6)
-104396 | 30m | OperationTEAPOT_MilitaryEffectsStudies1955 | Operation TEAPOT Military Effects Studies
 [JUNK] 103779 | 4m | VintageStripper_190 | vintage stripper june palmer
 102931 | 5m | OlgasHouseOfShame-BestScenesPart2 | Olga's House of Shame - best scenes, part 2
 102559 | 1m | BlondeBeauty | Blonde Beauty
@@ -97,7 +93,6 @@
 [JUNK] 99838 | 3m | 1960sBondage-abductionFetishStagFilm2 | 1960s Bondage-abduction fetish stag film #2
 99024 | 2m | Vintage60sBeauty | Vintage 60s Beauty
 98330 | 10m | YosemiteWonders | Yosemite Wonders
-97936 | 31m | RenatZarbailovMyLoveEpisode2 | My Love (Episode 2)
 93961 | 2m | MotelConfidential1967ExploitationRoughieScene | Motel Confidential (1967) exploitation roughie scene
 93921 | 18m | flash_gordon1 | Flash Gordon Conquers the Universe
 92905 | 2h36 | The_Four_Horsemen_of_the_Apocalypse | The Four Horsemen of the Apocalypse
@@ -140,8 +135,6 @@
 74440 | 19m | CC_1916_11_13_BehindtheScreen | Charlie Chaplin's "Behind The Screen"
 [JUNK] 74214 | 2m | StripperJackieParker-LadderStrip | Stripper Jackie Parker - Ladder Strip
 73940 | 25m | captain_america_ep1 | Captain America: Chapter 1 - The Purple Death
-73351 | 46m | his_first_flame | His First Flame
-73128 | 1h20 | speak_easily | Speak Easily
 73110 | 3h36 | TheAdventuresOfCaptainMarvelSerial194112Chapters | The Adventures of Captain Marvel Serial (1941) 12 Chapters
 71958 | 31m | LesVampires1915DirectedByLouisFeuillade | Les Vampires (1915) directed by Louis Feuillade
 71256 | 36m | 100SecondFilmFestival | 100 Second Film Festival
@@ -159,7 +152,7 @@
 68540 | 2m | StripQueen_624 | Strip Queen
 67946 | 3m | The_Haunted_Castle_1896 | The Haunted Castle
 67648 | 19m | ShrimpsForADay1934 | Shrimps for a Day (1934)
-67544 | 3m | silent-weibliche-assentierung-aka-female-conscripts | Weibliche Assentierung AKA Female Conscripts
+[JUNK] 67544 | 3m | silent-weibliche-assentierung-aka-female-conscripts | Weibliche Assentierung AKA Female Conscripts
 67000 | 26m | OperationHARDTACK_BasicEffectsStructuresandMateriel1958 | OperationHARDTACK Basic Effects Structures and Materiel
 [JUNK] 66907 | 2m | Stripper-DancerKalantan | Stripper - Dancer Kalantan
 [JUNK] 66716 | 4m | 1960sFetishStagFilm-BlackMistressSpankingTwoWhiteGirls | 1960s Fetish Stag Film - black mistress spanking two white girls
@@ -277,7 +270,6 @@
 43449 | 33m | EdisonMotionPicturesCollectionPartOne1891-1898 | Edison Motion Pictures Collection Part One 1891-1898
 43264 | 1h40 | THEHUNCHBACKOFNOTREDAME1923LonChaneyPatsyRuthMiller | THE HUNCHBACK OF NOTRE DAME ( 1923) Lon Chaney
 43066 | 26m | TheBoat | The Boat
-42879 | 1h12 | thegoddess | The Goddess - 神女
 42767 | 2m | LeMonstre | Le Monstre
 42704 | 1h09 | STEAMBOATBILLJR.1928BusterKeaton | STEAMBOAT BILL, JR. ( 1928) Buster Keaton
 42675 | 9m | CC_1914_06_13_MabelsBusyDay | Charlie Chaplin's "Mabel's Busy Day"
@@ -372,7 +364,6 @@
 29773 | 15m | captain_america_ep2 | Captain America: Chapter 2 - Mechanical Executioner
 29709 | 9m | duck_and_cover_ipod | Duck and Cover
 29657 | 16m | the_return_of_chandu_chapter_5 | The Return of Chandu - Chapter 5
-29585 | 30m | RenatZarbailovMyLoveEpisode4 | My Love (Episode 4)
 29399 | 16m | the_return_of_chandu_chapter_6 | The Return of Chandu - Chapter 6
 29396 | 5m | constafghan2003 | Afghanistan - Women and the constitution
 29284 | 16m | the_return_of_chandu_chapter_9 | The Return of Chandu - Chapter 9
@@ -453,7 +444,7 @@
 24016 | 28m | Samogonshiki | Samogonshiki
 23999 | 2m | LesKirikiAcrobatesJaponais | Les Kiriki Acrobates Japonais
 23974 | 3m | LesLunatiques | Les Lunatiques
-23857 | 2m | silent-sklavenmarkt-aka-the-slave-market | Sklavenmarkt AKA The Slave Market
+[JUNK] 23857 | 2m | silent-sklavenmarkt-aka-the-slave-market | Sklavenmarkt AKA The Slave Market
 23741 | 34m | flash_gordon5 | Flash Gordon Conquers the Universe: Chapter 5
 23736 | 21m | DiscoveringElectronicMusic | Discovering Electronic Music
 23732 | 18m | phantom_empire_chapter_12 | Phantom Empire - Chapter 12: End of Murania
@@ -498,7 +489,6 @@
 [JUNK] 21814 | 10m | SexLifeOfAPolyp | Sex Life Of A Polyp
 21659 | 2h02 | MyMovie_20180328 | "Scaramouche" (1923) director Rex Ingram starring Ramon Novarro
 21539 | 15m | captain_america_ep8 | Captain America: Chapter 8 - Cremation in the Clouds
-21525 | 14h51 | china-communist-history | China: Communist History through Film
 21513 | 1h25 | TheBat1926WithSoundtrack | The Bat (1926) with soundtrack
 21513 | 18m | burn_em_up_barnes_8 | Burn Em' Up Barnes: Chapter 8 - The Death Crash
 21513 | 14m | flash_gordon4 | Flash Gordon Conquers the Universe: Chapter 4
@@ -571,3 +561,12 @@
 18421 | 1h57 | TessOfTheStormCountry | "Tess of the Storm Country" (1922) director John S. Robertson with Mary Pickford
 18407 | 21m | Industrial_Britain | Industrial Britain
 18358 | 16m | 12TheMusketeersOfPigAlley | "The Musketeers Of Pig Alley" (1912) director D. W. Griffith, cinematographer Billy Bitzer
+18317 | 1h25 | BusterKeatonsShorts2 | Buster Keatons Shorts 2
+18309 | 20m | vanishing_shadow_ep6 | The Vanishing Shadow: Chapter 6 - Chain Lightning
+18235 | 14m | D.w.Griffith-ACornerInWheat1909 | D.W. Griffith - A Corner in Wheat (1909)
+18205 | 21m | LittleRascalsInLittleDaddy | Little Rascals in Little Daddy
+18183 | 26m | radarmen9 | Radar Men From the Moon - Chapter 9: Battle in the Stratosphere
+18181 | 58m | The_Cheat | The Cheat
+18166 | 4m | dog_factory_1904 | The Dog Factory
+18136 | 1h56 | TheHunchbackOfNotreDame1923_201312 | "The Hunchback of Notre Dame" (1923) starring Lon Chaney and Patsy Ruth Miller
+18075 | 23m | CharlieChaplinsTheCure1917 | Charlie Chaplin's "The Cure" (1917)

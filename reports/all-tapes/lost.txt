@@ -1,19 +1,18 @@
-# Ch 172 Lost Media (lost): 456 tapes
+# Ch 162 Lost Media (lost): 456 tapes
 # [flags] views | length | archive id | title
 [LONG] 75887 | 8h17 | TheXsNearlyComplete | The X's
 [LONG] 13144 | 17h25 | mortdowneyjrcollection | The Morton Downey Jr Show
+[LONG] 12812 | 3h32 | nick-tape-2003 | Sold As Blank Nickelodeon VHS Tape 2003 (SpongeBob Lost Episode)
 [LONG] 12040 | 3h05 | nomaple | The @nomaple Video Archive
 [LONG] 11841 | 9h12 | foxs-peter-pan-the-pirates-episode-38-ages-of-pan-part-2 | Fox's Peter Pan & the Pirates
 11774 | 37m | eco-you-and-simon-too | Eco, You And Simon, Too!
-11577 | 35m | youtube-89-0gTuomuY | Always ft. Yuriko Sakuma G-Works 2003 HD [Smuggler VHS Rip #2]
 10735 | 11m | the-wiggles-series-5-episode-52-sprout-broadcast | The Wiggles (Series 5 Episode 52) (Sprout Broadcast)
+9543 | 23m | youtube-QyyqMt1k5M4 | O Canada - Full Episode (Cartoon Network, 2002)
 [LONG] 9225 | 27h13 | ito-junji-stuff-4 | Ito Junji Stuff 2
 9197 | 11m | the-wiggles-series-5-episode-18-sprout-broadcast | The Wiggles (Series 5 Episode 18) (Sprout Broadcast)
-[LONG] 8345 | 10h48 | gw-24-whos-who-pt-2-lilazn | Ghostwriter
 8329 | 12m | the-wiggles-series-1-episode-5-number-one-is-fun-sprout-broadcast | The Wiggles Series 1, Episode 5 Number One Is Fun! (Sprout Broadcast)
 8246 | 11m | the-wiggles-series-2-episode-3-1-2-3-4-sprout-broadcast | The Wiggles Series 2, Episode 3 1, 2, 3, 4! (Sprout Broadcast)
 7238 | 10m | the-wiggles-series-5-episode-10-wiggly-windinator-incomplete-sprout-broadcast | The Wiggles Series 5, Episode 10 Wiggly Windinator (incomplete, Sprout Broadcast)
-7072 | 45m | youtube-re0lXX-peuA | Best of TBS 2002! ft. Ami Nakagawa HD [Smuggler VHS Rip #3]
 6868 | 28m | 9convert.com-13-dance-of-the-sugar-cluck-chica-sprout-broadcast-2014-sprout-merry-movies-v-720-p | Dance Of The Sugar Cluck Chica Sprout Airing December 14, 2013
 6682 | 24m | the-wiggles-sprout-on-demand-2012-storybooks-the-alphabet | The Wiggles (Sprout On Demand, 2012) Storybooks & The Alphabet (RARE)
 [SERIES,LONG] 6507 | 9h11 | greetingsfromtucson | "Greetings from Tucson" (Full 2002 WB series) [HEVC.x265]
@@ -21,24 +20,28 @@
 5964 | 1h44 | midori-1996_202403 | Midori 物陰に足拍子 より　ＭＩＤＯＲＩ ( 1996)
 5918 | 10m | the-wiggles-series-3-episode-26-by-the-sea-sprout-broadcast | The Wiggles Series 3, Episode 26 By The Sea (Sprout Broadcast)
 [LONG] 5634 | 9h51 | robokko-beeton-TV | Robokko Beeton [ろぼっ子ビートン] Incomplete
+5317 | 45m | the-disastrous-search-for-me-and-my-friends-backyardigans-pilot | LSuperSonicQ: The Disastrous Search for Me and My Friends (Backyardigans Pilot)
 5299 | 11m | the-wiggles-series-6-episode-28-the-five-senses-sprout-broadcast | The Wiggles Series 6, Episode 28 The Five Senses (Sprout Broadcast)
 5124 | 2h36 | creepy-crawlers-ep-6 | Creepy Crawlers
 5022 | 1h22 | night-force | Nightforce (1987) full lost action movie
 5011 | 10m | the-wiggles-series-5-episode-49-animal-charades-sprout-broadcast | The Wiggles Series 5, Episode 49 Animal Charades (Sprout Broadcast)
 4944 | 11m | the-wiggles-series-5-episode-27-pirate-dancing-sprout-broadcast | The Wiggles Series 5, Episode 27 Pirate Dancing (Sprout Broadcast)
+[SERIES] 4901 | 25m | buzz-lightyear-of-star-command-planet-of-the-lost-2003-vhs | Buzz Lightyear of Star Command: Planet of the Lost (Episode Sampler) (2003 VHS)
 4827 | 47m | on-the-air-season-1 | ON THE AIR Season 1
 4762 | 11m | the-wiggles-series-5-episode-15-pirate-radio-sprout-broadcast | The Wiggles Series 5, Episode 15 Pirate Radio (Sprout Broadcast)
 4755 | 12m | the-wiggles-series-1-episode-13-wiggly-walking-sprout-broadcast | The Wiggles Series 1, Episode 13 Wiggly Walking (Sprout Broadcast)
 4720 | 10m | the-wiggles-series-5-episode-47-baby-freshwater-crocodile-sprout-broadcast | The Wiggles Series 5, Episode 47 Baby Freshwater Crocodile (Sprout Broadcast)
 4401 | 35m | tim-burtons-hansel-gretel-pro-copy | Tim Burton's Hansel & Gretel (Professional Copy)
 4392 | 1h52 | kewlopolis-sushi-pack-2007 | Kewlopolis Sushi Pack 2007
+4264 | 50m | inkpaint50sdonaldlost | Ink & Paint Club - 50's Donald (Lost Episode)
 4247 | 1h11 | takealook | Meet The Parents ( 1992)
-[LONG] 4245 | 5h48 | the-littlest-pet-shop-e-16-for-the-love-of-lovas-obedience-school | Littlest Pet Shop (1995)
 [LONG] 3989 | 17h51 | honey-i-shrunk-the-kids_tv-show | Honey, I Shrunk the Kids: The TV Show (1997-2000)
 3981 | 4m | the-wiggles-series-5-episode-52-fun-at-the-beach-last-4-minutes-sprout-broadcast | The Wiggles Series 5, Episode 52 Fun At The Beach (last 4 Minutes, Sprout Broadcast)
 3978 | 21m | win-20211127-04-43-55-pro-trim | Zoom 2004 KERA
+3773 | 1h21 | mask-the-movie-1989-uk-vhs_202412 | M.A.S.K. The Movie
 3754 | 1h29 | doctor-who-the-movie-30-fps | Doctor Who The Movie ( 1996) 30 FPS - May 14th 1996 American Premier On Fox Movie Night
 3668 | 4m | the-wiggles-series-1-episode-4-the-moon-and-stars-last-4-minutes-sprout-broadcast | The Wiggles Series 1, Episode 4 The Moon And Stars (last 4 Minutes, Sprout Broadcast)
+[LONG] 3616 | 7h38 | todos-los-videos-del-canal-by-geremi-xd | todos los videos del canal ByGeremiXD
 3482 | 12m | MoralOrelAbstinence | Moral Orel - Abstinence
 [LONG] 3481 | 4h31 | bureau-of-alien-detectors-e-12-gifted | Bureau Of Alien Detectors
 3475 | 2h53 | doraemon-80s-chinesedub | Doraemon 80s Mandarin Chinese Dub Collection
@@ -46,8 +49,10 @@
 [LONG] 3346 | 5h13 | 06.-cat-man-meets-the-poochquin | The Secret Lives of Waldo Kitty
 3340 | 46m | rickys-room-little-ones-far-away-friend | Ricky's Room Little Ones\ Far Away Friend
 3292 | 1h54 | russian-lord-of-the-rings-7680x-4320-prob-3 | Khraniteli
-3290 | 51m | videohighvol.1 | Video High Vol. 1
+[SERIES] 3290 | 51m | videohighvol.1 | Video High Vol. 1
+3254 | 23m | riders-in-the-sky-06-sourdoughs-surprise | Riders In The Sky (1991) Episode 6: Sourdough's Surprise
 [LONG] 3231 | 8h14 | phdbrazilbroadcast | Playhouse Disney Brazil broadcast - year unknown
+3226 | 21m | ClassOf3000S2E13 | Class of 3000 Season 2 Episode 13 - Vote Sunny (English)
 [SERIES,LONG] 3207 | 9h21 | ep17_20250627 | The Wacky World of Tex Avery - Full Series
 3128 | 49m | 1982-02-13-a-disney-valentine | A Disney Valentine - February 13, 1982 - Walt Disney CBS Version
 [LONG] 3092 | 9h05 | sky-dancers-ep.-08-troublemakers | Sky Dancers
@@ -65,6 +70,7 @@
 2221 | 34m | you-cut-20221007-222153415 | PBS Kids Sprout - Bob The Builder/Chloe's Closet (From 2011)
 2144 | 1h38 | casper-audio-catala | Casper and Friends (Catalan dub, 1992)
 2113 | 1h33 | dkd-1995 | Das Duell II (1995)
+2043 | 1h30 | 1986-jem-truly-outrageous | Jem: Truly Outrageous!
 2003 | 50m | polly-pocket-lunar-eclipse-n-2-cool-at-the-pocket-plaza-2004-2005 | Polly Pocket: Lunar Eclipse + 2 Cool At The Pocket Plaza
 1952 | 29m | sesame-street-cookie-monsters-best-bites-1995-vhs | Sesame Street Cookie Monster's Best Bites 1995 VHS
 1925 | 23m | you-cut-20221009-220328922 | PBS Kids Sprout - Thomas & Friends/Chloe's Closet (From 2011)
@@ -79,13 +85,16 @@
 [SERIES,LONG] 1755 | 4h59 | nukie-laserdisc | Nukie (1987) LaserDisc
 [JUNK] 1724 | 29m | az_recorder_20230501_195714 | Gabby Dollhouse Nick Jr. Full Programming (with commercials)
 1721 | 24m | sakura-wars-tv-ep9-alternate-cut | Sakura Wars TV - EP9 Alternate Cut
+1695 | 24m | all.-that.-s-02-e-03.218.-da.-brat.-vhs-rip.-aac.-2.0.-h.-264-neek | All That Season 2 Episode 3
 1659 | 50m | badapplequbo | QUBO NBC Larry-Boy and the Bad Apple 2-Parter (Both Episodes)
 [SERIES,LONG] 1617 | 10h22 | the-rousters-1983 | The Rousters (1983) Complete Series
-1583 | 23m | hit-man-february-7-1983 | Hit Man (February 7, 1983)
+1596 | 24m | all.-that.-s-02-e-16.231.-terry.-ellis.-vhs-rip.-aac.-2.0.-h.-264-bertie-at | All That Season 2 Episode 16
 1565 | 21m | vhs-rickys-room-treasure-hunt-lost-media | Ricky's Room - Episode 25 - Treasure Hunt - LOST MEDIA
 1552 | 48m | kangaroddy | Adventures with Kanga Roddy (1998-2000)
 1545 | 44m | bdaman_ep2_id | B-Daman Bakugaiden Episode 2 (Indonesian dub, TV/bootleg VCD rip)
 1525 | 57m | stone-age-adult-parody-1990 | Lоѕ Ріnјаріеdrаѕ (1990) VНЅRір Раrоdу
+[SERIES] 1507 | 29m | super-sloppy-double-dare-valentine-special-master-tape | Super Sloppy Double Dare - Valentine Special (Master Tape)
+1498 | 46m | abtal-allyzr-alhlk-alaol | [VHS RAW] The Bots Master (RARE VENUS ARABIC DUB)
 1475 | 28m | joy-junction-courage | Joy Junction Courage
 1465 | 1h35 | hidden-treasure-of-the-mississippi-2008 | Hidden Treasure Of The Mississippi (2008)
 1433 | 48m | transmision-de-mtv | LA LEY MTV UNPLUGGED-VCR ORIGINAL CONSOLE AUDIO (vhs no1)
@@ -94,8 +103,12 @@
 1377 | 40m | FreakyStoriesPickledBrains | Freaky Stories Pickled Brains
 [SERIES] 1362 | 1h08 | 1-scorch-pilot-ep.-1-part-1 | Scorch Dragon Sitcom 1/2 complete series
 1359 | 29m | 9convert.com-barney-friends-this-way-in-this-way-out-pbs-kids-on-demand-version-2005-v-720-p | Sold Blank Recorded VHS - PBS Kids On Demand (2005)
+1340 | 1h37 | la-suburban-rosita-pelicula-completa | La Suburban Rosita(2002)
+1323 | 24m | all.-that.-s-02-e-11.226.-xscape.-vhs-rip.-aac.-2.0.-h.-264-clerk-37-at | All That Season 2 Episode 11
 1306 | 56m | MumfieStarAttractionNorsk | Britt Allcroft's Magic Adventures of Mumfie - Mumfie Og Sirkusstjernen (2002 Norwegian VHS
+1294 | 24m | all.-that.-s-03-e-17.354.-monica.-vhs-rip-xvi-d-all-that-123456 | All That Season 3 Episode 18
 1276 | 30m | an-everyday-miracle-1981x-264-aac-2k-16mm-skinnyv | An Everyday Miracle (1981) 16mm 2K Frame-by-Frame transfer - Narrated by David Attenboroug
+1272 | 24m | all.-that.-s-02-e-06.221.-the.-twinz.-vhs-rip.-aac.-2.0.-h.-264-bertie-at | All That Season 2 Episode 6
 1257 | 25m | GNS-Gift-Giving | PBS Kids Sprout The Good Night Show "Gift Giving" (Full Episode)
 [LONG] 1244 | 9h03 | princess-gwenevere-and-the-jewel-riders-s-1-e-09-home-sweet-heart-stone | Princess Gwenevere and the Jewel Riders
 [LONG] 1236 | 10h05 | 2x-02-el-jutge | Lucky Luke (Valencian dub, 1995)
@@ -103,12 +116,18 @@
 1199 | 12m | you-cut-20230405-012643500 | Astroblast Sing Along To the Bouncing Monkey (Sprout On Demand) (November 28, 2016)
 [LONG] 1198 | 3h17 | the-kevin-bishop-show-series-1-2007-2008 | The Kevin Bishop Show - Series 1 (2007 - 2008)
 [SERIES,LONG] 1194 | 5h30 | valt-s3-english | Valt the Wonder Deer - Season 3 English 1080p
+1190 | 1h31 | narcos-gay-2002-pelicula-completa | Narcos Gay ( 2002)
+1182 | 2h15 | mary-kate-and-ashley-que-divertida-es-la-neu-babala-valencia-catala | Mary-Kate and Ashley in Action! (Valencian dub, 2009)
+1182 | 4m | youtube-w-qcpexq4VU | INVADER ZIM LOST EPISODE (RARE!!!)
 [LONG] 1153 | 4h41 | lights-camera-action-wiggles-11-minute-versions-handbrake | The Wiggles: TV Series 3 – Lights, Camera, Action, Wiggles! [11-minute versions]
 1137 | 21m | youtube-KqVMhg_uV6o | Cap'n O. G. Readmore's Jack & The Beanstalk (Rare 1985 ABC Weekend Specials Episode) (FOUN
 1121 | 28m | unknown-dumbos-circus-episode | Unknown Dumbo's Circus Episode
+1107 | 24m | all.-that.-s-02-e-10.225.-christmas.-run.-dmc.-vhs-rip.-aac.-2.0.-h.-264-sketch.the.-cow-at | All That Season 2 Episode 10
+1083 | 49m | ghosts-for-sale-cheap | The Edison Twins (1984) Ghosts For Sale -- Cheap Halloween Episode & How to Haunt a House 
 1075 | 2h03 | mulholland-drive-tv-pilot-compressedd | Mulholland Drive Tv Pilot, + Partially Lost On-Set Interviews with David Lynch, Laura Harr
 1071 | 1h30 | blair-witch-2-book-of-shadows-the-berlinger-cut | Blair Witch 2 - Book of Shadows (Joe Berlinger Extended Cut)
 1070 | 1h07 | im_done_1975_20240522 | I'm Done (1975)
+1037 | 24m | all.-that.-s-02-e-07.222.-monteco.-vhs-rip.-aac.-2.0.-h.-264-nashville-vhs-at | All That Season 2 Episode 7
 [LONG] 1028 | 4h03 | ghost-and-pals-marz-mitzi-video-archive | GHOST and PALS - Video Archive
 1026 | 2h10 | the-83rd-annual-macys-thanksgiving-day-parade | The 83rd Annual Macy's Thanksgiving Day Parade (2009)
 1006 | 29m | cosmiccafe | Songs From the Cosmic Cafe - Larry-Boy and 3-2-1 Penguins Adventures Qubo NBC Exclusive
@@ -120,22 +139,25 @@
 [JUNK] 963 | 13m | 1989-august-nbc-dance-tv-movie | 15 Minutes of Awesome 80's Commercials (August, 1989) [NBC]
 963 | 1h28 | sakagami-shinobu-1-00.00.00.000-01.28.00.857 | Heavenly Warrior Fantasy Legend - Lemuria's Conspiracy Sakagami Shinobu
 962 | 2h57 | titch-espanol-latino | Titch (ESP. LAT)
+949 | 2h46 | les-tortugues-ninja-4x-09-el-planeta-de-les-tortugues | Les tortugues mutants (Valencian dub, 1989)
 934 | 54m | three-little-ghosts-afraid-of-the-dark_202203 | Three Little Ghosts - Afraid Of The Dark
 913 | 18m | jin-dan-jun-mvp-1997 | Jin Dan Jun RCTI 1997
 886 | 2h20 | tomato-twins-basma | Tomato Twins Episodes (Arabic, Islamic Dub)
 863 | 23m | AmericasMostWantedLadyKiller | America's Most Wanted - Lady Killer: The Most Wanted Man in America
 863 | 24m | on-the-air-series-1 | ON THE AIR Season 1 David Lynch Mark Frost
+847 | 24m | all.-that.-s-02-e-14.229.-deborah.-cox.-vhs-rip.-aac.-2.0.-h.-264-meredith-vintage-at | All That Season 2 Episode 14
 843 | 4m | vlc-record-2023-05-11-18h-53m-52s-october-2000-mixtape.mpg | (LOST MEDIA) The Bob Clampett Show Episode 10
 839 | 2h11 | bob-patterson | Bob Patterson
 813 | 40m | Toonsylvania-01-x-02-blind-date-of-frankenstein | Toonsylvania - 01x02 Blind Date Of Frankenstein
 802 | 1h19 | perlen-fur-die-saue-1991 | Perlen für die Säue (1991)
 [LONG] 801 | 9h29 | 1x-01-pilot-en-valencia | Denver, the Last Dinosaur (Valencian dub, 1998)
 797 | 1h07 | KayOBrien-10-2-1986 | Kay O' Brien S1E2 - October 2, 1986 (W/O/C)
-789 | 8m | youtube-bsCN0Yx2Vbs | The most overused game graphic you never noticed | Texture Archaeology
 788 | 33m | youtube-XyGfxCxnZW0 | Early CGI Was Horrifying
 779 | 24m | compressed-sunny-pig | "Sunny Pig" Alternate English Dubbed A.K.A "Tokyo Pig"
 [LONG] 760 | 9h15 | micronauts-s-01-e-01-strangers-on-a-space-bridge | Micronauts (2019-2020)
 743 | 1h02 | ecrivain-d-o | "Écrivain D' O" (Pola Rapaport, VF)
+737 | 24m | all.-that.-s-02-e-20.235.-iv.-xample.-vhs-rip.-aac.-2.0.-h.-264-racelympics-at | All That Season 2 Episode 20
+[SERIES,LONG] 735 | 8h23 | anime-en-valencia-pokemon-dvdrip-dual-255 | Pokémon (Valencian dub, 2008)
 733 | 1h55 | playing-with-fire-upgrade | Playing With Fire (1985) Gary Coleman W.O.C (upgrade)
 729 | 46m | Mujer_Casos_De_La_Vida_Real_-_La_Ciudad_De_Las_Muertas_2002 | Mujer Casos De La Vida Real: La Ciudad De Las Muertas (2002)
 727 | 45m | els-teletubbies-1 | Els teletubbies (Valencian dub)
@@ -143,6 +165,8 @@
 725 | 2h55 | 11-a-cancao-de-sonic | As Aventuras de Sonic The Hedgehog (Episódios dos VHS)
 718 | 25m | Toonsylvania-01-x-03-love-potion-number-nein-incomplete | Toonsylvania - 01x03 Love Potion Number Nein [Incomplete]
 713 | 23m | cyan6000episode1 | Cy An 6000 Episode 1
+701 | 1h25 | anime-en-valencia-doraemon-i-el-mon-magic-de-les-aus-tv-rip | Doraemon: Nobita and the Winged Braves (Valencian dub, 2010)
+[LONG] 696 | 4h13 | estrellas-de-space-jam | Estrellas de Space Jam - VHS Español Latino
 688 | 19m | Toonsylvania-02-x-06-for-your-info-mation | Toonsylvania 02x06 For Your Info Mation
 684 | 21m | a_20220426 | こてんぐテン丸（人形回) Bemu Bemu Hunter Kotengu Tenmaru
 681 | 17m | mtvludacris | MTV's Ludacris undercover (Spring break, 2002)
@@ -152,13 +176,14 @@
 659 | 27m | cyboars-a-hit-in-the-making | Cyboars: A Hit In The Making (1997) VHS
 [LONG] 658 | 10h00 | mr-bogus-almost-complete | Mr. Bogus (1991) - 42 of 43 episodes in English
 652 | 25m | ralphs-rival | Three's Company - Ralph's Rival - Unedited Episode Restored
+[LONG] 649 | 7h22 | granzort-episodio-32-en-valenciano-288p-30fps-h-264-96kbit-aac | Madö King Granzört (Valencian dub, 1993)
 649 | 29m | monster-mania_series | Monster Mania
 648 | 2h36 | i-shine-knect-season-1-episode-1 | I Shine Knect Season 1 Episodes
 [LONG] 644 | 5h32 | 37-crocket-pudding-torna-a-trair-nos | Croket! (Valencian dub, 2011)
 637 | 2h58 | goodbye-uncle-tom-ext-complete-3hr-gualtiero-jacopetti-franco-prosperi-1971 | Goodbye, Uncle Tom (Extended 3hr) ( Gualtiero Jacopetti, Franco Prosperi, 1971)
 635 | 45m | lps-vol-8 | Littlest Pet Shop (1995) Vol 8 Vhs Recording
 635 | 51m | vhs-tv-muchmusic-fromage | VHS TV - MuchMusic - Fromage '97
-635 | 11m | you-cut-20230309-180014495 | Babyfirst Bob The Builder (2/10/2023)
+[LONG] 629 | 8h29 | shin-chan-ita-primo-ciclo | Shin Chan primo ciclo mediaset (episodi mancanti)
 628 | 34m | undersuspicion-s1e14 | Under Suspicion S 1e 14 A Haunting Case
 626 | 2h40 | titch-s1-97-eng | Titch (1997)
 623 | 1h35 | addio-onkel-tom-vmp | Weißer Teufel, Schwarze Hölle - Goodbye Uncle Tom (1971) [VMP Video Medien Pool Version]
@@ -169,6 +194,7 @@
 595 | 22m | vor-tech-undercover-conversion-squad-fallen-angel-part-2 | Vor-Tech: Undercover Conversion Squad: Fallen Angel: Part 2
 591 | 1h27 | talktalktalksdoc | Talk Talk Talks V 2
 [JUNK] 583 | 1h58 | kidsdayoff1993 | Kids Day Off 1993 (With Original Commercials) (WOC)
+576 | 7m | abertura-do-vhs-disney-o-natal-dos-muppets-vhs-1994-lost-media-cancelado | Abertura do VHS Disney e Jim Henson - O Conto de Natal dos Muppets (VHS) (1994) (Dublado e
 [SERIES,LONG] 571 | 5h43 | fripe-et-pouille-1990-s-00-e-01-pouille-chez-la-voyante-webdl.-480p.-aac.x-264-lmq | Fripe et Pouille - S01-S03 [SDTV-480p.AAC.x264]-LMQ
 [SERIES] 549 | 5m | ben-stiller-s-screen-test-from-encino-man-480p-25fps-vp-9-128kbit-aac | BEN STILLER' S SCREEN TEST FROM ENCINO MAN
 [SERIES] 544 | 1h01 | my-hunt-for-a-nearly-lost-90s-anime-1080p-30fps-vp-9-128kbit-aac | My Hunt For A Nearly Lost 90s Anime
@@ -192,7 +218,9 @@
 479 | 27m | youtube-WOfMcYYGrmE | Late 80's MTV and Night Flight hoopla
 [LONG] 473 | 4h03 | gabriels-fire-ep-01-pilot | Gabriel's Fire (1990 TV Series) ALL EXISTING EPISODES
 473 | 45m | lps-vol-12 | Littlest Pet Shop (1995) Vol 12 Vhs Recording
+[SERIES] 468 | 1h22 | KNT-Thai-EPs-1-4-VHS | Kyatto Ninden Teyandee (Thai dub) - Episodes 1 - 4 (VHS Rip, RARE)
 461 | 46m | disneys-fluppy-dogs-1986_202603 | Fluppy Dogs
+[SERIES,LONG] 460 | 8h42 | mary-kate-i-ashley-en-accio-disc-1-01-18 | Mary-Kate and Ashley in Action! (Valencian dub, DVD version)
 460 | 1h14 | oliver-company-from-secam_202511 | OLIVER & Company [Oliver Et Compagnie] (1997 France VHS)
 457 | 1h56 | 1990-1118-tv-abc-ny-wabc-it-pt-1 | Stephen King's IT • Part 1 (VHS Recording, W/O/C, November 18, 1990)
 454 | 1h28 | agusti-n-bernal-el-guarura-1995 | El Guarura (1995)
@@ -220,25 +248,31 @@
 392 | 23m | youtube-OUbOEsOquu0 | Episodio perdido de El Chavo del 8 "Goteras en Casa de Don Ramon 1974"
 390 | 15m | desenhos_202605 | DESENHOS LOST MEDIA
 390 | 45m | lps-vol-9 | Littlest Pet Shop (1995) Vol 9 Vhs Recording
+390 | 50m | padrins-ma-gics-1x-05-anime-en-valencia | The Fairly OddParents (Valencian dub, 2012)
 386 | 1h39 | SPACE-BATTLESHlP-YAMAT0-02-AR-RAW-1979 | SPACE BATTLESHlP YAMAT0 02 ARABlC DUB (1979)
 380 | 21m | guys-like-us-october-5-1998-pilot | Guys Like Us (October 5, 1998) Pilot
 378 | 1h31 | SchoolMonsters | Школа Монстров (VHSRIP)
 374 | 2h54 | uhu-2001-2003 | Uhu! Series Backup
 369 | 42m | youtube-waOc3U9gJeU | MTV '88 shenanigans - Ads and Host Segments, Late 1988
+366 | 21m | kimba-el-lleo-blanc | Kimba the White Lion (Valencian dub, 2010)
 363 | 28m | joy-junction-dont-use-bad-language | Joy Junction Don't Use Bad Language
 [SERIES] 363 | 1h26 | skillsville-lost-episodes-pbs-kids-2025 | Skillsville (PBS Kids) - Complete Unaired Episodes 16-18 (Lost Media 2025)
 362 | 21m | little-lulu-ep-23-harmony-gold-russian-overdub-1985 | Little Lulu Ep. 23 - Lost Harmony Gold Eng Dub (Russian Overdub) 1985
 362 | 7m | vimeo-250658280 | English "Clock Man"
 362 | 16m | youtube-KK-9iyJsJPo | CBC ads, March 21 1993
 360 | 1h09 | saturday-night-live-season-26-episode-06-tom-green-david-gray_480 | Saturday Night Live Season 26 Episode 06 Host Tom Green
+360 | 1h08 | scooby-doo-i-el-fantasma-de-la-bruixa | Scooby-Doo! and the Witch's Ghost (Valencian dub, 2005)
 360 | 27m | welcome-to-pooh-corner-singing-helps-the-work-along | Welcome To Pooh Corner Singing Helps The Work Along
 358 | 11m | the-beeps-bees-socks-08 | The Beeps - The Bees and the Socks [formerly lost media]
 354 | 1h51 | 3-LOST-Club-Mario-Episode-Segments-of-Club-Mario | 3 LOST Episode Segments of Club Mario (1990)
+[SERIES] 352 | 14m | south-park-episode-1508-smiling-cherub-2011-dvd-rip-lost-episode | South Park Episode 1508: Smiling Cherub (2011 DVD Rip) [Lost Episode]
 347 | 59m | 2002-1020-wb-wewbtv-x-files | The X-Files • S04E20 • Small Potatoes (VHS Recording, W/O/C, October 20, 2002)
+[SERIES,LONG] 344 | 6h33 | cinturo-negre-ginger-yawara-117-val-dvd-vhs-by-angelus-oriol-per-a-ficcioenvalencia | Yawara! A Fashionable Judo Girl! (Valencian dub, 1998)
 344 | 2h21 | ghost-salvaged-works | GHOST - Salvaged Works
 344 | 28m | umbrella-gloria-gets-rough-jacobs-victory | Under the Umbrella Tree- Gloria Gets Rough/Jacobs Victory
 341 | 6m | youtube-2b9WopN5Og4 | The Mystery of Project Atlantis & Mario's Castle (Canceled Nintendo Projects)
-334 | 10m | the-buzz-on-maggie-lost-episode-2006-vhs-rip-roach-hotel-original-cut | The Buzz On Maggie Lost Episode (2006 VHS Rip) [Roach Hotel Original Cut]
+338 | 14m | shaggy-i-scooby-doo-en-accio-fragment | Shaggy & Scooby-Doo Get a Clue! (Valencian dub, 2010)
+[SERIES] 334 | 10m | the-buzz-on-maggie-lost-episode-2006-vhs-rip-roach-hotel-original-cut | The Buzz On Maggie Lost Episode (2006 VHS Rip) [Roach Hotel Original Cut]
 332 | 1h44 | render-3_202309 | Fire Tripper
 328 | 2h27 | titus-andronicus-1998 | Titus Andronicus (1998)
 326 | 21m | oh-grow-up-1999-s-01-e-01 | Oh, Grow Up (1999) S01 Pilot Episode
@@ -250,21 +284,24 @@
 310 | 9m | vhs-tv-90s-wizard-of-oz-teleplay-fundraiser | VHS TV - Wizard Of OZ - The Telethon of Stars - 1990
 308 | 2h06 | super-amics-03-el-professor-goodfellow | Super Friends (Valencian dub, 1990)
 308 | 30m | umbrella-radio-cxyz-a-job-for-jess | Under the Umbrella Tree- Radio CXYZ/A Job For Jess
+307 | 1h14 | els-cacafantasmes-de-lanec-lluc-tv-vhsrip-part-2-3 | Daffy Duck's Quackbusters (Valencian dub, 1999)
 306 | 59m | biograph-days-biograph-nights-12-1993 | Biograph Days Biograph Nights (Public Access Show) December 1993 Episode
+306 | 18m | loving-soap-opera-full-episode-1988 | "Loving" Soap Opera Full Episode From February 8th, 1988
 303 | 4m | kablabwhoisalina | Kablab Who Is Alina
 302 | 27m | joy-junction-be-a-fisher-of-men | Joy Junction Be A Fisher Of Men
-298 | 24m | pokemondp082originalairing | Pokemon DP 082 Original Airing
 297 | 1h20 | pumby | Pumby (Cartoon Productions, 1998)
 296 | 27m | umbrella-glorias-game-iggy | Under the Umbrella Tree- Gloria's Game/Iggy
 295 | 1h49 | el-mon-de-beakman-22-07-2011 | El Món de Beakman (Valencian dub)
 295 | 29m | joy-junction-best-friends | Joy Junction Best Friends
 294 | 1h22 | johnny-i-clementina-a-l-oest-1965 | West and Soda (Catalan dub, 1985)
 [SERIES] 289 | 2h16 | snap-save.io-spiff-hercules-dublado-480p_202510 | Spiff e Hércules - Dublado ( 480p)
+288 | 2h54 | super-3-1993 | Club Super 3 (1993)
 287 | 17m | el-chapulin-colorado-al-robot-se-le-infectaron-los-transistores-perdido-mundialmente-1976 | El Chapulín Colorado Al Robot Se Le Infectaron Los Transistores (Perdido Mundialmente) 197
 287 | 27m | the-story-tree-lost-pilot | The Story Tree™ A Literacy Revolution Series Pilot 5/23/94 LOST VHS TAPE
 286 | 28m | joy-junction-colonel-cookie | Joy Junction Colonel Cookie
 286 | 17m | sebastian-the-crab-room-service-lost-marsupilami-segment | Sebastian the Crab (Lost Marsupilami Segments)
 284 | 27m | joy-junction-fear | Joy Junction Fear
+284 | 12m | video-output-ED2DED44-1A44-4165-B321-86C78074CB15-1 | The First Family (Ocean Studios English dub Pilot of “Giatrus, The First Man” anime series
 281 | 1h24 | taskforce-2001-200-fullmoon-vhs-rip | TASKFORCE 2001 200 FULLMOON VHS RIP
 280 | 32m | everythingisterrible_lost | Everything Is Terrible Lost Media
 280 | 47m | the.2009.teennick.halo.awards.dsr.xvid-momentum | Teenick Halo Awards 2009 (Full Broadcast)
@@ -281,10 +318,13 @@
 254 | 24m | sakura-wars-tv-ep9-broadcast-version-clean | サクラ大戦TV 第9話 放送版 Sakura Wars TV - EP9 Broadcast Version (Clean)
 254 | 38m | youtube-FBEoZ1heH-M | The Search for The Most Mysterious Song on the Internet
 253 | 23m | 04-sidekicks-1986-my-dad-the-crook | Sidekicks 1986 - My Dad The Crook
+249 | 11m | 240404-2312 | Dennis the Menace (Valencian dub, 1994)
 248 | 49m | animales-por-dentro-y-por-fuera-01-01-luchando-por-vivir | Animales Por Dentro Y Por Fuera 01x 01 Luchando Por Vivir [Latino hecho por Balabolka]
 245 | 1h56 | Ragtime-1973 | Ragtime (1973) - Surviving Episodes
+245 | 52m | hihotankendan2 | Yogi's Treasure Hunt in JAPANESE 2!! Hanna-Barbera Hihō Tanken Dan - Black Mao to Kenken n
 244 | 27m | joy-junction-adopted-by-god_202406 | Joy Junction: Adopted By God
 242 | 12m | DWPreviewReelFallHoliday1998 | DreamWorks Pictures - 1998 Fall and Holiday Preview Reel
+241 | 1h50 | popeie-valencia | The All New Popeye Hour (Valencian dub, 1989)
 240 | 1h05 | youtube-ZVwXj1NZ0gM | The 1990 NHL Awards - Hosted by Alex Trebek
 238 | 21m | gINJ-B5ZY9Y | Wiggle e Aprenda - Episode 18 (Disney Jr. Brazil)
 237 | 2h13 | princess-peachie-youtuber-deleted-videos | Princess Peachie - Kawaii/Jfashion Youtuber DELETED VIDEOS
@@ -292,17 +332,17 @@
 234 | 20m | Premiers-Baisers-Episode-138-TVG-VHS | Premiers Baisers (Galician dub) - Episode 138 (TVG Broadcast, VHS Rip)
 233 | 2h26 | 1982-parade | 1982 Macy's Thanksgiving Day Parade (NBC broadcast)
 231 | 27m | joy-junction-dont-make-fun-of-others | Joy Junction Don't Make Fun Of Others
-228 | 28m | youtube-XytytHIsZGc | WMAQ Channel 5 - Jeopardy! [Audio Only] (Complete Broadcast, 5/6/1968) 📺
+[SERIES] 228 | 28m | youtube-XytytHIsZGc | WMAQ Channel 5 - Jeopardy! [Audio Only] (Complete Broadcast, 5/6/1968) 📺
 227 | 23m | els-robots-ninja-03-el-repartiment | Ninja Senshi Tobikage (Valencian dub, 1999)
 223 | 47m | pie-eyed-the-movie | Pie Eyed: The Movie
 [LONG] 222 | 9h51 | ace-lightning-series | Ace Lightning
 221 | 6m | abertura-do-vhs-bambi-1994-abril-video-dublado-1a-edicao | Abertura do VHS - Bambi (1994) (Disney) (Abril Video) (Dublado) (1ª Versão) (Lost Media)
 221 | 11m | i-believe-we-have-already-found-go-for-a-punch-datenshi-tachi-no-kyoen | I Believe We Have Already Found Go For A Punch ( Datenshi Tachi No Kyōen)
 218 | 1h38 | slimefest.-2018.-hdtv.x-264-plutoni-um-rakuv-zoi-dsen | Slimefest (2017-2018)
-217 | 22m | princess-tenko-preview | "Let the Magic Begin" Princess Tenko TV special Preview
 [LONG] 217 | 7h11 | sonic-underground-capitol-17-el-tonic-de-sonic-babaclub-valencia | Sonic Underground (Valencian dub, 2007)
-217 | 2h22 | youtube-Ii6pyR5_KjY | Gretzky's Homecoming: Edmonton Oilers vs LA Kings, Oct. 19, 1988 - FULL GAME
+[SERIES] 217 | 2h22 | youtube-Ii6pyR5_KjY | Gretzky's Homecoming: Edmonton Oilers vs LA Kings, Oct. 19, 1988 - FULL GAME
 [LONG] 216 | 4h22 | 1998-doraemon-i-els-pirates-dels-mars-del-sud | Doraemon - Movie Collection (Valencian Dub TV-Rip)
+216 | 20m | first-molto-mario-episode-pasta | Molto Mario Pilot "The Pasta Episode" 1996 (5600)
 [LONG] 216 | 5h06 | mentors-1998-season-1 | Mentors (1998) Season 1
 216 | 4m | wow-wow-wubbzy-lost-episode-vhs | Wow Wow Wubbzy Lost Episode VHS
 215 | 9m | inspector-gadget-opening-valencia | Inspector Gadget (Valencian dub, 1993)
@@ -314,7 +354,7 @@
 208 | 22m | youtube-i61KOw5LJYU | Where's The Art? Portland Public Access TV 1988, with punk band American Waste
 205 | 31m | efeito-de-edica-o-final | PROTOCOLO_NÃO PENSE FILME EXPERIMENTAL
 [JUNK] 204 | 2h36 | nickelodeon-august-11th-1991-commercials-o-70-b-42-y-fkg-001 | 35 YEARS OF NICKTOONS
-203 | 2h23 | youtube-FzLaQJSjo4A | 🔴Kenny Plays: The Legend of Zelda: Ocarina of Time
+[SERIES] 203 | 2h23 | youtube-FzLaQJSjo4A | 🔴Kenny Plays: The Legend of Zelda: Ocarina of Time
 202 | 2h10 | thomas-e-os-seus-amigos-temporada-11 | Thomas e os Seus Amigos - Temporada 11 (PT-PT)
 202 | 38m | youtube-hxiZR3Hp_4o | random CTV, CBC, etc. ads, August 1997
 201 | 58m | snlpb2004tgd | Saturday Night Live Presidential Bash 2004: The Great Debates (WOC)
@@ -328,6 +368,7 @@
 197 | 28m | joy-junction-family-problems | Joy Junction Family Problems
 195 | 10m | alvin-and-the-chipmunks-87-b-princess-and-the-pig | Alvin And The Chipmunks 87 B Princess And The Pig-English version EXTREMELY RARE!
 195 | 18m | youtube-4f0h4-wKI_w | The Lost Kids Show NO ONE Can Find
+[JUNK] 195 | 7m | youtube-ejSiXEMZUkA | CTV CFRN Edmonton commercials, December 1995
 194 | 22m | guys-like-us-november-16-1998-the-lying-down-game | Guys Like Us (November 16, 1998) The Lying Down Game
 194 | 19m | little-mermaid-1994-short | The little Mermaid (1994 short) - Lost media -Soviet carton (Eng Dub)
 193 | 49m | la-vida-de-los-mamiferos-01-01-un-diseno-perfecto-latino | La Vida De Los Mamíferos 01x 01 Un Diseño Perfecto [latino]
@@ -338,8 +379,10 @@
 184 | 25m | arquivo-anuncios-disney-channel-portugal-2005 | Arquivo Anúncios Disney Channel Portugal 2005
 183 | 14m | youtube-1y1zbYxWuXI | The CANCELLED Tamagotchi Cartoon Pitch Has Been FOUND | Ep 3 | The Vault
 182 | 22m | el-chapulin-colorado-no-por-mucho-amenazar-nos-madrugan-mas-temprano-perdido-mundialmente-1974 | El Chapulín Colorado No Por Mucho Amenazar, Nos Madrugan Más Temprano (Perdido Mundialment
+[JUNK] 182 | 25m | youtube-Yx_xtxUXfrc | ITV Edmonton commercials, Dec. 1992
 181 | 1h30 | 1996_20240623 | Armageddon (Full Movie in Korean RAW + Music Video)
 181 | 49m | la-vida-de-los-mamiferos-01-05-carnivoros-latino | La Vida De Los Mamíferos 01x05 Carnívoros [latino]
+180 | 5m | 02-nappy-el-guerrer-verd-episodi-solt | Nappy, el guerrer verd (Valencian dub, 1996)
 180 | 1h55 | 1987-0707-wfsb-when-i-was-your-age | When I Was Your Age • TV Special (VHS Recording, W/O/C, July 7, 1987)
 [LONG] 180 | 9h18 | ftv_tv_show | FTV
 180 | 22m | the-children-039s-tv-show-with-a-dark-secret | The Children's TV Show With A Dark Secret
@@ -371,6 +414,7 @@
 158 | 20m | sergent-keroro-1x-10-la-gran-batalla-dental | Sgt. Frog (Valencian dub, 2007)
 156 | 29m | 1982-cheech-chong-invent-mst-3-k-6-years-before-mst-3-k | BetaGems Lost Media Treasures
 154 | 21m | guys-like-us-january-11-1999-jareds-ex | Guys Like Us (January 11, 1999) Jared's Ex
+153 | 1h40 | episode-3_202402 | Wolf It! Season 3
 153 | 22m | guys-like-us-november-23-1998-a-turkey-too-far | Guys Like Us (November 23, 1998) A Turkey Too Far
 153 | 49m | la-vida-de-los-mamiferos-01-06-oportunistas-latino | La Vida De Los Mamíferos 01x06 Oportunistas [latino]
 153 | 2h53 | lego-go-kb-legonaut-collection | LEGO-GO! + KB-LEGONAUT Episode Collection (1995-1997, 2001)
@@ -391,8 +435,11 @@
 [LONG] 142 | 3h42 | aeon-flux-ep-06 | Aeon Flux Dublado completo
 142 | 20m | ratzarabdub | Ratz - Arabic dub (MBC3 tvrips)
 142 | 22m | thomas-e-os-seus-amigos-temporada-6-pt-pt | Thomas e os Seus Amigos - Temporada 6 (PT-PT)
+[LONG] 141 | 8h12 | motomyszy-z-marsa | Biker Mice from Mars [Polish Voice-Over] (Motomyszy z Marsa) [Partially Lost]
 [SERIES] 141 | 5m | traumatic-media-from-childhood-2000s-720p | LSuperSonicQ: Traumatic Media from Childhood (2000s)
 140 | 57m | assume-the-position-with-mr-wuhl-s-01-e-01-assume-the-position-with-mr-wuhl | Assume The Position With Mr. Wuhl
+139 | 20m | 1996-roasted-sausages-olive-oil-cake | Molto Mario Full Episode: Roasted Sausages, Polenta, and Olive Oil Cake (1996)
+139 | 20m | molto-mario-pasta-sauce-the-essence-of-ingredients | Molto Mario Full Episode "Pasta Sauce: The Essence of Ingredients" (1996) [Season 1]
 138 | 22m | chaves-o-festival-da-boa-vizinhanca-parte-3-1976-ep-25-dublagem-rara-tvs | Chaves O Festival Da Boa Vizinhança Parte 3 ( 1976 Ep 25) Dublagem Rara TVS
 138 | 2h22 | the-lost-season-of-spongebob-squarepants | The Lost Season of Spongebob Squarepants
 138 | 27m | youtube-Su0YrOxumBI | CBC ads, early April 2005
@@ -403,56 +450,9 @@
 [LONG] 136 | 3h45 | duckman-espanol-cubano | Duckman Doblaje de USA Network Realizado en Miami
 136 | 49m | la-vida-de-los-mamiferos-01-09-trepadores-en-sociedad-castellano | La Vida De Los Mamiferos 01x09 Trepadores En Sociedad [castellano]
 136 | 9m | youtube-63iMhvOqyjE | CBC (Edmonton) ads, 1986
-134 | 48m | the-wiggles-whho-hoo-wiggly-gremlins-2004-sceener-vhs-rip | The Wiggles Whoo Hoo! Wiggly Gremlins! (2004 Screener Vhs Rip)
+[SERIES] 134 | 48m | the-wiggles-whho-hoo-wiggly-gremlins-2004-sceener-vhs-rip | The Wiggles Whoo Hoo! Wiggly Gremlins! (2004 Screener Vhs Rip)
 [LONG] 133 | 16h32 | Expediente06 | Los expedientes secretos X-Temporada 06-Catalogo de Television historica-Audio Latino
 133 | 7m | videoplayback-15_20260529 | Tina Ferrari vs Spanish red 2
-[LONG] 131 | 4h25 | iron-man-s02 | Iron Man-S02-Catalogo de Television historica-Audio Latino
-131 | 36m | the-kahuna-great-american-jet-ski-challenge-full-vhs-rip | The Kahuna Great American Jet Ski Challenge - Full VHS Rip
+[JUNK] 133 | 29m | youtube-2d34uV0dqT0 | CTV (Edmonton) Ads and Commercials - December 1992
+[SERIES] 131 | 36m | the-kahuna-great-american-jet-ski-challenge-full-vhs-rip | The Kahuna Great American Jet Ski Challenge - Full VHS Rip
 131 | 15m | youtube-TOPPI2XU_iE | TSN and ITV ads, late 1986
-130 | 5m | foxbusters-fragmento-suelto-valenciano-by-mazochungo | Foxbusters (Valencian dub, 2004)
-129 | 1h07 | 20240304-m-1 | Club Mario - Surviving Episodes
-129 | 4m | 20251215_20251215_2049 | Laura Pausini - Strani Amori (COLOR)
-129 | 26m | boogie-woogie-blue-whale | Boogie Woogie Blue Whale Sing Along
-129 | 59m | fighting-slow-fires-1988 | Fighting Slow Fires (1988)
-128 | 1h00 | 2002-1020-wb-wewbtv-charmed | Charmed • S05E06 • The Eyes Have It (VHS Recording, W/O/C, October 20, 2002)
-127 | 21m | bridges-to-cross-episode-5-take-a-cup-of-kindness-1986 | Bridges to Cross Episode 5: "Take A Cup Of Kindness" 1986 TV Show (Lost Media) [Partial]
-127 | 21m | get_20260223 | El Chavo del 8: Hector Bonilla parte 1 (versión del 2012)
-127 | 1h03 | vts-01-1_20260506 | DEX No. 56 Excercising (Original, June 1988) (Vintage VHS Camcorder Footage)
-126 | 28m | hit-city-urban-music-nbc-tv-show-1985 | 1985 "Hit City TV Show" The Best Of Urban Contemporary Music Hosted by Warren Epps (Lost M
-126 | 22m | the-making-of-spawn-1997 | The Making Of Spawn [Sci-Fi Channel] (1997)
-125 | 2h54 | 1987-0201-tv-nbc-ma-wwlp-lbj-early-years | LBJ: The Early Years • TV Movie (VHS Recording, W/O/C, February 1, 1987)
-125 | 45m | littlest-pet-shop-1995-vol-6-vhs-recording | Littlest Pet Shop (1995) Vol 6 Vhs Recording
-125 | 56m | the-morris-brothers-live-in-concert | The Morris Brothers Live In Concert
-125 | 15m | youtube-FQEBjirLYB0 | TSN 1986 Look Back At Hagler vs Antuofermo (1981) (with 1986 ads)
-124 | 57m | reunion-s-01-e-06 | Reunion S01 E06
-124 | 12m | super-mario-bros-super-show-ita-1x-12-ritorno-a-casa | Super Mario Bros Super Show Ita 1x 12 Ritorno A Casa
-[LONG] 124 | 6h28 | youtube-8mVL_ev9HA0 | Lost Media Educational VHS: Read Now! (I See Sam) Sam The Lion Tapes 1 & 2 - Original Rips
-124 | 21m | youtube-h42apiCSvaY | CTV Ads, 1999
-124 | 26m | youtube-ukogTtmdA60 | CBC The National (complete), The Journal (incomplete) – Feb. 07, 1989
-122 | 1h30 | 2002-0923-tv-nbc-ct-wvit-crossing-jordan | Crossing Jordan • S02E01 • There's No Place Like Home (VHS Recording, W/O/C, September 23,
-[SERIES] 121 | 1h17 | jump-tonic-the-best-electro-dance-videoclips-dvd-1196561495 | Jump-Tonic - The Best Electro Dance Videoclips
-121 | 4m | youtube-3piTSBvnPbg | WCVB 5 Boston ads, 1997
-120 | 4m | colorbars_fukase | 【Fukase English】COLORBARS【Original Song】
-[LONG] 120 | 6h01 | x-men-evolution-s02 | X-Men: Evolution-S02-Catalogo de Television historica-Audio Latino
-[LONG] 119 | 10h54 | 2018.06.24-copa-diputacio-de-valencia-descala-i-corda-puchol-ii-i-carlos-vs-pablo-i-hector | Retransmissions esportives À Punt
-119 | 15m | oh-grow-up-1999-s-01-e-03 | Oh, Grow Up (1999) INCOMPLETE S01E03 Love Stinks
-119 | 4m | wow-wow-wubbzy-lost-episode-666 | Wow Wow Wubbzy Lost Episode 666
-118 | 2h22 | 001-anos-incriveis_202510 | Anos Incríveis - 1ª temporada
-118 | 21m | arquivo-anuncios-disney-channel-portugal-2007 | Arquivo Anúncios Disney Channel Portugal 2007
-118 | 39m | thomas-e-os-seus-amigos-temporada-3-pt-pt | Thomas e os Seus Amigos - Temporada 3 (PT-PT)
-118 | 50m | thomas-e-os-seus-amigos-temporada-9-pt-pt | Thomas e os Seus Amigos - Temporada 9 (PT-PT)
-[LONG] 117 | 3h05 | x-men-evolution-s04 | X-Men: Evolution-S04-Catalogo de Television historica-Audio Latino
-116 | 4m | new-york-city-11-oclock-news-wnbc-new-york-nov-1st-1985 | New York City 11 o'clock NBC News (Nov 1st, 1985)
-116 | 16m | p-star-exercise-your-body-and-mind-workout | P Star Exercise Your Body And Mind Workout
-116 | 4m | rpreplay-final-1682203581 | Rare NFL on Fox Studio with Jeanne Zelasko and Terrell Davis
-115 | 17m | youtube-3ZGZaSaaqlg | CBC Edmonton Newsday Breaks - May 24, 1990
-114 | 1h24 | quando-soffia-il-vento-animazione-1986-it-en | Quando soffia il vento (When the Wind Blows, 1986) [Doppiaggio Italiano ITA Mux]
-113 | 1h39 | perros-de-reserva-2do-doblaje-mexicano | Perros De Reserva, 2do Doblaje Mexicano
-112 | 4m | arquivo-anuncios-disney-channel-portugal-2002 | Arquivo Anúncios Disney Channel Portugal 2002
-112 | 23m | la-legende-du-vent-du-nord-1-episode-5-french-dub | La Légende du vent du Nord (série (The Legend of the North wind) (La Leyenda del viento de
-112 | 2h13 | letter-tv-seasonone | Letter TV Season One
-111 | 1h54 | recordacoes-da-casa-amarela-vostfr | Recordações Da Casa Amarela VOSTFR
-111 | 37m | youtube-TXhiSNXewZs | ESPN/TSN 1986 Look Back At Hagler vs Hamsho (1981) (with 1986 ads)
-111 | 26m | youtube-z0iWLnE9Wq0 | CBC Edmonton ads, December 1991
-109 | 15m | bbs-master-control-interlaced-7-2 | BBS Master Control - Jennifer Beech - Winnie the Pooh montage (1996)
-109 | 21m | oh-grow-up-1999-s-01-e-06 | Oh, Grow Up (1999) S01E06 Clods and Monsters

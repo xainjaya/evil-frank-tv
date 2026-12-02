@@ -1,4 +1,4 @@
-# Ch 12 Boomerang & Classic Cartoons (boom): 571 tapes
+# Ch 11 Boomerang & Classic Cartoons (boom): 569 tapes
 # [flags] views | length | archive id | title
 1007525 | 6m | popeye_patriotic_popeye | Patriotic Popeye
 904476 | 6m | popeye_private_eye_popeye | Private Eye Popeye
@@ -67,17 +67,16 @@
 48751 | 5m | the_new_three_stooges_aloha_ha_ha | The New Three Stooges: Aloha Ha Ha
 48265 | 6m | bb_the_impractical_joker | Betty Boop: The Impractical Joker
 47761 | 7m | BettyBoop-IHeared1932 | betty boop - I heared (1932).
-47321 | 1h05 | vts-01-1_20200929_2234 | ABC Saturday Morning Cartoons 12/20/86 WOC
+[SERIES] 47321 | 1h05 | vts-01-1_20200929_2234 | ABC Saturday Morning Cartoons 12/20/86 WOC
 41105 | 6m | Betty_Boop_Whoops_Im_a_Cowboy_1937 | Betty Boop: Whoops! I'm a Cowboy
 40513 | 7m | Betty_Boop_Baby_Be_Good_1935 | Betty Boop: Baby Be Good
 36922 | 5m | Betty_Boop_The_Scared_Crows_1939 | Betty Boop: The Scared Crows
-35981 | 2h47 | vts-01-1_20200825 | ABC Saturday Morning Cartoons 9-9-89 WOC
+[SERIES] 35981 | 2h47 | vts-01-1_20200825 | ABC Saturday Morning Cartoons 9-9-89 WOC
 35663 | 6m | Betty_Boop_with_Henry_1935 | Betty Boop with Henry, the Funniest Living American
 35530 | 6m | Betty_Boop_Mother_Goose_Land_1933 | Betty Boop: Mother Goose Land
 33068 | 6m | Betty_Boops_Ker_Choo_1932 | Betty Boop's Ker-Choo
 29107 | 6m | Betty_Boop_The_Candid_Candidate_1937_944 | Betty Boop: The Candid Candidate
-27913 | 1h55 | vts-01-1_20200929 | ABC Saturday Morning Cartoons 12/19/81 WOC
-[LONG] 27271 | 3h12 | bugs-bunny_202407 | Every Bugs Bunny Episode [REMAKE]
+[SERIES] 27913 | 1h55 | vts-01-1_20200929 | ABC Saturday Morning Cartoons 12/19/81 WOC
 26217 | 9m | Cinderella | CInderella
 26007 | 6m | Betty_Boop_Is_My_Palm_Read_1932 | Betty Boop: Is My Palm Read
 [LONG] 25608 | 5h40 | harlem-globetrotters_202403 | Harlem Globetrotters (17 Episodes)
@@ -86,147 +85,132 @@
 [LONG] 21338 | 6h29 | WackyR | Wacky Races (Complete)
 21020 | 2h50 | looneytunes-vhs-jano620 | Looney Tunes - Mis Grabaciones en VHS
 [LONG] 20634 | 10h28 | the-flintstones-s-06-e-01-no-biz-like-show-biz | The Flintstones S 06
-20550 | 47m | Tape3BOOMERANGVOL12014 | Tape 3- BOOMERANG VOL. 1 (2014) (Flapjack, Chowder, Camp Lazlo)
+[SERIES] 20550 | 47m | Tape3BOOMERANGVOL12014 | Tape 3- BOOMERANG VOL. 1 (2014) (Flapjack, Chowder, Camp Lazlo)
 18950 | 4m | TokyoWoes | Tokyo Woes
-18667 | 1h23 | tom-and-jerry-the-movie-1992-on-lookmovie.ag-in-full-hd-for-f | Tom And Jerry The Movie HD restoration
+[SERIES] 18667 | 1h23 | tom-and-jerry-the-movie-1992-on-lookmovie.ag-in-full-hd-for-f | Tom And Jerry The Movie HD restoration
 17605 | 7m | PorkyInWackylandCCV | Porky In Wackyland (1938; computer-colorized version)
 [LONG] 17011 | 11h11 | comic-toons-philip-loro-international-pictures | ComicToons - The Definitive VHS Collection of Public Domain Cartoons (Philip L'Oro Interna
-16563 | 48m | full-vhs-the-looney-tunes-video-show-2-1982-warner-home-video | FULL VHS: The Looney Tunes Video Show #2 (1982) [Warner Home Video]
-16543 | 53m | scoobydoo_202003 | Scooby Doo's - A Nutcracker Scoob UK VHS (2000)
-14887 | 1h32 | Tape5BOOMERANGVOL2 | Tape 5- BOOMERANG VOL. 2 (2013) (Dexter's Laboratory)
-14494 | 46m | full-vhs-stars-of-space-jam-bugs-bunny-warner-home-video-1996-vhs | FULL VHS: Stars of Space Jam - Bugs Bunny [Warner Home Video] (1996 VHS)
-14282 | 56m | tom-and-jerry-cartoon-festival-1986-uk-vhs | Tom And Jerry Cartoon Festival (1986 UK VHS)
+[SERIES] 16563 | 48m | full-vhs-the-looney-tunes-video-show-2-1982-warner-home-video | FULL VHS: The Looney Tunes Video Show #2 (1982) [Warner Home Video]
+[SERIES] 16543 | 53m | scoobydoo_202003 | Scooby Doo's - A Nutcracker Scoob UK VHS (2000)
+[SERIES] 14494 | 46m | full-vhs-stars-of-space-jam-bugs-bunny-warner-home-video-1996-vhs | FULL VHS: Stars of Space Jam - Bugs Bunny [Warner Home Video] (1996 VHS)
+[SERIES] 14282 | 56m | tom-and-jerry-cartoon-festival-1986-uk-vhs | Tom And Jerry Cartoon Festival (1986 UK VHS)
 14121 | 1h13 | scooby-doo-on-zombie-island-1998_202309 | Scooby Doo On Zombie Island ( 1998)
 [LONG] 14092 | 4h58 | hanna-barbera-gravdale-high-animated-1990-series | Hanna Barbera's Gravedale High (1990)
 [SERIES,LONG] 13862 | 3h31 | videotoons1-6 | Videotoons - The Complete Collection: Volumes 1-6
-13619 | 1h16 | full-vhs-looney-tunes-presents-bugs-bunny-big-top-bunny-warner-home-video-1999-vhs | FULL VHS: Looney Tunes Presents - Bugs Bunny: Big Top Bunny [Warner Home Video] (1999 VHS)
-13446 | 1h47 | tom-and-jerry-classic-collection-1995-uk-vhs | Tom And Jerry Classic Collection (1995 UK VHS)
+[SERIES] 13619 | 1h16 | full-vhs-looney-tunes-presents-bugs-bunny-big-top-bunny-warner-home-video-1999-vhs | FULL VHS: Looney Tunes Presents - Bugs Bunny: Big Top Bunny [Warner Home Video] (1999 VHS)
+[SERIES] 13446 | 1h47 | tom-and-jerry-classic-collection-1995-uk-vhs | Tom And Jerry Classic Collection (1995 UK VHS)
 [LONG] 13098 | 10h36 | rtl2_verschiedene_kinder-_und_anime-programmbloecke_von_2003_bis_2005 | RTL2 - Verschiedene Kinder- und Anime-Programmblöcke (Archiv)
 [LONG] 11917 | 5h06 | the-richie-rich-scooby-doo-show-ep-1 | Richie Rich & Scooby Doo Show
-11499 | 1h28 | hey-there-its-yogi-bear-1985-uk-vhs | Hey There It's Yogi Bear (1985 UK VHS)
+[SERIES] 11499 | 1h28 | hey-there-its-yogi-bear-1985-uk-vhs | Hey There It's Yogi Bear (1985 UK VHS)
 11480 | 1h37 | scooby-doo-2-monsters-unleashed_202411 | SCOOBY DOO 2 MONSTERS UNLEASHED
-11276 | 55m | full-vhs-road-runner-vs-wile-e-coyote-the-classic-chase-warner-home-video-1985-vhs | FULL VHS: Road Runner vs. Wile E. Coyote - The Classic Chase [Warner Home Video] (1985 VHS
-[LONG] 11153 | 5h46 | vts-01-1_20210515 | Various Television Recordings (July-October 1989)
+[SERIES] 11276 | 55m | full-vhs-road-runner-vs-wile-e-coyote-the-classic-chase-warner-home-video-1985-vhs | FULL VHS: Road Runner vs. Wile E. Coyote - The Classic Chase [Warner Home Video] (1985 VHS
+[SERIES,LONG] 11153 | 5h46 | vts-01-1_20210515 | Various Television Recordings (July-October 1989)
 11115 | 1h33 | super-bunny-in-orbita-1999 | Super Bunny In Orbita! (RIDOPPIAGGIO 1999)
-10956 | 1h22 | tom-and-jerry-the-movie-1993-uk-vhs | Tom And Jerry The Movie (1993 UK VHS)
+[SERIES] 10956 | 1h22 | tom-and-jerry-the-movie-1993-uk-vhs | Tom And Jerry The Movie (1993 UK VHS)
 10825 | 48m | looney-tunes-merrie-melodies-radio-and-television-packagers-redrawn-colorized | Looney Tunes and Merrie Melodies (Radio & Television Packagers redrawn and colorized versi
 10236 | 1h29 | vintage-vhs-scooby-doo-meets-batman | [Vintage VHS] Scooby Doo Meets Batman
 [LONG] 10158 | 23h55 | looney-tunes_202502 | Looney Tunes The Collector's Edition VHS
-10147 | 21m | dragon-ball-z-kai-episode-1-english-dubbed_202302 | Dragon Ball Z Kai Episode 1 English Dubbed (Boomerang Broadcast)
-9844 | 51m | warner-home-video-61169f | Full VHS: Titi • Grosminet - Speedy Gonzales - Bugs Bunny et Leurs Amis (1981) - WARNER HO
+[SERIES] 9844 | 51m | warner-home-video-61169f | Full VHS: Titi • Grosminet - Speedy Gonzales - Bugs Bunny et Leurs Amis (1981) - WARNER HO
 [SERIES,LONG] 9565 | 6h13 | dvd-transfer-18 | DVD Transfer 18 (Miscellaneous - mostly late January and early February 1994)
 [LONG] 9463 | 5h07 | the-13-ghosts-of-scooby-doo-1985-season-1 | The 13 Ghosts Of Scooby Doo (1985) Season 1
+[JUNK] 9413 | 11m | cartoon-network-2007-11-30-tom-and-jerry-commercials | Cartoon Network - 2007-11-30 - Commercials & Bumps (1 hour of Tom & Jerry)
 [LONG] 9409 | 8h47 | Space_Ghost_and_Dino_Boy | Space Ghost and Dino Boy (Complete)
-9257 | 34m | full-vhs-the-road-runner-wile-e-coyotes-crash-course-warner-home-video-1993-vhs | FULL VHS: The Road Runner & Wile E Coyote's Crash Course [Warner Home Video] (1993 VHS)
-9067 | 41m | full-vhs-bugs-bunnys-zaniest-toons-mgm-ua-home-video-1991-vhs | FULL VHS: Bugs Bunny's Zaniest 'Toons [MGM UA Home Video] (1991 VHS)
+[SERIES] 9257 | 34m | full-vhs-the-road-runner-wile-e-coyotes-crash-course-warner-home-video-1993-vhs | FULL VHS: The Road Runner & Wile E Coyote's Crash Course [Warner Home Video] (1993 VHS)
+[SERIES] 9067 | 41m | full-vhs-bugs-bunnys-zaniest-toons-mgm-ua-home-video-1991-vhs | FULL VHS: Bugs Bunny's Zaniest 'Toons [MGM UA Home Video] (1991 VHS)
 [LONG] 8671 | 10h10 | the-fonz-and-the-happy-days-gang | The Fonz and the Happy Days Gang
 8595 | 50m | nutcracker_202112 | Scooby-Doo's A Nutcracker Scoob
 [SERIES,LONG] 7976 | 6h12 | tom-and-jerry-tales-dvd-isos | Tom and Jerry Tales: Volumes 1-6 DVD ISOs (NTSC)(REGION 1/4)
-7858 | 6m | Masha_y_el_Oso_S01E01_Boomerang_LA_Broadcast_28-09-2014_TVRIP | Masha y el Oso ● S01E01 (Boomerang LA, 28-09-2014) (Estreno) (TVRIP)
-[LONG] 7634 | 6h04 | 6-hour-cartoons-vol-1-1991-vhs | 1991 VHS: 6 Hours of Cartoons Vol. 1
-7589 | 51m | warner-home-video-11221f | Full VHS: The Looney Tunes Spectacle vidéo n° 2 (1982) - WARNER HOME VIDEO (1990)
-7562 | 45m | full-vhs-looney-tunes-presents-marvin-the-martian-space-tunes-warner-home-video-1998-vhs | FULL VHS: Looney Tunes Presents - Marvin the Martian: Space Tunes [Warner Home Video] (199
-7557 | 46m | full-vhs-bugs-bunnys-hair-raising-tales-warner-home-video-1988-vhs | FULL VHS: Bugs Bunny's Hair-Raising Tales [Warner Home Video] (1988 VHS)
-7529 | 55m | full-vhs-bugs-bunny-and-elmer-fudd-cartoon-festival-featuring-wabbit-twouble-mgm | FULL VHS: Bugs Bunny and Elmer Fudd Cartoon Festival Featuring "Wabbit Twouble" [MGM/UA Ho
+[SERIES,LONG] 7634 | 6h04 | 6-hour-cartoons-vol-1-1991-vhs | 1991 VHS: 6 Hours of Cartoons Vol. 1
+[SERIES] 7589 | 51m | warner-home-video-11221f | Full VHS: The Looney Tunes Spectacle vidéo n° 2 (1982) - WARNER HOME VIDEO (1990)
+[SERIES] 7562 | 45m | full-vhs-looney-tunes-presents-marvin-the-martian-space-tunes-warner-home-video-1998-vhs | FULL VHS: Looney Tunes Presents - Marvin the Martian: Space Tunes [Warner Home Video] (199
+[SERIES] 7557 | 46m | full-vhs-bugs-bunnys-hair-raising-tales-warner-home-video-1988-vhs | FULL VHS: Bugs Bunny's Hair-Raising Tales [Warner Home Video] (1988 VHS)
+[SERIES] 7529 | 55m | full-vhs-bugs-bunny-and-elmer-fudd-cartoon-festival-featuring-wabbit-twouble-mgm | FULL VHS: Bugs Bunny and Elmer Fudd Cartoon Festival Featuring "Wabbit Twouble" [MGM/UA Ho
 7212 | 1h24 | vintage-vhs-the-baby-looney-tunes-eggs-traordinary-adventure | [Vintage VHS] The Baby Looney Tunes' Eggs-traordinary Adventure
 [LONG] 7198 | 7h02 | birdman-and-the-galaxy-trio | Birdman And The Galaxy Trio (Complete)
 [LONG] 6705 | 6h05 | The_Herculoids | The Herculoids (Complete)
 [SERIES,LONG] 6649 | 4h05 | dvd-transfer-24 | DVD Transfer 24 (Mostly FOX Family Christmas specials from 1998)
 [LONG] 6625 | 4h39 | laverne-and-shirley-in-the-army | Laverne & Shirley in the Army
-6571 | 1h02 | full-vhs-mgm-cartoon-moviestars-porky-mgm-ua-home-video-1988-vhs | FULL VHS: MGM Cartoon Moviestars - Porky! [MGM/UA Home Video] (1988 VHS)
+[SERIES] 6571 | 1h02 | full-vhs-mgm-cartoon-moviestars-porky-mgm-ua-home-video-1988-vhs | FULL VHS: MGM Cartoon Moviestars - Porky! [MGM/UA Home Video] (1988 VHS)
 6453 | 9m | uncommon-ephemera-filmstrip-56710-yogi-bear-in-play-it-safe-home-safe-home-hann | Filmstrip: "Home Safe Home"
 [LONG] 6438 | 4h11 | hollywood-cartoon-superstars-virgin-video-and-maple-entertainment | Maple Entertainment - Hollywood Cartoon Superstars series (VHS)
 6396 | 1h30 | vintage-vhs-scooby-doo-meets-the-harlem-globetrotters | [Vintage VHS] Scooby-Doo! Meets the Harlem Globetrotters
 6392 | 56m | casper-the-ghost-and-friends | Casper The Ghost & Friends
-6344 | 1h09 | full-vhs-looney-tunes-presents-tazs-jungle-jams-warner-home-video-2000-demo-vhs | FULL VHS: Looney Tunes Presents - Taz's Jungle Jams [Warner Home Video] (2000 Demo VHS)
+[SERIES] 6344 | 1h09 | full-vhs-looney-tunes-presents-tazs-jungle-jams-warner-home-video-2000-demo-vhs | FULL VHS: Looney Tunes Presents - Taz's Jungle Jams [Warner Home Video] (2000 Demo VHS)
 6330 | 1h07 | hanna-barbera-mostly-ghostly-halloween-vhs-1991 | Hanna-Barbera - Mostly Ghostly - Halloween VHS - 1991
 [SERIES] 6216 | 7m | wowmd-fresh-hare-ld | Fresh Hare (LaserDisc)
 5972 | 12m | uncommon-ephemera-filmstrip-58610-the-flintstones-in-a-weighty-problem-the-prob | Filmstrip: "The Problem"
 5972 | 11m | uncommon-ephemera-filmstrip-58620-the-flintstones-in-a-weighty-problem-the-solu | Filmstrip: "The Solution"
-5862 | 50m | the-flintstones-the-flintstone-flyer-1985-uk-vhs | The Flintstones The Flintstone Flyer (1985 UK VHS)
+[SERIES] 5862 | 50m | the-flintstones-the-flintstone-flyer-1985-uk-vhs | The Flintstones The Flintstone Flyer (1985 UK VHS)
 [LONG] 5815 | 8h11 | tons-of-toonful-fun-1992-braveworld-vhsrip | 72 Cartoon Favourites (1992, Braveworld VHSrip)
-5807 | 1h01 | cartoonfavoritesvol.3videocityproductionsvhs1986 | Full VHS Tape: Cartoon Favorites Series, Vol. 3 - VIDEO CITY PRODUCTIONS (1986)
+[SERIES] 5807 | 1h01 | cartoonfavoritesvol.3videocityproductionsvhs1986 | Full VHS Tape: Cartoon Favorites Series, Vol. 3 - VIDEO CITY PRODUCTIONS (1986)
 5763 | 1h15 | the-bugs-bunny-show-1983-rtv-vhsrip | The Bugs Bunny Show (1983, RTV - VHSrip)
 5688 | 8m | porky-pigs-feat-computer-colorized | Porky Pig's Feat (1943, Computer Colorized)
 5589 | 7m | VTS141_201812 | Porky's Moving Day (1936) Computer Colorized
 5584 | 55m | bugsbunnyvhs1992publicdomainvhsfulltape | ' Bugs Bunny' VHS (1992) Public Domain VHS (Full Tape)
-5472 | 21m | dragon-ball-z-kai-episode-2-english-dubbed | Dragon Ball Z Kai Episode 2 English Dubbed (Boomerang Broadcast)
 [LONG] 5407 | 5h00 | e-01-take-a-hike-the-great-bumpo | Pink Panther and Sons
-5353 | 6m | yt-5s.com-opening-to-willy-wonka-and-the-chocolate-factory-1996-vhs-version-1-360p | Willy Wonka and the Chocolate Factory 1996 VHS Opening
-5250 | 1h19 | bugs_20240315 | Bugs Bunny's 1001 Rabbit Tales (2001 VHS Rip)
+[SERIES] 5250 | 1h19 | bugs_20240315 | Bugs Bunny's 1001 Rabbit Tales (2001 VHS Rip)
 [SERIES] 5242 | 1h33 | 1994-the-flintstones-1994-mca-universal-vhs-480p-h-264 | 1994 The Flintstones (1994 MCA Universal VHS)
 5194 | 55m | scooby-goes-hollywood_202411 | SCOOBY GOES HOLLYWOOD
 5121 | 1h08 | vintage-vhs-scooby-doo-goes-hollywood | [Vintage VHS] Scooby Doo Goes Hollywood
 5012 | 2h00 | 69x-79r-5-l-80r-70ry-980-7r-1p | VHS Tape: 69x79r'5 L@80r@70ry - 980 7r1p (2015)
-4984 | 2h07 | vts-01-1_20220905_2056 | ABC Saturday Morning Cartoons (September 1986) Scooby Doo and Jabber-Jaw WOC
+[SERIES] 4984 | 2h07 | vts-01-1_20220905_2056 | ABC Saturday Morning Cartoons (September 1986) Scooby Doo and Jabber-Jaw WOC
 4971 | 1h32 | scooby-doo-2002-australian-vhs | Scooby Doo! ( 2002 Australian VHS)
 4918 | 1h06 | pixie-dixie-boomerang-recording-2-2000 | Pixie & Dixie Boomerang Recording # 2 (~ 2000)
-4858 | 1h37 | fun-with-the-flintstones-1993-uk-vhs | Fun With The Flintstones (1993 UK VHS)
+[SERIES] 4858 | 1h37 | fun-with-the-flintstones-1993-uk-vhs | Fun With The Flintstones (1993 UK VHS)
 [SERIES] 4801 | 4m | tom.and.jerry.nutcracker.tale.homemade.vhs.opening | Opening to Tom and Jerry: A Nutcracker Tale 2007 VHS (Homemade)
 4765 | 1h28 | scooby-doo-and-the-ghoul-school-1988 | Scooby Doo And The Ghoul School ( 1988)
-[LONG] 4677 | 76h56 | rtve-tve-antena-3-telecinco-1980-2000 | RTVE TVE ANTENA 3 TELECINCO 1980 2000
 [SERIES,LONG] 4672 | 11h33 | dvd-transfer-35 | DVD Transfer 36 (Mostly Cartoons Recorded During Fall 1990)
 [LONG] 4533 | 3h54 | public-domain-cartoons-on-vhs-from-palace-video-uk | Public domain cartoons on VHS from Palace Video (UK)
 [LONG] 4470 | 47h47 | praisethelordfebruary31993 | TBN Praise the Lord Archive
 4429 | 46m | 2006.11.14-looney-tunes-movies-m-16-hd-ensemble-bah-humduck-a-looney-tunes-christmas-1_202512 | Bah, Humduck! A Looney Tunes Christmas
-4317 | 1h37 | b.-the-flintstones-surfin-fred | Hanna-Barbera: Wiki Waki Sports Full VHS (Recreation)
+[SERIES] 4317 | 1h37 | b.-the-flintstones-surfin-fred | Hanna-Barbera: Wiki Waki Sports Full VHS (Recreation)
 [LONG] 4174 | 8h50 | 17-on-the-daltons-trail | Lucky Luke - Hanna-Barbera Series (1984) Mostly Complete English Dub
 4164 | 1h15 | bugs-bunny-friends-1983-liberty-home-video-australian-vhs-release | Bugs Bunny & Friends (1983 Liberty Home Video - Australian VHS Release)
 4093 | 1h54 | LooneyTunesAndDrSuessVHS1992_201803 | Looney Tunes And Dr Suess VHS 1992
 4056 | 6m | 1001-rabbit-tales-cut-scene | Cut sequence from Bugs Bunny's 1001 Rabbit Tales
 [LONG] 4019 | 7h57 | boomerang-november-2004-woc | Boomerang November 2004 WOC
-3942 | 20m | dragon-ball-z-kai-episode-6-english-dubbed | Dragon Ball Z Kai Episode 6 English Dubbed (Boomerang Broadcast)
 3922 | 1h16 | vintage-vhs-scooby-doo-and-the-legend-of-the-vampire | [Vintage VHS] Scooby Doo and the Legend of the Vampire
 3884 | 1h53 | hannabarbera-supersunday | Super Sunday (4 Episodes) - December 1985
-3816 | 2h18 | the-fender-bender-500 | Hanna-Barbera - The Fender Bender 500 Existing Collection (English Restoration)
+[SERIES] 3816 | 2h18 | the-fender-bender-500 | Hanna-Barbera - The Fender Bender 500 Existing Collection (English Restoration)
 [LONG] 3746 | 5h17 | c.v.n.-childrens-video-network-the-german-dubbed-vhs-collection | C.V.N. (Children's Video Network) - The German-dubbed VHS Collection
-3684 | 21m | dragon-ball-z-kai-episode-5-english-dubbed | Dragon Ball Z Kai Episode 5 English Dubbed (Boomerang Broadcast)
 3676 | 58m | loony-times-of-abbott-and-costello-and-tales-of-abbott-and-costello | Loony Times of Abbott & Costello & Tales of Abbott & Costello
-[LONG] 3626 | 5h39 | 1992saturdaymorningchristmastape | Blank VHS Tape: Some Saturday Morning & Christmas Stuff (1992)
+[SERIES,LONG] 3626 | 5h39 | 1992saturdaymorningchristmastape | Blank VHS Tape: Some Saturday Morning & Christmas Stuff (1992)
 3610 | 20m | bill-teds-excellent-adventures-s02e04 | Bill & Ted's Excellent Adventures - S02E04 - Leave it to Bill & Ted
 3542 | 2h53 | looney-tunes-merrie-melodies_1929-1969 | Looney Tunes Collection (1929-1969)
 3540 | 1h19 | vintage-vhs-scooby-doo-and-the-loch-ness-monster | [Vintage VHS] Scooby Doo! and the Loch Ness Monster
 [SERIES] 3531 | 11m | opening-and-closing-to-charlottes-web-2003-vhs | Opening and Closing to Charlotte's Web 2003 VHS
 3520 | 1h32 | scooby-doo-and-the-cyber-chase_202411 | SCOOBY DOO AND THE CYBER CHASE
 3491 | 1h39 | the-earth-day-special-1990 | The Earth Day Special 1990
-3423 | 27m | casper-the-ghost-friends-volume-2 | Casper The Ghost & Friends: Volume 2
+[SERIES] 3423 | 27m | casper-the-ghost-friends-volume-2 | Casper The Ghost & Friends: Volume 2
 3410 | 30m | felix-the-cat-redrawn-and-colorized | Felix The Cat (Radio & Television Packagers redrawn and colorized versions)
 [SERIES] 3304 | 19m | captured-file-093scooby-doo-dvs-vhs-closing | Opening And Closing To Scooby-Doo 2002 Descriptive Video Service VHS
-3213 | 43m | tom-and-jerry-festival-of-sport-1998-uk-vhs | Tom And Jerry Festival Of Sport (1998 UK VHS)
+[SERIES] 3213 | 43m | tom-and-jerry-festival-of-sport-1998-uk-vhs | Tom And Jerry Festival Of Sport (1998 UK VHS)
 3141 | 1h21 | vintage-vhs-tom-and-jerry-blast-off-to-mars | [Vintage VHS] Tom and Jerry: Blast Off To Mars
 3068 | 7m | yt-5s.com-opening-to-willy-wonka-and-the-chocolate-factory-2001-vhs-360p | Willy Wonka and the Chocolate Factory 2001 VHS Opening
-[SHORT] 3002 | 3m | vts-01-1_20240330 | VHS Tape: Scooby Doo on Disney Channel (1995 or 1996) (Screen Bug Parts & Snippets Only)
+[SERIES,SHORT] 3002 | 3m | vts-01-1_20240330 | VHS Tape: Scooby Doo on Disney Channel (1995 or 1996) (Screen Bug Parts & Snippets Only)
 2924 | 1h14 | t.j_20240412 | Tom and Jerry: Whiskers Away! (2003 US VHS) (07/14/2005 Reprint)
 [SERIES,SHORT] 2903 | 3m | opening-to-willy-wonka-and-the-chocolate-factory-1999-vhs-1080p | Willy Wonka and the Chocolate Factory 1999 VHS Opening
-2861 | 20m | dragon-ball-z-kai-episode-7-english-dubbed | Dragon Ball Z Kai Episode 7 English Dubbed (Boomerang Broadcast)
 2792 | 6m | huckleberry-hound-boomerang-recording-2000 | Huckleberry Hound Boomerang Recording (~ 2000)
 2790 | 29m | comic-toons-porky-pig | ComicToons - Porky Pig
-2759 | 20m | dragon-ball-z-kai-episode-8-english-dubbed | Dragon Ball Z Kai Episode 8 English Dubbed (Boomerang Broadcast)
-2726 | 21m | dragon-ball-z-kai-episode-11-english-dubbed | Dragon Ball Z Kai Episode 11 English Dubbed (Boomerang Broadcast)
 [SERIES,LONG] 2694 | 18h28 | homemade-stuff | My homemade DVD ISOs
-2684 | 1h13 | taz_20240312 | Looney Tunes Presents: Taz's Jungle Jams (2000 VHS Rip)
+[SERIES] 2684 | 1h13 | taz_20240312 | Looney Tunes Presents: Taz's Jungle Jams (2000 VHS Rip)
 2657 | 47m | warner-home-video_20220501_1352 | Tom & Jerry's Wild & Wacky Adventures
 [LONG] 2632 | 5h16 | the-tom-and-jerry-comedy-show-1980-the-ctc-english-redub | The Tom and Jerry Comedy Show (1980) - The CTC English Redub
 2629 | 59m | space-jam-january-22-1996-rough-cut | Space Jam - January 22, 1996 - Rough Cut
-2568 | 1h31 | yogi-bear-and-the-invasion-of-the-space-bears-1989-uk-vhs | Yogi Bear And The Invasion Of The Space Bears (1989 UK VHS)
+[SERIES] 2568 | 1h31 | yogi-bear-and-the-invasion-of-the-space-bears-1989-uk-vhs | Yogi Bear And The Invasion Of The Space Bears (1989 UK VHS)
 [LONG] 2525 | 4h42 | the-fonz-the-happy-days-gang | The Fonz & The Happy Days Gang
 2454 | 9m | atom-ant-boomerang-recording-2000 | Atom Ant Boomerang Recording (~ 2000)
 2419 | 29m | emperors-new-clothes-1990 | Timeless Tales from Hallmark: The Emperor's New Clothes (1990)
 [SERIES] 2406 | 2h35 | its-the-wolf_202601 | Its The Wolf (1969) Complete Series
-2397 | 2h05 | 045.-wacky-quackers-partial-episode | Hanna-Barbera - Laurel and Hardy Existing Collection (English Restoration)
-[LONG] 2353 | 3h55 | scooby-doos-greatest-mysteries-2002-vhs | Scooby Doo's Greatest Mysteries (2002 VHS)
+[SERIES,LONG] 2353 | 3h55 | scooby-doos-greatest-mysteries-2002-vhs | Scooby Doo's Greatest Mysteries (2002 VHS)
 2322 | 2h23 | FenderBender500Japanese | Fender Bender 500 (Japanese)
 2267 | 27m | bedrockin-and-rappin | Bedrockin' And Rappin' A 1991 Hanna-Barbera VHS Release
-[LONG] 2261 | 3h00 | looney-tunes-01-a-wild-hare-1940_202601 | Looney Tunes Bugs Bunny Cartoons (French)
 [SERIES] 2245 | 15m | sdom2002usvhsop | Opening to Scooby Doo's Original Mysteries (US VHS, 2002)
-2229 | 21m | dragon-ball-z-kai-episode-10-english-dubbed | Dragon Ball Z Kai Episode 10 English Dubbed (Boomerang Broadcast)
 2202 | 1h24 | americasteenagersgrowingupontelevision19980730wfaa | America's Teenagers: Growing Up On Television 1998-07-30
 [LONG] 2199 | 5h22 | josieatpc | Josie and the Pussycats (Complete)
-2193 | 21m | dragon-ball-z-kai-episode-9-english-dubbed | Dragon Ball Z Kai Episode 9 English Dubbed (Boomerang Broadcast)
 2181 | 6m | scooby-doo-on-zombie-island-previews-1999 | Scooby Doo On Zombie Island Previews (1999) VHS RIP
 [JUNK] 2167 | 7m | VCD2341340 | Nickelodeon partial commercial break and part of Looney Tunes, June 1991
 [SERIES,LONG] 2163 | 15h26 | mystery-mask-mix-up_202602 | Scooby-Doo VHS and DVD Collection
-2154 | 21m | dragon-ball-z-kai-episode-4-english-dubbed_202302 | Dragon Ball Z Kai Episode 4 English Dubbed (Boomerang Broadcast)
 2128 | 23m | bill-teds-excellent-adventures-s01e07 | Bill & Ted's Excellent Adventures - S01E07 - A Black Night in San Dimas
 2093 | 23m | bill-teds-excellent-adventures-s01e06 | Bill & Ted's Excellent Adventures - S01E06 - Birds of a Feather Stick to the Roof of Your 
 2090 | 1h00 | porky-pig-vhs-dutch-dub | Porky Pig - Hollywood Electric Video (VHS Dutch dub)
@@ -238,11 +222,10 @@
 2013 | 2h08 | doraemon-sprout-and-boomerang-2015 | Doraemon, Sprout And Boomerang 2015
 1993 | 6m | the-timid-toreador-kit-parker-films-version | The Timid Toreador (1940) - Kit Parker Films Version
 1981 | 11m | uncommon-ephemera-filmstrip-59110-the-jetsons-in-down-to-earth-nutrition-nutrit | Filmstrip: "Nutrition Basics"
-1976 | 1h39 | tom-and-jerry-unknown-pirated-russian-voiceover | Tom & Jerry Pirated Russian Voiceover by Юрий Живов
 1974 | 39m | the-new-scooby-doo-movies-sonny-and-cher-swedish | The New Scooby Doo Movies Sonny And Cher ( Swedish)
 1965 | 23m | bill-teds-excellent-adventures-s01e12 | Bill & Ted's Excellent Adventures - S01E12 - A Job, A Job, My Kingdom for a Job
 [SERIES] 1959 | 5m | opening-to-yogi-the-easter-bear-1994-vhs | Opening To Yogi The Easter Bear 1994 VHS
-1947 | 56m | bugs-bunny-and-friends-1993-full-vhs | Bugs Bunny and Friends (1993, Full VHS)
+[SERIES] 1947 | 56m | bugs-bunny-and-friends-1993-full-vhs | Bugs Bunny and Friends (1993, Full VHS)
 1944 | 1h14 | scooby-doo-and-the-witchs-ghost-2000-australian-vhs | Scooby Doo! And The Witch's Ghost ( 2000 Australian VHS)
 1910 | 25m | cartoon-time-1983-portland-video-vhsrip_202112 | Cartoon Time (1983, Portland Video - VHSrip)
 1895 | 1h38 | bugs-bunny-show-s1 | The Bugs Bunny Show - Season 1 (incomplete) Archive
@@ -252,57 +235,39 @@
 1834 | 47m | wonder-toons-philip-loro-prints-of-vhs-tapes | Wonder Toons (Philip L'Oro prints of VHS tapes)
 1803 | 1h23 | scooby-doo-zombie-island | Scooby Doo Zombie Island VHS
 1799 | 1h17 | looney-tunes-sbt-01081990 | Looney Tunes (SBT - 01/08/1990)
-[LONG] 1784 | 4h24 | cartoon-network-1 | Cartoon Network # 1
 [LONG] 1775 | 7h28 | Galtar | Galtar and the Golden Lance (Complete)
-[JUNK,LONG] 1755 | 5h32 | video-output-C2ACFA17-B2CD-44A7-A732-9B652A1FDA14-1 | Boomerang | 5 Hours of Nostalgia Overload | Full Episodes w/Commercials/Bumps
-1742 | 1h06 | scooby-doo-haxans-spoke-svenskt-tal | Scooby-Doo & Häxans Spöke (Svenskt Tal)
-1740 | 20m | dragon-ball-z-kai-episode-12-english-dubbed | Dragon Ball Z Kai Episode 12 English Dubbed (Boomerang Broadcast)
-1737 | 8m | cn-desenhos-inc | Cartoon Network - Hanna-Barbera INC
-1716 | 2h32 | ldvd-132353-0 | Boomerang - Casper and Friends #3 (2003)
+[JUNK,SERIES,LONG] 1755 | 5h32 | video-output-C2ACFA17-B2CD-44A7-A732-9B652A1FDA14-1 | Boomerang | 5 Hours of Nostalgia Overload | Full Episodes w/Commercials/Bumps
 1705 | 32m | the-new-scooby-doo-mysteries_2023 | The New Scooby Doo Mysteries (1984) S02E13 A Nutcracker Scoob
-1695 | 2h10 | bbc-one-2000-fix-foxi-vhs | BBC One c. 2000 | ChuckleVision, Fix & Foxi, Tweenies, Hububb | Cartoon Network c. 2000 | 
 [SERIES] 1690 | 6m | bugsbunnys1001rabbittales2001VHSopening60fps | Opening to Bugs Bunny's 1001 Rabbit Tales 2001 VHS (FULL HD AND 60FPS!!!!!)
 1680 | 1h55 | 2023-11-25-22-54-04 | Complete VHS Tape: Tom and Jerry, Bad Day at Black Rock, and Broadminded on Turner Classic
-1672 | 55m | VaultingEpisode74 | Vaulting - Jetsons The Movie
 1672 | 7m | notes-to-you-kit-parker-films-version | Notes To You (1941) - Kit Parker Films Version
 1666 | 20m | bill-teds-excellent-adventures-s02e03 | Bill & Ted's Excellent Adventures - S02E03 - The Star Strangled Banner
-1645 | 1h45 | cartoon-network-2 | Cartoon Network # 2
 1640 | 26m | vintage-vhs-jetsons-millions | [Vintage VHS] Jetson's Millions
-1617 | 1h00 | a-looney-tunes-christmas | A Looney Tunes Christmas (1998 UK VHS)
+[SERIES] 1617 | 1h00 | a-looney-tunes-christmas | A Looney Tunes Christmas (1998 UK VHS)
 [LONG] 1614 | 3h08 | 2-stupid-dogs-atsc-broadcast-rips | 2 Stupid Dogs ATSC Broadcast Rips
 1607 | 16m | 2023-09-21-20-51-04 | Japanese Looney Tunes - The High and the Flighty - Daffy Duck VHS
 [LONG] 1595 | 3h30 | midnight-partol-english-dub | Midnight Patrol: Adventures in the Dream Zone (Partially Lost English Dub)
-[LONG] 1570 | 6h15 | cartoon-network-6 | Cartoon Network # 6
 [JUNK,SERIES] 1566 | 40m | cartoon-network-commercials-from-late-march-1998-720p | Cartoon Network commercials from late March 1998
 [JUNK] 1552 | 1h00 | classic-animation-commercialsofthe-5060s | Classic Animation Commercials Commercials of the 50s & 60s (1988)
 1524 | 29m | daffy-duck-1986-public-domain-vhs-by-parents-approved-video | Daffy Duck (1986 Public Domain VHS by Parents Approved Video)
 [SERIES] 1506 | 5m | opening-and-closing-to-scooby-doo-and-the-ghoul-school-2001-vhs | Opening and Closing to Scooby-Doo And The Ghoul School 2001 VHS
-[LONG] 1502 | 11h08 | LT-special-TV-ita | Looney Tunes special televisivi e film (ITA)
 [LONG] 1492 | 6h11 | vhs3-2007-10-00 | [VHS #3] Sonic X, Pokemon Ranger And The Temple Of The Sea, Pokemon (TV), Scooby-Doo (2007
-[LONG] 1478 | 6h09 | 20210101-000015-b | Cartoon Network 2001 Home Recording
 1459 | 32m | rappin-n-rhymin | Rappin' 'n Rhymin' A 1991 Hanna-Barbera VHS Release
 1454 | 35m | inki-mynah | The Complete Inki Series
 1454 | 47m | video-fun-parade | Video Fun Parade
-1450 | 23m | tvi-scooby-doo-pt-br | TVI Scooby Doo PT BR
-1446 | 52m | fun-parade-volume-3-1988-vidage-vhsrip | Fun Parade: Volume 3 (1988, Vidage - VHSrip)
+[SERIES] 1446 | 52m | fun-parade-volume-3-1988-vidage-vhsrip | Fun Parade: Volume 3 (1988, Vidage - VHSrip)
 1421 | 57m | looney-tunes-and-merrie-melodies-dutch-dub-of-public-domain-shorts | Looney Tunes and Merrie Melodies (Dutch dub of public domain shorts)
 1418 | 29m | comic-toons-winky-the-watchman-other-cartoon-classics | ComicToons - Winky The Watchman & Other Cartoon Classics
 [LONG] 1414 | 3h04 | the-new-scooby-doo-movies-ep-3-1972 | The New Scooby Doo Movies (1972) (5 random episodes - UK recording with adverts 1994)
 1388 | 26m | vintage-vhs-the-flintstones-dino--juliet | [Vintage VHS] The Flintstones: Dino & Juliet
 1382 | 55m | vintage-vhs-the-flintstones-babe-in-bedrock | [Vintage VHS] The Flintstones: Babe In Bedrock
-[SERIES] 1381 | 2h24 | dvd-transfer-60 | DVD Transfer 60 (Super Bowl XVII and bonus Flintstones episode)
 1365 | 1h01 | st015funhouse-scooby-doo | Funhouse Scooby Doo
-1364 | 2h56 | Looney-Tunes-Argentina-VHS | Looney Tunes - Doblajes de Argentina
 1355 | 27m | comic-toons-bugs-bunny | Comic Toons Presents - Bugs Bunny
 1349 | 24m | looney-van-gogh | Looney Van Gogh
 [LONG] 1342 | 17h30 | boomerang-june-2004-woc | Boomerang June 2004 WOC
 1333 | 1h38 | rare-hanna-barbera-cartoon-classics-vhs | Rare Hanna Barbera Cartoon Classics Vhs
-[LONG] 1327 | 6h12 | scooby-doo-marathon | Scooby Doo Where Are You? Marathon (Scooberang VHS)
-1323 | 5m | old-vhs-tapes-1998-cartoon-network-trim | ToonHeads - Sports (Partial)
 [JUNK,LONG] 1289 | 3h56 | cartoon-networks-the-big-game-xxix-bugs-vs-daffy | Cartoon Network's The Big Game XXIX Bugs Vs Daffy (Full broadcast with commercial breaks)
 [LONG] 1281 | 4h27 | scooby-doo-9go | Scooby-Doo (2002) 9GO TV Broadcast
-[LONG] 1272 | 6h10 | narnia-and-cartoon-network-christmas-specials-woc-tape-december-2008 | ABC Family/Cartoon Network WOC VHS Recording (December 12-13, 2008)
-1271 | 2h59 | looney-tunes-1941x-11-goofy-groceries-eng-fre-x-264 | Looney Tunes Bob Clampett Cartoons (French)
 [LONG] 1269 | 9h20 | pound-puppies-1986 | Pound Puppies (1986)
 [JUNK,SERIES] 1254 | 12m | retro-90s-snack-commercials-nostalgia-1080p-60 | RETRO 90s Snack Commercials *nostalgia*
 1246 | 7m | ali-baba-bound-kit-parker-films-version | Ali Baba Bound (1940) - Kit Parker Films Version
@@ -311,68 +276,49 @@
 1230 | 1h18 | classic-scooby-doo-home-video | Classic Scooby Doo Home Video
 1210 | 13m | sapsinchaps | Looney Tunes - Saps In Chaps (1942)
 1208 | 8m | merriemelodiesfallinghare1943dutchdub | Falling Hare (1943) Dutch dub
-1188 | 1h14 | 2026-01-22-21-14-36 | Cartoon Network Video: Foul Play in Funland (1996)
 [SERIES] 1184 | 27m | jetsons-microchip-chumps-full-dvd | Jetsons Microchip Chumps Full DVD
 1182 | 2h00 | 1990-09-abc-saturday-morning-bugs-bunnyy-tweety-little-rosey-a-pup-named-scooby-doo | Saturday Morning Cartoons (September 1990) Bugs Bunnyy & Tweety, Little Rosey, A Pup Named
-[LONG] 1181 | 6h10 | the-flintstones-marathon-tape-cn-woc-may-21-1994 | Non-Stop Stones-a-Thon (Cartoon Network) (May 21, 1994)
 [SERIES] 1177 | 6m | youtube-Qyktq9oI4K8 | Youtube: Qyktq9oI4K8 - Opening To Scooby Doo on Zombie Island 2000 VHS
 1176 | 2h53 | 02-buddys-beer-garden | Looney Tunes: Buddy Collection (1933-1935)
-[SERIES,LONG] 1172 | 6h21 | dvd-transfer-163 | DVD Transfer 163 (Odds and Ends - Miscellaneous Mid-2000s Recordings)
-1166 | 1h55 | looney-tunes-01-a-wild-hare-1940 | Looney Tunes Tex Avery Cartoons (French)
 [SHORT] 1156 | 3m | opening-to-the-cabbage-patch-kids-first-christmas-1991-vhs-360p | Cabbage Patch Kids First Christmas 1991 VHS Opening
 1153 | 57m | dutch-dubbed-vhs-of-looney-tunes-and-merrie-melodies | Looney Tunes & Merrie Melodies (1940-43, Dutch dub)
 [LONG] 1152 | 18h28 | june-bugs-r | June Bugs
 [SERIES] 1147 | 5m | opening-to-scooby-doo-2-monsters-unleashed-2004-vhs | Opening To Scooby Doo 2 Monsters Unleashed 2004 VHS
-1143 | 18m | full-vhs-mgmua-home-video-september-1988-sneak-previews-featuring-mgm-cartoon-moviestars | FULL VHS: MGM/UA Home Video - September 1988 Sneak Previews (featuring MGM Cartoon Moviest
+[SERIES] 1143 | 18m | full-vhs-mgmua-home-video-september-1988-sneak-previews-featuring-mgm-cartoon-moviestars | FULL VHS: MGM/UA Home Video - September 1988 Sneak Previews (featuring MGM Cartoon Moviest
 [SERIES,SHORT] 1137 | 3m | opening-to-looney-tunes-back-in-action-2004-demo-vhs-warner-home-video-480p | Looney Tunes Back in Action 2004 Demo VHS Opening
-1125 | 2h16 | cartoon-network-july-16-1995 | Cartoon Network - Mr. Spim's Cartoon Theatre (The Gay Purr-ee) + World Premiere Toons(Fat 
 1123 | 1h16 | 20240727_20240727_0548 | Scooby Doo And The Mask Of Blue Falcon
 1110 | 1h16 | concertista-desconcertado | Some old SBT Tom and Jerry CBS airings with end cards
 [LONG] 1094 | 8h05 | 2026-07-08-20-14-31 | Boomerang (2009), ABC and Discovery Channel (2005)
 1090 | 8m | tom-and-jerry-puss-gets-the-boot-1940-philip-l-oro-print | Tom and Jerry: Puss Gets the Boot (1940, Philip L' Oro print)
 1088 | 1h13 | merrie-melodies-classicos-de-animacao | [VHS] Merrie Melodies - Clássicos De Animação [1997] [VHS] [1333/97]
-1088 | 1h33 | uml_ep203 | UltraMediaList: Episode 203
-[LONG] 1077 | 6h09 | cartoon-network-full-block-woc-2000-09-10-scooby-doo-acme-hour-rocky-bullwinkle- | Cartoon Network 6+ hours WOC ( 2000 09 10) Scooby Doo, ACME Hour, Rocky & Bullwinkle, Dudl
-1064 | 2h26 | sora-talks-about-03-logo-mysteries-where-are-they-now | Sora Talks About/The Sora Cafe
 [SERIES] 1060 | 1h55 | vts-01-1_20260408 | TNT WOC VHS Recording (Toons block, September 26, 1993) (Toshiba DVD Capture)
 1047 | 2h52 | 32-bosko-in-person | Looney Tunes: Bosko Collection (1929-1933)
-1040 | 8m | tvi-os-jetsons-inc-pt-br | TVI Os Jetsons INC PT BR
 1029 | 2h42 | ze-buscape-1965 | ZÉ BUSCAPÉ - 1965
 1016 | 1h41 | scooby-doo-2-monsters-unleashed_202501 | Scooby Doo 2 Monsters Unleashed
-[LONG] 1011 | 3h33 | 2023-08-02-15-24-27-1 | Comedy Central/Cartoon Network (May 1998?)
 1008 | 1h00 | the-smurfs-on-boomerang-2 | The Smurfs On Boomerang
 [JUNK] 1008 | 17m | youtube--4cLOcxn020 | NBC Network - A Flintstone Christmas - KRBC-TV (Commercial Breaks & Excerpts, 12/7/1977) �
-998 | 31m | 3gtapeblank-1g | 3-G Unknown Tape
-[LONG] 993 | 6h26 | looney-tunes-italian-vhs-collection | Looney Tunes Italian VHS collection
-993 | 1h03 | vts-01-1_20260717_2343 | TBS WOC VHS Recording (Cartoon block, July 1990)
-991 | 1h03 | thepuppysnewadventuresakathepuppysfurtheradventuresandmoominfromcbbcin19983episodes | 1998 Moomin and Puppy Tape #4
-971 | 1h31 | boomerang-krypto-the-superdog-encodes-2012-2010 | Boomerang - Krypto The Superdog Airings (2010/2012)
+[SERIES] 998 | 31m | 3gtapeblank-1g | 3-G Unknown Tape
+[SERIES] 993 | 1h03 | vts-01-1_20260717_2343 | TBS WOC VHS Recording (Cartoon block, July 1990)
+[SERIES] 991 | 1h03 | thepuppysnewadventuresakathepuppysfurtheradventuresandmoominfromcbbcin19983episodes | 1998 Moomin and Puppy Tape #4
 968 | 1h00 | tbs-great-international-toon-in-looney-tunes-how-the-grinch-stole-christmas-w-o-c | ARCHIVE - #13 (TBS - Great International Toon In - Looney Tunes, How The Grinch Stole Chri
-962 | 10m | wbscreeners | Warner Bros. Family Entertainment VHS Screener Lot
 948 | 1h43 | the-jetsons-the-complete-first-season | The Jetsons The Complete First Season
-943 | 21m | thepuppysnewadventuresakathepuppysfurtheradventuresfromcbbcin19981episode | 1998 Moomin and Puppy Tape #6
+[SERIES] 943 | 21m | thepuppysnewadventuresakathepuppysfurtheradventuresfromcbbcin19981episode | 1998 Moomin and Puppy Tape #6
 [SERIES] 935 | 8m | carrotblanca-web | Carrotblanca (1995) [720p Tubi rip]
-930 | 25m | toon-heads-family-reunion-undocumented-episode-from-1994-or-1995 | ToonHeads - Family Reunion (Undocumented Episode From 1994 or 1995)
 [LONG] 927 | 4h40 | beta-bugs-bunny-mtv | BETA Bugs Bunny MTV
-924 | 49m | scooby-doo-i-hollywood-omdubbning | Scooby Doo I Hollywood (Omdubb, 1996)
 [SERIES] 914 | 9m | top-80s-90s-cartoon-theme-songs-720p | Top 80s & 90s Cartoon Theme Songs
 [LONG] 911 | 6h38 | the-new-fred-and-barney-show | The New Fred And Barney Show (1973) Complete
 904 | 44m | s-01-movie-the-banana-splits-in-hocus-pocus-park | The Banana Splits in Hocus Pocus Park
 898 | 2h08 | wfld-nov-1st-1992 | WFLD Fox 32 (Nov 1st 1992)
 896 | 7m | a-pup-named-scooby-doo-1988-09-24-excerpt | A Pup Named Scooby Doo September 24, 1988 Excerpt re-aired December 31, 1988
-882 | 2h13 | looney-tunes-12-duck-amuck-1953 | Looney Tunes Chuck Jones Daffy Duck and Porky Pig Cartoons (French)
 877 | 2h56 | tom-and-jerry-marathon | Tom And Jerry Marathon
 [SERIES] 874 | 6m | opening-and-closing-to-scooby-doo-meets-the-boo-brothers-2001-vhs | Opening and Closing to Scooby-Doo! Meets The Boo Brothers 2001 VHS
-868 | 1h26 | thepuppysnewadventuresakathepuppysfurtheradventuresandmoominfromcbbcin19984episodes | 1998 Moomin and Puppy Tape #5
+[SERIES] 868 | 1h26 | thepuppysnewadventuresakathepuppysfurtheradventuresandmoominfromcbbcin19984episodes | 1998 Moomin and Puppy Tape #5
 [JUNK] 867 | 4m | youtube-uXDFsEoIiGY | Youtube: uXDFsEoIiGY - Cartoon Network Commercial Break 2 (1997)
 865 | 1h41 | tnt-toons-1993-woc | Flea Market TNT Toons Hanna-Barbera WOC VHS (September 26, 1993)
-859 | 36m | backyard-adventures-2003-vhs | Baby Looney Tunes: Backyard Adventures (2003 VHS)
-855 | 2h06 | looney-tunes-39-elmers-candid-camera-1940 | Looney Tunes Early Chuck Jones Cartoons (1938-mid 1942) (French)
-854 | 1h15 | looney-tunes-1943x-03-pigs-in-a-polka-eng-fre-x-264 | Looney Tunes Friz Freleng One-Shot Cartoons (1940-1964) (French)
+[SERIES] 859 | 36m | backyard-adventures-2003-vhs | Baby Looney Tunes: Backyard Adventures (2003 VHS)
 [LONG] 852 | 10h19 | bugs-bunnys-bustin-out-all-over-us-master | Looney Tunes Televised Specials (Original Broadcast Quality)
 850 | 1h33 | 20220607-205447 | Scooby-Doo! and the Witch's Ghost & The Wind in the Willows (Oct. 2000 TV-Airings) Tape
 [LONG] 850 | 8h10 | 20240501-063244-1.mp-4-boomerang-popeye-8hr-vhs-1st-gen | Boomerang 8-Hours of Popeye Marathon? Unknown date?
-849 | 1h16 | looney-tunes-merrie-melodies-german-dub-c.v.n. | Looney Tunes & Merrie Melodies (1937-43, German dub - C.V.N.)
 [LONG] 845 | 3h50 | 36.-new-the-jetsons-s-3-e-07-the-odd-pod-animated-80s | Random Hanna-Barbera Material #2
 842 | 58m | porky-pig-e-os-amigos | [VHS] Porky Pig e os Amigos [1991] [Visa Video] [1052/91]
 [SERIES] 839 | 5m | img-5656_202304 | Closing to Tom and Jerry The Movie 1993 VHS
@@ -380,27 +326,23 @@
 [LONG] 819 | 3h00 | plic-ploc-e-chuvisco-pixie-and-dixie-and-mr.-jinks-1958 | PLIC PLOC E CHUVISCO (PIXIE AND DIXIE AND MR. JINKS) - 1958
 817 | 2h35 | the-magic-riddle-once-upon-a-forest | Cindy und das Zauberrätsel/Meister Dachs und seine Freunde
 816 | 1h22 | scooby-doo-and-the-witches-ghost_202602 | Scooby Doo And The Witches Ghost
-815 | 18m | one-saturday-morning-bugs-bunny-and-tweety-show-ads-1999 | One Saturday Morning: "Bugs Bunny and Tweety Show" ads-1999
 [LONG] 810 | 5h28 | Josie_and_the_Pussycats_in_Outerspace | Josie and the Pussycats in Outer Space (Complete)
-802 | 1h01 | daffy-duck-and-friends-1993-full-vhs | Daffy Duck and Friends (1993, Full VHS)
-788 | 50m | looney-tunes-en-tooncast | Rare prints and dubs of Looney Tunes (Spanish)
-777 | 1h20 | speedy-e-silvestro-indagine-su-un-gatto | Speedy e Silvestro: Indagine su un gatto al di sopra di ogni sospetto FULL VHS
+[SERIES] 802 | 1h01 | daffy-duck-and-friends-1993-full-vhs | Daffy Duck and Friends (1993, Full VHS)
 776 | 54m | familjen-flintas-glada-show-vhs | Familjen Flintas glada show (The Flintstone Comedy Show) VHS -svensk tal/text
-774 | 1h02 | 1.-opening-to-scooby-doo-on-zombie-island-1998-vhs | Huey, Dewey, Louie and Webby on Zombie Island (1998 VHS)
+[SERIES] 774 | 1h02 | 1.-opening-to-scooby-doo-on-zombie-island-1998-vhs | Huey, Dewey, Louie and Webby on Zombie Island (1998 VHS)
 772 | 30m | bugs-bunnys-all-stars-1995-tnt-toons-broadcast | Bugs Bunny's All Stars 1994 TNT Toons Broadcast
 772 | 1h44 | censored11-cartoon | Censored 11 [Looney Tunes] Best Racist Cartoon
 [LONG] 770 | 5h58 | zororivhs | Zorori Le Magnifique VHS recording
 [LONG] 768 | 4h00 | scooby-doo-and-balto | Scooby Doo And Balto
-[LONG] 762 | 5h35 | partridge-family-2200-a.-d.-07-cupcake-caper | Partridge Family 2200 A.D. (English Restoration)
+[SERIES,LONG] 762 | 5h35 | partridge-family-2200-a.-d.-07-cupcake-caper | Partridge Family 2200 A.D. (English Restoration)
 761 | 23m | bugs-bunny-e-os-amigos-3-suisses | [VHS] Bugs Bunny E Os Amigos [Ano Desconhecido] [3 Suisses]
 761 | 7m | vintage-vhs-the-flintstones-dino-and-the-cave-mouse | [Vintage VHS] The Flintstones: Dino and the Cave Mouse
 750 | 19m | what-happened-to-saturday-morning-cartoons | What Happened To Saturday Morning Cartoons
-746 | 48m | vts-01-1_20260716_2100 | TBS Superstation WOC VHS Recording (Tom and Jerry Funhouse 1989-1990)
+[SERIES] 746 | 48m | vts-01-1_20260716_2100 | TBS Superstation WOC VHS Recording (Tom and Jerry Funhouse 1989-1990)
 [SERIES] 741 | 6m | img-5655_202304 | Opening to Tom and Jerry The Movie 1993 VHS
 738 | 24m | hanna-barberas-christmas-sing-a-long-1991 | Hanna-Barbera Super-Stars: Hanna-Barbera's Christmas Sing-A-Long! (1991)
 730 | 32m | 2025-08-24-04-57-24 | 1987 Hanna Barbera Top Rock Cartoon Music Videos VHS Scooby Doo Huey Lewis
-722 | 1h12 | vts-01-1-2_202301 | [WOC] The Smurfs (Partial)/The New Adventures of He-Man (Complete)/Police Academy: The Ani
-721 | 28m | looney-tunes-1935x-05-i-havent-got-a-hat-eng-fre-x-264 | Looney Tunes Early Friz Freleng Cartoons (1934-1938) (French)
+[SERIES] 722 | 1h12 | vts-01-1-2_202301 | [WOC] The Smurfs (Partial)/The New Adventures of He-Man (Complete)/Police Academy: The Ani
 719 | 6m | AlpineAntics1936 | Alpine Antics (1936) (Computer Colorized)
 713 | 2h07 | the-best-of-home-video-openings-closings-warner-bros.-edition-1 | The Best of Home Video Openings & Closings - Warner Bros. Edition #1
 [SERIES] 712 | 2h59 | looney-tunes-sunset-productions-1930-to-1943_202607 | Looney Tunes and Merrie Melodies (Sunset Productions-Guild Films) - Complete Collection
@@ -409,45 +351,33 @@
 [SERIES] 700 | 4m | img-8197_202306 | Opening to What's New, Scooby-Doo? Merry Scarry Holiday 2004 VHS
 700 | 49m | tom-and-jerry-boomerang-recording-2 | Tom And Jerry (Boomerang Recording) 2
 [LONG] 696 | 7h51 | PiratasdelasAguasNegras91 | Piratas de las Aguas Negras (1991)
-[LONG] 696 | 4h13 | estrellas-de-space-jam | Estrellas de Space Jam - VHS Español Latino
 [LONG] 693 | 9h02 | questtv-classic-cartoons | Classic Cartoons (Quest TV)
-[LONG] 680 | 4h52 | vts-01-1_20260122_2232 | MeTV Toons/Boomerang (Jpuffle5sfm)/Sega Dreamcast WOC VHS Recording (2025/2026)
-[LONG] 678 | 3h04 | looney-tunes-merrie-melodies-spanish-dubs-tv-rip | Looney Tunes and Merrie Melodies (Spanish Dubs) (TV RIP)
+[SERIES,LONG] 680 | 4h52 | vts-01-1_20260122_2232 | MeTV Toons/Boomerang (Jpuffle5sfm)/Sega Dreamcast WOC VHS Recording (2025/2026)
 675 | 31m | comic-toons-casper-the-ghost-other-cartoon-classics | Comic Toons Presents - Casper the Ghost & Other Cartoon Classics
-674 | 30m | scooby-doo-workprint-scenes | Scooby Doo! 2 - Workprint
-671 | 1h45 | looney-tunes-1948x-06-daffy-duck-slept-here-eng-fre-x-264 | Looney Tunes Robert McKimson Daffy Duck and Porky Pig Cartoons (French)
+[SERIES] 674 | 30m | scooby-doo-workprint-scenes | Scooby Doo! 2 - Workprint
 666 | 1h14 | gobots-battle-of-the-rock-lords | Gobots Battle Of The Rock Lords
 664 | 29m | as-aventuras-de-porky-pig | [VHS] As Aventuras De Porky Pig [1996] [Trisan Editores] [1325/96]
-660 | 27m | el-gerdito-porky | El Gerdito Porky
-660 | 2h25 | theyogibearshowsvenska | The Yogi Bear Show (1961) - Svenskt tal
-[LONG] 659 | 4h33 | 09-the-prisoner | Hanna Barbera - Jana of the Jungle (English Restoration)
+[SERIES,LONG] 659 | 4h33 | 09-the-prisoner | Hanna Barbera - Jana of the Jungle (English Restoration)
 [SERIES] 659 | 5m | img-1825_202312 | Opening to Hanna-Barbera's Christmas Sing-Along! 1989 VHS
 [LONG] 653 | 5h34 | tutubarao-1976 | TUTUBARÃO - 1976
 652 | 1h17 | 10-Cartoon-Classics-featuring-Bugs-Bunny-Daffy-Duck-Porky-Pig-and-Elmer-Fudd | 10 Cartoon Classics featuring Bugs Bunny, Daffy Duck, Porky Pig and Elmer Fudd
 652 | 1h23 | potsworth-and-the-midnight-patrol-full-1991 | Potsworth And The Midnight Patrol (Full 1991 Hanna Barbera Home Video VHS)
 648 | 1h25 | as-aventuras-de-daffy-duck | [VHS] As Aventuras De Daffy Duck [1996] [Trisan Editores] [1327/96]
-641 | 29m | Looney-tunes-redoblajes-raros | Looney tunes redoblajes raros
-637 | 5m | 1967-e-02.-quacker-trackers-daffy-speedy-975-tv | Quacker Trackers HQ TVRIP
-634 | 30m | toontown-collector-s-playhouse-bugs-bunny-vhs-freedownloadvideo.net | ToonTown Collector's Playhouse: Bugs Bunny (VHS)
+[JUNK] 634 | 30m | toontown-collector-s-playhouse-bugs-bunny-vhs-freedownloadvideo.net | ToonTown Collector's Playhouse: Bugs Bunny (VHS)
 633 | 53m | looney-tunes-weekender-cartoon-network-vhs | Looney Tunes Weekender - Cartoon Network UK (December 1999)
-[LONG] 628 | 6h07 | what-acartoon-3 | What ACartoon 3
 626 | 34m | a-christmas-story-hanna-barbera-tcm | TCM Salutes Hanna-Barbera: A Christmas Story - 1972 (Full Broadcast) - 3.12.2025
-626 | 36m | musical-adventures-2003-vhs | Baby Looney Tunes: Musical Adventures (2003 VHS)
+[SERIES] 626 | 36m | musical-adventures-2003-vhs | Baby Looney Tunes: Musical Adventures (2003 VHS)
 625 | 30m | as-aventuras-de-bugs-bunny | [VHS] As Aventuras De Bugs Bunny [1996] [Trisan Video] [1326/96]
 625 | 28m | comic-toons-the-adventures-of-daffy-duck | Comic Toons Presents - The Adventures of Daffy Duck
 625 | 1h00 | tom-and-jerry-million-dollar-cat | Tom And Jerry Unrestored
-622 | 6m | Polo_S01E01_28-09-2014_Boomerang_LA_TVRIP | Polo ● S01E01 (Boomerang LA, 28-09-2014) (TVRIP)
 [LONG] 621 | 6h03 | dickie-dumskalle-och-rackan-flyger-hogt-och-faller-djupt | Dickie Dumskalle & Rackan: Flyger högt – och faller djupt
 621 | 26m | yo-yogi-series-premiere-boomerang | Yo Yogi Huck's Doggone Day + Grindhog Day (Boomerang Channel SERIES PREMIERE) (10-30-2023)
 [SERIES] 613 | 4m | closing-to-flintstones-viva-rock-vegas-bootleg-vhs | Closing To Flintstones Viva Rock Vegas Bootleg VHS
 607 | 14m | top-16-of-80s-tv-series | Top 16 Of 80's TV Series
-604 | 51m | looney-tunes-1951x-12-early-to-bet-eng-fre | Looney Tunes Robert McKimson One-Shot Cartoons (1946-1964) (French)
 601 | 1h09 | tnttoonsmarch21993recreation | TNT Toons March 2, 1993 WOC (Custom Block)
 598 | 1h46 | wisc-cbs-bugs-bunny-christmas-twas-the-night-before-christmas-december-1987-wha- | ARCHIVE - #23 (WISC (CBS) - Bugs Bunny Christmas - Twas The Night Before Christmas (Decemb
 [SERIES] 592 | 5m | 2000s-snacks-junk-food-from-your-childhood-we-all-miss-nostalgia-720p | 2000s Snacks/Junk Food From Your Childhood We All Miss *nostalgia*
 [SERIES,SHORT] 586 | 2m | halloween-costumes-from-the-80s-90s-ben-cooper-720p | Halloween Costumes from the 80s/90s! *BEN COOPER*
-586 | 1h08 | looney-tunes-26-one-froggy-evening-1955 | Looney Tunes Chuck Jones One-Shot Cartoons (1942-1963) (French)
-582 | 19m | 20250418_20250418_1252 | 【CCTV播出版】猫和老鼠（一部分）
 580 | 1h26 | scooby-doo-on-zombie-island_202602 | Scooby Doo On Zombie Island
 575 | 1h00 | me-tv-toons-bugs-bunny-specials | MeTV Toons: Bugs and Daffy's Carnival of the Animals / Bugs Bunny in King Arthur's Court (
 573 | 2h27 | cartoon-time-o-reino-das-joias-perdidas | [VHS] Cartoon Time - O Reino Das Jóias Perdidas [1986] [Saturno Video] [0164/86]
@@ -458,116 +388,184 @@
 561 | 55m | abc-saturday-morning-cartoons-1985-1-of-2 | ABC Saturday Morning Cartoons 1985 w/ Scooby-Doo
 [LONG] 560 | 6h01 | tyne-tees-television-1998-11-21-bedknobs-and-broomsticks-looney-tunes-news-vhs | Tyne Tees Television (ITV) 21/11/1998 | Bedknobs and Broomsticks (1971), Looney Tunes, Nor
 559 | 30m | funhouse-video-bugs-bunny-co. | Funhouse Video Presents - Bugs Bunny & Co.
-558 | 8m | An-Itch-In-Time | An Itch in Time (1943) Doblaje original de United Artists
-555 | 1h11 | looney-tunes-11-you-ought-to-be-in-pictures-1940 | Looney Tunes Friz Freleng Daffy Duck and Porky Pig Cartoons (French)
-555 | 1h23 | looney-tunes-50-dough-ray-me-ow-1948 | Looney Tunes Arthur Davis Cartoons (French)
 550 | 8m | doggone-tired-rare-metrocolor-print | Doggone Tired (Rare Metrocolor Print) better version + Tom and Jerry CBS (1969-1970) full 
 548 | 6m | buddys-pony-express- | 1935‘s “Buddy's Pony Express” (Vhs) (quality improvement but incomplete titles)
 546 | 6m | buddy-decided-to-step-out--and-never-reaturn | 1935’s “Buddy step’s out”
 546 | 44m | smurfettes-greatest-quotes | Smurfette’s Greatest Quotes | The Smurfs | Cartoons for Kids
 545 | 2h02 | copy_848CCEA6-FEF2-4763-8E40-92501CF339A5 | The Tom and Jerry Comedy Show (Tom And Jerry Segments Only)
-544 | 29m | VHS-PATOLINOESEUSAMIGOS | VHS | Patolino e Seus Amigos (MPP Vídeo)
 543 | 2h14 | vhs-tape-atari-st-union-demo-loader-phl-17-copeland-video-power-flintstones-1990 | VHS Tape - Atari ST Union Demo Loader, PHL 17 Copeland, Video Power, Flintstones - 1990
 542 | 57m | robin-hood-e-os-amigos-visa-video | [VHS] Robin Hood e os Amigos [1991] [Visa Video] [1068/91]
 [SERIES,SHORT] 538 | 2m | img-1826_202312 | Closing to Hanna-Barbera's Christmas Sing-Along! 1989 VHS
-[JUNK,LONG] 533 | 4h11 | vts-01-1_20260317_2106 | TNT Toons St Patricks Day 1994 Custom Block with Commercials WOC VHS Recording
+[JUNK,SERIES,LONG] 533 | 4h11 | vts-01-1_20260317_2106 | TNT Toons St Patricks Day 1994 Custom Block with Commercials WOC VHS Recording
 [SERIES] 532 | 6m | opening-closing-to-scooby-doo-and-the-ghoul-school-2001-vhs-true-hq | Opening & Closing to Scooby-Doo and the Ghoul School 2001 VHS [True HQ]
 529 | 2h10 | 20240429-042639 | CN Late 1990s / TBS
 [LONG] 529 | 6h28 | scooby-doos-creepiest-capers_202512 | Scooby Doo's Creepiest Capers VHS
-528 | 8m | tom-and-jerry-212-buddies-thicker-than-water-moonsong | Tom and Jerry 212 Buddies Thicker Than Water [Moonsong]
 524 | 29m | comic-toons-rudolph-the-red-nosed-reindeer-other-cartoon-classics | Comic Toons Presents - Rudolph the Red Nosed Reindeer & Other Cartoon Classics
 520 | 33m | clumsy-smurfs-greatest-quotes | Clumsy Smurf’s Greatest Quotes | The Smurfs | Cartoons for Kids
 [LONG] 520 | 9h36 | devlin-1974-hanna-barbera | Devlin (1974) Hanna-Barbera aka Wild Wheels
 518 | 1h40 | cartoon-network-aug-1997 | Cartoon Network UK - August 1997 (VHS Recording)
 518 | 27m | comic-toons-puss-in-boots-other-cartoon-classics | Comic Toons Presents - Puss in Boots & Other Cartoon Classics
 518 | 2h21 | new-johnny-quest-the-men-terms-of-endearment-from-beyond-the-grave-ia-copy | New Johnny Quest The Men Terms Of Endearment From Beyond The Grave
-[LONG] 510 | 3h15 | mgm-golden-age-cartoons-1940-1960-archive | ТОМ Y ЈЕRRУ (1940 - 1960)
-505 | 6m | injun-trouble-1969-homemade-restoration | Looney Tunes - Injun Trouble (1969) HD Homemade Restoration
-504 | 1h20 | looney-tunes-24-for-scent-imental-reasons-1949 | Looney Tunes Pepé Le Pew Cartoons (French)
+[SERIES] 505 | 6m | injun-trouble-1969-homemade-restoration | Looney Tunes - Injun Trouble (1969) HD Homemade Restoration
 503 | 43m | tom-and-jerry-kids-katzen-piraten-katzen-piraten-wolfenstein-vatertag-cleocatra- | Tom and Jerry Kids - Katzen-Piraten (Katzen-Piraten, Wolfenstein, Vatertag, Cleocatra, Die
 500 | 1h57 | luluzinha-e-os-amigos | [VHS] Luluzinha e os Amigos [1991] [Visa Video] [1051/91]
 498 | 2h56 | bad-colorization | Looney Tunes (Official) Redrawn Colorized Prints (Shorts from 1935 - 1943)
 [LONG] 496 | 5h22 | 70s80sSaturdayMorningCartoons | Saturday Morning Cartoons 70s 80s Full 5 Hour
-495 | 1h18 | egghead | Every Egghead Episode
 [SERIES] 494 | 4m | img-5180_202304 | Opening to Looney Tunes Back in Action 2004 VHS
-493 | 6m | yippee-yappee-e-yahooey-dobragem-rtp-nao-restaurado | Yippee, Yappee e Yahooey ("Yippee, Yappee and Yahooee") (PT-PT) (Unrestored)
-492 | 1h15 | bugs-bunny-friends-1983-liberty-home-video-australian-vhs-release_202511 | Bugs Bunny & Friends (1983, Full VHS)
+[SERIES] 492 | 1h15 | bugs-bunny-friends-1983-liberty-home-video-australian-vhs-release_202511 | Bugs Bunny & Friends (1983, Full VHS)
 [SERIES,LONG] 488 | 31h08 | zororidvd | Zorori Le Magnifique Episodes 1 - 26 DVD
 [SERIES] 484 | 4m | img-1036_202310 | Opening to Scooby-Doo and the Ghoul School 2001 VHS
 483 | 50m | 037.-original-cartoons-daffy-snurre-spratt-presenteras-av-helmer-mudd-1 | Original Cartoon's Daffy & Snurre Sprätt (Presenteras Av Helmer Mudd) (1997)
-479 | 2h50 | canuto-y-canito-1959-hanna-barbera-latino_ | Canuto y Canito (1959, Hanna-Barbera) LATINO
 [JUNK,SHORT] 477 | 2m | youtube-MoksGNf764I | WGN Channel 9 - Bugs Bunny & Friends (Commercial Break #1, 1981)
 476 | 29m | funhouse-video-jack-and-the-beanstalk-other-cartoon-fables | Funhouse Video Presents - Jack and the Beanstalk & Other Cartoon Fables
-475 | 56m | vts-01-1_20241228 | Looney Tunes Comedy Hour (1985)
-467 | 5m | 1968-i-trucchi-dello-stregone-hocus-pocus-pow-wow | Looney Tunes Hocus Pocus Pow Wow (1968) - I Trucchi Dello Stregone
-464 | 29m | a-lad-in-bagdad | Looney Tunes Cal Howard, Ben Hardaway and Cal Dalton Cartoons (French)
+[SERIES] 475 | 56m | vts-01-1_20241228 | Looney Tunes Comedy Hour (1985)
 462 | 59m | tbs-bugs-bunny-christmas-special-vhs | TBS Bugs Bunny Christmas Special VHS
 455 | 2h02 | looney-tunes-thanksgiving-airing | Looney Tunes Thanksgiving Airing
 [JUNK] 454 | 26m | the-bugs-bunny-looney-tunes-comedy-hour-1986-partial-with-commercials | The Bugs Bunny Looney Tunes Comedy Hour 1986 (partial With Commercials)
 [JUNK] 452 | 1h00 | metv-toons-hare-s-to-bugs-a-bugs-bunny-celebration | MeTV Toons: Hare's to Bugs! A Bugs Bunny Celebration (Full Broadcast with Commercials) - 2
-451 | 26m | looney-tunes-1965x-16-boulder-wham | Looney Tunes Rudy Larriva Wile E. Coyote and the Road Runner Cartoons (French)
 449 | 1h10 | scooby-doo-pirates-ahoy | Scooby-Doo: Pirates Ahoy! (2006)
 447 | 10m | muttley-o-magnifico-1969 | MUTTLEY O MAGNIFICO - 1969
 446 | 1h17 | 9-10-23-cartoon-network | Cartoon Network Broadcast September 10th 2023
 [SERIES,SHORT] 446 | 3m | opening-to-batman-1989-vhs-hq-xmhv-n-01-sgwo | Opening to Batman 1989 VHS [HQ]
-446 | 2h02 | vts-01-1_20260801_0145 | ABC/WCHS-TV8 WOC VHS Recording (February 1993/Kids ads)
+[SERIES] 446 | 2h02 | vts-01-1_20260801_0145 | ABC/WCHS-TV8 WOC VHS Recording (February 1993/Kids ads)
 437 | 1h38 | the-man-called-flintstone-tcm | TCM Salutes Hanna-Barbera: The Man Called Flintstone - 1966 (Full Broadcast) - 3.12.2025
 432 | 2h39 | boomercast-2 | Classic Boomerang Broadcast 2
 [LONG] 430 | 34h28 | the-golden-age-of-looney-tunes-volume-1 | The Golden Age Of Looney Tunes (4 Volumes)
-427 | 29m | tales-of-abbott-costello | Tales of Abbott & Costello (1989, Full VHS)
+[SERIES] 427 | 29m | tales-of-abbott-costello | Tales of Abbott & Costello (1989, Full VHS)
 426 | 32m | tbsflintstones | The Flintstones TBS WOC Recording (16 minutes first and 2nd half only, 1990)
 [SERIES,LONG] 425 | 5h54 | dvd-transfer-95 | DVD Transfer 95 (Mostly Religious Broadcasts from September-October 1988)
 423 | 24m | elmer-fudd-e-os-amigos | [VHS] Elmer Fudd e os Amigos [1991] [Visa Video] [1049/91]
-423 | 1h26 | scooby-doos-puppy-dog-tales-1989-uk-vhs | Scooby Doo's Puppy Dog Tales (1989 UK VHS)
+[SERIES] 423 | 1h26 | scooby-doos-puppy-dog-tales-1989-uk-vhs | Scooby Doo's Puppy Dog Tales (1989 UK VHS)
 421 | 1h14 | scooby-doo-ja-saaren-zombiet-cut | Scooby-Doo ja saaren zombiet (Finnish dub)
 419 | 1h10 | det-var-en-gang-en-skog_202507 | Det var en gang en skog (Once Upon a Forest) - Norsk tale
 418 | 25m | youtube-R9_uRLlnXSY | LGR - Christmas Flash Games
-417 | 6m | horse-hare-hq-tvrip | Horse Hare HQ TVrip
 417 | 2h13 | looney-tunes-a-collection-of-arabic-dubbed-public-domain-cartoons | Looney Tunes: A Collection of Arabic-dubbed public domain cartoons
 415 | 9m | itv-1-saturday-8th | ITV1 London - Adverts & Continuity (Saturday 8th April 2006)
 413 | 7m | scooby-doo-behind-the-scenes | Scooby-Doo: Behind The Scenes
 [JUNK] 412 | 10m | 2024-09-13-14-56-04 | Scooby-Doo's Greatest Mysteries Screener/Not for Retail VHS Tape Advertisements
-412 | 4m | Oddbods_Transmision_Boomerang_LA_30-07-2015_TVRIP | Oddbods | Transmisión de Boomerang LA | 30-07-2015 (TVRIP)
 [SERIES] 404 | 1h24 | colorblocks-cartoons-1940-67 | Colorblocks Cartoons (1940-67) The Complete Series
 404 | 1h37 | hey-there-its-yogi-bear-tcm | TCM Salutes Hanna-Barbera: Hey There, It's Yogi Bear! - 1964 (Full Broadcast) - 3.12.2025
 [SERIES,LONG] 398 | 6h02 | dvd-transfer-81 | DVD Transfer 81 (Miscellaneous - Religious Broadcasts {August-September 1990})
 395 | 6m | the-jetsons-in-father-son-day | The Jetsons In Father & Son Day
-393 | 30m | toontown-collector-s-playhouse-daffy-duck-freedownloadvideo.net | ToonTown Collector's Playhouse: Daffy Duck
-391 | 1h35 | looney-tunes-back-in-action.ia | Looney Tunes Back In Action [FULL VHS]
-383 | 39m | looney-tunes-1949x-30-hippety-hopper | Looney Tunes Robert McKimson Sylvester Cartoons (French)
+[JUNK] 393 | 30m | toontown-collector-s-playhouse-daffy-duck-freedownloadvideo.net | ToonTown Collector's Playhouse: Daffy Duck
+[SERIES] 391 | 1h35 | looney-tunes-back-in-action.ia | Looney Tunes Back In Action [FULL VHS]
 [SHORT] 381 | 3m | boomerang-pre-launch | Boomerang USA – pre-launch loop and countdown
-380 | 4m | Oddbods_Transmision_Boomerang_LA_31-07-2015_TVRIP | Oddbods | Transmisión de Boomerang LA | 31-07-2015 (TVRIP)
 380 | 18m | mgm-ua-home-video-september-1988-sneak-previews-featurette | MGM/UA Home Video September 1988 Sneak Previews Featurette
-379 | 25m | cartoon-time-1983-portland-video-vhsrip_202507 | Cartoon Time (1983, Full VHS)
+[SERIES] 379 | 25m | cartoon-time-1983-portland-video-vhsrip_202507 | Cartoon Time (1983, Full VHS)
 [LONG] 379 | 6h02 | smurfs-popeye-more | 5 Hour Full Video VHS Recording of the Smurfs Popeye & Pink Panthers Party & More (PLUS Di
 378 | 8m | jun-nonomiya-saves-wonder-woman-hd-14 | Jun Nonomiya Saves Wonder Woman From The Demon Cyclops (Random Crossover Parody)
 376 | 1h38 | josie_and_the_pussycats_movie | Josie And The Pussycats (2001) (volume is a tad low)
-376 | 6m | looney-tunes-just-plane-beep-recorded-september-27-2025-8-30pm | Just Plane Beep (TVRip)
 [LONG] 376 | 10h48 | vhs_20260416 | DESENHOS DE VHS
 375 | 1h36 | boomercast-1 | Boomerang Classic Broadcast 1
 374 | 27m | poop-the-worst-arabian-nights-adaptation-ever | Poop The Worst Arabian Nights Adaptation Ever!
-373 | 55m | the-pac-man-rubix-hour-episode | The Pac Man & Rubix Hour Full Episode
 372 | 6m | boomerang-spain-tom-and-jerry1 | Casanova Cat ( Uncensored, Boomerang Spain Circa 2005 2006)
 371 | 16m | citv-continuity-bits-thursday-23rd-of-december-1999-no-advert | CITV Continuity Bits - Thursday, 23rd of December 1999 (No Advert)
 370 | 56m | 1979.05.12-wdvm-bad-news-bears-the-food-caper-the-bugs-bunny-mothers-day | 1979.05.12 - WDVM - Bad News Bears - The Food Caper, The Bugs Bunny Mothers Day Special
-367 | 29m | loony-times-with-abbott-costello | Loony Times with Abbott & Costello (1989, Full VHS)
+[SERIES] 367 | 29m | loony-times-with-abbott-costello | Loony Times with Abbott & Costello (1989, Full VHS)
 [LONG] 363 | 7h00 | amalgamation-1 | Video Amalgamation 1
 [SHORT] 362 | 2m | youtube-0u6ldFMo0eA | WPWR Channel 50 - Ultraman (Opening & Break, 1991)
-360 | 1h08 | scooby-doo-i-el-fantasma-de-la-bruixa | Scooby-Doo! and the Witch's Ghost (Valencian dub, 2005)
-355 | 42m | looney-tunes-1949x-10-mouse-wreckers-eng-dut-fre-hun-ita-scr-x-264 | Looney Tunes Hubie and Bertie Cartoons (French)
 355 | 1h06 | scooby-doo-and-the-cyber-chase-greek-dub | Scooby Doo And The Cyber Chase (Greek Dub)
 [SHORT] 353 | 2m | bmg-winter | Garfield & friends quickie comparisons to the original comic stips
 352 | 30m | freds-final-fling-boomerang-airing | Fred's Final Fling Boomerang Airing
 [SHORT] 351 | 3m | mrpapplerunvhs | CosmicToons' Experimental VHS: Mr. Potato Head - Apple Run
 [SERIES,LONG] 349 | 5h34 | the-partridge-family-2200-a.-d.-season-1-full-collection-720p | The Partridge Family, 2200 A. D. Season 1 (Full Collection) 720p
-345 | 41m | potsworth-nick-super-switch-the-nightmirror-pal-vhs | Potsworth and Co. - Nick's Super Switch / The Nightmirror (UK VHS Capture)
+[SERIES] 345 | 41m | potsworth-nick-super-switch-the-nightmirror-pal-vhs | Potsworth and Co. - Nick's Super Switch / The Nightmirror (UK VHS Capture)
 344 | 30m | VWFromTheVault006 | VW From The Vault 006 - Hanna-Barbara II
-344 | 2h28 | cartoon-crackups | Cartoon Network's Cartoon Crackups (2001 UK VHS)
-344 | 37m | cool-cat_202509 | Every Cool Cat Episode
+[SERIES] 344 | 2h28 | cartoon-crackups | Cartoon Network's Cartoon Crackups (2001 UK VHS)
 344 | 50m | tweety-and-inki-cartoon-festival | Tweety And Inki Cartoon Festival
 [SERIES,LONG] 341 | 6h27 | dvd-transfer-162_202401 | DVD Transfer 162 (August-September 1990 Recordings Including PBS Special and Dick Tracy Ca
-341 | 2h53 | looney-tunes-1944x-26-the-stupid-cupid-eng-fre-dut-comm-x-264_202604 | Looney Tunes Frank Tashlin Cartoons (French)
 341 | 28m | screen-original-presents-cartoon-show-no.-7-the-bugs-bunny-show | Screen Original Presents - Cartoon Show No. 7 - The Bugs Bunny Show
 339 | 29m | comic-toons-porky-pig_202507 | Comic Toons Presents - Porky Pig
-338 | 14m | shaggy-i-scooby-doo-en-accio-fragment | Shaggy & Scooby-Doo Get a Clue! (Valencian dub, 2010)
 336 | 29m | comic-toons-porkys-moving-day-other-cartoon-classics | Comic Toons Presents - Porky's Moving Day & Other Cartoon Classics
+329 | 2h40 | adaptive-music-1-title-01-01 | Adaptive Music 1
+328 | 56m | 20240426-144419 | Cartoon Network Baby Looney Tunes 2004 My Home Recording
+328 | 1h59 | the-banned-cartoons-of-looney-tunes-volume-1-1980-vhs | Looney Tunes Home Media Collection
+327 | 1h03 | scooby-doo-and-the-witchs-ghost-1999 | Scooby Doo And The Witchs Ghost (Greek Dub)
+[LONG] 327 | 3h03 | scooby-sunday-on-boomerang-dec-2001 | Boomerang UK - 16 December 2001 (Scooby Sunday) (VHS Recording)
+[LONG] 324 | 8h43 | els-picapedra-1x-12-el-bitllet-de-loteria | Els Picapedra (Valencian dub, 1995)
+324 | 12m | rvtv-Santos_Comics_-_Antonio_Alfaro_entre_la_ilustracion_y_la_historieta | Santos Cómics - Antonio Alfaro, entre la ilustración y la historieta
+[SERIES,SHORT] 323 | 2m | img-6572 | Closing to The Flintstones Collector's Edition Volume 3 1994 VHS
+322 | 25m | we-think-the-world-is-round | We Think The World Is Round
+321 | 27m | screen-original-presents-cartoon-show-no.-5-the-daffy-duck-show | Screen Original Presents - Cartoon Show No. 5 - The Daffy Duck Show
+319 | 1h48 | Fox-Kids-Special-Presentation-Dark-Water | Fox Kids Special Presentation - Dark Water
+319 | 23m | the-bugs-bunny-mystery-special-Lando18 | The Bugs Bunny Mystery Special
+[SERIES,LONG] 318 | 16h26 | 1975a-be-my-valentine-charlie-brown_202610 | PeaNuts Collection - 60s 70s 80s (35 Shows) (SD 480p)
+318 | 27m | hanna-barbera-the-flintstones-yabba-dabba-doo | Hanna Barbera The Flintstones Yabba Dabba Doo
+318 | 13m | scalp-trouble-1939_restored | Scalp Trouble (1939) Restored
+316 | 30m | funhouse-video-daffy-duck-co. | Funhouse Video Presents - Daffy Duck & Co.
+314 | 38m | krypton-force-videotoons-volume-1-2-looney-tunes-merrie-melodies | Krypton Force Videotoons Volumes 1 & 2 (Looney Tunes & Merrie Melodies)
+[SERIES,SHORT] 312 | 2m | img-8198 | Closing to What's New, Scooby-Doo? Merry Scarry Holiday 2004 VHS part 1
+[SERIES] 308 | 16m | opening-to-the-phantom-tollbooth-1989-demo-vhs | Opening to The Phantom Tollbooth 1989 Demo VHS
+308 | 30m | what-a-night-for-a-knight-2 | Scooby Doo Cartoon Network Broadcast
+305 | 29m | the-history-of-the-boomerang | The History Of The Boomerang
+303 | 1h43 | jetsons-meet-the-flintstones | Jetsons Meet The Flintstones
+302 | 23m | funhouse-video-porky-friends_202507 | Funhouse Video Presents - Porky & Friends
+302 | 26m | yogis-treasure-hunt-the-great-american-treasure-hunt | Yogi's Treasure Hunt The Great American Treasure Hunt
+[SERIES] 295 | 30m | zany-days-of-abbott-costello-202507 | Zany Days of Abbott & Costello (1989, Full VHS)
+[LONG] 293 | 11h31 | ben-10-2026-01-05-20002030 | Ben 10
+293 | 27m | comic-toons-simple-simon-other-cartoon-classics | Comic Toons Presents - Simple Simon & Other Cartoon Classics
+292 | 4m | vhs-update-082512 | VHS Update 08/25/12
+[SERIES,LONG] 287 | 6h20 | dvd-transfer-239 | DVD Transfer 239 (Miscellaneous 2005-06 Recordings - Mostly TBN Colby's Clubhouse Airings)
+286 | 17m | youtube-wgkekIbJVMc | Space Jam 2 ... Why?
+284 | 6m | aint-that-ducky-vhs-rip | Ain't That Ducky VHS Rip
+284 | 6m | merrie-melodies-inki-and-the-minah-bird-1943-stage-door-prod.-ver. | Merrie Melodies: Inki and the Minah Bird (1943, Stage Door Prod. ver.)
+[SERIES] 282 | 28m | screen-original-presents-cartoon-show-no.-7-bugs-bunny-1986-full-vhs | Screen Original Presents - Cartoon Show No. 7 - Bugs Bunny (1986, Full VHS)
+[SERIES] 281 | 57m | vts-01-1_20260709 | Toony Mozart/Yogi the Baby Mozart Bear (2000/2026 Homemade Baby Einstein DVD) VIDEO TS Fil
+280 | 55m | piu-piu-e-os-amigos-visa-video | [VHS] Piu-Piu e os Amigos [1995] [Visa Video] [3017/95]
+280 | 20m | the-looney-toon-3-episodes-in-french-vhsrip | The Looney Toon 3 episodes in French VHSrip
+279 | 1h44 | 1978.12.11-wapi-a-flintstones-christmas-1966-flintstones-busch-beer-sa | 1978.12.11 - WAPI - A Flintstones Christmas - 1966 - Flintstones - Busch Beer Sales Promot
+[LONG] 278 | 21h54 | veggie-tales-jonah-sing-along-songs-and-more-2002-vhs-0001 | Edwin's Favorites from Jack1 Set2 & Robert'sFullVHSsAndMore
+276 | 30m | cartoons-r-fun-daffy-duck-scrap-happy | Cartoons R Fun: Daffy Duck Scrap Happy (Vidtape, 1989)
+[SERIES,SHORT] 276 | 3m | img-6606_202304 | Closing to The Flintstones Collector's Edition Volume 18 1996 VHS (1999 Reprint)
+[LONG] 274 | 6h00 | jetsons-flintstones | Jetsons & Flintstones
+270 | 22m | looney-tunes-s-1948-e-29-kit-for-cat_202508 | Looney Tunes S 1948 E 29 Kit For Cat
+270 | 7m | the-huckleberry-hound-show-1x-57-robin-hood-yogi-1959 | The Huckleberry Hound Show 1x 57 Robin Hood Yogi 1959
+[SERIES] 268 | 32m | hello-kids-bugs-bunny-1997-full-vhs-greek-dub | Hello Kids!: Bugs Bunny (1997, Full VHS) (Greek dub)
+[SERIES,SHORT] 268 | 3m | opening-to-looney-tunes-back-in-action-2004-demo-vhs-warner-home-video | Opening to Looney Tunes: Back in Action 2004 Demo VHS [Warner Home Video]
+[SERIES] 267 | 4m | img-5412 | Opening to The Flintstones Collector's Edition Volume 1 1994 VHS (1998 Reprint)
+[SERIES] 267 | 41m | potsworth-king-potsworth-when-bubba-rules-pal-vhs | Potsworth and Co. - King Potsworth / When Bubba Rules (UK VHS Capture)
+267 | 2h34 | pup-scooby-scooby-doo-dexter-cow-and-chicken-cartoon-network_202611 | Cartoon Network - Pup Named Scooby Doo, Scooby Doo Where Are You, Dext'ers Laboratory, Cow
+263 | 28m | VWFromTheVault046HannaBarberaI | Vast Wasteland From The Vault 046 - Hanna Barbera I
+[SHORT] 260 | 3m | videoshop-2024-09-13-14-06-47-002 | Scooby Doo Where are You: Unmasking of Villains
+258 | 18m | apocalypse-pooh-official-by-t.-graham | Selected Works of Todd Graham
+258 | 7m | gift-wrapped-public-domain-titles | Gift Wrapped [Public Domain Print]
+257 | 2h30 | 2026-05-26-22-41-47 | VHS Tape- Episodes of You Can't Do That On Television, Out Of Control, Scooby Doo, Golden 
+255 | 35m | popeye-and-son-annotated | Popeye And Son: The Annotated Episodes!
+254 | 1h19 | boomercast-3 | Classic Boomerang Broadcast 3
+254 | 23m | casper-and-friends-brentwood | Casper & Friends (Brentwood Home Video, 1994)
+246 | 6m | 14-buddys-adventures | Looney Tunes Nick Recordings
+246 | 33m | new-version-scooby-doo-and-i-would-have-gotten-away-with-it...-meddling-kids-redux | NEW VERSION Scooby-Doo | And I Would Have Gotten Away with It... | Meddling Kids Redux!
+243 | 31m | cartoon-all-stars-to-the-rescue-vhs | Cartoon All-Stars to the Rescue - 1990 VHS
+243 | 7m | looney-tunes-little-beau-porky-1960s-redrawn-version | Looney Tunes - Little Beau Porky (1960's Redrawn Version)
+[SERIES] 243 | 22m | youtube-xE4YzudyWIM | The Forgotten World of DVD-ROM Games & The InterActual Player
+240 | 11m | youtube-qvoGeEgojXg | Los Inicios del ANIME en LATINOAMÉRICA | Sugoi Te Ve
+238 | 28m | comic-toons-the-little-red-hen-other-cartoon-classics | Comic Toons Presents - The Little Red Hen & Other Cartoon Classics
+235 | 1h33 | 20250826_20250826_2013 | Ο ΣΚΟΥΜΠΥ ΝΤΟΥ ΓΥΜΝΑΣΤΗΣ ΤΗΣ ΣΥΜΦΟΡΑΣ
+[SERIES,SHORT] 234 | 3m | img-6056_202304 | Opening to Surfin' Fred 1990 VHS
+[SERIES] 234 | 20m | wonder-toons-robin-hood-and-many-more-1990-uk-vhs-print | Wonder Toons: Robin Hood and Many More (1990, UK VHS print)
+233 | 21m | turbo-teen-s-01e-05-micro-turbo | Turbo Teen Micro Teen
+231 | 54m | video-super-historias-do-gato-rato-sapo-e-pato | [VHS] Histórias Do Gato, Rato, Sapo E Pato [1986] [Video Super]
+231 | 35m | vyond-dreamworks-channel-final-sign-off-dreamworks-network-first-sign-on-october-15th-2023 | Dreamworks Network (2023-present)
+226 | 1h02 | monster-tails-selected-episodes | Monster Tails (selected episodes)
+[LONG] 225 | 8h42 | uncommon-ephemera-livestream-filmstrip-soundtrack-preservation-4-hanna-barbera-2019-09-14 | Uncommon Ephemera Filmstrip Soundtrack Preservation Live Stream #4: Hanna Barbera (Septemb
+223 | 14m | merrie-melodies-1939-42-dutch-dub | Merrie Melodies (1939-42, Dutch dub)
+222 | 28m | vw-from-the-vault-115-tv-influences | Vast Wasteland From The Vault 115 - TV Influences
+221 | 44m | tom-and-jerry-kids-super-duper-hijinx-1991-vhs | Tom And Jerry Kids Super Duper Hijinx ( 1991) VHS
+[SERIES] 220 | 1h00 | porky-pig-1993-full-vhs-dutch-dub | Porky Pig (1993, Full VHS) (Dutch dub)
+218 | 41m | sylvesteri-ja-tipi-dekkarit | Sylvesteri ja Tipi Dekkarit VHS
+216 | 29m | tales-of-abbott-costello-cvn-reprint | Tales of Abbott & Costello (CVN reprint)
+211 | 6m | t-j-67-triplet-trouble-1952-white-mts | Tom and Jerry #67 Triplet Trouble [1966] White MTS Lillian Randolph audio
+210 | 22m | the-town-santa-forgot_12031993 | The Town Santa Forgot (1993)
+[SERIES] 209 | 27m | screen-original-presents-cartoon-show-no.-5-daffy-duck-1986-full-vhs | Screen Original Presents - Cartoon Show No. 5 - Daffy Duck (1986, Full VHS)
+[JUNK,SHORT] 209 | 2m | youtube-RYV5LoH1vH8 | WFLD Channel 32 - Tom and Jerry (Commercial Break #1, 1981)
+[SERIES] 208 | 1h45 | scooby-doo-volume-1 | Scooby-Doo - Volume 1 (2000 UK VHS)
+[JUNK] 208 | 2h38 | tom-and-jerry-cctv-reccordings | Tom And Jerry CCTV Reccordings
+207 | 26m | c.v.n.-prasentiert-bugs-bunny-und-siene-freunde | C.V.N. Präsentiert - Bugs Bunny und Siene Freunde
+[SERIES] 206 | 2h28 | vts-01-1_20261002_0606 | MeTV Toons: Quickdraw McGraw Show WOC VHS Tape #1 Part 2/2
+205 | 6m | porkys-last-stand-1940-computer-colorized_202502 | Porky’s Last Stand (1940) Computer Colorized
+200 | 29m | Kisumirrimurheita | Kisumirrimurheita (Finnish dub)
+199 | 1h53 | covacheando-137-archi-y-los-adolecentes-calenturientos-de-riverdale-y-otras-historias-teen | Covacheando 137 Archi Y Los Adolecentes Calenturientos De Riverdale (y Otras Historias Tee
+198 | 25m | comic-toons-bimbo-friends | Comic Toons Presents - Bimbo & Friends
+197 | 21m | youtube-VQHxJUiwquQ | KXLY Spokane ads , May 1994
+193 | 14m | reach-for-a-rainbow-the-flintstones-special-sas-7-16-06-96 | Reach For A Rainbow (Partial,SAS 7, 16/06/96)
+[SERIES] 192 | 8m | screen-20250827-085812 | Opening to Scooby-Doo! Winter Wonderdog 2002 VHS

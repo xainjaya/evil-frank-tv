@@ -1,4 +1,4 @@
-# Ch 15 PBS Kids & Kids VHS Vault (pbs): 684 tapes
+# Ch 14 PBS Kids & Kids VHS Vault (pbs): 684 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 946342 | 38h52 | fun-and-fancy-free-1997-vhs | All Animated VHS and DVD Capture (Hauppauge USB-Live 2)
 [SERIES,LONG] 531676 | 9h59 | wonder-pets-original | Wonder Pets (The Original Complete Series)
@@ -29,7 +29,7 @@
 [SERIES,LONG] 155704 | 9h53 | CyberchaseS1S2 | Cyberchase (Seasons 1-5) (The Nelvana Era)
 [SERIES,LONG] 148661 | 29h45 | beauty-and-the-beast-the-enchanted-christmas-1997-vhs.ia | All Animated VHS and DVD and Blu-ray Movies
 [LONG] 145098 | 10h45 | the-big-comfy-couch | The Big Comfy Couch - TV Series (1992)
-[JUNK] 130785 | 1h01 | snacktimeplaydatevhs | Blue's Room: Snacktime Playdate (2004 VHS)
+[JUNK,SERIES] 130785 | 1h01 | snacktimeplaydatevhs | Blue's Room: Snacktime Playdate (2004 VHS)
 [SERIES,LONG] 127089 | 8h56 | hamtaro_complete_series | Hamtaro: The Complete Series
 [SERIES,LONG] 125726 | 10h02 | little-einsteins-dvd-collection-episodes_202409 | Little.Einsteins.DVDRip.Dolby.Digital.AC3-2.0/5.1 Surround.Sound.MKV [EN/FR/ES/ Audio+Subt
 [SERIES,LONG] 124989 | 9h24 | powerpuff-girls-complete-series | Powerpuff Girls (Complete Series)
@@ -43,7 +43,7 @@
 [SERIES,LONG] 108909 | 10h52 | clifford-the-big-red-dog-s-01e-20-clifford-on-parade-follow-the-leader | Clifford The Big Red Dog (2000 Series) Complete Series
 [SERIES,LONG] 106486 | 39h57 | cinderella-1988-vhs | All Animated VHS and DVD Capture (Hauppauge USB-Live 2)
 [SERIES,LONG] 104514 | 37h59 | the-three-caballeros-1996-vhs_20220516 | All Animated VHS and DVD Capture (Easycap)
-[LONG] 102394 | 6h16 | 60s70s80skidstv | 60s70s80skidstv
+[SERIES,LONG] 102394 | 6h16 | 60s70s80skidstv | 60s70s80skidstv
 102149 | 21m | FindingH1929 | Finding his voice : an animated cartoon synchronized to voice & sound
 [SERIES,LONG] 101777 | 39h38 | the-lion-king-1995-vhs_202412 | All Animated VHS and DVD Capture
 [SERIES,LONG] 101511 | 5h15 | monsters-inc-2002-vhs-1of-21 | All Animated VHS and DVD Capture Parts (Hauppauge USB-Live 2)
@@ -51,7 +51,7 @@
 [SERIES] 101167 | 1h07 | BatmanTASFull | Batman: The Animated Series - Full Series
 [SERIES,LONG] 98693 | 8h39 | WordGirlFullSeries | WordGirl - Full Series
 [SERIES,LONG] 92969 | 4h12 | bob-the-builder-classic-full | Bob The Builder - Full Series
-91448 | 1h22 | full-vhs-wizards-1977-playhouse-video-1987-canadian-vhs | FULL VHS: Wizards (1977) [Playhouse Video] (1987 Canadian VHS)
+[SERIES] 91448 | 1h22 | full-vhs-wizards-1977-playhouse-video-1987-canadian-vhs | FULL VHS: Wizards (1977) [Playhouse Video] (1987 Canadian VHS)
 [SERIES,LONG] 89630 | 18h42 | RoboCopTheCompleteSeries | Robo Cop The Complete Series
 [LONG] 87969 | 8h19 | mighty-morphin-power-rangers-season-1 | Mighty Morphin Power Rangers (Season 1)
 [SERIES,LONG] 87868 | 19h11 | pocahontas-ii-journey-to-a-new-world-1998-vhs | All Animated Videos and DVD
@@ -88,7 +88,6 @@
 [LONG] 62613 | 10h54 | CliffordTheBigRedDogTVSeries | Clifford The Big Red Dog - TV Series (2000)
 [SERIES,LONG] 61588 | 4h10 | thomas-and-friends-s01-s17 | Thomas the Tank Engine & Friends (S01-S17)
 [LONG] 60919 | 7h11 | disney-sing-along-songs-complete | Disney Sing Along Songs Complete VHSRip
-[LONG] 60568 | 3h41 | RichardScarrysBusyTown | The Busy World of Richard Scarry - The Complete 65 Episode Series
 [LONG] 60408 | 11h36 | c-tv-series-puppet-segments | Caillou - TV Series (Puppet Segments) (2000 - 2003)
 [SERIES,LONG] 60090 | 23h57 | thomas-the-tank-engine-friends-uk-vhs-and-dvd-collection | Thomas The Tank Engine & Friends - UK VHS and DVD Collection
 [SERIES,LONG] 60003 | 10h55 | nature-cat-s-01-e-07-where-have-all-the-butterflies-gone-for-the-birdies | Nature Cat - Full Series
@@ -109,7 +108,6 @@
 [LONG] 52835 | 10h29 | msbpbs | The Magic School Bus on PBS
 [LONG] 52727 | 11h59 | ipoy143season5 | Season 5
 [SERIES,LONG] 52566 | 10h38 | molly-of-denali-s-01-e-03-berry-itchy-day-herring-eggs-or-bust | Molly Of Denali - Full Series
-[LONG] 51955 | 4h28 | 20200915_20200915 | きかんしゃトーマス VHS Set
 51472 | 57m | AVeryMonkeyChristmas | Curious George: A Very Monkey Christmas
 50847 | 59m | calling-all-engines-us-fhd-entertainment-special-thomas-friendstm | Thomas & Friends: Calling All Engines (HD-US)
 [SERIES,LONG] 48899 | 4h13 | super-rare-used-blank-vhs-to-dvd-tape-2-part-1-copy-2007-pbs-kids-go-lpb-kids-go-read | (SUPER RARE) Used Blank VHS To DVD Tape 2 Part 1 Copy 2007 PBS Kids GO! LPB Kids GO! (Read
@@ -160,7 +158,7 @@
 [LONG] 39645 | 10h02 | RPOTVSeries | Rolie Polie Olie - TV Series (1998)
 [SERIES,LONG] 39599 | 4h19 | super-rare-used-blank-vhs-to-dvd-tape-3-part-1-copy-2007-pbs-kids-go-lpb-kids-go-read | (SUPER RARE) Used Blank VHS To DVD Tape 3 Part 1 Copy 2007 PBS Kids GO! LPB Kids GO! (Read
 [LONG] 38866 | 7h10 | ipoy143season29 | Season 29
-[LONG] 38838 | 23h08 | 1.-thomas-the-tank-engine-friends-cassette-1-uk-vhs-1985_202501 | Thomas & Friends UK VHS Collection
+[SERIES,LONG] 38838 | 23h08 | 1.-thomas-the-tank-engine-friends-cassette-1-uk-vhs-1985_202501 | Thomas & Friends UK VHS Collection
 38820 | 26m | WinnieThePoohAndTiggerToo1993VHS1977 | Winnie The Pooh And Tigger Too (1993) VHS (1974)
 38690 | 1h34 | the-muppet-christmas-carol-vhs-1993 | The Muppet Christmas Carol VHS 1993
 [SERIES,LONG] 38673 | 9h54 | t.u.f.f.-puppy-the-complete-series | T.U.F.F. Puppy The Complete Series
@@ -170,28 +168,26 @@
 [LONG] 38314 | 9h24 | power-rangers-samurai | Power Rangers Samurai
 38279 | 26m | winnie-the-pooh-and-the-honey-tree-full-1989-walt-disney-home-video-vhs | Winnie The Pooh And The Honey Tree (Full 1989 Walt Disney Home Video VHS)
 [LONG] 38256 | 7h10 | ipoy143season20 | Season 20
-38236 | 22m | cbeebies-sign-zone-show-me-show-me-s-01-episode-1-faces-and-flowers | CBeebies | Sign Zone: Show Me Show Me S 01 Episode 1 ( Faces And Flowers)
 38227 | 1h24 | toy-story-2-vhs-capture | Toy Story 2 VHS Captures (Messed Up Audio)
 [LONG] 38120 | 10h22 | AmazingAnimalsRainforestAnimals | Amazing Animals
 38029 | 1h36 | bearinthebigbluehousestepbystep4x03 | BitBBH Four Season 4 Episodes
-37959 | 33m | elmocize1996vhs_202005 | Sesame Street: Elmocize (1996 VHS)
+[SERIES] 37959 | 33m | elmocize1996vhs_202005 | Sesame Street: Elmocize (1996 VHS)
 [LONG] 37902 | 8h56 | power-rangers-lightspeed-rescue | Power Rangers Lightspeed Rescue
 [SERIES] 37884 | 1h28 | 02-wallace-gromit-the-wrong-trousers-1992 | Wallace & Gromit VHS Box Set (U.S. Version)
 [SERIES] 37843 | 2h01 | over-the-hedge-2006-full-screen-dvd-iso_202509 | Over the Hedge (North American 2006 Full Screen DVD ISO)
 [LONG] 37703 | 7h10 | ipoy143season13 | Season 13
 37527 | 1h38 | the-tigger-movie-2000-vhs-full-60fps | The Tigger Movie (Full 2000 VHS)
 [LONG] 37501 | 7h09 | ipoy143season21 | Season 21
-37312 | 1h35 | bearinthebigbluehouse5x06volunteersofwoodlandvalley | BitBBH Season 5 episodes 1, 5, and 6 plus season 2 episode 29
 37226 | 1h19 | 101-dalmations_202209 | 101 Dalmations
 [LONG] 36979 | 6h29 | a-muppet-family-christmas | A Muppet Family Christmas (Plus Extras)
 [LONG] 36864 | 9h25 | power-rangers-dino-fury | Power Rangers Dino Fury
 [LONG] 36815 | 9h37 | caillou-tv-series | Caillou - TV Series (1997 - 2010)
-36727 | 1h22 | lion-king-2-workprint-vhs | The Lion King 2: Simba's Pride (1998) - VHS Workprint
+[SERIES] 36727 | 1h22 | lion-king-2-workprint-vhs | The Lion King 2: Simba's Pride (1998) - VHS Workprint
 [SERIES] 36539 | 1h14 | cats-dont-dance-dvd-rip-1 | Cats Don't Dance [Widescreen DVD Rip]
-36489 | 52m | wiggles_wigglygremlins2004vhs | The Wiggles: Whoo Hoo! Wiggly Gremlins! (2004 VHS)
+[SERIES] 36489 | 52m | wiggles_wigglygremlins2004vhs | The Wiggles: Whoo Hoo! Wiggly Gremlins! (2004 VHS)
 [SERIES,LONG] 36269 | 9h45 | thomas-and-friends-the-complete-series-us | Thomas & Friends™ - The Complete Series (US - HD)
 [LONG] 36264 | 5h54 | wordgirlseason3 | WordGirl: Season 3
-35838 | 12m | toy-story-2000-vhs-21of-24 | Toy Story (2000 VHS)
+[SERIES] 35838 | 12m | toy-story-2000-vhs-21of-24 | Toy Story (2000 VHS)
 [LONG] 35819 | 8h54 | power-rangers-time-force_20220928 | Power Rangers Time Force
 [LONG] 35646 | 3h42 | fox-animation-renaissance-triple-feature | FOX Animation Renaissance Triple Feature (FernGully + Once Upon A Forest + The Pagemaster)
 [LONG] 35399 | 7h11 | ipoy143season17 | Season 17
@@ -215,14 +211,14 @@
 [LONG] 32802 | 8h36 | power-rangers-turbo_20220925 | Power Rangers Turbo
 32796 | 1h04 | disney-legends | Disney's American Legends
 [SERIES,LONG] 32644 | 3h52 | caillou-mysteries_202112 | Caillou's Mysteries & Adventures (PBS DVD)
-32469 | 1h43 | vts-01-1_20201006 | Bon Voyage Charlie Brown and What Have We Learned Charlie Brown WOC
+[SERIES] 32469 | 1h43 | vts-01-1_20201006 | Bon Voyage Charlie Brown and What Have We Learned Charlie Brown WOC
 [SERIES,LONG] 32241 | 9h53 | miss-spider-s-01-e-03-a-little-slow-stalking-the-beanstalk | Miss Spider's Sunny Patch Friends - Full Series
 32176 | 2h46 | tape1_201908 | WETA Kids Sesame Street + Teletubbies
 [SERIES,LONG] 32166 | 10h08 | the-wubbulous-world-of-dr.-seuss-s-02-e-01-the-cat-in-the-hat-takes-a-nap_202202 | The Wubbulous World Of Dr. Seuss - Full Series
 31984 | 1h47 | finding-nemo-2004-australian-vhs | Finding Nemo (2004 Australian VHS)
 [LONG] 31880 | 25h38 | where-the-wild-things-are-vhs-and-other-maurice-sendak-stories-o-60-fps-2002_202309 | All Animated Videos
 31809 | 1h19 | cliffords-really-big-movie-2004-vhs | Clifford's Really Big Movie ( 2004 VHS)
-31677 | 35m | cranky-bugs-us-vhs-original-1999 | Thomas & Friends: Cranky Bugs and Other Thomas Stories (1999 VHS)
+[SERIES] 31677 | 35m | cranky-bugs-us-vhs-original-1999 | Thomas & Friends: Cranky Bugs and Other Thomas Stories (1999 VHS)
 [LONG] 31636 | 4h44 | ipoy143season24 | Season 24
 31586 | 1h18 | the-great-mouse-detective-1992-vhs_202104 | The Great Mouse Detective ( 1992 VHS)
 [SERIES,LONG] 31408 | 9h32 | tna-of-winnie-the-pooh-s-01-e-19-a-very-very-large-animal-fish-out-of-water | The New Adventures of Winnie the Pooh S01-S04 (1988-) + Movies (1991-2002)
@@ -230,23 +226,22 @@
 [LONG] 31199 | 9h38 | unfabulous-tv | Unfabulous
 31075 | 48m | DragonTalesLetsWorkTogetherVHS | Dragon Tales: Lets Work Together VHS
 [LONG] 30902 | 7h12 | ipoy143season16 | Season 16
-30878 | 35m | races-rescues-and-runaways-us-vhs-1999 | Thomas & Friends: Races, Rescues and Runaways and Other Thomas Adventures (1999 VHS)
+[SERIES] 30878 | 35m | races-rescues-and-runaways-us-vhs-1999 | Thomas & Friends: Races, Rescues and Runaways and Other Thomas Adventures (1999 VHS)
 30831 | 1h18 | barney_liveinnyc1994 | Barney Live! In New York City (1994)
 [LONG] 30825 | 4h44 | ipoy143season25 | Season 25
 [SERIES] 30766 | 1h03 | 33195 | Disney's Winnie the Pooh: Seasons of Giving (2003 DVD ISO)
 [SERIES] 30621 | 1h28 | sesame.-street.-presents-follow.that.-bird.-1985.-web-dl.x-264-fgt | Sesame Street Presents Follow that Bird (1985)
-[JUNK] 30520 | 40m | littlebear_snacktimetales2002vhs | Little Bear: Snacktime Tales (2002 VHS)
+[JUNK,SERIES] 30520 | 40m | littlebear_snacktimetales2002vhs | Little Bear: Snacktime Tales (2002 VHS)
 [SERIES,LONG] 30477 | 4h55 | the-incredible-adventures-of-wallace-and-gromit-2000-vhs-part-1of-22 | All Animated Movies and TV and Episodes Parts and VHS and DVD Capture Parts
 30414 | 1h48 | nicktoons-halloween_202206 | Nicktoons Halloween
-30323 | 58m | barneyshouse2000vhs | Barney: Come On Over To Barney's House (2000 VHS)
-29937 | 1h28 | wallace-gromit-the-curse-of-the-were-rabbit-uk-vhs | Wallace & Gromit: The Curse of the Were-Rabbit (UK VHS)
+[SERIES] 30323 | 58m | barneyshouse2000vhs | Barney: Come On Over To Barney's House (2000 VHS)
+[SERIES] 29937 | 1h28 | wallace-gromit-the-curse-of-the-were-rabbit-uk-vhs | Wallace & Gromit: The Curse of the Were-Rabbit (UK VHS)
 29875 | 2h48 | bear-in-the-big-blue-house-recordings-from-2003_202106 | Bear in the Big Blue House Recordings from 2003
 [LONG] 29671 | 7h51 | power-rangers-super-megaforce_20221005 | Power Rangers Super Megaforce
-29562 | 1h33 | spike-drink-gang_202206 | Spike Drink Gang 迷魂黨
 [LONG] 29334 | 5h54 | wordgirlseason2 | WordGirl: Season 2
 [JUNK] 29319 | 2h43 | nick-jr-2008-full-tape | Nick Jr. Full Programming (with commercials) - May 16, 2008
 [LONG] 29295 | 5h30 | JJTJPJJMTVSeries | Jay Jay The Jet Plane & Jay Jay's Mysteries - TV Series (1998 - 2001, 2005)
-29282 | 1h00 | 10-years-of-thomas-the-tank-engine-and-friends | Thomas & Friends: 10 Years of Thomas The Tank Engine & Friends (1999 VHS)
+[SERIES] 29282 | 1h00 | 10-years-of-thomas-the-tank-engine-and-friends | Thomas & Friends: 10 Years of Thomas The Tank Engine & Friends (1999 VHS)
 29216 | 2h23 | ipoy143season31 | Season 31
 29176 | 1h14 | great-mouse-detective-original | The Great Mouse Detective (Original 1986 Version)
 29163 | 48m | wiggle-time | The Wiggles: Wiggle Time!
@@ -262,45 +257,41 @@
 [LONG] 27681 | 9h16 | power-rangers-rpm | Power Rangers RPM
 27637 | 2h30 | peanuts-holiday-collection | Peanuts Holiday Collection (2000)
 27565 | 1h20 | the-little-mermaid-ii-return-to-the-sea-2000-vhs | The Little Mermaid II Return To The Sea ( 2000 VHS)
-27561 | 35m | james-and-the-red-balloon-and-other-thomas-adventures-2003 | Thomas & Friends: James & The Red Balloon & Other Thomas Adventures (2003 VHS)
+[SERIES] 27561 | 35m | james-and-the-red-balloon-and-other-thomas-adventures-2003 | Thomas & Friends: James & The Red Balloon & Other Thomas Adventures (2003 VHS)
 27555 | 19m | something-special-s-05-e-15-drive | Something Special S 05 E 15 Drive
 [LONG] 27517 | 8h57 | mighty-morphin-power-rangers-season-3 | Mighty Morphin Power Rangers (Season 3)
 27507 | 1h08 | dog-city-muppets-jim-henson-hour | Muppets The Jim Henson Hour RESTORED Dog City
-[LONG] 27492 | 12h17 | msbmaster | The Magic School Bus Master Tapes
-27481 | 35m | thomas-and-friends-percys-chocolate-crunch | Thomas & Friends: Percy's Chocolate Crunch & Other Thomas Adventures (2003 VHS)
+[SERIES,LONG] 27492 | 12h17 | msbmaster | The Magic School Bus Master Tapes
+[SERIES] 27481 | 35m | thomas-and-friends-percys-chocolate-crunch | Thomas & Friends: Percy's Chocolate Crunch & Other Thomas Adventures (2003 VHS)
 [SERIES] 27420 | 2h11 | bob-the-builder-the-complete-series-1-1999 | Bob the Builder - The Complete Series 1 (1999)
 27384 | 24m | 2346320872 | Blue's Clues 6x02 Love Day (Nick Jr Airing) (02/14/2008)
 [SERIES] 27317 | 1h22 | thomas-and-the-magic-railroad-uk-dvd-2000 | Thomas And The Magic Railroad (UK DVD 2000)
-27266 | 2h53 | tiny-toon-adventures-how-i-spent-my-vacation-1992-warner-home-video-vhs_202507 | 1. Tiny Toon Adventures How I Spent My Vacation
 [LONG] 27265 | 11h57 | WishboneTVSeries19951997 | Wishbone - TV Series (1995 - 1997)
 [LONG] 27240 | 9h26 | power-rangers-operation-overdrive | Power Rangers Operation Overdrive
 [LONG] 26980 | 5h49 | wordgirlseason7 | WordGirl: Season 7
-[LONG] 26873 | 10h03 | plaza-sesamo-temporada-14 | Plaza Sésamo: Temporada 14
-26870 | 1h38 | nspccchildrenstvfavouritesvolume2 | NSPCC Childrens TV Favourites Volume 2 (1992 UK VHS)
+[SERIES] 26870 | 1h38 | nspccchildrenstvfavouritesvolume2 | NSPCC Childrens TV Favourites Volume 2 (1992 UK VHS)
 [SERIES] 26572 | 46m | SPACEDANCINGNTSCTitle2 | The Wiggles: Space Dancing 2007 Warner Home Video DVD Rip
 26498 | 1h15 | were-back-2000-thx-vhs_202112 | We're Back! (2000 THX VHS)
-26482 | 2h02 | nurseryrhymes1982vhs | 70 Golden Nursery Rhymes (1982 UK VHS)
+[SERIES] 26482 | 2h02 | nurseryrhymes1982vhs | 70 Golden Nursery Rhymes (1982 UK VHS)
 26448 | 1h13 | the-nutcracker-prince-1990-warner-home-video | The Nutcracker Prince (1990) (Warner Home Video)
 26358 | 25m | BearInTheBigBlueHouseRockinRocko | Bear In The Big Blue House Rockin' Rocko
-26318 | 23m | cbeebies-tweenies-series-1-episode-80-christmas-eve | CBEEBIES Tweenies Series 1 Episode 80 Christmas Eve
 26290 | 1h47 | little-muppet-monsters | Jim Henson's Little Muppet Monsters 1985
 [LONG] 26252 | 10h49 | sesame-street_202308 | Sesame Street 2020s
-26208 | 20m | finding-nemo-2003-vhs-31of-32 | Finding Nemo (2003 VHS)
+[SERIES] 26208 | 20m | finding-nemo-2003-vhs-31of-32 | Finding Nemo (2003 VHS)
 26101 | 30m | Disney_The_Reluctant_Dragon_1987_Tape | Disney The Reluctant Dragon 1987 Tape
 [LONG] 26002 | 23h31 | morehamtaro | More Hamtaro Files
 [LONG] 25984 | 11h26 | CliffordTheBigRedDog2019TVSeries | Clifford The Big Red Dog - TV Series (2019)
-25959 | 1h22 | caillou-season-2-episode-22-after-dark | Caillou - Fixed Episodes
 25910 | 30m | Kidsongs_A_Day_With_The_Animals_Sony_Wonder_1986_Tape | Kidsongs A Day With The Animals Sony Wonder 1986 Tape
 25897 | 1h39 | muppets-at-walt-disney-world | The Muppets at Walt Disney World
 25765 | 50m | 18856_202206 | Winnie the Pooh: Sing A Song with Tigger (VHS)
 [SERIES,LONG] 25751 | 5h04 | astroblast-series | Astroblast! - The Complete Series
 [LONG] 25743 | 13h35 | behind-the-scenes-of-muppet-babies-live | All Kids Live Shows
-25715 | 31m | wallaceandgromit_20200309 | Wallace and Gromit - A Close Shave UK VHS (1995)
+[SERIES] 25715 | 31m | wallaceandgromit_20200309 | Wallace and Gromit - A Close Shave UK VHS (1995)
 25633 | 1h16 | the-wiggles-getting-strong-2007 | The Wiggles Getting Strong! (2007) (Wiggle and Learn)
 [SERIES,LONG] 25559 | 10h02 | rolie-polie-olie-s-01-e-05-mutiny-on-the-bouncy-roll-the-camera-pappy-s-boat | Rolie Polie Olie - Seasons 1-5 450p versions
-25530 | 1h00 | 10-years-of-thomas-1999-2005 | 10 Years Of Thomas The Tank Engine & Friends (1999 VHS)
+[SERIES] 25530 | 1h00 | 10-years-of-thomas-1999-2005 | 10 Years Of Thomas The Tank Engine & Friends (1999 VHS)
 25476 | 1h19 | oliver-company-2002-thx-vhs | Oliver & Company (2002 THX VHS)
-25405 | 9m | shrek-2001-vhs-25of-25 | Shrek (2001 VHS)
+[SERIES] 25405 | 9m | shrek-2001-vhs-25of-25 | Shrek (2001 VHS)
 [SERIES,LONG] 25404 | 7h07 | sitting-ducks-complete-series | Sitting Ducks complete series
 [SERIES,LONG] 25354 | 5h18 | the-berenstain-bears-2003-1080p-hd | The Berenstain Bears - TV Series (2003) (1080p HD)
 [SERIES,LONG] 25347 | 13h51 | leap-frog.-s-01-e-01.-letter.-factory.-aac-2.0.1080p.x-264-po-f_202408 | Leapfrog:The Complete Series!
@@ -310,17 +301,17 @@
 25073 | 25m | pingu-the-complete-original-series-1990-2000 | Pingu: The Complete Original Series (1990-2000)
 [SERIES,LONG] 25019 | 3h34 | bear-in-the-big-blue-house-volume-1-home-where-the-bear-is-whats-in-the-mail-today-vhs-1998 | Bear In The Big Blue House VHS and DVD Collection (For Anthony J Weilenmann)
 [LONG] 24998 | 18h35 | sleeping-beauty-1959_20240121 | Walt disney platinum diamond and signature edition films
-24937 | 8m | monsters-inc-2002-vhs-05of-21 | Monsters Inc (2002 VHS)
+[SERIES] 24937 | 8m | monsters-inc-2002-vhs-05of-21 | Monsters Inc (2002 VHS)
 [LONG] 24929 | 5h53 | wordgirlseason4 | WordGirl: Season 4
-24926 | 29m | Disney_Sing_Along_Songs_Zip_A_Dee_Doo_Dah_Volume_2_1990_Tape | Disney Sing Along Songs Zip A Dee Doo Dah Volume 2 1990 Tape
+[SERIES] 24926 | 29m | Disney_Sing_Along_Songs_Zip_A_Dee_Doo_Dah_Volume_2_1990_Tape | Disney Sing Along Songs Zip A Dee Doo Dah Volume 2 1990 Tape
 [LONG] 24906 | 5h36 | babys-first-impressions-vhs-collection_20220417 | Baby's First Impressions VHS Collection
-24843 | 8m | the-emperors-new-groove-2001-vhs-22of-23 | The Emperor's New Groove (2001 VHS)
+[SERIES] 24843 | 8m | the-emperors-new-groove-2001-vhs-22of-23 | The Emperor's New Groove (2001 VHS)
 24668 | 32m | molar-island | Timmy The Tooth: Molar Island
 [SERIES,LONG] 24504 | 10h08 | the-wubbulous-world-of-dr-seuss-complete-series | The Wubbulous World of Dr. Seuss Complete Series
 [LONG] 24431 | 23h29 | fraggle-rock-fraggle-fun-and-doozer-doings | VHS COLLECTION
 24352 | 30m | Kidsongs_A_Day_At_The_Circus_Sony_Wonder_1987_Tape | Kidsongs A Day At The Circus Sony Wonder 1987 Tape
 24325 | 41m | thomas-christmas-party-vhs-1994 | Thomas' Christmas Party VHS 1994
-24167 | 1h56 | thomas-the-tank-engine-biggest-party-video-ever | Thomas The Tank Engine: Biggest Party Video Ever (1998 UK VHS)
+[SERIES] 24167 | 1h56 | thomas-the-tank-engine-biggest-party-video-ever | Thomas The Tank Engine: Biggest Party Video Ever (1998 UK VHS)
 24063 | 1h25 | robin-hood-1991-vhs-version-1 | Robin Hood ( 1991 VHS) ( Version 1)
 [LONG] 23990 | 11h16 | RJGTVSeries | Ready Jet Go! - TV Series (2016 - 2019)
 [LONG] 23977 | 3h16 | legend-of-zelda-1989-complete-series | The Legend Of Zelda 1989
@@ -333,89 +324,86 @@
 23714 | 1h59 | Tape8PIXARSHORTFILMSABCFamily12DaysOfChristmas1222009P.1 | Tape 8- PIXAR SHORT FILMS (ABC Family; 12 Days Of Christmas; 12-2-2009)
 [LONG] 23690 | 3h49 | beastwarsiibeastwarsspecial | Beast Wars II Beast Wars Special Karyuudo Fansubs
 23641 | 15m | goodnightshow2005 | PBS Kids Sprout Good Night Show Continuity (2005)
-23639 | 1h10 | thomas-the-tank-engine-your-favourite-story-collection | Thomas The Tank Engine and Friends: Your Favourite Story Collection (1995 UK VHS)
+[SERIES] 23639 | 1h10 | thomas-the-tank-engine-your-favourite-story-collection | Thomas The Tank Engine and Friends: Your Favourite Story Collection (1995 UK VHS)
 23520 | 1h00 | the-wiggles-you-make-me-feel-like-dancing-2008 | The Wiggles You Make Me Feel Like Dancing! ( 2008)
 23509 | 1h39 | toy-story-2-2000-vhs-australia | Toy Story 2 (2000 VHS Australia)
-[LONG] 23451 | 4h42 | mad-episode-01-avaturd-csicarly.mp4 | MAD Magazine ★ The Animated Version - a kid-friendly version of Robot Chicken
 23197 | 1h17 | the-wiggles-live-hot-potatoes-2005 | The Wiggles LIVE Hot Potatoes! (2005)
 [LONG] 23178 | 10h53 | parkers-puzzle-cooking-kids-27-and-exercise_202206 | All Kids Videos Collection #4
-23176 | 20m | cbeebies-tweenies-series-1-episode-1-tweenie-band_202008 | CBEEBIES Tweenies Series 1 Episode 1 Tweenie Band
 [LONG] 23130 | 8h38 | power-rangers-ninja-steel_20221013 | Power Rangers Ninja Steel
 23129 | 57m | thomas-sodor-celebration-2005 | Thomas & Friends: Thomas' Sodor Celebration
-23070 | 56m | birthdaysandmore2001vhs | Elmo's World: Birthdays, Games & More! (2001 VHS)
+[SERIES] 23070 | 56m | birthdaysandmore2001vhs | Elmo's World: Birthdays, Games & More! (2001 VHS)
 23031 | 23m | wallace-gromit-s-01-e-01-a-grand-day-out_202203 | Wallace & Gromit A Grand Day Out (1989 UK)
-23030 | 8m | cinderella-1995-vhs-01of-23 | Cinderella (1995 VHS)
+[SERIES] 23030 | 8m | cinderella-1995-vhs-01of-23 | Cinderella (1995 VHS)
 22853 | 1h21 | the-care-bears-movie-vestron-video-original-1985-release_202109 | The Care Bears Movie: Vestron Video (Original 1985 Release)
 [LONG] 22838 | 9h10 | rupert-1991 | Rupert (1991)
 22795 | 36m | tenders-and-turntables-vhs-1992 | Tenders and Turntables VHS 1992
-22609 | 35m | thomas-friends-sing-along-and-stories | Thomas & Friends: Sing-Along and Stories (1997 VHS)
+[SERIES] 22609 | 35m | thomas-friends-sing-along-and-stories | Thomas & Friends: Sing-Along and Stories (1997 VHS)
 22595 | 1h19 | the-wiggles-hot-potatoes-the-best-of-the-wiggles-2010 | The Wiggles Hot Potatoes! The Best Of The Wiggles! (2010)
-22544 | 11m | lady-and-the-tramp-1998-vhs-01of-22 | Lady and the Tramp (1998 VHS)
+[SERIES] 22544 | 11m | lady-and-the-tramp-1998-vhs-01of-22 | Lady and the Tramp (1998 VHS)
 22536 | 2h15 | 2.-tiny-toon-night-ghoulery | 2. Tiny Toon Night Ghoulery
 22531 | 2h24 | ipoy143season9 | Season 9
 [SERIES,LONG] 22463 | 13h15 | art-attack-uk-vhs-and-dvd-collection | Art Attack (1990 - 2007) . CITV
-22461 | 1h14 | littlep | The Little Polar Bear (2001 VHS rip)
+[SERIES] 22461 | 1h14 | littlep | The Little Polar Bear (2001 VHS rip)
 [SERIES,LONG] 22413 | 9h32 | popular-mechanics-for-kids-the-complete-series-you-tube | Popular Mechanics For Kids The Complete Series You Tube
 [SERIES,LONG] 22400 | 9h35 | mayamiguelthecompleteseriesplussegments | Maya & Miguel: The Complete Series (Plus Segments)
-22398 | 59m | oswald-outdoors-with-oswald | Oswald: Outdoors With Oswald (2003 VHS Rip)
+[SERIES] 22398 | 59m | oswald-outdoors-with-oswald | Oswald: Outdoors With Oswald (2003 VHS Rip)
 22391 | 26m | winnie-the-pooh-and-tigger-too-full-1991-walt-disney-home-video-vhs | Winnie The Pooh And Tigger Too (Full 1991 Walt Disney Home Video VHS)
-22194 | 35m | greatnumbersgame1998vhs | Sesame Street: The Great Numbers Game (1998 VHS)
+[SERIES] 22194 | 35m | greatnumbersgame1998vhs | Sesame Street: The Great Numbers Game (1998 VHS)
 [SERIES,LONG] 22154 | 9h23 | mike-lu-og-104-elephant-walk-palm-pet-ant | Mike Lu & Og Complete Series (Seasons 1-2)
 [LONG] 22122 | 5h27 | wordgirlseason5 | WordGirl: Season 5
 22101 | 1h06 | letsgrow_helpinghand2010 | Let's Grow: Lend A Helping Hand (2010)
-22057 | 37m | thomas-and-friends-saltys-secret-other-thomas-adventures | Thomas & Friends: Salty's Secret and Other Thomas Adventures (2002 VHS)
+[SERIES] 22057 | 37m | thomas-and-friends-saltys-secret-other-thomas-adventures | Thomas & Friends: Salty's Secret and Other Thomas Adventures (2002 VHS)
 21997 | 29m | whathavewelearnedcharliebrown1996vhs | What Have We Learned, Charlie Brown (Full 1996 VHS)
 [SERIES,LONG] 21994 | 11h35 | kratts-creatures-complete-series | Kratts' Creatures: Complete Series
 21943 | 2h07 | xmas921 | Christmas Specials from December 1992 Tape #1 VHS Backup (HQ ISO)
 [LONG] 21925 | 122h27 | hack-sign-01_202310 | JonnJonzz1 VHS Collection
-21922 | 11m | the-sword-in-the-stone-1996-vhs-11of-19 | The Sword in the Stone (1996 VHS)
-21881 | 34m | make-someone-happy-us-vhs-2000 | Thomas & Friends: Make Someone Happy & Other Thomas Adventures (2000 VHS)
+[SERIES] 21922 | 11m | the-sword-in-the-stone-1996-vhs-11of-19 | The Sword in the Stone (1996 VHS)
+[SERIES] 21881 | 34m | make-someone-happy-us-vhs-2000 | Thomas & Friends: Make Someone Happy & Other Thomas Adventures (2000 VHS)
 21871 | 2h50 | wdtreasures-supplements | Walt Disney Treasures - Supplements Pack
 [SERIES] 21762 | 1h04 | built-to-be-wild | Bob the Builder: Built to be Wild (2006 DVD ISO)
 [LONG] 21737 | 10h02 | the-berenstain-bears-2003 | The Berenstain Bears - TV Series (2003)
 [LONG] 21694 | 3h10 | WishboneS01E12FleabittenBargain | A Collection of Episodes: Wishbone
-21684 | 54m | barneygotothezoo2001vhs | Barney: Let's Go To The Zoo (2001 VHS)
-21652 | 59m | barneyshalloweenpartyvhs | Barney: Barney's Halloween Party (1998 VHS)
+[SERIES] 21684 | 54m | barneygotothezoo2001vhs | Barney: Let's Go To The Zoo (2001 VHS)
+[SERIES] 21652 | 59m | barneyshalloweenpartyvhs | Barney: Barney's Halloween Party (1998 VHS)
 [SERIES] 21606 | 1h02 | LessonsforAllSeasonsKidmongous | Jay Jay the Jet Plane: Lessons for All Seasons (Kidmongous VHS)
 [LONG] 21595 | 22h24 | power-rangers-wild-force-01-lionheart-trilogy-arc | Power Rangers Wild Force (Complete)
 [SERIES] 21583 | 1h29 | sleeping-beauty-1986-vhs-09of-21 | All Animated VHS and DVD Capture Parts [True HQ] (Hauppauge USB-Live 2)
 21550 | 31m | timmy-in-space | Timmy The Tooth: Timmy In Space
 [SERIES,LONG] 21530 | 10h11 | animorphs-season-1-and-2-the-complete-series | Animorphs Season 1 and 2 The Complete Series
 [SERIES,LONG] 21511 | 23h59 | allanimatedkidsshowskidsmoviesdvdvhscaptures | All Animated Kids Shows & Kids Movies DVD/VHS Captures (For Anthony Jefferson Weilenmann)
-21460 | 32m | thomas-trackside-tunes-and-other-thomas-adventures-2001 | Thomas & Friends: Thomas' Trackside Tunes & Other Thomas Adventures (2001 VHS)
-21412 | 35m | thomas-christmas-wonderland-other-thomas-adventures-2000 | Thomas & Friends: Thomas' Christmas Wonderland & Other Thomas Adventures (2000 VHS)
+[SERIES] 21460 | 32m | thomas-trackside-tunes-and-other-thomas-adventures-2001 | Thomas & Friends: Thomas' Trackside Tunes & Other Thomas Adventures (2001 VHS)
+[SERIES] 21412 | 35m | thomas-christmas-wonderland-other-thomas-adventures-2000 | Thomas & Friends: Thomas' Christmas Wonderland & Other Thomas Adventures (2000 VHS)
 21318 | 56m | the-wiggles-pop-goes-the-wiggles-2007 | The Wiggles Pop Goes The Wiggles (2007)
-21312 | 19m | cbeebies-mr-blooms-nursery-s01-episode-1-stretch | CBeebies | Mr Bloom's Nursery S01 Episode 1 (Stretch)
-[LONG] 21309 | 6h08 | christmas-tape-1996-part-2 | Christmas Cartoon Tape 1996
+[SERIES,LONG] 21309 | 6h08 | christmas-tape-1996-part-2 | Christmas Cartoon Tape 1996
 [SERIES,LONG] 21213 | 14h32 | rosie-jim-uk-vhs-and-dvd-collection | Rosie & Jim (1990 - 2000) . CITV
 21165 | 1h44 | tarzan-2000-vhs_202505 | Disney's Tarzan VHS 2000
 21062 | 37m | WinterTales | Little Bear: Winter Tales (1999 Print)
-20909 | 9m | mulan-1999-vhs-01of-30 | Mulan (1999 VHS)
+[SERIES] 20909 | 9m | mulan-1999-vhs-01of-30 | Mulan (1999 VHS)
 20887 | 34m | sesame-street-kids-favorite-songs-1999-sesame-workshop-vhs-print-60fps | Sesame Street: Kids' Favorite Songs (1999 Sesame Workshop VHS Print, 60fps)
 20859 | 31m | an-eye-for-a-tooth | Timmy The Tooth: An Eye For A Tooth
 [LONG] 20840 | 5h42 | wordgirlseason8 | WordGirl: Season 8
 [LONG] 20808 | 11h31 | TheManyAdventuresOfWinnieThePooh25thAnniversaryEditionDVD | Home Videos
 [LONG] 20715 | 10h49 | msbnfx | The Magic School Bus Netflix Prints (including S2–4)
-20712 | 35m | brainy-baby-left-brain-2000-vhs | Brainy Baby Vol. 2 Left Brain 2001 VHS
+[SERIES] 20712 | 35m | brainy-baby-left-brain-2000-vhs | Brainy Baby Vol. 2 Left Brain 2001 VHS
 [SERIES,LONG] 20689 | 22h46 | sooty-uk-vhs-and-dvd-collection | Sooty - UK VHS and DVD Collection
 [SERIES] 20684 | 1h36 | muppets-jim-henson-hour-ted-danson-today-show | Muppets The Jim Henson Hour RESTORED Ted Danson / The Today Show DVD
 [LONG] 20653 | 3h34 | wgbhbarney | WGBH - Barney (multiple episodes)
-20515 | 34m | thomas-friends-gallant-old-engine-other-thomas-stories-1996-vhs | Thomas & Friends: Gallant Old Engine & Other Thomas Stories (1996 VHS)
+[SERIES] 20515 | 34m | thomas-friends-gallant-old-engine-other-thomas-stories-1996-vhs | Thomas & Friends: Gallant Old Engine & Other Thomas Stories (1996 VHS)
 [LONG] 20475 | 5h37 | wordgirlseason6 | WordGirl: Season 6
 20440 | 31m | spooky-tooth | Timmy The Tooth: Spooky Tooth
 20438 | 38m | FamilyTales | Little Bear: Family Tales (1998 Print)
 [SERIES,LONG] 20397 | 12h34 | postman-pat-uk-vhs-and-dvd-collection | Postman Pat - UK VHS and DVD Collection
 20392 | 1h02 | SesameStreetTheBestOfElmoAndFiesta1999UKVHS | Sesame Street - The Best Of Elmo and Fiesta (D610978 Pal/VHS)
-20268 | 33m | 1311_20220910 | Disney's Sing Along Songs Vol. 10: Be Our Guest (Original 1992 VHS)
+[SERIES] 20268 | 33m | 1311_20220910 | Disney's Sing Along Songs Vol. 10: Be Our Guest (Original 1992 VHS)
 20230 | 2h01 | the-incredibles-vhs-uk-full-2005 | The Incredibles (VHS UK) (Full)
 [SERIES] 20220 | 1h27 | 27588 | Winnie the Pooh: A Very Merry Pooh Year (DVD ISO)
 [LONG] 19985 | 23h55 | ShiningTimeStation | My Entire Shining Time Station VHS Collection
 [LONG] 19984 | 3h14 | fourways-farm-vhs-collection | Fourways Farm (VHS Collection)
-19916 | 25m | sleeping-beauty-1997-vhs-true-hq-23of-23 | Sleeping Beauty (1997 VHS)
-19847 | 41m | sesame-street-do-the-alphabet-1996-vhs-rip | Sesame Street: Do The Alphabet (1996 VHS)
-19828 | 48m | elmo_foodwaterexercise-2005vhs | Elmo's World: Food, Water & Exercise! (2005 VHS)
+[SERIES] 19916 | 25m | sleeping-beauty-1997-vhs-true-hq-23of-23 | Sleeping Beauty (1997 VHS)
+[SERIES] 19847 | 41m | sesame-street-do-the-alphabet-1996-vhs-rip | Sesame Street: Do The Alphabet (1996 VHS)
+[SERIES] 19828 | 48m | elmo_foodwaterexercise-2005vhs | Elmo's World: Food, Water & Exercise! (2005 VHS)
 19813 | 1h26 | kermits-swamp-years-2002-vhs-full-60fps | Kermit's Swamp Years (Full 2002 VHS)
-19741 | 1h15 | chicken_run_workprint | Chicken Run Workprint
+[SERIES] 19741 | 1h15 | chicken_run_workprint | Chicken Run Workprint
 [LONG] 19641 | 10h47 | timothy-goes-to-school | Timothy Goes To School - TV Series (2000)
 [SERIES,LONG] 19584 | 10h12 | animals-of-farthing-wood-1993-95 | The Animals of Farthing Wood (1993 - 95) Complete Series
 [LONG] 19564 | 5h43 | playhouse-disney-christmas-marathon-early-2000s | Playhouse Disney Christmas Marathon (early 2000s)
@@ -429,30 +417,29 @@
 19323 | 40m | LittleBearsBand_202108 | Little Bear: Little Bear's Band
 19322 | 36m | thomas-percy-and-the-dragon-vhs-1993 | Thomas Percy And The Dragon VHS 1993
 19293 | 1h05 | the-wiggles-cold-spaghetti-western-2004 | The Wiggles Cold Spaghetti Western! (2004)
-19266 | 32m | alphabetjunglegame1998vhs_202004 | Sesame Street: The Alphabet Jungle Game (1998 VHS)
+[SERIES] 19266 | 32m | alphabetjunglegame1998vhs_202004 | Sesame Street: The Alphabet Jungle Game (1998 VHS)
 19099 | 1h50 | a-bugs-life-1999-vhs_202504 | Disney & Pixar A Bug's Life VHS 1999
 [SERIES,LONG] 19090 | 6h13 | tots-tv-uk-vhs-and-dvd-collection | Tots TV (1993, 1998) . CITV
 19047 | 24m | bitbbhs3e5 | Halloween Bear
 18977 | 27m | Kidsongs_If_We_Could_Talk_To_The_Animals_Sony_Wonder_1993_Tape | Kidsongs If We Could Talk To The Animals Sony Wonder 1993 Tape
-18925 | 34m | babys-first-impressions-vol.-4-numbers-1997-vhs | Baby's First Impressions Vol. 4 Numbers (1997) VHS
+[SERIES] 18925 | 34m | babys-first-impressions-vol.-4-numbers-1997-vhs | Baby's First Impressions Vol. 4 Numbers (1997) VHS
 [LONG] 18879 | 5h39 | wordgirlseason9 | WordGirl: Season 9
-18872 | 1h21 | 2022-09-04-19-19-23 | Disney's The Hunchback of Notre Dame II (2002) Full VHS Tape
+[SERIES] 18872 | 1h21 | 2022-09-04-19-19-23 | Disney's The Hunchback of Notre Dame II (2002) Full VHS Tape
 [LONG] 18857 | 6h28 | amazing-animals-season-4 | Henry's Amazing Animals Season 4
 [SERIES,LONG] 18857 | 20h53 | fireman-sam-uk-vhs-and-dvd-collection | Fireman Sam (1987 - 1994; 2005)
-18838 | 40m | videoplayback-2021-05-20-t-175237.907 | Thomas Comes to Breakfast (1998 VHS)
-18785 | 1h30 | the-very-best-of-thomas-and-friends | The Very Best Of Thomas And Friends (2002 UK VHS)
+[SERIES] 18838 | 40m | videoplayback-2021-05-20-t-175237.907 | Thomas Comes to Breakfast (1998 VHS)
+[SERIES] 18785 | 1h30 | the-very-best-of-thomas-and-friends | The Very Best Of Thomas And Friends (2002 UK VHS)
 18761 | 30m | SesameStreetBedtimeStoriesnSongs1986VHSRip | Sesame Street - Bedtime Stories & Songs (1986) - VHS Rip
-18756 | 42m | 123countwithme1997vhs | Sesame Street: 123 Count With Me (1997 VHS)
+[SERIES] 18756 | 42m | 123countwithme1997vhs | Sesame Street: 123 Count With Me (1997 VHS)
 18736 | 45m | sesame-street-elmopalooza-with-dolby-surround-sound-5.1 | Sesame Street Elmopalooza With Dolby Surround Sound 5.1
 [LONG] 18732 | 11h33 | 001.-thomas-friends-sounds-kcet | The Thomas & Friends PBS KIDS AIRING ARCHIVE
-18728 | 34m | thomas-and-the-jet-engine-us-vhs-2004 | Thomas & Friends: Thomas and the Jet Engine & Other Adventures (2004 VHS)
+[SERIES] 18728 | 34m | thomas-and-the-jet-engine-us-vhs-2004 | Thomas & Friends: Thomas and the Jet Engine & Other Adventures (2004 VHS)
 18629 | 54m | hit-entetainment | Barney's Beach Party ( 2002 VHS)
 18614 | 1h40 | 2022-11-12-10-38-43 | 1997 Hercules VHS
 18614 | 23m | AStrangeBird | A Strange Bird
 18542 | 48m | WinnieThePoohPoohPartyD222002PalVHS | Winnie-The-Pooh - Pooh Party (D222002 Pal/VHS)
-18499 | 24m | channel-4-yo-gabba-gabba-s01-episode-10-greetings | Channel 4 | Yo Gabba Gabba! S01 Episode 10 ( Greetings)
 [LONG] 18413 | 4h40 | the-berenstain-bears-1985 | The Berenstain Bears (1985) Complete with Specials
-18403 | 52m | springtimefunvhs | Elmo's World: Springtime Fun (2002 VHS)
+[SERIES] 18403 | 52m | springtimefunvhs | Elmo's World: Springtime Fun (2002 VHS)
 18393 | 58m | halloween-cartoons-1985 | Garfield's Halloween Adventure and It's the Great Pumpkin, Charlie Brown (CBS WOC)
 18377 | 1h36 | jim-henson-hour-buster-pointdexter-kd-lang | The Jim Henson Hour (Muppets) Buster Pointdexter / KD Lang
 [LONG] 18286 | 9h39 | the-real-ghostbusters-1986 | The Real Ghostbusters (1986)
@@ -466,7 +453,7 @@
 [LONG] 18103 | 4h16 | tape4_201908 | WETA Kids Sesame Street + Teletubbies + Mister Rogers
 18045 | 56m | videoplayback-2021-07-18-t-113827.205 | Thomas & Friends: It's Great To Be An Engine!
 [SERIES] 18032 | 1h05 | bob-the-builder-live-uk-dvd-2002 | Bob The Builder LIVE! (UK DVD 2002)
-18028 | 17m | beauty-and-the-beast-2002-vhs-27of-28 | Beauty and the Beast (2002 VHS)
+[SERIES] 18028 | 17m | beauty-and-the-beast-2002-vhs-27of-28 | Beauty and the Beast (2002 VHS)
 [LONG] 18002 | 11h23 | wishbone_20230214_20230214_1416 | Wishbone
 17985 | 33m | lost-my-brush | Timmy The Tooth: Lost My Brush
 [LONG] 17976 | 3h41 | the-wiggles-the-pick-of-tv-series-4-2010 | The Wiggles The Pick Of TV Series 4 (2010)
@@ -474,30 +461,28 @@
 17973 | 25m | frosty-returns | Frosty Returns
 17970 | 56m | thomas-his-friends-help-out-vhs-2002 | Thomas & His Friends Help Out VHS 2002
 17965 | 48m | AWaltDisneyChristmas1992UKVHS | A Walt Disney Christmas (D200922 Pal/VHS)
-17948 | 1h28 | magical-adventure-awiggly-movie | The Wiggles: Magical Adventure! A Wiggly Movie (2003 VHS)
+[SERIES] 17948 | 1h28 | magical-adventure-awiggly-movie | The Wiggles: Magical Adventure! A Wiggly Movie (2003 VHS)
 [SERIES,LONG] 17947 | 4h21 | sleeping-beauty-1997-vhs-true-hq | All Animated VHS and DVD [True HQ]
-17865 | 33m | toddler-tunes-full-vhs | Toddler Tunes [Full VHS]
+[SERIES] 17865 | 33m | toddler-tunes-full-vhs | Toddler Tunes [Full VHS]
 17839 | 47m | billy-mandy-save-christmas-cartoon-network-december-2005-woc | Billy & Mandy Save Christmas Cartoon Network December 2005 WOC
 [SERIES] 17787 | 54m | bobs-white-christmas-scn | Bob the Builder: Bob's White Christmas (2002 DVD ISO)
 17744 | 43m | LittleGoblinBear_202108 | Little Bear: Little Goblin Bear
 17742 | 50m | sesame-street-kids-favorite-songs-2-2001-sony-wonder-vhs-print-60fps | Sesame Street: Kids' Favorite Songs 2 (2001 Sony Wonder VHS Print, 60fps)
 [LONG] 17733 | 38h19 | cbeebies-on-bbc-2-17th-june-2003-part-1 | CBeebies on BBC2 Full Blocks from 2002-2012
-17648 | 20m | KodomoChallengeVideo-hop-1998-04 | こどもちゃれんじビデオ ほっぷ 1998年4月号
 17642 | 1h21 | the-wiggles-splish-splash-big-red-boat-2006_202107 | The Wiggles Splish, Splash, Big Red Boat! (2006)
 17641 | 44m | the-wiggles-santas-rockin-2004 | The Wiggles Santa’s Rockin’! (2004)
 [LONG] 17574 | 6h17 | h.r.-pufnstuf | H.R. Pufnstuf
-17573 | 57m | bemyvalentinelovebarneyvhs | Barney: Be My Valentine, Love Barney (2000 VHS)
+[SERIES] 17573 | 57m | bemyvalentinelovebarneyvhs | Barney: Be My Valentine, Love Barney (2000 VHS)
 17567 | 27m | WinnieThePoohAndADayForEeyore1993VHS1983 | Winnie The Pooh And A Day For Eeyore ( 1993) VHS ( 1983)
 17563 | 50m | dvdvideorecorder1_201912 | The Tangerine Bear: Home In Time For Christmas (Full 2000 VHS Tape)
 17511 | 1h53 | Between_The_Lions_4 | Between the Lions (4 Episodes)
 17497 | 1h03 | Choices_Count_1997_Big_Feats_Tape | Choices Count 1997 Big Feats Tape
 17464 | 58m | the-wiggles-lets-eat-2010 | The Wiggles Let’s Eat! (2010)
-[LONG] 17461 | 5h48 | thetownsantaforgot_201912 | Blank VHS Tape: Christmas Specials (1993)
+[SERIES,LONG] 17461 | 5h48 | thetownsantaforgot_201912 | Blank VHS Tape: Christmas Specials (1993)
 17458 | 1h36 | muppets-the-jim-henson-hour-secrets-of-the-muppets-food-the-three-ravens | Muppets The Jim Henson Hour Secrets of the Muppets Food The Three Ravens
-17395 | 49m | thecharliebrownsnoopyshowvol41994vhs | The Charlie Brown and Snoopy Show Vol 4 (Full 1994 VHS)
+[SERIES] 17395 | 49m | thecharliebrownsnoopyshowvol41994vhs | The Charlie Brown and Snoopy Show Vol 4 (Full 1994 VHS)
 17387 | 1h22 | the-wiggles-big-big-show-2009 | The Wiggles Big, Big Show! (2009)
-17380 | 1h36 | brother-bear-vhs-rip | Brother Bear (VHS Rip)
-17327 | 34m | pbj-otter-s1-e2 | PB&J Otter - Season 1; Episode 2 - The Treasure Of Hoohaw Rock; A Sledding We Will Go
+[SERIES] 17380 | 1h36 | brother-bear-vhs-rip | Brother Bear (VHS Rip)
 17316 | 32m | malibu-timmy | Timmy The Tooth: Malibu Timmy
 17303 | 14m | cbeebies-bits-and-bobs-snow | CBEEBIES Bits And Bobs Snow
 [SERIES] 17287 | 45m | the-jungle-book-1991-vhs-1of-18 | All Animated VHS and DVD Capture Parts (Diamond One Touch Video Capture)
@@ -506,8 +491,7 @@
 [SERIES] 17174 | 1h02 | 26298 | Winnie the Pooh: Frankenpooh And Spookable Pooh (DVD ISO)
 17162 | 1h00 | SUPERMANTHELASTSONOFKRYPTON | Superman: The Last Son of Krypton (Original Movie Format)
 17155 | 1h19 | party-time-with-bear-vhs | Bear in the Big Blue House: Party Time with Bear
-17100 | 59m | sesame-street-episode-4042 | Sesame Street Episode 4042
-17091 | 43m | the-wiggles-yummy-yummy_202203 | The Wiggles: Yummy Yummy (Full 1999 Lyrick Studios VHS)
+[SERIES] 17091 | 43m | the-wiggles-yummy-yummy_202203 | The Wiggles: Yummy Yummy (Full 1999 Lyrick Studios VHS)
 17057 | 1h01 | videoplayback_20211123_1551 | PBS Kids 1990's VHS Recording
 17046 | 2h47 | bjornen-i-det-blaa-huset-vault | Bjørnen I Det Blå Huset
 16999 | 24m | 38-bears-birthday-bash | BITBBH Ep 38 Bears Birthday Bash
@@ -520,7 +504,7 @@
 [LONG] 16817 | 4h40 | newpooh-vhs | The New Adventures of Winnie the Pooh - VHS Collection
 [SERIES,LONG] 16799 | 10h31 | i-spy-s-01-e-13-a-campfire-night-light-freewheelin-fun_202202 | I Spy HBO Family - Full Series
 16745 | 2h02 | the-little-mermaid-2000-vhs_202201 | The Little Mermaid (2000 THX VHS)
-16696 | 1h09 | wee-sing-wee-singdom-the-land-of-music-fun | Wee Sing - Wee Singdom - The Land Of Music & Fun (1996 VHS)
+[SERIES] 16696 | 1h09 | wee-sing-wee-singdom-the-land-of-music-fun | Wee Sing - Wee Singdom - The Land Of Music & Fun (1996 VHS)
 [LONG] 16656 | 9h24 | frikvarter-1997 | Frikvarter (1997) - Komplet tegnefilmserie
 16626 | 24m | a-winters-nap | Bear In The Big Blue House - A Winter's Nap
 16609 | 1h14 | 01-mickeys-fun-songs-campout-at-walt-disney-world-1994-vhs | Mickey's Fun Songs: Campout at Walt Disney World (1994) VHS Variants
@@ -531,7 +515,7 @@
 16441 | 20m | blues-clues-s-05-e-24-our-neighborhood-festival | Blue's Clues - S05E24 - Our Neighborhood Festival
 16439 | 36m | thomas-gets-tricked-vhs | Thomas Gets Tricked VHS 1992
 16406 | 37m | bongo-full-1991-walt-disney-home-video-vhs | Bongo (Full 1991 Walt Disney Home Video VHS)
-16393 | 56m | elmosworld_families2004vhs | Elmo's World: Families, Mail & Bathtime! (2004 VHS)
+[SERIES] 16393 | 56m | elmosworld_families2004vhs | Elmo's World: Families, Mail & Bathtime! (2004 VHS)
 16200 | 1h44 | peter-pan-2002-vhs-full-rip-60fps | Peter Pan (Full 2002 VHS)
 [SERIES,LONG] 16200 | 3h01 | super-rare-used-blank-vhs-to-dvd-tape-8-copy-2007-pbs-kids-go-lpb-kids-go-read | (SUPER RARE) Used Blank VHS To DVD Tape 8 Copy 2007 PBS Kids GO! LPB Kids GO! (Read)
 16194 | 36m | Disney_Favorite_Stories_Legend_Of_Sleepy_Hollow_1994_Tape | Disney Favorite Stories Legend Of Sleepy Hollow 1994 Tape
@@ -539,71 +523,64 @@
 16183 | 2h00 | dvd_Captain_Kangaroo | Captain Kangaroo
 [SERIES] 16172 | 2h41 | the-wiggles-toot-toot-yummy-yummy-uk-dvd-2005 | The Wiggles, Toot Toot! Plus Yummy Yummy (UK DVD 2005)
 [SERIES,LONG] 16142 | 6h08 | postman-pat-the-complete-series-1981-97 | Postman Pat: The Complete Series (1981-97)
-[SERIES,LONG] 16113 | 11h23 | 101-dalmatians-ii-patchs-london-adventure-2003-vhs_202305 | All Animated Movies and TV and Episode and Videos and DVD
-16079 | 34m | thomas-snowy-surprise-and-other-adventures-2003 | Thomas & Friends: Thomas' Snowy Surprise & Other Adventures (2003 VHS)
-16079 | 47m | thomas-the-tank-engine-percy-and-harold-1989reissue | Thomas the Tank Engine & Friends - Percy and Harold and other stories (1989 Reissue UK VHS
-16063 | 2h52 | vts-03-1_20210721 | VTS 03 1
-[LONG] 16041 | 3h28 | 1_20221113_20221113 | 新きかんしゃトーマス シリーズ5
-16038 | 31m | videoplayback-2021-08-04-t-204909.568 | Sesame Street: Elmocize (1996 VHS)
+[SERIES] 16079 | 34m | thomas-snowy-surprise-and-other-adventures-2003 | Thomas & Friends: Thomas' Snowy Surprise & Other Adventures (2003 VHS)
+[SERIES] 16079 | 47m | thomas-the-tank-engine-percy-and-harold-1989reissue | Thomas the Tank Engine & Friends - Percy and Harold and other stories (1989 Reissue UK VHS
+[SERIES] 16063 | 2h52 | vts-03-1_20210721 | VTS 03 1
+[SERIES] 16038 | 31m | videoplayback-2021-08-04-t-204909.568 | Sesame Street: Elmocize (1996 VHS)
 [SERIES,LONG] 16029 | 9h28 | allegras-window-complete-series | Allegra's Window: Complete Series
 [SERIES,LONG] 16018 | 3h59 | the-wiggles-magical-adventure-wiggle-time-uk-dvd-2005 | The Wiggles, Magical Adventure! Plus Wiggle Time (UK DVD 2005)
-15978 | 25m | baby-songs-1987-vhs | Baby Songs Volume 1 (1987) VHS
+[SERIES] 15978 | 25m | baby-songs-1987-vhs | Baby Songs Volume 1 (1987) VHS
 [SERIES] 15948 | 34m | 12a.-james-and-the-red-balloon-us-dvd-anchor-bay-2003_202305 | Thomas & Friends: James and the Red Balloon & Other Thomas Adventures (2003 DVD ISO)
-15893 | 34m | thomas-friends-thomas-the-special-letter-other-stories-1995-vhs | Thomas & Friends: Thomas & The Special Letter & Other Stories (1995 VHS)
+[SERIES] 15893 | 34m | thomas-friends-thomas-the-special-letter-other-stories-1995-vhs | Thomas & Friends: Thomas & The Special Letter & Other Stories (1995 VHS)
 15878 | 24m | bitbbh-ep-65-when-youve-got-to-go | BITBBH Ep 65 When Youve Got To Go
 [LONG] 15857 | 9h06 | adventures-of-sonic-the-hedgehog-1993_202311 | Adventures of Sonic the Hedgehog (1993)
 15776 | 24m | 3-mouse-party | BITBBH Ep 3 Mouse Party
 15765 | 1h00 | the-wiggles-the-wiggly-big-show-1999 | The Wiggles The Wiggly Big Show! ( 1999)
-[LONG] 15726 | 10h09 | animalia-16-tunnel-vision | Animalia ★ Now with Animalian Alphabet (Complete TV Series)
 15699 | 44m | jay-jay-the-jet-plane-fun-to-learn-2002-vhs-full-60fps | Jay Jay The Jet Plane: Fun To Learn (Full 2002 VHS)
 [LONG] 15690 | 12h34 | 15.Hi5Season1Episode15 | Hi-5 Season 1
-15670 | 35m | videoplayback-21_202008 | James Goes Buzz Buzz & Other Thomas Stories (1994 VHS)
+[SERIES] 15670 | 35m | videoplayback-21_202008 | James Goes Buzz Buzz & Other Thomas Stories (1994 VHS)
 15664 | 56m | videoplayback-2021-07-18-t-124623.832 | Thomas & Friends: Come Ride The Rails
 15648 | 43m | brainy-baby-laugh-learn-2004-vhs | Brainy Baby Laugh & Learn 2004 VHS
 15625 | 1h45 | monsters-inc-2002-vhs-australia | Monsters Inc (2002 VHS Australia)
 15530 | 1h07 | she-ra-thesword | She-Ra and the Princesses of Power: The Sword - The Warrior Cut (2018)
-15460 | 1h26 | the-little-mermaid-vhs | The Little Mermaid VHS (Swedish)
-15377 | 1h00 | cuddlycritters2001vhs | Kipper: Cuddly Critters (2002 VHS)
-15357 | 35m | the-gigglebellies-v-2 | THE GIGGLEBELLIES MUSICAL ADVENTURES VOLUME 2
+[SERIES] 15377 | 1h00 | cuddlycritters2001vhs | Kipper: Cuddly Critters (2002 VHS)
+[SERIES] 15357 | 35m | the-gigglebellies-v-2 | THE GIGGLEBELLIES MUSICAL ADVENTURES VOLUME 2
 [LONG] 15349 | 4h39 | moomin-season-2 | Moomin Season 2
 15307 | 1h35 | jim-hensons-the-storyteller-greek-myths-mkv | Jim Henson's The Storyteller - Greek Myths - MKV
 15256 | 22m | blues-clues-4x-18-blues-book-nook-dotsub_202108 | Blue's Clues 4x18 Blue's Book Nook (Nick Jr Airing) (05/22/2008)
-15249 | 1h21 | the-wiggles-movie-2000-vhs-version | The Wiggles Movie (Full 2000 VHS Rip)
+[SERIES] 15249 | 1h21 | the-wiggles-movie-2000-vhs-version | The Wiggles Movie (Full 2000 VHS Rip)
 [LONG] 15174 | 4h49 | moomin-season-3 | Moomin Season 3
 15156 | 28m | the-prince-and-the-pauper-full-1991-walt-disney-home-video-vhs | The Prince And The Pauper (Full 1991 Walt Disney Home Video VHS)
 15129 | 1h40 | 2-peanuts-specials-1997-blockbuster-exclusive-vhs | 2 Peanuts Specials! (1997 Blockbuster Exclusive VHS)
-15129 | 11m | jojo-circus-episode-jojo-to-the-rescue | Jojo Circus Episode Jojo To The Rescue
 15077 | 32m | DisneySingAlongSongsZip-A-Dee-Doo-Dah1995Print | Disney Sing Along Songs Zip-A-Dee-Doo-Dah (1995 Print)
-15071 | 44m | thomas-the-tank-engine-and-friends-1986vhs | Thomas the Tank Engine & Friends (1986 UK VHS)
+[SERIES] 15071 | 44m | thomas-the-tank-engine-and-friends-1986vhs | Thomas the Tank Engine & Friends (1986 UK VHS)
 15010 | 1h32 | fievelgoeswest | Fievel Goes West
 14996 | 24m | 44-all-weather-bear | BITBBH Ep 44 All Weather Bear
 [SERIES,LONG] 14995 | 21h06 | bbc-childrens-uk-vhs-and-dvd-collection | BBC Children's UK VHS and DVD Collection
 14945 | 1h10 | MickeysGreatestHitsD271812PalVHS | Mickey's Greatest Hits (D271812 Pal/VHS)
 14941 | 42m | AKissForLittleBear_202108 | Little Bear: A Kiss For Little Bear
 [LONG] 14927 | 6h01 | 20220101-182736 | PBS Kids (Sept. 2008) + Lifetime & The N (Noggin Teen Programming Block) (June 2009) Conte
-14916 | 24m | bambi-1997-vhs-01of-23 | Bambi (1997 VHS)
+[SERIES] 14916 | 24m | bambi-1997-vhs-01of-23 | Bambi (1997 VHS)
 14883 | 36m | thomas-breaks-the-rules-vhs-1992 | Thomas Breaks The Rules VHS 1992
 [LONG] 14880 | 4h08 | VHS-1991-CBS-Block | VHS - 1991 CBS Cartoon Block WOC 1991
-14857 | 1h37 | nurseryrhymes2vhs | Nursery Rhymes 2 (1990 UK VHS)
+[SERIES] 14857 | 1h37 | nurseryrhymes2vhs | Nursery Rhymes 2 (1990 UK VHS)
 14836 | 34m | percys-ghostly-trick-and-other-thomas-stories-1994-vhs-echoed | Percy's Ghostly Trick and Other Thomas Stories (1994 VHS Echoed)
 14788 | 36m | 84922 | The Land Before Time More Sing-Along-Songs (VHS)
 14750 | 1h20 | scaredsilly-rfcapture | The Wacky Adventures of Ronald McDonald: Scared Silly VHS RF Capture
 [LONG] 14713 | 9h59 | s-01-e-102-salmon-of-knowledge-591032 | Jakers! The Adventures Of Piggly Winks - Season 1 (Ripped From Tubi)
 14609 | 1h44 | jim-hensons-muppets-sam-friends-wilkins-coffee-vintage-muppet-ads | Jim Henson's Muppets- Sam & Friends, Wilkins Coffee, Vintage Muppet Ads
 14519 | 1h53 | finding-nemo-2003-vhs_202504 | Disney & Pixar Finding Nemo VHS 2003
-14478 | 36m | thomas-freinds-a-big-day-for-thomas | Thomas & Friends: A Big Day for Thomas (1998 VHS)
-14469 | 1h27 | the-greatest-bbc-childrens-video-ever | The Greatest BBC Children's Video Ever! (1995 UK VHS)
+[SERIES] 14478 | 36m | thomas-freinds-a-big-day-for-thomas | Thomas & Friends: A Big Day for Thomas (1998 VHS)
+[SERIES] 14469 | 1h27 | the-greatest-bbc-childrens-video-ever | The Greatest BBC Children's Video Ever! (1995 UK VHS)
 [LONG] 14412 | 11h45 | eyewitness-amphibian | Eyewitness
 14408 | 38m | Barney_Goes_To_School_1989_The_Lyons_Group_Tape | Barney Goes To School 1989 The Lyons Group Tape
 [SERIES] 14403 | 1h28 | pinocchio-1986-vhs_202304 | All Animated Movies and TV Episodes and VHS and DVD Capture Parts (HD)
 14369 | 30m | wallace-and-gromit-in-the-wrong-trousers | Wallace and Gromit in The Wrong Trousers
-14348 | 1h22 | the-wiggles-live-hot-potatoes-2005-vhs-rip | The Wiggles: LIVE! Hot Potatoes (2005 VHS)
+[SERIES] 14348 | 1h22 | the-wiggles-live-hot-potatoes-2005-vhs-rip | The Wiggles: LIVE! Hot Potatoes (2005 VHS)
 [SERIES] 14341 | 50m | grandma-got-run-over-by-a-rein | Grandma Got Run Over By A Reindeer (2001 DVD ISO)
-14294 | 54m | sesame-street-episode-4058-full | Sesame Street: Episode 4058
 14273 | 1h17 | VisitingtheDoctorwithBearDisney | Bear in the Big Blue House: Visiting the Doctor with Bear
 14270 | 48m | the-wiggles-here-comes-the-big-red-car | The Wiggles: Here Comes The Big Red Car (Full 2006 HIT Entertainment VHS)
-14260 | 30m | RPO-S6E08-DISNEY-JUNIOR-CHANNEL-AIRING | Rolie Polie Olie - Season 6 Episode 8 (Disney Junior Channel Airing)
-14113 | 10m | the-hunchback-of-notre-dame-2002-vhs-01of-23 | The Hunchback of Notre Dame (2002 VHS)
+[SERIES] 14113 | 10m | the-hunchback-of-notre-dame-2002-vhs-01of-23 | The Hunchback of Notre Dame (2002 VHS)
 [SERIES] 14111 | 59m | super-rare-used-blank-vhs-to-dvd-tape-3-part-2-copy-2007-pbs-kids-go-lpb-kids-go-read | (SUPER RARE) Used Blank VHS To DVD Tape 3 Part 2 Copy 2007 PBS Kids GO! LPB Kids GO! (Read
 [SERIES] 14103 | 56m | tweenies-its-messy-time-uk-dvd-2002 | Tweenies, It's Messy Time (UK DVD 2002)
 [SERIES,LONG] 14102 | 62h23 | PostcardsFromBusterTVSeries | Postcards From Buster - TV Series (2004) (DVD ISO)
@@ -612,18 +589,17 @@
 14081 | 1h35 | the-lion-king-1994-hong-kong-cantonese-vhs-cr-20 | The Lion King (1994) - Hong Kong Cantonese VHS
 [SERIES] 14058 | 1h33 | live-by-the-rule | Fraggle Rock: Live By The Rule Of The Rock (DVD ISO)
 14050 | 13m | cbeebiesbitsandbobsfootball | CBEEBIES Bits And Bobs Football
-14031 | 19m | cbeebies-tweenies-series-1-episode-78-santas-little-helper | CBEEBIES Tweenies Series 1 Episode 78 Santa's Little Helper
 [SERIES] 14008 | 30m | wrong-trousers-dvd-original-audio | Wallace and Gromit - The Wrong Trousers [DVD, Original Audio]
-14006 | 23m | the-rudolph-frosty-friends-sing-along-1996-vhs | The Rudolph, Frosty & Friends Sing-Along (1996 VHS)
+[SERIES] 14006 | 23m | the-rudolph-frosty-friends-sing-along-1996-vhs | The Rudolph, Frosty & Friends Sing-Along (1996 VHS)
 13990 | 24m | 2x-35-and-to-all-a-good-night | BEAR IN THE BIG BLUE HOUSE - [2x35] And to All a Good Night
 [SERIES,LONG] 13989 | 11h21 | wordgirl-complete-series-proper | WordGirl: Complete Series Proper (Seasons 1 to 6)
-13988 | 48m | sesame-street-learning-to-share | Sesame Street Kids' Guide To Life: Learning To Share (1996 VHS)
-13987 | 1h36 | calling-all-toddlers | Calling All Toddlers (1999 UK VHS)
+[SERIES] 13988 | 48m | sesame-street-learning-to-share | Sesame Street Kids' Guide To Life: Learning To Share (1996 VHS)
+[SERIES] 13987 | 1h36 | calling-all-toddlers | Calling All Toddlers (1999 UK VHS)
 13938 | 24m | bitbbh-ep-80-morning-glory | BITBBH Ep 80 Morning Glory
 13936 | 36m | the-brush-in-the-stone | Timmy The Tooth: The Brush In The Stone
 [SERIES] 13934 | 30m | lbtsingalong | The Land Before Time Sing-Along-Songs (DVD-ISO)
 [SERIES] 13927 | 50m | rudolph-the-red-nosed-reindeer-1964-1965-reissue-recreation-1080p | Rudolph the Red-Nosed Reindeer (1964) - 1965 Reissue Recreation
-13896 | 36m | 03a.-tenders-and-turntables-us-vhs-strand-vci-1990 | Thomas the Tank Engine & Friends: Tenders and Turntables and Other Stories (1990 VHS)
+[SERIES] 13896 | 36m | 03a.-tenders-and-turntables-us-vhs-strand-vci-1990 | Thomas the Tank Engine & Friends: Tenders and Turntables and Other Stories (1990 VHS)
 13892 | 1h20 | blackcauldronmovie1985 | The Black Cauldron - Disney´s 1985 animation movie dubbed in Brazilian Portuguese
 [SERIES,LONG] 13881 | 11h25 | childrens-pre-school-uk-vhs-and-dvd-collection | Children's Pre School - UK VHS Collection
 13842 | 23m | mickey-and-the-beanstalk-sterling | Mickey And The Beanstalk Sterling
@@ -633,9 +609,9 @@
 13808 | 47m | winnie-the-pooh-and-christmas-too-1994-vhs-1997-reprint-full-60fps | Winnie the Pooh and Christmas Too (Full 1994 VHS, 1997 reprint, 60fps)
 [LONG] 13806 | 7h13 | CBBCProgrammes2000-01 | CBBC Programmes and Continuity 2000-01
 13805 | 1h01 | williams-wish-wellingtons-william-and-barksure-1995-bbc-video-vhsrip | William's Wish Wellingtons - William and Barksure (1995, BBC Video - VHSrip)
-13776 | 31m | Walt_Disney_Cartoon_Classics_Volume_3_Heres_Goofy_1986_Tape | Walt Disney Cartoon Classics Volume 3 Heres Goofy 1986 Tape
+[SERIES] 13776 | 31m | Walt_Disney_Cartoon_Classics_Volume_3_Heres_Goofy_1986_Tape | Walt Disney Cartoon Classics Volume 3 Heres Goofy 1986 Tape
 13749 | 16m | bits-and-bobs-armband-2001 | CBEEBIES Bits And Bobs - Armband
-13716 | 24m | youre-invited-to-mary-kate-ashleys-christmas-party-full-vhs | You're Invited To Mary-Kate & Ashley's Christmas Party [Full VHS]
+[SERIES] 13716 | 24m | youre-invited-to-mary-kate-ashleys-christmas-party-full-vhs | You're Invited To Mary-Kate & Ashley's Christmas Party [Full VHS]
 13697 | 40m | videoplayback-2021-06-29-t-092406.665 | Thomas & Friends: Songs from the Station
 13675 | 36m | trust-thomas_202009 | Thomas and Friends Trust Thomas 1992 VHS
 13669 | 52m | barneyimagine | Barney - Just Imagine VHS
@@ -646,7 +622,6 @@
 [LONG] 13630 | 11h12 | blinky-bill-1992-2005 | Blinky Bill (1992 - 96, 2004 - 05) Complete Film and TV Collection
 [LONG] 13597 | 12h31 | 20220811_20220811_1001 | ZOOM WGBH TV Series & Three ZOOM Vinyl LP Albums 1972-78
 13579 | 23m | 29-the-big-sleep | BITBBH Ep 29 The Big Sleep
-13571 | 1h27 | mi-vecino-totoro-1988-doblaje-latino-original-extras | Mi Vecino Totoro (1988) - Doblaje Latino Original + Extras
 13519 | 1h10 | once-upon-a-forest-1993-pal-video-ntsc-audio | Once Upon A Forest (1993) [PAL Video / NTSC Audio] + Extras
 13516 | 1h55 | boomerang-february-2002-woc-1 | Boomerang February 2002 WOC 1
 13494 | 35m | rusty-to-the-rescue-vhs-01 | Rusty To The Rescue VHS 1995
@@ -654,33 +629,58 @@
 13432 | 1h30 | pocahontas-1996-vhs_20250418 | Disney's Pocahontas VHS 1996
 [SERIES] 13430 | 1h45 | lionking3 | The Lion King DVD Read-Along
 13426 | 24m | bitbbh-ep-56-you-go-ojo | BITBBH Ep 56 You Go Ojo
-13418 | 30m | SingAlongSongsVol.4HeighHoD205312PalVHS | Sing Along Songs Vol. 4 - Heigh Ho (D205312 Pal/VHS)
+[SERIES] 13418 | 30m | SingAlongSongsVol.4HeighHoD205312PalVHS | Sing Along Songs Vol. 4 - Heigh Ho (D205312 Pal/VHS)
 [LONG] 13368 | 7h01 | the-golden-treasury-of-classic-fairy-tales | Pickwick Video VHS Collection
 [SERIES] 13365 | 1h39 | bobthebuilder_202111 | Bob the Builder: Building from Scratch (2010 DVD ISO)
 13360 | 24m | 47-dance-fever | BITBBH Ep 47 Dance Fever
 13327 | 1h25 | 01-mickeys-fun-songs-lets-go-to-the-circus-1994-vhs | Mickey's Fun Songs: Let's Go to the Circus (1994) VHS Variants
 13315 | 13m | cbeebies-bits-and-bobs-playtime | CBEEBIES Bits And Bobs Playtime
 13313 | 57m | the-wiggles-surfer-jeff-2012 | The Wiggles Surfer Jeff! (2012)
-13294 | 58m | angelina_friendsforever2002vhs | Angelina Ballerina: Friends Forever (2002 VHS)
+[SERIES] 13294 | 58m | angelina_friendsforever2002vhs | Angelina Ballerina: Friends Forever (2002 VHS)
 13284 | 33m | disney-sing-along-songs-circle-of-life-1994-vhs_202404 | Disney Sing-Along Songs: Circle of Life (1994) US VHS
 13270 | 24m | bitbbh-ep-93-welcome-to-woodland-valley | BITBBH Ep 93 Welcome To Woodland Valley Pt 1
 [LONG] 13222 | 4h49 | alf-the-animated-series | ALF: The Animated Series (Season 1)
-13216 | 36m | trust-thomas | Trust Thomas & Other Stories (1992 VHS)
+[SERIES] 13216 | 36m | trust-thomas | Trust Thomas & Other Stories (1992 VHS)
 13216 | 1h08 | tweenies-doodles-new-friend-2002-bbc-video-vhsrip | Tweenies - Doodles' New Friend (2002, BBC Video - VHSrip)
 13208 | 1h51 | jim-henson-hour-bobby-mcferrin-louie-anderson | Muppets The Jim Henson Hour Bobby McFerrin / Louie Anderson
 [LONG] 13208 | 9h22 | sesame-street-christmas-new-year-specials | Sesame Street Christmas & New Year Specials
 13192 | 1h21 | cinderella-1995-vhs_202504 | Walt Disney's Cinderella VHS 1995
-13160 | 30m | RPO-S6E13-DISNEY-JUNIOR-CHANNEL-AIRING | Rolie Polie Olie - Season 6 Episode 13 (Disney Junior Channel Airing)
 13154 | 32m | brainybabycreativitat | Brainy Baby: Creativitat (RARE 2002 version)
-13141 | 25m | happy-new-year-charlie-brown-1987-vhs | Happy New Year, Charlie Brown (1987 VHS)
+[SERIES] 13141 | 25m | happy-new-year-charlie-brown-1987-vhs | Happy New Year, Charlie Brown (1987 VHS)
 [LONG] 13138 | 4h38 | 64-zoo-lane-cbeebies-cbbc | 64 Zoo Lane: The Best of Series 1 & 2
 13128 | 2h10 | 01-disney-sing-along-songs-under-the-sea-1990-vhs | Disney Sing-Along Songs: Under the Sea (1990) US VHS Variants
 [SERIES] 13104 | 34m | tweeniesmusicispoparooneycover | Tweenies, Music Is Pop-A-Rooney (UK DVD 2003)
 13100 | 24m | bitbbh-ep-84-words-words-words | BITBBH Ep 84 Words Words Words
 13099 | 24m | 26-friends-for-life | BITBBH Ep 26 Friends For Life
-13099 | 34m | videoplayback-22_202008 | Thomas And The Special Letter & Other Stories (1995 VHS)
+[SERIES] 13099 | 34m | videoplayback-22_202008 | Thomas And The Special Letter & Other Stories (1995 VHS)
 13098 | 55m | JiminyCricketsChristmasD207472PalVHS | Jiminy Cricket's Christmas (D207472 Pal/VHS)
 13090 | 38m | winnie-the-pooh-spookable-pooh-1996-vhs | Winnie the Pooh: Spookable Pooh (Original 1996 VHS)
 [SERIES,LONG] 13070 | 3h55 | dvd-transfer-99 | DVD Transfer 99 (Miscellaneous Obscure Disney Films Dubbed from VHS)
 13059 | 1h39 | 2022-10-26-12-40-40 | Fat Albert 2005 VHS
 [LONG] 13041 | 4h55 | alf-the-animated-series-s2 | ALF: The Animated Series (Season 2)
+12983 | 24m | 7-why-bears-cant-fly | BITBBH Ep 7 Why Bears Cant Fly
+12970 | 1h00 | the-wiggles-ukulele-baby-2011 | The Wiggles Ukulele Baby! (2011)
+12936 | 35m | videoplayback-2021-06-23-t-183508.140 | Thomas & Friends: Better Late Than Never 1991 VHS
+[SERIES] 12923 | 2h01 | btb-bobs-favorite-adventures | Bob the Builder: Bob's Favorite Adventures (2004 DVD ISO)
+[LONG] 12909 | 5h45 | mayaandmiguelseason5_202105 | Maya And Miguel: Season 5
+[SERIES] 12863 | 54m | teletubbies-here-come-the-teletubbies-1998-vhs-rip | Teletubbies: Here Come The Teletubbies (1998 VHS Rip)
+[LONG] 12853 | 4h08 | tmnt-wpix-1988-1_20211026 | TMNT Season 2 Episodes - WPIX-TV 11 (10-23-1988 to 12-18-1988)
+12840 | 31m | The_Magic_School_Bus_Gets_Lost_In_Space_1995_Kidvision_Tape | The Magic School Bus Gets Lost In Space 1995 Kidvision Tape
+12816 | 35m | alvin-and-the-chipmunks-sing-along-ragtime-cowboy-joe | Alvin and the Chipmunks Sing Alongs - Ragtime Cowboy Joe
+[LONG] 12808 | 10h48 | PPCTVSeries | Peg + Cat - TV Series (2013)
+12795 | 1h32 | wombles-1973-77 | The Wombles (1973 - 77) Complete TV Series & Film Collection
+[LONG] 12776 | 9h42 | zoobilee-zoo-episodes | Zoobilee Zoo
+12774 | 58m | the-wiggles-top-of-the-tots-2004 | The Wiggles Top Of The Tots (2004)
+[LONG] 12763 | 5h59 | Thundercats_Cartoon | Thundercats Cartoon
+12710 | 36m | thomas-the-tank-engine-friends-better-late-than-never-1991-vhs | Thomas The Tank Engine & Friends: Better Late Than Never 1991 VHS
+[SERIES] 12684 | 33m | babys-first-impressions-vol.-3-letters-1996-vhs | Baby's First Impressions Vol. 3 Letters (1996) VHS
+12623 | 50m | TheWigglesWiggledanceVideoDailymotion | The Wiggles Wiggledance! (1997 VHS Full)
+[SERIES] 12618 | 2h15 | mybestfriendsvhs | My Best Friends (1993 UK VHS)
+12608 | 59m | the-wiggles-hoop-dee-doo-its-a-wiggly-party-2001 | The Wiggles Hoop Dee Doo! It’s A Wiggly Party (2001)
+12594 | 1h02 | WinnieThePoohSpookableFunD610190PalVHS | Winnie The Pooh - Spookable Fun (D610190 Pal/VHS)
+12571 | 19m | something-special-s-05-e-02-city | Something Special S 05 E 02 City
+12544 | 47m | KidsVids2000 | Kids Vids 2000 VHS (For Promotional Purpose Only)
+12528 | 25m | themuppetshowraquelwelcht | The Muppet Show - Raquel Welch (1978)
+12509 | 38m | videoplayback-2021-07-18-t-112745.415 | Thomas & Friends: Steamies vs. Diesels & Other Thomas Adventures
+12491 | 23m | 6-share-bear | BITBBH Ep 6 Share Bear
+[SERIES] 12478 | 33m | babys-first-impressions-vol.-2-colors-1996-vhs | Baby's First Impressions Vol. 2 Colors (1996) VHS

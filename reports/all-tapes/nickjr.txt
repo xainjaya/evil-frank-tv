@@ -1,15 +1,14 @@
-# Ch 5 Nick Jr. (nickjr): 455 tapes
+# Ch 5 Nick Jr. (nickjr): 430 tapes
 # [flags] views | length | archive id | title
 [LONG] 223705 | 27h33 | img-4382 | Nick Jr. Tapes/Nick Jr. Shows
-169815 | 54m | StoryTime_201902 | Full VHS Tape: Blue's Clues: Story Time [1998]
-66134 | 54m | blues-clues-abcs-and-123s_202208 | Blue's Clues: ABC's and 123's (1999 VHS Rip)
+[SERIES] 169815 | 54m | StoryTime_201902 | Full VHS Tape: Blue's Clues: Story Time [1998]
+[SERIES] 66134 | 54m | blues-clues-abcs-and-123s_202208 | Blue's Clues: ABC's and 123's (1999 VHS Rip)
 56262 | 1h13 | blues-clues-4x-22-meet-joe-scrapbook-adventure-noggin-airing | Blue's Clues 4x22 Meet Joe Scrapbook Adventure (Noggin Airing)
 [LONG] 52493 | 3h57 | tape2_201908 | Nick Jr on CBS + WETA Kids + UPN 2002
 [SERIES] 50382 | 1h19 | bluesbigmusicalmovie2000 | Blue's Big Musical Movie (Original 2000 DVD)
 [LONG] 46437 | 3h11 | vid-1652829286173 | Nick Jr July 2008 Tape Full Broadcast
-44659 | 1h01 | blues-clues-shapes-and-colors_202208 | Blue's Clues: Shapes and Colors (2003 VHS Rip)
-34656 | 40m | littlesherlockbear2001vhs | Little Bear: Little Sherlock Bear (2001 VHS)
-[LONG] 34128 | 101h50 | noggin-sesame-street-electric-company-321-contact-gullah-gullah-island-kipper-etc | Noggin Sesame Street, Electric Company, 321 Contact, Gullah Gullah Island, Kipper, etc
+[SERIES] 44659 | 1h01 | blues-clues-shapes-and-colors_202208 | Blue's Clues: Shapes and Colors (2003 VHS Rip)
+[SERIES] 34656 | 40m | littlesherlockbear2001vhs | Little Bear: Little Sherlock Bear (2001 VHS)
 [LONG] 32683 | 3h06 | tape14 | Nick Jr on CBS 2002
 32426 | 52m | SavetheWonderPetsPromotionalCopy | Wonder Pets: Save the Wonder Pets! (Promotional Copy)
 [SERIES,LONG] 26592 | 35h48 | blues-clues-blues-room-dvd-and-vhs | Blue's Clues/Blue's Room VHS and DVD Collection
@@ -18,110 +17,104 @@
 22434 | 37m | little-bear-goodnight-little-bear | Little Bear - Goodnight Little Bear (VHS)
 21618 | 30m | gullah-gullah-island-sing-along-with-binyah-binyah-1995-vhs | Gullah Gullah Island: Sing Along With Binyah Binyah 1995 VHS
 [SERIES,LONG] 20439 | 24h13 | blues-clues-vhs-collection | Blue's Clues VHS And DVD Collection
-19921 | 52m | dora-the-explorer-map-adventures-full-vhs_202508 | Dora the Explorer: Map Adventures (Full VHS)
+[SERIES] 19921 | 52m | dora-the-explorer-map-adventures-full-vhs_202508 | Dora the Explorer: Map Adventures (Full VHS)
 [SERIES,LONG] 18766 | 6h00 | dvdirect-disc-00100002948_202304 | Nick Jr. Franklin DVD (December 2011?)
 [LONG] 18489 | 6h08 | tape17 | ABC Kids + Nick Jr on CBS + 4Kidz
-16354 | 1h46 | blues-clues-big-blue-and-just-for-you-vol.-6-2002-vhs | Blue's Clues Big, Blue And Just For You! Vol. 6 ( 2002 Kidmongous VHS)
+[SERIES] 16354 | 1h46 | blues-clues-big-blue-and-just-for-you-vol.-6-2002-vhs | Blue's Clues Big, Blue And Just For You! Vol. 6 ( 2002 Kidmongous VHS)
 [SERIES,LONG] 15700 | 4h12 | bob-the-builder-us-dub-archive | Bob the Builder (American English) - Almost Complete Series
 [SERIES] 15200 | 7m | opening-to-blues-clues-all-kinds-of-signs-2001-vhs | Opening To Blue's Clues: All Kinds Of Signs 2001 VHS
-15039 | 53m | dora-the-explorer-wish-on-a-star-full-vhs | Dora the Explorer: Wish on a Star (Full VHS)
+[SERIES] 15039 | 53m | dora-the-explorer-wish-on-a-star-full-vhs | Dora the Explorer: Wish on a Star (Full VHS)
 [LONG] 14686 | 5h51 | tape-21 | ABC Kids Crush or Be Crushed Marathon + Nick Jr on CBS
-14385 | 57m | dora-the-explorer-move-to-the-music-full-vhs | Dora the Explorer: Move to the Music (Full VHS)
+[SERIES] 14385 | 57m | dora-the-explorer-move-to-the-music-full-vhs | Dora the Explorer: Move to the Music (Full VHS)
 14290 | 2h01 | blues-clues-and-the-wiggles-full-recorded-vhs | Blue's Clues And The Wiggles ( Full Recorded VHS)
 [LONG] 14125 | 3h00 | tape16_202001 | ABC Kids + Nick Jr on CBS
-13229 | 55m | dora-the-explorer-dora-saves-the-prince-2002-vhs | Dora the Explorer: Dora Saves the Prince (Full VHS)
+[SERIES] 13229 | 55m | dora-the-explorer-dora-saves-the-prince-2002-vhs | Dora the Explorer: Dora Saves the Prince (Full VHS)
 13054 | 41m | maisys-bedtime | Maisy's Bedtime
 12891 | 55m | nick-jr-blues-clues-2000-vhs-tape | Nick Jr Blue's Clues 2000 VHS Tape
 12319 | 18m | old-vhs-recordings | Old VHS Recordings
 12192 | 1h00 | kfc-vcd | Kids For Character (1998 Bootleg VCD Release)
 12007 | 49m | blues-clues-ready-to-read-2003-readers-digest-vhs | Blue's Clues: Ready To Read 2003 Reader's Digest VHS
-11798 | 58m | dora-the-explorer-doras-backpack-adventure-full-vhs_202508 | Dora the Explorer: Dora's Backpack Adventure (Full VHS)
-11789 | 57m | dora-the-explorer-egg-hunt-2004-vhs | Dora the Explorer: Egg Hunt (Full VHS)
+[SERIES] 11798 | 58m | dora-the-explorer-doras-backpack-adventure-full-vhs_202508 | Dora the Explorer: Dora's Backpack Adventure (Full VHS)
+[SERIES] 11789 | 57m | dora-the-explorer-egg-hunt-2004-vhs | Dora the Explorer: Egg Hunt (Full VHS)
 11781 | 28m | allegras-window-storytime-sing-along-1996-screener-vhs | Allegra's Window: Storytime Sing-Along 1996 Screener VHS
-11747 | 53m | dora-the-explorer-swing-into-action-full-vhs | Dora the Explorer: Swing Into Action (Full VHS)
-10652 | 1h42 | awd-2_202404 | Adventures with Dora Volume 2 VHS
+[SERIES] 11747 | 53m | dora-the-explorer-swing-into-action-full-vhs | Dora the Explorer: Swing Into Action (Full VHS)
+[SERIES] 10652 | 1h42 | awd-2_202404 | Adventures with Dora Volume 2 VHS
 10629 | 56m | vintage-vhs-dora-the-explorer-christmas-2-merry-adventures-including-a-present-for-santa | [Vintage VHS] Dora the Explorer: Christmas!, 2 Merry Adventures Including "A Present For S
-10268 | 56m | dora-the-explorer-to-the-rescue-full-vhs_202508 | Dora the Explorer: To The Rescue (Full VHS)
+[SERIES] 10268 | 56m | dora-the-explorer-to-the-rescue-full-vhs_202508 | Dora the Explorer: To The Rescue (Full VHS)
 10065 | 30m | allegras-window-waiting-for-grandma-1995-vhs | Allegra's Window: Waiting For Grandma 1995 VHS
-10051 | 52m | dora-the-explorer-super-babies-full-vhs_202508 | Dora the Explorer: Super Babies (Full VHS)
-9581 | 59m | dora-the-explorer-cowgirl-dora-full-vhs | Dora the Explorer: Cowgirl Dora (Full VHS)
+[SERIES] 10051 | 52m | dora-the-explorer-super-babies-full-vhs_202508 | Dora the Explorer: Super Babies (Full VHS)
+[SERIES] 9581 | 59m | dora-the-explorer-cowgirl-dora-full-vhs | Dora the Explorer: Cowgirl Dora (Full VHS)
 9133 | 29m | www-mt-fizzy-pop-march-2008-nick-jr-playdate-movie-9-full | Wow! Wow! Wubbzy!: Mt. Fizzy Pop (March 4, 2008, Nick Jr Playdate)
 [SERIES,LONG] 9032 | 9h48 | s-01-e-11_20250626 | Oswald (Nick Jr US Dub) - Complete Series
-8686 | 55m | dora-the-explorer-save-the-day-full-vhs_202508 | Dora the Explorer: Save the Day! (Full VHS)
+[SERIES] 8686 | 55m | dora-the-explorer-save-the-day-full-vhs_202508 | Dora the Explorer: Save the Day! (Full VHS)
 8460 | 24m | web_1443_SER_Jeu-de-Bleue_Ep58 | web_1443_SER_Jeu-de-Bleue_Ep58
 [SERIES] 8434 | 46m | thomas-and-friends-best-of-gordon-full-laserdisc-image-entertainment-2003 | Full Laserdisc: Thomas And Friends: Best Of Gordon Collector's Edition
 8380 | 55m | vintage-vhs-blues-clues-playtime-with-periwinkle | [Vintage VHS] Blue's Clues: Playtime with Periwinkle
 8225 | 1h00 | kids-for-character-1996-1996-vhs-release | Kids for Character [1996] - 1996 VHS Release
-8081 | 1h01 | dora-the-explorer-rhymes-and-riddles-full-vhs_202508 | Dora the Explorer: Rhymes and Riddles (Full VHS)
-7646 | 59m | dora-the-explorer-meet-diego-full-vhs | Dora the Explorer: Meet Diego! (Full VHS)
+[SERIES] 8081 | 1h01 | dora-the-explorer-rhymes-and-riddles-full-vhs_202508 | Dora the Explorer: Rhymes and Riddles (Full VHS)
+[SERIES] 7646 | 59m | dora-the-explorer-meet-diego-full-vhs | Dora the Explorer: Meet Diego! (Full VHS)
 [LONG] 7475 | 4h59 | nick-jr-blues-big-monday-march-24-1997-vhs-tape | Nick Jr Blue's Big Monday March 24 1997 VHS Tape
 [SERIES,LONG] 7465 | 3h33 | nick-jr-babys-curious-buddies-lets-move-2005 | Curious Buddies Full Series
 7334 | 44m | play-with-maisy | Play With Maisy
-7327 | 58m | blues-clues-blues-safari-2000-vhs_202605 | Blue's Clues: Blue's Safari (2000 VHS)
+[SERIES] 7327 | 58m | blues-clues-blues-safari-2000-vhs_202605 | Blue's Clues: Blue's Safari (2000 VHS)
 [LONG] 7228 | 6h09 | dora-saves-the-mermaids-playhouse-disney-woc-vhs-november-2007 | Dora Saves The Mermaids Playhouse Disney WOC VHS (November 2007)
-7163 | 2h00 | a-nostalgic-christmas | A Nostalgic Christmas
+[SERIES] 7163 | 2h00 | a-nostalgic-christmas | A Nostalgic Christmas
 7023 | 47m | holly-hobbie-surprise-party-promotional-screener-vhs | Holly Hobbie: Surprise Party (Promotional Screener VHS)
-6993 | 57m | blues-clues-all-kinds-of-signs-2001-vhs_202605 | Blue's Clues: All Kinds of Signs (2001 VHS)
+[SERIES] 6993 | 57m | blues-clues-all-kinds-of-signs-2001-vhs_202605 | Blue's Clues: All Kinds of Signs (2001 VHS)
 [LONG] 6980 | 7h34 | tape-2-raw | Nick Jr. + Nick HD Bubble Guppies footage (VHS)
 6752 | 32m | eureekas-castle-sing-along-with-eureeka-1995-vhs | Eureeka's Castle: Sing Along With Eureeka 1995 VHS
 [SERIES] 6750 | 9m | videoplayback-8_20200820_2118 | Opening To Blue's Clues: Blue Talks 2004 VHS
-6739 | 1h30 | blues-clues-blues-big-musical-movie-2000-vhs_202604 | Blue's Clues: Blue's Big Musical Movie (2000 VHS)
-6733 | 55m | dora-the-explorer-super-silly-fiesta-full-vhs | Dora the Explorer: Super Silly Fiesta! (Full VHS)
+[SERIES] 6739 | 1h30 | blues-clues-blues-big-musical-movie-2000-vhs_202604 | Blue's Clues: Blue's Big Musical Movie (2000 VHS)
+[SERIES] 6733 | 55m | dora-the-explorer-super-silly-fiesta-full-vhs | Dora the Explorer: Super Silly Fiesta! (Full VHS)
 6725 | 54m | vintage-vhs-blues-clues-play-along-with-blue-abcs-and-123s | [Vintage VHS] Blue's Clues: Play Along with Blue ABC's and 123's
 6577 | 1h13 | blues-clues-s-04-e-22-steve-goes-to-college | Blue's Clues Meet Joe in Spanish All 3 Parts
 6348 | 44m | adventure-of-little-koala-fhe | The Adventures of The Little Koala: Laura and The Mystery Egg (60 fps) [Reprint]
-6340 | 51m | dora-the-explorer-dance-to-the-rescue-2005-vhs_202512 | Dora The Explorer Dance To The Rescue ( 2005 VHS)
-6189 | 56m | dora-the-explorer-were-a-team-full-vhs_202508 | Dora the Explorer: We're a Team! (Full VHS)
+[SERIES] 6189 | 56m | dora-the-explorer-were-a-team-full-vhs_202508 | Dora the Explorer: We're a Team! (Full VHS)
 6134 | 2h08 | kids-for-character-collection | Kids For Character Collection
 [SERIES,LONG] 6125 | 5h00 | FranklinTheTurtleAnimatedSeriesDVDRip | Franklin the Turtle: The Animated Series (Select Episodes, 2020s DVD Rip)
 5957 | 24m | web_1472_SER_Jeu-de-Bleue_Ep01 | web_1472_SER_Jeu-de-Bleue_Ep01
 5931 | 57m | blues-clues-blues-big-treasure-hunt-1999-vhs-001_202409 | Blue's Clues Blue's Big Treasure Hunt
 [LONG] 5779 | 4h07 | preschool-cartoons-tape-october-7-2002 | Nick Jr, Playhouse Disney, and PBS Kids WOC VHS Recording (October 7, 2002)
 5570 | 1h42 | TheLittleTwins | The Little Twins
-5527 | 1h07 | Toybox2VHS1997 | Toybox 2 (1997 UK VHS)
+[SERIES] 5527 | 1h07 | Toybox2VHS1997 | Toybox 2 (1997 UK VHS)
 [LONG] 5513 | 4h12 | nick-jr-october-1997-vhs-tape | Nick Jr October 1997 VHS Tape
 [SERIES] 5417 | 8m | opening-to-blues-clues-cafe-blue-2001-vhs | Opening To Blue's Clues: Café Blue 2001 VHS
-5375 | 53m | dora-the-explorer-catch-the-stars-full-vhs_202508 | Dora the Explorer: Catch the Stars (Full VHS)
+[SERIES] 5375 | 53m | dora-the-explorer-catch-the-stars-full-vhs_202508 | Dora the Explorer: Catch the Stars (Full VHS)
 5346 | 52m | nick-jr-monday-14-th-june-2004-continuity-and-adverts-1 | Nick Jr. UK - Continuity And Adverts (Monday 14th June 2004)
-5211 | 1h03 | Toybox1VHS1997 | Toybox 1 (1997 UK VHS)
+[SERIES] 5211 | 1h03 | Toybox1VHS1997 | Toybox 1 (1997 UK VHS)
 5152 | 27m | www-wubbzy-and-the-fire-engine-9-3-2008-nick-jr-playdate-premiere-movie-5-full | Wow! Wow! Wubbzy!: Wubbzy And The Fire Engine (September 3, 2008, Nick Jr Playdate; PREMIE
 5110 | 24m | blue-s-clues-uk-01x-12-01x-07-adventures-in-art | Blue S Clues UK 01x 12 ( 01x 07) Adventures In Art
-4996 | 53m | dora-the-explorer-its-a-party-full-vhs_202508 | Dora the Explorer: It's a Party! (Full VHS)
+[SERIES] 4996 | 53m | dora-the-explorer-its-a-party-full-vhs_202508 | Dora the Explorer: It's a Party! (Full VHS)
 4953 | 1h57 | go-diego-go-tape-october-10-2005 | Nick Jr VHS Recording (October 10, 2005)
 4888 | 28m | www-whos-that-girl-9-2-2008-nick-jr-playdate-premiere-movie-4-full | Wow! Wow! Wubbzy!: Who's That Girl? (September 2, 2008, Nick Jr Playdate; PREMIERE)
-4807 | 1h01 | blues-first-holiday | Blue's Clues: Blue's First Holiday (2003 VHS)
+[SERIES] 4807 | 1h01 | blues-first-holiday | Blue's Clues: Blue's First Holiday (2003 VHS)
 [SERIES] 4794 | 2h34 | 20231108_202311 | Thomas & Friends: The US Nick Jr. Collection - Seasons 19-21 (2017-2018) WiP
-4778 | 1h00 | blues-clues-bluestock-2004-vhs | Blue's Clues: Bluestock (2004 VHS)
-4649 | 57m | dora-the-explorer-doras-halloween-2004-vhs_20251130 | Dora The Explorer Dora's Halloween ( 2004 VHS)
-4554 | 56m | telling-time-with-blue-2002-vhs_202604 | Blue's Clues: Telling Time with Blue (2002 VHS)
-4362 | 56m | dora-the-explorer-pirate-adventure-2004-vhs-us-american-copy | Dora The Explorer Pirate Adventure ( 2004 VHS) ( US American Copy)
+[SERIES] 4778 | 1h00 | blues-clues-bluestock-2004-vhs | Blue's Clues: Bluestock (2004 VHS)
 4309 | 36m | vintage-vhs-maurice-sendaks-little-bear-family-tales-and-interview-with-maurice-sendak | [Vintage VHS] Maurice Sendak's Little Bear: Goodnight Little Bear
 4184 | 29m | www-widgets-wild-ride-2-6-2008-noggin-movie-5-full | Wow! Wow! Wubbzy!: Widget's Wild Ride (February 6, 2008, Noggin)
-4147 | 1h00 | blues-clues-the-100th-episode-celebration-2003-vhs | Blue's Clues: 100th Episode Celebration (2003 VHS)
-4087 | 54m | blue-s-clues-let-s-play-along-with-blue-volume-24-blue-s-big-band-2003-vhs | Blue's Clues: Blue's Big Band (2003 VHS)
-3976 | 1h02 | blue-s-clues-let-s-play-along-with-blue-volume-26-blue-takes-you-to-school-2003-vhs | Blue's Clues: Blue Takes You to School (2003 VHS)
-3941 | 51m | blues-clues-rhythm-and-blue-2001-uk-vhs | Blue's Clues Rhythm And Blue (2001 UK VHS)
+[SERIES] 4087 | 54m | blue-s-clues-let-s-play-along-with-blue-volume-24-blue-s-big-band-2003-vhs | Blue's Clues: Blue's Big Band (2003 VHS)
+[SERIES] 3976 | 1h02 | blue-s-clues-let-s-play-along-with-blue-volume-26-blue-takes-you-to-school-2003-vhs | Blue's Clues: Blue Takes You to School (2003 VHS)
+[SERIES] 3941 | 51m | blues-clues-rhythm-and-blue-2001-uk-vhs | Blue's Clues Rhythm And Blue (2001 UK VHS)
 [LONG] 3900 | 7h33 | nick-jr-playhouse-disney-dubbed-tape-2001-and-2005 | Nick Jr and Playhouse Disney VHS Recording (2001/2005)
-3898 | 57m | blues-clues-blues-big-pajama-party-1999-vhs_202607 | Blue's Clues Blue's Big Pajama Party ( 1999 VHS)
-3879 | 58m | blues-clues-cafe-blue-2001-vhs_202604 | Blue's Clues: Café Blue (2001 VHS)
+[SERIES] 3879 | 58m | blues-clues-cafe-blue-2001-vhs_202604 | Blue's Clues: Café Blue (2001 VHS)
 3816 | 2h14 | nick-jr-vhs-pt.-1-woc-2003 | Nick Jr VHS Pt. 1 WOC (2003)
 3756 | 39m | vintage-vhs-maurice-sendaks-little-bear-little-bears-band | [Vintage VHS] Maurice Sendak's Little Bear: Little Bear's Band
 3728 | 1h36 | nick-jr-vhs-pt.-2-woc-2003 | Nick Jr VHS Pt. 2 WOC (2003)
-3652 | 2h09 | Toybox2On1VHS2000 | Toybox: 2 on 1 (2000 UK VHS)
+[SERIES] 3652 | 2h09 | Toybox2On1VHS2000 | Toybox: 2 on 1 (2000 UK VHS)
 3543 | 21m | blues-clues-vhs-openings-wigglesworld | Blue’s Clues VHS Openings (Australia)
 3495 | 24m | blues-clues-uk-06x-25-05x-10-the-boat-float | Blue's Clues UK 06x 25 ( 05x 10) The Boat Float
-3493 | 1h00 | blues-clues-blue-talks-2004-vhs_202604 | Blue's Clues: Blue Talks (2004 VHS)
+[SERIES] 3493 | 1h00 | blues-clues-blue-talks-2004-vhs_202604 | Blue's Clues: Blue Talks (2004 VHS)
 3485 | 1h00 | noggin-may-5-2009 | Noggin May 5, 2009 Tape Full Broadcast
 3412 | 1h49 | 1stannualtvguideawards1999 | 1st Annual TV Guide Awards (1999)
 3267 | 16m | nick-jr-bedtime-lee-ryan-improved-audio | Nick Jr. UK: Nick Jr.'s Bedtime - Lee Ryan (Improved Audio)
-3251 | 59m | classic-clues_202604 | Blue's Clues: Classic Clues (2004 VHS)
+[SERIES] 3251 | 59m | classic-clues_202604 | Blue's Clues: Classic Clues (2004 VHS)
 3207 | 34m | count-with-maisy | Count With Maisy
 3120 | 25m | blues-clues-uk-05x-16-03x-31-magenta-gets-glasses | Blue's Clues UK 05x 16 ( 03x 31) Magenta Gets Glasses
-3097 | 1h03 | dora-the-explorer-doras-pirate-adventure-2004-vhs | Dora The Explorer - Dora's Pirate Adventure (2004 VHS)
+[SERIES] 3097 | 1h03 | dora-the-explorer-doras-pirate-adventure-2004-vhs | Dora The Explorer - Dora's Pirate Adventure (2004 VHS)
 [LONG] 3070 | 4h41 | zaboomafoo-little-bear | [VHS Recordings] Zaboomafoo and Little Bear
 3054 | 24m | blues-clues-uk-06x-22-05x-19-up-down-all-around | Blue's Clues UK 06x 22 ( 05x 19) Up Down All Around
-3031 | 57m | blues-clues-blues-big-news-volume-1-read-all-about-it-2001-vhs | Blue's Clues: Blue's Big News Vol.1 - Read All About It! (2001 VHS)
-2999 | 58m | you-cut-20251123-230248700 | Dora the Explorer: The Legend of the Big Red Chicken (Full VHS)
+[SERIES] 3031 | 57m | blues-clues-blues-big-news-volume-1-read-all-about-it-2001-vhs | Blue's Clues: Blue's Big News Vol.1 - Read All About It! (2001 VHS)
+[SERIES] 2999 | 58m | you-cut-20251123-230248700 | Dora the Explorer: The Legend of the Big Red Chicken (Full VHS)
 [LONG] 2949 | 3h58 | blues-clues-may-2004 | Blue’s Clues tape (May 2004)
 2933 | 34m | maisy-makes-music | Maisy Makes Music
 [SERIES] 2812 | 1h37 | blues-clues-blues-first-holiday-2003-dvd | Blue's Clues: Blue's First Holiday (2003 DVD)
@@ -131,19 +124,19 @@
 2712 | 1h21 | blues-clues-blues-big-musical-movie-full-2000-paramount-home-video-chc-vhs | Blue's Clues Blue's Big Musical Movie (full 2000 Paramount Home Video CHC VHS)
 [LONG] 2691 | 3h30 | nick-jr-august-7-2008-full-broadcast-recreation | Nick Jr August 7, 2008 Full Broadcast ( Recreation)
 2663 | 57m | dora-the-explorer-egg-hunt-2004-vhs-hq-remastered | Dora The Explorer Egg Hunt 2004 VHS HQ Remastered
-2653 | 57m | blues-clues-blues-big-holiday-2001-vhs_202605 | Blue's Clues: Blue's Big Holiday (2001 VHS)
+[SERIES] 2653 | 57m | blues-clues-blues-big-holiday-2001-vhs_202605 | Blue's Clues: Blue's Big Holiday (2001 VHS)
 2653 | 39m | maisys-abc | Maisy's ABC
-2624 | 55m | blue-s-room-beyond-your-wildest-dreams-2005-vhs | Blue's Room: Beyond Your Wildest Dreams (2005 VHS)
-[LONG] 2576 | 21h21 | vts-01-1_20260710 | The Day that Noggin became Nick Jr (September 28-29, 2009) Full Recreated Broadcast
+[SERIES] 2624 | 55m | blue-s-room-beyond-your-wildest-dreams-2005-vhs | Blue's Room: Beyond Your Wildest Dreams (2005 VHS)
+[SERIES,LONG] 2576 | 21h21 | vts-01-1_20260710 | The Day that Noggin became Nick Jr (September 28-29, 2009) Full Recreated Broadcast
 [LONG] 2534 | 3h07 | nick-jr-tape-october-and-july-recordings-2000 | Nick Jr October and July recordings (2000)
 [SERIES] 2479 | 8m | opening-to-blues-clues-blues-big-pajama-party-1999-vhs | Opening to Blue's Clues: Blue's Big Pajama Party 1999 VHS
-2435 | 54m | blue-s-room-holiday-wishes-2005-vhs | Blue's Room: Holiday Wishes (2005 VHS)
-2406 | 55m | blue-s-room-fred-s-birthday-2006-vhs_202604 | Blue's Room: Fred's Birthday (2006 VHS)
-2389 | 54m | blues-clues-blues-jobs-2006-vhs | Blue's Clues: Blue's Jobs (2006 VHS)
+[SERIES] 2435 | 54m | blue-s-room-holiday-wishes-2005-vhs | Blue's Room: Holiday Wishes (2005 VHS)
+[SERIES] 2406 | 55m | blue-s-room-fred-s-birthday-2006-vhs_202604 | Blue's Room: Fred's Birthday (2006 VHS)
+[SERIES] 2389 | 54m | blues-clues-blues-jobs-2006-vhs | Blue's Clues: Blue's Jobs (2006 VHS)
 [SERIES] 2323 | 9m | opening-to-blues-clues-blues-safari-2000-vhs | Opening to Blue's Safari 2000 VHS
-2298 | 58m | blues-clues-blues-big-news-volume-2-the-baby-s-here-2001-vhs | Blue's Clues: Blue's Big News Vol.2 - The Baby's Here! (2001 VHS)
-2268 | 1h00 | blues-clues-reading-with-blue-2002-vhs_202604 | Blue's Clues: Reading with Blue (2002 VHS)
-[LONG] 2244 | 3h56 | nick-jr.s-imagine-that-2001-vhs_20231108 | Nick Jr.'s Imagine That! (2023 VHS)
+[SERIES] 2298 | 58m | blues-clues-blues-big-news-volume-2-the-baby-s-here-2001-vhs | Blue's Clues: Blue's Big News Vol.2 - The Baby's Here! (2001 VHS)
+[SERIES] 2268 | 1h00 | blues-clues-reading-with-blue-2002-vhs_202604 | Blue's Clues: Reading with Blue (2002 VHS)
+[SERIES,LONG] 2244 | 3h56 | nick-jr.s-imagine-that-2001-vhs_20231108 | Nick Jr.'s Imagine That! (2023 VHS)
 [LONG] 2120 | 3h21 | 3HRDREAMTAPEOFCBSNBCABCANDPBSFROMTHESATURDAYOF911 | 3 HR DREAM TAPE OF CBS, NBC, ABC, AND PBS FROM THE SATURDAY OF 9/11!!!!!!!!!!!!!!!!!!!!!!!
 2099 | 22m | lazytown-1x25-miss-roberta-nick-jr-uk-vhsrip-fragment | LazyTown -1x25- Miss Roberta (Nick Jr UK VHSrip, Fragment)
 2096 | 34m | maisys-winter-fun | Maisy's Winter Fun
@@ -164,41 +157,31 @@
 1807 | 2h22 | gullah-gullah-island-tape-0108.mpg | VHS Tape: Gullah Gullah Island on Noggin (January 2008)
 [SERIES] 1782 | 8m | opening-to-blues-clues-blues-big-treasure-hunt-1999-vhs | Opening to Blue's Clues: Blue's Big Treasure Hunt 1999 VHS
 [SERIES] 1781 | 5m | opening-to-dora-the-explorer-its-a-party-2005-vhs | Opening to Dora the Explorer It's a Party! 2005 VHS
-1746 | 51m | blues-clues-the-trying-game-2001-vhs | Blue's Clues: The Trying Game (2001 Canadian VHS)
-1724 | 55m | you-cut-20251016-032435468 | Blue's Clues: Sing a Song with Blue and Friends (Full VHS)
+[SERIES] 1746 | 51m | blues-clues-the-trying-game-2001-vhs | Blue's Clues: The Trying Game (2001 Canadian VHS)
+[SERIES] 1724 | 55m | you-cut-20251016-032435468 | Blue's Clues: Sing a Song with Blue and Friends (Full VHS)
 1720 | 35m | maisys-birthday | Maisy's Birthday
 [SERIES] 1692 | 6m | opening-to-dora-the-explorer-swing-into-action-2001-vhs-2003-reprint | Opening to Dora the Explorer Swing Into Action! 2001 VHS (2003 Reprint)
 [SERIES] 1641 | 7m | opening-to-blues-clues-story-time-1998-vhs | Opening to Blue's Clues Story Time 1998 VHS
-[LONG] 1630 | 3h19 | nick-jr.s-imagine-that-2001-vhs_202311 | New Nick Jr.'s Imagine That! (2003 VHS)
+[SERIES,LONG] 1630 | 3h19 | nick-jr.s-imagine-that-2001-vhs_202311 | New Nick Jr.'s Imagine That! (2003 VHS)
 1629 | 52m | dora-the-explorer-doras-halloween-2004-vhs-hq-remastered | Dora The Explorer Dora's Halloween 2004 VHS HQ Remastered
 [SERIES] 1603 | 12m | opening-to-dora-the-explorer-city-of-lost-toys-2003-vhs-2006-reprint | Opening to Dora the Explorer City of Lost Toys 2003 VHS (2006 Reprint)
 1590 | 1h00 | thomas-friends-series-6-citv-airings | Thomas & Friends: Series 6 (CiTV Airings)
 1556 | 34m | maisys-colors-and-shapes | Maisy's Colors And Shapes
 [SERIES] 1551 | 5m | opening-to-dora-the-explorer-undercover-dora-2008-dvd | Opening to Dora the Explorer Undercover Dora 2008 DVD
-1537 | 52m | dora-the-explorer-big-sister-dora-2005-vhs_202606 | Dora The Explorer Big Sister Dora ( 2005 VHS)
 [SERIES] 1502 | 11m | opening-to-dora-the-explorer-meet-diego-2003-vhs | Opening to Dora the Explorer Meet Diego! 2003 VHS
 [LONG] 1491 | 4h09 | nick-jr-and-toon-disney-childrens-shows-april-2005 | Nick Jr and Toon Disney April 2005
 [SERIES] 1491 | 9m | videoplayback_20250824_2138 | Opening to Blue's Clues: Blue's Safari 2000 VHS
 1486 | 8m | blues-clues-kbs-korean-blues-birthday-cold-open | Blue's Clues KBS Korean Blue's Birthday Cold Open
-1484 | 4m | 2024-01-22-11-03-51 | Previews for Dora The Explorer: Swing Into Action! (2001 VHS)
-1482 | 1h40 | thomas-the-tank-engine-friends-chases-races-and-runaways-1997-full-vhs | Thomas the Tank Engine & Friends: Chases, Races and Runaways (1997, Full VHS)
-1479 | 58m | thomas-the-tank-engine-friends-playtime-1997-full-vhs | Thomas the Tank Engine & Friends: Playtime (1997, Full VHS)
+[SERIES] 1484 | 4m | 2024-01-22-11-03-51 | Previews for Dora The Explorer: Swing Into Action! (2001 VHS)
 1477 | 22m | gullah-gullah-1 | Gullah Gullah 1
-1468 | 54m | dora-the-explorer-doras-first-trip-2006-vhs_202512 | Dora The Explorer Dora's First Trip ( 2006 VHS)
-1461 | 57m | you-cut-20251025-191649561 | Blue’s Clues: Happy Valentine’s Day (Full VHS)
+[SERIES] 1461 | 57m | you-cut-20251025-191649561 | Blue’s Clues: Happy Valentine’s Day (Full VHS)
 [SERIES] 1431 | 8m | opening-to-dora-the-explorer-dora-saves-the-prince-2002-vhs-2003-reprint | Opening to Dora the Explorer Dora Saves the Prince 2002 VHS (2003 Reprint)
-1406 | 54m | dora-the-explorer-animal-adventures-2006-vhs | Dora The Explorer Animal Adventures ( 2006 VHS)
 1383 | 34m | maisys-springtime | Maisy's Springtime
-1374 | 1h51 | thomas-the-tank-engine-friends-biggest-party-video-ever-1998-full-vhs | Thomas the Tank Engine & Friends: Biggest Party Video Ever! (1998, Full VHS)
 [SERIES] 1370 | 6m | opening-to-dora-the-explorer-dance-to-the-rescue-2005-vhs | Opening to Dora the Explorer Dance to the Rescue 2005 VHS
-1347 | 1h46 | blues-clues-big-blue-and-just-for-you-volume-4-2000-blockbuster-exclusive-vhs | Blue's Clues Big, Blue And Just For You! Volume 4 2000 Blockbuster Exclusive VHS
 [SERIES] 1341 | 2h13 | sali-mali-the-complete-series-2000-02 | Sali Mali: The Complete Series (2000-02)
 [SERIES] 1340 | 9m | img-5086_202304 | Opening to Dora the Explorer Save the Day 2006 VHS (Rare)
-1330 | 58m | blues-clues-magenta-comes-over-2000-vhs_202607 | Blue's Clues Magenta Comes Over ( 2000 VHS)
-[SERIES] 1319 | 11m | videoplayback_20250805_2145 | Opening to Blue's Clues: 100th Episode Celebration 2003 VHS
 [SERIES] 1319 | 8m | videoplayback_20250904_1400 | Opening to Blue's Clues: Blue's Discoveries 1999 VHS
 1317 | 51m | blues-clues-blues-big-treasure-hunt-2000-vhs_202601 | Blue's Clues Blue's Big Treasure Hunt (2000) VHS
-1315 | 1h00 | dora-the-explorer-city-of-lost-toys-2003-vhs_20251127 | Dora The Explorer City Of Lost Toys ( 2003 VHS)
 [SERIES] 1297 | 7m | opening-to-dora-the-explorer-musical-school-days-2007-dvd | Opening to Dora the Explorer Musical School Days 2007 DVD
 [LONG] 1263 | 8h12 | 2025-08-24-08-38-23-1 | CBS WOC VHS Recording (November 26, 2000)
 1260 | 2h22 | february-2002-hammads-favourite-programmes-from-childhood | Hammad's favourite early morning pre-school shows and lots of other children's programmes 
@@ -208,11 +191,9 @@
 1201 | 51m | blues-clues-rhythm-and-blue_202601 | Blue's Clues: Rhythm And Blue
 [SERIES] 1201 | 10m | opening-closing-to-blues-clues-magenta-comes-over-2000 | Opening/Closing To Blue's Clues: Magenta Comes Over 2000 VHS
 [SERIES] 1190 | 6m | img-8508_202306 | Opening to Little Bear Winter Tales 1997 VHS (1999 Reprint)
-1182 | 1h38 | thomas-the-tank-engine-friends-the-biggest-ever-christmas-collection-1996-full-vhs | Thomas the Tank Engine & Friends: The Biggest Ever Christmas Collection (1996, Full VHS)
-1170 | 1h02 | blues-clues-blue-takes-you-to-school-2003-canadian-vhs | Blue's Clues Blue Takes You To School 2003 Canadian VHS
 [LONG] 1165 | 4h09 | december-2001-shows-nick-jr-etc | December 2001 shows Nick Jr etc
 [LONG] 1164 | 4h09 | december-2001-nick-jr-and-cbbc-on-bbc-one-programmes | December 2001 Nick Jr and CBBC on BBC One programmes
-1140 | 1h06 | bbc-toybox-2-1997-full-vhs | BBC Toybox 2 (1997, Full VHS)
+[SERIES] 1140 | 1h06 | bbc-toybox-2-1997-full-vhs | BBC Toybox 2 (1997, Full VHS)
 [LONG] 1140 | 5h25 | hammads-favourite-channels-and-shows-from-childhood-etc | Hammad's favourite pre-school programmes from December 2001
 [SERIES] 1126 | 8m | opening-to-dora-the-explorer-super-silly-fiesta-2004-vhs | Opening to Dora the Explorer Super Silly Fiesta! 2004 VHS
 [SERIES] 1121 | 8m | opening-closing-to-blues-clues-playtime-with-periwinkle-2001 | Opening/Closing To Blue's Clues: Playtime with Periwinkle 2001 VHS
@@ -223,204 +204,175 @@
 1072 | 56m | dora-the-explorer-christmas-2002-vhs-hq-remastered | Dora The Explorer Christmas 2002 VHS HQ Remastered
 1069 | 1h05 | dora-the-explorer-abcs-123s-vhs-2003-paramount-version | Dora The Explorer ABC's & 123's VHS 2003 ( Paramount Version)
 [SERIES] 1020 | 4m | y-2mate.com-opening-to-blues-clues-abcs-and-123s-1999-vhs-360p | Opening To Blues Clues:ABC's And 123's 1999 VHS
-1001 | 1h41 | blues-clues-back-to-basics-1999-blockbuster-exclusive-vhs_202607 | Blue's Clues Back To Basics 1999 Blockbuster Exclusive VHS
-1000 | 58m | oswald-big-cities-and-ingredients-2004-vhs | Oswald: Big Cities And Ingredients (2004 VHS)
-987 | 31m | little-ova-7-the-little-twins-japan-dub | 小さな双子 OVA エピソード 7 The little twins Japan dub
+[SERIES] 1000 | 58m | oswald-big-cities-and-ingredients-2004-vhs | Oswald: Big Cities And Ingredients (2004 VHS)
 985 | 2h54 | noggin-nick-jr-vhs-2006-2007 | "Moose and Zee + Backyardigans" VHS tape (Noggin + Nick Jr. Footage from December 2006 - F
 979 | 28m | bob-the-builder-and-that-80s-show-vhs-tape-2002 | Bob the Builder + That '80s Show (Winter 2002)
 [SERIES] 979 | 9m | opening-to-little-bear-little-goblin-bear-1999-vhs | Opening to Little Bear: Little Goblin Bear 1999 VHS
-976 | 1h31 | blues-clues-big-blue-and-just-for-you-volume-2-1999-blockbuster-exclusive-vhs | Blue's Clues Big, Blue And Just For You! Volume 2 1999 Blockbuster Exclusive VHS
-974 | 34m | thomas-friends-my-little-thomas-and-the-royal-visitor-2002-2025-fan-remaster | Thomas & Friends: My Little Thomas and the Royal Visitor (2002) (2025, Recreation)
-961 | 2h10 | bbc-toybox-2-on-1-2000-full-vhs | BBC Toybox: 2 on 1 (2000, Full VHS)
+[SERIES] 961 | 2h10 | bbc-toybox-2-on-1-2000-full-vhs | BBC Toybox: 2 on 1 (2000, Full VHS)
 [SERIES] 927 | 5m | videoplayback_20250806 | Opening to Blue's Room: Alphabet Power 2005 DVD
-915 | 50m | thomas-the-tank-engine-friends-story-and-song-collection-1996-full-vhs | Thomas the Tank Engine & Friends: Story and Song Collection (1996, Full VHS)
 [SERIES] 907 | 5m | videoplayback_20250816_1402 | Opening to Blue's Room: Holiday Wishes 2005 DVD
 [SERIES] 885 | 5m | videoplayback_20250805_2203 | Opening/Closing to Blue's Clues: Blue's Jobs 2006 VHS
 [SERIES] 885 | 5m | videoplayback_20250822_1611 | Opening to Blue's Clues: ABC's and 123's 1999 VHS
 [SERIES] 877 | 14m | img-3502_202312 | Opening and Closing to Little Bear: Meet Little Bear 1998 VHS (Lyrick Studios Print)
-868 | 57m | dora-the-explorer-move-to-the-music-2002-vhs-canadian-copy_202510 | Dora The Explorer Move To The Music ( 2002 VHS) ( Canadian Copy)
 [SERIES] 866 | 9m | opening-to-blues-clues-reading-with-blue-2002-vhs | Opening To Blue's Clues: Reading With Blue 2002 VHS
 [SERIES] 854 | 13m | videoplayback_20250814_0225 | Opening to Blue's Clues: Blue Takes You to School 2003 VHS
 847 | 21m | musical-landscape-nick-jr-2 | Wiggle and Learn: Musical Landscape (Nick Jr. 2)
-845 | 59m | dora-the-explorer-doras-backpack-adventure-full-vhs_202510 | Dora The Explorer Dora's Backpack Adventure ( Full VHS)
-843 | 57m | dora-the-explorer-doras-christmas-2002-vhs | Dora The Explorer Dora's Christmas! ( 2002 VHS)
 842 | 18m | thomas-the-tank-engine-friends-3-splendid-episodes-1999-2024-fan-remaster | Thomas the Tank Engine & Friends: 3 Splendid Episodes (1999) (2024, Fan Remaster)
-835 | 23m | thomas-the-tank-engine-friends-my-little-mini-vid-1996-full-vhs | Thomas the Tank Engine & Friends: My Little MiniVid (1996, Full VHS)
-834 | 1h14 | further-adventures-of-thomas-the-tank-engine-friends-cassette-2-1985-full-vhs | Further Adventures of Thomas the Tank Engine & Friends (Cassette 2) (1985, Full VHS)
+[SERIES] 835 | 23m | thomas-the-tank-engine-friends-my-little-mini-vid-1996-full-vhs | Thomas the Tank Engine & Friends: My Little MiniVid (1996, Full VHS)
+[SERIES] 834 | 1h14 | further-adventures-of-thomas-the-tank-engine-friends-cassette-2-1985-full-vhs | Further Adventures of Thomas the Tank Engine & Friends (Cassette 2) (1985, Full VHS)
 [SERIES] 833 | 6m | opening-to-blues-clues-blues-big-band-2003-vhs | Opening to Blue's Clues: Blue's Big Band 2003 VHS
-[SERIES] 833 | 4m | y-2mate.com-opening-to-blues-clues-blues-birthday-1998-vhs-360p | Opening To Blue's Clues:Blue's Birthday 1998 VHS
 820 | 1h41 | thomas-the-tank-engine-friends-thomas-christmas-party-and-17-other-stories | Thomas the Tank Engine & Friends: Thomas' Christmas Party and 17 Other Stories (1993, Full
-816 | 29m | thomas-the-tank-engine-friends-my-little-thomas-the-tank-engine-friends-video-1996-full-vhs | My Little Thomas the Tank Engine & Friends Video (1996, Full VHS)
+[SERIES] 816 | 29m | thomas-the-tank-engine-friends-my-little-thomas-the-tank-engine-friends-video-1996-full-vhs | My Little Thomas the Tank Engine & Friends Video (1996, Full VHS)
 [SERIES] 816 | 4m | videoplayback_20250811_2329 | Opening to Blue's Room: It's Hug Day 2005 DVD
-808 | 1h01 | bbc-toybox-1-1997-full-vhs | BBC Toybox 1 (1997, Full VHS)
-[LONG] 788 | 3h32 | tape-4-peep-sesame-street-blues-clues-peep | (OUTDATED TRANSFER) Tape 4 ( Peep Sesame Street Blues Clues Peep)
+[SERIES] 808 | 1h01 | bbc-toybox-1-1997-full-vhs | BBC Toybox 1 (1997, Full VHS)
 [LONG] 779 | 5h47 | september-2000-nick-jr-programmes-blues-clues-little-bill-the-magic-adventures-o | September 2000 Nick Jr programmes Blue's Clues, Little Bill, The Magic Adventures Of Mumfi
-764 | 1h01 | starting-this-fall-on-pbscover | Thomas & Friends: Starting This Fall On PBS (2004 VHS Rip)
 [SERIES] 756 | 8m | videoplayback_20250805_2148 | Opening to Blue's Clues: Bluestock 2004 VHS
-751 | 1h01 | blues-clues-100th-episode-celebration-2003-vhs_202607 | Blue's Clues 100th Episode Celebration 2003 VHS
 747 | 53m | dora-the-explorer-doras-emergency-jobs-2001-vhs | Dora The Explorer Dora's Emergency Jobs ( 2001 VHS)
 [LONG] 746 | 3h05 | hammads-favourite-childhood-programmes-from-friday-27th-april-2001-nick-jr | Hammad's favourite childhood programmes from Friday 27th April 2001 Nick Jr
 [SERIES] 743 | 5m | thomas-and-bertie-nick-jr-classics-2006 | Thomas the Tank Engine - S01E14 - 20th November 1984 (Nick Jr Classics repeat)
-741 | 59m | blues-clues-stop-look-listen-2000-vhs-altered-version | Blue's Clues Stop Look & Listen (2000) VHS [Altered Version]
-737 | 7m | 2024-01-15-19-41-16 | Previews for The Little Bear Movie (2001 VHS)
-734 | 1h00 | dora-the-explorer-doras-pirate-adventure-2004-canadian-vhs | Dora The Explorer - Dora's Pirate Adventure (2004 Canadian VHS)
+[SERIES] 737 | 7m | 2024-01-15-19-41-16 | Previews for The Little Bear Movie (2001 VHS)
+[SERIES] 734 | 1h00 | dora-the-explorer-doras-pirate-adventure-2004-canadian-vhs | Dora The Explorer - Dora's Pirate Adventure (2004 Canadian VHS)
 [SERIES] 725 | 9m | videoplayback-1_20260408 | Opening to Dora the Explorer: Dora's Pirate Adventure 2004 VHS
 [SERIES] 710 | 11m | videoplayback_20250805_2154 | Opening to Little Bear: Feel Better, Little Bear 2003 VHS
 [SERIES] 701 | 13m | img-3503_202312 | Opening and Closing to Little Bear: Parties and Picnics 1998 VHS (Lyrick Studios Print)
-695 | 1h13 | thomas-the-tank-engine-friends-cassette-1-1985-full-vhs | Thomas the Tank Engine & Friends (Cassette 1) (1985, Full VHS)
+[SERIES] 695 | 1h13 | thomas-the-tank-engine-friends-cassette-1-1985-full-vhs | Thomas the Tank Engine & Friends (Cassette 1) (1985, Full VHS)
 [SERIES] 692 | 6m | videoplayback-2_20250806 | Opening to Blue's Clues: Bluestock 2004 DVD
 [SERIES] 684 | 11m | videoplayback_20250813_2125 | Opening to Blue's Clues: Blue's First Holiday 2003 VHS
-677 | 50m | dora-party-screener | Dora the Explorer - It's a Party! (2005) Screener [VHSRip]
 [SERIES] 658 | 5m | tenders-and-turntables-nick-jr-noggin-2006 | Thomas the Tank Engine - S01E15 - 27th November 1984 (Noggin on TMF 2006 repeat)
-651 | 53m | thomas-the-tank-engine-friends-thomas-and-stepney-and-other-stories-1995-fu | Thomas the Tank Engine & Friends: Thomas and Stepney and Other Stories (1995, Full VHS)
+[SERIES] 651 | 53m | thomas-the-tank-engine-friends-thomas-and-stepney-and-other-stories-1995-fu | Thomas the Tank Engine & Friends: Thomas and Stepney and Other Stories (1995, Full VHS)
 650 | 58m | blues-clues-feeling-blue-1999-vhs | Blue's Clues Feeling Blue 1999 VHS
-650 | 55m | blues-clues-rhythm-and-blue-1999-us-vhs-2002-black-tape-reprint | Blue's Clues Rhythm And Blue 1999 US VHS ( 2002 Black Tape Reprint)
-633 | 2h02 | gullah-gullah-island-1997 | Nick Jr Recorded Broadcast VHS Tape of Gullah Gullah Island Episodes 1997
 [SERIES] 631 | 7m | opening-to-blues-clues-blues-big-news-read-all-about-it-2001-vhs | Opening to Blue's Clues: Blue's Big News - Read All About It! 2001 VHS
-630 | 58m | bubble-guppies-knights-and-australias-2014-vhs | Bubble Guppies: Knights And Australias (2014 VHS)
-621 | 41m | old-bear-stories-little-bear-lost-and-other-stories-1994-full-vhs | Old Bear Stories: Little Bear Lost and Other Stories (1994, Full VHS)
+[SERIES] 630 | 58m | bubble-guppies-knights-and-australias-2014-vhs | Bubble Guppies: Knights And Australias (2014 VHS)
+[SERIES] 621 | 41m | old-bear-stories-little-bear-lost-and-other-stories-1994-full-vhs | Old Bear Stories: Little Bear Lost and Other Stories (1994, Full VHS)
 [SERIES] 621 | 5m | videoplayback_20250822_1143 | Opening to Blue's Clues: Rhythm and Blue 1999 VHS
-615 | 58m | blues-clues-try-try-again-1999-vhs_202605 | Blue's Clues Try, Try Again! ( 1999 VHS)
-609 | 5m | nsf-show-reel-2000 | Nickelodeon Studio Florida Show Reel (2000)
 600 | 56m | nick-jr_202601 | Jack's Big Music Show 2 Full Episodes ( Nick Jr 12 26 2014) VHS Tape RIP
 [SERIES] 599 | 11m | img-3508_202312 | Opening and Closing to Little Bear: Friends 1999 VHS (Lyrick Studios Print)
 [SERIES] 596 | 10m | videoplayback-1_20250805_2156 | Opening to Little Bear: Feel Better, Little Bear 2003 DVD
-[SERIES] 581 | 8m | blues-clues-blues-big-holiday-2001-vhs-opening-1 | Opening To Barbie Princess And The Popstar 2001 VHS
 [LONG] 570 | 5h28 | october-1999-afternoon-shows-from-yorkshire-television-and-nick-jr-shows-from-october-2001 | October 1999 afternoon shows from Yorkshire Television and Nick Jr shows from October 2001
-564 | 25m | nick-jr-vol-1-lazy-town-or-barbie-life-in-the-dreamhouse-2001-vhs | Nick Jr Vol 1 Lazy Town Or Barbie Life In The Dreamhouse 2001 VHS
+[SERIES] 564 | 25m | nick-jr-vol-1-lazy-town-or-barbie-life-in-the-dreamhouse-2001-vhs | Nick Jr Vol 1 Lazy Town Or Barbie Life In The Dreamhouse 2001 VHS
 [SERIES] 550 | 8m | videoplayback_20250903_1447 | Opening to Blue's Clues: Cafe Blue 2001 VHS
 [SERIES] 549 | 11m | videoplayback_20250805_1305 | Opening to Blue's Clues: Blue Takes You to School 2003 DVD
-544 | 55m | little-bill-me-and-my-family-2001-vhs-rip | Little Bill: Me and My Family (2001 VHS)
+[SERIES] 544 | 55m | little-bill-me-and-my-family-2001-vhs-rip | Little Bill: Me and My Family (2001 VHS)
 538 | 1h12 | thomas-the-tank-engine-friends-the-complete-third-series-early-narration | Thomas the Tank Engine & Friends: The Complete Third Series (1991, Early Narration)
 [SERIES] 538 | 9m | videoplayback-3_20250902_2352 | Opening to Blue's Clues: Classic Clues 2004 DVD
 [SERIES] 534 | 7m | dora-the-explorer-fairytale-adventure-2004-vhs-opening | Opening to Dora the Explorer: Fairytale Adventure 2004 VHS
 [LONG] 522 | 6h08 | december-programmes-from-2004-22nd-23rd-christmas-eve-and-christmas-day | December programmes from 2004 22nd, 23rd, Christmas Eve and Christmas Day
-522 | 36m | thomas-the-tank-engine-friends-the-complete-forth-series-workprint-narration | Thomas the Tank Engine & Friends: The Complete Forth Series (1994, Workprint Narration)
+[SERIES] 522 | 36m | thomas-the-tank-engine-friends-the-complete-forth-series-workprint-narration | Thomas the Tank Engine & Friends: The Complete Forth Series (1994, Workprint Narration)
 515 | 24m | blue-prints-blues-clues-pilot | Blue Prints - Blue's Clues Pilot
 [SERIES] 515 | 8m | closing-to-barbie-princess-and-the-popstar-2001-vhs | Closing To Barbie Princess And The Popstar 2001 VHS
 509 | 2h11 | s-04-e-07_202602 | Sali Mali - Full TV series (2000)
 509 | 29m | thomas-friends-chad-valley-video-2002-2024-fan-remaster | Thomas & Friends: Chad Valley Video (2002) (2024, Fan-Remaster)
-506 | 58m | blues-clues-blues-big-news-volume-2-the-baby-s-here-2001-vhs_202607 | Blues Clues Blues Big News Volume 2 The Baby S Here! ( 2001 VHS)
 502 | 1h05 | mr.-men-and-little-miss-volume-3-2002-full-vhs | Mr. Men and Little Miss: Little Miss Sunshine Brings A Smile and 12 other stories (2002, F
 [SERIES] 501 | 7m | videoplayback_20250805_2159 | Opening to Blue's Room: Holiday Wishes 2005 VHS
 [SERIES] 490 | 11m | videoplayback_20250731_1238 | Opening to Blue's Clues: Shapes and Colors! 2003 VHS
-487 | 57m | blues-clues-meet-joe-2002-canadian-vhs | Blue's Clues Meet Joe! ( 2002 Canadian VHS)
-485 | 58m | dora-the-explorer-doras-backpack-adventure-2002-vhs-canadian-copy | Dora The Explorer Dora's Backpack Adventure ( 2002 VHS) (Canadian Copy)
 480 | 49m | james-the-cat-neighbours | James the Cat: Neighbours
-475 | 55m | little-bill-big-little-bill-2001-vhs-rip | Little Bill: Big Little Bill (2001 VHS)
+[SERIES] 475 | 55m | little-bill-big-little-bill-2001-vhs-rip | Little Bill: Big Little Bill (2001 VHS)
 [LONG] 474 | 5h51 | 2024-02-18-16-10-45 | VHS 2000 Nick JR/Disney Channel
 [SERIES] 471 | 7m | videoplayback_20260419_1537 | Opening to Blue's Room: Fred's Birthday 2006 VHS
 [LONG] 468 | 8h06 | citv-channel-tiny-pop-nick-jr-cbbc-and-cbeebies-programmes-from-december-2007-an | December 2007 and January 2008 programmes from the CITV Channel, Tiny Pop, Nick Jr, CBBC a
 [LONG] 467 | 6h11 | 4th-and-5th-june-2005-classic-programmes-from-tiny-pop-cbeebies-and-nick-jr | 4th and 5th June 2005 classic programmes from Tiny Pop, CBeebies and Nick Jr
-467 | 54m | bubble-guppies-all-kinds-of-bees-2015-vhs | Bubble Guppies: All Kinds Of Bees (2015 VHS)
+[SERIES] 467 | 54m | bubble-guppies-all-kinds-of-bees-2015-vhs | Bubble Guppies: All Kinds Of Bees (2015 VHS)
 [SERIES] 459 | 16m | obscure-media-dora-personalized-vhs-and-dvd-partially-found | (OBSCURE MEDIA) Dora Personalized VHS and DVD (Partially Found)
 [SERIES] 454 | 13m | img-3507_202312 | Opening and Closing to Little Bear: Goodnight Little Bear 1999 VHS (Lyrick Studios Print)
-[SERIES] 450 | 7m | opening-to-rugrats-decade-in-diapers-vol.-1-2001-vhs_202508 | Opening to Rugrats: Decade in Diapers, Vol. 1 2001 VHS
 [SERIES] 448 | 5m | thomas-terence-and-the-snow-nick-jr-classics-2006 | Thomas the Tank Engine - S01E13 - 20th November 1984 (Nick Jr Classics repeat)
-447 | 1h12 | thomas-friends-vol.-8-modern-times-s.-a.-greek-dubbed-vhs_202512 | Thomas & Friends: Vol. 8 (2003, Full VHS) (Greek dub)
+[SERIES] 447 | 1h12 | thomas-friends-vol.-8-modern-times-s.-a.-greek-dubbed-vhs_202512 | Thomas & Friends: Vol. 8 (2003, Full VHS) (Greek dub)
 [SERIES] 445 | 10m | dora-the-explorer-doras-backpack-adventure-2002-vhs-opening | Opening to Dora the Explorer: Dora's Backpack Adventure 2002 VHS
-442 | 57m | elmos-world-babies-dogs-more-paramount-home-video-au | Elmo's World: Babies, Dogs & More (2000 VHS) (Paramount Home Video AU)
+[SERIES] 442 | 57m | elmos-world-babies-dogs-more-paramount-home-video-au | Elmo's World: Babies, Dogs & More (2000 VHS) (Paramount Home Video AU)
 [SERIES] 434 | 10m | dora-the-explorer-to-the-rescue-2001-vhs-opening | Opening to Dora the Explorer: To The Rescue 2001 VHS
-432 | 50m | gullah-gullah-island-christmas-1998-vhs-rip | Gullah Gullah Island: Christmas (1998 VHS)
+[SERIES] 432 | 50m | gullah-gullah-island-christmas-1998-vhs-rip | Gullah Gullah Island: Christmas (1998 VHS)
 [LONG] 426 | 4h09 | saturday-15th-december-2001-classic-programmes-from-nick-jr-and-cbbc-on-choice-b | Saturday 15th December 2001 classic programmes from Nick Jr and CBBC On Choice: Bob the Bu
-425 | 24m | 1-vhs | リトル・ベア 第1巻 VHS (Little Bear Japanese Dub)
-425 | 48m | thomas-the-tank-engine-friends-rock-n-roll-and-other-stories-1994-full-vh | Thomas the Tank Engine & Friends: Rock 'n' Roll and Other Stories (1994, Full VHS)
+[SERIES] 425 | 48m | thomas-the-tank-engine-friends-rock-n-roll-and-other-stories-1994-full-vh | Thomas the Tank Engine & Friends: Rock 'n' Roll and Other Stories (1994, Full VHS)
 [SERIES] 425 | 49m | title-02_20251011 | Oswald: The Birthday Cake (2007 UK DVD)
-423 | 28m | blues-room-sing-boogie-in-blues-room-2003-vhs-rip-13_202609 | Nick Jr: Sing & Boogie In Blue's Room (2003 VHS)
+[SERIES] 423 | 28m | blues-room-sing-boogie-in-blues-room-2003-vhs-rip-13_202609 | Nick Jr: Sing & Boogie In Blue's Room (2003 VHS)
 419 | 16m | videoplayback_20250625_0531 | Dora the Explorer Pilot (1999)
 [SERIES] 412 | 12m | 2_20240421 | Closing To Barbie Princess And The Pauper 1996 VHS
 [LONG] 411 | 5h47 | monday-17th-and-tuesday-18th-december-2001-nick-jr-cbbc-on-choice-and-citv | Monday 17th and Tuesday 18th December 2001 Nick Jr, CBBC On Choice and CITV
 [SERIES] 410 | 2h50 | you-cut-20260409-150433253 | Nick Jr. presents: Blue's Clues: Blue's Big Musical Movie (VHS + DVD)
-400 | 1h05 | mr.-men-and-little-miss-volume-7-2002-full-vhs | Mr. Men and Little Miss: Mr. Strong Makes a Splash and 12 other stories (2002, Full VHS)
+[SERIES] 400 | 1h05 | mr.-men-and-little-miss-volume-7-2002-full-vhs | Mr. Men and Little Miss: Mr. Strong Makes a Splash and 12 other stories (2002, Full VHS)
 [SERIES] 399 | 10m | videoplayback-1_20251008_2141 | Opening to Oswald: On-the-Go Oswald 2004 VHS
 [LONG] 395 | 12h08 | isbsp-mid-2000s-tv-recording | Isbsp Mid 2000s Tv Recording
 [LONG] 390 | 3h05 | december-2001-or-january-2002-nick-jr-cbbc-on-choice-and-tiny-living-programmes | December 2001 or January 2002 Nick Jr, CBBC on Choice and Tiny Living programmes
-382 | 59m | elmos-world-dancing-music-books-2000-vhs-paramount-home-video-au | Elmo's World: Dancing, Music & Books (2000 VHS) (Paramount Home Video AU)
+[SERIES] 382 | 59m | elmos-world-dancing-music-books-2000-vhs-paramount-home-video-au | Elmo's World: Dancing, Music & Books (2000 VHS) (Paramount Home Video AU)
 [SERIES] 380 | 14m | img-3501_202312 | Opening and Closing to Little Bear: Family Tales 1998 VHS (Lyrick Studios Print)
 [SERIES] 379 | 7m | videoplayback_20250805_2223 | Opening to LazyTown: New Superhero 2005 VHS
 [SERIES] 374 | 1h06 | title-01_20251024 | The Magic Roundabout: The Wishing Tree (2008 UK DVD)
 370 | 1h05 | mr.-men-and-little-miss-volume-6-2002-full-vhs | Mr. Men and Little Miss: A Job for Little Miss Giggles and 12 other stories (2002, Full VH
 [SERIES] 368 | 12m | img-3506_202312 | Opening and Closing to Little Bear: Winter Tales 1998 VHS (Lyrick Studios Print)
-366 | 1h03 | elmos-world-flowers-bananas-more-paramount-home-video-au | Elmo's World: Flowers, Bananas & More (2000 VHS) (Paramount Home Video AU)
+[SERIES] 366 | 1h03 | elmos-world-flowers-bananas-more-paramount-home-video-au | Elmo's World: Flowers, Bananas & More (2000 VHS) (Paramount Home Video AU)
 361 | 2h37 | october-2000-nick-jr-programmes-plus-shows-from-july-2000 | October 2000 Nick Jr programmes plus shows from July 2000
-[LONG] 354 | 3h36 | uml_ep71 | UltraMediaList: Episode 71
 350 | 1h01 | kids-for-character_202604 | Kids for Character (1996)
 348 | 55m | nick-jr-broadcast | Nick Jr 2010 Custom Made Broadcast
 [SERIES,LONG] 345 | 4h07 | full-recording_202602 | Billy - Full Series
-341 | 1h02 | elmos-world-elmo-has-two-hands-ears-feet-paramount-home-video-au | Elmo's World: Elmo Has Two! Hands, Ears & Feet (2004 VHS) (Paramount Home Video AU)
-340 | 1h05 | mr.-men-and-little-miss-volume-4-2002-full-vhs | Mr. Men and Little Miss: Mr. Tickle Saves the Day and 12 other stories (2002, Full VHS)
+[SERIES] 341 | 1h02 | elmos-world-elmo-has-two-hands-ears-feet-paramount-home-video-au | Elmo's World: Elmo Has Two! Hands, Ears & Feet (2004 VHS) (Paramount Home Video AU)
+[SERIES] 340 | 1h05 | mr.-men-and-little-miss-volume-4-2002-full-vhs | Mr. Men and Little Miss: Mr. Tickle Saves the Day and 12 other stories (2002, Full VHS)
 [SERIES] 340 | 6m | videoplayback_20250805_1259 | Opening to Blue's Clues: Shapes and Colors! 2003 DVD
 [LONG] 337 | 3h04 | april-2005-tiny-pop-bbc-one-nick-jr-and-toon-disney-programmes | April 2005 Tiny Pop, BBC One, Nick Jr and Toon Disney programmes
 335 | 1h04 | mr.-men-and-little-miss-volume-5-2002-full-vhs | Mr. Men and Little Miss: A Very Happy Day for Mr. Happy and 12 other stories (2002, Full V
 322 | 27m | play-along-with-binyah-and-friends | Gullah Gullah Island "Play Along with Binyah and Friends" VHS
 [LONG] 321 | 3h03 | 2001-gullah-gullah-island-little-bill-rosie-and-jim-wizadora-and-much-more | 2001 Gullah Gullah Island, Little Bill, Rosie and Jim, Wizadora and much more
-314 | 1h01 | dream-street-christmas-star-2000-full-vhs | Dream Street: Christmas Star (2000, Full VHS)
+[SERIES] 314 | 1h01 | dream-street-christmas-star-2000-full-vhs | Dream Street: Christmas Star (2000, Full VHS)
 [LONG] 314 | 4h21 | hammads-childhood-favourites-from-2001-friday-23rd-november-saturday-1st-and-sunday-2nd-december | Hammad's childhood favourites - Friday 23rd November, Saturday 1st and Sunday 2nd December
 [SERIES] 309 | 5m | dora-the-explorer-big-sister-dora-2005-vhs-opening | Opening to Dora the Explorer: Big Sister Dora 2005 VHS
-308 | 1h04 | mr.-men-and-little-miss-volume-2-2002-full-vhs | Mr. Men and Little Miss: Mr. Bump goes on a Trip and 12 Other Stories (2002, Full VHS)
+[SERIES] 308 | 1h04 | mr.-men-and-little-miss-volume-2-2002-full-vhs | Mr. Men and Little Miss: Mr. Bump goes on a Trip and 12 Other Stories (2002, Full VHS)
 [SERIES] 308 | 6m | screen-20250828-091428 | Opening to Dora the Explorer Dora's Christmas 2004 DVD
-307 | 57m | blues-clues-blues-big-news-volume-1-read-all-about-it-2001-vhs_202607 | Blues Clues Blues Big News Volume 1 Read All About It! ( 2001 VHS)
-305 | 1h04 | elmos-world-the-great-outdoors-paramount-home-video-au | Elmo's World: The Great Outdoors (2003 VHS) (Paramount Home Video AU)
-304 | 1h01 | elmos-world-wild-wild-west-paramount-home-video-au | Elmo's World: Wild Wild West (2001 VHS) (Paramount Home Video AU)
-300 | 1h25 | blues-big-musical-2000-academy-vhs-lyrick-studios | Blue's Big Musical 2000 Academy VHS (Lyrick Studios)
+[SERIES] 305 | 1h04 | elmos-world-the-great-outdoors-paramount-home-video-au | Elmo's World: The Great Outdoors (2003 VHS) (Paramount Home Video AU)
+[SERIES] 304 | 1h01 | elmos-world-wild-wild-west-paramount-home-video-au | Elmo's World: Wild Wild West (2001 VHS) (Paramount Home Video AU)
+[SERIES] 300 | 1h25 | blues-big-musical-2000-academy-vhs-lyrick-studios | Blue's Big Musical 2000 Academy VHS (Lyrick Studios)
 [LONG] 298 | 4h04 | may-10-2013-nick-jr.-broadcast-Ideal-recording | May 10 2013 Nick Jr. Broadcast Ideal recording
-294 | 51m | gullah-gullah-island-feelings-1998-vhs-rip | Gullah Gullah Island: Feelings (1998 VHS)
-289 | 1h03 | elmos-world-singing-drawing-more-paramount-home-video-au | Elmo's World: Singing, Drawing & More (2000 VHS) (Paramount Home Video AU)
-285 | 55m | little-bill-what-i-did-in-school-2001-vhs-rip | Little Bill: What I Did In School (2001 VHS)
+[SERIES] 294 | 51m | gullah-gullah-island-feelings-1998-vhs-rip | Gullah Gullah Island: Feelings (1998 VHS)
+[SERIES] 289 | 1h03 | elmos-world-singing-drawing-more-paramount-home-video-au | Elmo's World: Singing, Drawing & More (2000 VHS) (Paramount Home Video AU)
+[SERIES] 285 | 55m | little-bill-what-i-did-in-school-2001-vhs-rip | Little Bill: What I Did In School (2001 VHS)
 273 | 1h05 | mr.-men-and-little-miss-volume-1-2002-full-vhs | Mr. Men and Little Miss: The Joke is on Little Miss Naughty and 12 other stories (2002, Fu
-273 | 1h05 | mr.-men-and-little-miss-volume-8-2002-full-vhs | Mr. Men and Little Miss: Mr. Small Finds a Job and 12 other stories (2002, Full VHS)
+[SERIES] 273 | 1h05 | mr.-men-and-little-miss-volume-8-2002-full-vhs | Mr. Men and Little Miss: Mr. Small Finds a Job and 12 other stories (2002, Full VHS)
 [SERIES] 271 | 10m | videoplayback_20260228_1916 | Opening to Blue's Clues: Blue Takes You to School 2003 DVD
-269 | 1h06 | elmos-world-happy-holidays-paramount-home-video-au | Elmo's World: Happy Holidays (2002 VHS) (Paramount Home Video AU)
-268 | 36m | little-bear-meet-little-bear-1997-vhs-rip | Little Bear: Meet Little Bear (1997 VHS)
+[SERIES] 269 | 1h06 | elmos-world-happy-holidays-paramount-home-video-au | Elmo's World: Happy Holidays (2002 VHS) (Paramount Home Video AU)
+[SERIES] 268 | 36m | little-bear-meet-little-bear-1997-vhs-rip | Little Bear: Meet Little Bear (1997 VHS)
 [LONG] 268 | 3h56 | saturday-8th-december-2001-tiny-living-programmes-plus-nick-jr | Saturday 8th December 2001 Tiny Living programmes plus Nick Jr
 267 | 12m | peppa-pig-peppas-camping-holiday-2009-vhs-fake | Peppa Pig Peppa's Camping Holiday 2009 VHS ( Fake)
 264 | 14m | dora-and-koko-dora-and-kokos-first-video-2024-vhs | Dora And Koko Dora And Koko's First Video 2024 VHS
 [SERIES] 259 | 5m | dora-the-explorer-super-babies-2005-vhs-opening | Opening to Dora the Explorer: Super Babies 2005 VHS
-259 | 1h01 | elmos-world-reach-for-the-sky-paramount-home-video-au | Elmo's World: Reach For The Sky (2006 VHS) (Paramount Home Video AU)
+[SERIES] 259 | 1h01 | elmos-world-reach-for-the-sky-paramount-home-video-au | Elmo's World: Reach For The Sky (2006 VHS) (Paramount Home Video AU)
 253 | 12m | peppa-pig-peppas-first-sleepover-2007-vhs-fake | Peppa Pig Peppa's First Sleepover 2007 VHS ( Fake)
-250 | 1h03 | elmos-world-the-street-we-live-on-paramount-home-video-au | Elmo's World: The Street We Live On! (2004 VHS) (Paramount Home Video AU)
-242 | 1h01 | elmos-world-birthdays-games-more-paramount-home-video-au | Elmo's World: Birthdays, Games & More (2001 VHS) (Paramount Home Video AU)
+[SERIES] 250 | 1h03 | elmos-world-the-street-we-live-on-paramount-home-video-au | Elmo's World: The Street We Live On! (2004 VHS) (Paramount Home Video AU)
+[SERIES] 242 | 1h01 | elmos-world-birthdays-games-more-paramount-home-video-au | Elmo's World: Birthdays, Games & More (2001 VHS) (Paramount Home Video AU)
 [SERIES] 242 | 5m | opening-to-blues-clues-blues-25th-birthday-2021-vhs | Opening To Blue's Clues Blue's 25th Birthday! 2021 VHS
-241 | 28m | p.b.-bear-friends-in-the-snow-1998-full-vhs | P.B. Bear & Friends: In the Snow (1998, Full VHS)
+[SERIES] 241 | 28m | p.b.-bear-friends-in-the-snow-1998-full-vhs | P.B. Bear & Friends: In the Snow (1998, Full VHS)
 [SERIES] 238 | 8m | videoplayback_20250806_0108 | Opening to LazyTown: Surprise Santa 2005 VHS
-230 | 1h05 | elmos-world-fm-bt-paramount-home-video-au | Elmo's World: Families, Mail & Bath Time (2004 VHS) (Paramount Home Video AU)
+[SERIES] 230 | 1h05 | elmos-world-fm-bt-paramount-home-video-au | Elmo's World: Families, Mail & Bath Time (2004 VHS) (Paramount Home Video AU)
 [SERIES] 229 | 6m | dora-the-explorer-map-adventures-2003-vhs-opening | Opening to Dora the Explorer: Map Adventures 2003 VHS
-227 | 58m | ew-sf-paramount-home-video-au | Elmo's World: Springtime Fun (2002 VHS) (Paramount Home Video AU)
-227 | 56m | little-bill-merry-christmas-little-bill-2002-vhs-rip_202609 | Little Bill: Merry Christmas, Little Bill (2002 VHS)
+[SERIES] 227 | 58m | ew-sf-paramount-home-video-au | Elmo's World: Springtime Fun (2002 VHS) (Paramount Home Video AU)
+[SERIES] 227 | 56m | little-bill-merry-christmas-little-bill-2002-vhs-rip_202609 | Little Bill: Merry Christmas, Little Bill (2002 VHS)
 [SERIES] 227 | 4m | videoplayback-1_20260410_1852 | Opening to Blue's Clues: Blue's Big Band 2003 VHS
-224 | 1h05 | elmos-world-wake-up-with-elmo-paramount-home-video-au | Elmo's World: Wake Up with Elmo (2002 VHS) (Paramount Home Video AU)
-224 | 37m | p.-b.-bear-friends-the-beach-party-1998-full-vhs | P.B. Bear & Friends: The Beach Party (1998, Full VHS)
-221 | 59m | dream-street-jumping-jack-2000-carlton-video-vhsrip_202510 | Dream Street: Jumping Jack (2000, Full VHS)
+[SERIES] 224 | 1h05 | elmos-world-wake-up-with-elmo-paramount-home-video-au | Elmo's World: Wake Up with Elmo (2002 VHS) (Paramount Home Video AU)
+[SERIES] 224 | 37m | p.-b.-bear-friends-the-beach-party-1998-full-vhs | P.B. Bear & Friends: The Beach Party (1998, Full VHS)
+[SERIES] 221 | 59m | dream-street-jumping-jack-2000-carlton-video-vhsrip_202510 | Dream Street: Jumping Jack (2000, Full VHS)
 [SERIES] 221 | 1h02 | title-01_202509 | Thomas de Stoomlocomotief: De grote race! (2004 Dutch DVD)
-219 | 42m | little-bear-campfire-tales-2002-vhs-rip | Little Bear: Campfire Tales (2002 VHS)
+[SERIES] 219 | 42m | little-bear-campfire-tales-2002-vhs-rip | Little Bear: Campfire Tales (2002 VHS)
 219 | 1h29 | nickelodeon-ads-october-17th-2021-1 | Nickelodeon Ads (October 17th 2021) 1
-218 | 55m | little-bill-i-love-animals-2002-vhs-rip | Little Bill: I Love Animals! (2002 VHS)
+[SERIES] 218 | 55m | little-bill-i-love-animals-2002-vhs-rip | Little Bill: I Love Animals! (2002 VHS)
 [LONG] 218 | 6h06 | vhs-archive-17-notruf-blues-clues | German VHS Archive #17 RTL "Notruf", KI.KA "Kikania" u.a. mit "Schloß Einstein" (?), Bernd
-216 | 51m | elmos-world-head-to-toe-with-elmo-paramount-home-video-au | Elmo's World: Head to Toe with Elmo (2003 VHS) (Paramount Home Video AU)
-[LONG] 215 | 3h19 | nick-jr.s-imagine-that-2001-vhs_20230814 | Nick Jr.'s Imagine That! and Nick Pick Vol 5 (2023 VHS)
+[SERIES] 216 | 51m | elmos-world-head-to-toe-with-elmo-paramount-home-video-au | Elmo's World: Head to Toe with Elmo (2003 VHS) (Paramount Home Video AU)
+[SERIES,LONG] 215 | 3h19 | nick-jr.s-imagine-that-2001-vhs_20230814 | Nick Jr.'s Imagine That! and Nick Pick Vol 5 (2023 VHS)
 215 | 1h51 | teletubbies-reboot-knock-knock-other-episodes-nick-jr-airing-2016-homemade-vhs-full-video | Teletubbies Nick Jr Airing (2016)
-209 | 33m | allegras-window-sing-along-with-allegra-lindi-1998-vhs-rip | Allegra's Window: Sing Along With Allegra and Lindi (1998 VHS)
-206 | 2h01 | uml_ep120 | UltraMediaList: Episode 120
-205 | 53m | elmos-world-food-water-exercise-paramount-home-video-au | Elmo's World: Food, Water & Exercise (2005 VHS) (Paramount Home Video AU)
+[SERIES] 209 | 33m | allegras-window-sing-along-with-allegra-lindi-1998-vhs-rip | Allegra's Window: Sing Along With Allegra and Lindi (1998 VHS)
+[SERIES] 205 | 53m | elmos-world-food-water-exercise-paramount-home-video-au | Elmo's World: Food, Water & Exercise (2005 VHS) (Paramount Home Video AU)
 [SERIES] 204 | 6m | dora-the-explorer-catch-the-stars-2005-vhs-opening | Opening to Dora the Explorer: Catch the Stars 2005 VHS
-[LONG] 204 | 6h10 | vts-01-1_20260809_1411 | Ghost Hunters VHS Tape 14 WOC
-202 | 1h00 | elmos-world-pets-paramount-home-video-au | Elmo's World: Pets! (2006 VHS) (Paramount Home Video AU)
-200 | 17m | dream-street-my-friends-from-dream-street-1999-carlton-video-vhsrip_202510 | Dream Street: My Friends from Dream Street (1999, Full VHS)
-[LONG] 197 | 4h38 | recording-1_20220927 | Nick Jr. UK Longplay
+[SERIES,LONG] 204 | 6h10 | vts-01-1_20260809_1411 | Ghost Hunters VHS Tape 14 WOC
+[SERIES] 202 | 1h00 | elmos-world-pets-paramount-home-video-au | Elmo's World: Pets! (2006 VHS) (Paramount Home Video AU)
+[SERIES] 200 | 17m | dream-street-my-friends-from-dream-street-1999-carlton-video-vhsrip_202510 | Dream Street: My Friends from Dream Street (1999, Full VHS)
+[SERIES,LONG] 197 | 4h38 | recording-1_20220927 | Nick Jr. UK Longplay
 [LONG] 197 | 3h05 | sunday-23rd-june-2002-sky-epg-for-nick-jr-plus-technical-issue-before-sesame-street | Sunday 23rd June 2002 Sky EPG for Nick Jr plus technical issue before Sesame Street
-191 | 46m | maggie-and-the-ferocious-beast-lets-go-to-the-beach-spanish-dubbed | Maggie And The Ferocious Beast Let's Go To The Beach! [Latin American Spanish Dubbed]
 [SERIES] 190 | 9m | videoplayback_20260419_1455 | Opening to Blue's Clues: It's Joe Time! 2002 VHS
 [SERIES] 185 | 10m | youtube-PpBykFbfdVY | Opening to Dora The Explorer: Big Sister Dora RARE 2005 VHS
-184 | 44m | little-bear-feel-better-little-bear-2003-vhs-rip | Little Bear: Feel Better, Little Bear (2003 VHS)
+[SERIES] 184 | 44m | little-bear-feel-better-little-bear-2003-vhs-rip | Little Bear: Feel Better, Little Bear (2003 VHS)
 [LONG] 175 | 3h56 | nick-jr.s-imagine-that-2001-vhs_20231116_1615 | Nick Jr.'s Imagine That! and New COLORS (2023)
-174 | 34m | gullah-gullah-island-dance-along-with-the-daise-family-1997-vhs-rip | Gullah Gullah Island: Dance Along With The Daise Family (1997 VHS)
+[SERIES] 174 | 34m | gullah-gullah-island-dance-along-with-the-daise-family-1997-vhs-rip | Gullah Gullah Island: Dance Along With The Daise Family (1997 VHS)
 170 | 5m | james-and-the-express-nick-jr-classics-2006 | James And The Express ( Nick Jr Classics 2006)
 [SERIES] 167 | 5m | closing-to-blues-clues-blues-safari-2000-vhs-lyrick-studios-print | Closing To Blue's Clues: Blue's Safari 2000 VHS (Lyrick Studios Print)
 165 | 10m | nickjr-germany_20120513-0911 | Nick Jr. Germany - 2012-05-13 09:11 [11m53s VHS LP]
-164 | 41m | little-bear-summertime-tales-1999-vhs-rip | Little Bear: Summertime Tales (1999 VHS)
+[SERIES] 164 | 41m | little-bear-summertime-tales-1999-vhs-rip | Little Bear: Summertime Tales (1999 VHS)
 164 | 2h24 | noggin-spring-has-sprung-on-vhs-2009-power-mount-home-entertainment | Noggin Spring Has Sprung On VHS 2009 ( Power Mount Home Entertainment)
 [LONG] 157 | 3h19 | nick-jr.s-imagine-that-2001-vhs_20231116 | Nick Jr.'s Imagine That! (2020)
-[LONG] 152 | 4h16 | youtube-collection-63_more-best-newgrounds-hits-and-flash-games | YOUTUBE COLLECTION 63 - More Best Newgrounds Hits and Flash Games
 [SERIES] 143 | 10m | youtube-HcP2kxDSyqg | Opening to Dora the Explorer: We're a Team! 2006 VHS
 [LONG] 141 | 5h41 | nick-jr.s-imagine-that-2001-vhs_20260611 | Nick Jr.'s Imagine That! ( 2001 VHS)
 [LONG] 138 | 3h05 | friday-17th-november-2000-nick-jr-and-fox-kids-plus-playing-games-on-opens-service | Friday 17th November 2000 Nick Jr and Fox Kids plus playing games on Open's interactive se
@@ -429,14 +381,14 @@
 126 | 1h55 | mr-benn-night | Mr Benn Night - 1st January 2005 (Nick Jr UK)
 [SERIES] 126 | 6m | opening-to-blues-clues-blues-safari-2000-vhs-lyrick-studios-print | Opening To Blue's Clues: Blue's Safari 2000 VHS (Lyrick Studios Print)
 [SERIES] 125 | 6m | opening-to-blues-clues-playtime-with-periwinkle-2001-vhs-lyrick-studios | Opening To Blue's Clues: Playtime With Periwinkle 2001 VHS (Lyrick Studios Print)
-123 | 27m | p.b.-bear-friends-pirate-island-1997-full-vhs | P.B. Bear & Friends: Pirate Island (1997, Full VHS)
+[SERIES] 123 | 27m | p.b.-bear-friends-pirate-island-1997-full-vhs | P.B. Bear & Friends: Pirate Island (1997, Full VHS)
 [SERIES] 120 | 11m | 20260707-143348 | Opening to Oswald: Best Buddies 2003 VHS
 [LONG] 120 | 3h40 | nick-jr.s-imagine-that-2001-vhs_202602 | Nick Jr.'s Imagine That! ( 2001 VHS)
 119 | 12m | apple-onion-school-tour-2023-vhs | Apple & Onion School Tour 2023 VHS
-119 | 28m | dream-street-2002-platinum-films-vhsrip_202510 | Dream Street: 3 Episodes (2002, Full VHS)
+[SERIES] 119 | 28m | dream-street-2002-platinum-films-vhsrip_202510 | Dream Street: 3 Episodes (2002, Full VHS)
 119 | 1h17 | james-the-cat-vhs-collection | James the Cat (VHS Collection)
-119 | 36m | little-bear-goodnight-little-bear-1998-vhs-rip | Little Bear: Goodnight Little Bear (1998 VHS)
-118 | 12m | nick-jr-logo-history-1990s | Nick Jr Logo History 1990s
+[SERIES] 119 | 36m | little-bear-goodnight-little-bear-1998-vhs-rip | Little Bear: Goodnight Little Bear (1998 VHS)
+[SERIES] 118 | 12m | nick-jr-logo-history-1990s | Nick Jr Logo History 1990s
 [SERIES] 118 | 8m | screen-20251117-192549 | Opening to Dora The Explorer Big Sister Dora 2005 VHS
 109 | 6m | how-popular-websites-looked-in-the-2000s | How Popular Websites Looked in the 2000s
 107 | 9m | annes-new-adventures-meet-stephanie-2024-vhs | Anne's New Adventures Meet Stephanie 2024 VHS
@@ -445,13 +397,36 @@
 99 | 5m | bulls-eyes-1995 | Thomas The Tank Engine and Friends: Bulls Eyes (Rare Nick Jr 2 Broadcast)
 [LONG] 98 | 5h56 | nick-jr.s-imagine-that-2001-vhs_202604 | Nick Jr.'s Imagine That! ( 2001 VHS)
 96 | 6m | apple-onion-minsode-ever-2023-vhs | Apple & Onion Minsode Ever 2023 VHS
-95 | 30m | nick-jr-babys-curious-buddies-lets-move-2005-vhs-rip | Nick Jr Baby's Curious Buddies: Let's Move (2005 VHS)
-94 | 32m | caec_20260813 | Sing-A-Long at Eureeka's Castle (60fps VHS RIP)
+[SERIES] 95 | 30m | nick-jr-babys-curious-buddies-lets-move-2005-vhs-rip | Nick Jr Baby's Curious Buddies: Let's Move (2005 VHS)
+[SERIES] 94 | 32m | caec_20260813 | Sing-A-Long at Eureeka's Castle (60fps VHS RIP)
 93 | 38m | a-day-with-finola-and-magnus-back-to-school-2024-vhs | A Day With Finola And Magnus Back To School 2024 VHS
 [SERIES] 88 | 10m | opening-closing-to-the-wiggles-dance-party-nick-jr.-vhs-2001 | Opening & Closing To The Wiggles Dance Party Nick Jr. VHS (2001)
 87 | 45m | papa-beaver-red-hen | Papa Beaver's Story Time: The Little Red Hen
-86 | 30m | nick-jr-babys-curious-buddies-lets-make-music-2005-vhs-rip | Nick Jr Baby's Curious Buddies: Let's Make Music (2005 VHS)
-84 | 42m | nick-jr-babys-curious-buddies-exploring-at-the-beach-2004-vhs-rip | Nick Jr Baby's Curious Buddies: Exploring At The Beach (2004 VHS)
+[SERIES] 86 | 30m | nick-jr-babys-curious-buddies-lets-make-music-2005-vhs-rip | Nick Jr Baby's Curious Buddies: Let's Make Music (2005 VHS)
+[SERIES] 84 | 42m | nick-jr-babys-curious-buddies-exploring-at-the-beach-2004-vhs-rip | Nick Jr Baby's Curious Buddies: Exploring At The Beach (2004 VHS)
 [SERIES] 83 | 1h02 | title-13_202509 | The Adventures of Portland Bill: Atmospheric Interference (2007 UK DVD)
 77 | 27m | nickjr-us-full-broadcast-archive | Nick,jr (US) - Full Broadcast Archive
 75 | 1h20 | treehouse-tv-october-2002 | Treehouse TV (Oct 2002)
+[SERIES] 71 | 10m | opening-closing-to-the-wiggles-wiggly-play-time-nick-jr.-vhs-2002 | Opening & Closing To The Wiggles Wiggly Play Time Nick Jr. VHS (2002)
+[LONG] 69 | 12h43 | nick-jr.s-imagine-that-2001-vhs_20260610_1757 | Nick Jr.'s Imagine That! ( 2001 VHS)
+[SERIES] 68 | 1h02 | title-01_20250915 | The Adventures of Portland Bill: Changeable Weather (2006 UK DVD)
+[SERIES] 66 | 8m | opening-closing-to-the-wiggles-toot-toot-nick-jr.-vhs-2001 | Opening Closing To The Wiggles Toot Toot Nick Jr. VHS (2001)
+[SERIES] 66 | 12m | opening-closing-to-the-wiggles-wiggle-time-nick-jr.-vhs-2002 | Opening Closing To The Wiggles Wiggle Time Nick Jr. VHS (2002)
+65 | 1h55 | nick-jr.s-imagine-that-2001-vhs_20231109 | Ultimate Nick Jr.'s Imagine That! (2023)
+[SERIES] 61 | 4m | opening-to-blues-clues-arts-and-crafts-vhs-backwards-with-captions-100-subscriber-special | Opening to Blue's Clues Arts and Crafts VHS Backwards with Captions (100 Subscriber Specia
+[SERIES] 60 | 10m | opening-closing-to-the-wiggles-wake-up-jeff-nick-jr.-vhs-2002 | Opening & Closing To The Wiggles Wake Up Jeff Nick Jr. VHS (2002)
+51 | 26m | videosharingfinaloutput_202605 | Adventures of the Little Koala Nick Jr. Roobear Saves the Day/Editor-in-Chief Roobear 1990
+[LONG] 48 | 9h05 | nick-jr.s-imagine-that-2001-vhs_202606 | Nick Jr.'s Imagine That! ( 2001 VHS)
+[SERIES] 47 | 11m | opening-closing-to-the-wiggles-yummy-yummy-nick-jr.-vhs-2002 | Opening & Closing To The Wiggles Yummy Yummy Nick Jr. VHS (2002)
+[SERIES] 39 | 42m | instant.mom.203.720p.hdtv.x264-sys | instant.mom.203.720p.hdtv.x264-sys
+36 | 9m | video-project-747663262 | Worldwide Day of Play 2026: The pre-off air, & sister channels
+29 | 8m | 1759060063605182 | My Song 2sqsq 125 GarageBand Audio September, 28, 2025
+27 | 24m | tale-of-the-mighty-knights-part-1_202609 | Tale of the Mighty Knights, Part 1
+26 | 14m | 1759024033841996 | My Song 2sqsq GarageBand Audio September, 28, 2025 #4
+25 | 7m | 1759023812929645 | My Song 2sqsq GarageBand Audio September, 28, 2025 #2
+24 | 10m | 1759023733880957 | My Song 2sqsq GarageBand Audio September, 28, 2025 #1
+24 | 4m | las-muchos-mas-junior-multisensory-room-relaxation-spain-spanish-2000-vhs_202604 | Las Muchos Más Junior Multisensory Room Relaxation Spain Spanish 2000 VHS
+[LONG] 24 | 11h52 | nick-jr.s-imagine-that-2001-vhs_20261020_1826 | Nick Jr.'s Imagine That! ( 2001 VHS)
+24 | 4m | nickelodeons-nick-jr-logos-throughout-the-1990s | Nickelodeon's Nick Jr Logos throughout the 1990s
+[LONG] 22 | 8h09 | nick-jr.s-imagine-that-2001-vhs_20260610 | Nick Jr.'s Imagine That! ( 2001 VHS)
+[SERIES] 22 | 11m | opening-interval-closing-to-dora-the-explorer-doras-backpack-adventure-2002-vhs | Opening Interval & Closing To Dora The Explorer Dora's Backpack Adventure 2002 VHS

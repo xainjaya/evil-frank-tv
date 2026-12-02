@@ -1,4 +1,4 @@
-# Ch 113 Discovery, NatGeo & Science (disc): 797 tapes
+# Ch 103 Discovery, NatGeo & Science (disc): 794 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 445731 | 13h46 | ConnectionsByJamesBurke | Connections by James Burke (Seasons 1-3)
 53620 | 56m | TrillionDollarBet | Trillion Dollar Bet
@@ -14,13 +14,11 @@
 11393 | 1h09 | 01-mickeys-fun-songs-beach-party-at-walt-disney-world-1995-vhs | Mickey's Fun Songs: Beach Party at Walt Disney World (1995) VHS Variants
 11306 | 55m | TheMindMachines_201901 | The Mind Machines
 11009 | 55m | PredatorsOfTheWIld | Predators Of The WIld: Hunters & The Hunted
-[LONG] 10708 | 6h41 | planet.earth | Planet Earth (1986) ★ "Lost" Emmy Award Winning Annenberg Media Series
 9202 | 2h45 | chasedbydinosaursandseamonstersbbc | Chased by Dinosaurs (including Sea Monsters)
 8994 | 58m | national-geographic-the-grizzlies-1987 | National Geographic—The Grizzlies (1987)
 8698 | 58m | TheCaseoftheFrozenAddict | The Case of the Frozen Addict
-[LONG] 8351 | 3h02 | walkingwithdinosaurs1999miniseries | Walking with Dinosaurs (1999 TV documentary miniseries)
 7596 | 25m | KillersWife | Killer's Wife
-7487 | 1h00 | ldvd-181446-0 | The Wiggles Wiggly Safari (2002 VHS)
+[SERIES] 7487 | 1h00 | ldvd-181446-0 | The Wiggles Wiggly Safari (2002 VHS)
 7373 | 56m | SecretsofMakingMoney | Secrets of Making Money
 7220 | 54m | EbolaThePlagueFighters | Ebola : The Plague Fighters
 7205 | 1h27 | the-last-days-of-planet-earth-1979 | The Last Days Of Planet Earth 1979
@@ -47,7 +45,7 @@
 4995 | 59m | TheVistaGroup-DiscoveryofWitches1990 | 1990 VHS • Discovery of Witches 60 FPS
 4953 | 1h52 | SuperBridge | Super Bridge
 [LONG] 4798 | 3h47 | EscapeBecauseAccidentsHappen | Escape! : Because Accidents Happen
-[LONG] 4769 | 6h11 | ThanksgivingNight1997Tape | Blank VHS Tape: NBC Thanksgiving '97, Jurassic Park, Eraser (1997)
+[SERIES,LONG] 4769 | 6h11 | ThanksgivingNight1997Tape | Blank VHS Tape: NBC Thanksgiving '97, Jurassic Park, Eraser (1997)
 4762 | 57m | ChasingBigCats | Chasing Big Cats
 4710 | 57m | Codebreakers | Codebreakers
 4619 | 52m | vintage-vhs-national-geographic-africa-wilds-of-madagascar | [Vintage VHS] National Geographic: Africa, Wilds of Madagascar
@@ -61,15 +59,13 @@
 4323 | 2h42 | TheSecretsofSleep | The Secrets of Sleep
 4292 | 1h03 | TheVistaGroup-TheCrocodileHunterStevesMostDangerousAdventures | 1999 VHS • The Crocodile Hunter: Steve's Most Dangerous Adventures 60 FPS
 4253 | 56m | SupersonicSpies | Supersonic Spies
-[LONG] 4240 | 5h54 | FullVHSTape2 | Full VHS Tape #2 - Various Channels (2007)
+[SERIES,LONG] 4240 | 5h54 | FullVHSTape2 | Full VHS Tape #2 - Various Channels (2007)
 4239 | 56m | LostTribesofIsrael | Lost Tribes of Israel
 4220 | 1h31 | incredibly-strange-films-john-waters-george-romero-1989 | Incredibly Strange Films - John Waters / George Romero (1989)
 4179 | 2h02 | walking-with-dinosaurs-bbc-american-version | Walking With Dinosaurs BBC (American Version)
-[LONG] 4161 | 3h02 | discoverykidsvhs | discoverykidsvhs
 4061 | 57m | LifesFirstFeelings | Life's First Feelings
 [LONG] 4052 | 6h03 | SmokesVHSTape0087 | Tape #87: Discovery Channel; HGTV (2002)
 4019 | 54m | TheRealJurassicPark | The Real Jurassic Park
-[LONG] 3994 | 3h11 | heres-how | Here's How! ★ "Lost" Elementary Series about how things are made
 3972 | 1h50 | InthePathofaKillerVolcano | In the Path of a Killer Volcano
 3964 | 59m | TimeLifeVideoWhereDidtheColoradoGo | Where Did the Colorado Go?
 3955 | 57m | SpyMachines | Spy Machines
@@ -84,9 +80,7 @@
 3750 | 57m | TheHiddenCity | The Hidden City
 3738 | 56m | EverestTheDeathZone | Everest : The Death Zone
 3689 | 58m | SeedsofTomorrow | Seeds of Tomorrow
-3642 | 48m | the-alien-a-thon-episode-4-alien-resurrection-1997_202308 | The Alien-a-Thon Episode 4 | Alien Resurrection (1997)
 3616 | 1h56 | docutothemoononnova1999pbs | DOCU To The Moon On NOVA ( 1999, PBS)
-3593 | 1h43 | um_mundo_bem_grandao | Um Mundo Bem Grandão (Dublado)
 3557 | 54m | NOVAKaboom | Kaboom! : The Sizzling Story of Explosions
 3535 | 56m | VikingsinAmerica | Vikings in America
 3512 | 1h58 | VisionsofStarWars | Visions of Star Wars
@@ -108,7 +102,7 @@
 3082 | 59m | IntheEventofCatastrophe | In the Event of Catastrophe
 3067 | 1h50 | KillerQuake | Killer Quake!
 3065 | 57m | NOVAEarthquake | Earthquake!
-3029 | 47m | mumfies-tales-of-discovery | Britt Allcroft's Magic Adventures Of Mumfie Mumfie's Tales Of Discovery (2001 VHS)
+[SERIES] 3029 | 47m | mumfies-tales-of-discovery | Britt Allcroft's Magic Adventures Of Mumfie Mumfie's Tales Of Discovery (2001 VHS)
 3027 | 56m | WGBHKGBComputerMe | The KGB, the computer and me
 3011 | 56m | NaziDesignersofDeath | Nazi Designers of Death
 [LONG] 3003 | 3h03 | discovery-flyveiledere-sp | Discovery Channel Broadcasts, Multiple Shows About Airplanes
@@ -137,7 +131,7 @@
 2649 | 57m | Inside.the.Soviet.Circus | Inside the Soviet Circus
 2640 | 59m | conspiracy-of-silence-banned-discovery-channel-documentary-360p-30fps-h-264-128kbit-aac | Conspiracy Of Silence ( Banned Discovery Channel Documentary) ( 360p 30fps H 264 128kbit A
 2631 | 57m | TheSchoolboysWhoCrackedtheSovietSecret | The Schoolboys Who Cracked the Soviet Secret
-2622 | 55m | shazam-volume-1-by-family-home-entertainment | Shazam! Volume 1 By Family Home Entertainment
+[SERIES] 2622 | 55m | shazam-volume-1-by-family-home-entertainment | Shazam! Volume 1 By Family Home Entertainment
 2606 | 2h32 | HorizonATouchofSensitivity | A Touch of Sensitivity
 2597 | 58m | TheBlimpisBack | The Blimp is Back!
 2590 | 1h56 | TheTonguesofMen | The Tongues of Men
@@ -146,7 +140,6 @@
 2561 | 55m | BuriedinAsh | Buried in Ash
 2549 | 56m | TheLostTribe | The Lost Tribe
 2544 | 56m | TheDiamondDeception | The Diamond Deception
-[LONG] 2540 | 3h18 | thomasdk | Thomas y sus Amigos (Discovery Kids Chile rip)
 [LONG] 2523 | 5h49 | chrisfarleyasmattfoleydownbytheriver | VHS Tape Recording #17
 2517 | 57m | FourAmericansinChina | Four Americans in China
 2512 | 56m | AnastasiaDeadorAlive | Anastasia: Dead or Alive?
@@ -154,15 +147,15 @@
 2460 | 55m | TheTribeThatTimeForgot | The Tribe That Time Forgot
 2448 | 35m | vintage-vhs-national-geographic-geo-kids-bear-cubs-baby-ducks-and-kooky-kookaburras | [Vintage VHS] National Geographic Geo Kids: Bear Cubs, Baby Ducks, and Kooky Kookaburras
 [SERIES,LONG] 2445 | 6h12 | dvd-transfer-90 | DVD Transfer 90 (April 1997 AMC & TNT Movie Recordings)
+2443 | 1h53 | prophecies-of-nostradamus-nosutoradamusu-no-daiyogen-1974-dir-toshio-masuda | Prophecies Of Nostradamus Nosutoradamusu No Daiyogen 1974 Dir Toshio Masuda
 2424 | 2h57 | vhs-discovery-grizzly-man | VHS Recording: Discovery broadcast of Grizzly Man
 2420 | 57m | WGBHVolcano | Volcano!
 2413 | 56m | NeanderthalsonTrial | Neanderthals on Trial
 2407 | 51m | BlueprintsintheBloodstream | Blueprints in the Bloodstream
-2404 | 2h26 | the-blue-planet-volume-1-2001-uk-vhs | The Blue Planet Volume 1 (2001 UK VHS)
+[SERIES] 2404 | 2h26 | the-blue-planet-volume-1-2001-uk-vhs | The Blue Planet Volume 1 (2001 UK VHS)
 [LONG] 2399 | 3h50 | TheGeniusThatWasChina | The genius that was China
-[LONG] 2369 | 3h43 | episode-1-new-blood | Walking with Dinosaurs 1999
 2355 | 56m | ToothwalkersGiantsOfTheArcticIce | Toothwalkers : Giants of the Arctic Ice
-[LONG] 2352 | 4h35 | UPN15WLYHMay291999 | Blank VHS Tape: Last Man Standing, UPN Sitcoms, Misc. (1999)
+[SERIES,LONG] 2352 | 4h35 | UPN15WLYHMay291999 | Blank VHS Tape: Last Man Standing, UPN Sitcoms, Misc. (1999)
 2330 | 56m | SecretsLiesAtomicSpies | Secrets, Lies & Atomic Spies
 2312 | 57m | NOVAToBoldlyGo | To Boldly Go
 2304 | 57m | HellFightersofKuwait | Hellfighters of Kuwait
@@ -178,7 +171,7 @@
 2193 | 57m | SecretsoftheDeadSeaScrolls | Secrets of the Dead Sea Scrolls
 2188 | 56m | AustraliasLittleAssassins | Australia's Little Assassins
 2186 | 56m | NightCreaturesoftheKalahari | Night Creatures of the Kalahari
-2184 | 57m | bbc-wildlife-specials-meerkats-united-and-the-impossible-bird-1987-uk-vhs | BBC Wildlife Specials Meerkats United And The Impossible Bird (1987 UK VHS)
+[SERIES] 2184 | 57m | bbc-wildlife-specials-meerkats-united-and-the-impossible-bird-1987-uk-vhs | BBC Wildlife Specials Meerkats United And The Impossible Bird (1987 UK VHS)
 2174 | 58m | WhatEinsteinNeverKnew | What Einstein Never Knew
 2169 | 56m | HawaiiBornofFire | Hawaii: Born of Fire
 2167 | 1h27 | SixtyMinutestoMeltdown | Sixty Minutes to Meltdown
@@ -235,15 +228,12 @@
 1811 | 58m | NOVAS07E07AMediterraneanProspect | A Mediterranean Prospect
 1804 | 56m | EchoesofWar | Echoes of War
 1803 | 56m | WarMachinesofTomorrow | War Machines of Tomorrow
-1790 | 14m | opening-to-star-wars-episode-2-attack-of-the-clones-2002-vhs-9-dadw-o-43-qaw | Star Wars Episode II Attack of the Clones 2002 VHS Opening
 1787 | 29m | Wildlife.on.One.Ambush.at.Masai.Mara | Wildlife on One - Ambush at Masai Mara (1982)
 1783 | 1h54 | TheRoadtoHappiness | The Road to Happiness. : The Life and Times of Henry Ford
 1781 | 1h13 | ClassicAnimalTracks | Classic Animal Tracks
 1781 | 59m | NinetyDegreesBelow | Ninety Degrees Below
 1781 | 52m | vintage-vhs-national-geographic-jane-goodall-my-life-with-the-chimpanzees | [Vintage VHS] National Geographic: Jane Goodall: My Life with the Chimpanzees
 [SERIES] 1777 | 51m | wiggly-safari-innoform | The Wiggles: Wiggly Safari (Innoform DVD ISO)
-[LONG] 1773 | 9h00 | DiscoveryChannelFabrikasyonTRDublajTVripDivX52BolumAVARALARFORUMSUNAR | Discovery Channel Fabrikasyon TR Dublaj TVrip Div X 52 Bolum AVARALARFORUM SUNAR
-1768 | 47m | flights_of_discovery | Test Flights, Beyond the Limits, Episode 1: Flights Of Discovery
 1750 | 49m | AnAstronautsViewofEarth | An Astronaut's View of Earth
 1746 | 42m | vintage-vhs-national-geographic-kids-video-really-wild-animals-swinging-safari | [Vintage VHS] National Geographic Kids Video: Really Wild Animals, Swinging Safari
 1743 | 56m | NOVASiameseTwins | Siamese Twins
@@ -256,21 +246,17 @@
 1722 | 55m | InTheLandOfThePolarBears | In the Land of the Polar Bears
 1722 | 57m | TheFineArtofFakingIt | The Fine Art of Faking It
 1721 | 51m | TheDeadSeaLives | The Dead Sea Lives
-[SERIES,LONG] 1718 | 10h09 | episode-1-welcome-to-the-future-the-future-is-wild-2002 | The Future Is Willd: Complete series + Animal Planet Version
 1710 | 56m | TheTruthAboutImpotence | The Truth About Impotence
 1709 | 1h31 | when-dinosaurs-roamed-america_202207 | When Dinosaurs Roamed America
-[SERIES,LONG] 1704 | 6h21 | dvd-transfer-122 | DVD Transfer 122 (Religious Kids' Shows and The Oksana Baiul Story)
 1695 | 32m | mozart-nature-symphonies-video-soup | Mozart Nature Symphonies Video Soup
 1683 | 56m | ElectricHeart | Electric Heart
 1677 | 57m | FreudUnderAnalysis | Freud Under Analysis
 1672 | 53m | in-the-kingdom-of-dolphins-1984 | In the Kingdom Of Dolphins/Return of the Great Whales (1984)
 1669 | 55m | CantheVaticanSavetheSistineChapel | Saving the Sistine Chapel
 1667 | 54m | ThePillforthePeople | The Pill for the People
-1660 | 5m | El_Mundo_Divertido_de_Peep_S01E26a_Discovery_Kids_LA_26-03-2009_TVRIP | El Mundo Divertido de Peep ● S01E26a (Discovery Kids LA, 26-03-2009) (Incompleto) (TVRIP)
 1659 | 40m | vintage-vhs-national-geographic-geo-kids-chomping-on-bugs-sea-slugs-and-what-animals-special | [Vintage VHS] National Geographic Geo Kids: Chomping on Bugs, Sea Slugs, and What Animals 
 1651 | 56m | CanBuildingsMakeYouSick | Can Buildings Make You Sick?
 1647 | 58m | ToxicTrials | Toxic Trials
-1640 | 1h00 | uus2e7 | Untamed and Uncut Season 3 Episode 7 "The Wedding Crashers" Original Broadcast (with comme
 1627 | 16m | m6KvIVvOH21ki0QCQcMTUQzGAhfpWS | " THE HUMAN BODY / THE BRAIN" 1968 BRAIN FUNCTION & HUMAN ANATOMY EDUCATIONAL FILM XD7576
 1626 | 1h53 | AManAPlanACanalPanama | A Man, a Plan, a Canal, Panama
 1625 | 45m | smoky-mountain-magic-1987 | The Best of Rich Kern's Nature Series: Smoky Mountain Magic (1987)
@@ -350,7 +336,7 @@
 1330 | 57m | DoWeReallyNeedtheRockies | Do We Really Need the Rockies?
 1329 | 16m | animal-planet-30-aug-2004 | Animal Planet Broadcast (30 August 2004)
 1325 | 57m | WGBHHurricane | Hurricane!
-1324 | 1h00 | readers-digest-natures-great-events-the-great-journeys-1996 | Reader's Digest: Nature's Great Events - The Great Journeys (1996, UK VHS release)
+[SERIES] 1324 | 1h00 | readers-digest-natures-great-events-the-great-journeys-1996 | Reader's Digest: Nature's Great Events - The Great Journeys (1996, UK VHS release)
 1323 | 35m | geo-kids-cool-cats-raindrops-and-things-that-live-in-holes | Geo Kids: Cool Cats, Raindrops and Things That Live in Holes
 1322 | 57m | WhyPlanesCrash | Why Planes Crash
 1320 | 49m | vintage-vhs-national-geographic-really-wild-animals-awesome-animal-builders | [Vintage VHS] National Geographic Really Wild Animals: Awesome Animal Builders
@@ -373,9 +359,9 @@
 1259 | 56m | FarmersOfTheSea | Farmers of the Sea
 1256 | 1h22 | jean-keene-eagle-lady-of-homer | Jean Keene: Eagle Lady of Homer (2003)
 1255 | 56m | FasterthanSound | Faster than Sound
-1251 | 1h14 | vts-01-1_20220715_1848 | Hip Hop Harry on Discovery Kids (mid-2000s)
+[SERIES] 1251 | 1h14 | vts-01-1_20220715_1848 | Hip Hop Harry on Discovery Kids (mid-2000s)
 1246 | 44m | animal-face-off-siberian-tiger-vs-grizzly-bear | Animal Face Off Siberian Tiger vs Grizzly Bear
-1246 | 59m | bbc-worldwidenature-documentarybrown-bearlionscrocodilespiranhasarmy-ants-desert | Reader's Digest: Nature's Great Events - The Great Hunts (1996, UK VHS release)
+[SERIES] 1246 | 59m | bbc-worldwidenature-documentarybrown-bearlionscrocodilespiranhasarmy-ants-desert | Reader's Digest: Nature's Great Events - The Great Hunts (1996, UK VHS release)
 1243 | 58m | WGBHTheGeneticChance | The Genetic Chance
 1242 | 57m | AnimalOlympiansII | Animal Olympians II : The Speed and Grace of Man and Beast
 1242 | 57m | HowGoodisSovietScience | How Good is Soviet Science?
@@ -386,7 +372,7 @@
 [LONG] 1229 | 4h12 | VHSSAMSUNG-CAC27BNO | VHS | Discovery Kids e Copa 2002
 1224 | 56m | WhatsNewAboutMenopause | What's New About Menopause?
 1222 | 57m | ThePlaneThatChangedtheWorld | The Plane That Changed the World
-[LONG] 1207 | 8h09 | tape7-speed-discovery | Blank VHS #7- TLC, Speed, Global, Discovery Channel
+[SERIES,LONG] 1207 | 8h09 | tape7-speed-discovery | Blank VHS #7- TLC, Speed, Global, Discovery Channel
 1206 | 45m | WingedWorld | Winged World
 1202 | 57m | RussianRightStuffTheDarkSideoftheMoon | Russian right stuff : the dark side of the moon
 [LONG] 1199 | 19h03 | Canadas-Worst-Handyman | Canada's Worst Handyman Collection
@@ -435,22 +421,21 @@
 1051 | 56m | CanChinaKicktheHabit | Can China Kick the Habit?
 1050 | 57m | RussianRightStuffTheInvisibleSpaceman | Russian right stuff : the invisible spaceman
 1050 | 58m | TheBusinessofExinction | The Business of Extinction
-1045 | 21m | dead-ringer-video | Treehouse of Horror...of Babylon Episode VI | Dead Ringer (2021) [video version]
 1043 | 57m | FastestPlanesintheSky | Fastest Planes in the Sky
 1041 | 56m | SweetSolutions | Sweet Solutions
 1041 | 55m | TheArtificialHeart | The Artificial Heart
 1039 | 57m | CanAIDSBeStopped | Can AIDS Be Stopped?
-1033 | 2h43 | discoverywingstape2002 | Full VHS Tape #8: Discovery Wings Channel (2002)
-[LONG] 1023 | 4h05 | blank-vhs-tape-3 | Blank VHS Tape #3: Roller Coasters, Miss Cleo, Millionaire, Local News, etc. (WOC) (March 
+[SERIES] 1033 | 2h43 | discoverywingstape2002 | Full VHS Tape #8: Discovery Wings Channel (2002)
+[SERIES,LONG] 1023 | 4h05 | blank-vhs-tape-3 | Blank VHS Tape #3: Roller Coasters, Miss Cleo, Millionaire, Local News, etc. (WOC) (March 
 1021 | 57m | AvoidingtheSurgeonsKnife | Avoiding the Surgeon's Knife
-1019 | 51m | vid-20230221-134434 | David Attenborough's World of Wildlife: Great White Shark (1995 UK VHS)
+[SERIES] 1019 | 51m | vid-20230221-134434 | David Attenborough's World of Wildlife: Great White Shark (1995 UK VHS)
 1018 | 57m | ConfrontingtheKillerGene | Confronting the Killer Gene
 1016 | 57m | NOVAAcrosstheSilenceBarrier | Across the Silence Barrier
 1016 | 56m | RiddleoftheJoints | Riddle of the Joints
 1015 | 57m | DaredevilsoftheSky | Daredevils of the Sky
 1004 | 57m | HorsemenofChinaTheKazakhs | Horsemen of China : The Kazakhs
 997 | 57m | TheChipvstheChessMaster | The Chip vs. the chess master
-996 | 45m | beakmans-world-classic-episodes | Beakman's World Classic Episodes (VHS Rip)
+[SERIES] 996 | 45m | beakmans-world-classic-episodes | Beakman's World Classic Episodes (VHS Rip)
 [SERIES,LONG] 991 | 7h59 | ultimate-zoo-13 | Ultimate Zoo- The Most Complete Series Available
 990 | 59m | ray-barretts-world-national-geographic-the-incredible-machine-tvq-0-17-03-80 | Ray Barrett's World: National Geographic - The Incredible Machine (TVQ-0, 17/03/80)
 984 | 56m | CanYouStopPeopleFromDrinking | Can You Stop People From Drinking?
@@ -483,7 +468,6 @@
 922 | 54m | WarningsfromtheIce | Warnings from the Ice
 920 | 57m | ANormalFace | A Normal Face : Wonders of Plastic Surgery
 920 | 58m | NOVAHeresLookingatYouKid | Here's Looking at You, Kid
-[LONG] 916 | 7h30 | regular-show-season-3-disc-2 | Regular Show: Season 3 (MP4 Files Only)
 [SERIES] 916 | 55m | typhoid-mary | NOVA: Typhoid Mary - The Most Dangerous Woman in America (DVD ISO)
 913 | 1h10 | secrets-of-the-titanic-vhs-1997 | Secrets of the Titanic (Collector's Edition) [VHS, 1997]
 912 | 47m | vintage-vhs-national-geographic-really-wild-animals-polar-prowl | [Vintage VHS] National Geographic Really Wild Animals: Polar Prowl
@@ -494,9 +478,9 @@
 900 | 58m | WGBHTornado | Tornado!
 [LONG] 898 | 6h08 | vhs-shark-week-2006 | VHS Shark Week 2006
 [SERIES] 896 | 48m | natural-world-s13e06-ytene-the-ancient-forest-1995-x264-vhsrf | Natural World - S13E06 - Ytene: The Ancient Forest (1995) - VHSRF
-895 | 2h26 | the-blue-planet-volume-2-2001-uk-vhs | The Blue Planet Volume 2 (2001 UK VHS)
+[SERIES] 895 | 2h26 | the-blue-planet-volume-2-2001-uk-vhs | The Blue Planet Volume 2 (2001 UK VHS)
 890 | 56m | EyesoverChina | Eyes over China
-888 | 1h02 | vid-20230512-134656 | David Attenborough's World of Wildlife: African Big Cats (1995 UK VHS)
+[SERIES] 888 | 1h02 | vid-20230512-134656 | David Attenborough's World of Wildlife: African Big Cats (1995 UK VHS)
 886 | 58m | TheNeuronSuite | The Neuron Suite : A James Burke Special
 886 | 35m | TheVistaGroup-TheKittyKatsWildlife | 2002 VHS • The Kitty Kats Wildlife 60 FPS
 [SERIES] 877 | 1h23 | dvd-transfer-168 | DVD Transfer 168 (1988 NBA All-Star Saturday)
@@ -510,7 +494,7 @@
 [SERIES] 857 | 23m | wildlife-on-one-s04e01-squirrel-on-my-shoulder-1979-x264-vhs | Wildlife on One - S04E01 - Squirrel On My Shoulder (1979) x264 VHS
 852 | 57m | TheMysteryoftheAnimalPathfinders | The Mystery of Animal Pathfinders
 847 | 26m | audubons-animal-adventures-puffin-vhs-rip | Audubon's Animal Adventures Puffin VHS Rip
-847 | 1h01 | vid-20230221-154131 | David Attenborough's World of Wildlife: Fox and Wildcat (1995 UK VHS)
+[SERIES] 847 | 1h01 | vid-20230221-154131 | David Attenborough's World of Wildlife: Fox and Wildcat (1995 UK VHS)
 846 | 52m | vintage-vhs-discovery-channel-first-dogs | [Vintage VHS] Discovery Channel: First Dogs
 843 | 53m | decoding-the-book-of-life-pbs-documentary | Decoding The Book Of Life (PBS Nova Documentary)
 840 | 57m | WhenWonderDrugsDontWork | When Wonder Drugs Don't Work
@@ -527,6 +511,7 @@
 810 | 55m | CanScienceBuildaChampionAthlete | Can Science Build a Champion Athlete?
 809 | 55m | ChinasOnlyChild | China's Only Child
 807 | 57m | NotesofaBiologyWatcher | Notes of a Biology Watcher : A Flm with Lewis Thomas
+805 | 50m | grp-video-collection-the-1990 | The GRP Video Collection (1990) VHS
 801 | 57m | RacefortheTop | Race for the top
 801 | 57m | TheHuntforChinasDinosaurs | The Hunt for China's dinosaurs
 792 | 30m | marty-stouffers-wild-america-watching-wildlife | Marty Stouffer's Wild America Watching Wildlife
@@ -548,11 +533,10 @@
 743 | 57m | TheControversialDrKoop | The Controversial Dr. Koop
 741 | 13m | KonradLorentzScienceofAnimalBehavior | Konrad Lorenz - Science of Animal Behavior
 739 | 1h35 | vintage-vhs-national-geographic-30-years-of-national-geographic-specials | [Vintage VHS] National Geographic: 30 Years of National Geographic Specials
-735 | 59m | vid-20230225-152948 | David Attenborough's World of Wildlife: Peacocks and Budgerigars (1996 UK VHS)
+[SERIES] 735 | 59m | vid-20230225-152948 | David Attenborough's World of Wildlife: Peacocks and Budgerigars (1996 UK VHS)
 733 | 57m | TheBigSpill | The big spill
-731 | 1h20 | 2002-tv-rip-kino-nova-28.09.2014 | Спирит ( 2002) (бг Аудио) TV Rip Kino Nova 28.09.2014
 729 | 57m | WilltheWorldStarve | Will the World Starve?
-726 | 1h03 | vid-20230221-143734 | David Attenborough's World of Wildlife: Great Apes (1995 UK VHS)
+[SERIES] 726 | 1h03 | vid-20230221-143734 | David Attenborough's World of Wildlife: Great Apes (1995 UK VHS)
 711 | 1h22 | RescuingBabyWhales | Rescuing Baby Whales
 707 | 1h00 | whales-an-unforgettable-journey | Whales: An Unforgettable Journey
 [JUNK] 703 | 17m | capture-a-3004-a | Animal Planet commercials, 2/8/2008 part 4
@@ -561,9 +545,9 @@
 693 | 57m | TheGalapagosColdOnTheEquator | The Galapagos : Cold on the Equator
 693 | 51m | vintage-vhs-national-geographic-really-wild-animals-monkey-business-and-other-family-fun | [Vintage VHS] National Geographic Really Wild Animals: Monkey Business and Other Family Fu
 [LONG] 692 | 13h52 | iPod-Cosmos-1980 | Cosmos (A Personal Voyage) (VHS) | iPod Classic formatted
-688 | 1h25 | bbc-rspb-videoguide-to-british-garden-birds-full-uk-vhs-tape-1992 | BBC RSPB Videoguide To British Garden Birds (1989 UK VHS Reissue 1992)
+[SERIES] 688 | 1h25 | bbc-rspb-videoguide-to-british-garden-birds-full-uk-vhs-tape-1992 | BBC RSPB Videoguide To British Garden Birds (1989 UK VHS Reissue 1992)
 686 | 57m | SaddamsWarOnWildlife | Saddam's War on Wildlife
-[LONG] 683 | 3h15 | the-blue-planet-volume-3-2001-uk-vhs | The Blue Planet Volume 3 (2001 UK VHS)
+[SERIES,LONG] 683 | 3h15 | the-blue-planet-volume-3-2001-uk-vhs | The Blue Planet Volume 3 (2001 UK VHS)
 679 | 56m | CommonGroundFarmingandWildlife | Common Ground : Farming and Wildlife
 [JUNK] 679 | 15m | capture-a-5996 | Discovery Channel commercials, July 2003
 677 | 57m | TheGalapagosHowTheyGotThere | The Galapagos : How They Got There
@@ -581,24 +565,23 @@
 659 | 10m | growing-up-creepie-on-discovery-kids-recreation | Growing Up Creepie On Discovery Kids 15th Anniversary [ RECREATION]
 654 | 57m | WillIWalkAgain | Will I Walk Again?
 653 | 57m | AWonderDrugonTrial | Battles in the War on Cancer : A Wonder Drug on Trial
-646 | 56m | shazam-volume-2-by-family-home-entertainment | Shazam! Volume 2 By Family Home Entertainment
+[SERIES] 646 | 56m | shazam-volume-2-by-family-home-entertainment | Shazam! Volume 2 By Family Home Entertainment
 646 | 1h35 | the-wizard-of-oz-in-concert-dreams-come-true-vhs | The Wizard Of OZ In Concert Dreams Come True VHS
 645 | 50m | discovery-channel-video-95-worlds-and-counting | Discovery Channel Video: 95 Worlds And Counting
 [SERIES] 645 | 48m | in.the.eye.of.the.wind.1996.VHSRF.x264 | In The Eye of The Wind (1996)
 [LONG] 645 | 15h28 | mancheterural1987 | Manchete Rural, Orquestra Filarmônica de Nova York no Parque Ibirapuera em 1987, Plácido D
 639 | 2h24 | 3d-woche-pro7-1998 | 3D-Events auf ProSieben (1998/2000, Nuoptix 3D)
-638 | 1h02 | vid-20230225-142514 | David Attenborough's World of Wildlife: Meerkats (1996 UK VHS)
+[SERIES] 638 | 1h02 | vid-20230225-142514 | David Attenborough's World of Wildlife: Meerkats (1996 UK VHS)
 636 | 49m | jacques-cousteau-rediscovery-of-the-world-thailand-convicts-of-the-sea | Jacques Cousteau Rediscovery Of The World Riders Of The Wind
-[LONG] 634 | 5h43 | JungleMoviesSaturdayTape97 | Blank VHS Tape: The Jungle Book, Forbidden Territory, Dr. Livingstone (1997)
-634 | 50m | vid-20220517-173944 | Gorillas in the Midst of Man (1990 UK VHS)
+[SERIES,LONG] 634 | 5h43 | JungleMoviesSaturdayTape97 | Blank VHS Tape: The Jungle Book, Forbidden Territory, Dr. Livingstone (1997)
+[SERIES] 634 | 50m | vid-20220517-173944 | Gorillas in the Midst of Man (1990 UK VHS)
 [SERIES,LONG] 630 | 5h17 | dvd-transfer-149 | DVD Transfer 149 (Mostly 2000 NBA All-Star Weekend and Discovery Channel Recordings)
 626 | 58m | vintage-vhs-national-geographic-mysteries-of-mankind | [Vintage VHS] National Geographic: Mysteries of Mankind
 621 | 53m | unendliche-sahara | National Geographic - Unendliche Sahara
 [SERIES] 621 | 38m | waorani-the-last-people-1988-x264-vhsrf | Waorani: The Last People (January 3rd 1988)
-[SERIES,LONG] 620 | 4h21 | dvd-transfer-165 | DVD Transfer 165 (May 27, 2023 PlutoTV Recordings)
 619 | 1h43 | JAWSTheTrueStory | NOVA - JAWS: The True Story
 618 | 1h38 | the-right-connections-1997 | The Right Connections
-616 | 58m | youtube-j64mtjMTfIE | PBS Network - Nova - "In the Event of Catastrophe" [Nuclear War & Civil Defense] (1978) ☢️
+[SERIES] 616 | 58m | youtube-j64mtjMTfIE | PBS Network - Nova - "In the Event of Catastrophe" [Nuclear War & Civil Defense] (1978) ☢️
 615 | 29m | terrific-trips-a-trip-to-the-zoo-and-post-office-1987 | Terrific Trips A Trip: To The Zoo And Post Office (1987)
 612 | 49m | jacques-cousteau-rediscovery-of-the-world-hati-waters-of-sorrow_202309 | Jacques Cousteau Rediscovery Of The World Haiti Waters Of Sorrow
 611 | 47m | anaconda-giant-snake-of-the-amazon-discovery-channel | Anaconda: Giant Snake of the Amazon
@@ -619,18 +602,17 @@
 557 | 59m | johnny-woodchucks-adventures-fables-of-the-green-forest-vhs-from-fhe | Johnny Woodchuck's Adventures Fables of the Green Forest VHS From Family Home Entertainmen
 555 | 49m | vintage-vhs-national-geographic-really-wild-animals-secret-weapons-and-great-escapes | [Vintage VHS] National Geographic Really Wild Animals: Secret Weapons and Great Escapes
 554 | 57m | vintage-vhs-national-geographic-giant-bears-of-kodiak-island | [Vintage VHS] National Geographic: Giant Bears of Kodiak Island
-550 | 1h02 | vid-20230225-132221 | David Attenborough's World of Wildlife: Sea Otters and Elephant Seals (1995 UK VHS)
+[SERIES] 550 | 1h02 | vid-20230225-132221 | David Attenborough's World of Wildlife: Sea Otters and Elephant Seals (1995 UK VHS)
 546 | 56m | vintage-vhs-national-geographic-hunt-for-the-great-white-shark | [Vintage VHS] National Geographic: Hunt for the Great White Shark
 541 | 59m | spiders-come-into-my-parlour | SPIDERS: Come Into My Parlour (1976)
 [JUNK] 538 | 14m | capture-a-3335 | National Geographic Channel commercials, November 2005
 537 | 10m | como-capturar-el-cosmos | Enciclopedia Galáctica - Cómo Capturar El Cosmos
 530 | 56m | vintage-vhs-national-geographic-jewels-of-the-caribbean-sea | [Vintage VHS] National Geographic: Jewels of the Caribbean Sea
-523 | 59m | 2009-tv-rip | Чудовища Срещу Извънземни ( 2009) TV Rip
-523 | 2h59 | the-trials-of-life-part-one-1991-uk-vhs | The Trials Of Life Part One (1991 UK VHS)
+[SERIES] 523 | 2h59 | the-trials-of-life-part-one-1991-uk-vhs | The Trials Of Life Part One (1991 UK VHS)
 521 | 46m | jacques-cousteau-rediscovery-of-the-world-bearing-sea-twilight-of-the-alaskan-hunter | Jacques Cousteau Rediscovery Of The World Bearing Sea Twilight Of The Alaskan Hunter
-519 | 59m | yellowstone-1988-uk-vhs | Yellowstone (1988 UK VHS)
+[SERIES] 519 | 59m | yellowstone-1988-uk-vhs | Yellowstone (1988 UK VHS)
 515 | 51m | wolf-return-of-a-legend | World Of Discovery—Wolf: Return Of A Legend (1993)
-514 | 31m | walmart2019-2 | Wal Mart 2019 Fake Shooting -- Simulated Bodies and Crisis Actors
+[JUNK] 514 | 31m | walmart2019-2 | Wal Mart 2019 Fake Shooting -- Simulated Bodies and Crisis Actors
 512 | 56m | ToLiveUntilYouDie | To Live until You Die
 [JUNK] 512 | 11m | capture-a-3002 | Animal Planet commercials, 2/8/2008 part 2
 512 | 9m | respaldo-wow-wow-wubbzy-el-magico-desastre-de-wubbzy-discovery-kids-argentina-13-08-2012 | Wow! Wow! Wubbzy! - El Mágico desastre de Wubbzy - Discovery Kids Argentina (13/08/2012)
@@ -639,24 +621,21 @@
 498 | 22m | stars-and-constellations-national-geographic-society-1993-vhs | Stars And Constellations National Geographic Society
 498 | 51m | vintage-vhs-national-geographic-kids-video-really-wild-animals-amazing-north-america | [Vintage VHS] National Geographic Kids Video: Really Wild Animals, Amazing North America
 497 | 1h10 | JudithWouk13Aug2020YiddishBookCenter | Judith Wouk 13Aug2020 YiddishBookCenter
-[LONG] 493 | 13h08 | CosmosUmaViagemPessoal | Cosmos - Uma Viagem Pessoal - 1980 - Dublado
 492 | 29m | search-for-us-most-secret-animal-1994 | The Search For United States' Most Secret Animal (1994)
 491 | 13m | TheToolUsers | The Tool Users
 489 | 57m | cosmos-carl-sagan-ita-ep.-8-viaggi-nello-spazio-e-nel-tempo | Cosmos Carl Sagan ITA Ep. 8 Viaggi nello spazio e nel tempo
 484 | 57m | HopefortheTropics | Hope for the Tropics
 484 | 42m | youtube-WYsHmekVGmQ | The Day the Universe Changed - Afterwords... James Burke with Benjamin Dunlop, 1986
 [SERIES,LONG] 477 | 3h48 | dvd-transfer-155 | DVD Transfer 155 (1994 Week 5 Sunday Night Game - Miami Dolphins at Cincinnati Bengals {Sh
-477 | 1h12 | fables-of-the-green-forest-peter-cottontail-s-adventures-full-vhs-from-fhe | Peter Cottontail's Adventures Fables of the Green Forest Full VHS From Family Home Enterta
+[SERIES] 477 | 1h12 | fables-of-the-green-forest-peter-cottontail-s-adventures-full-vhs-from-fhe | Peter Cottontail's Adventures Fables of the Green Forest Full VHS From Family Home Enterta
 475 | 1h01 | cosmos-carl-sagan-ita-ep.-4-paradiso-e-inferno | Cosmos Carl Sagan ITA Ep. 4 Paradiso e inferno
 472 | 50m | jacques-cousteau-rediscovery-of-the-world-riders-of-the-wind | Jacques Cousteau Rediscovery Of The World Thailand Convicts Of The Sea
 472 | 1h43 | monster-garage-2003-espn-2-1997-speedvision-1997 | VHS Recordings: Monster Garage 2003, ESPN 2 1997, Speedvision, Motorsport Mundial 1997 [Wi
-468 | 26m | mundo-bem-grandao-ep-completo | Mundo Bem Grandão Ep Completo
 468 | 56m | vintage-vhs-nova-electric-heart | [Vintage VHS] Nova: Electric Heart
 [LONG] 467 | 7h55 | spirit-of-asia-1980-vhsrf | Spirit of Asia (1980)
-465 | 23m | new-video_20230531_2244 | Bonus Episode | The Boogeyman [video version]
 465 | 56m | treasures-of-the-deep-national-geographic-vhs | Treasures of the Deep - National Geographic [VHS, 1998]
 [SERIES] 463 | 1h02 | david-attenboroughs-world-of-wildlife-great-apes-1995-x264-AAC-vhsrf | David Attenborough's World of Wildlife - VHS - Vol. Great Apes (1995)
-462 | 2h59 | the-trials-of-life-part-two-1991-uk-vhs | The Trials Of Life Part Two (1991 UK VHS)
+[SERIES] 462 | 2h59 | the-trials-of-life-part-two-1991-uk-vhs | The Trials Of Life Part Two (1991 UK VHS)
 459 | 41m | koreancentraltelevisionsatellite | Korean Central TV Satellite by @vallevallester Instagram
 [SERIES] 458 | 56m | nova-s12e07-the-shape-of-things-1985-x264-ldrf | NOVA - S12E07 - The Shape of Things (Laserdisc transfer)
 457 | 35m | the-kitty-kats-itty-bitty-kiddy-wildlife-cvp | The Kitty Kats Itty Bitty Kiddy Wildlife ( CVP)
@@ -666,24 +645,22 @@
 [JUNK] 453 | 16m | capture-a-3982 | Discovery Channel commercials, 4/16/2000 part 2
 448 | 50m | jacques-cousteau-rediscovery-of-the-world-borneo-forests-without-land | Jacques Cousteau Rediscovery Of The World Borneo Forests Without Land
 448 | 57m | vintage-vhs-national-geographic-reflections-on-elephants | [Vintage VHS] National Geographic: Reflections on Elephants
-447 | 1h19 | lost-worlds-vanished-lives-part-one-1996-uk-vhs_202204 | Lost Worlds Vanished Lives Part One (1996 UK VHS)
+[SERIES] 447 | 1h19 | lost-worlds-vanished-lives-part-one-1996-uk-vhs_202204 | Lost Worlds Vanished Lives Part One (1996 UK VHS)
 443 | 2h01 | vintage-vhs-cosmos-carl-sagan-episodes-3-and-4 | [Vintage VHS] Cosmos, Carl Sagan: Episodes 3 and 4
 443 | 56m | vintage-vhs-national-geographic-the-greatest-flight-crossing-continents-in-a-time-machine | [Vintage VHS] National Geographic: The Greatest Flight, Crossing continents in a time mach
 439 | 1h02 | cosmos-carl-sagan-ep.-10-sul-ciglio-dell-eterno | Cosmos Carl Sagan ITA Ep. 10 Sul ciglio dell'eterno
 438 | 53m | first-man-on-the-moon-pbs-nova | FIRST MAN ON THE MOON PBS NOVA
-[SERIES] 437 | 48m | a-polegarzinha-dvd | DVD A Polegarzinha [PT-BR]
 437 | 29m | what-do-you-want-to-be-when-you-grow-up-the-zoo-crew | What Do You Want To Be When You Grow Up: The Zoo Crew
 436 | 1h13 | vintage-vhs-national-geographic-lewis--clark-great-journey-west | [Vintage VHS] National Geographic: Lewis & Clark, Great Journey West
-435 | 58m | MBPR_Discovery_Kids_Feed_Sur_Broadcast_07-10-2023_TVRIP | Mini Beat Power Rockers - Transmisión de Discovery Kids (Feed Sur) 07-10-2023 (Casí comple
 [JUNK] 435 | 13m | capture-a-3332 | National Geographic Channel commercials, April 2005
-435 | 25m | cartoon-classics-superman-volume-1-vhs-new-age-video | Cartoon Classics Superman Volume 1 VHS New Age Video
-[LONG] 433 | 6h20 | vts-01-1_20260211_2356 | Animal Planet/Fox 45 WBFF WOC VHS Recording (February 2005/April 2000)
-431 | 2h29 | life-on-earth-1985-uk-vhs | Life On Earth (1985 UK VHS)
+[SERIES] 435 | 25m | cartoon-classics-superman-volume-1-vhs-new-age-video | Cartoon Classics Superman Volume 1 VHS New Age Video
+[SERIES,LONG] 433 | 6h20 | vts-01-1_20260211_2356 | Animal Planet/Fox 45 WBFF WOC VHS Recording (February 2005/April 2000)
+[SERIES] 431 | 2h29 | life-on-earth-1985-uk-vhs | Life On Earth (1985 UK VHS)
 [SERIES,LONG] 429 | 4h04 | NBCDaytimeFebruary2013 | Blank VHS Tape: Unlabeled JVC-SX T-120 Tape (2013)
 426 | 28m | nova-2 | Nova Scotia: Maritime Memories
 425 | 1h05 | mlp-fi-m-june-24th-2020-recordings | My Little Pony: Friendship is Magic (June 24th 2020 VHS Recording)
 425 | 37m | yellowstone-realm-of-the-coyote | Yellowstone Realm Of The Coyote
-424 | 1h01 | vid-20240425-122906 | David Attenborough's World of Wildlife: Underwater Wonderlands (1995 UK VHS)
+[SERIES] 424 | 1h01 | vid-20240425-122906 | David Attenborough's World of Wildlife: Underwater Wonderlands (1995 UK VHS)
 423 | 1h02 | david-attenboroughs-world-of-wildlife-dragons-and-chameleons-1996-VHSrf | David Attenborough's World of Wildlife - Dragons & Chameleons (VHS - 1996)
 420 | 22m | discoverychannel_korubuindians_202111 | Discovery Channel Documentary On Korubu Indians of Brazil (2000)
 417 | 1h01 | national-geographic-last-voyage-of-the-lusitania-1994-vhs-recording | Last Voyage Of The Lusitania (National Geographic, 1994) VHS Recording
@@ -694,17 +671,16 @@
 [JUNK] 412 | 7m | capture-a-6227 | Discovery Channel commercials, February 2004
 412 | 1h17 | shark-week-2001 | Shark Week 2001 WOC Broadcast
 410 | 45m | animal-face-off-walrus-vs-polar-bear-es-en | Animal Face Off Walrus vs Polar Bear (spanish w/english subs)
-409 | 58m | chucklevision-safari-zoo-keepers-1998-uk-vhs | ChuckleVision: Safari Zoo Keepers (1998 UK VHS)
+[SERIES] 409 | 58m | chucklevision-safari-zoo-keepers-1998-uk-vhs | ChuckleVision: Safari Zoo Keepers (1998 UK VHS)
 408 | 1h00 | a-year-in-the-life-of-westonbirt-the-national-arboretum-vhs-pal | A year in the life of Westonbirt: The National Arboretum (VHS, PAL)
 [JUNK] 406 | 1h59 | 2003.09.00-techtv-performance-sex-machina-spy-school-discovery-fbi-files | 2003.09.00 - TechTV - Performance, Sex Machina, Spy School - Discovery - FBI Files
-404 | 51m | predators-of-the-wild-giant-tarantula-1995-uk-vhs | Predators Of The Wild Giant Tarantula (1995 UK VHS)
+[SERIES] 404 | 51m | predators-of-the-wild-giant-tarantula-1995-uk-vhs | Predators Of The Wild Giant Tarantula (1995 UK VHS)
 [LONG] 404 | 21h05 | unser-kosmos-eine-reise-durch-das-weltall-carl-sagan-deutsch | Unser Kosmos - Eine Reise durch das Weltall - Carl Sagan (Deutsche Version / German versio
 403 | 59m | national-geographic-rain-forest-1983 | National Geographic Rain Forest 1983
 402 | 19m | nasa-space-shuttle-mission-sts-51a | NASA Space Shuttle Mission: STS-51A
 [SERIES] 401 | 23m | wildlife-on-one-s01e02-behind.the-jaws-1977-x264 | Wildlife on One - S01E02 - Behind the Jaws (January 13th 1977)
 398 | 2h43 | cartoon-network_20250920 | Cartoon Network USA - September 19-20, 2025 Broadcast
 398 | 48m | vintage-vhs-the-trials-of-life-homemaking-hosted-by-david-attenborough | [Vintage VHS] The Trials of Life: Homemaking, Hosted by David Attenborough
-[SERIES,LONG] 397 | 10h20 | mythbusters-the-specials-collection | [1080p50] Mythbusters - The Specials Collection
 397 | 28m | vintage-vhs-national-geographic-african-safari | [Vintage VHS] National Geographic: African Safari
 [SERIES] 397 | 23m | wildlifeon-one-s14e01-the-fastest-claw-in-the-west-1985-x264-vhsrf | Wildlife on One - S14E01 - The Fastest Claw in the West (September 4th 1985) - VHS
 394 | 52m | 2006-pbs-nova-dimming-the-sun | PBS Nova Dimming The Sun - 2006
@@ -729,7 +705,6 @@
 [LONG] 373 | 3h59 | tnn-and-discovery-dec-15th-1997 | TNN, Discovery, and WCBS Dec 15th 1997 VHS
 372 | 30m | transmision5thomasysusamigos_exequiel2002 | [Transmisión N°5] Thomas Y Sus Amigos (1) • Thomas y El Conductor/ Un Carbón Especial Para
 369 | 48m | vintage-vhs-world-of-discovery-shark-chronicles | [Vintage VHS] World of Discovery: Shark Chronicles
-366 | 26m | discovery-kids-los-detectives-busca-huesos-de-la-prehistoria-la-revancha-de-los-dinosaurios | [FALLAS DE ORIGEN] Discovery Kids - Los Detectives Busca Huesos de la Prehistoria - La Rev
 366 | 57m | vintage-vhs-national-geographic-puma-lion-of-the-andes | [Vintage VHS] National Geographic: Puma, Lion of the Andes
 364 | 1h05 | NatGeoTheSharks | The Sharks (VHS) [1986, National Geographic Home Video]
 364 | 50m | jacques-cousteau-rediscovery-of-the-world-western-australia-out-west-down-under | Jacques Cousteau Rediscovery Of The World Western Australia Out West Down Under
@@ -738,11 +713,9 @@
 358 | 56m | nova-s24e16-wild-wolves-with-david-attenborough-1997-vhsrf | NOVA - S24E16 - Wild Wolves with David Attenborough (November 11th 1997)
 358 | 55m | vintage-vhs-national-geographic-natures-fury-discover-the-devastating-powers-of-wind-water-and-earth | [Vintage VHS] National Geographic: Nature's Fury!, Discover the devastating powers of wind
 357 | 55m | amazing-planet-mummies-unwrapped | Amazing Planet: Mummies Unwrapped
-355 | 50m | thomas-the-great-discovery-greek-alter-tv | Thomas & Friends: The Great Discovery in Greek on ALTER TV [Τόμας το Τρενάκι: Η Μεγάλη Ανα
 [JUNK] 353 | 16m | capture-a-4330 | Discovery Channel commercials, 3/14/1999
 [LONG] 350 | 6h10 | vhs-fb-market-box-2-tape-10-a-current-affair-surprise-youre-married-entertainmen | VHS FB Market Box 2 Tape 10 A Current Affair Surprise You're Married Entertainment Tonight
 348 | 30m | transmision32thomasysusamigos_exequiel2002 | Transmisión N°32] Thomas Y Sus Amigos (1) • Percy, James & Un Día Fructífero / El Descubri
-348 | 1h46 | vintage-vhs-cosmos-carl-sagan-episode-13-a-dialogue-sagan-turner | [Vintage VHS] Cosmos, Carl Sagan: Episode 13; A Dialogue Sagan-Turner
 347 | 39m | mission_sts-41_35_post_flight_press | STS-41: Postflight Press Conference
 [SERIES] 346 | 1h24 | videoguide.to.british.garden.birds.1989.x264 | BBC - RSPB Videoguide to British Garden Birds (1989) - 1997 re-issue
 345 | 45m | animal-face-off-hippo-vs-bull-shark_202603 | Animal Face Off - Elephant Vs. Rhino
@@ -755,24 +728,20 @@
 338 | 28m | capture-a-6536 | CNN coverage of Discovery STS-31, 4/24-26/1990
 337 | 59m | national-geographic-the-sharks-1982 | National Geographic The Sharks 1982
 336 | 31m | hello-kittys-wild-animals-full-1993-sanrio-video-japanese-vhs | Hello Kitty's Wild Animals (Full 1993 Sanrio Video Japanese VHS)
-335 | 30m | MLP-TM-BTS-TVRip-C | The Making of My Little Pony: The Movie (TVRip) (Complete)
-333 | 7m | oggy-a-skodici-zabezpeceni-lednicky-replay-nova-czech | Oggy a Škodìci - Zabezpečení Ledničky (TVRip SDTV)
 331 | 35m | v.-2-cosmos-pink-shock-vhs-decode-640x-480-lonely-chaser-kenny-lauderdale | V. 2 Cosmos Pink Shock ( VHS Decode) 640x 480 [ Lonely Chaser, Kenny Lauderdale]
 331 | 53m | vintage-vhs-national-geographic-africas-animal-oasis | [Vintage VHS] National Geographic: Africa's Animal Oasis
 329 | 4m | doctor-saxena-inspiration | Doctor Saxena - Inspiration
 329 | 29m | the-body-snatchers-david-attenborough-BBC-1987 | The Body Snatchers - David Attenborough - BBC Wildlife on One - 1987 - Full Documentary - 
 [LONG] 329 | 20h29 | voyager-golden-record_202511 | Kael’s Finds – The Resonant Reels + Voyager Golden Record
 328 | 1h19 | NatGeoTheLostFleetofGuadalCanal | The Lost Fleet Of Guadalcanal (VHS) [1993, National Geographic Home Video]
-328 | 59m | hands-on-history-conserving-the-dark-age-legacy-of-sutton-hoo-2003-restoration | Hands on History: Conserving the Dark Age Legacy of Sutton Hoo (2003) - Restored version
+[SERIES] 328 | 59m | hands-on-history-conserving-the-dark-age-legacy-of-sutton-hoo-2003-restoration | Hands on History: Conserving the Dark Age Legacy of Sutton Hoo (2003) - Restored version
 327 | 1h35 | national-geographic-30-years-of-national-geographic-specials-1994 | National Geographic 30 Years Of National Geographic Specials 1995
 325 | 1h03 | chatterer-the-squirrel-fables-of-the-green-forest-vhs-from-fhe-edited-for-archive | Fables Of The Green Forest Chatterer The Squirrel VHS From Family Home Entertainment (Edit
 324 | 58m | cosmos-carl-sagan-ita-ep.-11-la-biblioteca-della-memoria | Cosmos Carl Sagan ITA Ep. 11 La biblioteca della memoria
 323 | 13m | Libraryfamous-IAmLibraryAnOdeToSelfdiscoveryAndCollectiveCreativityI238 | I am Library: an ode to self-discovery and collective creativity in Second Life®
 322 | 33m | BVL_0001 | "Discovery Channel: Death Metal Music" Videocassette
-322 | 50m | animal-face-off-sperm-whale-vs-giant-squid-part-1-en | Animal Face-Off: Sperm Whale vs. Colossal Squid Part 1 (FULL EPISODE, ENGLISH!)
-322 | 52m | story-of-predators-video-2-2001-uk-vhs | Story Of Predators Video 2 (2001 UK VHS)
+[SERIES] 322 | 52m | story-of-predators-video-2-2001-uk-vhs | Story Of Predators Video 2 (2001 UK VHS)
 321 | 56m | cosmos-carl-sagan-ita-ep.-2-una-voce-nella-fuga-cosmica | Cosmos Carl Sagan ITA Ep. 2 Una voce nella fuga cosmica
-320 | 2h20 | A-nova-pantera-cor-de-rosa-1993-pt-br-alguns-episodios-completos | A nova pantera cor de rosa (1993) alguns episódios completos
 320 | 2h02 | e-2163 | A Chorus Line VHS (06-11-86) (USA)
 320 | 59m | warriors-of-the-clouds | Lost Warriors Of The Clouds [VHS]
 319 | 41m | national-geographic-kids-video-real-wild-animals-totally-tropical-rain-forest-ia-copy | National Geographic Kids Video Real Wild Animals Totally Tropical Rain Forest
@@ -790,10 +759,38 @@
 305 | 1h04 | the-best-bossa-nova-covers-of-popular-songs-80s-90s-bossa-nova-relaxing-music-720-p-hd-1 | The Best Bossa Nova Covers Of Popular Songs 80s 90s Bossa Nova Relaxing Music( 720 P HD) 1
 [SERIES] 304 | 30m | brockside-1987-x264-vhs-skinnyv | BROCKSIDE (1987) x264 VHS
 303 | 34m | 0813_20240813_20240813_2124 | [Transmisión N°7] Thomas Y Sus Amigos (1) • Thomas Rompe Las Reglas/ Granpuff/ Percy Aclar
-303 | 20m | Princesas_del_Mar_Broadcast_Discovery_Familia_USA_Enero-Febrero_2018_TVRIP | Princesas Del Mar - Transmisiones De Discovery Familia E.E.U.U./USA (DFamilia, Enero-Febre
 300 | 58m | national-geographic-video-volcano-vhs-1989 | National Geographic Video Volcano! [VHS] 1989
 [SERIES] 299 | 1h09 | david-attenboroughs-world-of-wildlife-african-big-cats-1995-x264-aac-vhsrf | David Attenborough's World of Wildlife - African Big Cats (1995)
-[LONG] 296 | 7h20 | discovery-animal-planet-documentales-90-2000s | Todo mi Archivo de Discovery Channel/Animal Planet (1997-2000/2007)
-296 | 1h03 | shazam-volume-3-an-adventure-in-egypt-by-family-home-entertainment | Shazam! Volume 3 An Adventure In Egypt By Family Home Entertainment
+[SERIES] 296 | 1h03 | shazam-volume-3-an-adventure-in-egypt-by-family-home-entertainment | Shazam! Volume 3 An Adventure In Egypt By Family Home Entertainment
+295 | 57m | hours-of-vhs-content | 45 minutes of Discovery and a few minutes of a Disney Movie Airing
 295 | 29m | see-alaska-1988 | See Alaska (1988)
 295 | 2h02 | vintage-tv-nova-what-einstein-never-knew-the-brain-stress-and-emotion-wttw | [Vintage TV] Nova: What Einstein Never Knew; The Brain: Stress and Emotion (WTTW)
+294 | 27m | an-introduction-to-computer-graphics-square-one-mason-woo | An Introduction To Computer Graphics Square One Mason Woo
+294 | 9m | dni.ncaa.CVI-SUR_R_1496-UMHB | Exhibition on ’Discovery of India’ (Vol. II)
+[SERIES] 292 | 25m | cartoon-classics-superman-volume-2-vhs-alpha-video-distributors | Cartoon Classics Superman Volume 2 VHS Alpha Video Distributors
+292 | 56m | discovery-africa-documentary | Discovery: Africa Documentary
+291 | 27m | capture-a-386 | Dr. Berney's Pet Connection (9/19/1994)
+290 | 27m | capture-a-398 | Dr. Berney's Pet Connection (9/20/1994)
+[SERIES] 290 | 49m | on-the-track-of-the-wild-otter-1988-x264-vhs | On The Track of The Wild Otter (1988) VHS
+290 | 2h49 | vintage-tv-wonderworks-the-chronicles-of-narnia-newtons-apple-rube-goldberg-machine-contest-wttw | [Vintage TV] Wonderworks: The Chronicles of Narnia; Newton's Apple: Rube Goldberg Machine 
+290 | 2h01 | vintage-vhs-cosmos-carl-sagan-episodes-7-and-8 | [Vintage VHS] Cosmos, Carl Sagan: Episodes 7 and 8
+[SERIES] 289 | 54m | nature-s18e07-humpback-whales-2000-x264-VHSrf | Nature - S18E07 - Humpback Whales (January 9th 2000)
+[LONG] 288 | 4h08 | fitahomenspassaro | fitahomenspassaro
+[SERIES] 288 | 1h29 | kingdom-of-the-ice-bear-bbcv4081-1986-x264-vhsrf | Kingdom of the Ice Bear (1986) BBC VHS edition
+287 | 7m | AOfRiceandZen_TheMemoirsofaGaijin-Videocast1 | Of Rice and Zen: The Memoirs of a Gaijin - Videocast 1
+285 | 53m | vintage-vhs-national-geographic-secrets-of-the-titanic | [Vintage VHS] National Geographic: Secrets of the Titanic
+[SERIES] 283 | 5m | 90stvintros_united_states_discovery_kids | 90s TV Show Intro Collection: United States, Discovery Kids
+283 | 29m | discovery-channel-idk-the-year-yet | Animal Planet - The Jeff Corwin Experience (WOC)
+282 | 1h01 | 356ARSNova2SujournerTruth | ARS Nova: Sujourner Truth
+282 | 1h21 | anaconda-1997-tv-nova-czech-republic | Anaconda (1997) TV Nova Czech Republic
+[SERIES] 282 | 1h58 | the-living-planet-part-1-1987-uk-vhs | The Living Planet Part 1 (1987 UK VHS)
+[SERIES] 281 | 1h27 | a-nova-onda-do-imperador-2000-vhs-rip-ed-2001 | A Nova Onda Do Imperador 2000 Ed 2001 ( Vhs Rip)
+277 | 57m | nova-baby-talk | Nova: Baby Talk
+275 | 28m | WildAndForeverFree | Wild and Forever Free: The Story of Wisconsin Wildlife Management (2001)
+[LONG] 274 | 6h30 | 2023-10-29-23-40-16 | Complete VHS Tape: Columbus: The Age of Discovery (Part 1-3/4) on AETN/PBS [10/14/1991]
+273 | 1h02 | national-geographic-great-moments-with-national-geographic-1985-1991-vhs | National Geographic Great Moments With National Geographic 1985 1991 VHS
+272 | 13m | SMA_8941 | The Great Blue Heron
+269 | 1h02 | fables-of-the-green-forest-sammy-blue-jay-vhs-fhe-edited-for-archive | Fables Of The Green Forest Sammy Blue Jay VHS From Family Home Entertainment (Edited For A
+[SERIES] 268 | 1h02 | story-of-predators-video-1-2001-uk-vhs | Story Of Predators Video 1 (2001 UK VHS)
+267 | 1h04 | mr-mrs-quack-fables-of-the-green-forest-vhs-from-family-home-entertainment | Mr. & Mrs. Quack Fables of the Green Forest VHS From Family Home Entertainment (Edited For
+261 | 57m | national-geographic-video-la-vie-sauvage-africaine | National Geographic Video : La Vie Sauvage Africaine

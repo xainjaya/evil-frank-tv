@@ -155,6 +155,27 @@ for c in C:
     if c['k']=='sci': c['group']='True Crime & Docs'; c['n']=0.2
     if c['k'] in ('newsreel','ancient'): c['group']='History'
     c.pop('od',None)
+# ---- review round 1: tighten channels after reading the real tape lists ----
+def _neg(*w): return '^(?!.*(?:'+'|'.join(w)+'))'
+_B=r'\b'
+for c in C:
+    k=c['k']
+    if k in ('nickjr','treehouse'): c['q']=c['q'].replace('"franklin"','"franklin the turtle"')
+    if k=='nick': c['q']=c['q'].replace('"doug"','"doug funnie" OR "nickelodeon doug"')
+    if k=='kungfu':
+        c['q']=c['q'].replace(' OR karate OR ninja','')
+        c['must']=_neg('karate (tournament|championship)','ninja warrior','turtles','hattori','panda','tutorial','lesson','seminar','gameplay')+'.*(kung|shaolin|drunken|venom|martial|bruce lee|jackie chan|iron monkey|crane|36th|chamber|fist|fury|dragon|tiger|master|kick|monk|temple|boxer|swordsman)'
+    elif k=='darkanime': c['q']=c['q'].replace(' OR "monster")',')')
+    elif k=='treehouse': c['must']=_neg('arthur (murray|godfrey)','arthur the king','treehouse of horror','tree house of horror')+'.*(treehouse|tree house|caillou|arthur|max (and|&) ruby|little bear|franklin)'
+    elif k=='action': c['must']=_neg(_B+'nova'+_B,'documentar','rapeman','dick tracy')
+    elif k=='scifi': c['must']=_neg('kiss dragon','herbie','dragon ?ball','dbz','dragon gate','asterix','your name','big idea','musicals')
+    elif k=='family': c['must']=_neg('three stooges','fed up','violent years','kept husbands','high gear','forgotten','death rides','satan','gunman','buck jones','chandler','girl-getters','east side kids','blood on')
+    elif k=='horror': c['must']=_neg('mignon','musicals','cbeebies','full franchise','all episodes','eps? ?1-')
+    elif k=='espnc': c['must']=_neg('noitcelloc','etelpmoc')
+    elif k=='disney': c['must']=_neg('turbografx','game system','software')
+    elif k=='as': c['must']=_neg('stupid morning','last stream','starplanet','stream on the left','wiggles')
+    elif k=='aus': c['must']=_neg(*[_B+x+_B for x in ('wgn','wls','wor','mtv','ads')],'whdh','wmaq','magnum','bozo','stooges','sesame','ads-\\d','with ads','demento')
+    elif k=='modern': c['must']=_neg('seasons? \\d','complete series','ancient aliens','subtitle','dublado','dual lat','cinecalidad','hevc','x ?26[45]','hdtvrip','dual audio','\\bep \\d+','[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]')
 ORDER=['Cartoons & Kids',MO,AN,'Classic TV',F,'Music','Sports','True Crime & Docs','War','History','Home & Hobbies','Video Games',WT,R]
 for c in C:
     if c['group'] not in ORDER: print('UNGROUPED',c['k'],c['group'])

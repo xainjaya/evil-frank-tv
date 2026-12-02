@@ -73,6 +73,7 @@ function subjectGroups(q) {
   return groups;
 }
 const hits = (hay, term) => hay.includes(term.startsWith(' ') ? term : ' ' + term.trimStart());
+const TAPECUE = /\b(vhs|woc|tape|recording|recorded|broadcast|aired|rerun|rip|tv|show|special|season|episode|episodes|part \d|19\d\d|20\d\d)\b/i;
 function relevance(p, info, strongOnly) {
   const strong = squash(info.h), desc = strongOnly ? ' ' : squash(info.d), all = strong + desc;
   if (BAN && BAN.test(info.h + ' ' + info.d)) return 'banned';
@@ -83,7 +84,7 @@ function relevance(p, info, strongOnly) {
   for (const g of p._groups) {
     const strongHit = g.some(t => hits(strong, t));
     const descHits = g.reduce((n, t) => n + (all.split(t.startsWith(' ') ? t : ' ' + t).length - 1) - (strong.split(t.startsWith(' ') ? t : ' ' + t).length - 1), 0);
-    if (!strongHit && descHits < 2) return 'off-topic';
+    if (!strongHit && (descHits < 3 || (!strongOnly && !TAPECUE.test(info.t || info.h)))) return 'off-topic';   // matched only through its description: needs 3+ mentions AND a title that looks like a recorded show or tape
   }
   return '';
 }

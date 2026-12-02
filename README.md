@@ -144,7 +144,7 @@ Live channels only air broadcast-style tapes. Titles that look like complete ser
 
 Live cable order: Cartoons & Kids (2-29), Movies (30-51), Anime & Japan, Classic TV, Frankmas, Music, Sports, True Crime & Docs (including Science TV, which replaced Doctor Who), War, History, Home & Hobbies, Video Games, World TV, Random. Each category starts at the next multiple of 10, with no category bars in the sidebar. **Evil Frank's Favorites** (channels with `"fav": true`: Nirvanna, Classic Sesame Street, SpongeBob) sits at the bottom.
 
-When the site opens you pick **Live Cable** or **On Demand**. On Demand is a Netflix-style page: a featured pick, category chips, and a scrolling row of the most-watched tapes for every channel; "See all" opens a channel's full grid with sorting and filtering, and the search box searches all of archive.org. (`"od": true` on a channel makes it On Demand only; none use it right now.)
+On Demand is its own page: the channel list, guide and channel buttons are hidden, and a "Back to cable" button returns to live TV. When the site opens you pick **Live Cable** or **On Demand**. On Demand is a Netflix-style page: a featured pick, category chips, and a scrolling row of the most-watched tapes for every channel; While a tape plays there are Previous / Next buttons, ±10 second skips and a seek bar; the next tape in the list starts automatically when one ends. "See all" opens a channel's full grid with sorting and filtering, and the search box searches all of archive.org. (`"od": true` on a channel makes it On Demand only; none use it right now.)
 
 When a channel has a gap with nothing to play, a silent Evil Frank commercial fills it. The intro has no sound.
 

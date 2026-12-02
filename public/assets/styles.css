@@ -556,3 +556,17 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
   .odhero{min-height:200px}
 }
 @media (prefers-reduced-motion:reduce){body::after{display:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.odctl{display:flex;align-items:center;gap:6px;flex:2;min-width:0}
+.odctl button{padding:6px 10px;font-size:18px}
+.odctl input[type=range]{flex:1;min-width:60px;accent-color:var(--led)}
+.odctl span{font-family:var(--vcr);font-size:18px;color:#bbb;white-space:nowrap}
+.odbar{flex-wrap:wrap}
+@media (max-width:700px){.odctl{order:3;flex-basis:100%}}
+
+/* v34: On Demand is its own page: no channel list, guide or channel buttons */
+.odmode .side,.odmode .scrim,.odmode .menuBtn,.odmode #liveBtn,.odmode .xc,.odmode .clock,.odmode #now,.odmode section.row,.odmode .tabs,.odmode .power{display:none!important}
+.odmode .layout{grid-template-columns:minmax(0,1fr)}
+.odmode #chDown,.odmode #chLbl,.odmode #chUp,.odmode #surpriseBtn,.odmode #favBtn,.odmode #lastBtn,.odmode #scanBtn,.odmode #copyLinkBtn,.odmode #skipBtn,.odmode #infoBtn,.odmode #bar .sep:first-of-type{display:none!important}
+.odmode #sDemand{display:block}
+.odmode .main{max-width:1280px;margin:0 auto;width:100%}

@@ -12,6 +12,7 @@ const fixQ=q=>M+q.replace('$VHS',CFG.vhs);
 const ALL=CFG.channels.map(c=>({slot:30,...c,q:fixQ(c.q)}));
 const CH=ALL.filter(c=>!c.od);                       // live cable = broadcasts only; the rest is On Demand
 const POOLS={};for(const c of ALL)POOLS[c.k]=c;for(const p of CFG.pools)POOLS[p.k]={slot:30,...p,q:fixQ(p.q)};
+let odQ={list:[],i:-1};
 const E=EFEngine.create(CFG),EPOCH=E.EPOCH;
 const JUNK=new RegExp(CFG.junk,'i');
 const LIVEJUNK=CFG.liveJunk?new RegExp(CFG.liveJunk,'i'):null;   // live TV = broadcasts only; On Demand may show series sets, DVDs and rips
@@ -285,11 +286,11 @@ function load(seg){
 }
 function markBad(seg,why){if(!seg||!seg.id)return;bad.add(seg.id);store.set('bad',[...bad].slice(-5000));diag.add(seg.url||seg.id,why||'skipped');
   segCache.clear();cur=null;showCard('PLEASE STAND BY','FRANK IS FIXING THE TAPE','')}
-vid.addEventListener('ended',()=>{if(vod){toast('That\'s the end. Back to live TV in a moment.');setTimeout(()=>vod&&exitDemand(),4000);return}if(cur&&cur.kind!=='card'){const n=nextShow();showCard('EVIL FRANK TV','WE\'LL BE RIGHT BACK. PROBABLY.','UP NEXT '+hm(n.at)+' · '+n.title)}});
+vid.addEventListener('ended',()=>{if(vod){if(odQ.i+1<odQ.list.length){toast('Up next: '+odQ.list[odQ.i+1].t);setTimeout(()=>vod&&odStep(1),1500);return}toast('That\'s the end of the list. Pick something else below.');stopDemand();return}if(cur&&cur.kind!=='card'){const n=nextShow();showCard('EVIL FRANK TV','WE\'LL BE RIGHT BACK. PROBABLY.','UP NEXT '+hm(n.at)+' · '+n.title)}});
 vid.addEventListener('playing',hideCard);
 
 async function tick(){
-  if(!power||vod)return;
+  if(!power||vod||odmode)return;
   const c=CH[ci],t=viewTime();
   if(!pausedAt){
     if(!isReady(c)){if(!waiting){waiting=true;if(!cur)showCard('EVIL FRANK TV','TUNING '+chNum(c)+' '+nm(c).toUpperCase()+'…','FRANK IS ADJUSTING THE ANTENNA');
@@ -321,7 +322,7 @@ const ICON={pause:'<path d="M8 5v14M16 5v14"/>',play:'<path d="M7 5l12 7-12 7z" 
 function setPower(on){power=on;$('power').hidden=on;
   if(on)tune(ci,true);else{loadTok++;vid.pause();vid.removeAttribute('src');vid.load();cur=null;stopScan();renderNow();$('bug').textContent='';document.title=TITLE;renderSide();renderOnNow()}}
 const list=()=>favOnly&&favs.size?CH.filter(c=>favs.has(c.k)):CH;
-function tune(i,keep){if(vod){vod=null;$('odBar').hidden=true}if(!power){power=true;$('power').hidden=true}
+function tune(i,keep){if(odmode)setOdMode(false);if(vod){vod=null;$('odBar').hidden=true}if(!power){power=true;$('power').hidden=true}
   i=mod(i,CH.length);if(i!==ci)lastCi=ci;ci=i;store.set('ci',ci);const c=CH[ci];
   try{history.replaceState(null,'','#ch'+c.n)}catch{}
   if(!keep){delay=0;pausedAt=0;setPauseIcon()}
@@ -332,7 +333,7 @@ function step(d){const L=list(),pos=L.indexOf(CH[ci]),nx=L[mod((pos<0?0:pos)+d,L
 function tuneNum(n){const i=CH.findIndex(c=>c.n===n);if(i>=0)tune(i);else toast('Channel '+n+' — no signal')}
 function setPauseIcon(){$('pauseIc').innerHTML=pausedAt?ICON.play:ICON.pause;$('pauseBtn').setAttribute('aria-label',pausedAt?'Play':'Pause')}
 function togglePause(){if(vod){vid.paused?vid.play().catch(()=>{}):vid.pause();return}if(!power)return setPower(true);vcrUntil=Date.now()+3000;if(pausedAt){delay+=Date.now()-pausedAt;pausedAt=0;vid.play().catch(()=>{})}else{pausedAt=Date.now();vid.pause()}setPauseIcon()}
-function goLive(){if(vod)return exitDemand();if(!power)return setPower(true);delay=0;pausedAt=0;setPauseIcon();cur=null;loadTok++;tick()}
+function goLive(){if(odmode)return exitOd();if(vod)return exitDemand();if(!power)return setPower(true);delay=0;pausedAt=0;setPauseIcon();cur=null;loadTok++;tick()}
 function shift(ms){if(vod){vid.currentTime=Math.max(0,vid.currentTime+ms/1000);return}if(!power)return;vcrUntil=Date.now()+2500;delay=Math.max(0,delay-ms);
   if(!pausedAt&&cur&&cur.kind!=='card'){const t=viewTime();if(t>=cur.t0&&t<cur.t1){vid.currentTime=(t-cur.t0)/1000+(cur.off||0);lastSeek=Date.now()}else cur=null}tick()}
 function setVol(v){vol=Math.min(1,Math.max(0,v));vid.volume=vol;$('vol').value=vol;store.set('vol',vol);if(muted)toggleMute()}
@@ -390,7 +391,7 @@ window.addEventListener('hashchange',()=>{const i=CH.findIndex(c=>'ch'+c.n===loc
 // ================= tabs =================
 function tab(n){for(const t of ['Guide','Sched','Lib','Demand','Set']){$('s'+t).hidden=t!==n;$('t'+t).classList.toggle('on',t===n);$('t'+t).setAttribute('aria-selected',String(t===n))}
   if(n==='Sched')renderSched();if(n==='Lib')renderLib();if(n==='Demand')renderDemand();if(n==='Guide')renderGuide();if(n==='Set')renderSet()}
-$('tGuide').onclick=()=>tab('Guide');$('tSched').onclick=()=>tab('Sched');$('tLib').onclick=()=>tab('Lib');$('tDemand').onclick=()=>tab('Demand');$('odNav').onclick=()=>{tab('Demand');$('tDemand').scrollIntoView({behavior:'smooth',block:'start'})};$('tSet').onclick=()=>tab('Set');
+$('tGuide').onclick=()=>tab('Guide');$('tSched').onclick=()=>tab('Sched');$('tLib').onclick=()=>tab('Lib');$('tDemand').onclick=()=>tab('Demand');$('odNav').onclick=()=>{odmode?exitOd():setOdMode(true)};$('tSet').onclick=()=>tab('Set');
 
 // ================= guide =================
 const U=5*60e3,COLS=36;
@@ -544,15 +545,15 @@ function setHero(k,r){heroItem=r;const c=ALL.find(x=>x.k===k);
   $('odHeroK').textContent=c?nm(c):'';$('odHeroT').textContent=r.t;$('odHeroS').textContent=(r.len>0?dur(r.len)+' · ':'')+num(r.dl)+' views'}
 $('odHeroPlay').onclick=()=>heroItem&&playDemand(heroItem);
 $('odRand').onclick=()=>{const ks=Object.keys(odRowData).filter(k=>odRowData[k].length);if(!ks.length)return toast('Still loading the shelves');
-  const k=ks[Math.random()*ks.length|0],rows=odRowData[k];const r=rows[Math.random()*rows.length|0];setHero(k,r);playDemand(r)};
+  const k=ks[Math.random()*ks.length|0],rows=odRowData[k];const r=rows[Math.random()*rows.length|0];setHero(k,r);playDemand(r,rows,rows.indexOf(r))};
 $('odChips').onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;odGroup=b.dataset.g;$('odQ').value='';showHome()};
 $('odRows').addEventListener('click',e=>{
   const n=e.target.closest('.odnav');if(n){const t=n.parentNode.querySelector('.odtrack');t.scrollBy({left:(n.classList.contains('l')?-1:1)*t.clientWidth*.85,behavior:'smooth'});return}
   const o=e.target.closest('[data-open]');if(o)return openChannel(o.dataset.open);
-  const c=e.target.closest('[data-rk]');if(c){const r=(odRowData[c.dataset.rk]||[])[+c.dataset.ri];playDemand(r)}});
+  const c=e.target.closest('[data-rk]');if(c){const L=odRowData[c.dataset.rk]||[],r=L[+c.dataset.ri];playDemand(r,L,+c.dataset.ri)}});
 async function openChannel(k){
   odMode='grid';odOpen=true;odK=k;$('odHome').hidden=true;$('odView').hidden=false;$('odFilter').value='';
-  const c=ALL.find(x=>x.k===k);$('odTitle').textContent=c?nm(c):k;$('odInfo').textContent='Loading…';$('odGrid').innerHTML='';
+  const c=ALL.find(x=>x.k===k);$('odViewTitle').textContent=c?nm(c):k;$('odInfo').textContent='Loading…';$('odGrid').innerHTML='';
   if(!odRowData[k]){const sec=document.createElement('section');sec.dataset.k=k;sec.innerHTML='<div class="odtrack"></div>';await fillRow(sec)}
   odRows=(odRowData[k]||[]).slice();applyGrid()}
 function applyGrid(){
@@ -566,13 +567,13 @@ function drawDemand(){
     (odRows.length>odShown?'<button class="odmore" id="odMore">Show more ('+(odRows.length-odShown).toLocaleString()+' left)</button>':'');
   if(!odRows.length&&odMode==='search')$('odGrid').innerHTML='<p class="muted">Nothing found. Try other words.</p>'}
 $('odGrid').onclick=e=>{const m=e.target.closest('#odMore');if(m){odShown+=60;drawDemand();return}
-  const b=e.target.closest('[data-od]');if(b)playDemand(odRows[+b.dataset.od])};
+  const b=e.target.closest('[data-od]');if(b)playDemand(odRows[+b.dataset.od],odRows,+b.dataset.od)};
 $('odBackBtn').onclick=()=>{odOpen=false;$('odQ').value='';showHome()};
 $('odSort').onchange=()=>{if(odMode==='grid')applyGrid();else{odRows.sort(ODSORT[$('odSort').value][1]);odShown=60;drawDemand()}};
 let odT;$('odFilter').oninput=()=>{clearTimeout(odT);odT=setTimeout(()=>{if(odMode==='grid')applyGrid()},200)};
 async function odSearch(){
   const q=$('odQ').value.trim();if(q.length<2)return toast('Type something to search for');odMode='search';odOpen=true;const my=++odSearching;
-  $('odHome').hidden=true;$('odView').hidden=false;$('odTitle').textContent='Search: '+q;
+  $('odHome').hidden=true;$('odView').hidden=false;$('odViewTitle').textContent='Search: '+q;
   $('odInfo').textContent='Searching archive.org for "'+q+'"…';$('odGrid').innerHTML='';
   try{const safe=q.replace(/["\\()\[\]{}:^~*?]/g,' ').trim();
     const r=await ia('https://archive.org/advancedsearch.php?q='+encodeURIComponent('mediatype:movies AND ('+safe+')')+'&fl[]=identifier&fl[]=title&fl[]=downloads&sort[]=downloads+desc&rows=120&page=1&output=json',true);
@@ -581,21 +582,40 @@ async function odSearch(){
     odShown=60;$('odInfo').textContent=odRows.length+' results on archive.org for "'+q+'" (not limited to our channels). Pick one to play.';drawDemand()
   }catch{$('odInfo').textContent='Search failed. archive.org may be busy; try again.'}}
 $('odGo').onclick=odSearch;$('odQ').onkeydown=e=>{if(e.key==='Enter')odSearch()};
-async function playDemand(it){
-  if(!it)return;toast('Loading '+it.t+'…');let file=it.file,len=it.len;
+async function playDemand(it,list,i){
+  if(!it)return;setOdMode(true);if(list){odQ={list,i:i??list.indexOf(it)}}else odQ={list:[it],i:0};toast('Loading '+it.t+'…');let file=it.file,len=it.len;
   if(!file){let m;try{m=await meta(it.id,true)}catch{return toast('archive.org did not answer. Try again.')}
     if(!m||m.x||!m.e)return toast('That one has no playable video');file=m.e[0][0];len=m.e[0][1]}
   scanning();vod={id:it.id,title:it.t,url:dl(it.id,file),len};cur={kind:'vod',id:it.id,title:it.t,url:vod.url,c:CH[ci]};
   if(!power){power=true;$('power').hidden=true}
   loadTok++;hideCard();noise();vid.src=vod.url;vid.muted=muted;
   vid.onloadedmetadata=()=>{vid.play().catch(()=>{})};
-  vid.onerror=()=>{if(!vod)return;toast('That tape would not play. Back to live TV.');exitDemand()};
+  vid.onerror=()=>{if(!vod)return;toast('That tape would not play.'+(odQ.i+1<odQ.list.length?' Trying the next one.':''));if(odQ.i+1<odQ.list.length)odStep(1);else stopDemand()};
   $('odBar').hidden=false;$('odTitle').textContent=it.t;$('bug').textContent='ON DEMAND';document.title=it.t+' · On Demand · Evil Frank TV';
   $('osd').innerHTML='ON DEMAND<small>'+esc(it.t)+'</small>';$('osd').classList.add('show');clearTimeout(osdT);osdT=setTimeout(()=>$('osd').classList.remove('show'),4500);
   renderNow();renderSide();$('box').scrollIntoView({behavior:'smooth',block:'center'})}
+
+function odStep(d){if(!vod)return;const j=odQ.i+d;if(j<0||j>=odQ.list.length)return toast(d>0?'That was the last tape in this list':'This is the first tape in this list');playDemand(odQ.list[j],odQ.list,j)}
+$('odPrev').onclick=()=>{if(vid.currentTime>5)vid.currentTime=0;else odStep(-1)};$('odNext').onclick=()=>odStep(1);
+$('odRew').onclick=()=>shift(-10000);$('odFwd').onclick=()=>shift(10000);
+let odSeeking=false;$('odSeek').oninput=()=>{odSeeking=true;if(vid.duration>0)$('odTime').textContent=fmtT(vid.duration*$('odSeek').value/1000)};
+$('odSeek').onchange=()=>{if(vid.duration>0)vid.currentTime=vid.duration*$('odSeek').value/1000;odSeeking=false};
+const fmtT=t=>{t=Math.max(0,Math.floor(t||0));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),sec=t%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(sec).padStart(2,'0')};
+vid.addEventListener('timeupdate',()=>{if(!vod||odSeeking||!(vid.duration>0))return;$('odSeek').value=Math.round(vid.currentTime/vid.duration*1000);$('odTime').textContent=fmtT(vid.currentTime)+' / '+fmtT(vid.duration)});
+
+// ---- On Demand mode: its own player page, with the cable parts (channel list, guide, channel buttons) hidden ----
+let odmode=false;
+function odIdle(){vid.pause();vid.removeAttribute('src');vid.load();cur=null;$('power').hidden=true;$('bug').textContent='ON DEMAND';document.title='On Demand · Evil Frank TV';showCard('ON DEMAND','PICK ANYTHING BELOW','')}
+function setOdMode(on){
+  if(odmode===on)return;odmode=on;document.body.classList.toggle('odmode',on);
+  $('odNav').textContent=on?'◀ BACK TO CABLE':'▶ ON DEMAND';$('odBack').textContent='Back to cable';
+  if(on){closeSide();stopScan();loadTok++;if(!vod)odIdle();tab('Demand');window.scrollTo({top:0})}
+  else{hideCard();$('power').hidden=power;$('bug').textContent='';document.title=TITLE}}
+function exitOd(){vod=null;$('odBar').hidden=true;vid.onerror=null;vid.onloadedmetadata=null;loadTok++;cur=null;setOdMode(false);if(power)tune(ci,true);else{vid.pause();vid.removeAttribute('src');vid.load()}}
+function stopDemand(){vod=null;$('odBar').hidden=true;vid.onerror=null;vid.onloadedmetadata=null;loadTok++;odIdle()}
 function scanning(){stopScan()}
-function exitDemand(){if(!vod)return;vod=null;$('odBar').hidden=true;cur=null;loadTok++;vid.onerror=null;vid.onloadedmetadata=null;tune(ci,true)}
-$('odBack').onclick=exitDemand;
+function exitDemand(){if(!vod)return;exitOd()}
+$('odBack').onclick=exitOd;
 
 // ================= settings =================
 function renderSet(){$('exportBtn').hidden=exact;
@@ -705,7 +725,7 @@ applyTheme();
 // ================= Netflix-style intro =================
 const TITLE='Evil Frank TV · 24/7 cable from forgotten VHS tapes';
 function startIntro(mode){
-  const go=()=>{if(mode==='od'){tab('Demand');setTimeout(()=>$('sDemand').scrollIntoView({behavior:'smooth',block:'start'}),100)}else setPower(true)};
+  const go=()=>{if(mode==='od')setOdMode(true);else setPower(true)};
   const I=$('intro'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   try{sessionStorage.setItem('eftv_intro','1')}catch{}
   if(reduce){I.hidden=true;go();return}

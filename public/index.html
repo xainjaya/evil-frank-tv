@@ -23,9 +23,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=32">
+<link rel="stylesheet" href="assets/styles.css?v=34">
 <script src="assets/engine.js?v=25" defer></script>
-<script src="assets/app.js?v=32" defer></script>
+<script src="assets/app.js?v=34" defer></script>
 </head>
 <body>
 <noscript><p style="padding:20px;text-align:center">Evil Frank TV needs JavaScript turned on to tune in.</p></noscript>
@@ -81,7 +81,9 @@
         <div class="ov bug" id="bug"></div>
         <div class="power" id="power"><div><strong>EVIL FRANK<b>TV</b></strong><span class="pbtn">▶ Press play</span><p>92 channels of forgotten tapes. Frank already pressed record.</p></div></div>
       </div>
-      <div class="odbar" id="odBar" hidden><span>▶ ON DEMAND</span><b id="odTitle"></b><button id="odBack">Back to live TV</button></div>
+      <div class="odbar" id="odBar" hidden><span>▶ ON DEMAND</span><b id="odTitle"></b>
+        <div class="odctl"><button id="odPrev" title="Previous tape">⏮</button><button id="odRew" title="Back 10 seconds">−10s</button><button id="odFwd" title="Forward 10 seconds">+10s</button><button id="odNext" title="Next tape">⏭</button><input type="range" id="odSeek" min="0" max="1000" value="0" aria-label="Seek"><span id="odTime">0:00</span></div>
+        <button id="odBack">Back to live TV</button></div>
       <div class="bar" id="bar">
         <button class="ic" id="chDown" title="Channel down (↓)" aria-label="Channel down"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
         <button class="chlbl" id="chLbl" title="Channel guide">CH --</button>
@@ -174,7 +176,7 @@
             <div id="odRows"></div>
           </div>
           <div id="odView" hidden>
-            <div class="tools"><button id="odBackBtn">‹ Back</button><h3 class="odtitle" id="odTitle"></h3>
+            <div class="tools"><button id="odBackBtn">‹ Back</button><h3 class="odtitle" id="odViewTitle"></h3>
               <select id="odSort" aria-label="Sort by"></select>
               <input type="search" class="grow" id="odFilter" placeholder="Filter" aria-label="Filter"></div>
             <p class="muted" id="odInfo"></p>

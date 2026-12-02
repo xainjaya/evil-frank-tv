@@ -7,8 +7,8 @@
  },
  "vhs": "(vhs OR \"tv rip\" OR tvrip OR broadcast OR \"off air\" OR \"off-air\" OR \"recorded from tv\" OR 1980s OR 1990s OR 2000s OR 80s OR 90s)",
  "groups": [
+  "Evil Frank's Favorites",
   "Frankmas",
-  "Cult Corner",
   "Cartoons & Kids",
   "Anime & Japan",
   "Music",
@@ -18,11 +18,31 @@
   "Classic TV",
   "Movies",
   "World TV",
+  "Movie Genres",
+  "Video Games",
+  "Cartoon Corner",
+  "Random Countries",
+  "War & History",
   "Home & Hobbies",
   "Games & Tech",
   "Random"
  ],
  "channels": [
+  {
+   "n": 1,
+   "k": "favmov",
+   "name": "Frank's Favorite Movies",
+   "fx": "Evil Frank's Favorite Movies",
+   "group": "Evil Frank's Favorites",
+   "desc": "Frank's all-time favorites, straight from his Letterboxd: The Dirties, Nirvanna, Get Out, Spider-Verse, Nosferatu and more. Plays whichever of them the archive has.",
+   "q": "(identifier:the-dirties* OR identifier:thedirties* OR title:\"the dirties\" OR title:\"nirvanna the band the show the movie\" OR title:\"nirvanna the movie\" OR (title:\"The Dirties\" AND year:2013) OR (title:\"Nirvanna the Band the Show the Movie\" AND year:2025) OR (title:\"Lilo & Stitch\" AND year:2002) OR (title:\"Oppenheimer\" AND year:2023) OR (title:\"Patch Adams\" AND year:1998) OR (title:\"Nathan for You: Finding Frances\" AND year:2017) OR (title:\"Dead Poets Society\" AND year:1989) OR (title:\"The Odyssey\" AND year:2026) OR (title:\"Scary Movie\" AND year:2026) OR (title:\"Get Out\" AND year:2017) OR (title:\"The SpongeBob SquarePants Movie\" AND year:2004) OR (title:\"Mr. Bean: Funeral\" AND year:2015) OR (title:\"Bean\" AND year:1997) OR (title:\"Weapons\" AND year:2025) OR (title:\"Mr. Bean's Holiday\" AND year:2007) OR (title:\"Mickey 17\" AND year:2025) OR (title:\"Sonic the Hedgehog 3\" AND year:2024) OR (title:\"Spider-Man: Across the Spider-Verse\" AND year:2023) OR (title:\"Hundreds of Beavers\" AND year:2022) OR (title:\"Coraline\" AND year:2009) OR (title:\"Spider-Man: Into the Spider-Verse\" AND year:2018) OR (title:\"Ponyo\" AND year:2008) OR (title:\"Baby Driver\" AND year:2017) OR (title:\"Nightcrawler\" AND year:2014) OR (title:\"The Dark Knight\" AND year:2008) OR (title:\"Nope\" AND year:2022) OR (title:\"The Matrix\" AND year:1999) OR (title:\"The Batman\" AND year:2022) OR (title:\"Austin Powers: International Man of Mystery\" AND year:1997) OR (title:\"The Super Mario Bros. Movie\" AND year:2023) OR (title:\"Joker\" AND year:2019) OR (title:\"WALL-E\" AND year:2008) OR (title:\"Edward Scissorhands\" AND year:1990) OR (title:\"Drive\" AND year:2011) OR (title:\"Donnie Darko\" AND year:2001) OR (title:\"Eternal Sunshine of the Spotless Mind\" AND year:2004) OR (title:\"Sonic the Hedgehog 2\" AND year:2022) OR (title:\"Scott Pilgrim vs. the World\" AND year:2010) OR (title:\"Backrooms\" AND year:2026) OR (title:\"Resident Evil\" AND year:2026) OR (title:\"The Amazing Digital Circus: The Last Act\" AND year:2026) OR (title:\"The SpongeBob Movie: Search for SquarePants\" AND year:2025) OR (title:\"Wallace & Gromit: The Curse of the Were-Rabbit\" AND year:2005) OR (title:\"Pearl\" AND year:2022) OR (title:\"Interstellar\" AND year:2014) OR (title:\"Good Time\" AND year:2017) OR (title:\"Deadpool\" AND year:2016) OR (title:\"Good Burger\" AND year:1997) OR (title:\"Good Burger 2\" AND year:2023) OR (title:\"Toy Story 2\" AND year:1999) OR (title:\"Big Hero 6\" AND year:2014) OR (title:\"Minions\" AND year:2015) OR (title:\"Requiem for a Dream\" AND year:2000) OR (title:\"Forrest Gump\" AND year:1994) OR (title:\"Minions: The Rise of Gru\" AND year:2022) OR (title:\"Dumb and Dumber\" AND year:1994) OR (title:\"The French Dispatch of the Liberty, Kansas Evening Sun\" AND year:2021) OR (title:\"American Psycho\" AND year:2000) OR (title:\"Willy's Wonderland\" AND year:2021) OR (title:\"Keanu\" AND year:2016) OR (title:\"Porco Rosso\" AND year:1992) OR (title:\"Parasite\" AND year:2019) OR (title:\"Blade Runner 2049\" AND year:2017) OR (title:\"Finding Nemo\" AND year:2003) OR (title:\"Bullet Train\" AND year:2022) OR (title:\"Uncut Gems\" AND year:2019) OR (title:\"Pizza Movie\" AND year:2026) OR (title:\"Bring Her Back\" AND year:2025) OR (title:\"Alien\" AND year:1979) OR (title:\"The Long Walk\" AND year:2025) OR (title:\"A Matter of Loaf and Death\" AND year:2008))",
+   "slot": 120,
+   "max": 240,
+   "minLen": 3000,
+   "minViews": 0,
+   "generic": true,
+   "share": true
+  },
   {
    "n": 2,
    "k": "xmas",
@@ -88,7 +108,7 @@
    "k": "ntbts",
    "name": "Nirvanna the Band the Show",
    "fx": "Nirvanna the Band the Frank Show",
-   "group": "Cult Corner",
+   "group": "Evil Frank's Favorites",
    "desc": "Matt and Jay's quest to play the Rivoli: episodes, the original web series, extras and Q&As.",
    "q": "(identifier:ntbts* OR identifier:nirvanna* OR identifier:nirvana-the-band* OR title:\"nirvanna the band\" OR title:\"nirvana the band\" OR identifier:matt-and-jay* OR identifier:no-apologies-nirvanna*)",
    "minViews": 0,
@@ -100,7 +120,7 @@
    "k": "mj",
    "name": "Matt Johnson Presents",
    "fx": "Matt Johnson Presents (Frank Cut)",
-   "group": "Cult Corner",
+   "group": "Evil Frank's Favorites",
    "desc": "Matt Johnson, the director: The Dirties, Operation Avalanche, BlackBerry, interviews, plus mockumentaries and found footage in his spirit.",
    "q": "(identifier:the-dirties* OR identifier:operation-avalanche* OR identifier:black-berry* OR identifier:blackberry* OR identifier:jay-baruchel* OR identifier:matt-johnson-you-made-it-weird* OR (title:\"matt johnson\" AND (blackberry OR dirties OR avalanche OR director OR nirvanna)) OR ((mockumentary OR \"found footage\" OR \"faux documentary\") AND collection:feature_films))",
    "minViews": 0,
@@ -644,7 +664,8 @@
    "fx": "Court Terror",
    "group": "True Crime & Docs",
    "desc": "Trials, true stories and daytime court.",
-   "q": "(\"court tv\" OR \"judge judy\" OR \"peoples court\" OR \"judge joe brown\" OR \"famous trials\" OR \"trial coverage\" OR \"simpson trial\" OR \"american justice\") AND $VHS"
+   "q": "(\"court tv\" OR \"judge judy\" OR \"peoples court\" OR \"judge joe brown\" OR \"famous trials\" OR \"trial coverage\" OR \"simpson trial\" OR \"american justice\") AND $VHS",
+   "war": true
   },
   {
    "n": 71,
@@ -662,7 +683,8 @@
    "fx": "Unsolved Franksteries",
    "group": "True Crime & Docs",
    "desc": "Missing people, cold cases and the strange.",
-   "q": "(\"unsolved mysteries\" OR \"americas most wanted\" OR \"crimewatch\" OR \"rescue 911\" OR \"missing persons\" OR \"cold case files\") AND $VHS"
+   "q": "(\"unsolved mysteries\" OR \"americas most wanted\" OR \"crimewatch\" OR \"rescue 911\" OR \"missing persons\" OR \"cold case files\") AND $VHS",
+   "war": true
   },
   {
    "n": 73,
@@ -689,7 +711,8 @@
    "fx": "Disgustery Channel",
    "group": "True Crime & Docs",
    "desc": "Shark Week, MythBusters and big documentaries.",
-   "q": "(\"discovery channel\" OR \"shark week\" OR \"mythbusters\" OR \"nova\" OR \"how its made\" OR \"mega structures\" OR \"mighty ships\" OR \"cool stuff\" OR \"discovery\") AND $VHS"
+   "q": "(\"discovery channel\" OR \"shark week\" OR \"mythbusters\" OR \"nova\" OR \"how its made\" OR \"mega structures\" OR \"mighty ships\" OR \"cool stuff\" OR \"discovery\") AND $VHS",
+   "war": true
   },
   {
    "n": 76,
@@ -698,7 +721,8 @@
    "fx": "The Misery Channel",
    "group": "True Crime & Docs",
    "desc": "Wars, ancients and mega disasters.",
-   "q": "(\"history channel\" OR \"the history channel\" OR \"mega disasters\" OR \"modern marvels\" OR \"ancient mysteries\" OR \"ww2\" OR \"world war ii\" OR \"history of\") AND $VHS"
+   "q": "(\"history channel\" OR \"the history channel\" OR \"mega disasters\" OR \"modern marvels\" OR \"ancient mysteries\" OR \"ww2\" OR \"world war ii\" OR \"history of\") AND $VHS",
+   "war": true
   },
   {
    "n": 77,
@@ -707,7 +731,8 @@
    "fx": "Nasty Geographic",
    "group": "True Crime & Docs",
    "desc": "Wildlife, expeditions and Animal Planet-style nature.",
-   "q": "(\"national geographic\" OR \"nat geo\" OR \"wild kingdom\" OR \"jacques cousteau\" OR \"attenborough\" OR \"animal planet\" OR \"crocodile hunter\" OR \"wildlife\") AND $VHS"
+   "q": "(\"national geographic\" OR \"nat geo\" OR \"wild kingdom\" OR \"jacques cousteau\" OR \"attenborough\" OR \"animal planet\" OR \"crocodile hunter\" OR \"wildlife\") AND $VHS",
+   "war": true
   },
   {
    "n": 78,
@@ -716,7 +741,8 @@
    "fx": "A&Eeek",
    "group": "True Crime & Docs",
    "desc": "Biography, City Confidential, Mystery!",
-   "q": "(\"a&e\" OR \"biography\" OR \"arts and entertainment\" OR \"mystery!\" OR \"city confidential\" OR \"american justice\" OR \"arts & entertainment\") AND $VHS"
+   "q": "(\"a&e\" OR \"biography\" OR \"arts and entertainment\" OR \"mystery!\" OR \"city confidential\" OR \"american justice\" OR \"arts & entertainment\") AND $VHS",
+   "war": true
   },
   {
    "n": 79,
@@ -1153,11 +1179,25 @@
    "generic": true
   },
   {
+   "n": 125,
+   "k": "sesame",
+   "name": "Classic Sesame Street",
+   "fx": "Classic Sesame Streetwise",
+   "group": "Evil Frank's Favorites",
+   "desc": "The old episodes only: Sesame Street from 1969 to the early 90s.",
+   "q": "(title:\"sesame street\" OR identifier:sesame*) AND year:[1969 TO 1992]",
+   "minViews": 0,
+   "minLen": 600,
+   "slot": 60,
+   "max": 120,
+   "share": true
+  },
+  {
    "n": 127,
    "k": "primeanim",
    "name": "Primetime Animation",
    "fx": "Primetime Toon Terror",
-   "group": "Cartoons & Kids",
+   "group": "Cartoon Corner",
    "desc": "Family Guy, South Park, Futurama, King of the Hill, Beavis and Butt-Head.",
    "q": "(\"family guy\" OR \"south park\" OR futurama OR \"king of the hill\" OR \"beavis and butt-head\" OR daria OR \"aeon flux\" OR \"the critic\" OR \"dr katz\" OR \"mission hill\") AND (episode OR season OR \"tv rip\" OR vhs OR broadcast)"
   },
@@ -1166,7 +1206,7 @@
    "k": "sponge",
    "name": "SpongeBob SquarePants",
    "fx": "SpongeBob SquareFrank",
-   "group": "Cartoons & Kids",
+   "group": "Evil Frank's Favorites",
    "desc": "Bikini Bottom, all day. Every episode we can find.",
    "q": "(spongebob OR \"sponge bob\") AND (episode OR season OR \"tv rip\" OR nickelodeon OR vhs OR broadcast OR \"full episode\")"
   },
@@ -1175,7 +1215,7 @@
    "k": "simpsons",
    "name": "The Simpsons",
    "fx": "The Simpfranks",
-   "group": "Cartoons & Kids",
+   "group": "Cartoon Corner",
    "desc": "Springfield on tape.",
    "q": "\"the simpsons\" AND (episode OR season OR \"tv rip\" OR broadcast OR vhs OR fox)"
   },
@@ -1259,7 +1299,8 @@
    "fx": "Motor Trenchcoat",
    "group": "Home & Hobbies",
    "desc": "Car shows, Top Gear and garage TV.",
-   "q": "(\"motor trend\" OR \"top gear\" OR \"car and driver\" OR \"speedvision\" OR \"junkyard\" OR \"monster garage\" OR \"overhaulin\" OR \"car show\") AND $VHS"
+   "q": "(\"motor trend\" OR \"top gear\" OR \"car and driver\" OR \"speedvision\" OR \"monster garage\" OR \"overhaulin\" OR \"car show\" OR \"car review\" OR \"car restoration\") AND $VHS",
+   "must": "\\b(car|cars|truck|trucks|motor|auto|automotive|racing|garage|top gear|engine|restor\\w*|drive|driving|speed\\w*|overhaul\\w*|junk\\w*|mechanic\\w*|hot rod|muscle)\\b"
   },
   {
    "n": 139,
@@ -1365,13 +1406,76 @@
    "q": "(collection:computerchronicles OR \"screen savers\" OR techtv OR \"call for help\")"
   },
   {
+   "n": 153,
+   "k": "ps",
+   "name": "PlayStation",
+   "fx": "PlayStationary",
+   "group": "Video Games",
+   "desc": "PlayStation Underground, demo discs and Sony-era game TV.",
+   "q": "(\"playstation\" OR \"ps1\" OR \"psx\" OR \"playstation underground\" OR \"official playstation magazine\" OR \"sony playstation\" OR \"ps2\" OR \"psone\" OR \"demo disc\") AND $VHS"
+  },
+  {
+   "n": 154,
+   "k": "n64",
+   "name": "Nintendo 64",
+   "fx": "Nintendo Sixty-Fear",
+   "group": "Video Games",
+   "desc": "N64 tapes, Nintendo Power videos and Spaceworld.",
+   "q": "(\"nintendo 64\" OR \"n64\" OR \"nintendo power\" OR \"nintendo spaceworld\" OR \"super mario 64\" OR \"ocarina of time\" OR \"goldeneye\" OR \"nintendo ultra 64\") AND $VHS"
+  },
+  {
+   "n": 155,
+   "k": "snes",
+   "name": "NES & Super Nintendo",
+   "fx": "Super Nin-Terror",
+   "group": "Video Games",
+   "desc": "8-bit and 16-bit Nintendo promos, shows and tapes.",
+   "q": "(\"nes\" OR \"super nintendo\" OR \"snes\" OR \"famicom\" OR \"nintendo entertainment system\" OR \"super famicom\" OR \"nintendo fun club\" OR \"game boy\" OR \"virtual boy\") AND $VHS"
+  },
+  {
+   "n": 156,
+   "k": "sega",
+   "name": "Sega Channel",
+   "fx": "Sega Chanel of Doom",
+   "group": "Video Games",
+   "desc": "Genesis, Saturn, Dreamcast and Sonic.",
+   "q": "(\"sega\" OR \"genesis\" OR \"dreamcast\" OR \"sega saturn\" OR \"sonic the hedgehog\" OR \"master system\" OR \"game gear\" OR \"sega cd\" OR \"sega channel\") AND $VHS"
+  },
+  {
+   "n": 157,
+   "k": "xbox",
+   "name": "Xbox, GameCube & Wii",
+   "fx": "Xbox Fox",
+   "group": "Video Games",
+   "desc": "Xbox, GameCube and Wii era tapes and shows.",
+   "q": "(\"xbox\" OR \"gamecube\" OR \"nintendo wii\" OR \"xbox 360\" OR \"halo\" OR \"sega xbox\" OR \"nintendo ds\" OR \"psp\") AND $VHS"
+  },
+  {
+   "n": 158,
+   "k": "arcade",
+   "name": "Arcades & Pinball",
+   "fx": "Arcade of Doom",
+   "group": "Video Games",
+   "desc": "Arcade cabinets, pinball and the golden age.",
+   "q": "(\"arcade\" OR \"pinball\" OR \"arcade game\" OR \"starcade\" OR \"golden age of arcades\" OR \"pac-man\" OR \"donkey kong\" OR \"street fighter\" OR \"mortal kombat\") AND $VHS"
+  },
+  {
+   "n": 159,
+   "k": "pcgame",
+   "name": "PC Gaming",
+   "fx": "Pixel Gaming Frank",
+   "group": "Video Games",
+   "desc": "Doom, Quake, Warcraft and PC game TV.",
+   "q": "(\"pc gaming\" OR \"doom\" OR \"quake\" OR \"warcraft\" OR \"starcraft\" OR \"diablo\" OR \"pc gamer\" OR \"computer gaming\" OR \"sierra\" OR \"lucasarts\" OR \"myst\") AND $VHS"
+  },
+  {
    "n": 160,
    "k": "rand",
    "name": "Random TV",
    "fx": "Random Frank",
    "group": "Random",
    "desc": "Whatever fell out of the tape bin.",
-   "q": "(\"recorded from tv\" OR \"taped off tv\" OR \"recorded off tv\" OR \"off-air recording\" OR \"tv recording\" OR \"vhs recording\") AND (\"1980s\" OR \"1990s\" OR \"2000s\" OR \"80s\" OR \"90s\")",
+   "q": "(\"recorded from tv\" OR \"taped off tv\" OR \"recorded off tv\" OR \"off-air recording\" OR \"tv recording\" OR \"vhs recording\" OR \"off air\") AND $VHS",
    "generic": true
   },
   {
@@ -1448,8 +1552,7 @@
    "fx": "Flemishdog Frequency",
    "group": "Random",
    "desc": "Off-air tapes of Australian and Japanese TV, 1970s-90s.",
-   "q": "collection:flemishdog",
-   "minViews": 0
+   "q": "collection:flemishdog"
   },
   {
    "n": 169,
@@ -1458,8 +1561,67 @@
    "fx": "George's Retro Hell",
    "group": "Random",
    "desc": "A fan-run retro TV channel on tape.",
-   "q": "(collection:georgesretrochannel OR collection:smokesvhsdvrcollection OR collection:nostalgia-vhs-91)",
+   "q": "(collection:georgesretrochannel OR collection:smokesvhsdvrcollection OR collection:nostalgia-vhs-91)"
+  },
+  {
+   "n": 170,
+   "k": "gamedoc",
+   "name": "Video Game Documentaries",
+   "fx": "Pixel Documentaries",
+   "group": "Video Games",
+   "desc": "Docs on gaming history, dev stories and arcade culture.",
+   "q": "(\"video game\" OR \"video games\" OR \"videogame\" OR \"gaming\" OR \"nintendo\" OR \"atari\" OR \"sega\" OR \"arcade\" OR \"esports\" OR \"speedrunning\") AND (\"documentary\" OR \"history\" OR \"interview\" OR \"making of\" OR \"behind the scenes\") AND mediatype:movies",
+   "minLen": 900
+  },
+  {
+   "n": 171,
+   "k": "valve",
+   "name": "Valve Software",
+   "fx": "Valve Software (Evil Edition)",
+   "group": "Evil Frank's Favorites",
+   "desc": "Half-Life, Portal, Team Fortress, Left 4 Dead, Counter-Strike and the company behind them.",
+   "q": "(\"valve\" OR \"valve software\" OR \"half-life\" OR \"half life\" OR \"half-life 2\" OR \"portal 2\" OR \"team fortress\" OR \"left 4 dead\" OR \"counter-strike\" OR \"gabe newell\" OR \"dota 2\" OR \"source filmmaker\" OR \"steam dev days\" OR \"black mesa\" OR \"meet the heavy\" OR \"meet the spy\" OR \"meet the sniper\" OR \"meet the medic\" OR \"meet the pyro\" OR \"meet the scout\" OR \"meet the engineer\" OR \"meet the soldier\" OR \"meet the demoman\") AND mediatype:movies",
+   "minLen": 60,
    "minViews": 0
+  },
+  {
+   "n": 172,
+   "k": "gamemag",
+   "name": "Game Magazine TV",
+   "fx": "GamePro Tv-Frank",
+   "group": "Video Games",
+   "desc": "GamePro, EGM, Video Power and game-review TV.",
+   "q": "(\"gamepro\" OR \"video power\" OR \"game over\" OR \"electronic gaming monthly\" OR \"nick arcade\" OR \"ultimate gamer\" OR \"game on\" OR \"gaming magazine\" OR \"video game show\" OR \"gamers\") AND $VHS"
+  },
+  {
+   "n": 173,
+   "k": "atari",
+   "name": "Atari & Retro Computers",
+   "fx": "Atari Hardy",
+   "group": "Video Games",
+   "desc": "Atari, Commodore, Amiga and the home-computer boom.",
+   "q": "(\"atari\" OR \"commodore\" OR \"amiga\" OR \"zx spectrum\" OR \"apple ii\" OR \"tandy\" OR \"intellivision\" OR \"colecovision\" OR \"vic-20\" OR \"c64\" OR \"msx\") AND $VHS"
+  },
+  {
+   "n": 174,
+   "k": "esports",
+   "name": "Esports & Tournaments",
+   "fx": "Esports of Doom",
+   "group": "Video Games",
+   "desc": "Tournaments, quake finals and competitive gaming.",
+   "q": "(\"esports\" OR \"tournament\" OR \"starcraft\" OR \"quake\" OR \"cpl\" OR \"mlg\" OR \"evo\" OR \"fighting game\" OR \"street fighter\" OR \"smash bros\" OR \"lan party\") AND $VHS",
+   "must": "game|gaming|esport|quake|starcraft|smash|street fighter|lan party|cpl|mlg|evo\\b|fighting"
+  },
+  {
+   "n": 176,
+   "k": "kojima",
+   "name": "Hideo Kojima",
+   "fx": "Hideo Kojima Productions (Evil Edition)",
+   "group": "Evil Frank's Favorites",
+   "desc": "Metal Gear, Snatcher, Policenauts, Death Stranding and the mind of Hideo Kojima: documentaries, interviews and cutscene films.",
+   "q": "(\"hideo kojima\" OR \"kojima productions\" OR \"metal gear solid\" OR \"metal gear\" OR \"death stranding\" OR \"policenauts\" OR \"snatcher\" OR \"zone of the enders\" OR \"boktai\" OR \"silent hills\" OR \"kojima\") AND mediatype:movies",
+   "minViews": 0,
+   "minLen": 120
   },
   {
    "n": 200,
@@ -1604,7 +1766,8 @@
    "desc": "Battles, bombers and brothers in arms.",
    "q": "collection:feature_films AND (war OR wwii OR \"world war\" OR battle OR army OR navy OR soldier)",
    "slot": 120,
-   "max": 200
+   "max": 200,
+   "war": true
   },
   {
    "n": 213,
@@ -1670,7 +1833,8 @@
    "desc": "Feature-length documentaries.",
    "q": "collection:feature_films AND (documentary OR documentaries)",
    "slot": 90,
-   "max": 200
+   "max": 200,
+   "war": true
   },
   {
    "n": 219,
@@ -1693,6 +1857,306 @@
    "q": "(\"national film board\" OR nfb OR \"canadian film\" OR \"canadian movie\" OR cronenberg OR \"canadian cinema\") AND mediatype:movies",
    "slot": 90,
    "max": 200
+  },
+  {
+   "n": 221,
+   "k": "romance",
+   "name": "Romance Movies",
+   "fx": "Romance Is Dead",
+   "group": "Movie Genres",
+   "desc": "Love stories, romcoms and weepies.",
+   "q": "(\"romance\" OR \"romantic comedy\" OR \"love story\" OR \"romantic drama\" OR \"melodrama\" OR \"weepie\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 222,
+   "k": "thriller",
+   "name": "Thrillers & Suspense",
+   "fx": "Thrill Kill Theatre",
+   "group": "Movie Genres",
+   "desc": "Hitchcock-style suspense and edge-of-your-seat thrillers.",
+   "q": "(\"thriller\" OR \"suspense\" OR \"psychological thriller\" OR \"hitchcock\" OR \"whodunit\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 223,
+   "k": "fantasy",
+   "name": "Fantasy & Sword and Sorcery",
+   "fx": "Frankasy",
+   "group": "Movie Genres",
+   "desc": "Wizards, dragons, harryhausen and quests.",
+   "q": "(\"fantasy\" OR \"sword and sorcery\" OR \"harryhausen\" OR \"wizard\" OR \"dragon\" OR \"fairy tale\" OR \"sinbad\" OR \"arabian nights\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 224,
+   "k": "creature",
+   "name": "Creature Features",
+   "fx": "Creature Feature Frank",
+   "group": "Movie Genres",
+   "desc": "Giant monsters, atomic mutants and 50s invaders.",
+   "q": "(\"creature feature\" OR \"giant monster\" OR \"atomic monster\" OR \"killer plant\" OR \"sea monster\" OR \"radioactive\" OR \"mutant\" OR \"monster movie\" OR \"alien invasion\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 225,
+   "k": "disaster",
+   "name": "Disaster Movies",
+   "fx": "Disaster Movie Dread",
+   "group": "Movie Genres",
+   "desc": "Earthquakes, sinking ships and flaming towers.",
+   "q": "(\"disaster movie\" OR \"earthquake\" OR \"tidal wave\" OR \"volcano\" OR \"poseidon adventure\" OR \"towering inferno\" OR \"airport 1975\" OR \"meteor\" OR \"tornado\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 226,
+   "k": "sportsmov",
+   "name": "Sports Movies",
+   "fx": "Sports Movie Slaughter",
+   "group": "Movie Genres",
+   "desc": "Underdogs, champions and training montages.",
+   "q": "(\"sports movie\" OR \"boxing film\" OR \"baseball movie\" OR \"football movie\" OR \"basketball movie\" OR \"rocky\" OR \"karate kid\" OR \"underdog\" OR \"hockey movie\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 227,
+   "k": "teenmov",
+   "name": "Teen Movies",
+   "fx": "Teen Movie Terror",
+   "group": "Movie Genres",
+   "desc": "High school, prom and spring break.",
+   "q": "(\"teen movie\" OR \"high school\" OR \"coming of age\" OR \"teen comedy\" OR \"prom\" OR \"spring break\" OR \"summer camp\" OR \"teenage\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 228,
+   "k": "biopic",
+   "name": "Biopics & True Stories",
+   "fx": "True Story Theater",
+   "group": "Movie Genres",
+   "desc": "Real lives on the big screen.",
+   "q": "(\"biopic\" OR \"biography\" OR \"life story\" OR \"true story\" OR \"based on a true story\" OR \"the story of\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 229,
+   "k": "gangster",
+   "name": "Gangster & Heist",
+   "fx": "Mob Frank",
+   "group": "Movie Genres",
+   "desc": "Mobsters, heists and crime capers.",
+   "q": "(\"gangster\" OR \"heist\" OR \"mafia\" OR \"mobster\" OR \"bank robbery\" OR \"crime caper\" OR \"godfather\" OR \"scarface\" OR \"prohibition\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 230,
+   "k": "zombie",
+   "name": "Zombie Movies",
+   "fx": "Zombie Zone",
+   "group": "Movie Genres",
+   "desc": "The dead walk. A lot.",
+   "q": "(\"zombie\" OR \"living dead\" OR \"undead\" OR \"walking dead\" OR \"night of the living dead\" OR \"dead alive\" OR \"flesh eaters\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 231,
+   "k": "slasher",
+   "name": "Slashers & Splatter",
+   "fx": "Slasher Station",
+   "group": "Movie Genres",
+   "desc": "Masked killers and final girls.",
+   "q": "(\"slasher\" OR \"halloween\" OR \"friday the 13th\" OR \"psycho\" OR \"maniac\" OR \"stalker\" OR \"killer\" OR \"splatter\" OR \"nightmare on elm\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 232,
+   "k": "vampire",
+   "name": "Vampires, Werewolves & Gothic",
+   "fx": "Gothic Frank",
+   "group": "Movie Genres",
+   "desc": "Dracula, Frankenstein and every moonlit monster.",
+   "q": "(\"vampire\" OR \"dracula\" OR \"nosferatu\" OR \"werewolf\" OR \"frankenstein\" OR \"gothic horror\" OR \"hammer horror\" OR \"mummy\" OR \"wolf man\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 233,
+   "k": "epic",
+   "name": "Epics & Sword-and-Sandal",
+   "fx": "Epic Frank",
+   "group": "Movie Genres",
+   "desc": "Gladiators, Hercules and biblical spectaculars.",
+   "q": "(\"sword and sandal\" OR \"peplum\" OR \"gladiator\" OR \"biblical epic\" OR \"ben hur\" OR \"roman epic\" OR \"hercules\" OR \"maciste\" OR \"spartacus\" OR \"cleopatra\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 234,
+   "k": "spy",
+   "name": "Spy Movies",
+   "fx": "Spy Frank",
+   "group": "Movie Genres",
+   "desc": "Secret agents and eurospy capers.",
+   "q": "(\"spy\" OR \"espionage\" OR \"james bond\" OR \"secret agent\" OR \"eurospy\" OR \"cold war thriller\" OR \"agent 007\" OR \"matt helm\" OR \"derek flint\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 235,
+   "k": "hero",
+   "name": "Superhero Movies",
+   "fx": "Superhero Scream",
+   "group": "Movie Genres",
+   "desc": "Capes, cowls and serial heroes.",
+   "q": "(\"superhero\" OR \"batman\" OR \"superman\" OR \"captain america\" OR \"spider-man\" OR \"captain marvel\" OR \"flash gordon\" OR \"green hornet\" OR \"the shadow\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 236,
+   "k": "buddy",
+   "name": "Road & Buddy Movies",
+   "fx": "Road Movie Rot",
+   "group": "Movie Genres",
+   "desc": "Road trips, odd couples and buddy comedies.",
+   "q": "(\"road movie\" OR \"buddy comedy\" OR \"road trip\" OR \"cross country\" OR \"odd couple\" OR \"buddy film\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 237,
+   "k": "legal",
+   "name": "Courtroom Dramas",
+   "fx": "Courtroom Chaos",
+   "group": "Movie Genres",
+   "desc": "Trials, lawyers and verdicts.",
+   "q": "(\"courtroom drama\" OR \"legal drama\" OR \"trial\" OR \"12 angry men\" OR \"lawyer\" OR \"verdict\" OR \"judge\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 238,
+   "k": "blax",
+   "name": "Blaxploitation & Black Cinema",
+   "fx": "Blaxploitation Blast",
+   "group": "Movie Genres",
+   "desc": "Shaft, Foxy Brown, Dolemite and classic Black cinema.",
+   "q": "(\"blaxploitation\" OR \"shaft\" OR \"foxy brown\" OR \"dolemite\" OR \"coffy\" OR \"black cinema\" OR \"race film\" OR \"oscar micheaux\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 239,
+   "k": "giallo",
+   "name": "Giallo & Euro Cult",
+   "fx": "Giallo Gallery",
+   "group": "Movie Genres",
+   "desc": "Italian horror, Euro cult and drive-in weirdness.",
+   "q": "(\"giallo\" OR \"italian horror\" OR \"euro cult\" OR \"eurotrash\" OR \"argento\" OR \"bava\" OR \"jess franco\" OR \"naschy\" OR \"spaghetti horror\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 240,
+   "k": "slap",
+   "name": "Slapstick & Screwball",
+   "fx": "Slapstick Slaughter",
+   "group": "Movie Genres",
+   "desc": "Stooges, Marx Brothers, Keystone and screwball classics.",
+   "q": "(\"slapstick\" OR \"screwball comedy\" OR \"three stooges\" OR \"marx brothers\" OR \"abbott and costello\" OR \"laurel and hardy\" OR \"keystone\" OR \"buster keaton\" OR \"harold lloyd\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 241,
+   "k": "apoc",
+   "name": "Post-Apocalyptic & Dystopian",
+   "fx": "Wasteland Frank",
+   "group": "Movie Genres",
+   "desc": "Nuclear wastelands, dystopias and survivors.",
+   "q": "(\"post apocalyptic\" OR \"mad max\" OR \"wasteland\" OR \"nuclear war\" OR \"dystopian\" OR \"survivors\" OR \"the day after\" OR \"last man on earth\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 242,
+   "k": "cultcin",
+   "name": "Cult Cinema & Midnight Movies",
+   "fx": "Midnight Movie Mayhem",
+   "group": "Movie Genres",
+   "desc": "Troma, Ed Wood and midnight-movie weirdness.",
+   "q": "(\"cult film\" OR \"midnight movie\" OR \"rocky horror\" OR \"cult classic\" OR \"troma\" OR \"ed wood\" OR \"plan 9\" OR \"so bad its good\" OR \"exploitation\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200,
+   "minLen": 3000
+  },
+  {
+   "n": 243,
+   "k": "techdoc",
+   "name": "Tech & Internet Documentaries",
+   "fx": "Dial-Up Docs",
+   "group": "Movie Genres",
+   "desc": "Hackers, the early internet and the dot-com boom.",
+   "q": "(\"hackers\" OR \"internet history\" OR \"dot com\" OR \"silicon valley\" OR \"computer history\" OR \"bbs documentary\" OR \"the internet\" OR \"cyberpunk documentary\") AND mediatype:movies",
+   "minLen": 1200,
+   "slot": 60,
+   "max": 200
+  },
+  {
+   "n": 244,
+   "k": "musdoc",
+   "name": "Music Documentaries",
+   "fx": "Rockumentary Rot",
+   "group": "Movie Genres",
+   "desc": "Concert films and band documentaries.",
+   "q": "(\"rockumentary\" OR \"music documentary\" OR \"concert film\" OR \"band documentary\" OR \"history of rock\" OR \"the last waltz\" OR \"woodstock\" OR \"stop making sense\") AND mediatype:movies",
+   "minLen": 1500,
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 245,
+   "k": "dvdx",
+   "name": "DVD Extras & Behind the Scenes",
+   "fx": "Bonus Disc Brain",
+   "group": "Movie Genres",
+   "desc": "Making-of featurettes, behind-the-scenes and bonus-disc extras.",
+   "q": "(\"behind the scenes\" OR \"making of\" OR \"special features\" OR \"dvd extras\" OR \"bonus features\" OR \"featurette\" OR \"bonus disc\" OR \"audio commentary\" OR \"deleted scenes\") AND mediatype:movies",
+   "minLen": 300,
+   "slot": 30,
+   "max": 90
   },
   {
    "n": 300,
@@ -1799,7 +2263,7 @@
    "k": "heman",
    "name": "80s Action Cartoons",
    "fx": "He-Frank & Friends",
-   "group": "Cartoons & Kids",
+   "group": "Cartoon Corner",
    "desc": "Transformers, He-Man, ThunderCats, G.I. Joe, Ninja Turtles.",
    "q": "(transformers OR \"he-man\" OR \"g.i. joe\" OR thundercats OR \"ninja turtles\" OR voltron OR \"masters of the universe\" OR ghostbusters OR \"inspector gadget\" OR \"m.a.s.k.\" OR \"centurions\") AND (episode OR cartoon OR \"tv rip\" OR vhs)"
   },
@@ -1808,7 +2272,7 @@
    "k": "shonen",
    "name": "Shonen Anime",
    "fx": "Shonen Slaughter",
-   "group": "Anime & Japan",
+   "group": "Cartoon Corner",
    "desc": "Dragon Ball, Naruto, One Piece and the big battle series.",
    "q": "(\"dragon ball\" OR naruto OR bleach OR \"one piece\" OR \"yu yu hakusho\" OR \"rurouni kenshin\" OR \"hunter x hunter\" OR \"fullmetal alchemist\") AND (episode OR \"tv rip\" OR vhs OR broadcast OR toonami)"
   },
@@ -1817,7 +2281,7 @@
    "k": "pokemon",
    "name": "Pokemon & Digimon",
    "fx": "Pokefrank",
-   "group": "Anime & Japan",
+   "group": "Cartoon Corner",
    "desc": "Monsters, trainers and card battles.",
    "q": "(pokemon OR digimon OR \"yu-gi-oh\" OR beyblade OR \"cardcaptors\" OR \"monster rancher\") AND (episode OR \"tv rip\" OR vhs OR broadcast)"
   },
@@ -1826,7 +2290,7 @@
    "k": "scooby",
    "name": "Scooby-Doo",
    "fx": "Scooby-Doom",
-   "group": "Cartoons & Kids",
+   "group": "Cartoon Corner",
    "desc": "Meddling kids, masked villains.",
    "q": "(\"scooby-doo\" OR \"scooby doo\" OR \"scooby doo where are you\" OR \"new scooby-doo\") AND (episode OR cartoon OR \"tv rip\" OR vhs)"
   },
@@ -1835,7 +2299,7 @@
    "k": "comics",
    "name": "Peanuts, Garfield & Comics",
    "fx": "Garfield Gets Grim",
-   "group": "Cartoons & Kids",
+   "group": "Cartoon Corner",
    "desc": "Comic-strip cartoons and specials.",
    "q": "(peanuts OR garfield OR \"charlie brown\" OR heathcliff OR \"archie\" OR \"dennis the menace\" OR \"bloom county\" OR \"calvin and hobbes\") AND (episode OR special OR cartoon) AND $VHS"
   },
@@ -1844,7 +2308,7 @@
    "k": "muppet",
    "name": "The Muppets",
    "fx": "The Muppet Massacre",
-   "group": "Cartoons & Kids",
+   "group": "Cartoon Corner",
    "desc": "Muppets, Fraggles and Jim Henson.",
    "q": "(muppet OR muppets OR \"fraggle rock\" OR \"jim henson\" OR \"dark crystal\" OR \"the storyteller\") AND $VHS"
   },
@@ -1865,15 +2329,6 @@
    "group": "Sports",
    "desc": "Kentucky Derby, Triple Crown and the track.",
    "q": "(\"horse racing\" OR \"kentucky derby\" OR \"triple crown\" OR preakness OR belmont OR \"breeders cup\") AND $VHS"
-  },
-  {
-   "n": 408,
-   "k": "parade",
-   "name": "Parades & Pageants",
-   "fx": "Parade of Horrors",
-   "group": "Random",
-   "desc": "Rose Parade, Thanksgiving parades and marching bands.",
-   "q": "(parade OR \"rose parade\" OR \"thanksgiving parade\" OR \"marching band\" OR pageant) AND $VHS"
   },
   {
    "n": 409,
@@ -2031,13 +2486,607 @@
    "max": 200
   },
   {
-   "n": 460,
-   "k": "tvguide",
-   "name": "TV Guide & Prevue",
-   "fx": "Prevue of Doom",
+   "n": 470,
+   "k": "brazil",
+   "name": "Brazilian TV",
+   "fx": "Brazil-Nuts TV",
+   "group": "Random Countries",
+   "desc": "Novelas, Globo, Xuxa and Brazilian broadcasts.",
+   "q": "(\"tv globo\" OR \"rede globo\" OR \"brazilian tv\" OR \"televisao brasileira\" OR \"novela\" OR \"xuxa\" OR \"sbt\" OR \"tv manchete\" OR \"programa do\" OR \"brasil\") AND $VHS"
+  },
+  {
+   "n": 471,
+   "k": "portugal",
+   "name": "Portuguese TV",
+   "fx": "Portugal-Lost TV",
+   "group": "Random Countries",
+   "desc": "RTP and Portuguese television.",
+   "q": "(\"rtp\" OR \"portuguese tv\" OR \"televisao portuguesa\" OR \"sic portugal\" OR \"tvi portugal\" OR \"portugal tv\") AND $VHS"
+  },
+  {
+   "n": 472,
+   "k": "spain",
+   "name": "Spanish TV",
+   "fx": "Spain-Sick TV",
+   "group": "Random Countries",
+   "desc": "TVE, Antena 3 and Spanish television.",
+   "q": "(\"tve\" OR \"television espanola\" OR \"antena 3\" OR \"telecinco\" OR \"spanish tv\" OR \"españa tv\" OR \"television española\" OR \"uno dos tres\" OR \"un dos tres\") AND $VHS"
+  },
+  {
+   "n": 473,
+   "k": "greece",
+   "name": "Greek TV",
+   "fx": "Greek Freak TV",
+   "group": "Random Countries",
+   "desc": "ERT and Greek broadcasts.",
+   "q": "(\"greek tv\" OR \"ert greece\" OR \"greek television\" OR \"ellinikes tainies\" OR \"greek movie\" OR \"antenna greece\" OR \"mega channel greece\") AND $VHS"
+  },
+  {
+   "n": 474,
+   "k": "poland",
+   "name": "Polish TV",
+   "fx": "Polish Ghoul TV",
+   "group": "Random Countries",
+   "desc": "TVP and Polish television.",
+   "q": "(\"polish tv\" OR \"tvp\" OR \"telewizja polska\" OR \"polskie\" OR \"polish television\" OR \"dobranocka\") AND $VHS"
+  },
+  {
+   "n": 475,
+   "k": "israel",
+   "name": "Israeli TV",
+   "fx": "Israel-Evil TV",
+   "group": "Random Countries",
+   "desc": "Israeli broadcasts and Hebrew TV.",
+   "q": "(\"israeli tv\" OR \"hebrew tv\" OR \"israel television\" OR \"channel 1 israel\" OR \"israeli broadcast\" OR \"kan 11\") AND $VHS"
+  },
+  {
+   "n": 476,
+   "k": "phil",
+   "name": "Philippine TV",
+   "fx": "Pinoy Phantom TV",
+   "group": "Random Countries",
+   "desc": "Pinoy TV: ABS-CBN, GMA and old favourites.",
+   "q": "(\"abs-cbn\" OR \"gma network\" OR \"filipino tv\" OR \"pinoy\" OR \"philippine tv\" OR \"tagalog tv\" OR \"tagalog movie\") AND $VHS"
+  },
+  {
+   "n": 477,
+   "k": "pak",
+   "name": "Pakistani TV",
+   "fx": "Pakistan-Scary TV",
+   "group": "Random Countries",
+   "desc": "PTV dramas and Urdu television.",
+   "q": "(\"ptv\" OR \"pakistani tv\" OR \"urdu drama\" OR \"pakistan television\" OR \"urdu tv\" OR \"pakistani drama\") AND $VHS"
+  },
+  {
+   "n": 478,
+   "k": "iran",
+   "name": "Persian TV",
+   "fx": "Persian Panic TV",
+   "group": "Random Countries",
+   "desc": "Iranian and Persian-language broadcasts.",
+   "q": "(\"persian tv\" OR \"iranian tv\" OR \"farsi tv\" OR \"irib\" OR \"persian television\" OR \"iranian television\") AND $VHS"
+  },
+  {
+   "n": 479,
+   "k": "viet",
+   "name": "Vietnamese TV",
+   "fx": "Viet-Fright TV",
+   "group": "Random Countries",
+   "desc": "Vietnamese television and variety.",
+   "q": "(\"vietnamese tv\" OR \"vtv\" OR \"vietnamese television\" OR \"vietnam tv\" OR \"paris by night\") AND $VHS"
+  },
+  {
+   "n": 480,
+   "k": "ireland",
+   "name": "Irish TV",
+   "fx": "Irish Wake TV",
+   "group": "Random Countries",
+   "desc": "RTE and Irish broadcasts.",
+   "q": "(\"rte\" OR \"irish tv\" OR \"irish television\" OR \"telefis eireann\" OR \"rte one\" OR \"irish broadcast\") AND $VHS"
+  },
+  {
+   "n": 481,
+   "k": "nz",
+   "name": "New Zealand TV",
+   "fx": "Kiwi Kreep TV",
+   "group": "Random Countries",
+   "desc": "TVNZ and Kiwi television.",
+   "q": "(\"tvnz\" OR \"new zealand tv\" OR \"nz television\" OR \"new zealand television\" OR \"kiwi tv\" OR \"tv one new zealand\") AND $VHS"
+  },
+  {
+   "n": 482,
+   "k": "sa",
+   "name": "South African TV",
+   "fx": "Springbok Spook TV",
+   "group": "Random Countries",
+   "desc": "SABC and South African television.",
+   "q": "(\"sabc\" OR \"south african tv\" OR \"south african television\" OR \"tv1 sabc\" OR \"afrikaans tv\" OR \"springbok\") AND $VHS"
+  },
+  {
+   "n": 483,
+   "k": "nolly",
+   "name": "Nollywood",
+   "fx": "Nolly-Wood",
+   "group": "Random Countries",
+   "desc": "Nigerian movies and TV.",
+   "q": "(\"nollywood\" OR \"nigerian movie\" OR \"nigerian tv\" OR \"ghanaian movie\" OR \"african movie\" OR \"naija\") AND $VHS"
+  },
+  {
+   "n": 484,
+   "k": "thai",
+   "name": "Thai TV",
+   "fx": "Thai Terror TV",
+   "group": "Random Countries",
+   "desc": "Thai television and lakorn.",
+   "q": "(\"thai tv\" OR \"thai television\" OR \"lakorn\" OR \"thai drama\" OR \"thai movie\" OR \"channel 7 thailand\") AND $VHS"
+  },
+  {
+   "n": 485,
+   "k": "czech",
+   "name": "Czech, Slovak & Hungarian TV",
+   "fx": "Czech Please TV",
+   "group": "Random Countries",
+   "desc": "Czechoslovak and Hungarian broadcasts.",
+   "q": "(\"czech tv\" OR \"ceskoslovenska televize\" OR \"czechoslovak\" OR \"hungarian tv\" OR \"magyar televizio\" OR \"slovak tv\" OR \"pohadka\" OR \"ceska televize\") AND $VHS"
+  },
+  {
+   "n": 486,
+   "k": "arg",
+   "name": "Argentine TV",
+   "fx": "Argentine Anguish TV",
+   "group": "Random Countries",
+   "desc": "Argentine and Southern Cone television.",
+   "q": "(\"argentine tv\" OR \"television argentina\" OR \"argentina tv\" OR \"telefe\" OR \"canal 13 argentina\" OR \"chilean tv\" OR \"uruguayan tv\") AND $VHS"
+  },
+  {
+   "n": 487,
+   "k": "cuba",
+   "name": "Cuban & Caribbean TV",
+   "fx": "Cuban Crisis TV",
+   "group": "Random Countries",
+   "desc": "Cuban, Puerto Rican and Caribbean broadcasts.",
+   "q": "(\"cuban tv\" OR \"television cubana\" OR \"cubavision\" OR \"puerto rican tv\" OR \"dominican tv\" OR \"caribbean tv\" OR \"jamaican tv\" OR \"trinidad tv\") AND $VHS"
+  },
+  {
+   "n": 490,
+   "k": "warfoot",
+   "name": "War Footage",
+   "fx": "War Footage Of Frank",
+   "group": "War & History",
+   "desc": "Combat film, gun-camera footage and wartime film from every era.",
+   "q": "(\"combat footage\" OR \"war footage\" OR \"combat camera\" OR \"gun camera\" OR \"battle footage\" OR \"frontline footage\" OR \"wartime film\" OR \"army film\" OR \"war film footage\" OR \"combat film\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 491,
+   "k": "newsreel",
+   "name": "Newsreels",
+   "fx": "Newsreel Nightmares",
+   "group": "War & History",
+   "desc": "Movietone, Pathe, Universal and other old newsreels.",
+   "q": "(\"newsreel\" OR \"movietone\" OR \"pathe news\" OR \"universal newsreel\" OR \"british pathe\" OR \"news of the day\" OR \"march of time\" OR \"cinejournal\") AND mediatype:movies",
+   "war": true,
+   "slot": 30,
+   "max": 60
+  },
+  {
+   "n": 492,
+   "k": "vietnam",
+   "name": "Vietnam War Era",
+   "fx": "Vietnam Flashback TV",
+   "group": "War & History",
+   "desc": "Vietnam War reports, documentaries and 60s-70s coverage.",
+   "q": "(\"vietnam war\" OR \"vietnam\" OR \"tet offensive\" OR \"saigon\" OR \"khe sanh\" OR \"apocalypse now\" OR \"hearts and minds\") AND (\"documentary\" OR \"news\" OR \"report\" OR \"footage\" OR \"broadcast\" OR \"cbs\" OR \"nbc\" OR \"abc\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 493,
+   "k": "coldwar",
+   "name": "Cold War & Civil Defense",
+   "fx": "Duck and Cover Channel",
+   "group": "War & History",
+   "desc": "Duck-and-cover, fallout shelters, atomic tests and Cold War propaganda films.",
+   "q": "(\"cold war\" OR \"civil defense\" OR \"duck and cover\" OR \"fallout shelter\" OR \"atomic bomb\" OR \"atomic test\" OR \"nuclear test\" OR \"red scare\" OR \"iron curtain\" OR \"cuban missile crisis\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 494,
+   "k": "ww1",
+   "name": "World War I & Early 1900s",
+   "fx": "Great War Theatre",
+   "group": "War & History",
+   "desc": "Footage and documentaries from 1900 to 1930.",
+   "q": "(\"world war i\" OR \"world war one\" OR \"ww1\" OR \"the great war\" OR \"1914\" OR \"1918\" OR \"western front\" OR \"trench warfare\" OR \"edwardian\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 495,
+   "k": "gulf",
+   "name": "Gulf War & 90s News",
+   "fx": "Desert Storm Replay",
+   "group": "War & History",
+   "desc": "Gulf War coverage, 90s news specials and wall-to-wall broadcasts.",
+   "q": "(\"gulf war\" OR \"desert storm\" OR \"operation desert\" OR \"cnn gulf\" OR \"kuwait\" OR \"persian gulf war\" OR \"baghdad\") AND $VHS",
+   "war": true
+  },
+  {
+   "n": 496,
+   "k": "mil",
+   "name": "Military Training Films",
+   "fx": "Boot Camp Channel",
+   "group": "War & History",
+   "desc": "Army, Navy and Air Force training and information films.",
+   "q": "(\"training film\" OR \"army training\" OR \"navy training\" OR \"air force film\" OR \"us army film\" OR \"military training\" OR \"information film\" OR \"armed forces\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 497,
+   "k": "civil",
+   "name": "Civil Rights & 1960s",
+   "fx": "Sixties Syndrome",
+   "group": "War & History",
+   "desc": "Civil rights, protests, the space race and 60s America.",
+   "q": "(\"civil rights\" OR \"march on washington\" OR \"selma\" OR \"freedom riders\" OR \"1960s protest\" OR \"woodstock\" OR \"kennedy assassination\" OR \"moon landing\" OR \"civil rights movement\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 498,
+   "k": "ancient",
+   "name": "Ancient & Medieval History",
+   "fx": "Ye Olde Misery Channel",
+   "group": "War & History",
+   "desc": "Rome, Egypt, Vikings, knights and the dark ages.",
+   "q": "(\"ancient rome\" OR \"ancient egypt\" OR \"ancient greece\" OR \"vikings\" OR \"medieval\" OR \"knights\" OR \"crusades\" OR \"pyramids\" OR \"roman empire\" OR \"dark ages\" OR \"middle ages\") AND (\"documentary\" OR \"history\" OR \"series\" OR \"episode\" OR \"film\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 499,
+   "k": "ww2doc",
+   "name": "World War II Documentaries",
+   "fx": "Second Helping of War",
+   "group": "War & History",
+   "desc": "Documentary series and specials about WWII.",
+   "q": "(\"world war ii\" OR \"ww2\" OR \"wwii\" OR \"second world war\" OR \"world at war\" OR \"victory at sea\" OR \"band of brothers\" OR \"d-day\" OR \"pearl harbor\" OR \"battle of britain\" OR \"battle of midway\") AND (\"documentary\" OR \"series\" OR \"episode\" OR \"history channel\" OR \"special\") AND mediatype:movies",
+   "war": true
+  },
+  {
+   "n": 501,
+   "k": "prelinger",
+   "name": "Classroom & Ephemeral Films",
+   "fx": "Detention Hall Films",
+   "group": "War & History",
+   "desc": "Prelinger Archives: classroom, industrial and social-guidance films, 1930s-70s.",
+   "q": "collection:prelinger",
+   "slot": 30,
+   "max": 60,
+   "war": true
+  },
+  {
+   "n": 502,
+   "k": "driver",
+   "name": "Driver's Ed & Safety Films",
+   "fx": "Scared Straight Theatre",
+   "group": "War & History",
+   "desc": "Driver's ed, safety scares and public service films.",
+   "q": "(\"driver's ed\" OR \"drivers ed\" OR \"driver education\" OR \"safety film\" OR \"traffic safety\" OR \"highway safety\" OR \"scared straight\" OR \"mechanized death\" OR \"public service film\" OR \"social guidance\") AND mediatype:movies",
+   "slot": 30,
+   "max": 60
+  },
+  {
+   "n": 510,
+   "k": "magic",
+   "name": "Magic & Circus",
+   "fx": "Magic Circus of Doom",
    "group": "Random",
-   "desc": "The scrolling guide channel, plus TV Guide specials.",
-   "q": "(\"tv guide\" OR \"prevue\" OR \"prevue channel\" OR \"tv listings\" OR \"tv guide channel\" OR \"guide channel\") AND $VHS"
+   "desc": "Magicians, circuses, sideshows and variety acts.",
+   "q": "(\"magic show\" OR \"magician\" OR \"david copperfield\" OR \"penn and teller\" OR \"houdini\" OR \"circus\" OR \"ringling\" OR \"sideshow\" OR \"ventriloquist\" OR \"illusionist\") AND $VHS"
+  },
+  {
+   "n": 511,
+   "k": "ufo",
+   "name": "Paranormal & UFOs",
+   "fx": "Paranormal Frank",
+   "group": "True Crime & Docs",
+   "desc": "UFOs, Bigfoot, ghosts and strange-but-true TV.",
+   "q": "(\"ufo\" OR \"bigfoot\" OR \"sasquatch\" OR \"ghost hunters\" OR \"paranormal\" OR \"psychic\" OR \"in search of\" OR \"loch ness\" OR \"alien abduction\" OR \"haunted\" OR \"strange universe\" OR \"sightings\" OR \"weird tv\") AND $VHS"
+  },
+  {
+   "n": 512,
+   "k": "nature",
+   "name": "Nature & Wildlife",
+   "fx": "Nature Is Frank",
+   "group": "True Crime & Docs",
+   "desc": "Wildlife documentaries and animal TV.",
+   "q": "(\"nature documentary\" OR \"wildlife\" OR \"national geographic\" OR \"nova\" OR \"animal planet\" OR \"cousteau\" OR \"david attenborough\" OR \"planet earth\" OR \"marine life\" OR \"safari\" OR \"wild kingdom\" OR \"crocodile hunter\" OR \"jeff corwin\") AND $VHS"
+  },
+  {
+   "n": 513,
+   "k": "daytime",
+   "name": "Daytime Talk",
+   "fx": "Daytime Dread",
+   "group": "Doctors & Drama",
+   "desc": "Donahue, Oprah, Geraldo, Jerry Springer and other daytime talk.",
+   "q": "(\"donahue\" OR \"oprah\" OR \"geraldo\" OR \"jerry springer\" OR \"ricki lake\" OR \"sally jessy\" OR \"maury\" OR \"montel\" OR \"jenny jones\" OR \"phil donahue\" OR \"rosie\") AND $VHS"
+  },
+  {
+   "n": 514,
+   "k": "monster",
+   "name": "Monster Trucks & Demolition",
+   "fx": "Demolition Dread",
+   "group": "Sports",
+   "desc": "Monster jam, demolition derbies, tractor pulls and truck rallies.",
+   "q": "(\"monster truck\" OR \"monster jam\" OR \"demolition derby\" OR \"tractor pull\" OR \"truck pull\" OR \"big foot truck\" OR \"mud bogging\" OR \"destruction derby\") AND $VHS",
+   "must": "monster|demolition|derby|tractor|truck|pull|bogging"
+  },
+  {
+   "n": 520,
+   "k": "punk",
+   "name": "Punk & Hardcore TV",
+   "fx": "Punk Rot TV",
+   "group": "Music",
+   "desc": "Punk, hardcore and DIY shows.",
+   "q": "(\"punk rock\" OR \"hardcore punk\" OR \"ramones\" OR \"sex pistols\" OR \"dead kennedys\" OR \"circle jerks\" OR \"black flag\" OR \"punk concert\" OR \"dk punk\" OR \"ska punk\") AND $VHS"
+  },
+  {
+   "n": 521,
+   "k": "rave",
+   "name": "Rave & Electronic",
+   "fx": "Rave Grave",
+   "group": "Music",
+   "desc": "Raves, techno, house and DJ sets.",
+   "q": "(\"rave\" OR \"techno\" OR \"house music\" OR \"dj set\" OR \"trance\" OR \"electronic music\" OR \"dance music\" OR \"mixmag\" OR \"ministry of sound\") AND $VHS"
+  },
+  {
+   "n": 522,
+   "k": "blues",
+   "name": "Blues, Folk & Bluegrass",
+   "fx": "Bluegrass of Doom",
+   "group": "Music",
+   "desc": "Blues legends, folk festivals and bluegrass.",
+   "q": "(\"blues\" OR \"bluegrass\" OR \"folk music\" OR \"newport folk\" OR \"delta blues\" OR \"muddy waters\" OR \"bb king\" OR \"woody guthrie\" OR \"folk festival\") AND $VHS"
+  },
+  {
+   "n": 523,
+   "k": "newwave",
+   "name": "80s New Wave & Synthpop",
+   "fx": "New Wave Wake",
+   "group": "Music",
+   "desc": "Synths, eyeliner and new romantics.",
+   "q": "(\"new wave\" OR \"synthpop\" OR \"new romantic\" OR \"duran duran\" OR \"depeche mode\" OR \"the cure\" OR \"human league\" OR \"culture club\" OR \"a flock of seagulls\" OR \"new order\") AND $VHS"
+  },
+  {
+   "n": 524,
+   "k": "classicrock",
+   "name": "Classic Rock TV",
+   "fx": "Classic Rock Rot",
+   "group": "Music",
+   "desc": "Arena rock, album-oriented rock and classic concerts.",
+   "q": "(\"classic rock\" OR \"led zeppelin\" OR \"the who\" OR \"pink floyd\" OR \"rolling stones\" OR \"aerosmith\" OR \"ac/dc\" OR \"kiss\" OR \"queen\" OR \"grateful dead\" OR \"rock concert\") AND $VHS"
+  },
+  {
+   "n": 525,
+   "k": "pop",
+   "name": "Pop Princesses & Boy Bands",
+   "fx": "Boy Band Boo",
+   "group": "Music",
+   "desc": "Spice Girls, Backstreet Boys, NSYNC and Britney.",
+   "q": "(\"boy band\" OR \"backstreet boys\" OR \"nsync\" OR \"spice girls\" OR \"britney spears\" OR \"christina aguilera\" OR \"tgif\" OR \"new kids on the block\" OR \"pop star\" OR \"trl\") AND $VHS"
+  },
+  {
+   "n": 530,
+   "k": "looney",
+   "name": "Looney Tunes & Merrie Melodies",
+   "fx": "Loony Tombs",
+   "group": "Cartoon Corner",
+   "desc": "Bugs, Daffy, Porky and the Warner shorts.",
+   "q": "(\"looney tunes\" OR \"merrie melodies\" OR \"bugs bunny\" OR \"daffy duck\" OR \"porky pig\" OR \"road runner\" OR \"tweety\" OR \"sylvester\" OR \"warner bros cartoon\" OR \"foghorn leghorn\") AND $VHS"
+  },
+  {
+   "n": 531,
+   "k": "hanna",
+   "name": "Hanna-Barbera Hall",
+   "fx": "Hanna-Barberror",
+   "group": "Cartoon Corner",
+   "desc": "Flintstones, Jetsons, Yogi, Scooby and the HB universe.",
+   "q": "(\"hanna-barbera\" OR \"hanna barbera\" OR \"flintstones\" OR \"jetsons\" OR \"yogi bear\" OR \"huckleberry hound\" OR \"top cat\" OR \"wacky races\" OR \"space ghost\" OR \"captain caveman\" OR \"josie and the pussycats\" OR \"johnny quest\") AND $VHS"
+  },
+  {
+   "n": 532,
+   "k": "cartcart",
+   "name": "Cartoon Cartoons",
+   "fx": "Cartoon Cartoons of Doom",
+   "group": "Cartoon Corner",
+   "desc": "Dexter, Powerpuff, Johnny Bravo, Ed Edd n Eddy and the 90s Cartoon Cartoons.",
+   "q": "(\"dexters laboratory\" OR \"dexter's laboratory\" OR \"powerpuff girls\" OR \"johnny bravo\" OR \"ed edd n eddy\" OR \"courage the cowardly dog\" OR \"cow and chicken\" OR \"i am weasel\" OR \"samurai jack\" OR \"mike lu and og\" OR \"codename kids next door\" OR \"grim adventures\") AND $VHS"
+  },
+  {
+   "n": 533,
+   "k": "adultan",
+   "name": "Adult Animation",
+   "fx": "Adult Animation Abomination",
+   "group": "Cartoon Corner",
+   "desc": "Family Guy, Futurama, King of the Hill, Beavis and the rest.",
+   "q": "(\"family guy\" OR \"futurama\" OR \"king of the hill\" OR \"south park\" OR \"beavis and butt-head\" OR \"aeon flux\" OR \"daria\" OR \"duckman\" OR \"the critic\" OR \"dr katz\" OR \"home movies\" OR \"harvey birdman\" OR \"the tick\" OR \"mission hill\" OR \"clone high\") AND $VHS"
+  },
+  {
+   "n": 534,
+   "k": "toytoon",
+   "name": "80s Toy Cartoons",
+   "fx": "Toy Story of Terror",
+   "group": "Cartoon Corner",
+   "desc": "Transformers, G.I. Joe, ThunderCats and every toy-line cartoon.",
+   "q": "(\"transformers\" OR \"g.i. joe\" OR \"gi joe\" OR \"thundercats\" OR \"teenage mutant ninja turtles\" OR \"tmnt\" OR \"voltron\" OR \"visionaries\" OR \"m.a.s.k.\" OR \"centurions\" OR \"jem\" OR \"care bears\" OR \"smurfs\" OR \"real ghostbusters\" OR \"inspector gadget\" OR \"rainbow brite\" OR \"my little pony\" OR \"she-ra\") AND $VHS"
+  },
+  {
+   "n": 535,
+   "k": "disneytoon",
+   "name": "Disney Shorts & Classics",
+   "fx": "Dismay Shorts",
+   "group": "Cartoon Corner",
+   "desc": "Mickey, Donald, Goofy and Silly Symphonies.",
+   "q": "(\"mickey mouse\" OR \"donald duck\" OR \"goofy\" OR \"silly symphony\" OR \"disney short\" OR \"pluto\" OR \"disney cartoon\" OR \"walt disney presents\" OR \"disneyland\" OR \"mickey mouse club\") AND $VHS"
+  },
+  {
+   "n": 536,
+   "k": "herotoon",
+   "name": "Superhero Cartoons",
+   "fx": "Superhero Scream Toons",
+   "group": "Cartoon Corner",
+   "desc": "Batman TAS, Super Friends, X-Men, Spider-Man and the Justice League.",
+   "q": "(\"batman the animated series\" OR \"super friends\" OR \"superfriends\" OR \"justice league\" OR \"spider-man\" OR \"x-men\" OR \"teen titans\" OR \"fantastic four\" OR \"incredible hulk\" OR \"iron man\" OR \"avengers\" OR \"superman the animated series\" OR \"static shock\") AND $VHS"
+  },
+  {
+   "n": 537,
+   "k": "stopmo",
+   "name": "Stop-Motion & Claymation",
+   "fx": "Clay Crypt",
+   "group": "Cartoon Corner",
+   "desc": "Gumby, Wallace and Gromit, Rankin/Bass and clay-mation oddities.",
+   "q": "(\"claymation\" OR \"stop motion\" OR \"stop-motion\" OR \"rankin bass\" OR \"wallace and gromit\" OR \"gumby\" OR \"pingu\" OR \"davey and goliath\" OR \"morph\" OR \"fireman sam\" OR \"postman pat\" OR \"celebrity deathmatch\" OR \"the california raisins\") AND $VHS"
+  },
+  {
+   "n": 538,
+   "k": "eurotoon",
+   "name": "European & Soviet Cartoons",
+   "fx": "Euro-Toon Terror",
+   "group": "Cartoon Corner",
+   "desc": "Asterix, Tintin, Moomin, Soyuzmultfilm and Czech animation.",
+   "q": "(\"asterix\" OR \"tintin\" OR \"moomin\" OR \"barbapapa\" OR \"pat et mat\" OR \"soyuzmultfilm\" OR \"soviet cartoon\" OR \"nu pogodi\" OR \"czech animation\" OR \"french animation\" OR \"heidi\" OR \"maya the bee\" OR \"vicky the viking\" OR \"dogtanian\" OR \"wickie\") AND $VHS"
+  },
+  {
+   "n": 539,
+   "k": "eightytoon",
+   "name": "80s Saturday Morning",
+   "fx": "Eighties Toon Eerie",
+   "group": "Cartoon Corner",
+   "desc": "Smurfs, Snorks, Ghostbusters and the 80s Saturday lineup.",
+   "q": "(\"saturday morning\" OR \"snorks\" OR \"pound puppies\" OR \"gummi bears\" OR \"duck tales\" OR \"chip n dale rescue rangers\" OR \"muppet babies\" OR \"alvin and the chipmunks\" OR \"garfield and friends\" OR \"ghostbusters\" OR \"kidd video\" OR \"pac-man cartoon\") AND $VHS"
+  },
+  {
+   "n": 540,
+   "k": "ninetytoon",
+   "name": "90s Cartoon Hits",
+   "fx": "Nineties Toon Night",
+   "group": "Cartoon Corner",
+   "desc": "Animaniacs, Rugrats, Hey Arnold, Recess and the golden 90s.",
+   "q": "(\"animaniacs\" OR \"rugrats\" OR \"hey arnold\" OR \"recess\" OR \"doug\" OR \"pepper ann\" OR \"gargoyles\" OR \"darkwing duck\" OR \"tailspin\" OR \"pinky and the brain\" OR \"tiny toon adventures\" OR \"earthworm jim\" OR \"biker mice\" OR \"road rovers\") AND $VHS"
+  },
+  {
+   "n": 541,
+   "k": "pokedigi",
+   "name": "Digimon, Pokemon & Monster Toons",
+   "fx": "Poke-Doom",
+   "group": "Cartoon Corner",
+   "desc": "Monster-collecting cartoons and 90s imports.",
+   "q": "(\"digimon\" OR \"pokemon\" OR \"yu-gi-oh\" OR \"monster rancher\" OR \"bakugan\" OR \"beyblade\" OR \"medabots\" OR \"duel masters\" OR \"zoids\" OR \"dragon ball\") AND $VHS"
+  },
+  {
+   "n": 542,
+   "k": "garf",
+   "name": "Garfield, Peanuts & Comic-Strip Toons",
+   "fx": "Comic-Strip Chaos",
+   "group": "Cartoon Corner",
+   "desc": "Charlie Brown, Garfield, Heathcliff and strip cartoons.",
+   "q": "(\"garfield\" OR \"peanuts\" OR \"charlie brown\" OR \"heathcliff\" OR \"snoopy\" OR \"the family circus\" OR \"dennis the menace\" OR \"archie\" OR \"blondie\" OR \"popeye\" OR \"mr magoo\") AND $VHS"
+  },
+  {
+   "n": 550,
+   "k": "mma",
+   "name": "MMA, UFC & Kickboxing",
+   "fx": "Cage Match Frank",
+   "group": "Sports",
+   "desc": "Early UFC, Pride, K-1 and no-holds-barred.",
+   "q": "(\"ufc\" OR \"pride fc\" OR \"mixed martial arts\" OR \"no holds barred\" OR \"vale tudo\" OR \"kickboxing\" OR \"k-1\" OR \"muay thai\" OR \"shooto\") AND $VHS"
+  },
+  {
+   "n": 551,
+   "k": "tennis",
+   "name": "Tennis",
+   "fx": "Tennis Terror",
+   "group": "Sports",
+   "desc": "Wimbledon, US Open and McEnroe-era tennis.",
+   "q": "(\"wimbledon\" OR \"us open tennis\" OR \"french open\" OR \"mcenroe\" OR \"tennis match\" OR \"davis cup\" OR \"roland garros\" OR \"borg\" OR \"sampras\") AND $VHS"
+  },
+  {
+   "n": 552,
+   "k": "rugby",
+   "name": "Rugby & Aussie Rules",
+   "fx": "Scrum Scream",
+   "group": "Sports",
+   "desc": "Rugby union, league, Six Nations and AFL.",
+   "q": "(\"rugby\" OR \"afl\" OR \"aussie rules\" OR \"six nations\" OR \"rugby league\" OR \"super rugby\" OR \"all blacks\" OR \"state of origin\") AND $VHS"
+  },
+  {
+   "n": 553,
+   "k": "cycling",
+   "name": "Cycling",
+   "fx": "Cycle Psycho",
+   "group": "Sports",
+   "desc": "Tour de France, Giro and velodrome racing.",
+   "q": "(\"tour de france\" OR \"cycling\" OR \"giro\" OR \"cycle race\" OR \"velodrome\" OR \"bike race\" OR \"tour of\") AND $VHS"
+  },
+  {
+   "n": 554,
+   "k": "strong",
+   "name": "Strongman & Bodybuilding",
+   "fx": "Strongman Scare",
+   "group": "Sports",
+   "desc": "Strongest Man, Mr Olympia and powerlifting.",
+   "q": "(\"strongest man\" OR \"strongman\" OR \"bodybuilding\" OR \"mr olympia\" OR \"powerlifting\" OR \"arm wrestling\" OR \"arnold classic\" OR \"worlds strongest man\") AND $VHS"
+  },
+  {
+   "n": 555,
+   "k": "gladiator",
+   "name": "Gladiators & Robot Wars",
+   "fx": "Gladiator Gore",
+   "group": "Sports",
+   "desc": "American Gladiators, BattleBots and obstacle-course TV.",
+   "q": "(\"american gladiators\" OR \"gladiators\" OR \"battlebots\" OR \"robot wars\" OR \"junkyard wars\" OR \"wipeout\" OR \"robot combat\" OR \"mad max beyond\") AND $VHS"
+  },
+  {
+   "n": 556,
+   "k": "skating",
+   "name": "Figure Skating & Gymnastics",
+   "fx": "Ice Ice Scary",
+   "group": "Sports",
+   "desc": "Figure skating, ice dancing and gymnastics.",
+   "q": "(\"figure skating\" OR \"gymnastics\" OR \"olympic gymnastics\" OR \"ice dancing\" OR \"ice skating\" OR \"nancy kerrigan\" OR \"tonya harding\" OR \"nadia comaneci\") AND $VHS"
+  },
+  {
+   "n": 561,
+   "k": "science",
+   "name": "Science & Education TV",
+   "fx": "Mad Science TV",
+   "group": "Home & Hobbies",
+   "desc": "Cosmos, Mr. Wizard, Connections and science shows.",
+   "q": "(\"cosmos\" OR \"mr wizard\" OR \"connections\" OR \"james burke\" OR \"carl sagan\" OR \"science show\" OR \"scientific american frontiers\" OR \"beakmans world\" OR \"newton's apple\" OR \"square one\") AND $VHS"
+  },
+  {
+   "n": 562,
+   "k": "aviation",
+   "name": "Aviation & Airshows",
+   "fx": "Airshow Anguish",
+   "group": "Home & Hobbies",
+   "desc": "Airshows, airlines, airliners and aircraft.",
+   "q": "(\"airshow\" OR \"aviation\" OR \"airline\" OR \"air disasters\" OR \"aircraft\" OR \"jet\" OR \"boeing\" OR \"concorde\" OR \"air force\" OR \"blue angels\" OR \"thunderbirds\") AND $VHS"
+  },
+  {
+   "n": 563,
+   "k": "pets",
+   "name": "Pets & Dog Shows",
+   "fx": "Pet Peeves TV",
+   "group": "Home & Hobbies",
+   "desc": "Westminster, cat shows, pet shows and animal rescue.",
+   "q": "(\"dog show\" OR \"westminster\" OR \"cat show\" OR \"animal rescue\" OR \"pet show\" OR \"dog training\" OR \"cesar millan\" OR \"puppy bowl\" OR \"dog tv\") AND $VHS"
+  },
+  {
+   "n": 564,
+   "k": "sketch",
+   "name": "Sketch Comedy",
+   "fx": "Sketch Scream",
+   "group": "Home & Hobbies",
+   "desc": "Kids in the Hall, Python, SCTV, In Living Color and more.",
+   "q": "(\"sketch comedy\" OR \"kids in the hall\" OR \"monty python\" OR \"mad tv\" OR \"in living color\" OR \"the state\" OR \"mr show\" OR \"sctv\" OR \"fridays\" OR \"almost live\" OR \"whose line\") AND $VHS"
   }
  ],
  "pools": [
@@ -2287,7 +3336,374 @@
    "mode": "best"
   }
  ],
- "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
+ "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
  "minViews": 20,
- "minLen": 240
+ "minLen": 240,
+ "ban": "\\b(porn\\w*|xxx|hentai|nsfw|snuff|beheading\\w*|gore ?fest|neo-?nazi\\w*|white (power|supremac\\w*|nationalis\\w*)|ku klux|kkk|isis|jihad\\w*|terrorist training|erotic\\w*|nude|nudity|adult (film|video|only))\\b",
+ "warBan": "\\b(hitler\\w*|nazi\\w*|third reich|swastika|holocaust|auschwitz|wehrmacht|waffen|gestapo|concentration camps?|mein kampf|goebbels|mussolini|fascis\\w*|ss troops|wwii|ww2|world war (ii|2|two))\\b",
+ "sections": [
+  "Evil Frank's Favorites",
+  "Movie Genres",
+  "Video Games",
+  "Cartoon Corner",
+  "Random Countries",
+  "War & History"
+ ],
+ "favMovies": [
+  {
+   "title": "The Dirties",
+   "year": 2013,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Nirvanna the Band the Show the Movie",
+   "year": 2025,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Lilo & Stitch",
+   "year": 2002,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Oppenheimer",
+   "year": 2023,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Patch Adams",
+   "year": 1998,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Nathan for You: Finding Frances",
+   "year": 2017,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Dead Poets Society",
+   "year": 1989,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "The Odyssey",
+   "year": 2026,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Scary Movie",
+   "year": 2026,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Get Out",
+   "year": 2017,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "The SpongeBob SquarePants Movie",
+   "year": 2004,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Mr. Bean: Funeral",
+   "year": 2015,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Bean",
+   "year": 1997,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Weapons",
+   "year": 2025,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Mr. Bean's Holiday",
+   "year": 2007,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Mickey 17",
+   "year": 2025,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Sonic the Hedgehog 3",
+   "year": 2024,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Spider-Man: Across the Spider-Verse",
+   "year": 2023,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Hundreds of Beavers",
+   "year": 2022,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Coraline",
+   "year": 2009,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Spider-Man: Into the Spider-Verse",
+   "year": 2018,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Ponyo",
+   "year": 2008,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Baby Driver",
+   "year": 2017,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Nightcrawler",
+   "year": 2014,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "The Dark Knight",
+   "year": 2008,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Nope",
+   "year": 2022,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "The Matrix",
+   "year": 1999,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "The Batman",
+   "year": 2022,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Austin Powers: International Man of Mystery",
+   "year": 1997,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "The Super Mario Bros. Movie",
+   "year": 2023,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Joker",
+   "year": 2019,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "WALL·E",
+   "year": 2008,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Edward Scissorhands",
+   "year": 1990,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Drive",
+   "year": 2011,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Donnie Darko",
+   "year": 2001,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Eternal Sunshine of the Spotless Mind",
+   "year": 2004,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Sonic the Hedgehog 2",
+   "year": 2022,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Scott Pilgrim vs. the World",
+   "year": 2010,
+   "stars": "★★★★★"
+  },
+  {
+   "title": "Backrooms",
+   "year": 2026,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Resident Evil",
+   "year": 2026,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "The Amazing Digital Circus: The Last Act",
+   "year": 2026,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "The SpongeBob Movie: Search for SquarePants",
+   "year": 2025,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "year": 2005,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Pearl",
+   "year": 2022,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Interstellar",
+   "year": 2014,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Good Time",
+   "year": 2017,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Deadpool",
+   "year": 2016,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Good Burger",
+   "year": 1997,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Good Burger 2",
+   "year": 2023,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Toy Story 2",
+   "year": 1999,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Big Hero 6",
+   "year": 2014,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Minions",
+   "year": 2015,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Requiem for a Dream",
+   "year": 2000,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Forrest Gump",
+   "year": 1994,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Minions: The Rise of Gru",
+   "year": 2022,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Dumb and Dumber",
+   "year": 1994,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "The French Dispatch of the Liberty, Kansas Evening Sun",
+   "year": 2021,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "American Psycho",
+   "year": 2000,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Willy's Wonderland",
+   "year": 2021,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Keanu",
+   "year": 2016,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Porco Rosso",
+   "year": 1992,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Parasite",
+   "year": 2019,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Blade Runner 2049",
+   "year": 2017,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Finding Nemo",
+   "year": 2003,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Bullet Train",
+   "year": 2022,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Uncut Gems",
+   "year": 2019,
+   "stars": "★★★★½"
+  },
+  {
+   "title": "Pizza Movie",
+   "year": 2026,
+   "stars": "★★★★"
+  },
+  {
+   "title": "Bring Her Back",
+   "year": 2025,
+   "stars": "★★★★"
+  },
+  {
+   "title": "Alien",
+   "year": 1979,
+   "stars": "★★★★"
+  },
+  {
+   "title": "The Long Walk",
+   "year": 2025,
+   "stars": "★★★★"
+  },
+  {
+   "title": "A Matter of Loaf and Death",
+   "year": 2008,
+   "stars": "★★★★"
+  }
+ ]
 }

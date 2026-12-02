@@ -125,3 +125,13 @@ Every catalog build now does these (details in the run's Summary page on GitHub)
 - **Playability spot-check:** `tools/audit-catalog.mjs` requests the first bytes of a few videos per channel, removes dead or non-video files, and remembers them in `tools/dead-tapes.json` so they never come back.
 - **Repeat report:** it simulates the next 14 days of every channel and lists channels that will show the same tape twice, so you know which ones need more tapes or a looser search.
 - Run by hand with `npm run audit` (after `npm run catalog`).
+
+## Relevance checks (so a channel only plays what it is about)
+
+Every tape must pass these before it joins a channel:
+
+- **Subject match.** The tape's title, tags, creator, collection or id must contain one of the channel's subject words (taken from its search). A tape that only matched on a stray description line is dropped. Per channel you can add `must` (a regex the tape's title/tags must match) or `gate: false` to switch it off.
+- **Banned content.** `ban` blocks adult and hate content everywhere. `warBan` blocks Hitler/Nazi/WWII material everywhere except channels marked `"war": true` (History, A&E, Discovery, NatGeo, True Crime, War Movies, Documentaries).
+- Everything the checks throw out is listed in `reports/filtered-out.md` after each build, so you can see what was dropped and why.
+
+`npm run check` also runs `tools/lint-lineup.mjs`: duplicate numbers/keys, unbalanced search queries, bad regexes, unknown channels in blocks, and the Favorites section. The GitHub workflow runs it before every build.

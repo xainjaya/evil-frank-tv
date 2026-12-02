@@ -382,7 +382,7 @@ $('results').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;const
 
 // ================= coming up strip =================
 let chips=[];
-function renderStrip(){
+function renderStrip(){if(!$('strip')||!$('chips'))return;
   const now=Date.now(),until=now+20*36e5,seen=new Map();
   for(const c of CH)for(const b of E.starts(c,now-1,until)){const key=b.name+'@'+b.at;const x=seen.get(key);if(x)x.chs.push(c);else seen.set(key,{name:b.name,at:b.at,event:b.event,chs:[c]})}
   for(const c of CH){const b=E.blockAt(c,now);if(b.name){const key=b.name+'@'+b.start;const x=seen.get(key);if(x){if(!x.chs.includes(c))x.chs.push(c)}else seen.set(key,{name:b.name,at:b.start,event:b.event,chs:[c],now:true})}}
@@ -394,7 +394,7 @@ function renderStrip(){
   $('chips').innerHTML=chips.map((x,i)=>'<button data-c="'+i+'">'+(x.event?'<span class="tag ev">Special</span>':x.pick?'<span class="tag pt">Frank\'s pick</span>':'<span class="tag">Block</span>')+esc(x.name)+
     '<small>'+esc((x.now||x.at<=now?'On now':dayName(x.at)+' '+hm(x.at))+' · '+(x.chs.length>2?x.chs.length+' channels':x.chs.map(c=>c.n+' '+nm(c)).join(', ')))+'</small></button>').join('');
 }
-$('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const x=chips[+b.dataset.c],c=x.chs[0];
+if($('chips'))$('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const x=chips[+b.dataset.c],c=x.chs[0];
   if(x.now||x.at<=Date.now()){tune(CH.indexOf(c));$('box').scrollIntoView({behavior:'smooth',block:'center'})}else toggleReminder(c,x.at,x.name)};
 
 // ================= schedule tab =================
@@ -563,16 +563,20 @@ if('mediaSession' in navigator)try{const m=navigator.mediaSession;m.setActionHan
 let wake=null;async function keepAwake(){try{if(power&&!pausedAt&&document.visibilityState==='visible'&&'wakeLock' in navigator&&!wake){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>{wake=null})}}catch{}}
 document.addEventListener('visibilitychange',keepAwake);vid.addEventListener('playing',keepAwake);
 // ---- Discord-style channel list ----
+const openSect=new Set([(CFG.sections||[])[0]]);
 function renderSide(){
-  const now=Date.now();let h='',grp=null;
-  const G=CFG.groups||[],gi=c=>{const x=G.indexOf(c.group);return x<0?99:x};
-  for(const c of [...CH].sort((x,y)=>gi(x)-gi(y)||x.n-y.n)){if(favOnly&&favs.size&&!favs.has(c.k))continue;
-    if(c.group!==grp){grp=c.group;h+='<div class="grp">'+esc(grp||'Channels')+'</div>'}
-    const p=progAt(c,now),i=CH.indexOf(c),on=i===ci&&power;
-    h+='<button class="chan'+(on?' cur':'')+'" data-i="'+i+'" title="'+esc(c.desc||nm(c))+'"><span class="n">'+esc(chNum(c))+'</span><span class="nm"><b>'+esc(nm(c))+'</b><small>'+esc(p?(p.block?p.block+' · ':'')+p.title:'Adjusting antenna…')+'</small></span>'+
-      (on?'<span class="live-dot" aria-label="Watching"></span>':'')+'<span class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" role="button" aria-label="Favorite '+esc(nm(c))+'">★</span></button>'}
+  const now=Date.now();let h='';
+  const row=c=>{const p=progAt(c,now),i=CH.indexOf(c),on=i===ci&&power;
+    return '<button class="chan'+(on?' cur':'')+'" data-i="'+i+'" title="'+esc(c.desc||nm(c))+'"><span class="n">'+esc(chNum(c))+'</span><span class="nm"><b>'+esc(nm(c))+'</b><small>'+esc(p?(p.block?p.block+' · ':'')+p.title:'Adjusting antenna…')+'</small></span>'+
+      (on?'<span class="live-dot" aria-label="Watching"></span>':'')+'<span class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" role="button" aria-label="Favorite '+esc(nm(c))+'">★</span></button>'};
+  const sorted=[...CH].sort((x,y)=>x.n-y.n),vis=c=>!(favOnly&&favs.size&&!favs.has(c.k));
+  (CFG.sections||[]).forEach((g,gi)=>{const pick=sorted.filter(c=>c.group===g&&vis(c));if(!pick.length)return;
+    h+='<details class="sect'+(gi?'':' fav')+'" data-sect="'+esc(g)+'"'+(openSect.has(g)||(favOnly&&favs.size)?' open':'')+'><summary>'+(gi?'':'★ ')+esc(g)+' <small>'+pick.length+'</small></summary>'+pick.map(row).join('')+'</details>'});
+  h+='<div class="grp">All channels</div>';
+  for(const c of sorted)if(vis(c))h+=row(c);
   $('chlist').innerHTML=h;
 }
+$('chlist').addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.sect){d.open?openSect.add(d.dataset.sect):openSect.delete(d.dataset.sect)}},true);
 $('chlist').addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();return toggleFav(CH.find(x=>x.k===f.dataset.fav))}
   const b=e.target.closest('[data-i]');if(b){stopScan();tune(+b.dataset.i);if(innerWidth<=900)$('box').scrollIntoView({behavior:'smooth',block:'start'})}});
 function openSide(){$('side').classList.add('open');$('scrim').hidden=false;$('menuBtn').setAttribute('aria-expanded','true')}

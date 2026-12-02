@@ -92,6 +92,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radiu
 .side-h{display:flex;align-items:center;justify-content:space-between;padding:4px 10px 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .side-h button{min-height:26px;padding:2px 8px;font-size:12px;background:transparent;color:var(--dim)}
 .side-h button.on{color:#fff;background:var(--red)}
+.grp.fav{color:var(--red);margin-top:4px}
 .grp{margin:14px 0 4px;padding:0 10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
 .chan{display:flex;width:100%;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:8px;background:transparent;text-align:left;justify-content:flex-start;font-weight:500;color:#c9c9d1}
 .chan:hover{background:var(--hover);color:#fff}
@@ -464,3 +465,9 @@ button.ic.txt{width:auto;padding:6px 8px;font-size:17px;letter-spacing:.08em}
 .odb small{display:block;margin-top:3px;font:400 16px/1 var(--vcr);color:#999}
 .odmore{grid-column:1/-1}
 .chan .nm b{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.05}
+
+.sect{margin:2px 0 6px;border-bottom:1px solid var(--line,#2a2a2a)}
+.sect>summary{cursor:pointer;list-style:none;padding:6px 10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.sect>summary::-webkit-details-marker{display:none}
+.sect>summary::after{content:"▸";float:right}.sect[open]>summary::after{content:"▾"}
+.sect.fav>summary{color:var(--red)}.sect>summary small{opacity:.6;font-weight:400}

@@ -43,6 +43,52 @@ const JUNK = new RegExp(CFG.junk, 'i');
 const maxSec = p => (p.max || 150) * 60;
 const order = [...CFG.channels.filter(c => !c.generic), ...CFG.channels.filter(c => c.generic), ...CFG.pools];
 
+// ---------- relevance checks ----------
+const BAN = CFG.ban ? new RegExp(CFG.ban, 'i') : null, WARBAN = CFG.warBan ? new RegExp(CFG.warBan, 'i') : null;
+const squash = s => ' ' + String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+const FORMATY = /^(vhs|tv rip|tvrip|broadcast|off air|recorded from tv|taped off tv|episode|episodes|season|movie|film|feature|tape|tv|television|show|special|specials|tv movie|made for tv|documentary|documentaries|history|interview|interviews|\d{2,4}s?)$/;
+// the subject words of a channel's search: every AND-group of plain terms that is not just "format" words (vhs, episode, 1990s...)
+function subjectGroups(q) {
+  if (/collection:/.test(q)) {                                           // "collection OR keywords": a tape passes if it is in the collection, or matches the keywords
+    const terms = [];
+    for (const m of q.replace(/collection:[\w\-]+/g, ' ').replace(/\$VHS/g, ' ').matchAll(/(?:\w+:)?(?:"([^"]+)"|\(|([A-Za-z0-9_\-+'.!]+\*?))/g)) { const t = (m[1] || m[2] || '').trim(); if (t && !/^(OR|AND)$/.test(t) && !/^(mediatype|collection)$/.test(t)) terms.push(t); }
+    const subj = terms.filter(t => !FORMATY.test(squash(t).trim()));
+    return subj.length >= terms.length / 2 && subj.length ? [subj.map(t => squash(t.replace(/\*$/, '')).trimEnd())] : [];
+  }
+  const parts = []; let depth = 0, cur = '';
+  for (const tok of q.replace(/\$VHS/g, '').split(/(\s+AND\s+)/)) { if (/^\s+AND\s+$/.test(tok)) { if (depth === 0) { parts.push(cur); cur = ''; continue; } } cur += tok; depth += (tok.match(/\(/g) || []).length - (tok.match(/\)/g) || []).length; }
+  parts.push(cur);
+  const groups = [];
+  for (let part of parts) {
+    if (/mediatype:|collection:/.test(part)) continue;
+    const terms = [];
+    for (const m of part.matchAll(/(?:\w+:)?(?:"([^"]+)"|\(|([A-Za-z0-9_\-+'.!]+\*?))/g)) {
+      const t = (m[1] || m[2] || '').trim(); if (!t || /^(OR|AND)$/.test(t)) continue;
+      terms.push(t);
+    }
+    const subj = terms.filter(t => !FORMATY.test(squash(t).trim()));
+    if (!subj.length || subj.length < terms.length / 2) continue;       // a format group
+    groups.push(subj.map(t => { const w = /\*$/.test(t); const n = squash(t.replace(/\*$/, '')).trimEnd(); return w ? n : n + ''; }));
+  }
+  return groups;
+}
+const hits = (hay, term) => hay.includes(term.startsWith(' ') ? term : ' ' + term.trimStart());
+function relevance(p, info) {
+  const strong = squash(info.h), desc = squash(info.d), all = strong + desc;
+  if (BAN && BAN.test(info.h + ' ' + info.d)) return 'banned';
+  if (WARBAN && !p.war && WARBAN.test(info.h + ' ' + info.d)) return 'banned';
+  if (p.must && !new RegExp(p.must, 'i').test(info.h)) return 'off-topic';
+  if (p.gate === false) return '';
+  if (p._cols.length && p._cols.some(c => hits(strong, c))) return '';
+  for (const g of p._groups) {
+    const strongHit = g.some(t => hits(strong, t));
+    const descHits = g.reduce((n, t) => n + (all.split(t.startsWith(' ') ? t : ' ' + t).length - 1) - (strong.split(t.startsWith(' ') ? t : ' ' + t).length - 1), 0);
+    if (!strongHit && descHits < 2) return 'off-topic';
+  }
+  return '';
+}
+for (const p of order) { p._groups = subjectGroups(p.q || ''); p._cols = [...(p.q || '').matchAll(/collection:([\w\-]+)/g)].map(m => squash(m[1]).trimEnd()); }
+
 const DEAD = new Set(JSON.parse(await readFile(here('tools/dead-tapes.json'), 'utf8').catch(() => '[]')));   // tapes the audit found broken
 const cache = await readFile(here('.catalog-cache.json'), 'utf8').then(JSON.parse).catch(() => ({}));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -70,9 +116,10 @@ async function search(q) {                                              // cache
 }
 const parseLen = v => { if (v == null) return 0; v = String(v); return v.includes(':') ? v.split(':').reduce((a, x) => a * 60 + (+x || 0), 0) : parseFloat(v) || 0; };
 const base = n => n.replace(/\.(mp4|m4v|webm|ogv|avi|mpg|mpeg|mkv|mov|flv|wmv)$/i, '').replace(/(\.ia|_512kb|\.h264)$/i, '');
-const CACHE_V = 2;                                                       // bump to force a re-check of every tape
+const CACHE_V = 3;                                                       // bump to force a re-check of every tape
 const MIN_KBPS = CFG.minKbps ?? 90, MIN_H = CFG.minHeight ?? 180;
-const stats = { lowQuality: 0, dupes: 0, junkTitle: 0 };
+const stats = { lowQuality: 0, dupes: 0, junkTitle: 0, offTopic: 0, banned: 0 };
+const rejected = {};                                                     // per channel: what the relevance checks threw out, so you can see it in reports/filtered-out.md
 async function videos(id) {
   const c = cache[id]; if (c && c.q === CACHE_V && Date.now() - c.at < RECHECK) return c;
   const m = await get(BASE + '/metadata/' + encodeURIComponent(id)); let v = [], t = '', why = '';
@@ -96,7 +143,11 @@ async function videos(id) {
       if (!v.length && low) why = 'low quality';
     }
   }
-  return cache[id] = { q: CACHE_V, at: Date.now(), v, t, why };
+  const arr = x => [].concat(x || []).join(' ');
+  const mm = m?.metadata || {};
+  const h = (id + ' ' + t + ' ' + arr(mm.subject) + ' ' + arr(mm.creator) + ' ' + arr(mm.collection)).slice(0, 700);
+  const d = arr(mm.description).replace(/<[^>]*>/g, ' ').slice(0, 800);
+  return cache[id] = { q: CACHE_V, at: Date.now(), v, t, why, h, d };
 }
 // same show uploaded twice = a "repeat" for the viewer, so each show is kept once (the most-viewed copy wins)
 const norm = t => String(t).toLowerCase().replace(/\b(full|episode|ep|hd|4k|720p|1080p|480p|vhs|rip|tv|dvd|part|pt|the)\b|\(\d+\)|\b(19|20)\d\d\b|[^a-z0-9]/g, '');
@@ -123,7 +174,7 @@ if (!args.report) {
         try { const more = await search(fixQ(p.q.replace(/ AND \$VHS/g, ''))), have = new Set(ids.map(x => x[0])); ids = ids.concat(more.filter(x => !have.has(x[0]))).sort((a, b) => b[2] - a[2]); process.stdout.write('(loosened) '); } catch {}
       }
       ids = ids.filter(([id]) => !DEAD.has(id));
-      if (p.n) ids = ids.filter(([id]) => !seen.has(id));
+      if (p.n && !p.share) ids = ids.filter(([id]) => !seen.has(id));            // each tape lives on one channel, unless the channel is marked "share" (the favourites channel)
       const minViews = p.minViews ?? CFG.minViews ?? 0, minLen = p.minLen ?? CFG.minLen ?? 0;
       ids = ids.filter(([, , views]) => views >= minViews);
       process.stdout.write(`${ids.length} found, checking `);
@@ -137,10 +188,12 @@ if (!args.report) {
           if (++done % 100 === 0) process.stdout.write('.');
           v = v.filter(([, len]) => len >= minLen);
           if (!v.length) continue;
+          const bad = relevance(p, info);
+          if (bad) { if (bad === 'banned') stats.banned++; else stats.offTopic++; (rejected[p.k] ||= []).push([id, title, bad]); continue; }
           const key = norm(title) + '|' + Math.round(v.reduce((a, x) => a + x[1], 0) / 120);
-          if (norm(title).length > 6 && dupKeys.has(key)) { stats.dupes++; continue; }
-          dupKeys.add(key);
-          kept++; if (p.n) seen.add(id);
+          if (!p.share && norm(title).length > 6 && dupKeys.has(key)) { stats.dupes++; continue; }
+          if (!p.share) dupKeys.add(key);
+          kept++; if (p.n && !p.share) seen.add(id);
           for (const [file, len] of v.slice(0, MAX_EPS)) rows.push([id, title, file, len, views]);
           if (Date.now() - saved > 60e3) { saved = Date.now(); await writeFile(here('.catalog-cache.json'), JSON.stringify(cache)); }
         }
@@ -154,7 +207,12 @@ if (!args.report) {
     }
   }
   await writeFile(here('.catalog-cache.json'), JSON.stringify(cache));
-  console.log(`\nQuality filters this run: ${stats.lowQuality} low-quality tapes dropped, ${stats.junkTitle} junk titles dropped, ${stats.dupes} duplicate uploads dropped.`);
+  { const names = Object.fromEntries(order.map(p => [p.k, (p.n ? p.n + ' ' : '') + p.name]));
+    const md = ['# Tapes the relevance checks threw out', '', 'Each tape listed matched a channel search but did not really belong on it (or hit the banned-content list). If a good one is here, loosen that channel\'s `must`/`gate` in public/lineup.json.', ''];
+    for (const [k, r] of Object.entries(rejected)) { md.push('## ' + (names[k] || k) + ' (' + r.length + ')', '', ...r.slice(0, 40).map(([id, t, w]) => `- ${w}: [${t}](https://archive.org/details/${id})`), ''); }
+    await mkdir(here('reports'), { recursive: true }); await writeFile(here('reports/filtered-out.md'), md.join('\n')); }
+  console.log(`\nRelevance checks this run: ${stats.offTopic} off-topic tapes dropped, ${stats.banned} banned-content tapes dropped.`);
+  console.log(`Quality filters this run: ${stats.lowQuality} low-quality tapes dropped, ${stats.junkTitle} junk titles dropped, ${stats.dupes} duplicate uploads dropped.`);
   const known = new Set(order.map(p => p.k));
   for (const f of await readdir(here('public/catalog'))) if (f !== 'index.json' && !known.has(f.replace(/\.json$/, ''))) await unlink(here('public/catalog/' + f));
   await unlink(here('public/catalog.json')).catch(() => {});             // old single-file format

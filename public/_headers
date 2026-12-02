@@ -1,6 +1,6 @@
 # Cloudflare Pages headers
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://archive.org; connect-src 'self' https://archive.org; media-src https://archive.org https://*.archive.org blob:; img-src 'self' data: https://archive.org https://*.archive.org; style-src 'self' 'unsafe-inline'; font-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://archive.org; connect-src 'self' https://archive.org https://*.archive.org; media-src https://archive.org https://*.archive.org blob:; img-src 'self' data: https://archive.org https://*.archive.org; style-src 'self' 'unsafe-inline'; font-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()

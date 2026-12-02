@@ -34,7 +34,7 @@
    "minViews": 0,
    "minLen": 60,
    "slot": 30,
-   "must": "ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff])).*(?:ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry)",
    "fav": true
   },
   {
@@ -44,7 +44,11 @@
    "fx": "Cartoon Frankwork",
    "group": "Cartoons & Kids",
    "desc": "Cartoon Cartoons, Toonami and more.",
-   "q": "(\"cartoon network\" OR \"cartoon cartoons\" OR \"cartoon cartoon fridays\" OR \"powerhouse\") AND $VHS"
+   "q": "(((\"cartoon network\" OR \"cartoon cartoons\" OR \"cartoon cartoon fridays\" OR \"powerhouse\") AND $VHS) OR ((((\"dexters laboratory\" OR \"dexter's laboratory\" OR \"powerpuff girls\" OR \"johnny bravo\" OR \"ed edd n eddy\" OR \"courage the cowardly dog\" OR \"cow and chicken\" OR \"i am weasel\" OR \"samurai jack\" OR \"mike lu and og\" OR \"codename kids next door\" OR \"grim adventures\") AND $VHS) OR ((\"animaniacs\" OR \"rugrats\" OR \"hey arnold\" OR \"recess\" OR \"doug\" OR \"pepper ann\" OR \"gargoyles\" OR \"darkwing duck\" OR \"tailspin\" OR \"pinky and the brain\" OR \"tiny toon adventures\" OR \"earthworm jim\" OR \"biker mice\" OR \"road rovers\") AND $VHS))))",
+   "max": 150,
+   "slot": 60,
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 3,
@@ -54,7 +58,7 @@
    "group": "Cartoons & Kids",
    "desc": "Late-night cartoons for grown-up weirdos.",
    "q": "(\"adult swim\" OR \"adultswim\" OR \"[adult swim]\") AND $VHS",
-   "must": "^(?!.*(?:stupid morning|last stream|starplanet|stream on the left|wiggles))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|stupid morning|last stream|starplanet|stream on the left|wiggles))"
   },
   {
    "n": 4,
@@ -66,7 +70,8 @@
    "q": "(((\"nickelodeon\" OR \"nick at nite\" OR \"nick in the afternoon\") AND $VHS) OR ((\"nicktoons\" OR \"rugrats\" OR \"hey arnold\" OR \"ren and stimpy\" OR \"doug funnie\" OR \"nickelodeon doug\" OR \"rocko\" OR \"angry beavers\" OR \"fairly oddparents\" OR \"jimmy neutron\" OR \"catdog\" OR \"aaahh real monsters\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 5,
@@ -75,7 +80,8 @@
    "fx": "Frank Jr.",
    "group": "Cartoons & Kids",
    "desc": "Preschool shows from the little-kid block.",
-   "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin the turtle\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS"
+   "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin the turtle\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 6,
@@ -85,7 +91,8 @@
    "group": "Cartoons & Kids",
    "desc": "Bikini Bottom, all day. Every episode we can find.",
    "q": "(spongebob OR \"sponge bob\") AND (episode OR season OR \"tv rip\" OR nickelodeon OR vhs OR broadcast OR \"full episode\")",
-   "fav": true
+   "fav": true,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|suicide|nasty patty|animated atrocities|flash warning))"
   },
   {
    "n": 7,
@@ -100,28 +107,24 @@
    "slot": 60,
    "max": 120,
    "share": true,
-   "fav": true
+   "fav": true,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 8,
    "k": "tt",
-   "name": "Teletoon",
+   "name": "Teletoon & YTV",
    "fx": "Teletoon of Terror",
    "group": "Cartoons & Kids",
    "desc": "Canada's cartoon channel, retro and late night.",
-   "q": "(\"teletoon\" OR \"teletoon retro\" OR \"teletoon at night\" OR \"cartoon cartoon\") AND $VHS"
+   "q": "(((\"teletoon\" OR \"teletoon retro\" OR \"teletoon at night\" OR \"cartoon cartoon\") AND $VHS) OR ((\"ytv\" OR \"ytv hit list\" OR \"the zone\") AND $VHS))",
+   "max": 150,
+   "slot": 60,
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|now that.s what i call|aflevering|\\bita\\b|recreation|mark of cain|big teeth))"
   },
   {
    "n": 9,
-   "k": "ytv",
-   "name": "YTV",
-   "fx": "Why-TV",
-   "group": "Cartoons & Kids",
-   "desc": "The Canadian kids channel. Weekday afternoons forever.",
-   "q": "(\"ytv\" OR \"ytv hit list\" OR \"the zone\") AND $VHS"
-  },
-  {
-   "n": 10,
    "k": "disney",
    "name": "Disney Channel & Disney Classics",
    "fx": "Mouse Trap",
@@ -131,19 +134,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:turbografx|game system|software))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|turbografx|game system|software))"
   },
   {
-   "n": 11,
+   "n": 10,
    "k": "toonami",
    "name": "Toonami",
    "fx": "Toon-Frank-mi",
    "group": "Cartoons & Kids",
    "desc": "Action cartoons and anime with a robot host.",
-   "q": "(\"toonami\" OR \"midnight run\" OR \"tom the host\") AND $VHS"
+   "q": "(\"toonami\" OR \"midnight run\" OR \"tom the host\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|youtube collection|tgwtvhs))"
   },
   {
-   "n": 12,
+   "n": 11,
    "k": "boom",
    "name": "Boomerang & Classic Cartoons",
    "fx": "Boomerangutan",
@@ -153,10 +157,11 @@
    "minLen": 150,
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 13,
+   "n": 12,
    "k": "sat",
    "name": "Saturday Morning Cartoons",
    "fx": "Saturday Morning Mayhem",
@@ -165,20 +170,21 @@
    "q": "(((\"saturday morning\" OR \"one saturday morning\" OR \"abc kids\" OR \"cbs saturday\" OR \"nbc saturday\" OR \"saturday supercade\" OR \"saturday morning cartoons\") AND $VHS) OR ((\"fox kids\" OR \"fox box\" OR \"power rangers\" OR \"x-men\" OR \"animaniacs\" OR \"goosebumps\" OR \"eek the cat\" OR \"spider-man animated\") AND $VHS) OR ((\"kids wb\" OR \"kids' wb\" OR \"pokemon\" OR \"batman beyond\" OR \"pinky and the brain\" OR \"freakazoid\" OR \"tiny toons\" OR \"superman animated\") AND $VHS) OR ((\"the splat\" OR \"teennick\" OR \"all that\" OR \"kenan and kel\" OR \"clarissa explains it all\" OR \"salute your shorts\" OR \"figure it out\" OR \"legends of the hidden temple\" OR \"guts\" OR \"double dare\" OR \"are you afraid of the dark\" OR \"pete and pete\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.75
+   "cap": 1.75,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 14,
+   "n": 13,
    "k": "treehouse",
    "name": "Treehouse TV",
    "fx": "Treehouse of Frank",
    "group": "Cartoons & Kids",
    "desc": "Canadian preschool TV.",
    "q": "(\"treehouse tv\" OR \"treehouse\" OR \"caillou\" OR \"arthur\" OR \"max and ruby\" OR \"little bear\" OR \"franklin the turtle\") AND $VHS",
-   "must": "^(?!.*(?:arthur (murray|godfrey)|arthur the king|treehouse of horror|tree house of horror)).*(treehouse|tree house|caillou|arthur|max (and|&) ruby|little bear|franklin)"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|arthur (murray|godfrey)|arthur the king|treehouse of horror|tree house of horror)).*(treehouse|tree house|caillou|arthur|max (and|&) ruby|little bear|franklin)"
   },
   {
-   "n": 15,
+   "n": 14,
    "k": "pbs",
    "name": "PBS Kids & Kids VHS Vault",
    "fx": "PBS Kids Frightmare",
@@ -188,19 +194,21 @@
    "minLen": 480,
    "max": 150,
    "slot": 60,
-   "cap": 1.5
+   "cap": 1.5,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 16,
+   "n": 15,
    "k": "cbbc",
    "name": "CBBC & CITV",
    "fx": "Creepy BBC",
    "group": "Cartoons & Kids",
    "desc": "British kids' TV: Blue Peter, Grange Hill, Live & Kicking.",
-   "q": "(\"cbbc\" OR \"citv\" OR \"childrens bbc\" OR \"blue peter\" OR \"grange hill\" OR \"live and kicking\" OR \"going live\" OR \"tiswas\" OR \"trapdoor\" OR \"art attack\") AND $VHS"
+   "q": "(\"cbbc\" OR \"citv\" OR \"childrens bbc\" OR \"blue peter\" OR \"grange hill\" OR \"live and kicking\" OR \"going live\" OR \"tiswas\" OR \"trapdoor\" OR \"art attack\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 17,
+   "n": 16,
    "k": "pokemon",
    "name": "Pokemon, Digimon & Monster Toons",
    "fx": "Poke-Doom",
@@ -209,28 +217,31 @@
    "q": "(((pokemon OR digimon OR \"yu-gi-oh\" OR beyblade OR \"cardcaptors\" OR \"monster rancher\") AND (episode OR \"tv rip\" OR vhs OR broadcast)) OR ((\"digimon\" OR \"pokemon\" OR \"yu-gi-oh\" OR \"monster rancher\" OR \"bakugan\" OR \"beyblade\" OR \"medabots\" OR \"duel masters\" OR \"zoids\" OR \"dragon ball\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 18,
+   "n": 17,
    "k": "muppet",
    "name": "The Muppets",
    "fx": "The Muppet Massacre",
    "group": "Cartoons & Kids",
    "desc": "Muppets, Fraggles and Jim Henson.",
-   "q": "(muppet OR muppets OR \"fraggle rock\" OR \"jim henson\" OR \"dark crystal\" OR \"the storyteller\") AND $VHS"
+   "q": "(muppet OR muppets OR \"fraggle rock\" OR \"jim henson\" OR \"dark crystal\" OR \"the storyteller\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 19,
+   "n": 18,
    "k": "looney",
    "name": "Looney Tunes & Merrie Melodies",
    "fx": "Loony Tombs",
    "group": "Cartoons & Kids",
    "desc": "Bugs, Daffy, Porky and the Warner shorts.",
-   "q": "(\"looney tunes\" OR \"merrie melodies\" OR \"bugs bunny\" OR \"daffy duck\" OR \"porky pig\" OR \"road runner\" OR \"tweety\" OR \"sylvester\" OR \"warner bros cartoon\" OR \"foghorn leghorn\") AND $VHS"
+   "q": "(\"looney tunes\" OR \"merrie melodies\" OR \"bugs bunny\" OR \"daffy duck\" OR \"porky pig\" OR \"road runner\" OR \"tweety\" OR \"sylvester\" OR \"warner bros cartoon\" OR \"foghorn leghorn\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|demolition man|vrillon|hijack|comic toons))"
   },
   {
-   "n": 20,
+   "n": 19,
    "k": "hanna",
    "name": "Hanna-Barbera & Scooby-Doo",
    "fx": "Hanna-Barberror",
@@ -239,22 +250,11 @@
    "q": "(((\"hanna-barbera\" OR \"hanna barbera\" OR \"flintstones\" OR \"jetsons\" OR \"yogi bear\" OR \"huckleberry hound\" OR \"top cat\" OR \"wacky races\" OR \"space ghost\" OR \"captain caveman\" OR \"josie and the pussycats\" OR \"johnny quest\") AND $VHS) OR ((\"scooby-doo\" OR \"scooby doo\" OR \"scooby doo where are you\" OR \"new scooby-doo\") AND (episode OR cartoon OR \"tv rip\" OR vhs)))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 21,
-   "k": "cartcart",
-   "name": "Cartoon Cartoons & 90s Hits",
-   "fx": "Cartoon Cartoons of Doom",
-   "group": "Cartoons & Kids",
-   "desc": "Dexter, Powerpuff, Rugrats, Animaniacs and the golden 90s.",
-   "q": "(((\"dexters laboratory\" OR \"dexter's laboratory\" OR \"powerpuff girls\" OR \"johnny bravo\" OR \"ed edd n eddy\" OR \"courage the cowardly dog\" OR \"cow and chicken\" OR \"i am weasel\" OR \"samurai jack\" OR \"mike lu and og\" OR \"codename kids next door\" OR \"grim adventures\") AND $VHS) OR ((\"animaniacs\" OR \"rugrats\" OR \"hey arnold\" OR \"recess\" OR \"doug\" OR \"pepper ann\" OR \"gargoyles\" OR \"darkwing duck\" OR \"tailspin\" OR \"pinky and the brain\" OR \"tiny toon adventures\" OR \"earthworm jim\" OR \"biker mice\" OR \"road rovers\") AND $VHS))",
-   "max": 150,
-   "slot": 60,
-   "cap": 1.25
-  },
-  {
-   "n": 22,
+   "n": 20,
    "k": "adultan",
    "name": "Adult & Primetime Animation",
    "fx": "Simpsons Hell",
@@ -263,10 +263,11 @@
    "q": "(((((\"family guy\" OR \"futurama\" OR \"king of the hill\" OR \"south park\" OR \"beavis and butt-head\" OR \"aeon flux\" OR \"daria\" OR \"duckman\" OR \"the critic\" OR \"dr katz\" OR \"home movies\" OR \"harvey birdman\" OR \"the tick\" OR \"mission hill\" OR \"clone high\") AND $VHS) OR (\"the simpsons\" AND (episode OR season OR \"tv rip\" OR broadcast OR vhs OR fox)))) OR ((\"family guy\" OR \"south park\" OR futurama OR \"king of the hill\" OR \"beavis and butt-head\" OR daria OR \"aeon flux\" OR \"the critic\" OR \"dr katz\" OR \"mission hill\") AND (episode OR season OR \"tv rip\" OR vhs OR broadcast)))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|japanese toilets|deleted and alternate|suspiria|family guy unaired))"
   },
   {
-   "n": 23,
+   "n": 21,
    "k": "toytoon",
    "name": "80s Toy & Superhero Cartoons",
    "fx": "Toy Box Terror",
@@ -275,34 +276,38 @@
    "q": "(((((\"transformers\" OR \"g.i. joe\" OR \"gi joe\" OR \"thundercats\" OR \"teenage mutant ninja turtles\" OR \"tmnt\" OR \"voltron\" OR \"visionaries\" OR \"m.a.s.k.\" OR \"centurions\" OR \"jem\" OR \"care bears\" OR \"smurfs\" OR \"real ghostbusters\" OR \"inspector gadget\" OR \"rainbow brite\" OR \"my little pony\" OR \"she-ra\") AND $VHS) OR ((transformers OR \"he-man\" OR \"g.i. joe\" OR thundercats OR \"ninja turtles\" OR voltron OR \"masters of the universe\" OR ghostbusters OR \"inspector gadget\" OR \"m.a.s.k.\" OR \"centurions\") AND (episode OR cartoon OR \"tv rip\" OR vhs)) OR ((\"saturday morning\" OR \"snorks\" OR \"pound puppies\" OR \"gummi bears\" OR \"duck tales\" OR \"chip n dale rescue rangers\" OR \"muppet babies\" OR \"alvin and the chipmunks\" OR \"garfield and friends\" OR \"ghostbusters\" OR \"kidd video\" OR \"pac-man cartoon\") AND $VHS))) OR ((((\"batman the animated series\" OR \"super friends\" OR \"superfriends\" OR \"justice league\" OR \"spider-man\" OR \"x-men\" OR \"teen titans\" OR \"fantastic four\" OR \"incredible hulk\" OR \"iron man\" OR \"avengers\" OR \"superman the animated series\" OR \"static shock\") AND $VHS) OR ((peanuts OR garfield OR \"charlie brown\" OR heathcliff OR \"archie\" OR \"dennis the menace\" OR \"bloom county\" OR \"calvin and hobbes\") AND (episode OR special OR cartoon) AND $VHS))))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|nes |fan est|reviews? episode|countrockula))"
   },
   {
-   "n": 24,
+   "n": 22,
    "k": "stopmo",
    "name": "Stop-Motion & Claymation",
    "fx": "Clay Crypt",
    "group": "Cartoons & Kids",
    "desc": "Gumby, Wallace and Gromit, Rankin/Bass and clay-mation oddities.",
-   "q": "(\"claymation\" OR \"stop motion\" OR \"stop-motion\" OR \"rankin bass\" OR \"wallace and gromit\" OR \"gumby\" OR \"pingu\" OR \"davey and goliath\" OR \"morph\" OR \"fireman sam\" OR \"postman pat\" OR \"celebrity deathmatch\" OR \"the california raisins\") AND $VHS"
+   "q": "(\"claymation\" OR \"stop motion\" OR \"stop-motion\" OR \"rankin bass\" OR \"wallace and gromit\" OR \"gumby\" OR \"pingu\" OR \"davey and goliath\" OR \"morph\" OR \"fireman sam\" OR \"postman pat\" OR \"celebrity deathmatch\" OR \"the california raisins\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 25,
+   "n": 23,
    "k": "eurotoon",
    "name": "European & Soviet Cartoons",
    "fx": "Euro-Toon Terror",
    "group": "Cartoons & Kids",
    "desc": "Asterix, Tintin, Moomin, Soyuzmultfilm and Czech animation.",
-   "q": "(\"asterix\" OR \"tintin\" OR \"moomin\" OR \"barbapapa\" OR \"pat et mat\" OR \"soyuzmultfilm\" OR \"soviet cartoon\" OR \"nu pogodi\" OR \"czech animation\" OR \"french animation\" OR \"heidi\" OR \"maya the bee\" OR \"vicky the viking\" OR \"dogtanian\" OR \"wickie\") AND $VHS"
+   "q": "(\"asterix\" OR \"tintin\" OR \"moomin\" OR \"barbapapa\" OR \"pat et mat\" OR \"soyuzmultfilm\" OR \"soviet cartoon\" OR \"nu pogodi\" OR \"czech animation\" OR \"french animation\" OR \"heidi\" OR \"maya the bee\" OR \"vicky the viking\" OR \"dogtanian\" OR \"wickie\") AND $VHS",
+   "must": "^(?!.*(?:family law|plastic surgery|zuckerman|knbc|kbvc|nightside|some prefer cake|sports illustrated|koons|\\bnews\\b))"
   },
   {
-   "n": 26,
+   "n": 24,
    "k": "garf",
    "name": "Garfield, Peanuts & Comic-Strip Toons",
    "fx": "Comic-Strip Chaos",
    "group": "Cartoons & Kids",
    "desc": "Charlie Brown, Garfield, Heathcliff and strip cartoons.",
-   "q": "(\"garfield\" OR \"peanuts\" OR \"charlie brown\" OR \"heathcliff\" OR \"snoopy\" OR \"the family circus\" OR \"dennis the menace\" OR \"archie\" OR \"blondie\" OR \"popeye\" OR \"mr magoo\") AND $VHS"
+   "q": "(\"garfield\" OR \"peanuts\" OR \"charlie brown\" OR \"heathcliff\" OR \"snoopy\" OR \"the family circus\" OR \"dennis the menace\" OR \"archie\" OR \"blondie\" OR \"popeye\" OR \"mr magoo\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|raw news|grp video|chicago buildings))"
   },
   {
    "n": 30,
@@ -317,7 +322,7 @@
    "slot": 120,
    "max": 200,
    "lj": false,
-   "must": "^(?!.*(?:seasons? \\d|complete series|ancient aliens|subtitle|dublado|dual lat|cinecalidad|hevc|x ?26[45]|hdtvrip|dual audio|\\bep \\d+|[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|seasons? \\d|complete series|ancient aliens|subtitle|dublado|dual lat|cinecalidad|hevc|x ?26[45]|hdtvrip|dual audio|\\bep \\d+|[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]))"
   },
   {
    "n": 31,
@@ -331,7 +336,8 @@
    "max": 240,
    "minLen": 2400,
    "cap": 2.0,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 32,
@@ -346,7 +352,7 @@
    "minLen": 3000,
    "cap": 2.0,
    "lj": false,
-   "must": "^(?!.*(?:mignon|musicals|cbeebies|full franchise|all episodes|eps? ?1-))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|mignon|musicals|cbeebies|full franchise|all episodes|eps? ?1-))"
   },
   {
    "n": 33,
@@ -358,7 +364,8 @@
    "q": "collection:Film_Noir",
    "slot": 120,
    "max": 200,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 34,
@@ -384,7 +391,8 @@
    "slot": 60,
    "max": 200,
    "cap": 1.5,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 36,
@@ -399,7 +407,7 @@
    "slot": 60,
    "cap": 1.25,
    "lj": false,
-   "must": "^(?!.*(?:kiss dragon|herbie|dragon ?ball|dbz|dragon gate|asterix|your name|big idea|musicals))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|kiss dragon|herbie|dragon ?ball|dbz|dragon gate|asterix|your name|big idea|musicals))"
   },
   {
    "n": 37,
@@ -413,7 +421,8 @@
    "max": 200,
    "minLen": 60,
    "cap": 1.25,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|janey reynolds|tanned legs|operation teapot))"
   },
   {
    "n": 38,
@@ -440,7 +449,8 @@
    "max": 200,
    "minLen": 3000,
    "cap": 1.25,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 40,
@@ -453,7 +463,8 @@
    "slot": 120,
    "max": 200,
    "war": true,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 41,
@@ -465,7 +476,8 @@
    "q": "(\"animated feature\" OR \"feature cartoon\" OR \"animated movie\" OR \"animated film\" OR \"cartoon feature\") AND mediatype:movies",
    "slot": 90,
    "max": 200,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 42,
@@ -480,7 +492,7 @@
    "minLen": 3000,
    "cap": 1.75,
    "lj": false,
-   "must": "^(?!.*(?:\\bnova\\b|documentar|rapeman|dick tracy))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|\\bnova\\b|documentar|rapeman|dick tracy))"
   },
   {
    "n": 43,
@@ -495,7 +507,8 @@
    "war": true,
    "minLen": 1200,
    "cap": 1.5,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 44,
@@ -508,7 +521,7 @@
    "slot": 120,
    "max": 200,
    "lj": false,
-   "must": "^(?!.*(?:three stooges|fed up|violent years|kept husbands|high gear|forgotten|death rides|satan|gunman|buck jones|chandler|girl-getters|east side kids|blood on))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|three stooges|fed up|violent years|kept husbands|high gear|forgotten|death rides|satan|gunman|buck jones|chandler|girl-getters|east side kids|blood on))"
   },
   {
    "n": 45,
@@ -522,7 +535,8 @@
    "max": 200,
    "minLen": 3000,
    "cap": 1.25,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 46,
@@ -535,7 +549,8 @@
    "slot": 120,
    "max": 200,
    "minLen": 3000,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 47,
@@ -549,7 +564,8 @@
    "max": 200,
    "minLen": 3000,
    "cap": 2.0,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 48,
@@ -563,7 +579,8 @@
    "max": 200,
    "minLen": 3000,
    "cap": 2.0,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 49,
@@ -576,7 +593,8 @@
    "minLen": 300,
    "slot": 30,
    "max": 90,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|casper|pokémon diamond))"
   },
   {
    "n": 50,
@@ -609,7 +627,8 @@
    "q": "(((collection:miscellaneous-japanese-tv OR ((\"japanese tv\" OR \"japanese television\" OR \"fuji tv\" OR \"nhk\" OR \"tv asahi\" OR \"tv tokyo\" OR \"nippon tv\" OR \"tbs japan\" OR \"japanese broadcast\" OR \"japan tv\") AND $VHS))) OR ((\"takeshi castle\" OR \"iron chef\" OR \"japanese game show\" OR \"japanese variety\" OR \"ninja warrior\" OR \"sasuke\" OR \"most extreme elimination\" OR \"gaki no tsukai\" OR \"ultra quiz\" OR \"tv champion\" OR \"udon\") AND $VHS) OR ((\"j-drama\" OR \"jdrama\" OR \"dorama\" OR \"japanese drama\" OR \"taiga drama\" OR \"asadora\" OR \"japanese series\") AND $VHS) OR ((\"j-pop\" OR \"jpop\" OR \"japanese music\" OR \"music station\" OR \"japanese idol\" OR \"visual kei\" OR \"city pop\" OR \"japanese concert\" OR \"mtv japan\" OR \"utaban\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.75
+   "cap": 1.75,
+   "must": "^(?!.*(?:nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
    "n": 53,
@@ -630,7 +649,8 @@
    "fx": "Fansub Frank",
    "group": "Anime & Japan",
    "desc": "Old-school tape-traded anime.",
-   "q": "(collection:anime_miscellaneous OR ((\"anime\" OR \"manga\") AND (\"vhs\" OR \"fansub\" OR \"laserdisc\") AND (\"1980s\" OR \"1990s\" OR \"80s\" OR \"90s\" OR \"tape\" OR \"tv rip\")))"
+   "q": "(collection:anime_miscellaneous OR ((\"anime\" OR \"manga\") AND (\"vhs\" OR \"fansub\" OR \"laserdisc\") AND (\"1980s\" OR \"1990s\" OR \"80s\" OR \"90s\" OR \"tape\" OR \"tv rip\")))",
+   "must": "^(?!.*(?:\\bbd\\b|\\bhd\\b|ver anime|\\bcap \\d|papa datte|yarichin))"
   },
   {
    "n": 55,
@@ -644,11 +664,15 @@
   {
    "n": 56,
    "k": "mecha",
-   "name": "Mecha Anime",
+   "name": "Mecha & Classic Anime",
    "fx": "Mecha Mayhem",
    "group": "Anime & Japan",
    "desc": "Giant robots: Gundam, Macross, Robotech, Evangelion and more.",
-   "q": "(\"gundam\" OR \"macross\" OR \"robotech\" OR \"evangelion\" OR \"mazinger\" OR \"code geass\" OR \"gurren lagann\" OR \"patlabor\" OR \"mecha\" OR \"votoms\" OR \"zoids\" OR \"getter robo\" OR \"escaflowne\") AND $VHS"
+   "q": "(((\"gundam\" OR \"macross\" OR \"robotech\" OR \"evangelion\" OR \"mazinger\" OR \"code geass\" OR \"gurren lagann\" OR \"patlabor\" OR \"mecha\" OR \"votoms\" OR \"zoids\" OR \"getter robo\" OR \"escaflowne\") AND $VHS) OR ((\"astro boy\" OR \"speed racer\" OR \"kimba\" OR \"gatchaman\" OR \"battle of the planets\" OR \"star blazers\" OR \"lupin\" OR \"ulysses 31\" OR \"mazinger\" OR \"space adventure cobra\" OR \"captain harlock\" OR \"ninja scroll\" OR \"tezuka\" OR \"mach go go go\") AND $VHS))",
+   "max": 150,
+   "slot": 60,
+   "cap": 1.25,
+   "must": "^(?!.*(?:central park media in store|bomfunk|spiral zone|johnny destiny|2000s))"
   },
   {
    "n": 57,
@@ -657,19 +681,11 @@
    "fx": "Magical Girl Misery",
    "group": "Anime & Japan",
    "desc": "Sailor Moon, Cardcaptor Sakura, Utena and shojo classics.",
-   "q": "(\"sailor moon\" OR \"cardcaptor sakura\" OR \"magical girl\" OR \"shojo\" OR \"fruits basket\" OR \"ouran\" OR \"revolutionary girl utena\" OR \"pretty cure\" OR \"magic knight rayearth\" OR \"tokyo mew mew\" OR \"creamy mami\" OR \"kodocha\") AND $VHS"
+   "q": "(\"sailor moon\" OR \"cardcaptor sakura\" OR \"magical girl\" OR \"shojo\" OR \"fruits basket\" OR \"ouran\" OR \"revolutionary girl utena\" OR \"pretty cure\" OR \"magic knight rayearth\" OR \"tokyo mew mew\" OR \"creamy mami\" OR \"kodocha\") AND $VHS",
+   "must": "^(?!.*(?:kiosk|doug walker|garbage|frosty|cavaleiros|masked belle))"
   },
   {
    "n": 58,
-   "k": "oldanime",
-   "name": "Classic Anime (70s & 80s)",
-   "fx": "Retro Anime Rot",
-   "group": "Anime & Japan",
-   "desc": "Astro Boy, Speed Racer, Battle of the Planets, Star Blazers and old dubs.",
-   "q": "(\"astro boy\" OR \"speed racer\" OR \"kimba\" OR \"gatchaman\" OR \"battle of the planets\" OR \"star blazers\" OR \"lupin\" OR \"ulysses 31\" OR \"mazinger\" OR \"space adventure cobra\" OR \"captain harlock\" OR \"ninja scroll\" OR \"tezuka\" OR \"mach go go go\") AND $VHS"
-  },
-  {
-   "n": 59,
    "k": "darkanime",
    "name": "Dark & Seinen Anime",
    "fx": "Anime After Dark",
@@ -678,7 +694,7 @@
    "q": "(\"cowboy bebop\" OR \"ghost in the shell\" OR \"akira\" OR \"berserk\" OR \"serial experiments lain\" OR \"death note\" OR \"hellsing\" OR \"trigun\" OR \"samurai champloo\" OR \"paranoia agent\" OR \"ergo proxy\" OR \"vampire hunter d\" OR \"ninja scroll\" OR \"perfect blue\") AND $VHS"
   },
   {
-   "n": 60,
+   "n": 59,
    "k": "animecom",
    "name": "Anime on TV: Dubs & Broadcasts",
    "fx": "Dubbed Dread",
@@ -687,7 +703,7 @@
    "q": "(\"4kids\" OR \"fox box\" OR \"foxbox\" OR \"kids wb\" OR \"toonami\" OR \"yu-gi-oh\" OR \"dragon ball\" OR \"digimon\" OR \"sonic x\" OR \"shaman king\" OR \"one piece\" OR \"tokyo mew mew\" OR \"mew mew power\" OR \"cyborg 009\" OR \"medabots\" OR \"beyblade\") AND $VHS"
   },
   {
-   "n": 70,
+   "n": 60,
    "k": "med",
    "name": "Medical TV",
    "fx": "Surgery Frank",
@@ -696,19 +712,21 @@
    "q": "(((\"chicago hope\" OR \"st elsewhere\" OR \"marcus welby\" OR \"quincy\" OR \"dr kildare\" OR \"ben casey\" OR \"scrubs\" OR \"house md\" OR \"greys anatomy\" OR \"doctor quinn\" OR \"medical center\" OR \"trapper john\" OR \"doogie howser\" OR \"emergency!\" OR \"casualty\" OR \"holby city\" OR \"diagnosis murder\" OR \"e.r.\") AND $VHS) OR ((\"dr quinn\" OR \"dr katz\" OR \"dr ruth\" OR \"dr phil\" OR \"dr oz\" OR \"dr drew\" OR \"dr demento\" OR \"doctor snuggles\" OR \"doctor in the house\" OR \"doctor at large\" OR \"doctor in charge\" OR \"doc martin\" OR \"doctor finlay\" OR \"doctor blake\" OR \"doc hollywood\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|santa claus|torrance|duckboy|we will rock|wsav|eenet|radioactive))"
   },
   {
-   "n": 71,
+   "n": 61,
    "k": "soap",
    "name": "Soap Operas",
    "fx": "Soap Scum",
    "group": "Classic TV",
    "desc": "General Hospital, Days of Our Lives and the rest.",
-   "q": "(\"general hospital\" OR \"days of our lives\" OR \"all my children\" OR \"one life to live\" OR \"guiding light\" OR \"young and the restless\" OR \"as the world turns\" OR \"dark shadows\" OR \"santa barbara\" OR \"soap opera\" OR \"bold and the beautiful\" OR \"another world\") AND $VHS"
+   "q": "(\"general hospital\" OR \"days of our lives\" OR \"all my children\" OR \"one life to live\" OR \"guiding light\" OR \"young and the restless\" OR \"as the world turns\" OR \"dark shadows\" OR \"santa barbara\" OR \"soap opera\" OR \"bold and the beautiful\" OR \"another world\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 72,
+   "n": 62,
    "k": "sitcom",
    "name": "TV Land & Classic TV",
    "fx": "TV Landfill",
@@ -717,10 +735,11 @@
    "q": "(((\"sitcom\" OR \"tgif\" OR \"must see tv\" OR \"tv land\" OR \"nick at nite\" OR \"laugh track\") AND $VHS) OR (collection:classic_tv_1950s) OR (collection:classic_tv_1960s) OR (collection:classic_tv_1970s) OR (collection:classic_tv_1980s) OR (collection:classic_tv_1990s) OR (collection:tvprograms) OR (collection:classic_tv) OR ((\"saved by the bell\" OR dawson OR \"beverly hills 90210\" OR \"boy meets world\" OR \"sabrina the teenage witch\" OR degrassi OR \"party of five\" OR \"my so-called life\" OR \"clarissa\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 3
+   "cap": 3,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|commodore|mac update|computer|herr doktor|granny.s garden|arabic|odyssey|new chairs))"
   },
   {
-   "n": 73,
+   "n": 63,
    "k": "late",
    "name": "Late Night & Talk Shows",
    "fx": "Late Night Frank",
@@ -729,10 +748,11 @@
    "q": "(((\"late night\" OR \"letterman\" OR \"tonight show\" OR \"johnny carson\" OR \"conan\" OR \"jay leno\" OR \"arsenio\" OR \"craig kilborn\") AND $VHS) OR ((\"oprah\" OR \"donahue\" OR \"jerry springer\" OR \"ricki lake\" OR \"sally jessy\" OR \"maury\" OR \"geraldo\" OR \"montel\" OR \"phil donahue\" OR \"regis\") AND $VHS) OR ((\"donahue\" OR \"oprah\" OR \"geraldo\" OR \"jerry springer\" OR \"ricki lake\" OR \"sally jessy\" OR \"maury\" OR \"montel\" OR \"jenny jones\" OR \"phil donahue\" OR \"rosie\") AND $VHS) OR ((\"saturday night live\" OR snl) AND (episode OR season OR sketch OR \"host\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.75
+   "cap": 1.75,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|sexual|blue review|x certificate|too hot for tv|beach babes|encounters))"
   },
   {
-   "n": 74,
+   "n": 64,
    "k": "prize",
    "name": "Game Show Network",
    "fx": "Game Show Network (Evil Edition)",
@@ -741,10 +761,11 @@
    "q": "(((collection:gameshows OR ((\"game show\" OR \"family feud\" OR \"wheel of fortune\" OR \"card sharks\" OR \"match game\" OR \"press your luck\" OR \"gsn\" OR \"double dare\" OR \"supermarket sweep\" OR \"newlywed game\") AND $VHS))) OR (collection:gameshow_jeopardy) OR (collection:gameshow_tpir))",
    "max": 150,
    "slot": 60,
-   "cap": 1.5
+   "cap": 1.5,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|\\bvts\\b|mud wrestling|a team))"
   },
   {
-   "n": 75,
+   "n": 65,
    "k": "comedy",
    "name": "Comedy & Variety",
    "fx": "Comedy Cemetery",
@@ -753,10 +774,11 @@
    "q": "(((\"comedy central\" OR \"stand-up\" OR \"stand up comedy\" OR \"comedy special\" OR \"comedy club\" OR \"mst3k\" OR \"mystery science theater\" OR \"kids in the hall\" OR \"mad tv\" OR \"in living color\" OR \"sketch comedy\") AND $VHS) OR ((\"variety show\" OR \"carol burnett\" OR \"ed sullivan\" OR \"sonny and cher\" OR \"dean martin\" OR \"red skelton\" OR \"jackie gleason\" OR \"laugh-in\" OR \"smothers brothers\" OR \"tonight show\") AND $VHS) OR ((\"sketch comedy\" OR \"kids in the hall\" OR \"monty python\" OR \"mad tv\" OR \"in living color\" OR \"the state\" OR \"mr show\" OR \"sctv\" OR \"fridays\" OR \"almost live\" OR \"whose line\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.5
+   "cap": 1.5,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|get up, stand up|filmstrip|infantino|fast forward scenes|black worms))"
   },
   {
-   "n": 80,
+   "n": 70,
    "k": "xmas",
    "name": "The Christmas Channel",
    "fx": "The Frankmas Channel",
@@ -765,30 +787,24 @@
    "q": "(((\"christmas\" OR \"xmas\" OR \"holiday special\" OR \"santa claus\" OR \"rudolph\" OR \"rankin bass\" OR \"charlie brown christmas\" OR \"a christmas carol\" OR \"frosty\" OR \"grinch\" OR \"nutcracker\" OR \"yule\") AND $VHS) OR ((\"christmas episode\" OR \"christmas special\" OR \"holiday episode\" OR \"very special christmas\" OR \"christmas show\") AND $VHS) OR ((\"christmas\" OR \"xmas\" OR \"holiday\") AND (\"concert\" OR \"variety\" OR \"carols\" OR \"parade\" OR \"tv special\" OR \"morning show\" OR \"choir\" OR \"celebration\") AND $VHS))",
    "slot": 60,
    "max": 150,
-   "cap": 1.5
+   "cap": 1.5,
+   "must": "^(?!.*(?:bruce show|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 81,
-   "k": "xtoon",
-   "name": "Christmas Cartoons",
-   "fx": "Frankmas Toons",
-   "group": "Frankmas",
-   "desc": "Animated Christmas specials and holiday episodes.",
-   "q": "(\"christmas\" OR \"xmas\" OR \"holiday\") AND (\"cartoon\" OR \"animated\" OR \"rankin bass\" OR \"charlie brown\" OR \"grinch\" OR \"frosty\" OR \"garfield\" OR \"peanuts\" OR \"muppet\" OR \"simpsons\" OR \"looney tunes\") AND $VHS"
-  },
-  {
-   "n": 82,
+   "n": 71,
    "k": "xmov",
-   "name": "Christmas Movies",
+   "name": "Christmas Movies & Cartoons",
    "fx": "Frankmas Movies",
    "group": "Frankmas",
    "desc": "Made-for-TV and feature Christmas movies.",
-   "q": "(\"christmas\" OR \"xmas\") AND (\"movie\" OR \"film\" OR \"tv movie\" OR \"made for tv\" OR \"feature\" OR \"hallmark\" OR \"lifetime\") AND $VHS",
-   "slot": 120,
-   "max": 200
+   "q": "(((\"christmas\" OR \"xmas\") AND (\"movie\" OR \"film\" OR \"tv movie\" OR \"made for tv\" OR \"feature\" OR \"hallmark\" OR \"lifetime\") AND $VHS) OR ((\"christmas\" OR \"xmas\" OR \"holiday\") AND (\"cartoon\" OR \"animated\" OR \"rankin bass\" OR \"charlie brown\" OR \"grinch\" OR \"frosty\" OR \"garfield\" OR \"peanuts\" OR \"muppet\" OR \"simpsons\" OR \"looney tunes\") AND $VHS))",
+   "slot": 60,
+   "max": 200,
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|george michael|adverts|fashion horses|pikachu|kazuyoshi|manitoba))"
   },
   {
-   "n": 90,
+   "n": 80,
    "k": "mtv",
    "name": "MTV & Music TV",
    "fx": "Empty TV",
@@ -799,10 +815,11 @@
    "minLen": 90,
    "max": 150,
    "slot": 30,
-   "cap": 3
+   "cap": 3,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|1990s vhs))"
   },
   {
-   "n": 100,
+   "n": 90,
    "k": "espnc",
    "name": "ESPN Classic & Sports",
    "fx": "ESPN Classic-ally Evil",
@@ -812,22 +829,22 @@
    "max": 150,
    "slot": 60,
    "cap": 3,
-   "must": "^(?!.*(?:noitcelloc|etelpmoc))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|yeah right|foxy|noitcelloc|etelpmoc))"
   },
   {
-   "n": 110,
+   "n": 100,
    "k": "sci",
    "name": "Science TV",
    "fx": "Mad Science TV",
    "group": "True Crime & Docs",
    "desc": "Only science: Bill Nye, Mr. Wizard, Beakman, Cosmos, Newton's Apple, 3-2-1 Contact and science documentaries.",
    "q": "(\"bill nye\" OR \"beakman\" OR \"mr. wizard\" OR \"mr wizard\" OR \"carl sagan\" OR \"cosmos\" OR \"3-2-1 contact\" OR \"newton's apple\" OR \"magic school bus\" OR \"mythbusters\" OR \"scientific american frontiers\" OR \"science show\" OR \"science experiments\" OR \"physics\" OR \"chemistry\" OR \"biology\" OR \"astronomy\") AND mediatype:movies",
-   "must": "bill nye|beakman|wizard|cosmos|sagan|contact|newton|magic school bus|mythbusters|scientific american|science|experiment|physics|chemistry|biology|astronomy",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|pandemic|propaganda masterpiece)).*(?:bill nye|beakman|wizard|cosmos|sagan|contact|newton|magic school bus|mythbusters|scientific american|science|experiment|physics|chemistry|biology|astronomy)",
    "slot": 30,
    "max": 200
   },
   {
-   "n": 111,
+   "n": 101,
    "k": "id",
    "name": "True Crime & Investigation",
    "fx": "Crime Time Frank",
@@ -837,10 +854,11 @@
    "war": true,
    "max": 150,
    "slot": 60,
-   "cap": 2.0
+   "cap": 2.0,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|rusty lake|warner bros \\d{4}x|bugs sam|too hot for tv))"
   },
   {
-   "n": 112,
+   "n": 102,
    "k": "sight",
    "name": "Paranormal & Sightings",
    "fx": "Sightings of Doom",
@@ -849,10 +867,11 @@
    "q": "(((\"sightings\" OR \"paranormal\" OR \"ancient aliens\" OR \"ghost hunters\" OR \"in search of\" OR \"mysterious universe\" OR \"ufo\" OR \"haunted\" OR \"unexplained\") AND $VHS) OR ((\"ufo\" OR \"bigfoot\" OR \"sasquatch\" OR \"ghost hunters\" OR \"paranormal\" OR \"psychic\" OR \"in search of\" OR \"loch ness\" OR \"alien abduction\" OR \"haunted\" OR \"strange universe\" OR \"sightings\" OR \"weird tv\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:flea market|furjana|intuitive body|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 113,
+   "n": 103,
    "k": "disc",
    "name": "Discovery, NatGeo & Science",
    "fx": "Discovery of Doom",
@@ -862,10 +881,11 @@
    "war": true,
    "max": 150,
    "slot": 60,
-   "cap": 1.75
+   "cap": 1.75,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 114,
+   "n": 104,
    "k": "hist",
    "name": "History & Biography",
    "fx": "History of Frank",
@@ -875,10 +895,11 @@
    "war": true,
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|urdu translation))"
   },
   {
-   "n": 115,
+   "n": 105,
    "k": "space",
    "name": "NASA & Aviation",
    "fx": "NASA TV (Evil Edition)",
@@ -888,10 +909,11 @@
    "slot": 60,
    "max": 200,
    "minLen": 300,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:jsc20|rnasa|measurement|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 120,
+   "n": 110,
    "k": "warfoot",
    "name": "War Footage",
    "fx": "War Footage Of Frank",
@@ -901,10 +923,11 @@
    "war": true,
    "max": 150,
    "slot": 60,
-   "cap": 2.25
+   "cap": 2.25,
+   "must": "^(?!.*(?:democracy now|staff film report|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 130,
+   "n": 120,
    "k": "newsreel",
    "name": "Newsreels, Cold War & Classroom Films",
    "fx": "Newsreel Nightmares",
@@ -914,20 +937,22 @@
    "war": true,
    "slot": 30,
    "max": 150,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 131,
+   "n": 121,
    "k": "ancient",
    "name": "Ancient & Medieval History",
    "fx": "Ye Olde Misery Channel",
    "group": "History",
    "desc": "Rome, Egypt, Vikings, knights and the dark ages.",
    "q": "(\"ancient rome\" OR \"ancient egypt\" OR \"ancient greece\" OR \"vikings\" OR \"medieval\" OR \"knights\" OR \"crusades\" OR \"pyramids\" OR \"roman empire\" OR \"dark ages\" OR \"middle ages\") AND (\"documentary\" OR \"history\" OR \"series\" OR \"episode\" OR \"film\") AND mediatype:movies",
-   "war": true
+   "war": true,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|army of darkness|kicking it|digital tipping|usurped|parkettes|cruise movie|braveheart))"
   },
   {
-   "n": 140,
+   "n": 130,
    "k": "hgtv",
    "name": "Home, Garden & Travel",
    "fx": "HGTV (Evil Edition)",
@@ -936,19 +961,21 @@
    "q": "(((((\"hgtv\" OR \"this old house\" OR \"bob vila\" OR \"trading spaces\" OR \"home and garden\" OR \"ask this old house\" OR \"yankee workshop\" OR \"home improvement\") AND $VHS) OR ((\"craft\" OR \"knitting\" OR \"crochet\" OR \"sewing\" OR \"quilting\" OR \"woodworking\" OR \"pottery\" OR \"scrapbooking\" OR \"cross stitch\" OR \"macrame\" OR \"diy\") AND $VHS) OR ((\"bob ross\" OR \"joy of painting\" OR \"paint along\" OR \"painting with\" OR \"jerry yarnell\" OR \"wilson bickford\" OR \"paint a masterpiece\") AND $VHS) OR ((gardening OR \"victory garden\" OR \"garden show\" OR \"gardeners world\" OR horticulture OR \"home gardener\") AND $VHS) OR ((\"fashion tv\" OR \"house of style\" OR runway OR \"fashion show\" OR supermodel OR \"style with elsa klensch\") AND $VHS) OR ((\"qvc\" OR \"hsn\" OR \"home shopping\" OR \"shop at home\" OR \"shopping channel\") AND $VHS))) OR ((((\"travel channel\" OR \"rick steves\" OR \"globe trekker\" OR \"lonely planet\" OR \"travel show\" OR \"samantha brown\" OR \"anthony bourdain\") AND $VHS) OR ((\"weather channel\" OR \"local on the 8s\" OR \"weatherstar\" OR \"intellistar\" OR \"weather forecast\") AND $VHS))))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\bqvc\\b|shop at home|weather channel|fool time|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|object:vault|pawpaw|new wave|rivington|monttu))"
   },
   {
-   "n": 141,
+   "n": 131,
    "k": "food",
    "name": "Food Network",
    "fx": "Food Nightmare Network",
    "group": "Home & Hobbies",
    "desc": "Cooking shows and kitchen legends.",
-   "q": "(\"food network\" OR \"emeril\" OR \"iron chef\" OR \"great chefs\" OR \"two fat ladies\" OR \"naked chef\" OR \"yan can cook\" OR \"julia child\" OR \"galloping gourmet\" OR \"cooking show\" OR \"frugal gourmet\") AND $VHS"
+   "q": "(\"food network\" OR \"emeril\" OR \"iron chef\" OR \"great chefs\" OR \"two fat ladies\" OR \"naked chef\" OR \"yan can cook\" OR \"julia child\" OR \"galloping gourmet\" OR \"cooking show\" OR \"frugal gourmet\") AND $VHS",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|^l c episode))"
   },
   {
-   "n": 150,
+   "n": 140,
    "k": "gamedoc",
    "name": "Video Game Documentaries",
    "fx": "Pixel Documentaries",
@@ -957,10 +984,11 @@
    "q": "(\"video game\" OR \"video games\" OR \"videogame\" OR \"gaming\" OR \"esports\" OR \"speedrunning\" OR \"playstation\" OR \"xbox\" OR \"nintendo\" OR \"mario\" OR \"zelda\" OR \"sega\" OR \"atari\" OR \"arcade\" OR \"pc gaming\" OR \"half-life\" OR \"doom\" OR \"quake\" OR \"indie game\" OR \"game developer\" OR \"game design\" OR \"kojima\" OR \"miyamoto\" OR \"console wars\") AND (\"documentary\" OR \"documentaries\" OR \"making of\" OR \"history of\" OR \"behind the scenes\" OR \"interview\" OR \"retrospective\" OR \"story of\") AND mediatype:movies",
    "minLen": 900,
    "slot": 60,
-   "max": 180
+   "max": 180,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|guardie e ladri|borghese|longplay|monicelli|fan translation|warrior cats|super mario bros. movie|fantastic four))"
   },
   {
-   "n": 160,
+   "n": 150,
    "k": "bbc",
    "name": "BBC, ITV & Irish TV",
    "fx": "BBC (Evil Edition)",
@@ -969,10 +997,11 @@
    "q": "(((collection:louisbbcvhs OR ((\"bbc\" OR \"bbc one\" OR \"bbc two\" OR \"monty python\" OR \"fawlty towers\" OR \"blackadder\" OR \"only fools and horses\" OR \"the young ones\" OR \"top gear\" OR \"dads army\") AND $VHS))) OR ((collection:coronationstreettv OR ((\"itv\" OR \"channel 4\" OR \"channel four\" OR \"thames television\" OR \"granada\" OR \"lwt\" OR \"yorkshire television\" OR \"central television\" OR \"tvs\") AND $VHS))) OR ((\"rte\" OR \"irish tv\" OR \"irish television\" OR \"telefis eireann\" OR \"rte one\" OR \"irish broadcast\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.5
+   "cap": 1.5,
+   "must": "^(?!.*(?:nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
-   "n": 161,
+   "n": 151,
    "k": "aus",
    "name": "Australia, NZ, Canada & South Africa",
    "fx": "Down Under Dread",
@@ -982,10 +1011,10 @@
    "max": 150,
    "slot": 60,
    "cap": 2.0,
-   "must": "^(?!.*(?:\\bwgn\\b|\\bwls\\b|\\bwor\\b|\\bmtv\\b|\\bads\\b|whdh|wmaq|magnum|bozo|stooges|sesame|ads-\\d|with ads|demento))"
+   "must": "^(?!.*(?:nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke|\\bwgn\\b|\\bwls\\b|\\bwor\\b|\\bmtv\\b|\\bads\\b|whdh|wmaq|magnum|bozo|stooges|sesame|ads-\\d|with ads|demento))"
   },
   {
-   "n": 162,
+   "n": 152,
    "k": "india",
    "name": "Indian & Pakistani TV",
    "fx": "Indi-Evil TV",
@@ -994,10 +1023,11 @@
    "q": "(((\"doordarshan\" OR \"star plus\" OR \"zee tv\" OR \"indian tv serial\" OR \"mahabharat\" OR \"ramayan\" OR \"hindi serial\" OR \"indian television\" OR \"chitrahaar\" OR \"malgudi days\") AND $VHS) OR ((\"bollywood\" OR \"hindi film\" OR \"hindi movie\" OR \"indian cinema\" OR \"tamil film\" OR \"telugu film\" OR \"malayalam film\")) OR ((\"hindi serial\" OR \"hum log\" OR buniyaad OR nukkad OR byomkesh OR \"dekh bhai dekh\" OR shaktimaan OR chandrakanta OR \"alif laila\" OR \"zee horror show\")) OR ((\"tamil serial\" OR \"tamil tv\" OR \"telugu serial\" OR \"telugu tv\" OR \"sun tv\" OR \"vijay tv\" OR \"malayalam serial\" OR \"kannada serial\" OR \"bengali serial\" OR \"marathi serial\")) OR ((\"ptv\" OR \"pakistani tv\" OR \"urdu drama\" OR \"pakistan television\" OR \"urdu tv\" OR \"pakistani drama\") AND $VHS))",
    "max": 220,
    "slot": 60,
-   "cap": 2.0
+   "cap": 2.0,
+   "must": "^(?!.*(?:nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
-   "n": 163,
+   "n": 153,
    "k": "korea",
    "name": "East & Southeast Asia TV",
    "fx": "Asia-Evil TV",
@@ -1006,10 +1036,11 @@
    "q": "((((collection:southkoreantv OR collection:koreancentraltelevision) OR ((\"korean drama\" OR \"kdrama\" OR \"k-drama\" OR \"kbs\" OR \"mbc\" OR \"sbs\" OR \"korean movie\" OR \"korean tv\" OR \"korean film\") AND $VHS))) OR ((\"hong kong\" OR \"cantonese\" OR \"shaw brothers\" OR \"jackie chan\" OR \"chow yun-fat\" OR \"john woo\" OR \"wong kar-wai\") AND (\"movie\" OR \"film\" OR \"vhs\")) OR ((collection:chinesetv OR ((\"chinese tv\" OR \"mandarin\" OR \"cctv\" OR \"tvb\" OR \"taiwanese\" OR \"chinese drama\" OR \"chinese television\") AND $VHS))) OR (((collection:thaitelevision OR collection:vietnamesetv) OR ((\"filipino\" OR \"philippine tv\" OR \"tagalog\" OR \"indonesian tv\" OR \"thai film\" OR \"thai tv\" OR \"vietnamese\" OR \"malaysian\" OR \"singapore tv\") AND $VHS))) OR ((\"vietnamese tv\" OR \"vtv\" OR \"vietnamese television\" OR \"vietnam tv\" OR \"paris by night\") AND $VHS) OR ((\"thai tv\" OR \"thai television\" OR \"lakorn\" OR \"thai drama\" OR \"thai movie\" OR \"channel 7 thailand\") AND $VHS) OR ((\"abs-cbn\" OR \"gma network\" OR \"filipino tv\" OR \"pinoy\" OR \"philippine tv\" OR \"tagalog tv\" OR \"tagalog movie\") AND $VHS))",
    "max": 200,
    "slot": 60,
-   "cap": 2.5
+   "cap": 2.5,
+   "must": "^(?!.*(?:[a-z]{2,6}( [a-z]+)? \\d{1,3}([ -]?sp)?( \\w+)?$|[a-z]+\\d{5,}\\w*$|nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
-   "n": 164,
+   "n": 154,
    "k": "latam",
    "name": "Latin American TV",
    "fx": "Latin Lunacy TV",
@@ -1018,10 +1049,11 @@
    "q": "(((\"telemundo\" OR \"univision\" OR \"televisa\" OR \"telenovela\" OR \"spanish tv\" OR \"mexican tv\" OR \"chespirito\" OR \"chavo del ocho\" OR \"sabado gigante\" OR \"latin american tv\") AND $VHS) OR ((\"mexican film\" OR \"cine mexicano\" OR \"cine de oro\" OR \"argentine film\" OR \"brazilian film\" OR \"spanish film\" OR \"luchador\" OR \"el santo\" OR \"pelicula\")) OR ((\"argentine tv\" OR \"television argentina\" OR \"argentina tv\" OR \"telefe\" OR \"canal 13 argentina\" OR \"chilean tv\" OR \"uruguayan tv\") AND $VHS) OR ((\"cuban tv\" OR \"television cubana\" OR \"cubavision\" OR \"puerto rican tv\" OR \"dominican tv\" OR \"caribbean tv\" OR \"jamaican tv\" OR \"trinidad tv\") AND $VHS) OR ((\"tv globo\" OR \"rede globo\" OR \"brazilian tv\" OR \"televisao brasileira\" OR \"novela\" OR \"xuxa\" OR \"sbt\" OR \"tv manchete\" OR \"programa do\" OR \"brasil\") AND $VHS))",
    "max": 200,
    "slot": 60,
-   "cap": 2.0
+   "cap": 2.0,
+   "must": "^(?!.*(?:nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
-   "n": 165,
+   "n": 155,
    "k": "fr",
    "name": "European TV",
    "fx": "Euro-Evil TV",
@@ -1030,10 +1062,11 @@
    "q": "(((collection:c8television OR ((\"french tv\" OR \"tf1\" OR \"antenne 2\" OR \"canal+\" OR \"canal plus\" OR \"france 2\" OR \"french film\" OR \"cinema francais\" OR \"french television\") AND $VHS))) OR ((\"german tv\" OR \"ard\" OR \"zdf\" OR \"rtl\" OR \"sat.1\" OR \"tatort\" OR \"krimi\" OR \"derrick\" OR \"sandmannchen\" OR \"deutsches fernsehen\") AND $VHS) OR ((\"italian tv\" OR \"rai\" OR \"mediaset\" OR \"italian film\" OR \"cinema italiano\" OR \"canale 5\" OR \"italian television\") AND $VHS) OR ((\"tve\" OR \"television espanola\" OR \"antena 3\" OR \"telecinco\" OR \"spanish tv\" OR \"españa tv\" OR \"television española\" OR \"uno dos tres\" OR \"un dos tres\") AND $VHS) OR ((\"rtp\" OR \"portuguese tv\" OR \"televisao portuguesa\" OR \"sic portugal\" OR \"tvi portugal\" OR \"portugal tv\") AND $VHS) OR ((\"greek tv\" OR \"ert greece\" OR \"greek television\" OR \"ellinikes tainies\" OR \"greek movie\" OR \"antenna greece\" OR \"mega channel greece\") AND $VHS) OR ((\"polish tv\" OR \"tvp\" OR \"telewizja polska\" OR \"polskie\" OR \"polish television\" OR \"dobranocka\") AND $VHS) OR (((collection:telewizja-polska OR collection:montenegrotv) OR ((\"polish tv\" OR \"czech tv\" OR \"hungarian tv\" OR \"yugoslav\" OR \"romanian tv\" OR \"bulgarian tv\" OR \"eastern bloc\" OR \"ceskoslovenska televize\" OR \"polish film\" OR \"czech film\") AND $VHS))) OR ((\"czech tv\" OR \"ceskoslovenska televize\" OR \"czechoslovak\" OR \"hungarian tv\" OR \"magyar televizio\" OR \"slovak tv\" OR \"pohadka\" OR \"ceska televize\") AND $VHS) OR (((collection:sveriges_television OR collection:norwegian-television) OR ((\"swedish tv\" OR \"norwegian tv\" OR \"danish tv\" OR \"finnish tv\" OR \"svt\" OR \"nrk\" OR \"nordic\" OR \"scandinavian tv\") AND $VHS))) OR (collection:dutchtelevision) OR ((\"soviet\" OR \"russian tv\" OR \"ussr\" OR \"soyuzmultfilm\" OR \"channel one russia\" OR \"soviet tv\" OR \"russian film\" OR \"mosfilm\" OR \"russian cartoons\") AND $VHS) OR ((\"turkish film\" OR \"yesilcam\" OR \"turkish tv\" OR \"trt\" OR \"turkish television\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 3
+   "cap": 3,
+   "must": "^(?!.*(?:teckenspr|propaganda|asselineau|mafia|nollywood|nigerian movies|full movie|pel[ií]cula|full hindi|hindi film|classic hindi|bollywood|juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
-   "n": 166,
+   "n": 156,
    "k": "arab",
    "name": "Middle East & Africa TV",
    "fx": "Arab-Evil TV",
@@ -1042,10 +1075,11 @@
    "q": "(((\"arabic tv\" OR \"egyptian film\" OR \"arab tv\" OR \"lebanese tv\" OR \"egyptian cinema\" OR \"arabic film\" OR \"mbc arab\") AND $VHS) OR ((\"nollywood\" OR \"nigerian film\" OR \"african film\" OR \"south african tv\" OR \"ghanaian film\" OR \"kenyan tv\") AND $VHS) OR ((\"persian tv\" OR \"iranian tv\" OR \"farsi tv\" OR \"irib\" OR \"persian television\" OR \"iranian television\") AND $VHS) OR ((\"israeli tv\" OR \"hebrew tv\" OR \"israel television\" OR \"channel 1 israel\" OR \"israeli broadcast\" OR \"kan 11\") AND $VHS) OR ((\"nollywood\" OR \"nigerian movie\" OR \"nigerian tv\" OR \"ghanaian movie\" OR \"african movie\" OR \"naija\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 2.0
+   "cap": 2.0,
+   "must": "^(?!.*(?:juke ?box|\\bsongs\\b|uncensored|bondage|karaoke))"
   },
   {
-   "n": 170,
+   "n": 160,
    "k": "reality",
    "name": "Reality & Awards Shows",
    "fx": "Reality Rot",
@@ -1054,10 +1088,11 @@
    "q": "(((\"real world\" OR survivor OR \"big brother\" OR \"reality show\" OR \"the osbournes\" OR jackass OR \"cops\") AND $VHS) OR ((\"oscars\" OR \"emmys\" OR \"grammys\" OR \"awards show\" OR \"mtv video music awards\" OR \"golden globes\" OR \"tony awards\" OR \"miss america\" OR \"live aid\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:bam margera|full measure|our town live|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|big data|nineteen eighty|broken wings|delordmt|dmt\\d|real world tag|dismissed))"
   },
   {
-   "n": 171,
+   "n": 161,
    "k": "rand",
    "name": "Random TV",
    "fx": "Random Frank",
@@ -1066,19 +1101,21 @@
    "q": "(((\"recorded from tv\" OR \"taped off tv\" OR \"recorded off tv\" OR \"off-air recording\" OR \"tv recording\" OR \"vhs recording\" OR \"off air\") AND $VHS) OR (collection:vhstvshows) OR ((\"magic show\" OR \"magician\" OR \"david copperfield\" OR \"penn and teller\" OR \"houdini\" OR \"circus\" OR \"ringling\" OR \"sideshow\" OR \"ventriloquist\" OR \"illusionist\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.5
+   "cap": 1.5,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|nitro girls|hot couples))"
   },
   {
-   "n": 172,
+   "n": 162,
    "k": "lost",
    "name": "Lost Media",
    "fx": "Lost Media Mayhem",
    "group": "Random",
    "desc": "Rare broadcasts and surviving recordings.",
-   "q": "(\"lost media\" OR \"found tape\" OR \"rare broadcast\" OR \"lost tv\" OR \"lost episode\" OR \"surviving recording\") AND $VHS"
+   "q": "(\"lost media\" OR \"found tape\" OR \"rare broadcast\" OR \"lost tv\" OR \"lost episode\" OR \"surviving recording\") AND $VHS",
+   "must": "^(?!.*(?:smuggler))"
   },
   {
-   "n": 173,
+   "n": 163,
    "k": "news",
    "name": "Local News & Public Access",
    "fx": "Local Nightmare News",
@@ -1087,10 +1124,11 @@
    "q": "(((collection:vhsnews OR ((\"local news\" OR \"newscast\" OR \"news broadcast\" OR \"evening news\" OR \"6 oclock news\" OR \"11 oclock news\") AND (\"1980s\" OR \"1990s\" OR \"80s\" OR \"90s\" OR \"vhs\")))) OR ((\"public access\" OR \"cable access\" OR \"community access\" OR \"access tv\") AND (\"vhs\" OR \"tape\" OR \"broadcast\")))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|adobe|premiere pro|tutorial|art tv gallery|plunder|happy valley))"
   },
   {
-   "n": 174,
+   "n": 164,
    "k": "retro",
    "name": "George's Retro Channel",
    "fx": "George's Retro Hell",
@@ -1101,7 +1139,9 @@
    "minLen": 600,
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|^tape #?\\d+( full rip)?$|unknown tapes?))",
+   "lj": false
   }
  ],
  "pools": [
@@ -1143,7 +1183,7 @@
    "mode": "best"
   },
   {
-   "ch": "ytv",
+   "ch": "tt",
    "name": "Detention Hall",
    "days": "1,2,3,4,5",
    "from": "15:30",
@@ -1266,7 +1306,6 @@
     "cn",
     "nick",
     "tt",
-    "ytv",
     "disney",
     "toonami",
     "nickjr",
@@ -1292,11 +1331,11 @@
    "mode": "best"
   }
  ],
- "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bxxx\\b|porn|\\bnude\\b|\\bnaked\\b|erotic|\\bboobs?\\b|\\bbooty\\b|\\blesbians?\\b|hentai|stripper|\\bsexy\\b|\\bsex\\b|annie sprinkle|\\bhardcore\\b|\\bfetish\\b|\\bbdsm\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|\\brape\\w*|puberteta|\\bfuck\\w*|\\bhorny\\b|\\bharlot\\b|spermageddon|adult games|\\bpenis\\b|\\bvagina\\b|menstru\\w*|\\bslut\\w*|\\bwhore\\w*|\\borgy\\b|\\bmilf\\b|playboy|\\bfkk\\b|freik[öo]rper|nackt|porrk\\w*|ron jeremy|\\bnudist\\w*|hot wife|sexploitation|admercial|\\b[0-9a-f]{32}\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
+ "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bxxx\\b|porn|\\bnude\\b|\\bnaked\\b|erotic|\\bboobs?\\b|\\bbooty\\b|\\blesbians?\\b|hentai|stripper|\\bsexy\\b|\\bsex\\b|annie sprinkle|\\bhardcore\\b|\\bfetish\\b|\\bbdsm\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|holohoax|holocaust (hoax|lie|lies|myths?|denial)|big lie|truth about the holocaust|zionists? (exposed|control)|hitler worked with|stoked ovens|not a single jew|new world order|crisis actors|false flag|chemtrails?|plane site|squidward.?s suicide|gore police|violencia gore|video nasty|bondage|mistresses|pen tor uncensored|ultramedialist|hannah minx|victoria.?s secret|swimsuit|oil wrestling|mud wrestling|wild women wrestling|foxy oil|adult (variety|footage)|geisha|penthouse|slave market|assentierung|devil in miss jonas|columbine high school|cctv|alex jones|child bride|sin censura|yarichin|ecchi|yaoi|wapo leaks|moderna|kvcd|freedownloadvideo|\\.mxf\\b|\\+{3}|brutalize|anti-ice|tammy stones|xyzjer|\\brape\\w*|puberteta|\\bfuck\\w*|\\bhorny\\b|\\bharlot\\b|spermageddon|adult games|\\bpenis\\b|\\bvagina\\b|menstru\\w*|\\bslut\\w*|\\bwhore\\w*|\\borgy\\b|\\bmilf\\b|playboy|\\bfkk\\b|freik[öo]rper|nackt|porrk\\w*|ron jeremy|\\bnudist\\w*|hot wife|sexploitation|admercial|\\b[0-9a-f]{32}\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
  "minViews": 20,
  "minLen": 240,
  "ban": "\\b(porn\\w*|xxx|hentai|nsfw|snuff|beheading\\w*|gore ?fest|neo-?nazi\\w*|white (power|supremac\\w*|nationalis\\w*)|ku klux|kkk|isis|jihad\\w*|terrorist training|erotic\\w*|nude|nudity|adult (film|video|only))\\b",
  "warBan": "\\b(hitler\\w*|nazi\\w*|third reich|swastika|holocaust|auschwitz|wehrmacht|waffen|gestapo|concentration camps?|mein kampf|goebbels|mussolini|fascis\\w*|ss troops|wwii|ww2|world war (ii|2|two))\\b",
  "sections": [],
- "liveJunk": "opening (and |& )?closing to|\\bopening to\\b|\\bclosing to\\b|laserdisc|\\bgmod\\b|^blank vhs|unlabeled|untitled|^tape #?\\d+$|rock video monthly|complete (series|season|seasons|collection)|full (series|season|seasons)|entire (series|season)|all (episodes|seasons)|every episode|series (collection|compilation|box)|season (collection|compilation)|seasons? \\d+ ?(-|to|thru|through|&|and) ?\\d+|\\bs\\d+ ?(-|to) ?s\\d+|episodes? \\d+ ?(-|to|thru|through|&) ?\\d+|s\\d+ ?e\\d+ ?(-|to|&) ?e?\\d+|\\be\\d+ ?(-|to) ?e?\\d+\\b|box ?set|dvd ?rip|dvdrip|bd ?rip|blu-?ray|web-?dl|web ?rip|1080p|720p|480p|x264|x265|h\\.?264|hevc|\\bcompilations?\\b|dvd (rip|collection|set|menu|edition)|\\bdvd\\b|\\bmega[- ]?pack\\b"
+ "liveJunk": "[\\ud83c-\\ud83e][\\udc00-\\udfff]|[☀-➿]|\\baircheck\\b|reklám|user.?s guide|yiddish book|logo history|\\bintros?\\b|throwbacks?|nostalgi|yearbook|sketches|abridg|\\[wr\\]|\\bnerd\\b|\\bdebate\\b|pitch video|alternative views|channel archive|\\breview\\b|longplay|full game|let.s play|gameplay|walkthrough|home movie|amateur film|b-?roll|audio interview|fan ?(made|film|edit)|\\breaction\\b|unboxing|(?:^|\\s)(?=[a-z0-9]*\\d)(?=[a-z0-9]*[a-z])[a-z0-9]{12,}$|medicus collection|opening and closing|(?:^(?!.*(?:woc|w/o/?c|broadcast|recorded|recording|aired|off[- ]?air|taped|tv ?rip|on tv))(?=.*(?:[\\(\\[](?:19|20)\\d\\d[,;]? ?(?:uk |usa |aus |canadian |full )*(?:vhs|dvd)[\\)\\]]|\\b(?:uk|usa|aus|full) vhs\\b|\\bvol(?:ume|\\.)? ?\\d|restoration|master tape|vhs rip\\)|lyrick)).*)|\\bvts\\b|workprint|\\btape #?\\d+(?: full rip)?$|unknown tapes?|opening (and |& )?closing to|\\bopening to\\b|\\bclosing to\\b|laserdisc|\\bgmod\\b|\\bblank vhs\\b|unlabeled|untitled|rock video monthly|complete (series|season|seasons|collection)|full (series|season|seasons)|entire (series|season)|all (episodes|seasons)|every episode|series (collection|compilation|box)|season (collection|compilation)|seasons? \\d+ ?(-|to|thru|through|&|and) ?\\d+|\\bs\\d+ ?(-|to) ?s\\d+|episodes? \\d+ ?(-|to|thru|through|&) ?\\d+|s\\d+ ?e\\d+ ?(-|to|&) ?e?\\d+|\\be\\d+ ?(-|to) ?e?\\d+\\b|box ?set|dvd ?rip|dvdrip|bd ?rip|blu-?ray|web-?dl|web ?rip|1080p|720p|480p|x264|x265|h\\.?264|hevc|\\bcompilations?\\b|dvd (rip|collection|set|menu|edition)|\\bdvd\\b|\\bmega[- ]?pack\\b"
 }

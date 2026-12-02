@@ -570,3 +570,25 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .odmode #chDown,.odmode #chLbl,.odmode #chUp,.odmode #surpriseBtn,.odmode #favBtn,.odmode #lastBtn,.odmode #scanBtn,.odmode #copyLinkBtn,.odmode #skipBtn,.odmode #infoBtn,.odmode #bar .sep:first-of-type{display:none!important}
 .odmode #sDemand{display:block}
 .odmode .main{max-width:1280px;margin:0 auto;width:100%}
+
+/* ---- v35: logo link, On Demand shows and seasons, low-end mode ---- */
+.brand{cursor:pointer}
+.odt.series .odi{position:relative}
+.odt.series{border-color:#3a3a46;box-shadow:4px 4px 0 -1px #15151b,4px 4px 0 0 #2e2e38}
+.odtag{position:absolute;left:6px;bottom:6px;padding:2px 7px;background:rgba(0,0,0,.78);border:1px solid #444;border-radius:3px;font:400 15px/1 var(--vcr);color:#fff}
+.odsn{margin:18px 0 8px;font:400 24px/1 var(--vcr);color:var(--led);letter-spacing:.04em;border-bottom:1px solid #2a2a33;padding-bottom:6px}
+.odeps{display:flex;flex-direction:column;gap:4px}
+.ode{display:flex;align-items:center;gap:12px;padding:9px 12px;background:#0d0d11;border:1px solid #24242c;border-radius:4px;text-align:left;text-transform:none;letter-spacing:0;height:auto;color:#eee}
+.ode:hover{border-color:var(--led);background:#14141a}
+.oden{min-width:42px;font:400 20px/1 var(--vcr);color:var(--led)}
+.odet{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:400 19px/1.1 var(--vcr)}
+.odel{font:400 17px/1 var(--vcr);color:#999}
+#odGrid .odsn:first-child{margin-top:0}
+#tDemand{display:none!important}
+/* low-end mode: no animation, glow, blur or filters */
+body.lite *,body.lite *::before,body.lite *::after{animation:none!important;transition:none!important;text-shadow:none!important;box-shadow:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;scroll-behavior:auto!important}
+body.lite .lights,body.lite .orb{display:none!important}
+body.lite .odt.series{border-color:#555}
+#odGrid.eps{display:block}
+#odGrid.eps .odeps{max-width:900px}
+#odAlt{font:400 17px/1 var(--vcr);padding:0 10px;letter-spacing:.04em}

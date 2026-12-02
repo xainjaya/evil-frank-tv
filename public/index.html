@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Evil Frank TV · 24/7 cable from forgotten VHS tapes</title>
-<meta name="description" content="Evil Frank TV: 44 live cable channels of old VHS tapes and recorded TV from the Internet Archive. Cartoons, anime, commercials, game shows, B-movies, Christmas specials and more.">
+<meta name="description" content="Evil Frank TV: 200 live cable channels of old VHS tapes and recorded TV from the Internet Archive. Cartoons, anime, MTV, sports, true crime, Doctor Who, foreign TV, Christmas specials and more.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://evilfrank.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Evil Frank TV">
 <meta property="og:title" content="Evil Frank TV">
-<meta property="og:description" content="44 live cable channels of forgotten VHS tapes. Cartoons, anime, commercials, game shows, B-movies and more.">
+<meta property="og:description" content="200 live cable channels of forgotten VHS tapes. Cartoons, anime, music, sports, true crime, foreign TV and more.">
 <meta property="og:url" content="https://evilfrank.com/">
 <meta property="og:image" content="https://evilfrank.com/icons/og.png">
 <meta property="og:image:width" content="1200">
@@ -23,9 +23,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=7">
-<script src="assets/engine.js?v=7" defer></script>
-<script src="assets/app.js?v=7" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=13">
+<script src="assets/engine.js?v=13" defer></script>
+<script src="assets/app.js?v=13" defer></script>
 </head>
 <body>
 <noscript><p style="padding:20px;text-align:center">Evil Frank TV needs JavaScript turned on to tune in.</p></noscript>
@@ -54,6 +54,7 @@
   <div class="brand"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M17 21C12 17 9 11 10 4c4 6 9 9 15 12z" fill="#e50914"/><path d="M47 21c5-4 8-10 7-17-4 6-9 9-15 12z" fill="#e50914"/><rect x="7" y="18" width="50" height="39" rx="8" fill="#e50914"/><rect x="13" y="24" width="38" height="27" rx="4" fill="#0e0e11"/><path d="M18 31l10 4-10 2z" fill="#fff"/><path d="M46 31l-10 4 10 2z" fill="#fff"/><path d="M21 42c6 5 16 5 22 0l-2 4c-5 3-13 3-18 0z" fill="#fff"/></svg>EVIL FRANK<span>TV</span></div>
   <button class="pill" id="liveBtn" title="Return to live"><span class="orb"></span><span id="liveTxt">LIVE</span></button>
   <span class="sp"></span>
+  <button class="pill od" id="odNav" title="Watch any tape on demand">▶ ON DEMAND</button>
   <span class="xc" id="xc"></span>
   <span class="clock" id="clock"></span>
   <button class="ic" id="helpBtn" title="Keyboard shortcuts" aria-label="Keyboard shortcuts"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg></button>
@@ -78,6 +79,7 @@
         <div class="ov bug" id="bug"></div>
         <div class="power" id="power"><div><strong>EVIL FRANK<b>TV</b></strong><span class="pbtn">▶ Press play</span><p>44 channels of forgotten tapes. Frank already pressed record.</p></div></div>
       </div>
+      <div class="odbar" id="odBar" hidden><span>▶ ON DEMAND</span><b id="odTitle"></b><button id="odBack">Back to live TV</button></div>
       <div class="bar" id="bar">
         <button class="ic" id="chDown" title="Channel down (↓)" aria-label="Channel down"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
         <button class="chlbl" id="chLbl" title="Channel guide">CH --</button>
@@ -88,6 +90,7 @@
           <button class="ic" id="muteBtn" title="Mute (M)" aria-label="Mute"><svg viewBox="0 0 24 24" id="muteIc"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button>
           <input type="range" id="vol" min="0" max="1" step="0.05" aria-label="Volume">
         </div>
+        <button class="ic txt" id="monoBtn" title="Mono audio: mixes left and right so a one-sided tape plays in both ears (O)" aria-label="Mono audio" aria-pressed="false">MONO</button>
         <span class="grow"></span>
         <button class="ic" id="surpriseBtn" title="Surprise me: random channel (R)" aria-label="Random channel"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></button>
         <button class="ic" id="pipBtn" title="Picture in picture (P)" aria-label="Picture in picture"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><rect x="12" y="11" width="7" height="6"/></svg></button>
@@ -102,7 +105,6 @@
             <button id="sleepBtn">Sleep timer: off</button>
             <button id="sizeBtn">Player size: L</button>
             <button id="wideBtn">Box shape: 4:3</button>
-            <button id="crtBtn">CRT effect</button>
             <button id="infoBtn">What's playing</button>
             <button id="copyLinkBtn">Copy link to channel</button>
             <button id="skipBtn">Skip broken tape</button>
@@ -121,6 +123,7 @@
         <button id="tGuide" class="on" role="tab">Guide</button>
         <button id="tSched" role="tab">Schedule</button>
         <button id="tLib" role="tab">Tapes</button>
+        <button id="tDemand" role="tab">On Demand</button>
         <button id="tSet" role="tab">Settings</button>
       </div>
 <section id="sGuide">
@@ -156,6 +159,19 @@
           <div class="tablebox"><table><thead><tr><th class="n">#</th><th>Tape</th><th class="n">Views</th><th class="n">Runtime</th></tr></thead><tbody id="libBody"></tbody></table></div>
         </section>
 
+        <section id="sDemand" hidden>
+          <div class="tools">
+            <select id="odCh" aria-label="Browse a channel's tapes"></select>
+            <input type="search" class="grow" id="odFilter" placeholder="Filter this channel" aria-label="Filter this channel">
+          </div>
+          <div class="tools">
+            <input type="search" class="grow" id="odQ" placeholder="Or search all of archive.org: a show, a movie, anything" aria-label="Search archive.org">
+            <button id="odGo">Search archive.org</button>
+          </div>
+          <p class="muted" id="odInfo"></p>
+          <div class="odgrid" id="odGrid"></div>
+        </section>
+
         <section id="sSet" hidden>
           <div class="set">
             <fieldset><legend>Theme</legend><div class="seg" id="themeSeg"><button data-theme="auto">Auto</button><button data-theme="default">Default</button><button data-theme="xmas">Frankmas</button></div>
@@ -177,11 +193,11 @@
 <div class="help" id="help"><div class="dlg" role="dialog" aria-label="About Evil Frank TV">
   <div class="dlg-h"><h3>Welcome to Frank's basement</h3><button class="ic" id="helpX" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <p>Evil Frank found a box of tapes nobody wanted and wired them into a cable box. It's cable TV made from forgotten recordings. Every channel runs 24/7 on a real schedule: everyone sees the same show at the same moment, like the old days. Prime time (7–11 PM) plays each channel's most-watched tapes as Frank's picks, blocks like Thunder Hour, Night Ghouls and Cereal Killer Saturday, and specials like New Year's Evil show up in the guide. Tap any upcoming show to get a reminder.</p>
-  <p class="muted">Every video streams straight from the Internet Archive, where people uploaded their old recordings. Evil Frank TV doesn't host any of it; use What's playing to open the source tape. Channel names are our own.</p>
+  <p class="muted">Every video streams straight from the Internet Archive, where people uploaded their old recordings. Evil Frank TV doesn't host any of it; use What's playing to open the source tape. Every channel is an "Evil" parody of a real channel. Evil Frank TV is an unofficial fan project and is not affiliated with any of them.</p>
   <h4>Remote</h4>
   <p><kbd>↑</kbd> <kbd>↓</kbd> channel · <kbd>0-9</kbd> tune by number · <kbd>Backspace</kbd> last channel</p>
   <p><kbd>Space</kbd> pause · <kbd>←</kbd> <kbd>→</kbd> 10 seconds · <kbd>L</kbd> back to live</p>
-  <p><kbd>+</kbd> <kbd>−</kbd> volume · <kbd>M</kbd> mute · <kbd>F</kbd> fullscreen · <kbd>I</kbd> what's playing</p>
+  <p><kbd>+</kbd> <kbd>−</kbd> volume · <kbd>M</kbd> mute · <kbd>O</kbd> mono audio · <kbd>F</kbd> fullscreen · <kbd>I</kbd> what's playing</p>
   <p><kbd>G</kbd> guide · <kbd>S</kbd> scan · <kbd>R</kbd> random channel · <kbd>P</kbd> picture in picture · <kbd>*</kbd> favorite · <kbd>Shift</kbd>+<kbd>1</kbd>–<kbd>4</kbd> player size</p>
     <div class="ok"><button id="helpClose">Got it</button></div>
 </div></div>

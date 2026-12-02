@@ -13,7 +13,7 @@ const CH=CFG.channels.map(c=>({slot:30,...c,q:fixQ(c.q)}));
 const POOLS={};for(const c of CH)POOLS[c.k]=c;for(const p of CFG.pools)POOLS[p.k]={slot:30,...p,q:fixQ(p.q)};
 const E=EFEngine.create(CFG),EPOCH=E.EPOCH;
 const JUNK=new RegExp(CFG.junk,'i');
-const adKey=(c,pool)=>pool==='xmas'||pool==='xads'||c.ads==='xads'?'xads':'ads';
+const adKey=()=>null;                                   // no commercial breaks: broadcasts only
 const MIN_FILL=4*60e3;
 
 // ================= helpers =================
@@ -29,6 +29,8 @@ const dayName=t=>{const a=new Date(t),b=new Date();const d=Math.round((new Date(
 const dur=sec=>{if(!(sec>0))return '—';const m=Math.round(sec/60);return m>=60?Math.floor(m/60)+'h '+String(m%60).padStart(2,'0')+'m':Math.max(1,m)+'m'};
 const num=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?Math.round(n/1e3)+'K':String(n||0);
 const chNum=c=>String(c.n).padStart(2,'0');
+const nm=c=>{const n=c.name.replace(/^The /,'');return /^evil\b/i.test(n)?n:'Evil '+n};   // every channel is an "Evil" parody
+const aka=c=>c.fx||'';
 function toast(text,btn,fn,ms=8000){const d=document.createElement('div');d.className='toast';const s=document.createElement('span');s.textContent=text;d.append(s);
   if(btn){const b=document.createElement('button');b.textContent=btn;b.onclick=()=>{fn();d.remove()};d.append(b)}
   $('toasts').append(d);setTimeout(()=>d.remove(),ms)}
@@ -91,7 +93,7 @@ function liveCat(k){
 }
 const liveNow=k=>cats[k]&&cats[k].v;
 const isReady=c=>exact?poolsReady(c):!!liveNow(c.k);
-function poolsFor(c){const s=new Set([c.k,adKey(c,c.k)]);for(const b of CFG.blocks.concat(CFG.events))if([].concat(b.ch).includes(c.k)&&b.pool)s.add(b.pool);return [...s]}
+function poolsFor(c){const s=new Set([c.k]);for(const b of CFG.blocks.concat(CFG.events))if([].concat(b.ch).includes(c.k)&&b.pool)s.add(b.pool);return [...s]}
 
 let metaC=store.get('meta',{}),metaT;
 const saveMeta=()=>{clearTimeout(metaT);metaT=setTimeout(()=>{if(!store.set('meta',metaC)){metaC={};store.set('meta',{})}},1500)};
@@ -147,6 +149,7 @@ function segments(c,t){
 }
 async function fillBreak(c,segs,t,t1,seed,pool){
   const ak=adKey(c,pool);
+  if(!ak){if(t<t1)segs.push({kind:'card',c,t0:t,t1});return}
   try{if(exact){await loadPool(ak);const items=((getPool(ak)||getPool('ads')||{items:[]}).items);
       for(let k=0;k<6&&t1-t>3e3&&items.length;k++){const a=items[(seed+k*7919)%items.length];if(bad.has(a.id))continue;
         const end=Math.min(t1,t+a.len*1000);segs.push({kind:'ad',c,id:a.id,title:a.title,url:dl(a.id,a.file),off:a.off||0,t0:t,t1:end});t=end}}
@@ -159,13 +162,41 @@ async function fillBreak(c,segs,t,t1,seed,pool){
 }
 
 // ================= state =================
-let power=false,ci=Math.max(0,CH.findIndex(c=>'ch'+c.n===location.hash.slice(1)));
+let vod=null,power=false,ci=Math.max(0,CH.findIndex(c=>'ch'+c.n===location.hash.slice(1)));
 if(!/^#ch\d+$/.test(location.hash))ci=store.get('ci',0)%CH.length;
 let lastCi=ci,delay=0,pausedAt=0,cur=null,loadTok=0,lastSeek=0,waiting=false;
 let vcrUntil=0,vol=store.get('vol',0.8),muted=false,favs=new Set(store.get('favs',[])),favOnly=false;
 let reminders=store.get('rem2',[]),guideOff=0,scanT=0,sleepAt=0,sleepIdx=0;
 const vid=$('vid');vid.volume=vol;$('vol').value=vol;
 const viewTime=()=>(pausedAt||Date.now())-delay;
+
+
+// ================= mono audio (some tapes only have sound in the left ear) =================
+let mono=store.get('mono',false),actx=null,mixer=null,limiter=null,monoOk=false;
+function monoGraph(){
+  if(actx)return true;
+  try{const A=window.AudioContext||window.webkitAudioContext;actx=new A();
+    const src=actx.createMediaElementSource(vid);mixer=actx.createGain();
+    limiter=actx.createDynamicsCompressor();limiter.threshold.value=-3;limiter.knee.value=0;limiter.ratio.value=20;limiter.attack.value=.003;limiter.release.value=.12;
+    src.connect(mixer);return true}catch{actx=null;return false}}
+function applyMono(){
+  $('monoBtn').classList.toggle('on',mono);$('monoBtn').setAttribute('aria-pressed',String(mono));
+  if(!actx)return;
+  mixer.disconnect();limiter.disconnect();
+  if(mono){mixer.channelCount=1;mixer.channelCountMode='explicit';mixer.channelInterpretation='speakers';mixer.gain.value=1.4;mixer.connect(limiter);limiter.connect(actx.destination)}
+  else{mixer.channelCountMode='max';mixer.channelInterpretation='speakers';mixer.gain.value=1;mixer.connect(actx.destination)}
+  if(actx.state==='suspended')actx.resume().catch(()=>{})}
+function toggleMono(){
+  mono=!mono;store.set('mono',mono);
+  if(mono&&!actx){
+    // the audio mixer needs a CORS-enabled video; reload the tape with it switched on
+    vid.crossOrigin='anonymous';
+    if(!monoGraph()){mono=false;store.set('mono',false);vid.removeAttribute('crossorigin');applyMono();toast('Mono isn\'t supported in this browser');return}
+    if(vod){const t=vid.currentTime;vid.src=vod.url;vid.onloadedmetadata=()=>{vid.currentTime=t;vid.play().catch(()=>{})}}
+    else if(cur&&cur.kind!=='card')load(cur)}
+  applyMono();toast(mono?'Mono audio on: left and right are mixed together':'Stereo audio')}
+vid.addEventListener('playing',()=>{monoOk=true;if(actx&&actx.state==='suspended')actx.resume().catch(()=>{})});
+if(mono){vid.crossOrigin='anonymous';if(!monoGraph())mono=false}
 
 // ================= static =================
 const nctx=$('noise').getContext('2d');
@@ -176,7 +207,7 @@ function noise(ms=350){$('noise').classList.add('on');const end=performance.now(
 // ================= playback =================
 let osdT;
 function osd(){const c=CH[ci],p=progAt(c,viewTime());
-  $('osd').innerHTML=esc(chNum(c)+' '+c.name.toUpperCase())+'<small>'+(p&&p.block?esc(p.block)+' · ':'')+esc(cur&&cur.kind==='show'?cur.title:p?p.title:'')+'</small>';$('osd').classList.add('show');
+  $('osd').innerHTML=esc(chNum(c)+' '+nm(c).toUpperCase())+'<small>'+(p&&p.block?esc(p.block)+' · ':'')+esc(cur&&cur.kind==='show'?cur.title:p?p.title:'')+'</small>';$('osd').classList.add('show');
   clearTimeout(osdT);osdT=setTimeout(()=>$('osd').classList.remove('show'),4500)}
 function showCard(h,p1,p2){$('cardH').textContent=h;$('cardP1').textContent=p1||'';$('cardP2').textContent=p2||'';$('card').classList.add('show')}
 const hideCard=()=>$('card').classList.remove('show');
@@ -186,27 +217,29 @@ function nextShow(){const c=CH[ci],t=viewTime(),p=segCache.get(segKey(c,t));
 function load(seg){
   cur=seg;const tok=++loadTok;hideCard();
   if(seg.kind==='card'){vid.pause();vid.removeAttribute('src');vid.load();const n=nextShow();
-    showCard('EVIL FRANK TV',chNum(seg.c)+' '+seg.c.name.toUpperCase()+' · DON\'T TOUCH THAT DIAL','UP NEXT '+hm(n.at)+' · '+(n.block?n.block+': ':'')+n.title);renderNow();return}
+    showCard('EVIL FRANK TV',chNum(seg.c)+' '+nm(seg.c).toUpperCase()+' · DON\'T TOUCH THAT DIAL','UP NEXT '+hm(n.at)+' · '+(n.block?n.block+': ':'')+n.title);renderNow();return}
   vid.src=seg.url;vid.muted=muted;
   const fail=setTimeout(()=>tok===loadTok&&markBad(seg,'timed out'),25000);
   vid.onloadedmetadata=()=>{clearTimeout(fail);if(tok!==loadTok)return;const exp=(viewTime()-seg.t0)/1000+(seg.off||0);
     if(exp>1&&exp<vid.duration-1)vid.currentTime=exp;lastSeek=Date.now();if(!pausedAt)vid.play().catch(()=>{})};
-  vid.onerror=()=>{clearTimeout(fail);if(tok===loadTok)markBad(seg,'video error '+(vid.error&&vid.error.code))};
+  vid.onerror=()=>{clearTimeout(fail);if(tok!==loadTok)return;
+    if(mono&&!monoOk){store.set('mono',false);toast('Mono audio isn\'t available from this server; switching it off');setTimeout(()=>location.reload(),1800);return}
+    markBad(seg,'video error '+(vid.error&&vid.error.code))};
   renderNow();
 }
 function markBad(seg,why){if(!seg||!seg.id)return;bad.add(seg.id);store.set('bad',[...bad].slice(-5000));diag.add(seg.url||seg.id,why||'skipped');
   segCache.clear();cur=null;showCard('PLEASE STAND BY','FRANK IS FIXING THE TAPE','')}
-vid.addEventListener('ended',()=>{if(cur&&cur.kind!=='card'){const n=nextShow();showCard('EVIL FRANK TV','WE\'LL BE RIGHT BACK. PROBABLY.','UP NEXT '+hm(n.at)+' · '+n.title)}});
+vid.addEventListener('ended',()=>{if(vod){toast('That\'s the end. Back to live TV in a moment.');setTimeout(()=>vod&&exitDemand(),4000);return}if(cur&&cur.kind!=='card'){const n=nextShow();showCard('EVIL FRANK TV','WE\'LL BE RIGHT BACK. PROBABLY.','UP NEXT '+hm(n.at)+' · '+n.title)}});
 vid.addEventListener('playing',hideCard);
 
 async function tick(){
-  if(!power)return;
+  if(!power||vod)return;
   const c=CH[ci],t=viewTime();
   if(!pausedAt){
-    if(!isReady(c)){if(!waiting){waiting=true;if(!cur)showCard('EVIL FRANK TV','TUNING '+chNum(c)+' '+c.name.toUpperCase()+'…','FRANK IS ADJUSTING THE ANTENNA');
+    if(!isReady(c)){if(!waiting){waiting=true;if(!cur)showCard('EVIL FRANK TV','TUNING '+chNum(c)+' '+nm(c).toUpperCase()+'…','FRANK IS ADJUSTING THE ANTENNA');
       try{await ready;if(exact)await loadChannel(c);else await liveCat(c.k)}catch{showCard('NO SIGNAL','FRANK ATE THE SIGNAL. THE ARCHIVE ISN\'T ANSWERING.','RETRYING… (SETTINGS › SIGNAL CHECK EXPLAINS WHY)')}waiting=false}return}
     const p=segments(c,t);
-    if(!p.v){if(!waiting){waiting=true;if(!cur)showCard('EVIL FRANK TV','TUNING '+chNum(c)+' '+c.name.toUpperCase()+'…','FRANK IS ADJUSTING THE ANTENNA');
+    if(!p.v){if(!waiting){waiting=true;if(!cur)showCard('EVIL FRANK TV','TUNING '+chNum(c)+' '+nm(c).toUpperCase()+'…','FRANK IS ADJUSTING THE ANTENNA');
       try{await p}catch{showCard('NO SIGNAL','FRANK ATE THE SIGNAL','RETRYING…')}waiting=false}return}
     const seg=p.v.find(x=>t>=x.t0&&t<x.t1);
     if(seg&&seg!==cur)load(seg);
@@ -232,19 +265,19 @@ const ICON={pause:'<path d="M8 5v14M16 5v14"/>',play:'<path d="M7 5l12 7-12 7z" 
 function setPower(on){power=on;$('power').hidden=on;
   if(on)tune(ci,true);else{loadTok++;vid.pause();vid.removeAttribute('src');vid.load();cur=null;stopScan();renderNow();$('bug').textContent='';document.title=TITLE;renderSide();renderOnNow()}}
 const list=()=>favOnly&&favs.size?CH.filter(c=>favs.has(c.k)):CH;
-function tune(i,keep){if(!power){power=true;$('power').hidden=true}
+function tune(i,keep){if(vod){vod=null;$('odBar').hidden=true}if(!power){power=true;$('power').hidden=true}
   i=mod(i,CH.length);if(i!==ci)lastCi=ci;ci=i;store.set('ci',ci);const c=CH[ci];
   try{history.replaceState(null,'','#ch'+c.n)}catch{}
   if(!keep){delay=0;pausedAt=0;setPauseIcon()}
   cur=null;loadTok++;hideCard();noise();vcrUntil=Date.now()+4500;if(!exact)for(const k of poolsFor(c))liveCat(k).catch(()=>{});
-  $('bug').textContent='EF · '+c.n;document.title=chNum(c)+' '+c.name+' · Evil Frank TV';osd();renderGuide();renderNow();renderSide();renderOnNow();syncChannelUi();closeSide();tick()}
-function syncChannelUi(){const c=CH[ci];$('chLbl').textContent='CH '+chNum(c);$('favBtn').textContent=(favs.has(c.k)?'★ Unfavorite ':'☆ Favorite ')+c.name}
+  $('bug').textContent='EF · '+c.n;document.title=chNum(c)+' '+nm(c)+' · Evil Frank TV';osd();renderGuide();renderNow();renderSide();renderOnNow();syncChannelUi();closeSide();tick()}
+function syncChannelUi(){const c=CH[ci];$('chLbl').textContent='CH '+chNum(c);$('favBtn').textContent=(favs.has(c.k)?'★ Unfavorite ':'☆ Favorite ')+nm(c)}
 function step(d){const L=list(),pos=L.indexOf(CH[ci]),nx=L[mod((pos<0?0:pos)+d,L.length)];tune(CH.indexOf(nx))}
 function tuneNum(n){const i=CH.findIndex(c=>c.n===n);if(i>=0)tune(i);else toast('Channel '+n+' — no signal')}
 function setPauseIcon(){$('pauseIc').innerHTML=pausedAt?ICON.play:ICON.pause;$('pauseBtn').setAttribute('aria-label',pausedAt?'Play':'Pause')}
-function togglePause(){if(!power)return setPower(true);vcrUntil=Date.now()+3000;if(pausedAt){delay+=Date.now()-pausedAt;pausedAt=0;vid.play().catch(()=>{})}else{pausedAt=Date.now();vid.pause()}setPauseIcon()}
-function goLive(){if(!power)return setPower(true);delay=0;pausedAt=0;setPauseIcon();cur=null;loadTok++;tick()}
-function shift(ms){if(!power)return;vcrUntil=Date.now()+2500;delay=Math.max(0,delay-ms);
+function togglePause(){if(vod){vid.paused?vid.play().catch(()=>{}):vid.pause();return}if(!power)return setPower(true);vcrUntil=Date.now()+3000;if(pausedAt){delay+=Date.now()-pausedAt;pausedAt=0;vid.play().catch(()=>{})}else{pausedAt=Date.now();vid.pause()}setPauseIcon()}
+function goLive(){if(vod)return exitDemand();if(!power)return setPower(true);delay=0;pausedAt=0;setPauseIcon();cur=null;loadTok++;tick()}
+function shift(ms){if(vod){vid.currentTime=Math.max(0,vid.currentTime+ms/1000);return}if(!power)return;vcrUntil=Date.now()+2500;delay=Math.max(0,delay-ms);
   if(!pausedAt&&cur&&cur.kind!=='card'){const t=viewTime();if(t>=cur.t0&&t<cur.t1){vid.currentTime=(t-cur.t0)/1000+(cur.off||0);lastSeek=Date.now()}else cur=null}tick()}
 function setVol(v){vol=Math.min(1,Math.max(0,v));vid.volume=vol;$('vol').value=vol;store.set('vol',vol);if(muted)toggleMute()}
 function toggleMute(){muted=!muted;vid.muted=muted;$('muteBtn').classList.toggle('on',muted);$('muteIc').innerHTML=muted?ICON.mute:ICON.vol}
@@ -265,7 +298,7 @@ $('chUp').onclick=()=>{stopScan();step(1)};$('chDown').onclick=()=>{stopScan();s
 $('lastBtn').onclick=()=>tune(lastCi);
 $('pauseBtn').onclick=togglePause;$('liveBtn').onclick=goLive;
 $('back10').onclick=()=>shift(-10000);$('fwd10').onclick=()=>shift(10000);
-$('muteBtn').onclick=toggleMute;$('vol').oninput=e=>setVol(+e.target.value);
+$('muteBtn').onclick=toggleMute;$('monoBtn').onclick=toggleMono;$('vol').oninput=e=>setVol(+e.target.value);
 $('sizeBtn').onclick=()=>{const i=SIZES.findIndex(x=>x[0]===store.get('size',1100));setSize(SIZES[(i+1)%SIZES.length][0])};
 // surprise me, picture-in-picture
 function surprise(){const L=list().filter(c=>c!==CH[ci]);if(!L.length)return;stopScan();tune(CH.indexOf(L[Math.random()*L.length|0]))}
@@ -278,7 +311,6 @@ $('fullBtn').onclick=full;$('box').addEventListener('dblclick',full);
 $('moreBtn').onclick=e=>{e.stopPropagation();const h=!$('menu').hidden;$('menu').hidden=h;$('moreBtn').setAttribute('aria-expanded',String(!h))};
 document.addEventListener('click',e=>{if(!e.target.closest('.more'))closeMenu()});
 $('favBtn').onclick=()=>toggleFav();$('scanBtn').onclick=toggleScan;$('sleepBtn').onclick=cycleSleep;
-$('crtBtn').onclick=()=>{const on=$('box').classList.toggle('crt');$('crtBtn').classList.toggle('on',on);store.set('crt',on)};
 $('wideBtn').onclick=()=>{const w=$('box').classList.toggle('wide');$('wideBtn').textContent='Box shape: '+(w?'16:9':'4:3');store.set('wide',w)};
 $('infoBtn').onclick=()=>{closeMenu();info()};
 $('copyLinkBtn').onclick=()=>{closeMenu();copyText(location.href.split('#')[0]+'#ch'+CH[ci].n,'Link to channel '+CH[ci].n+' copied')};
@@ -295,14 +327,14 @@ document.addEventListener('keydown',e=>{
   else if(/^[0-9]$/.test(k)){numBuf+=k;$('osd').textContent=numBuf.padEnd(2,'-');$('osd').classList.add('show');clearTimeout(numT);
     numT=setTimeout(()=>{const n=+numBuf;numBuf='';stopScan();tuneNum(n)},numBuf.length>=2?150:1300)}
   else if(k==='+'||k==='=')setVol(vol+0.05);else if(k==='-')setVol(vol-0.05);
-  else ({m:toggleMute,f:full,i:info,l:goLive,r:surprise,p:pip,g:()=>tab('Guide'),s:toggleScan,'*':()=>toggleFav(),'?':()=>$('help').classList.toggle('show'),escape:()=>{$('help').classList.remove('show');closeMenu();closeSide()}})[k.toLowerCase()]?.();
+  else ({m:toggleMute,o:toggleMono,f:full,i:info,l:goLive,r:surprise,p:pip,g:()=>tab('Guide'),s:toggleScan,'*':()=>toggleFav(),'?':()=>$('help').classList.toggle('show'),escape:()=>{$('help').classList.remove('show');closeMenu();closeSide()}})[k.toLowerCase()]?.();
 });
 window.addEventListener('hashchange',()=>{const i=CH.findIndex(c=>'ch'+c.n===location.hash.slice(1));if(i>=0&&i!==ci)tune(i)});
 
 // ================= tabs =================
-function tab(n){for(const t of ['Guide','Sched','Lib','Set']){$('s'+t).hidden=t!==n;$('t'+t).classList.toggle('on',t===n);$('t'+t).setAttribute('aria-selected',String(t===n))}
-  if(n==='Sched')renderSched();if(n==='Lib')renderLib();if(n==='Guide')renderGuide();if(n==='Set')renderSet()}
-$('tGuide').onclick=()=>tab('Guide');$('tSched').onclick=()=>tab('Sched');$('tLib').onclick=()=>tab('Lib');$('tSet').onclick=()=>tab('Set');
+function tab(n){for(const t of ['Guide','Sched','Lib','Demand','Set']){$('s'+t).hidden=t!==n;$('t'+t).classList.toggle('on',t===n);$('t'+t).setAttribute('aria-selected',String(t===n))}
+  if(n==='Sched')renderSched();if(n==='Lib')renderLib();if(n==='Demand')renderDemand();if(n==='Guide')renderGuide();if(n==='Set')renderSet()}
+$('tGuide').onclick=()=>tab('Guide');$('tSched').onclick=()=>tab('Sched');$('tLib').onclick=()=>tab('Lib');$('tDemand').onclick=()=>tab('Demand');$('odNav').onclick=()=>{tab('Demand');$('tDemand').scrollIntoView({behavior:'smooth',block:'start'})};$('tSet').onclick=()=>tab('Set');
 
 // ================= guide =================
 const U=5*60e3,COLS=36;
@@ -315,9 +347,9 @@ function renderGuide(){
   for(const c of CH){
     if(favOnly&&favs.size&&!favs.has(c.k))continue;
     const ps=programs(c,start,end);
-    if(q&&!(c.name.toLowerCase().includes(q)||String(c.n)===q)&&!(ps&&ps.some(p=>(p.title+' '+(p.block||'')).toLowerCase().includes(q))))continue;
+    if(q&&!(nm(c).toLowerCase().includes(q)||String(c.n)===q)&&!(ps&&ps.some(p=>(p.title+' '+(p.block||'')).toLowerCase().includes(q))))continue;
     const i=CH.indexOf(c);
-    h+='<div class="ch'+(i===ci&&power?' cur':'')+'" data-i="'+i+'"><button class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" aria-label="Favorite '+esc(c.name)+'">★</button><span class="num">'+c.n+'</span><span>'+esc(c.name)+'</span></div>';
+    h+='<div class="ch'+(i===ci&&power?' cur':'')+'" data-i="'+i+'"><button class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" aria-label="Favorite '+esc(nm(c))+'">★</button><span class="num">'+c.n+'</span><span>'+esc(nm(c))+'</span></div>';
     if(!ps){h+='<div class="p muted" style="grid-column:span '+COLS+'">'+(exact||cats[c.k]?'Adjusting antenna…':'No signal — retrying')+'</div>';continue}
     if(!ps.length){h+='<div class="p muted" style="grid-column:span '+COLS+'">No tapes found</div>';continue}
     let used=0;
@@ -336,7 +368,7 @@ $('grid').addEventListener('click',e=>{
   toggleReminder(c,+p.dataset.at,p.dataset.t);
 });
 function toggleReminder(c,at,title){const ix=reminders.findIndex(r=>r.k===c.k&&r.at===at);
-  if(ix>=0){reminders.splice(ix,1);toast('Reminder removed')}else{reminders.push({k:c.k,at,title:String(title||'')});toast('Reminder set: '+dayName(at)+' '+hm(at)+' on '+chNum(c)+' '+c.name)}
+  if(ix>=0){reminders.splice(ix,1);toast('Reminder removed')}else{reminders.push({k:c.k,at,title:String(title||'')});toast('Reminder set: '+dayName(at)+' '+hm(at)+' on '+chNum(c)+' '+nm(c))}
   store.set('rem2',reminders);renderGuide();if(!$('sSched').hidden)renderSched()}
 $('gPrev').onclick=()=>{guideOff--;renderGuide()};$('gNext').onclick=()=>{guideOff++;renderGuide()};$('gNow').onclick=()=>{guideOff=0;renderGuide()};
 $('favOnly').onclick=$('sideFav').onclick=()=>{favOnly=!favOnly;$('favOnly').classList.toggle('on',favOnly);$('sideFav').classList.toggle('on',favOnly);if(favOnly&&!favs.size)toast('Tap ★ next to a channel to favorite it');renderGuide();renderSide()};
@@ -345,7 +377,7 @@ let found=[];
 function renderResults(){const q=$('search').value.trim().toLowerCase(),now=Date.now();found=[];
   if(q.length>=3)for(const c of CH){const ps=programs(c,now,now+48*36e5);if(ps)for(const p of ps)if(p.kind==='show'&&(p.title+' '+(p.block||'')).toLowerCase().includes(q))found.push({c,p})}
   found.sort((a,b)=>a.p.start-b.p.start);found=found.slice(0,25);
-  $('results').innerHTML=found.map((r,i)=>'<button data-r="'+i+'">'+esc(dayName(r.p.start)+' '+hm(r.p.start)+(r.p.start<=now?' (on now)':'')+' · '+chNum(r.c)+' '+r.c.name+' · '+(r.p.block?r.p.block+': ':'')+r.p.title)+'</button>').join('')+(q.length>=3&&!found.length?'<span class="muted">Nothing in the next 48 hours.</span>':'')}
+  $('results').innerHTML=found.map((r,i)=>'<button data-r="'+i+'">'+esc(dayName(r.p.start)+' '+hm(r.p.start)+(r.p.start<=now?' (on now)':'')+' · '+chNum(r.c)+' '+nm(r.c)+' · '+(r.p.block?r.p.block+': ':'')+r.p.title)+'</button>').join('')+(q.length>=3&&!found.length?'<span class="muted">Nothing in the next 48 hours.</span>':'')}
 $('results').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;const r=found[+b.dataset.r];if(Date.now()>=r.p.start)tune(CH.indexOf(r.c));else toggleReminder(r.c,r.p.start,r.p.title)};
 
 // ================= coming up strip =================
@@ -360,14 +392,14 @@ function renderStrip(){
     pt.sort((x,y)=>y.dl-x.dl);chips=chips.concat(pt.slice(0,6).sort((x,y)=>x.at-y.at))}
   $('strip').hidden=!chips.length;
   $('chips').innerHTML=chips.map((x,i)=>'<button data-c="'+i+'">'+(x.event?'<span class="tag ev">Special</span>':x.pick?'<span class="tag pt">Frank\'s pick</span>':'<span class="tag">Block</span>')+esc(x.name)+
-    '<small>'+esc((x.now||x.at<=now?'On now':dayName(x.at)+' '+hm(x.at))+' · '+(x.chs.length>2?x.chs.length+' channels':x.chs.map(c=>c.n+' '+c.name).join(', ')))+'</small></button>').join('');
+    '<small>'+esc((x.now||x.at<=now?'On now':dayName(x.at)+' '+hm(x.at))+' · '+(x.chs.length>2?x.chs.length+' channels':x.chs.map(c=>c.n+' '+nm(c)).join(', ')))+'</small></button>').join('');
 }
 $('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const x=chips[+b.dataset.c],c=x.chs[0];
   if(x.now||x.at<=Date.now()){tune(CH.indexOf(c));$('box').scrollIntoView({behavior:'smooth',block:'center'})}else toggleReminder(c,x.at,x.name)};
 
 // ================= schedule tab =================
-$('schCh').innerHTML=CH.map((c,i)=>'<option value="'+i+'">'+chNum(c)+' '+esc(c.name)+'</option>').join('');
-$('libCh').innerHTML=CH.map(c=>'<option value="'+c.k+'">'+chNum(c)+' '+esc(c.name)+'</option>').join('')+CFG.pools.map(p=>'<option value="'+p.k+'">Block: '+esc(p.name)+'</option>').join('');
+$('schCh').innerHTML=CH.map((c,i)=>'<option value="'+i+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('');
+$('libCh').innerHTML=CH.map(c=>'<option value="'+c.k+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('')+CFG.pools.map(p=>'<option value="'+p.k+'">Block: '+esc(p.name)+'</option>').join('');
 (function(){const d=[],t=new Date();t.setHours(0,0,0,0);
   for(let x=new Date(Math.max(t,new Date(2026,11,1))),i=0;i<35;i++,x.setDate(x.getDate()+1))d.push('<option value="'+x.getTime()+'">'+esc(x.toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'}))+'</option>');
   $('schDay').innerHTML=d.join('')})();
@@ -388,7 +420,7 @@ async function renderSched(){
 }
 $('schBody').addEventListener('click',e=>{const tr=e.target.closest('[data-x]');if(!tr)return;const c=CH[+$('schCh').value],r=schRows[+tr.dataset.x],now=Date.now();
   if(now>=r.start&&now<r.end){tune(CH.indexOf(c));$('box').scrollIntoView({behavior:'smooth'})}else if(r.start>now)toggleReminder(c,r.start,r.title);else toast('That already aired')});
-$('schCopy').onclick=()=>{const c=CH[+$('schCh').value];copyText('Evil Frank TV · '+chNum(c)+' '+c.name+' · '+$('schDay').selectedOptions[0].text+'\n'+schRows.map(r=>hm(r.start)+'\t'+(r.block?'['+r.block+'] ':'')+r.title+'\t'+dur(r.len/(exact?1000:1))).join('\n'))};
+$('schCopy').onclick=()=>{const c=CH[+$('schCh').value];copyText('Evil Frank TV · '+chNum(c)+' '+nm(c)+' · '+$('schDay').selectedOptions[0].text+'\n'+schRows.map(r=>hm(r.start)+'\t'+(r.block?'['+r.block+'] ':'')+r.title+'\t'+dur(r.len/(exact?1000:1))).join('\n'))};
 $('icsBtn').onclick=()=>{
   const fut=reminders.filter(r=>r.at>Date.now());if(!fut.length)return toast('Set a reminder first: tap any upcoming show in the guide or schedule');
   const f=t=>new Date(t).toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''),site=location.href.split('#')[0];
@@ -420,6 +452,59 @@ $('libMeasure').onclick=async()=>{
   await Promise.all([w(),w()]);measuring=false;$('libMeasure').textContent='Measure runtimes';renderLib();toast('Measured '+done+' tapes')};
 $('libCsv').onclick=async()=>{const k=$('libCh').value;let rows;try{rows=await libRows(k)}catch{return}
   copyText('pool,identifier,title,views,videos,runtime_minutes,url\n'+rows.map(r=>[k,r.id,'"'+r.t.replace(/"/g,'""')+'"',r.dl,r.n,Math.round(r.len/60),'https://archive.org/details/'+r.id].join(',')).join('\n'))};
+
+
+// ================= on demand =================
+let odRows=[],odShown=60,odMode='channel',odSearching=0;
+const cleanT=t=>String(t||'').replace(/\s*[\(\[]?part \d+ of \d+[\)\]]?\s*$/i,'');
+(function odInit(){
+  const groups=[...new Set(CH.map(c=>c.group))];
+  $('odCh').innerHTML=groups.map(g=>'<optgroup label="'+esc(g)+'">'+CH.filter(c=>c.group===g).map(c=>'<option value="'+c.k+'">'+chNum(c)+' '+esc(nm(c))+'</option>').join('')+'</optgroup>').join('');
+  const want=store.get('odCh',''),i=CH.findIndex(c=>c.k===want);$('odCh').value=i>=0?want:'toon';if(!$('odCh').value)$('odCh').selectedIndex=0})();
+async function renderDemand(more){
+  const k=$('odCh').value,f=$('odFilter').value.trim().toLowerCase();store.set('odCh',k);
+  if(!more){odShown=60;$('odInfo').textContent='Loading…'}
+  if(odMode==='channel'){
+    await ready;let rows;
+    try{rows=await libRows(k)}catch{$('odInfo').textContent='No signal from archive.org. Settings › Signal check shows why.';$('odGrid').innerHTML='';return}
+    if(exact){await loadPool(k);const seen=new Set();rows=((getPool(k)||{items:[]}).items).filter(a=>{const u=a.id+'|'+a.file;if(seen.has(u))return false;seen.add(u);return !a.off}).map(a=>({id:a.id,t:cleanT(a.title),len:a.len,dl:a.dl,file:a.file}))}
+    odRows=rows.filter(r=>!bad.has(r.id)&&(!f||r.t.toLowerCase().includes(f)||r.id.toLowerCase().includes(f))).sort((a,b)=>b.dl-a.dl);
+    $('odInfo').textContent=odRows.length.toLocaleString()+' tapes on '+$('odCh').selectedOptions[0].text+'. Most-watched first. Pick one to play it right now, with full seeking.';
+  }
+  drawDemand()}
+function drawDemand(){
+  const show=odRows.slice(0,odShown);
+  $('odGrid').innerHTML=show.map((r,i)=>'<button class="odt" data-od="'+i+'" title="'+esc(r.t)+'"><span class="odi"><img src="'+thumb(r.id)+'" alt="" loading="lazy"></span><span class="odb"><b>'+esc(r.t)+'</b><small>'+(r.len>0?esc(dur(r.len))+' · ':'')+num(r.dl)+' views</small></span></button>').join('')+
+    (odRows.length>odShown?'<button class="odmore" id="odMore">Show more ('+(odRows.length-odShown).toLocaleString()+' left)</button>':'');
+  if(!odRows.length&&odMode==='search')$('odGrid').innerHTML='<p class="muted">Nothing found. Try other words.</p>'}
+$('odGrid').onclick=e=>{const m=e.target.closest('#odMore');if(m){odShown+=60;drawDemand();return}
+  const b=e.target.closest('[data-od]');if(b)playDemand(odRows[+b.dataset.od])};
+$('odCh').onchange=()=>{odMode='channel';$('odQ').value='';renderDemand()};let odT;$('odFilter').oninput=()=>{clearTimeout(odT);odT=setTimeout(()=>{if(odMode==='channel')renderDemand()},200)};
+async function odSearch(){
+  const q=$('odQ').value.trim();if(q.length<2)return toast('Type something to search for');odMode='search';const my=++odSearching;
+  $('odInfo').textContent='Searching archive.org for "'+q+'"…';$('odGrid').innerHTML='';
+  try{const safe=q.replace(/["\\\\()\[\]{}:^~*?]/g,' ').trim();
+    const r=await ia('https://archive.org/advancedsearch.php?q='+encodeURIComponent('mediatype:movies AND ('+safe+')')+'&fl[]=identifier&fl[]=title&fl[]=downloads&sort[]=downloads+desc&rows=120&page=1&output=json',true);
+    if(my!==odSearching)return;
+    odRows=r.response.docs.map(d=>({id:d.identifier,t:String(Array.isArray(d.title)?d.title[0]:d.title||d.identifier).slice(0,90),dl:d.downloads||0,len:0})).filter(x=>!JUNK.test(x.id+' '+x.t));
+    odShown=60;$('odInfo').textContent=odRows.length+' results on archive.org for "'+q+'" (not limited to our channels). Pick one to play.';drawDemand()
+  }catch{$('odInfo').textContent='Search failed. archive.org may be busy; try again.'}}
+$('odGo').onclick=odSearch;$('odQ').onkeydown=e=>{if(e.key==='Enter')odSearch()};
+async function playDemand(it){
+  if(!it)return;toast('Loading '+it.t+'…');let file=it.file,len=it.len;
+  if(!file){let m;try{m=await meta(it.id,true)}catch{return toast('archive.org did not answer. Try again.')}
+    if(!m||m.x||!m.e)return toast('That one has no playable video');file=m.e[0][0];len=m.e[0][1]}
+  scanning();vod={id:it.id,title:it.t,url:dl(it.id,file),len};cur={kind:'vod',id:it.id,title:it.t,url:vod.url,c:CH[ci]};
+  if(!power){power=true;$('power').hidden=true}
+  loadTok++;hideCard();noise();vid.src=vod.url;vid.muted=muted;
+  vid.onloadedmetadata=()=>{vid.play().catch(()=>{})};
+  vid.onerror=()=>{if(!vod)return;if(mono&&!monoOk){store.set('mono',false);toast('Mono audio isn\'t available from this server; switching it off');setTimeout(()=>location.reload(),1800);return}toast('That tape would not play. Back to live TV.');exitDemand()};
+  $('odBar').hidden=false;$('odTitle').textContent=it.t;$('bug').textContent='ON DEMAND';document.title=it.t+' · On Demand · Evil Frank TV';
+  $('osd').innerHTML='ON DEMAND<small>'+esc(it.t)+'</small>';$('osd').classList.add('show');clearTimeout(osdT);osdT=setTimeout(()=>$('osd').classList.remove('show'),4500);
+  renderNow();renderSide();$('box').scrollIntoView({behavior:'smooth',block:'center'})}
+function scanning(){stopScan()}
+function exitDemand(){if(!vod)return;vod=null;$('odBar').hidden=true;cur=null;loadTok++;vid.onerror=null;vid.onloadedmetadata=null;tune(ci,true)}
+$('odBack').onclick=exitDemand;
 
 // ================= settings =================
 function renderSet(){$('exportBtn').hidden=exact;
@@ -459,10 +544,11 @@ $('diagBtn').onclick=async()=>{
 
 // ================= now line, clock, reminders, countdown =================
 function renderNow(){const c=CH[ci];
+  if(vod){$('now').innerHTML='<div class="np-ch"><span class="num">OD</span>On demand</div><h1 class="np-t">'+esc(vod.title)+'</h1><div class="np-m"><a href="https://archive.org/details/'+encodeURIComponent(vod.id)+'" target="_blank" rel="noopener">View source tape ↗</a></div>';return}
   if(!power){$('now').innerHTML='<div class="np-ch">'+CH.length+' channels · live now</div><h1 class="np-t">Turn on the TV to start watching</h1><div class="np-m">Pick a channel on the left, or just hit Turn on.</div>';return}
   const vt=viewTime(),p=progAt(c,vt),t=cur&&cur.kind==='show'?cur.title:cur&&cur.kind==='ad'?'Commercial break':(p?p.title:'Adjusting antenna…'),n=nextShow();
   const pct=p?Math.max(0,Math.min(100,(vt-p.start)/(p.end-p.start)*100)):0;
-  $('now').innerHTML='<div class="np-ch"><span class="num">'+esc(chNum(c))+'</span>'+esc(c.name)+'</div><h1 class="np-t">'+esc(t)+'</h1>'+
+  $('now').innerHTML='<div class="np-ch"><span class="num">'+esc(chNum(c))+'</span>'+esc(nm(c))+(aka(c)?' <span class="aka">aka '+esc(aka(c))+'</span>':'')+'</div><h1 class="np-t">'+esc(t)+'</h1>'+
     '<div class="np-m">'+tagHtml(p)+(p?'<span>'+esc(hm(p.start)+' – '+hm(p.end))+'</span>':'')+(p&&p.len?'<span>'+esc(dur(p.len/(exact?1000:1)))+'</span>':'')+
     (cur&&cur.id?'<a href="https://archive.org/details/'+encodeURIComponent(cur.id)+'" target="_blank" rel="noopener">View source tape ↗</a>':'')+'</div>'+
     (p?'<div class="np-bar"><i style="width:'+pct.toFixed(1)+'%"></i></div>':'')+
@@ -470,7 +556,7 @@ function renderNow(){const c=CH[ci];
   mediaSession(c,t)}
 let msKey='';
 function mediaSession(c,t){if(!('mediaSession' in navigator))return;const k=c.k+t;if(k===msKey)return;msKey=k;
-  try{navigator.mediaSession.metadata=new MediaMetadata({title:t,artist:chNum(c)+' '+c.name,album:'Evil Frank TV',artwork:cur&&cur.id?[{src:thumb(cur.id),sizes:'180x180',type:'image/jpeg'}]:[{src:'icons/icon-512.png',sizes:'512x512',type:'image/png'}]})}catch{}}
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:t,artist:chNum(c)+' '+nm(c),album:'Evil Frank TV',artwork:cur&&cur.id?[{src:thumb(cur.id),sizes:'180x180',type:'image/jpeg'}]:[{src:'icons/icon-512.png',sizes:'512x512',type:'image/png'}]})}catch{}}
 if('mediaSession' in navigator)try{const m=navigator.mediaSession;m.setActionHandler('play',()=>pausedAt&&togglePause());m.setActionHandler('pause',()=>!pausedAt&&togglePause());
   m.setActionHandler('nexttrack',()=>step(1));m.setActionHandler('previoustrack',()=>step(-1))}catch{}
 // keep the screen awake while the TV is on
@@ -483,8 +569,8 @@ function renderSide(){
   for(const c of [...CH].sort((x,y)=>gi(x)-gi(y)||x.n-y.n)){if(favOnly&&favs.size&&!favs.has(c.k))continue;
     if(c.group!==grp){grp=c.group;h+='<div class="grp">'+esc(grp||'Channels')+'</div>'}
     const p=progAt(c,now),i=CH.indexOf(c),on=i===ci&&power;
-    h+='<button class="chan'+(on?' cur':'')+'" data-i="'+i+'" title="'+esc(c.desc||c.name)+'"><span class="n">'+esc(chNum(c))+'</span><span class="nm"><b>'+esc(c.name)+'</b><small>'+esc(p?(p.block?p.block+' · ':'')+p.title:'Adjusting antenna…')+'</small></span>'+
-      (on?'<span class="live-dot" aria-label="Watching"></span>':'')+'<span class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" role="button" aria-label="Favorite '+esc(c.name)+'">★</span></button>'}
+    h+='<button class="chan'+(on?' cur':'')+'" data-i="'+i+'" title="'+esc(c.desc||nm(c))+'"><span class="n">'+esc(chNum(c))+'</span><span class="nm"><b>'+esc(nm(c))+'</b><small>'+esc(p?(p.block?p.block+' · ':'')+p.title:'Adjusting antenna…')+'</small></span>'+
+      (on?'<span class="live-dot" aria-label="Watching"></span>':'')+'<span class="star'+(favs.has(c.k)?' fav':'')+'" data-fav="'+c.k+'" role="button" aria-label="Favorite '+esc(nm(c))+'">★</span></button>'}
   $('chlist').innerHTML=h;
 }
 $('chlist').addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();return toggleFav(CH.find(x=>x.k===f.dataset.fav))}
@@ -497,17 +583,17 @@ const thumb=id=>'https://archive.org/services/img/'+encodeURIComponent(id);
 function renderOnNow(){
   const now=Date.now(),L=favOnly&&favs.size?CH.filter(c=>favs.has(c.k)):CH;
   $('onnow').innerHTML=L.map(c=>{const p=progAt(c,now),i=CH.indexOf(c),pct=p?Math.max(0,Math.min(100,(now-p.start)/(p.end-p.start)*100)):0;
-    return '<button class="tile'+(i===ci&&power?' cur':'')+'" data-i="'+i+'" title="'+esc(c.name+(p?' · '+p.title:''))+'">'+(p&&p.id?'<img src="'+thumb(p.id)+'" alt="" loading="lazy">':'')+
-      '<span class="tn">'+esc(chNum(c))+'</span><span class="tb"><b>'+esc(c.name+(p&&p.block?' · '+p.block:''))+'</b><span>'+esc(p?p.title:'Adjusting antenna…')+'</span></span><span class="pb"><i style="width:'+pct.toFixed(0)+'%"></i></span></button>'}).join('');
+    return '<button class="tile'+(i===ci&&power?' cur':'')+'" data-i="'+i+'" title="'+esc(nm(c)+(p?' · '+p.title:''))+'">'+(p&&p.id?'<img src="'+thumb(p.id)+'" alt="" loading="lazy">':'')+
+      '<span class="tn">'+esc(chNum(c))+'</span><span class="tb"><b>'+esc(nm(c)+(p&&p.block?' · '+p.block:''))+'</b><span>'+esc(p?p.title:'Adjusting antenna…')+'</span></span><span class="pb"><i style="width:'+pct.toFixed(0)+'%"></i></span></button>'}).join('');
 }
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.closest('.tile'))e.target.remove()},true);
 $('onnow').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;stopScan();tune(+b.dataset.i);$('box').scrollIntoView({behavior:'smooth',block:'center'})});
 function countdown(){const d=new Date();if(d.getMonth()!==11)return '';const x=25-d.getDate();
   return x>1?x+' days to Frankmas':x===1?'Frankmas Eve':x===0?'Merry Frankmas':d.getDate()===31?'New Year\'s Evil':''}
 setInterval(()=>{
-  $('clock').textContent=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});$('xc').textContent=countdown();
+  $('clock').textContent=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});applyMono();$('xc').textContent=countdown();
   const now=Date.now(),due=reminders.filter(r=>r.at<=now);
-  for(const r of due){const c=CH.find(x=>x.k===r.k);if(c&&now-r.at<30*60e3)toast('Starting now on '+chNum(c)+' '+c.name+': '+r.title,'Watch',()=>tune(CH.indexOf(c)),60000)}
+  for(const r of due){const c=CH.find(x=>x.k===r.k);if(c&&now-r.at<30*60e3)toast('Starting now on '+chNum(c)+' '+nm(c)+': '+r.title,'Watch',()=>tune(CH.indexOf(c)),60000)}
   if(due.length){reminders=reminders.filter(r=>r.at>now);store.set('rem2',reminders);renderGuide()}
   if(sleepAt&&now>=sleepAt){sleepAt=0;sleepIdx=0;$('sleepBtn').textContent='Sleep timer: off';$('sleepBtn').classList.remove('on');setPower(false);toast('Sleep timer: goodnight')}
 },1000);
@@ -554,7 +640,6 @@ function startIntro(){
 // ================= boot =================
 setSize(SIZES.some(x=>x[0]===store.get('size',0))?store.get('size'):1100);
 if(store.get('wide',false)){$('box').classList.add('wide');$('wideBtn').textContent='Box shape: 16:9'}
-if(store.get('crt',true)){$('box').classList.add('crt');$('crtBtn').classList.add('on')}
 $('xc').textContent=countdown();syncChannelUi();renderNow();renderGuide();renderStrip();renderSide();renderOnNow();
 ready.then(async()=>{
   if(INDEX){const h=Object.values(INDEX.pools).reduce((s,x)=>s+x.hours,0);$('stats').textContent=CH.length+' channels · '+h.toLocaleString()+' hours of footage ('+Math.round(h/24).toLocaleString()+' days)'}

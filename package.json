@@ -7,7 +7,11 @@
     "dev": "node tools/dev-server.mjs",
     "catalog": "node tools/build-catalog.mjs",
     "report": "node tools/build-catalog.mjs --report",
-    "check": "node --check public/assets/app.js && node --check public/assets/engine.js && node -e \"JSON.parse(require('fs').readFileSync('public/lineup.json','utf8'));console.log('lineup.json ok')\""
+    "check": "node --check public/assets/app.js && node --check public/assets/engine.js && node --check tools/verify-queries.mjs && node --check tools/audit-catalog.mjs && node -e \"JSON.parse(require('fs').readFileSync('public/lineup.json','utf8'));console.log('lineup.json ok')\"",
+    "verify": "node tools/verify-queries.mjs",
+    "audit": "node tools/audit-catalog.mjs"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }

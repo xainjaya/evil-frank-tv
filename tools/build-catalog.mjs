@@ -43,6 +43,7 @@ const JUNK = new RegExp(CFG.junk, 'i');
 const maxSec = p => (p.max || 150) * 60;
 const order = [...CFG.channels.filter(c => !c.generic), ...CFG.channels.filter(c => c.generic), ...CFG.pools];
 
+const DEAD = new Set(JSON.parse(await readFile(here('tools/dead-tapes.json'), 'utf8').catch(() => '[]')));   // tapes the audit found broken
 const cache = await readFile(here('.catalog-cache.json'), 'utf8').then(JSON.parse).catch(() => ({}));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function get(url, tries = 6) {
@@ -69,21 +70,36 @@ async function search(q) {                                              // cache
 }
 const parseLen = v => { if (v == null) return 0; v = String(v); return v.includes(':') ? v.split(':').reduce((a, x) => a * 60 + (+x || 0), 0) : parseFloat(v) || 0; };
 const base = n => n.replace(/\.(mp4|m4v|webm|ogv|avi|mpg|mpeg|mkv|mov|flv|wmv)$/i, '').replace(/(\.ia|_512kb|\.h264)$/i, '');
+const CACHE_V = 2;                                                       // bump to force a re-check of every tape
+const MIN_KBPS = CFG.minKbps ?? 90, MIN_H = CFG.minHeight ?? 180;
+const stats = { lowQuality: 0, dupes: 0, junkTitle: 0 };
 async function videos(id) {
-  const c = cache[id]; if (c && Date.now() - c.at < RECHECK) return c.v;
-  const m = await get(BASE + '/metadata/' + encodeURIComponent(id)); let v = [];
-  if (m && m.files && !m.is_dark) {
-    const g = {};
-    for (const f of m.files) {
-      if (f.private || /thumb|sample|\.gif$/i.test(f.name)) continue;
-      const b = base(f.name), G = g[b] || (g[b] = { len: 0, best: null, r: 9 });
-      const L = parseLen(f.length); if (L > G.len) G.len = L;
-      if (/\.(mp4|m4v|webm|ogv)$/i.test(f.name)) { const r = /\.ia\.mp4$|h\.264/i.test(f.name + ' ' + (f.format || '')) ? 0 : /\.mp4$/i.test(f.name) ? 1 : 2; if (r < G.r) { G.r = r; G.best = f.name; } }
+  const c = cache[id]; if (c && c.q === CACHE_V && Date.now() - c.at < RECHECK) return c;
+  const m = await get(BASE + '/metadata/' + encodeURIComponent(id)); let v = [], t = '', why = '';
+  if (m && m.files && !m.is_dark && !m.metadata?.noindex) {
+    t = String((Array.isArray(m.metadata?.title) ? m.metadata.title[0] : m.metadata?.title) || '');
+    if (t && JUNK.test(t)) why = 'junk title';
+    else {
+      const g = {};
+      for (const f of m.files) {
+        if (f.private || /thumb|sample|\.gif$/i.test(f.name)) continue;
+        const b = base(f.name), G = g[b] || (g[b] = { len: 0, best: null, r: 9, size: 0, h: 0 });
+        const L = parseLen(f.length); if (L > G.len) G.len = L;
+        if (/\.(mp4|m4v|webm|ogv)$/i.test(f.name)) { const r = /\.ia\.mp4$|h\.264/i.test(f.name + ' ' + (f.format || '')) ? 0 : /\.mp4$/i.test(f.name) ? 1 : 2; if (r < G.r) { G.r = r; G.best = f.name; G.size = +f.size || 0; G.h = +f.height || 0; } }
+      }
+      let low = 0;
+      v = Object.values(g).filter(x => x.best && x.len >= 20 && x.len <= 12 * 3600).filter(x => {
+        const kbps = x.size && x.len ? x.size * 8 / x.len / 1000 : Infinity;         // starved video = unwatchable blocky mush
+        if (kbps < MIN_KBPS || (x.h && x.h < MIN_H)) { low++; return false; }
+        return true;
+      }).sort((a, b) => a.best < b.best ? -1 : 1).map(x => [x.best, Math.round(x.len)]);
+      if (!v.length && low) why = 'low quality';
     }
-    v = Object.values(g).filter(x => x.best && x.len >= 20 && x.len <= 12 * 3600).sort((a, b) => a.best < b.best ? -1 : 1).map(x => [x.best, Math.round(x.len)]);
   }
-  cache[id] = { at: Date.now(), v }; return v;
+  return cache[id] = { q: CACHE_V, at: Date.now(), v, t, why };
 }
+// same show uploaded twice = a "repeat" for the viewer, so each show is kept once (the most-viewed copy wins)
+const norm = t => String(t).toLowerCase().replace(/\b(full|episode|ep|hd|4k|720p|1080p|480p|vhs|rip|tv|dvd|part|pt|the)\b|\(\d+\)|\b(19|20)\d\d\b|[^a-z0-9]/g, '');
 
 // ---------- build ----------
 await mkdir(here('public/catalog'), { recursive: true });
@@ -96,23 +112,34 @@ if (!args.report) {
   const passes = isFinite(PER) ? [PER] : [300, Infinity];
   passLoop: for (const cap of passes) {
     console.log(`\n=== Pass: ${isFinite(cap) ? 'top ' + cap + ' tapes per channel' : 'every tape'} ===`);
-    const seen = new Set();
+    const seen = new Set(), dupKeys = new Set();
     if (ONLY) for (const p of order) if (p.n && !ONLY.includes(p.k)) for (const r of pools[p.k] || []) seen.add(r[0]);
     for (const p of order) {
       if (ONLY && !ONLY.includes(p.k)) continue;
       if (over()) { finished = false; break passLoop; }
       process.stdout.write(`\n${p.n ? String(p.n).padStart(2) : '--'} ${p.name}: searching… `);
       let ids; try { ids = await search(fixQ(p.q)); } catch (e) { console.log('search failed (' + e.message + '), keeping the old list'); continue; }
-      if (p.n) ids = ids.filter(([id]) => !seen.has(id) || p.k === 'ads');
+      if (ids.length < 40 && p.q.includes('$VHS')) {                      // too few hits: the tape-format words were too strict, so loosen once
+        try { const more = await search(fixQ(p.q.replace(/ AND \$VHS/g, ''))), have = new Set(ids.map(x => x[0])); ids = ids.concat(more.filter(x => !have.has(x[0]))).sort((a, b) => b[2] - a[2]); process.stdout.write('(loosened) '); } catch {}
+      }
+      ids = ids.filter(([id]) => !DEAD.has(id));
+      if (p.n) ids = ids.filter(([id]) => !seen.has(id));
+      const minViews = p.minViews ?? CFG.minViews ?? 0, minLen = p.minLen ?? CFG.minLen ?? 0;
+      ids = ids.filter(([, , views]) => views >= minViews);
       process.stdout.write(`${ids.length} found, checking `);
       const rows = []; let kept = 0, i = 0, done = 0, stopped = false;
       async function worker() {
         while (kept < cap && i < ids.length) {
           if (over()) { stopped = true; return; }
           const [id, title, views] = ids[i++];
-          let v; try { v = await videos(id); } catch { continue; }
+          let v, info; try { info = await videos(id); v = info.v; } catch { continue; }
+          if (info.why) { if (info.why === 'low quality') stats.lowQuality++; else stats.junkTitle++; }
           if (++done % 100 === 0) process.stdout.write('.');
+          v = v.filter(([, len]) => len >= minLen);
           if (!v.length) continue;
+          const key = norm(title) + '|' + Math.round(v.reduce((a, x) => a + x[1], 0) / 120);
+          if (norm(title).length > 6 && dupKeys.has(key)) { stats.dupes++; continue; }
+          dupKeys.add(key);
           kept++; if (p.n) seen.add(id);
           for (const [file, len] of v.slice(0, MAX_EPS)) rows.push([id, title, file, len, views]);
           if (Date.now() - saved > 60e3) { saved = Date.now(); await writeFile(here('.catalog-cache.json'), JSON.stringify(cache)); }
@@ -127,6 +154,7 @@ if (!args.report) {
     }
   }
   await writeFile(here('.catalog-cache.json'), JSON.stringify(cache));
+  console.log(`\nQuality filters this run: ${stats.lowQuality} low-quality tapes dropped, ${stats.junkTitle} junk titles dropped, ${stats.dupes} duplicate uploads dropped.`);
   const known = new Set(order.map(p => p.k));
   for (const f of await readdir(here('public/catalog'))) if (f !== 'index.json' && !known.has(f.replace(/\.json$/, ''))) await unlink(here('public/catalog/' + f));
   await unlink(here('public/catalog.json')).catch(() => {});             // old single-file format

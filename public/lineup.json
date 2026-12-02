@@ -1,87 +1,2293 @@
 {
- "_readme": "Evil Frank TV lineup. Channel names are our own; q is only the Internet Archive search. Times are UTC-6 (Edmonton/Saskatchewan). days: 0=Sun..6=Sat. mode: best = most-viewed first, marathon = episodes in order. generic: built last so specific channels keep their tapes. After editing: npm run catalog",
+ "_readme": "Evil Frank TV lineup. name = the real channel name (what the channel feels like); fx = the Frank parody name. q is only the Internet Archive search. Times are UTC-6 (Edmonton/Saskatchewan). days: 0=Sun..6=Sat. mode: best = most-viewed first, marathon = episodes in order. generic: built last so specific channels keep their tapes. minViews/minLen (global or per channel) drop low-quality tapes. After editing: npm run catalog",
  "utcOffset": -6,
- "primetime": {"from": "19:00", "to": "23:00"},
- "vhs": "(vhs OR \"tv rip\" OR tvrip OR broadcast OR \"off air\" OR commercials OR bumpers OR 1980s OR 1990s OR 80s OR 90s)",
- "groups": ["Frankmas", "Cartoon Cauldron", "Detention", "Basement Cable", "Midnight Movies", "Arcade Basement"],
+ "primetime": {
+  "from": "19:00",
+  "to": "23:00"
+ },
+ "vhs": "(vhs OR \"tv rip\" OR tvrip OR broadcast OR \"off air\" OR \"off-air\" OR \"recorded from tv\" OR 1980s OR 1990s OR 2000s OR 80s OR 90s)",
+ "groups": [
+  "Frankmas",
+  "Cult Corner",
+  "Cartoons & Kids",
+  "Anime & Japan",
+  "Music",
+  "Sports",
+  "True Crime & Docs",
+  "Doctors & Drama",
+  "Classic TV",
+  "Movies",
+  "World TV",
+  "Home & Hobbies",
+  "Games & Tech",
+  "Random"
+ ],
  "channels": [
-  {"n": 2, "k": "xmas", "name": "Frankmas", "group": "Frankmas", "desc": "Christmas specials, holiday episodes and festive commercials. Frank's favourite time of year.", "q": "(christmas OR xmas OR \"holiday special\") AND $VHS", "slot": 60, "ads": "xads"},
-  {"n": 3, "k": "yule", "name": "Frank's Fireplace", "group": "Frankmas", "desc": "A log burning forever. Frank stokes it with old TV Guides.", "q": "title:(\"yule log\" OR fireplace OR \"yule-log\")", "slot": 60, "max": 240, "ads": "xads"},
-  {"n": 10, "k": "cn", "name": "Toon Inferno", "group": "Cartoon Cauldron", "desc": "After-school cartoons taped off cable in the 90s and 2000s.", "q": "(\"cartoon network\" OR \"cartoon cartoons\" OR \"cartoon cartoon fridays\")"},
-  {"n": 11, "k": "as", "name": "Frank After Dark", "group": "Cartoon Cauldron", "desc": "Weird late-night animation for grown-ups. Kids, go to bed.", "q": "(\"adult swim\" OR adultswim)"},
-  {"n": 12, "k": "nick", "name": "Slime Pit", "group": "Cartoon Cauldron", "desc": "Slime-era kids TV, game shows and the commercials in between.", "q": "(nickelodeon OR nicktoons OR \"nick jr\") AND $VHS"},
-  {"n": 13, "k": "tt", "name": "Frostbite Toons", "group": "Cartoon Cauldron", "desc": "Canadian cartoons, from Saturday mornings to way past bedtime.", "q": "(teletoon OR \"teletoon retro\" OR \"teletoon at night\")"},
-  {"n": 14, "k": "ytv", "name": "Maple Mayhem", "group": "Cartoon Cauldron", "desc": "Canadian kids TV recorded straight off the air.", "q": "ytv AND (vhs OR broadcast OR commercials OR bumpers OR \"tv rip\" OR 1990s OR 2000s OR 90s)"},
-  {"n": 15, "k": "disney", "name": "Haunted Castle", "group": "Cartoon Cauldron", "desc": "Afternoon cartoons and weekend kids TV from the castle.", "q": "(\"disney channel\" OR \"toon disney\" OR \"disney afternoon\" OR \"zoog disney\")"},
-  {"n": 16, "k": "toonami", "name": "Thunder Block", "group": "Cartoon Cauldron", "desc": "Action cartoons and anime from the after-school danger zone.", "q": "(toonami OR \"midnight run\")"},
-  {"n": 17, "k": "anime", "name": "Anime Abyss", "group": "Cartoon Cauldron", "desc": "Dubs, fansubs and tapes from the VHS anime era.", "q": "anime AND (vhs OR toonami OR \"tv rip\" OR broadcast OR fansub OR laserdisc OR 1980s OR 1990s OR 80s OR 90s)"},
-  {"n": 18, "k": "sat", "name": "Cereal Killers", "group": "Cartoon Cauldron", "desc": "Pajamas, sugar cereal and cartoons until noon.", "q": "(\"saturday morning\" OR \"fox kids\" OR \"kids wb\" OR \"one saturday morning\" OR \"abc kids\")"},
-  {"n": 19, "k": "toon", "name": "Toon Crypt", "group": "Cartoon Cauldron", "desc": "Ancient cartoons dug up from the 1930s and 40s.", "q": "collection:classic_cartoons"},
-  {"n": 20, "k": "themes", "name": "Intro Hell", "group": "Cartoon Cauldron", "desc": "Cartoon and TV theme songs, back to back, forever.", "q": "title:(\"theme song\" OR \"opening theme\" OR \"opening credits\" OR intro OR intros) AND (cartoon OR cartoons OR 1980s OR 1990s OR 80s OR 90s OR vhs)"},
-  {"n": 22, "k": "edu", "name": "Learning Lair", "group": "Detention", "desc": "Educational kids shows. Frank says it's good for you.", "q": "(\"pbs kids\" OR \"sesame street\" OR \"reading rainbow\" OR \"bill nye\" OR \"mister rogers\" OR \"magic school bus\")"},
-  {"n": 23, "k": "eph", "name": "Duck & Cover", "group": "Detention", "desc": "Classroom films, safety reels and strange old industrial movies.", "q": "collection:prelinger"},
-  {"n": 24, "k": "space", "name": "Frank in Space", "group": "Detention", "desc": "Launches, missions and space documentaries.", "q": "title:(\"space shuttle\" OR apollo OR nasa OR gemini OR \"mission control\" OR \"space station\")"},
-  {"n": 30, "k": "open", "name": "Be Kind, Rewind", "group": "Basement Cable", "desc": "The trailers and FBI warnings at the start of old tapes.", "q": "\"opening to\" AND vhs"},
-  {"n": 31, "k": "ads", "name": "Commercial Purgatory", "group": "Basement Cable", "desc": "Nothing but old commercials. You can never leave.", "q": "(commercials OR \"commercial break\" OR \"commercial compilation\") AND (vhs OR 80s OR 90s OR 1980s OR 1990s)"},
-  {"n": 32, "k": "toys", "name": "Toy Hoard", "group": "Basement Cable", "desc": "Toy commercials for everything you begged your parents for.", "q": "(toy OR toys) AND (commercial OR commercials) AND (vhs OR 80s OR 90s OR 1980s OR 1990s)", "ads": "xads"},
-  {"n": 33, "k": "bump", "name": "Station Static", "group": "Basement Cable", "desc": "Station IDs, bumpers and sign-offs from dead channels.", "q": "(bumpers OR \"station id\" OR idents OR \"sign off\" OR \"sign on\") AND (vhs OR 80s OR 90s OR 1980s OR 1990s)"},
-  {"n": 34, "k": "mtv", "name": "Loud TV", "group": "Basement Cable", "desc": "Music videos and music TV taped off the air.", "q": "(mtv OR muchmusic OR \"much music\" OR vh1 OR \"music video\" OR \"120 minutes\") AND $VHS"},
-  {"n": 35, "k": "sitcom", "name": "Laugh Track Hell", "group": "Basement Cable", "desc": "Family sitcoms with the laugh track intact.", "q": "(sitcom OR tgif OR \"must see tv\") AND $VHS"},
-  {"n": 36, "k": "tv", "name": "Grayscale Ghosts", "group": "Basement Cable", "desc": "Black-and-white TV from the 50s and 60s.", "q": "collection:classic_tv", "generic": true},
-  {"n": 37, "k": "prize", "name": "Wheel of Misfortune", "group": "Basement Cable", "desc": "Game shows, buzzers and showcase showdowns.", "q": "(\"game show\" OR \"price is right\" OR \"family feud\" OR \"wheel of fortune\" OR jeopardy OR \"card sharks\" OR \"press your luck\") AND $VHS"},
-  {"n": 38, "k": "wx", "name": "Doppler Doom", "group": "Basement Cable", "desc": "Local forecasts and smooth jazz. Storm's coming.", "q": "(\"weather channel\" OR \"local on the 8s\" OR weatherstar OR intellistar)"},
-  {"n": 39, "k": "shop", "name": "Cursed Deals", "group": "Basement Cable", "desc": "Home shopping and infomercials. Operators are possessed.", "q": "(qvc OR hsn OR \"home shopping\" OR infomercial) AND (vhs OR 1980s OR 1990s OR 80s OR 90s)"},
-  {"n": 40, "k": "work", "name": "Sweat Dungeon", "group": "Basement Cable", "desc": "Aerobics and workout tapes. Feel the burn. Forever.", "q": "(aerobics OR workout OR jazzercise OR \"fitness video\") AND vhs"},
-  {"n": 41, "k": "cook", "name": "Frank's Kitchen", "group": "Basement Cable", "desc": "Old cooking shows and recipe tapes, straight from Frank's diner.", "q": "(\"cooking show\" OR \"julia child\" OR \"galloping gourmet\" OR \"yan can cook\" OR recipe OR recipes) AND (vhs OR broadcast OR 1970s OR 1980s OR 1990s OR 70s OR 80s OR 90s)"},
-  {"n": 42, "k": "pa", "name": "Cable 666", "group": "Basement Cable", "desc": "Public access TV at its absolute strangest.", "q": "(\"public access\" OR \"cable access\" OR \"community access\" OR \"access tv\") AND (vhs OR tape OR show OR broadcast)"},
-  {"n": 43, "k": "can", "name": "Frozen North", "group": "Basement Cable", "desc": "Canadian TV recorded off the air.", "q": "(cbc OR ctv OR \"global tv\" OR citv OR cfrn OR \"access alberta\" OR \"family channel\" OR treehouse) AND $VHS"},
-  {"n": 44, "k": "world", "name": "Foreign Signals", "group": "Basement Cable", "desc": "TV and commercials picked up from other countries.", "q": "(\"japanese commercials\" OR \"japanese tv\" OR \"british tv\" OR \"uk tv\" OR continuity OR \"german tv\" OR \"australian tv\") AND $VHS"},
-  {"n": 45, "k": "late", "name": "3 AM Frank", "group": "Basement Cable", "desc": "Talk shows, horror hosts and infomercials for the sleepless.", "q": "(\"late night\" OR infomercial OR \"horror host\" OR elvira OR \"joe bob\") AND (vhs OR 80s OR 90s OR broadcast)"},
-  {"n": 50, "k": "mov", "name": "Frank's Video Vault", "group": "Midnight Movies", "desc": "Feature films from the back of Frank's video store.", "q": "collection:feature_films", "slot": 120, "max": 200, "generic": true},
-  {"n": 51, "k": "horror", "name": "Drive-In of the Damned", "group": "Midnight Movies", "desc": "B-movie monsters and drive-in horror.", "q": "collection:SciFi_Horror", "slot": 120, "max": 200},
-  {"n": 52, "k": "noir", "name": "Smoke & Shadows", "group": "Midnight Movies", "desc": "Trench coats, double-crosses and dead men in alleys.", "q": "collection:Film_Noir", "slot": 120, "max": 200},
-  {"n": 53, "k": "kungfu", "name": "Fists of Frank", "group": "Midnight Movies", "desc": "Badly dubbed martial-arts movies.", "q": "title:(\"kung fu\" OR shaolin OR \"drunken master\" OR \"martial arts\" OR \"five deadly\")", "slot": 120, "max": 200},
-  {"n": 54, "k": "west", "name": "Dead Man's Gulch", "group": "Midnight Movies", "desc": "Cowboys, outlaws and B-westerns.", "q": "collection:feature_films AND (western OR cowboy OR westerns)", "slot": 120, "max": 200},
-  {"n": 55, "k": "scifi", "name": "Saucer Theater", "group": "Midnight Movies", "desc": "Cheesy sci-fi and the people who riff on it.", "q": "(\"sci-fi channel\" OR \"scifi channel\" OR \"mystery science theater\" OR mst3k)"},
-  {"n": 56, "k": "unsolved", "name": "The Frank Files", "group": "Midnight Movies", "desc": "Unexplained cases, sightings and the paranormal.", "q": "(\"unsolved mysteries\" OR \"in search of\" OR sightings OR paranormal) AND (vhs OR broadcast OR 1970s OR 1980s OR 1990s OR 70s OR 80s OR 90s)"},
-  {"n": 57, "k": "comedy", "name": "Killer Comedy", "group": "Midnight Movies", "desc": "Stand-up specials and comedy club sets.", "q": "(\"stand-up\" OR \"stand up comedy\" OR \"comedy special\" OR \"comedy club\") AND $VHS"},
-  {"n": 60, "k": "game", "name": "Pixel Purgatory", "group": "Arcade Basement", "desc": "Video game shows, commercials and promo tapes.", "q": "(nintendo OR sega OR \"video game\" OR g4 OR techtv OR \"nick arcade\" OR gamepro) AND (vhs OR commercial OR commercials OR tape OR broadcast)"},
-  {"n": 61, "k": "tech", "name": "Dial-Up Demon", "group": "Arcade Basement", "desc": "Old computer shows. Watch the future happen, slowly.", "q": "(collection:computerchronicles OR \"screen savers\" OR techtv)"},
-  {"n": 62, "k": "wres", "name": "Body Slam Asylum", "group": "Arcade Basement", "desc": "Pro wrestling taped off TV.", "q": "(wwf OR wcw OR ecw OR \"pro wrestling\") AND (vhs OR tape OR broadcast OR \"tv rip\")", "slot": 60},
-  {"n": 63, "k": "skate", "name": "Grind House", "group": "Arcade Basement", "desc": "Skate, BMX and snowboard videos.", "q": "(skateboarding OR \"skate video\" OR bmx OR snowboarding) AND vhs"}
+  {
+   "n": 2,
+   "k": "xmas",
+   "name": "The Christmas Channel",
+   "fx": "The Frankmas Channel",
+   "group": "Frankmas",
+   "desc": "Every Christmas special, episode, cartoon and movie we can find, all year round.",
+   "q": "(\"christmas\" OR \"xmas\" OR \"holiday special\" OR \"santa claus\" OR \"rudolph\" OR \"rankin bass\" OR \"charlie brown christmas\" OR \"a christmas carol\" OR \"frosty\" OR \"grinch\" OR \"nutcracker\" OR \"yule\") AND $VHS",
+   "slot": 60,
+   "generic": true
+  },
+  {
+   "n": 3,
+   "k": "yule",
+   "name": "Yule Log",
+   "fx": "Frank's Fireplace",
+   "group": "Frankmas",
+   "desc": "A crackling fire. That is the whole show.",
+   "q": "title:(\"yule log\" OR fireplace OR \"yule-log\" OR \"christmas fireplace\")",
+   "slot": 60,
+   "max": 240
+  },
+  {
+   "n": 4,
+   "k": "xtoon",
+   "name": "Christmas Cartoons",
+   "fx": "Frankmas Toons",
+   "group": "Frankmas",
+   "desc": "Animated Christmas specials and holiday episodes.",
+   "q": "(\"christmas\" OR \"xmas\" OR \"holiday\") AND (\"cartoon\" OR \"animated\" OR \"rankin bass\" OR \"charlie brown\" OR \"grinch\" OR \"frosty\" OR \"garfield\" OR \"peanuts\" OR \"muppet\" OR \"simpsons\" OR \"looney tunes\") AND $VHS"
+  },
+  {
+   "n": 5,
+   "k": "xmov",
+   "name": "Christmas Movies",
+   "fx": "Frankmas Movies",
+   "group": "Frankmas",
+   "desc": "Made-for-TV and feature Christmas movies.",
+   "q": "(\"christmas\" OR \"xmas\") AND (\"movie\" OR \"film\" OR \"tv movie\" OR \"made for tv\" OR \"feature\" OR \"hallmark\" OR \"lifetime\") AND $VHS",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 6,
+   "k": "xtv",
+   "name": "Christmas Episodes",
+   "fx": "Frankmas Episodes",
+   "group": "Frankmas",
+   "desc": "Holiday episodes of your favourite shows.",
+   "q": "(\"christmas episode\" OR \"christmas special\" OR \"holiday episode\" OR \"very special christmas\" OR \"christmas show\") AND $VHS"
+  },
+  {
+   "n": 7,
+   "k": "xmus",
+   "name": "Christmas Concerts & Parades",
+   "fx": "Frankmas Jingle Jam",
+   "group": "Frankmas",
+   "desc": "Carols, concerts, variety specials and parades.",
+   "q": "(\"christmas\" OR \"xmas\" OR \"holiday\") AND (\"concert\" OR \"variety\" OR \"carols\" OR \"parade\" OR \"tv special\" OR \"morning show\" OR \"choir\" OR \"celebration\") AND $VHS"
+  },
+  {
+   "n": 8,
+   "k": "ntbts",
+   "name": "Nirvanna the Band the Show",
+   "fx": "Nirvanna the Band the Frank Show",
+   "group": "Cult Corner",
+   "desc": "Matt and Jay's quest to play the Rivoli: episodes, the original web series, extras and Q&As.",
+   "q": "(identifier:ntbts* OR identifier:nirvanna* OR identifier:nirvana-the-band* OR title:\"nirvanna the band\" OR title:\"nirvana the band\" OR identifier:matt-and-jay* OR identifier:no-apologies-nirvanna*)",
+   "minViews": 0,
+   "minLen": 60,
+   "slot": 30
+  },
+  {
+   "n": 9,
+   "k": "mj",
+   "name": "Matt Johnson Presents",
+   "fx": "Matt Johnson Presents (Frank Cut)",
+   "group": "Cult Corner",
+   "desc": "Matt Johnson, the director: The Dirties, Operation Avalanche, BlackBerry, interviews, plus mockumentaries and found footage in his spirit.",
+   "q": "(identifier:the-dirties* OR identifier:operation-avalanche* OR identifier:black-berry* OR identifier:blackberry* OR identifier:jay-baruchel* OR identifier:matt-johnson-you-made-it-weird* OR (title:\"matt johnson\" AND (blackberry OR dirties OR avalanche OR director OR nirvanna)) OR ((mockumentary OR \"found footage\" OR \"faux documentary\") AND collection:feature_films))",
+   "minViews": 0,
+   "minLen": 60,
+   "slot": 60,
+   "max": 200
+  },
+  {
+   "n": 10,
+   "k": "cn",
+   "name": "Cartoon Network",
+   "fx": "Cartoon Frankwork",
+   "group": "Cartoons & Kids",
+   "desc": "Cartoon Cartoons, Toonami and more.",
+   "q": "(\"cartoon network\" OR \"cartoon cartoons\" OR \"cartoon cartoon fridays\" OR \"powerhouse\") AND $VHS"
+  },
+  {
+   "n": 11,
+   "k": "as",
+   "name": "Adult Swim",
+   "fx": "Adult Scream",
+   "group": "Cartoons & Kids",
+   "desc": "Late-night cartoons for grown-up weirdos.",
+   "q": "(\"adult swim\" OR \"adultswim\" OR \"[adult swim]\") AND $VHS"
+  },
+  {
+   "n": 12,
+   "k": "nick",
+   "name": "Nickelodeon",
+   "fx": "Nickel-Evil-On",
+   "group": "Cartoons & Kids",
+   "desc": "Green slime, orange blimps, and everything in between.",
+   "q": "(\"nickelodeon\" OR \"nick at nite\" OR \"nick in the afternoon\") AND $VHS"
+  },
+  {
+   "n": 13,
+   "k": "nickjr",
+   "name": "Nick Jr.",
+   "fx": "Frank Jr.",
+   "group": "Cartoons & Kids",
+   "desc": "Preschool shows from the little-kid block.",
+   "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS"
+  },
+  {
+   "n": 14,
+   "k": "nicktoons",
+   "name": "Nicktoons",
+   "fx": "Nick-Frank-Toons",
+   "group": "Cartoons & Kids",
+   "desc": "Rugrats, Hey Arnold, Rocko and the gang.",
+   "q": "(\"nicktoons\" OR \"rugrats\" OR \"hey arnold\" OR \"ren and stimpy\" OR \"doug\" OR \"rocko\" OR \"angry beavers\" OR \"fairly oddparents\" OR \"jimmy neutron\" OR \"catdog\" OR \"aaahh real monsters\") AND $VHS"
+  },
+  {
+   "n": 15,
+   "k": "splat",
+   "name": "The Splat",
+   "fx": "The Splat-ter",
+   "group": "Cartoons & Kids",
+   "desc": "90s Nick live action: All That, Clarissa, Legends of the Hidden Temple.",
+   "q": "(\"the splat\" OR \"teennick\" OR \"all that\" OR \"kenan and kel\" OR \"clarissa explains it all\" OR \"salute your shorts\" OR \"figure it out\" OR \"legends of the hidden temple\" OR \"guts\" OR \"double dare\" OR \"are you afraid of the dark\" OR \"pete and pete\") AND $VHS"
+  },
+  {
+   "n": 16,
+   "k": "tt",
+   "name": "Teletoon",
+   "fx": "Teletoon of Terror",
+   "group": "Cartoons & Kids",
+   "desc": "Canada's cartoon channel, retro and late night.",
+   "q": "(\"teletoon\" OR \"teletoon retro\" OR \"teletoon at night\" OR \"cartoon cartoon\") AND $VHS"
+  },
+  {
+   "n": 17,
+   "k": "ytv",
+   "name": "YTV",
+   "fx": "Why-TV",
+   "group": "Cartoons & Kids",
+   "desc": "The Canadian kids channel. Weekday afternoons forever.",
+   "q": "(\"ytv\" OR \"ytv hit list\" OR \"the zone\") AND $VHS"
+  },
+  {
+   "n": 18,
+   "k": "disney",
+   "name": "Disney Channel",
+   "fx": "Dismay Channel",
+   "group": "Cartoons & Kids",
+   "desc": "Zoog Disney, DCOMs and 90s originals.",
+   "q": "(\"disney channel\" OR \"zoog disney\" OR \"disney channel original\" OR \"lizzie mcguire\" OR \"even stevens\" OR \"kim possible\" OR \"that's so raven\") AND $VHS"
+  },
+  {
+   "n": 19,
+   "k": "toondis",
+   "name": "Toon Disney",
+   "fx": "Toon Dismay",
+   "group": "Cartoons & Kids",
+   "desc": "The Disney Afternoon and friends.",
+   "q": "(\"toon disney\" OR \"disney afternoon\" OR \"duck tales\" OR \"darkwing duck\" OR \"gargoyles\" OR \"goof troop\" OR \"talespin\" OR \"chip n dale\" OR \"bonkers\" OR \"recess\") AND $VHS"
+  },
+  {
+   "n": 20,
+   "k": "toonami",
+   "name": "Toonami",
+   "fx": "Toon-Frank-mi",
+   "group": "Cartoons & Kids",
+   "desc": "Action cartoons and anime with a robot host.",
+   "q": "(\"toonami\" OR \"midnight run\" OR \"tom the host\") AND $VHS"
+  },
+  {
+   "n": 21,
+   "k": "fox",
+   "name": "Fox Kids",
+   "fx": "Fox Kidnapped",
+   "group": "Cartoons & Kids",
+   "desc": "X-Men, Power Rangers, Animaniacs.",
+   "q": "(\"fox kids\" OR \"fox box\" OR \"power rangers\" OR \"x-men\" OR \"animaniacs\" OR \"goosebumps\" OR \"eek the cat\" OR \"spider-man animated\") AND $VHS"
+  },
+  {
+   "n": 22,
+   "k": "kwb",
+   "name": "Kids' WB",
+   "fx": "Kids' WTB",
+   "group": "Cartoons & Kids",
+   "desc": "Pinky, Batman and Pokemon on the WB.",
+   "q": "(\"kids wb\" OR \"kids' wb\" OR \"pokemon\" OR \"batman beyond\" OR \"pinky and the brain\" OR \"freakazoid\" OR \"tiny toons\" OR \"superman animated\") AND $VHS"
+  },
+  {
+   "n": 23,
+   "k": "boom",
+   "name": "Boomerang",
+   "fx": "Boomerang From Beyond",
+   "group": "Cartoons & Kids",
+   "desc": "Classic Hanna-Barbera, Looney Tunes and old favourites.",
+   "q": "(\"boomerang\" OR \"hanna-barbera\" OR \"scooby doo\" OR \"flintstones\" OR \"jetsons\" OR \"looney tunes\" OR \"tom and jerry\" OR \"yogi bear\" OR \"johnny quest\") AND $VHS"
+  },
+  {
+   "n": 24,
+   "k": "sat",
+   "name": "Saturday Morning Cartoons",
+   "fx": "Cereal Killers",
+   "group": "Cartoons & Kids",
+   "desc": "Whole Saturday mornings, cartoons and all.",
+   "q": "(\"saturday morning\" OR \"one saturday morning\" OR \"abc kids\" OR \"cbs saturday\" OR \"nbc saturday\" OR \"saturday supercade\" OR \"saturday morning cartoons\") AND $VHS"
+  },
+  {
+   "n": 25,
+   "k": "treehouse",
+   "name": "Treehouse TV",
+   "fx": "Treehouse of Frank",
+   "group": "Cartoons & Kids",
+   "desc": "Canadian preschool TV.",
+   "q": "(\"treehouse tv\" OR \"treehouse\" OR \"caillou\" OR \"arthur\" OR \"max and ruby\" OR \"little bear\" OR \"franklin\") AND $VHS"
+  },
+  {
+   "n": 26,
+   "k": "pbs",
+   "name": "PBS Kids",
+   "fx": "Pretty Bad Stuff Kids",
+   "group": "Cartoons & Kids",
+   "desc": "Sesame Street, Bill Nye, Mister Rogers and Reading Rainbow.",
+   "q": "(\"pbs kids\" OR \"sesame street\" OR \"reading rainbow\" OR \"bill nye\" OR \"mister rogers\" OR \"magic school bus\" OR \"zoom\" OR \"wishbone\" OR \"barney\" OR \"electric company\" OR \"square one\" OR \"ghostwriter\") AND $VHS"
+  },
+  {
+   "n": 27,
+   "k": "toon",
+   "name": "Classic Cartoons",
+   "fx": "Toon Crypt",
+   "group": "Cartoons & Kids",
+   "desc": "Golden-age cartoons from the public-domain vault.",
+   "q": "collection:classic_cartoons",
+   "minLen": 150
+  },
+  {
+   "n": 28,
+   "k": "cbbc",
+   "name": "CBBC & CITV",
+   "fx": "Creepy BBC",
+   "group": "Cartoons & Kids",
+   "desc": "British kids' TV: Blue Peter, Grange Hill, Live & Kicking.",
+   "q": "(\"cbbc\" OR \"citv\" OR \"childrens bbc\" OR \"blue peter\" OR \"grange hill\" OR \"live and kicking\" OR \"going live\" OR \"tiswas\" OR \"trapdoor\" OR \"art attack\") AND $VHS"
+  },
+  {
+   "n": 29,
+   "k": "vhskids",
+   "name": "Kids VHS Vault",
+   "fx": "Kid Vid Vault",
+   "group": "Cartoons & Kids",
+   "desc": "Kids' TV recorded on tape.",
+   "q": "(collection:vhskids OR collection:childrenstelevision)",
+   "minLen": 480
+  },
+  {
+   "n": 30,
+   "k": "anime",
+   "name": "Anime Network",
+   "fx": "Anime Abyss",
+   "group": "Anime & Japan",
+   "desc": "Dubbed and subbed TV anime.",
+   "q": "(collection:anime-series OR ((\"anime\") AND (\"tv rip\" OR \"toonami\" OR \"broadcast\" OR \"anime network\" OR \"adult swim\" OR \"cartoon network\" OR \"fox kids\" OR \"sci fi channel\") AND $VHS))"
+  },
+  {
+   "n": 31,
+   "k": "tokusatsu",
+   "name": "Tokusatsu TV",
+   "fx": "Power Frankers",
+   "group": "Anime & Japan",
+   "desc": "Super Sentai, Kamen Rider, Ultraman and their American cousins.",
+   "q": "(\"super sentai\" OR \"kamen rider\" OR \"ultraman\" OR \"power rangers\" OR \"tokusatsu\" OR \"voltron\" OR \"beetleborgs\" OR \"vr troopers\" OR \"masked rider\" OR \"ninja sentai\") AND $VHS"
+  },
+  {
+   "n": 32,
+   "k": "jtv",
+   "name": "Japanese TV",
+   "fx": "Tokyo Terror TV",
+   "group": "Anime & Japan",
+   "desc": "Recorded Japanese broadcasts: NHK, Fuji TV, TV Asahi.",
+   "q": "(collection:miscellaneous-japanese-tv OR ((\"japanese tv\" OR \"japanese television\" OR \"fuji tv\" OR \"nhk\" OR \"tv asahi\" OR \"tv tokyo\" OR \"nippon tv\" OR \"tbs japan\" OR \"japanese broadcast\" OR \"japan tv\") AND $VHS))"
+  },
+  {
+   "n": 33,
+   "k": "jvar",
+   "name": "Japanese Variety",
+   "fx": "Takeshi's Castle of Frank",
+   "group": "Anime & Japan",
+   "desc": "Game shows, Iron Chef, endurance gauntlets and variety chaos.",
+   "q": "(\"takeshi castle\" OR \"iron chef\" OR \"japanese game show\" OR \"japanese variety\" OR \"ninja warrior\" OR \"sasuke\" OR \"most extreme elimination\" OR \"gaki no tsukai\" OR \"ultra quiz\" OR \"tv champion\" OR \"udon\") AND $VHS"
+  },
+  {
+   "n": 34,
+   "k": "kaiju",
+   "name": "Kaiju & Japanese Cinema",
+   "fx": "Godzilla's Basement",
+   "group": "Anime & Japan",
+   "desc": "Monsters, samurai and Japanese classics.",
+   "q": "(\"godzilla\" OR \"gamera\" OR \"kaiju\" OR \"japanese film\" OR \"japanese movie\" OR \"toho\" OR \"daiei\" OR \"kurosawa\" OR \"japanese horror\" OR \"samurai film\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 35,
+   "k": "jmusic",
+   "name": "J-Pop TV",
+   "fx": "J-Pop Purgatory",
+   "group": "Anime & Japan",
+   "desc": "Japanese idols, music shows and concerts.",
+   "q": "(\"j-pop\" OR \"jpop\" OR \"japanese music\" OR \"music station\" OR \"japanese idol\" OR \"visual kei\" OR \"city pop\" OR \"japanese concert\" OR \"mtv japan\" OR \"utaban\") AND $VHS"
+  },
+  {
+   "n": 36,
+   "k": "animemov",
+   "name": "Anime Movies",
+   "fx": "Anime Movie Abyss",
+   "group": "Anime & Japan",
+   "desc": "Feature-length anime.",
+   "q": "(\"anime\") AND (\"movie\" OR \"film\" OR \"feature\" OR \"ova\" OR \"theatrical\") AND $VHS",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 37,
+   "k": "fansub",
+   "name": "Anime on VHS",
+   "fx": "Fansub Frank",
+   "group": "Anime & Japan",
+   "desc": "Old-school tape-traded anime.",
+   "q": "(collection:anime_miscellaneous OR ((\"anime\" OR \"manga\") AND (\"vhs\" OR \"fansub\" OR \"laserdisc\") AND (\"1980s\" OR \"1990s\" OR \"80s\" OR \"90s\" OR \"tape\" OR \"tv rip\")))"
+  },
+  {
+   "n": 38,
+   "k": "jdrama",
+   "name": "Japanese Dramas",
+   "fx": "Dorama Drama",
+   "group": "Anime & Japan",
+   "desc": "J-dramas and Taiga historical series.",
+   "q": "(\"j-drama\" OR \"jdrama\" OR \"dorama\" OR \"japanese drama\" OR \"taiga drama\" OR \"asadora\" OR \"japanese series\") AND $VHS"
+  },
+  {
+   "n": 40,
+   "k": "mtv",
+   "name": "MTV",
+   "fx": "Empty-V",
+   "group": "Music",
+   "desc": "Music videos and shows from the glory days.",
+   "q": "(\"mtv\" OR \"total request live\" OR \"mtv spring break\" OR \"mtv cribs\" OR \"yo! mtv\") AND $VHS"
+  },
+  {
+   "n": 41,
+   "k": "mtv2",
+   "name": "MTV2",
+   "fx": "Empty-V Two",
+   "group": "Music",
+   "desc": "Alternative, indie and 120 Minutes.",
+   "q": "(\"120 minutes\" OR \"mtv2\" OR \"alternative nation\" OR \"mtv unplugged\" OR \"buzz clip\" OR \"mtv2 rocks\") AND $VHS"
+  },
+  {
+   "n": 42,
+   "k": "vh1",
+   "name": "VH1",
+   "fx": "VH-Won't",
+   "group": "Music",
+   "desc": "Pop-Up Video, Behind the Music and more.",
+   "q": "(\"vh1\" OR \"pop up video\" OR \"behind the music\" OR \"vh1 storytellers\" OR \"storytellers\" OR \"save the music\") AND $VHS"
+  },
+  {
+   "n": 43,
+   "k": "much",
+   "name": "MuchMusic",
+   "fx": "Much Misery",
+   "group": "Music",
+   "desc": "Canada's music video channel.",
+   "q": "(collection:TransCanadaMusicVideos OR ((\"muchmusic\" OR \"much music\" OR \"much on demand\" OR \"much west\" OR \"video fashion\" OR \"intimate and interactive\") AND $VHS))"
+  },
+  {
+   "n": 44,
+   "k": "hb",
+   "name": "Headbangers Ball",
+   "fx": "Headbangers Brawl",
+   "group": "Music",
+   "desc": "Metal, hard rock and mosh pits.",
+   "q": "(\"headbangers ball\" OR \"metal edge\" OR \"heavy metal tv\" OR \"metal concert\" OR \"metal video\" OR \"hard rock tv\" OR \"power hour\") AND $VHS"
+  },
+  {
+   "n": 45,
+   "k": "soul",
+   "name": "Soul Train & Bandstand",
+   "fx": "Soul Frain",
+   "group": "Music",
+   "desc": "Dance shows and live music from the 60s through 90s.",
+   "q": "(\"soul train\" OR \"american bandstand\" OR \"midnight special\" OR \"solid gold\" OR \"dick clark\" OR \"don kirshner\" OR \"shindig\" OR \"hullabaloo\" OR \"casey kasem\" OR \"video soul\") AND $VHS"
+  },
+  {
+   "n": 46,
+   "k": "totp",
+   "name": "Top of the Pops",
+   "fx": "Top of the Flops",
+   "group": "Music",
+   "desc": "British pop and rock TV.",
+   "q": "(\"top of the pops\" OR \"the tube\" OR \"old grey whistle test\" OR \"the word\" OR \"later with jools\" OR \"rock goes to college\" OR \"ready steady go\" OR \"the chart show\") AND $VHS"
+  },
+  {
+   "n": 47,
+   "k": "concert",
+   "name": "Live Concerts",
+   "fx": "Frank Live",
+   "group": "Music",
+   "desc": "Full concerts and festival broadcasts.",
+   "q": "(collection:vhsconcerts_music OR ((\"live concert\" OR \"in concert\" OR \"rockpalast\" OR \"austin city limits\" OR \"live at\" OR \"festival broadcast\" OR \"pay per view concert\") AND $VHS))"
+  },
+  {
+   "n": 48,
+   "k": "cmt",
+   "name": "CMT",
+   "fx": "Country Murder Television",
+   "group": "Music",
+   "desc": "Country music, Hee Haw and Opry.",
+   "q": "(\"cmt\" OR \"country music television\" OR \"grand ole opry\" OR \"hee haw\" OR \"tnn\" OR \"country music video\" OR \"nashville now\" OR \"crook and chase\") AND $VHS"
+  },
+  {
+   "n": 49,
+   "k": "rap",
+   "name": "Rap City & Yo! MTV Raps",
+   "fx": "Rap Pity",
+   "group": "Music",
+   "desc": "Hip hop video shows.",
+   "q": "(\"yo mtv raps\" OR \"rap city\" OR \"bet\" OR \"video soul\" OR \"106 and park\" OR \"hip hop video\" OR \"pump it up\" OR \"rap attack\") AND $VHS"
+  },
+  {
+   "n": 50,
+   "k": "espnc",
+   "name": "ESPN Classic",
+   "fx": "ESPN Evil Classic",
+   "group": "Sports",
+   "desc": "Classic games, SportsCenter and Wide World of Sports.",
+   "q": "((collection:sportstelevision OR collection:vhssports) OR ((\"espn classic\" OR \"espn\" OR \"sportscenter\" OR \"wide world of sports\" OR \"sports center\" OR \"abc sports\") AND $VHS))"
+  },
+  {
+   "n": 51,
+   "k": "weird",
+   "name": "Weird Sports",
+   "fx": "Wide World of Weird",
+   "group": "Sports",
+   "desc": "Sumo, strongmen, lumberjacks, curling, kabaddi and stranger.",
+   "q": "(\"sumo\" OR \"strongman\" OR \"worlds strongest man\" OR \"arm wrestling\" OR \"lumberjack\" OR \"log rolling\" OR \"demolition derby\" OR \"tractor pull\" OR \"monster truck\" OR \"highland games\" OR \"bull riding\" OR \"rodeo\" OR \"dog sled\" OR \"curling\" OR \"darts\" OR \"snooker\" OR \"kabaddi\" OR \"sepak takraw\" OR \"hurling\" OR \"gaelic football\" OR \"roller derby\" OR \"wife carrying\" OR \"cheese rolling\" OR \"pro bowlers\") AND $VHS"
+  },
+  {
+   "n": 52,
+   "k": "euro",
+   "name": "Eurosport",
+   "fx": "Eurosnort",
+   "group": "Sports",
+   "desc": "European water polo, handball, cycling, ski jumping and more.",
+   "q": "(\"water polo\" OR \"waterpolo\" OR \"handball\" OR \"european championships\" OR \"tour de france\" OR \"biathlon\" OR \"ski jumping\" OR \"cyclocross\" OR \"six nations\" OR \"rugby union\" OR \"rugby league\" OR \"eurosport\" OR \"ice hockey\" OR \"speed skating\" OR \"european cup\") AND $VHS"
+  },
+  {
+   "n": 53,
+   "k": "dd",
+   "name": "Doordarshan Sports",
+   "fx": "DD Sports Dread",
+   "group": "Sports",
+   "desc": "Indian sports on old broadcasts: kabaddi, hockey, cricket.",
+   "q": "(\"kabaddi\" OR \"indian hockey\" OR \"doordarshan sports\" OR \"ranji trophy\" OR \"asian games\" OR \"commonwealth games\" OR \"ipl\" OR \"india cricket\" OR \"indian cricket\" OR \"indian sports\" OR \"kho kho\" OR \"indian football\" OR \"cricket test match\") AND $VHS"
+  },
+  {
+   "n": 54,
+   "k": "para",
+   "name": "Paralympics",
+   "fx": "Paralympic Panic",
+   "group": "Sports",
+   "desc": "Paralympic Games, wheelchair sports and Special Olympics.",
+   "q": "(\"paralympic\" OR \"paralympics\" OR \"wheelchair basketball\" OR \"wheelchair rugby\" OR \"special olympics\" OR \"wheelchair racing\" OR \"goalball\" OR \"para athletics\" OR \"invictus games\" OR \"sitting volleyball\") AND mediatype:movies"
+  },
+  {
+   "n": 55,
+   "k": "oly",
+   "name": "Olympic Games",
+   "fx": "Olympic Overdose",
+   "group": "Sports",
+   "desc": "Olympic broadcasts and ceremonies.",
+   "q": "(\"olympic games\" OR \"olympics\" OR \"opening ceremony\" OR \"closing ceremony\" OR \"winter olympics\" OR \"summer olympics\") AND $VHS"
+  },
+  {
+   "n": 56,
+   "k": "wres",
+   "name": "Pro Wrestling",
+   "fx": "WWFrank",
+   "group": "Sports",
+   "desc": "Territory wrestling, WWF, WCW and ECW broadcasts.",
+   "q": "(collection:wrestlingtelevision OR ((\"wwf\" OR \"wcw\" OR \"ecw\" OR \"pro wrestling\" OR \"wrestling\" OR \"nwa\" OR \"world class championship wrestling\") AND $VHS))",
+   "slot": 60
+  },
+  {
+   "n": 57,
+   "k": "hnic",
+   "name": "Hockey Night in Canada",
+   "fx": "Hockey Night in Hell",
+   "group": "Sports",
+   "desc": "NHL broadcasts and Stanley Cup finals.",
+   "q": "(\"nhl\" OR \"hockey night in canada\" OR \"stanley cup\" OR \"hockey game\" OR \"nhl game\") AND $VHS"
+  },
+  {
+   "n": 58,
+   "k": "nfl",
+   "name": "NFL & College Football",
+   "fx": "NFL Fright Films",
+   "group": "Sports",
+   "desc": "Gridiron broadcasts, Super Bowls and bowl games.",
+   "q": "(\"nfl\" OR \"super bowl\" OR \"monday night football\" OR \"nfl films\" OR \"cfl\" OR \"college football\" OR \"bowl game\") AND $VHS"
+  },
+  {
+   "n": 59,
+   "k": "mlb",
+   "name": "Baseball",
+   "fx": "Baseball Basement",
+   "group": "Sports",
+   "desc": "Classic MLB games and World Series.",
+   "q": "(\"mlb\" OR \"world series\" OR \"major league baseball\" OR \"baseball game\" OR \"all-star game\" OR \"baseball broadcast\") AND $VHS"
+  },
+  {
+   "n": 60,
+   "k": "nba",
+   "name": "Basketball",
+   "fx": "Basketball Basement",
+   "group": "Sports",
+   "desc": "NBA, college and March Madness broadcasts.",
+   "q": "(\"nba\" OR \"nba finals\" OR \"ncaa tournament\" OR \"march madness\" OR \"college basketball\" OR \"basketball game\") AND $VHS"
+  },
+  {
+   "n": 61,
+   "k": "soccer",
+   "name": "World Football",
+   "fx": "Soccer of Doom",
+   "group": "Sports",
+   "desc": "World Cups, Match of the Day and league football.",
+   "q": "(\"world cup\" OR \"premier league\" OR \"match of the day\" OR \"champions league\" OR \"fifa\" OR \"football match\" OR \"soccer match\" OR \"copa america\" OR \"euro 96\" OR \"euros\") AND $VHS"
+  },
+  {
+   "n": 62,
+   "k": "box",
+   "name": "Fight Night",
+   "fx": "Fight Night Frank",
+   "group": "Sports",
+   "desc": "Boxing, kickboxing and early MMA.",
+   "q": "(\"boxing\" OR \"fight night\" OR \"ufc\" OR \"kickboxing\" OR \"mixed martial arts\" OR \"pride fc\" OR \"ufc 1\" OR \"heavyweight title\") AND $VHS"
+  },
+  {
+   "n": 63,
+   "k": "race",
+   "name": "Motorsports",
+   "fx": "Speed Demons",
+   "group": "Sports",
+   "desc": "NASCAR, F1, Indy and demolition.",
+   "q": "(collection:formula1tv OR ((\"nascar\" OR \"formula one\" OR \"indycar\" OR \"indy 500\" OR \"grand prix\" OR \"motocross\" OR \"monster jam\" OR \"drag racing\" OR \"rally\" OR \"speed channel\") AND $VHS))"
+  },
+  {
+   "n": 64,
+   "k": "skate",
+   "name": "Extreme Sports",
+   "fx": "Grind House",
+   "group": "Sports",
+   "desc": "Skate, BMX, snow and X Games.",
+   "q": "(collection:411vm OR ((\"skateboarding\" OR \"x games\" OR \"bmx\" OR \"snowboarding\" OR \"surfing\" OR \"extreme sports\" OR \"skate video\") AND $VHS))"
+  },
+  {
+   "n": 65,
+   "k": "golf",
+   "name": "Golf & Tennis",
+   "fx": "Golf of the Damned",
+   "group": "Sports",
+   "desc": "Majors, Wimbledon and snooker.",
+   "q": "(\"golf\" OR \"tennis\" OR \"wimbledon\" OR \"us open\" OR \"the masters\" OR \"pga tour\" OR \"snooker\") AND $VHS"
+  },
+  {
+   "n": 66,
+   "k": "outdoor",
+   "name": "Outdoor Life",
+   "fx": "Outdoor Life Support",
+   "group": "Sports",
+   "desc": "Fishing, hunting and the great outdoors.",
+   "q": "(\"fishing\" OR \"hunting\" OR \"outdoor life\" OR \"bass fishing\" OR \"in-fisherman\" OR \"wild america\" OR \"outdoor channel\") AND $VHS"
+  },
+  {
+   "n": 67,
+   "k": "cricket",
+   "name": "Cricket",
+   "fx": "Cricket of Doom",
+   "group": "Sports",
+   "desc": "Test matches, ODIs and the Ashes.",
+   "q": "cricket AND (match OR test OR odi OR \"world cup\" OR ipl OR ashes) AND mediatype:movies"
+  },
+  {
+   "n": 68,
+   "k": "darts",
+   "name": "Darts & Snooker",
+   "fx": "Darts of Doom",
+   "group": "Sports",
+   "desc": "Pro darts, snooker, pool and pub sports.",
+   "q": "(collection:professionaldartscorporation OR ((darts OR snooker OR billiards) AND $VHS))"
+  },
+  {
+   "n": 70,
+   "k": "court",
+   "name": "Court TV",
+   "fx": "Court Terror",
+   "group": "True Crime & Docs",
+   "desc": "Trials, true stories and daytime court.",
+   "q": "(\"court tv\" OR \"judge judy\" OR \"peoples court\" OR \"judge joe brown\" OR \"famous trials\" OR \"trial coverage\" OR \"simpson trial\" OR \"american justice\") AND $VHS"
+  },
+  {
+   "n": 71,
+   "k": "id",
+   "name": "Investigation Discovery",
+   "fx": "Investigation Disgusting",
+   "group": "True Crime & Docs",
+   "desc": "True crime: Dateline, 48 Hours, Forensic Files.",
+   "q": "(\"dateline\" OR \"48 hours\" OR \"forensic files\" OR \"true crime\" OR \"cold case\" OR \"serial killer\" OR \"investigation discovery\" OR \"crime story\" OR \"murder case\" OR \"court cam\") AND $VHS"
+  },
+  {
+   "n": 72,
+   "k": "unsolved",
+   "name": "Unsolved Mysteries",
+   "fx": "Unsolved Franksteries",
+   "group": "True Crime & Docs",
+   "desc": "Missing people, cold cases and the strange.",
+   "q": "(\"unsolved mysteries\" OR \"americas most wanted\" OR \"crimewatch\" OR \"rescue 911\" OR \"missing persons\" OR \"cold case files\") AND $VHS"
+  },
+  {
+   "n": 73,
+   "k": "cops",
+   "name": "COPS & Police TV",
+   "fx": "COPS (Cursed)",
+   "group": "True Crime & Docs",
+   "desc": "Police ride-alongs and emergency footage.",
+   "q": "(\"cops\" OR \"highway patrol\" OR \"police videos\" OR \"worlds wildest police videos\" OR \"emergency 911\" OR \"rescue 911\" OR \"police chase\" OR \"real stories of the highway patrol\") AND $VHS"
+  },
+  {
+   "n": 74,
+   "k": "sight",
+   "name": "Sightings",
+   "fx": "Frank's Haunted Sightings",
+   "group": "True Crime & Docs",
+   "desc": "Paranormal, UFOs and ghost shows.",
+   "q": "(\"sightings\" OR \"paranormal\" OR \"ancient aliens\" OR \"ghost hunters\" OR \"in search of\" OR \"mysterious universe\" OR \"ufo\" OR \"haunted\" OR \"unexplained\") AND $VHS"
+  },
+  {
+   "n": 75,
+   "k": "disc",
+   "name": "Discovery Channel",
+   "fx": "Disgustery Channel",
+   "group": "True Crime & Docs",
+   "desc": "Shark Week, MythBusters and big documentaries.",
+   "q": "(\"discovery channel\" OR \"shark week\" OR \"mythbusters\" OR \"nova\" OR \"how its made\" OR \"mega structures\" OR \"mighty ships\" OR \"cool stuff\" OR \"discovery\") AND $VHS"
+  },
+  {
+   "n": 76,
+   "k": "hist",
+   "name": "The History Channel",
+   "fx": "The Misery Channel",
+   "group": "True Crime & Docs",
+   "desc": "Wars, ancients and mega disasters.",
+   "q": "(\"history channel\" OR \"the history channel\" OR \"mega disasters\" OR \"modern marvels\" OR \"ancient mysteries\" OR \"ww2\" OR \"world war ii\" OR \"history of\") AND $VHS"
+  },
+  {
+   "n": 77,
+   "k": "natgeo",
+   "name": "National Geographic",
+   "fx": "Nasty Geographic",
+   "group": "True Crime & Docs",
+   "desc": "Wildlife, expeditions and Animal Planet-style nature.",
+   "q": "(\"national geographic\" OR \"nat geo\" OR \"wild kingdom\" OR \"jacques cousteau\" OR \"attenborough\" OR \"animal planet\" OR \"crocodile hunter\" OR \"wildlife\") AND $VHS"
+  },
+  {
+   "n": 78,
+   "k": "ae",
+   "name": "A&E",
+   "fx": "A&Eeek",
+   "group": "True Crime & Docs",
+   "desc": "Biography, City Confidential, Mystery!",
+   "q": "(\"a&e\" OR \"biography\" OR \"arts and entertainment\" OR \"mystery!\" OR \"city confidential\" OR \"american justice\" OR \"arts & entertainment\") AND $VHS"
+  },
+  {
+   "n": 79,
+   "k": "space",
+   "name": "NASA TV",
+   "fx": "Frank in Space",
+   "group": "True Crime & Docs",
+   "desc": "Real NASA broadcasts: shuttle, Apollo, ISS.",
+   "q": "(collection:nasa OR (title:(\"space shuttle\" OR apollo OR nasa OR gemini OR \"mission control\" OR \"space station\" OR \"sts-\" OR \"nasa tv\")))",
+   "slot": 60,
+   "max": 200,
+   "minLen": 300
+  },
+  {
+   "n": 80,
+   "k": "dw",
+   "name": "Doctor Who",
+   "fx": "Doctor Who Cares",
+   "group": "Doctors & Drama",
+   "desc": "The Doctor, the TARDIS and every era in between.",
+   "q": "(\"doctor who\" OR \"dr who\" OR \"tardis\" OR \"torchwood\" OR \"sarah jane adventures\" OR \"time lord\" OR \"dalek\") AND mediatype:movies"
+  },
+  {
+   "n": 81,
+   "k": "med",
+   "name": "Medical Dramas",
+   "fx": "Frank General Hospital",
+   "group": "Doctors & Drama",
+   "desc": "ER, St. Elsewhere, Marcus Welby and every hospital drama.",
+   "q": "(\"chicago hope\" OR \"st elsewhere\" OR \"marcus welby\" OR \"quincy\" OR \"dr kildare\" OR \"ben casey\" OR \"scrubs\" OR \"house md\" OR \"greys anatomy\" OR \"doctor quinn\" OR \"medical center\" OR \"trapper john\" OR \"doogie howser\" OR \"emergency!\" OR \"casualty\" OR \"holby city\" OR \"diagnosis murder\" OR \"e.r.\") AND $VHS"
+  },
+  {
+   "n": 82,
+   "k": "drdr",
+   "name": "Doctor Doctor",
+   "fx": "Dr. Frank, M.D.",
+   "group": "Doctors & Drama",
+   "desc": "Every TV doctor not in a hospital: Dr. Quinn, Dr. Katz, Dr. Ruth.",
+   "q": "(\"dr quinn\" OR \"dr katz\" OR \"dr ruth\" OR \"dr phil\" OR \"dr oz\" OR \"dr drew\" OR \"dr demento\" OR \"doctor snuggles\" OR \"doctor in the house\" OR \"doctor at large\" OR \"doctor in charge\" OR \"doc martin\" OR \"doctor finlay\" OR \"doctor blake\" OR \"doc hollywood\") AND $VHS"
+  },
+  {
+   "n": 83,
+   "k": "soap",
+   "name": "Soap Operas",
+   "fx": "Soap Scum",
+   "group": "Doctors & Drama",
+   "desc": "General Hospital, Days of Our Lives and the rest.",
+   "q": "(\"general hospital\" OR \"days of our lives\" OR \"all my children\" OR \"one life to live\" OR \"guiding light\" OR \"young and the restless\" OR \"as the world turns\" OR \"dark shadows\" OR \"santa barbara\" OR \"soap opera\" OR \"bold and the beautiful\" OR \"another world\") AND $VHS"
+  },
+  {
+   "n": 84,
+   "k": "sitcom",
+   "name": "TV Land",
+   "fx": "TV Land of the Dead",
+   "group": "Doctors & Drama",
+   "desc": "Sitcoms from every decade.",
+   "q": "(\"sitcom\" OR \"tgif\" OR \"must see tv\" OR \"tv land\" OR \"nick at nite\" OR \"laugh track\") AND $VHS"
+  },
+  {
+   "n": 85,
+   "k": "late",
+   "name": "Late Night TV",
+   "fx": "Late Night Frank",
+   "group": "Doctors & Drama",
+   "desc": "Letterman, Carson, Conan, Leno and friends.",
+   "q": "(\"late night\" OR \"letterman\" OR \"tonight show\" OR \"johnny carson\" OR \"conan\" OR \"jay leno\" OR \"arsenio\" OR \"craig kilborn\") AND $VHS"
+  },
+  {
+   "n": 86,
+   "k": "talk",
+   "name": "Daytime Talk",
+   "fx": "Jerry Springfrank",
+   "group": "Doctors & Drama",
+   "desc": "Oprah, Donahue, Springer and a thousand couch chairs.",
+   "q": "(\"oprah\" OR \"donahue\" OR \"jerry springer\" OR \"ricki lake\" OR \"sally jessy\" OR \"maury\" OR \"geraldo\" OR \"montel\" OR \"phil donahue\" OR \"regis\") AND $VHS"
+  },
+  {
+   "n": 87,
+   "k": "prize",
+   "name": "Game Show Network",
+   "fx": "Game Show Misery",
+   "group": "Doctors & Drama",
+   "desc": "Price is Right, Family Feud, Jeopardy and classic game shows.",
+   "q": "(collection:gameshows OR ((\"game show\" OR \"family feud\" OR \"wheel of fortune\" OR \"card sharks\" OR \"match game\" OR \"press your luck\" OR \"gsn\" OR \"double dare\" OR \"supermarket sweep\" OR \"newlywed game\") AND $VHS))"
+  },
+  {
+   "n": 88,
+   "k": "comedy",
+   "name": "Comedy Central",
+   "fx": "Comedy Central (Killer)",
+   "group": "Doctors & Drama",
+   "desc": "Stand-up, sketch and late-night comedy.",
+   "q": "(\"comedy central\" OR \"stand-up\" OR \"stand up comedy\" OR \"comedy special\" OR \"comedy club\" OR \"mst3k\" OR \"mystery science theater\" OR \"kids in the hall\" OR \"mad tv\" OR \"in living color\" OR \"sketch comedy\") AND $VHS"
+  },
+  {
+   "n": 89,
+   "k": "var",
+   "name": "Variety Hour",
+   "fx": "Variety Terror Hour",
+   "group": "Doctors & Drama",
+   "desc": "Carol Burnett, Ed Sullivan, Laugh-In and big-band spectaculars.",
+   "q": "(\"variety show\" OR \"carol burnett\" OR \"ed sullivan\" OR \"sonny and cher\" OR \"dean martin\" OR \"red skelton\" OR \"jackie gleason\" OR \"laugh-in\" OR \"smothers brothers\" OR \"tonight show\") AND $VHS"
+  },
+  {
+   "n": 90,
+   "k": "mov",
+   "name": "Classic Movies",
+   "fx": "Terrifying Classic Movies",
+   "group": "Movies",
+   "desc": "The big vault of full-length feature films.",
+   "q": "collection:feature_films",
+   "slot": 120,
+   "max": 200,
+   "generic": true
+  },
+  {
+   "n": 91,
+   "k": "horror",
+   "name": "Horror Movies",
+   "fx": "Drive-In of the Damned",
+   "group": "Movies",
+   "desc": "Creature features, slashers and sci-fi horror.",
+   "q": "collection:SciFi_Horror",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 92,
+   "k": "noir",
+   "name": "Film Noir",
+   "fx": "Smoke & Shadows",
+   "group": "Movies",
+   "desc": "Detectives, dames and cigarette smoke.",
+   "q": "collection:Film_Noir",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 93,
+   "k": "kungfu",
+   "name": "Kung Fu Theater",
+   "fx": "Fists of Frank",
+   "group": "Movies",
+   "desc": "Shaolin, drunken masters and five deadly venoms.",
+   "q": "title:(\"kung fu\" OR shaolin OR \"drunken master\" OR \"martial arts\" OR \"five deadly\" OR karate OR ninja) AND mediatype:movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 94,
+   "k": "west",
+   "name": "Westerns",
+   "fx": "Dead Man's Gulch",
+   "group": "Movies",
+   "desc": "Cowboys, outlaws and sunsets.",
+   "q": "collection:feature_films AND (western OR cowboy OR westerns)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 95,
+   "k": "scifi",
+   "name": "Sci-Fi Channel",
+   "fx": "Sci-Fright Channel",
+   "group": "Movies",
+   "desc": "MST3K, Twilight Zone, X-Files and classic sci-fi.",
+   "q": "(\"sci-fi channel\" OR \"scifi channel\" OR \"syfy\" OR \"mystery science theater\" OR \"mst3k\" OR \"twilight zone\" OR \"outer limits\" OR \"quantum leap\" OR \"x-files\" OR \"star trek\" OR \"the prisoner\") AND $VHS"
+  },
+  {
+   "n": 96,
+   "k": "silent",
+   "name": "Silent Films",
+   "fx": "Silent But Deadly",
+   "group": "Movies",
+   "desc": "Before the talkies.",
+   "q": "collection:silent_films",
+   "slot": 90,
+   "max": 200
+  },
+  {
+   "n": 97,
+   "k": "grind",
+   "name": "Grindhouse",
+   "fx": "Grind House Cinema",
+   "group": "Movies",
+   "desc": "Drive-in, exploitation and so-bad-it's-great.",
+   "q": "collection:feature_films AND (b-movie OR exploitation OR grindhouse OR \"drive-in\" OR blaxploitation OR \"z-movie\")",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 98,
+   "k": "foreign",
+   "name": "Foreign Films",
+   "fx": "Foreign Frank-ilms",
+   "group": "Movies",
+   "desc": "World cinema with subtitles.",
+   "q": "collection:feature_films AND (subtitled OR \"foreign film\" OR \"world cinema\" OR \"nouvelle vague\" OR \"italian film\" OR \"french film\" OR \"german film\" OR \"spanish film\" OR \"russian film\" OR \"swedish film\" OR \"polish film\" OR \"czech film\")",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 99,
+   "k": "spag",
+   "name": "Spaghetti Westerns & Giallo",
+   "fx": "Spaghetti Frank",
+   "group": "Movies",
+   "desc": "Italian genre cinema: Leone, Argento and eurocrime.",
+   "q": "(\"spaghetti western\" OR \"giallo\" OR \"sergio leone\" OR \"euro crime\" OR \"poliziotteschi\" OR \"italian horror\" OR \"eurospy\" OR \"italian western\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 100,
+   "k": "bbc",
+   "name": "BBC",
+   "fx": "BBC (Bad Broadcasting Corp)",
+   "group": "World TV",
+   "desc": "British broadcasts: Python, Fawlty Towers, Blackadder and more.",
+   "q": "(collection:louisbbcvhs OR ((\"bbc\" OR \"bbc one\" OR \"bbc two\" OR \"monty python\" OR \"fawlty towers\" OR \"blackadder\" OR \"only fools and horses\" OR \"the young ones\" OR \"top gear\" OR \"dads army\") AND $VHS))"
+  },
+  {
+   "n": 101,
+   "k": "itv",
+   "name": "ITV & Channel 4",
+   "fx": "Independent Terror Vision",
+   "group": "World TV",
+   "desc": "ITV regions, Thames, Granada and Channel 4.",
+   "q": "(collection:coronationstreettv OR ((\"itv\" OR \"channel 4\" OR \"channel four\" OR \"thames television\" OR \"granada\" OR \"lwt\" OR \"yorkshire television\" OR \"central television\" OR \"tvs\") AND $VHS))"
+  },
+  {
+   "n": 102,
+   "k": "aus",
+   "name": "Australian TV",
+   "fx": "Down Under Dread",
+   "group": "World TV",
+   "desc": "Aussie broadcasts: Neighbours, Countdown, Channel 9.",
+   "q": "(\"australian tv\" OR \"channel 9\" OR \"channel 7\" OR \"abc australia\" OR \"neighbours\" OR \"home and away\" OR \"countdown\" OR \"sbs\" OR \"australian television\") AND $VHS"
+  },
+  {
+   "n": 103,
+   "k": "india",
+   "name": "Doordarshan & Indian TV",
+   "fx": "DD Dread",
+   "group": "World TV",
+   "desc": "Hindi serials, Mahabharat, Chitrahaar and Indian broadcasts.",
+   "q": "(\"doordarshan\" OR \"star plus\" OR \"zee tv\" OR \"indian tv serial\" OR \"mahabharat\" OR \"ramayan\" OR \"hindi serial\" OR \"indian television\" OR \"chitrahaar\" OR \"malgudi days\") AND $VHS"
+  },
+  {
+   "n": 104,
+   "k": "bolly",
+   "name": "Bollywood Movies",
+   "fx": "Bollywood Brawl",
+   "group": "World TV",
+   "desc": "Hindi and Indian feature films.",
+   "q": "(\"bollywood\" OR \"hindi film\" OR \"hindi movie\" OR \"indian cinema\" OR \"tamil film\" OR \"telugu film\" OR \"malayalam film\") AND mediatype:movies",
+   "slot": 150,
+   "max": 220
+  },
+  {
+   "n": 105,
+   "k": "hk",
+   "name": "Hong Kong Cinema",
+   "fx": "Hong Kong Horror",
+   "group": "World TV",
+   "desc": "Shaw Brothers, John Woo, Jackie Chan.",
+   "q": "(\"hong kong\" OR \"cantonese\" OR \"shaw brothers\" OR \"jackie chan\" OR \"chow yun-fat\" OR \"john woo\" OR \"wong kar-wai\") AND (\"movie\" OR \"film\" OR \"vhs\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 106,
+   "k": "korea",
+   "name": "Korean TV & Film",
+   "fx": "K-Frank",
+   "group": "World TV",
+   "desc": "K-dramas, variety and Korean cinema.",
+   "q": "((collection:southkoreantv OR collection:koreancentraltelevision) OR ((\"korean drama\" OR \"kdrama\" OR \"k-drama\" OR \"kbs\" OR \"mbc\" OR \"sbs\" OR \"korean movie\" OR \"korean tv\" OR \"korean film\") AND $VHS))"
+  },
+  {
+   "n": 107,
+   "k": "china",
+   "name": "Chinese & Taiwanese TV",
+   "fx": "Dragon TV (Frank Edition)",
+   "group": "World TV",
+   "desc": "Mandarin and Cantonese broadcasts and dramas.",
+   "q": "(collection:chinesetv OR ((\"chinese tv\" OR \"mandarin\" OR \"cctv\" OR \"tvb\" OR \"taiwanese\" OR \"chinese drama\" OR \"chinese television\") AND $VHS))"
+  },
+  {
+   "n": 108,
+   "k": "latam",
+   "name": "Telemundo & Univision",
+   "fx": "Telenovela Terror",
+   "group": "World TV",
+   "desc": "Spanish-language TV: novelas, Chespirito, Sabado Gigante.",
+   "q": "(\"telemundo\" OR \"univision\" OR \"televisa\" OR \"telenovela\" OR \"spanish tv\" OR \"mexican tv\" OR \"chespirito\" OR \"chavo del ocho\" OR \"sabado gigante\" OR \"latin american tv\") AND $VHS"
+  },
+  {
+   "n": 109,
+   "k": "mex",
+   "name": "Latin American Cinema",
+   "fx": "Cine Cursed",
+   "group": "World TV",
+   "desc": "Mexican, Argentine and Brazilian films, plus luchadores.",
+   "q": "(\"mexican film\" OR \"cine mexicano\" OR \"cine de oro\" OR \"argentine film\" OR \"brazilian film\" OR \"spanish film\" OR \"luchador\" OR \"el santo\" OR \"pelicula\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 110,
+   "k": "fr",
+   "name": "French TV & Cinema",
+   "fx": "Le Frank",
+   "group": "World TV",
+   "desc": "Antenne 2, TF1, Canal+ and French cinema.",
+   "q": "(collection:c8television OR ((\"french tv\" OR \"tf1\" OR \"antenne 2\" OR \"canal+\" OR \"canal plus\" OR \"france 2\" OR \"french film\" OR \"cinema francais\" OR \"french television\") AND $VHS))"
+  },
+  {
+   "n": 111,
+   "k": "de",
+   "name": "German TV",
+   "fx": "Deutsches Frank",
+   "group": "World TV",
+   "desc": "ARD, ZDF, RTL, Tatort and Sandmännchen.",
+   "q": "(\"german tv\" OR \"ard\" OR \"zdf\" OR \"rtl\" OR \"sat.1\" OR \"tatort\" OR \"krimi\" OR \"derrick\" OR \"sandmannchen\" OR \"deutsches fernsehen\") AND $VHS"
+  },
+  {
+   "n": 112,
+   "k": "it",
+   "name": "Italian TV & Cinema",
+   "fx": "Rai Rai Frank",
+   "group": "World TV",
+   "desc": "RAI, Mediaset and Italian film.",
+   "q": "(\"italian tv\" OR \"rai\" OR \"mediaset\" OR \"italian film\" OR \"cinema italiano\" OR \"canale 5\" OR \"italian television\") AND $VHS"
+  },
+  {
+   "n": 113,
+   "k": "ru",
+   "name": "Soviet & Russian TV",
+   "fx": "Soviet Frankvision",
+   "group": "World TV",
+   "desc": "Soyuzmultfilm, Mosfilm and USSR television.",
+   "q": "(\"soviet\" OR \"russian tv\" OR \"ussr\" OR \"soyuzmultfilm\" OR \"channel one russia\" OR \"soviet tv\" OR \"russian film\" OR \"mosfilm\" OR \"russian cartoons\") AND $VHS"
+  },
+  {
+   "n": 114,
+   "k": "turk",
+   "name": "Turkish Cinema & TV",
+   "fx": "Yesil Frank",
+   "group": "World TV",
+   "desc": "Yesilcam classics and TRT broadcasts.",
+   "q": "(\"turkish film\" OR \"yesilcam\" OR \"turkish tv\" OR \"trt\" OR \"turkish television\") AND $VHS"
+  },
+  {
+   "n": 115,
+   "k": "arab",
+   "name": "Arabic & Egyptian TV",
+   "fx": "Pyramid TV",
+   "group": "World TV",
+   "desc": "Egyptian cinema and Arabic television.",
+   "q": "(\"arabic tv\" OR \"egyptian film\" OR \"arab tv\" OR \"lebanese tv\" OR \"egyptian cinema\" OR \"arabic film\" OR \"mbc arab\") AND $VHS"
+  },
+  {
+   "n": 116,
+   "k": "africa",
+   "name": "African Cinema & TV",
+   "fx": "Nollywood Nightmares",
+   "group": "World TV",
+   "desc": "Nollywood, Ghanaian, South African and Kenyan screens.",
+   "q": "(\"nollywood\" OR \"nigerian film\" OR \"african film\" OR \"south african tv\" OR \"ghanaian film\" OR \"kenyan tv\") AND $VHS"
+  },
+  {
+   "n": 117,
+   "k": "sea",
+   "name": "Southeast Asian TV",
+   "fx": "Manila Mayhem",
+   "group": "World TV",
+   "desc": "Philippines, Thailand, Indonesia, Vietnam and Malaysia.",
+   "q": "((collection:thaitelevision OR collection:vietnamesetv) OR ((\"filipino\" OR \"philippine tv\" OR \"tagalog\" OR \"indonesian tv\" OR \"thai film\" OR \"thai tv\" OR \"vietnamese\" OR \"malaysian\" OR \"singapore tv\") AND $VHS))"
+  },
+  {
+   "n": 118,
+   "k": "can",
+   "name": "CBC & CTV",
+   "fx": "Frozen North",
+   "group": "World TV",
+   "desc": "Canadian broadcasts from coast to coast.",
+   "q": "(\"cbc\" OR \"ctv\" OR \"global tv\" OR \"citytv\" OR \"cfrn\" OR \"access alberta\" OR \"family channel\" OR \"treehouse\" OR \"hockey night\" OR \"canadian tv\") AND $VHS"
+  },
+  {
+   "n": 119,
+   "k": "nordic",
+   "name": "Nordic TV",
+   "fx": "Nordic Noir-ish",
+   "group": "World TV",
+   "desc": "Swedish, Norwegian, Danish and Finnish television.",
+   "q": "((collection:sveriges_television OR collection:norwegian-television) OR ((\"swedish tv\" OR \"norwegian tv\" OR \"danish tv\" OR \"finnish tv\" OR \"svt\" OR \"nrk\" OR \"nordic\" OR \"scandinavian tv\") AND $VHS))"
+  },
+  {
+   "n": 120,
+   "k": "east",
+   "name": "Eastern European TV",
+   "fx": "Eastern Front TV",
+   "group": "World TV",
+   "desc": "Polish, Czech, Hungarian and Balkan broadcasts.",
+   "q": "((collection:telewizja-polska OR collection:montenegrotv) OR ((\"polish tv\" OR \"czech tv\" OR \"hungarian tv\" OR \"yugoslav\" OR \"romanian tv\" OR \"bulgarian tv\" OR \"eastern bloc\" OR \"ceskoslovenska televize\" OR \"polish film\" OR \"czech film\") AND $VHS))"
+  },
+  {
+   "n": 121,
+   "k": "dutch",
+   "name": "Dutch TV",
+   "fx": "Dutch Dread",
+   "group": "World TV",
+   "desc": "Netherlands television.",
+   "q": "collection:dutchtelevision"
+  },
+  {
+   "n": 123,
+   "k": "quebec",
+   "name": "Télé-Québec",
+   "fx": "Télé-Québec-Frank",
+   "group": "World TV",
+   "desc": "Quebec television.",
+   "q": "collection:quebec-tele"
+  },
+  {
+   "n": 124,
+   "k": "worldtv",
+   "name": "World TV",
+   "fx": "World Tv of Frank",
+   "group": "World TV",
+   "desc": "Television from all over the planet.",
+   "q": "collection:worldTV",
+   "generic": true
+  },
+  {
+   "n": 127,
+   "k": "primeanim",
+   "name": "Primetime Animation",
+   "fx": "Primetime Toon Terror",
+   "group": "Cartoons & Kids",
+   "desc": "Family Guy, South Park, Futurama, King of the Hill, Beavis and Butt-Head.",
+   "q": "(\"family guy\" OR \"south park\" OR futurama OR \"king of the hill\" OR \"beavis and butt-head\" OR daria OR \"aeon flux\" OR \"the critic\" OR \"dr katz\" OR \"mission hill\") AND (episode OR season OR \"tv rip\" OR vhs OR broadcast)"
+  },
+  {
+   "n": 128,
+   "k": "sponge",
+   "name": "SpongeBob SquarePants",
+   "fx": "SpongeBob SquareFrank",
+   "group": "Cartoons & Kids",
+   "desc": "Bikini Bottom, all day. Every episode we can find.",
+   "q": "(spongebob OR \"sponge bob\") AND (episode OR season OR \"tv rip\" OR nickelodeon OR vhs OR broadcast OR \"full episode\")"
+  },
+  {
+   "n": 129,
+   "k": "simpsons",
+   "name": "The Simpsons",
+   "fx": "The Simpfranks",
+   "group": "Cartoons & Kids",
+   "desc": "Springfield on tape.",
+   "q": "\"the simpsons\" AND (episode OR season OR \"tv rip\" OR broadcast OR vhs OR fox)"
+  },
+  {
+   "n": 130,
+   "k": "craft",
+   "name": "Craft Channel",
+   "fx": "Crafty Frank's Craft Cave",
+   "group": "Home & Hobbies",
+   "desc": "Knitting, sewing, quilting, painting, woodworking and DIY.",
+   "q": "(\"craft\" OR \"knitting\" OR \"crochet\" OR \"sewing\" OR \"quilting\" OR \"woodworking\" OR \"pottery\" OR \"scrapbooking\" OR \"cross stitch\" OR \"macrame\" OR \"diy\") AND $VHS"
+  },
+  {
+   "n": 131,
+   "k": "hgtv",
+   "name": "HGTV",
+   "fx": "HG-Frank-V",
+   "group": "Home & Hobbies",
+   "desc": "Home improvement, gardens and This Old House.",
+   "q": "(\"hgtv\" OR \"this old house\" OR \"bob vila\" OR \"trading spaces\" OR \"home and garden\" OR \"ask this old house\" OR \"yankee workshop\" OR \"home improvement\") AND $VHS"
+  },
+  {
+   "n": 132,
+   "k": "food",
+   "name": "Food Network",
+   "fx": "Food Nightmare Network",
+   "group": "Home & Hobbies",
+   "desc": "Cooking shows and kitchen legends.",
+   "q": "(\"food network\" OR \"emeril\" OR \"iron chef\" OR \"great chefs\" OR \"two fat ladies\" OR \"naked chef\" OR \"yan can cook\" OR \"julia child\" OR \"galloping gourmet\" OR \"cooking show\" OR \"frugal gourmet\") AND $VHS"
+  },
+  {
+   "n": 133,
+   "k": "paint",
+   "name": "The Joy of Painting",
+   "fx": "The Joy of Panic",
+   "group": "Home & Hobbies",
+   "desc": "Happy little trees and other painting shows.",
+   "q": "(\"bob ross\" OR \"joy of painting\" OR \"paint along\" OR \"painting with\" OR \"jerry yarnell\" OR \"wilson bickford\" OR \"paint a masterpiece\") AND $VHS"
+  },
+  {
+   "n": 134,
+   "k": "aero",
+   "name": "Aerobics Channel",
+   "fx": "Sweat Dungeon",
+   "group": "Home & Hobbies",
+   "desc": "Aerobics, step, jazzercise, Richard Simmons and leg warmers.",
+   "q": "(\"aerobics\" OR \"jazzercise\" OR \"jane fonda\" OR \"richard simmons\" OR \"denise austin\" OR \"kathy smith\" OR \"step aerobics\" OR \"sweatin to the oldies\" OR \"body electric\" OR \"buns of steel\" OR \"tae bo\" OR \"workout\") AND $VHS",
+   "slot": 60
+  },
+  {
+   "n": 135,
+   "k": "shop",
+   "name": "QVC & Home Shopping",
+   "fx": "Cursed Deals",
+   "group": "Home & Hobbies",
+   "desc": "Home shopping broadcasts.",
+   "q": "(\"qvc\" OR \"hsn\" OR \"home shopping\" OR \"shop at home\" OR \"shopping channel\") AND $VHS"
+  },
+  {
+   "n": 136,
+   "k": "wx",
+   "name": "The Weather Channel",
+   "fx": "Doppler Doom",
+   "group": "Home & Hobbies",
+   "desc": "Local on the 8s and smooth jazz forecasts.",
+   "q": "(\"weather channel\" OR \"local on the 8s\" OR \"weatherstar\" OR \"intellistar\" OR \"weather forecast\") AND $VHS"
+  },
+  {
+   "n": 137,
+   "k": "travel",
+   "name": "Travel Channel",
+   "fx": "Travel Channel of Terror",
+   "group": "Home & Hobbies",
+   "desc": "Journeys, Rick Steves and Globe Trekker.",
+   "q": "(\"travel channel\" OR \"rick steves\" OR \"globe trekker\" OR \"lonely planet\" OR \"travel show\" OR \"samantha brown\" OR \"anthony bourdain\") AND $VHS"
+  },
+  {
+   "n": 138,
+   "k": "motor",
+   "name": "Motor Trend",
+   "fx": "Motor Trenchcoat",
+   "group": "Home & Hobbies",
+   "desc": "Car shows, Top Gear and garage TV.",
+   "q": "(\"motor trend\" OR \"top gear\" OR \"car and driver\" OR \"speedvision\" OR \"junkyard\" OR \"monster garage\" OR \"overhaulin\" OR \"car show\") AND $VHS"
+  },
+  {
+   "n": 139,
+   "k": "howto",
+   "name": "How-To Channel",
+   "fx": "How-To Hell",
+   "group": "Home & Hobbies",
+   "desc": "Instructional tapes: fix it, build it, learn it.",
+   "q": "collection:vhsinstructionals",
+   "slot": 60
+  },
+  {
+   "n": 140,
+   "k": "train",
+   "name": "Railroad Channel",
+   "fx": "Train Wreck TV",
+   "group": "Home & Hobbies",
+   "desc": "Trains, locomotives and railfan video.",
+   "q": "(railroad OR railway OR locomotive OR \"steam train\" OR amtrak OR railfan) AND $VHS"
+  },
+  {
+   "n": 141,
+   "k": "wings",
+   "name": "Aviation Channel",
+   "fx": "Wings of Frank",
+   "group": "Home & Hobbies",
+   "desc": "Airshows, airliners and pilots.",
+   "q": "(aviation OR airshow OR \"air show\" OR airliner OR \"flight deck\" OR \"fighter jets\") AND $VHS"
+  },
+  {
+   "n": 142,
+   "k": "karaoke",
+   "name": "Karaoke Channel",
+   "fx": "Karaoke of the Damned",
+   "group": "Music",
+   "desc": "Sing-along tapes.",
+   "q": "karaoke AND $VHS"
+  },
+  {
+   "n": 143,
+   "k": "opera",
+   "name": "Great Performances",
+   "fx": "Great Perfrankmances",
+   "group": "Music",
+   "desc": "Opera, ballet, symphony and the stage.",
+   "q": "(opera OR ballet OR symphony OR \"great performances\" OR orchestra OR \"classical concert\") AND $VHS"
+  },
+  {
+   "n": 144,
+   "k": "jazz",
+   "name": "Jazz & Blues",
+   "fx": "Jazz Hands of Doom",
+   "group": "Music",
+   "desc": "Jazz and blues on tape.",
+   "q": "(jazz OR blues OR \"newport jazz\" OR \"jazz casual\" OR montreux) AND $VHS"
+  },
+  {
+   "n": 145,
+   "k": "reality",
+   "name": "Reality TV",
+   "fx": "Real World of Frank",
+   "group": "Random",
+   "desc": "Reality shows and real life gone weird.",
+   "q": "(\"real world\" OR survivor OR \"big brother\" OR \"reality show\" OR \"the osbournes\" OR jackass OR \"cops\") AND $VHS"
+  },
+  {
+   "n": 146,
+   "k": "mvbin",
+   "name": "Music Video Vault",
+   "fx": "Empty-V Vault",
+   "group": "Music",
+   "desc": "Thousands of music videos, back to back.",
+   "q": "(collection:musicvideobin OR collection:artsandmusicvideos)",
+   "minLen": 90,
+   "minViews": 5,
+   "slot": 30
+  },
+  {
+   "n": 150,
+   "k": "game",
+   "name": "Video Game Channel",
+   "fx": "Pixel Purgatory",
+   "group": "Games & Tech",
+   "desc": "Game shows, game news and game culture from the 80s-2000s.",
+   "q": "(\"nintendo\" OR \"sega\" OR \"video game\" OR \"nick arcade\" OR \"gamepro\" OR \"video power\" OR \"game over\" OR \"starcade\" OR \"gamespot tv\" OR \"nintendo power\") AND (\"tv\" OR \"broadcast\" OR \"tv rip\" OR \"vhs\")"
+  },
+  {
+   "n": 151,
+   "k": "g4",
+   "name": "G4",
+   "fx": "Gore 4",
+   "group": "Games & Tech",
+   "desc": "X-Play, Attack of the Show and the early G4 days.",
+   "q": "(collection:g4tv2020s OR ((\"g4\" OR \"x-play\" OR \"attack of the show\" OR \"g4tv\" OR \"code monkeys\" OR \"cheat!\" OR \"arena\") AND $VHS))"
+  },
+  {
+   "n": 152,
+   "k": "tech",
+   "name": "The Computer Chronicles",
+   "fx": "Dial-Up Demon",
+   "group": "Games & Tech",
+   "desc": "PBS computer shows and TechTV.",
+   "q": "(collection:computerchronicles OR \"screen savers\" OR techtv OR \"call for help\")"
+  },
+  {
+   "n": 160,
+   "k": "rand",
+   "name": "Random TV",
+   "fx": "Random Frank",
+   "group": "Random",
+   "desc": "Whatever fell out of the tape bin.",
+   "q": "(\"recorded from tv\" OR \"taped off tv\" OR \"recorded off tv\" OR \"off-air recording\" OR \"tv recording\" OR \"vhs recording\") AND (\"1980s\" OR \"1990s\" OR \"2000s\" OR \"80s\" OR \"90s\")",
+   "generic": true
+  },
+  {
+   "n": 161,
+   "k": "lost",
+   "name": "Lost Media",
+   "fx": "Lost Media Mayhem",
+   "group": "Random",
+   "desc": "Rare broadcasts and surviving recordings.",
+   "q": "(\"lost media\" OR \"found tape\" OR \"rare broadcast\" OR \"lost tv\" OR \"lost episode\" OR \"surviving recording\") AND $VHS"
+  },
+  {
+   "n": 162,
+   "k": "pa",
+   "name": "Public Access",
+   "fx": "Cable 666",
+   "group": "Random",
+   "desc": "Local cable access, unfiltered.",
+   "q": "(\"public access\" OR \"cable access\" OR \"community access\" OR \"access tv\") AND (\"vhs\" OR \"tape\" OR \"broadcast\")"
+  },
+  {
+   "n": 163,
+   "k": "news",
+   "name": "Local News",
+   "fx": "Local Nightmare News",
+   "group": "Random",
+   "desc": "Hometown newscasts from decades ago.",
+   "q": "(collection:vhsnews OR ((\"local news\" OR \"newscast\" OR \"news broadcast\" OR \"evening news\" OR \"6 oclock news\" OR \"11 oclock news\") AND (\"1980s\" OR \"1990s\" OR \"80s\" OR \"90s\" OR \"vhs\")))"
+  },
+  {
+   "n": 164,
+   "k": "tv",
+   "name": "MeTV",
+   "fx": "MeTerrifying",
+   "group": "Random",
+   "desc": "Classic TV from the public vault.",
+   "q": "collection:classic_tv",
+   "generic": true
+  },
+  {
+   "n": 165,
+   "k": "awards",
+   "name": "Awards Night",
+   "fx": "Awards Nightmares",
+   "group": "Random",
+   "desc": "Oscars, Emmys, Grammys and pageants.",
+   "q": "(\"oscars\" OR \"emmys\" OR \"grammys\" OR \"awards show\" OR \"mtv video music awards\" OR \"golden globes\" OR \"tony awards\" OR \"miss america\" OR \"live aid\") AND $VHS"
+  },
+  {
+   "n": 166,
+   "k": "gorelick",
+   "name": "The Gorelick Tapes (1986-2014)",
+   "fx": "Gorelick of the Dead",
+   "group": "Random",
+   "desc": "Don Gorelick's near non-stop off-air recordings of US TV.",
+   "q": "collection:gorelicktv",
+   "minViews": 0,
+   "minLen": 600
+  },
+  {
+   "n": 167,
+   "k": "vhstv",
+   "name": "VHS Vault TV",
+   "fx": "Tape Bin TV",
+   "group": "Random",
+   "desc": "TV shows people taped on VHS.",
+   "q": "collection:vhstvshows",
+   "generic": true
+  },
+  {
+   "n": 168,
+   "k": "flem",
+   "name": "Off-Air Australia & Japan",
+   "fx": "Flemishdog Frequency",
+   "group": "Random",
+   "desc": "Off-air tapes of Australian and Japanese TV, 1970s-90s.",
+   "q": "collection:flemishdog",
+   "minViews": 0
+  },
+  {
+   "n": 169,
+   "k": "retro",
+   "name": "George's Retro Channel",
+   "fx": "George's Retro Hell",
+   "group": "Random",
+   "desc": "A fan-run retro TV channel on tape.",
+   "q": "(collection:georgesretrochannel OR collection:smokesvhsdvrcollection OR collection:nostalgia-vhs-91)",
+   "minViews": 0
+  },
+  {
+   "n": 200,
+   "k": "comedymov",
+   "name": "Comedy Movies",
+   "fx": "Killer Comedy Cinema",
+   "group": "Movies",
+   "desc": "Full-length comedies from the vault.",
+   "q": "collection:Comedy_Films",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 201,
+   "k": "tvmov",
+   "name": "TV Movies",
+   "fx": "Movie of the Weak",
+   "group": "Movies",
+   "desc": "Made-for-TV movies and miniseries.",
+   "q": "collection:televisionmovies",
+   "slot": 120,
+   "max": 240
+  },
+  {
+   "n": 202,
+   "k": "serial",
+   "name": "Saturday Matinee Serials",
+   "fx": "Cliffhanger Cemetery",
+   "group": "Movies",
+   "desc": "Chapter-a-week adventure serials.",
+   "q": "collection:cliffhangers",
+   "slot": 30,
+   "minLen": 300
+  },
+  {
+   "n": 203,
+   "k": "shorts",
+   "name": "Short Films",
+   "fx": "Short Frank Showcase",
+   "group": "Movies",
+   "desc": "Short films, one after another.",
+   "q": "collection:short_films",
+   "slot": 30,
+   "minLen": 120
+  },
+  {
+   "n": 204,
+   "k": "botw",
+   "name": "Bad Movie Night",
+   "fx": "Worst of Frank",
+   "group": "Movies",
+   "desc": "So bad they're good.",
+   "q": "collection:bestoftheworst-collection",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 205,
+   "k": "3am",
+   "name": "3 AM Cinema",
+   "fx": "Misfits of Frank",
+   "group": "Movies",
+   "desc": "Weird films for the wee hours.",
+   "q": "collection:misfits-of-film-3am-films",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 206,
+   "k": "gercin",
+   "name": "German Cinema",
+   "fx": "Deutsches Kino",
+   "group": "Movies",
+   "desc": "German film from the silent era to mid-century.",
+   "q": "(collection:german_cinema OR collection:mid-century-german-film)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 207,
+   "k": "subbed",
+   "name": "Subtitled Cinema",
+   "fx": "Subtitled Frank",
+   "group": "Movies",
+   "desc": "World films with English subtitles.",
+   "q": "collection:subtitled_movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 208,
+   "k": "colorized",
+   "name": "Colorized Classics",
+   "fx": "Colorized Corpses",
+   "group": "Movies",
+   "desc": "Old black-and-white favourites with colour added.",
+   "q": "collection:colorized-movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 209,
+   "k": "early",
+   "name": "Early Cinema",
+   "fx": "Melies' Basement",
+   "group": "Movies",
+   "desc": "Silent pioneers: Melies, early shorts and the silent hall of fame.",
+   "q": "(collection:georgesmelies OR collection:silenthalloffame)",
+   "slot": 30,
+   "minLen": 60
+  },
+  {
+   "n": 210,
+   "k": "vhsmov",
+   "name": "Video Store Night",
+   "fx": "Be Kind, Rewind",
+   "group": "Movies",
+   "desc": "Movies off VHS tape.",
+   "q": "collection:vhsmovies",
+   "slot": 120,
+   "max": 220,
+   "minLen": 2400
+  },
+  {
+   "n": 211,
+   "k": "laser",
+   "name": "Laserdisc Theater",
+   "fx": "Laserdisc Lair",
+   "group": "Movies",
+   "desc": "Movies from laserdisc.",
+   "q": "collection:laserdiscs",
+   "slot": 120,
+   "max": 220,
+   "minLen": 2400
+  },
+  {
+   "n": 212,
+   "k": "war",
+   "name": "War Movies",
+   "fx": "War Is Frank",
+   "group": "Movies",
+   "desc": "Battles, bombers and brothers in arms.",
+   "q": "collection:feature_films AND (war OR wwii OR \"world war\" OR battle OR army OR navy OR soldier)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 213,
+   "k": "crime",
+   "name": "Crime & Gangster Movies",
+   "fx": "Gangster Frank",
+   "group": "Movies",
+   "desc": "Mobsters, heists and cops.",
+   "q": "collection:feature_films AND (gangster OR crime OR mob OR detective OR heist OR police)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 214,
+   "k": "myst",
+   "name": "Mystery Theater",
+   "fx": "Mystery Mansion",
+   "group": "Movies",
+   "desc": "Sherlock Holmes, Charlie Chan, Mr. Moto and more.",
+   "q": "(\"sherlock holmes\" OR \"charlie chan\" OR \"mr moto\" OR \"perry mason\" OR \"philo vance\" OR \"boston blackie\" OR \"the saint\") AND mediatype:movies",
+   "slot": 90,
+   "max": 200
+  },
+  {
+   "n": 215,
+   "k": "musical",
+   "name": "Musicals & Romance",
+   "fx": "Musical Mayhem",
+   "group": "Movies",
+   "desc": "Song, dance and love stories.",
+   "q": "collection:feature_films AND (musical OR romance OR \"love story\" OR operetta)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 216,
+   "k": "animov",
+   "name": "Animated Features",
+   "fx": "Toon Theater",
+   "group": "Movies",
+   "desc": "Feature-length cartoons.",
+   "q": "(\"animated feature\" OR \"feature cartoon\" OR \"animated movie\" OR \"animated film\" OR \"cartoon feature\") AND mediatype:movies",
+   "slot": 90,
+   "max": 200
+  },
+  {
+   "n": 217,
+   "k": "action",
+   "name": "Action Movies",
+   "fx": "Action Frank",
+   "group": "Movies",
+   "desc": "Chases, fights and explosions.",
+   "q": "collection:feature_films AND (action OR adventure OR thriller OR spy)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 218,
+   "k": "docmov",
+   "name": "Documentary Films",
+   "fx": "Docu-Dread",
+   "group": "Movies",
+   "desc": "Feature-length documentaries.",
+   "q": "collection:feature_films AND (documentary OR documentaries)",
+   "slot": 90,
+   "max": 200
+  },
+  {
+   "n": 219,
+   "k": "family",
+   "name": "Family Movies",
+   "fx": "Family Fright Night",
+   "group": "Movies",
+   "desc": "Movies for the whole family.",
+   "q": "collection:feature_films AND (family OR children OR \"fairy tale\" OR kids OR animal OR holiday)",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 220,
+   "k": "cancin",
+   "name": "Canadian Cinema & NFB",
+   "fx": "Frozen North Cinema",
+   "group": "Movies",
+   "desc": "National Film Board and Canadian features.",
+   "q": "(\"national film board\" OR nfb OR \"canadian film\" OR \"canadian movie\" OR cronenberg OR \"canadian cinema\") AND mediatype:movies",
+   "slot": 90,
+   "max": 200
+  },
+  {
+   "n": 300,
+   "k": "tv50",
+   "name": "Classic TV: 1950s",
+   "fx": "Fifties Frankvision",
+   "group": "Classic TV",
+   "desc": "TV's golden age.",
+   "q": "collection:classic_tv_1950s"
+  },
+  {
+   "n": 301,
+   "k": "tv60",
+   "name": "Classic TV: 1960s",
+   "fx": "Sixties Frankvision",
+   "group": "Classic TV",
+   "desc": "TV in the 60s.",
+   "q": "collection:classic_tv_1960s"
+  },
+  {
+   "n": 302,
+   "k": "tv70",
+   "name": "Classic TV: 1970s",
+   "fx": "Seventies Frankvision",
+   "group": "Classic TV",
+   "desc": "TV in the 70s.",
+   "q": "collection:classic_tv_1970s"
+  },
+  {
+   "n": 303,
+   "k": "tv80",
+   "name": "Classic TV: 1980s",
+   "fx": "Eighties Frankvision",
+   "group": "Classic TV",
+   "desc": "TV in the 80s.",
+   "q": "collection:classic_tv_1980s"
+  },
+  {
+   "n": 304,
+   "k": "tv90",
+   "name": "Classic TV: 1990s",
+   "fx": "Nineties Frankvision",
+   "group": "Classic TV",
+   "desc": "TV in the 90s.",
+   "q": "collection:classic_tv_1990s"
+  },
+  {
+   "n": 305,
+   "k": "tvprog",
+   "name": "TV Programs",
+   "fx": "Frank's TV Programs",
+   "group": "Classic TV",
+   "desc": "General TV programs from the archive.",
+   "q": "collection:tvprograms",
+   "generic": true
+  },
+  {
+   "n": 310,
+   "k": "jeop",
+   "name": "Jeopardy!",
+   "fx": "Jeopardy of Doom",
+   "group": "Classic TV",
+   "desc": "Clues, answers and questions.",
+   "q": "collection:gameshow_jeopardy"
+  },
+  {
+   "n": 311,
+   "k": "tpir",
+   "name": "The Price Is Right",
+   "fx": "The Price Is Fright",
+   "group": "Classic TV",
+   "desc": "Come on down.",
+   "q": "collection:gameshow_tpir"
+  },
+  {
+   "n": 312,
+   "k": "snl",
+   "name": "Saturday Night Live",
+   "fx": "Saturday Night Frank",
+   "group": "Classic TV",
+   "desc": "Live from somewhere on tape.",
+   "q": "(\"saturday night live\" OR snl) AND (episode OR season OR sketch OR \"host\") AND $VHS"
+  },
+  {
+   "n": 313,
+   "k": "anthol",
+   "name": "Horror Anthology TV",
+   "fx": "Tales From the Frank Crypt",
+   "group": "Classic TV",
+   "desc": "One Step Beyond, Hitchcock, Night Gallery and spooky anthologies.",
+   "q": "(collection:onestepbeyondcomplete OR \"alfred hitchcock presents\" OR \"tales from the crypt\" OR \"tales of the unexpected\" OR \"night gallery\" OR \"one step beyond\")"
+  },
+  {
+   "n": 314,
+   "k": "trek",
+   "name": "Star Trek",
+   "fx": "Star Frek",
+   "group": "Classic TV",
+   "desc": "Every voyage on tape.",
+   "q": "\"star trek\" AND (episode OR tos OR \"next generation\" OR \"deep space nine\" OR voyager OR enterprise) AND mediatype:movies"
+  },
+  {
+   "n": 400,
+   "k": "heman",
+   "name": "80s Action Cartoons",
+   "fx": "He-Frank & Friends",
+   "group": "Cartoons & Kids",
+   "desc": "Transformers, He-Man, ThunderCats, G.I. Joe, Ninja Turtles.",
+   "q": "(transformers OR \"he-man\" OR \"g.i. joe\" OR thundercats OR \"ninja turtles\" OR voltron OR \"masters of the universe\" OR ghostbusters OR \"inspector gadget\" OR \"m.a.s.k.\" OR \"centurions\") AND (episode OR cartoon OR \"tv rip\" OR vhs)"
+  },
+  {
+   "n": 401,
+   "k": "shonen",
+   "name": "Shonen Anime",
+   "fx": "Shonen Slaughter",
+   "group": "Anime & Japan",
+   "desc": "Dragon Ball, Naruto, One Piece and the big battle series.",
+   "q": "(\"dragon ball\" OR naruto OR bleach OR \"one piece\" OR \"yu yu hakusho\" OR \"rurouni kenshin\" OR \"hunter x hunter\" OR \"fullmetal alchemist\") AND (episode OR \"tv rip\" OR vhs OR broadcast OR toonami)"
+  },
+  {
+   "n": 402,
+   "k": "pokemon",
+   "name": "Pokemon & Digimon",
+   "fx": "Pokefrank",
+   "group": "Anime & Japan",
+   "desc": "Monsters, trainers and card battles.",
+   "q": "(pokemon OR digimon OR \"yu-gi-oh\" OR beyblade OR \"cardcaptors\" OR \"monster rancher\") AND (episode OR \"tv rip\" OR vhs OR broadcast)"
+  },
+  {
+   "n": 403,
+   "k": "scooby",
+   "name": "Scooby-Doo",
+   "fx": "Scooby-Doom",
+   "group": "Cartoons & Kids",
+   "desc": "Meddling kids, masked villains.",
+   "q": "(\"scooby-doo\" OR \"scooby doo\" OR \"scooby doo where are you\" OR \"new scooby-doo\") AND (episode OR cartoon OR \"tv rip\" OR vhs)"
+  },
+  {
+   "n": 404,
+   "k": "comics",
+   "name": "Peanuts, Garfield & Comics",
+   "fx": "Garfield Gets Grim",
+   "group": "Cartoons & Kids",
+   "desc": "Comic-strip cartoons and specials.",
+   "q": "(peanuts OR garfield OR \"charlie brown\" OR heathcliff OR \"archie\" OR \"dennis the menace\" OR \"bloom county\" OR \"calvin and hobbes\") AND (episode OR special OR cartoon) AND $VHS"
+  },
+  {
+   "n": 405,
+   "k": "muppet",
+   "name": "The Muppets",
+   "fx": "The Muppet Massacre",
+   "group": "Cartoons & Kids",
+   "desc": "Muppets, Fraggles and Jim Henson.",
+   "q": "(muppet OR muppets OR \"fraggle rock\" OR \"jim henson\" OR \"dark crystal\" OR \"the storyteller\") AND $VHS"
+  },
+  {
+   "n": 406,
+   "k": "winter",
+   "name": "Winter Sports",
+   "fx": "Frostbite Sports",
+   "group": "Sports",
+   "desc": "Skiing, figure skating, curling, luge and bobsled.",
+   "q": "(skiing OR \"figure skating\" OR curling OR \"ski jumping\" OR luge OR bobsled OR \"ice skating\" OR \"winter games\") AND $VHS"
+  },
+  {
+   "n": 407,
+   "k": "horse",
+   "name": "Horse Racing",
+   "fx": "Horse Racing of Doom",
+   "group": "Sports",
+   "desc": "Kentucky Derby, Triple Crown and the track.",
+   "q": "(\"horse racing\" OR \"kentucky derby\" OR \"triple crown\" OR preakness OR belmont OR \"breeders cup\") AND $VHS"
+  },
+  {
+   "n": 408,
+   "k": "parade",
+   "name": "Parades & Pageants",
+   "fx": "Parade of Horrors",
+   "group": "Random",
+   "desc": "Rose Parade, Thanksgiving parades and marching bands.",
+   "q": "(parade OR \"rose parade\" OR \"thanksgiving parade\" OR \"marching band\" OR pageant) AND $VHS"
+  },
+  {
+   "n": 409,
+   "k": "garden",
+   "name": "Garden Channel",
+   "fx": "Garden of Evil",
+   "group": "Home & Hobbies",
+   "desc": "Gardening and growing shows.",
+   "q": "(gardening OR \"victory garden\" OR \"garden show\" OR \"gardeners world\" OR horticulture OR \"home gardener\") AND $VHS"
+  },
+  {
+   "n": 410,
+   "k": "style",
+   "name": "Fashion & Style",
+   "fx": "House of Frank Style",
+   "group": "Home & Hobbies",
+   "desc": "Runways, supermodels and style shows.",
+   "q": "(\"fashion tv\" OR \"house of style\" OR runway OR \"fashion show\" OR supermodel OR \"style with elsa klensch\") AND $VHS"
+  },
+  {
+   "n": 411,
+   "k": "dance",
+   "name": "Dance Party",
+   "fx": "Frank's Dance Party",
+   "group": "Music",
+   "desc": "Disco, club, rave and dance shows.",
+   "q": "(\"dance party\" OR \"club mtv\" OR disco OR \"dance show\" OR \"dance floor\" OR rave OR \"soul train line\") AND $VHS"
+  },
+  {
+   "n": 413,
+   "k": "cult",
+   "name": "Cult TV",
+   "fx": "Cult TV of Frank",
+   "group": "Classic TV",
+   "desc": "Twin Peaks, X-Files, Buffy, Firefly and other cult favourites.",
+   "q": "(\"twin peaks\" OR \"x-files\" OR buffy OR firefly OR \"freaks and geeks\" OR \"arrested development\" OR \"pushing daisies\" OR \"the prisoner\" OR \"red dwarf\") AND (episode OR vhs OR \"tv rip\" OR broadcast)"
+  },
+  {
+   "n": 415,
+   "k": "teen",
+   "name": "Teen TV",
+   "fx": "Detention TV",
+   "group": "Classic TV",
+   "desc": "Saved by the Bell, 90210, Degrassi and teen dramas.",
+   "q": "(\"saved by the bell\" OR dawson OR \"beverly hills 90210\" OR \"boy meets world\" OR \"sabrina the teenage witch\" OR degrassi OR \"party of five\" OR \"my so-called life\" OR \"clarissa\") AND $VHS"
+  },
+  {
+   "n": 416,
+   "k": "cop",
+   "name": "Cop Shows",
+   "fx": "Cop Show Chaos",
+   "group": "Classic TV",
+   "desc": "Miami Vice, Columbo, Kojak and the long arm of TV law.",
+   "q": "(\"law and order\" OR \"hill street blues\" OR \"miami vice\" OR \"nypd blue\" OR cagney OR columbo OR kojak OR starsky OR \"rockford files\" OR \"magnum p.i.\" OR \"t.j. hooker\") AND $VHS"
+  },
+  {
+   "n": 417,
+   "k": "westtv",
+   "name": "Western TV",
+   "fx": "Frontier Frank",
+   "group": "Classic TV",
+   "desc": "Gunsmoke, Bonanza, Rawhide and the Lone Ranger.",
+   "q": "(gunsmoke OR bonanza OR \"wagon train\" OR rawhide OR \"lone ranger\" OR \"have gun will travel\" OR \"the virginian\" OR \"high chaparral\" OR \"big valley\")"
+  },
+  {
+   "n": 450,
+   "k": "latin",
+   "name": "Latin Music TV",
+   "fx": "Latin Music Terror",
+   "group": "Music",
+   "desc": "Salsa, cumbia, reggaeton and Latin pop.",
+   "q": "(salsa OR reggaeton OR \"latin music\" OR \"musica latina\" OR cumbia OR \"latin grammy\" OR \"mtv latino\" OR ritmoson OR \"festival de vina\" OR merengue OR bachata) AND $VHS"
+  },
+  {
+   "n": 451,
+   "k": "reggae",
+   "name": "Reggae & Caribbean",
+   "fx": "Reggae of the Damned",
+   "group": "Music",
+   "desc": "Reggae, dancehall, soca and calypso.",
+   "q": "(reggae OR dancehall OR soca OR calypso OR \"bob marley\" OR \"reggae sunsplash\") AND $VHS"
+  },
+  {
+   "n": 452,
+   "k": "kpop",
+   "name": "K-Pop TV",
+   "fx": "K-Pop Purgatory",
+   "group": "Music",
+   "desc": "Korean pop shows and concerts.",
+   "q": "(kpop OR \"k-pop\" OR \"music bank\" OR inkigayo OR \"m countdown\" OR \"music core\" OR \"show champion\" OR \"korean music show\") AND $VHS"
+  },
+  {
+   "n": 453,
+   "k": "kidses",
+   "name": "Spanish Kids TV",
+   "fx": "Caricaturas del Terror",
+   "group": "Cartoons & Kids",
+   "desc": "Cartoons and kids shows in Spanish.",
+   "q": "(\"dibujos animados\" OR caricaturas OR \"en espanol\" OR \"doblaje latino\" OR \"latino dub\" OR \"cri-cri\" OR \"los caballeros del zodiaco\" OR \"plaza sesamo\") AND $VHS"
+  },
+  {
+   "n": 454,
+   "k": "deportes",
+   "name": "Deportes",
+   "fx": "Deportes del Demonio",
+   "group": "Sports",
+   "desc": "Spanish-language sports: futbol, lucha libre, box and more.",
+   "q": "(futbol OR \"lucha libre\" OR \"liga mx\" OR \"copa libertadores\" OR deportes OR \"box mexicano\" OR charreria OR \"eurocopa\") AND $VHS"
+  },
+  {
+   "n": 455,
+   "k": "bowling",
+   "name": "Bowling & Billiards",
+   "fx": "Bowling Alley of Doom",
+   "group": "Sports",
+   "desc": "Pro bowlers, pool halls and pins.",
+   "q": "(\"pro bowlers\" OR bowling OR billiards OR \"pool tournament\" OR \"straight pool\" OR \"nine ball\") AND $VHS"
+  },
+  {
+   "n": 456,
+   "k": "poker",
+   "name": "Poker",
+   "fx": "Poker Face of Doom",
+   "group": "Sports",
+   "desc": "World Series of Poker and high-stakes TV poker.",
+   "q": "(\"world series of poker\" OR \"world poker tour\" OR \"celebrity poker\" OR \"poker after dark\" OR \"poker tournament\" OR \"high stakes poker\")"
+  },
+  {
+   "n": 457,
+   "k": "hindi",
+   "name": "Hindi Serials",
+   "fx": "Hindi Serial Scare",
+   "group": "World TV",
+   "desc": "Hum Log, Buniyaad, Shaktimaan and classic Hindi TV serials.",
+   "q": "(\"hindi serial\" OR \"hum log\" OR buniyaad OR nukkad OR byomkesh OR \"dekh bhai dekh\" OR shaktimaan OR chandrakanta OR \"alif laila\" OR \"zee horror show\")"
+  },
+  {
+   "n": 458,
+   "k": "tamil",
+   "name": "Tamil, Telugu & South Indian TV",
+   "fx": "South Indian Scare TV",
+   "group": "World TV",
+   "desc": "Tamil, Telugu, Malayalam and Kannada television.",
+   "q": "(\"tamil serial\" OR \"tamil tv\" OR \"telugu serial\" OR \"telugu tv\" OR \"sun tv\" OR \"vijay tv\" OR \"malayalam serial\" OR \"kannada serial\" OR \"bengali serial\" OR \"marathi serial\")"
+  },
+  {
+   "n": 459,
+   "k": "ghibli",
+   "name": "Studio Ghibli & Anime Classics",
+   "fx": "Studio Ghibli (Evil Cut)",
+   "group": "Anime & Japan",
+   "desc": "Miyazaki and other classic anime features.",
+   "q": "(ghibli OR miyazaki OR totoro OR \"spirited away\" OR \"princess mononoke\" OR \"castle in the sky\" OR \"grave of the fireflies\" OR \"nausicaa\") AND mediatype:movies",
+   "slot": 120,
+   "max": 200
+  },
+  {
+   "n": 460,
+   "k": "tvguide",
+   "name": "TV Guide & Prevue",
+   "fx": "Prevue of Doom",
+   "group": "Random",
+   "desc": "The scrolling guide channel, plus TV Guide specials.",
+   "q": "(\"tv guide\" OR \"prevue\" OR \"prevue channel\" OR \"tv listings\" OR \"tv guide channel\" OR \"guide channel\") AND $VHS"
+  }
  ],
  "pools": [
-  {"k": "nan", "name": "Night Ghouls", "q": "(\"nick at nite\" OR \"tv land\")"},
-  {"k": "snick", "name": "Saturday Fright", "q": "(snick OR \"are you afraid of the dark\" OR \"ren and stimpy\" OR \"kenan and kel\")"},
-  {"k": "hosts", "name": "Fright hosts", "q": "(\"horror host\" OR elvira OR \"joe bob\" OR svengoolie OR \"creature feature\")"},
-  {"k": "nye", "name": "New Year's Evil", "q": "(\"new year's eve\" OR \"new years eve\" OR \"new year's rockin\") AND $VHS"},
-  {"k": "xads", "name": "Frankmas ads", "q": "(christmas OR holiday) AND (commercial OR commercials OR ads)"}
+  {
+   "k": "nan",
+   "name": "Nick at Fright",
+   "q": "(\"nick at nite\" OR \"tv land\")"
+  },
+  {
+   "k": "snick",
+   "name": "Saturday Fright",
+   "q": "(snick OR \"are you afraid of the dark\" OR \"ren and stimpy\" OR \"kenan and kel\")"
+  },
+  {
+   "k": "hosts",
+   "name": "Fright hosts",
+   "q": "(\"horror host\" OR elvira OR \"joe bob\" OR svengoolie OR \"creature feature\")"
+  },
+  {
+   "k": "nye",
+   "name": "New Year's Evil",
+   "q": "(\"new year's eve\" OR \"new years eve\" OR \"new year's rockin\") AND $VHS"
+  }
  ],
  "blocks": [
-  {"ch": "cn", "name": "Thunder Hour", "days": "1,2,3,4,5", "from": "17:00", "to": "19:00", "pool": "toonami", "mode": "best"},
-  {"ch": "cn", "name": "Freaky Fridays", "days": "5", "from": "19:00", "to": "21:00", "mode": "best"},
-  {"ch": "cn", "name": "Frank After Dark", "from": "23:00", "to": "05:00", "pool": "as"},
-  {"ch": "nick", "name": "Night Ghouls", "from": "20:00", "to": "05:00", "pool": "nan"},
-  {"ch": "nick", "name": "Saturday Fright", "days": "6", "from": "20:00", "to": "22:00", "pool": "snick", "mode": "best"},
-  {"ch": "sat", "name": "Cereal Killer Saturday", "days": "6", "from": "07:00", "to": "12:00", "mode": "best"},
-  {"ch": "ytv", "name": "Detention Hall", "days": "1,2,3,4,5", "from": "15:30", "to": "18:00", "mode": "best"},
-  {"ch": "disney", "name": "Weekend Haunt", "days": "6,0", "from": "08:00", "to": "12:00", "mode": "best"},
-  {"ch": ["tv", "sitcom", "toon", "prize"], "name": "Sunday Binge", "days": "0", "from": "12:00", "to": "18:00", "mode": "marathon"},
-  {"ch": "horror", "name": "Midnight Creature Feature", "days": "5,6", "from": "22:00", "to": "02:00", "mode": "best"},
-  {"ch": "late", "name": "Frank's Fright Hosts", "days": "5,6", "from": "00:00", "to": "03:00", "pool": "hosts", "mode": "best"},
-  {"ch": "eph", "name": "Duck and Cover Hour", "days": "3", "from": "20:00", "to": "21:00", "mode": "best"},
-  {"ch": "tech", "name": "Dial-Up Marathon", "days": "6", "from": "13:00", "to": "17:00", "mode": "marathon"},
-  {"ch": "kungfu", "name": "Kung Fu Saturday", "days": "6", "from": "14:00", "to": "18:00", "mode": "best"},
-  {"ch": "west", "name": "High Noon Sunday", "days": "0", "from": "13:00", "to": "17:00", "mode": "best"},
-  {"ch": "work", "name": "Sweat at Sunrise", "from": "06:00", "to": "08:00", "mode": "best"},
-  {"ch": "xmas", "name": "Frankmas Eve Marathon", "dates": "12-24", "from": "00:00", "to": "24:00", "mode": "best"},
-  {"ch": "xmas", "name": "Frankmas Day", "dates": "12-25", "from": "00:00", "to": "24:00", "mode": "best"},
-  {"ch": "yule", "name": "Frankmas Morning Fire", "dates": "12-25", "from": "06:00", "to": "12:00", "mode": "best"}
+  {
+   "ch": "cn",
+   "name": "Thunder Hour",
+   "days": "1,2,3,4,5",
+   "from": "17:00",
+   "to": "19:00",
+   "pool": "toonami",
+   "mode": "best"
+  },
+  {
+   "ch": "cn",
+   "name": "Freaky Fridays",
+   "days": "5",
+   "from": "19:00",
+   "to": "21:00",
+   "mode": "best"
+  },
+  {
+   "ch": "cn",
+   "name": "Frank After Dark",
+   "from": "23:00",
+   "to": "05:00",
+   "pool": "as"
+  },
+  {
+   "ch": "nick",
+   "name": "Nick at Fright",
+   "from": "20:00",
+   "to": "05:00",
+   "pool": "nan"
+  },
+  {
+   "ch": "nick",
+   "name": "Saturday Fright",
+   "days": "6",
+   "from": "20:00",
+   "to": "22:00",
+   "pool": "snick",
+   "mode": "best"
+  },
+  {
+   "ch": "sat",
+   "name": "Cereal Killer Saturday",
+   "days": "6",
+   "from": "07:00",
+   "to": "12:00",
+   "mode": "best"
+  },
+  {
+   "ch": "ytv",
+   "name": "Detention Hall",
+   "days": "1,2,3,4,5",
+   "from": "15:30",
+   "to": "18:00",
+   "mode": "best"
+  },
+  {
+   "ch": "disney",
+   "name": "Weekend Haunt",
+   "days": "6,0",
+   "from": "08:00",
+   "to": "12:00",
+   "mode": "best"
+  },
+  {
+   "ch": [
+    "tv",
+    "sitcom",
+    "toon",
+    "prize"
+   ],
+   "name": "Sunday Binge",
+   "days": "0",
+   "from": "12:00",
+   "to": "18:00",
+   "mode": "marathon"
+  },
+  {
+   "ch": "dw",
+   "name": "Doctor Who Marathon",
+   "days": "6",
+   "from": "12:00",
+   "to": "18:00",
+   "mode": "marathon"
+  },
+  {
+   "ch": [
+    "med",
+    "soap",
+    "drdr"
+   ],
+   "name": "Hospital Binge",
+   "days": "0",
+   "from": "12:00",
+   "to": "18:00",
+   "mode": "marathon"
+  },
+  {
+   "ch": "horror",
+   "name": "Midnight Creature Feature",
+   "days": "5,6",
+   "from": "22:00",
+   "to": "02:00",
+   "mode": "best"
+  },
+  {
+   "ch": "horror",
+   "name": "Frank's Fright Hosts",
+   "days": "5,6",
+   "from": "00:00",
+   "to": "03:00",
+   "pool": "hosts",
+   "mode": "best"
+  },
+  {
+   "ch": "tech",
+   "name": "Dial-Up Marathon",
+   "days": "6",
+   "from": "13:00",
+   "to": "17:00",
+   "mode": "marathon"
+  },
+  {
+   "ch": "kungfu",
+   "name": "Kung Fu Saturday",
+   "days": "6",
+   "from": "14:00",
+   "to": "18:00",
+   "mode": "best"
+  },
+  {
+   "ch": "west",
+   "name": "High Noon Sunday",
+   "days": "0",
+   "from": "13:00",
+   "to": "17:00",
+   "mode": "best"
+  },
+  {
+   "ch": "aero",
+   "name": "Sweat at Sunrise",
+   "from": "06:00",
+   "to": "08:00",
+   "mode": "best"
+  },
+  {
+   "ch": "xmas",
+   "name": "Frankmas Eve Marathon",
+   "dates": "12-24",
+   "from": "00:00",
+   "to": "24:00",
+   "mode": "best"
+  },
+  {
+   "ch": "xmas",
+   "name": "Frankmas Day",
+   "dates": "12-25",
+   "from": "00:00",
+   "to": "24:00",
+   "mode": "best"
+  },
+  {
+   "ch": "yule",
+   "name": "Frankmas Morning Fire",
+   "dates": "12-25",
+   "from": "06:00",
+   "to": "12:00",
+   "mode": "best"
+  }
  ],
  "events": [
-  {"name": "Countdown to Frankmas", "from": "2026-12-20T00:00", "to": "2026-12-26T00:00", "ch": ["ads", "toys"], "pool": "xads", "mode": "best"},
-  {"name": "Frankmas Eve Takeover", "from": "2026-12-24T18:00", "to": "2026-12-26T00:00", "ch": ["cn", "nick", "tt", "ytv", "disney", "sat", "toon", "edu"], "pool": "xmas", "mode": "best"},
-  {"name": "New Year's Evil", "from": "2026-12-31T20:00", "to": "2027-01-01T02:00", "ch": ["mtv", "can", "sitcom", "late", "comedy"], "pool": "nye", "mode": "best"}
+  {
+   "name": "Countdown to Frankmas",
+   "from": "2026-12-20T00:00",
+   "to": "2026-12-26T00:00",
+   "ch": [
+    "fox",
+    "kwb",
+    "boom",
+    "sat",
+    "splat"
+   ],
+   "pool": "xmas",
+   "mode": "best"
+  },
+  {
+   "name": "Frankmas Eve Takeover",
+   "from": "2026-12-24T18:00",
+   "to": "2026-12-26T00:00",
+   "ch": [
+    "cn",
+    "nick",
+    "tt",
+    "ytv",
+    "disney",
+    "toondis",
+    "toonami",
+    "nickjr",
+    "nicktoons",
+    "treehouse",
+    "pbs",
+    "cbbc",
+    "toon"
+   ],
+   "pool": "xmas",
+   "mode": "best"
+  },
+  {
+   "name": "New Year's Evil",
+   "from": "2026-12-31T20:00",
+   "to": "2027-01-01T02:00",
+   "ch": [
+    "mtv",
+    "mtv2",
+    "vh1",
+    "much",
+    "late",
+    "comedy",
+    "sitcom"
+   ],
+   "pool": "nye",
+   "mode": "best"
+  }
  ],
- "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|\\bunboxing\\b|youtube[-_ ]?poop"
+ "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
+ "minViews": 20,
+ "minLen": 240
 }

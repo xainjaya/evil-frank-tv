@@ -5,7 +5,7 @@ The schedule runs on the clock like real cable: everyone sees the same show at t
 Prime time plays Frank's picks (the most-watched tapes), there are programming blocks (Thunder Hour, Night Ghouls,
 Cereal Killer Saturday…) and dated events (Frankmas Eve Takeover, New Year's Evil), and
 the schedule can run for years: every day is worked out on its own, and each channel plays its
-whole pool before anything comes back round (then it reshuffles). Channel names are our own.
+whole pool before anything comes back round (then it reshuffles). Channels use their real names, with an Evil Frank parody name shown as "aka" (switch in Settings). Evil Frank TV is an unofficial fan project and is not affiliated with any of those channels.
 
 ## Layout
 
@@ -96,3 +96,32 @@ Open **Settings → Signal check**. It tests each step and says which one fails.
 
 The site hosts no video. Every tape streams from archive.org and links back to its source page.
 If a rights holder removes a tape from the Internet Archive, the next weekly refresh drops it.
+
+## Quality rules (what keeps junk out)
+
+- Broadcasts only: commercial-only tapes and compilations, bumpers, trailers, promos, clips, AI uploads, gameplay and screen recordings are filtered by the `junk` pattern in `public/lineup.json`.
+- `minViews` (20) and `minLen` (240 s) drop barely-watched or tiny uploads. Override per channel with the same keys.
+- There are no commercial breaks between shows. If a tape ends early the screen shows a "we'll be right back" card until the next show.
+- Mono button (O): mixes left and right together for tapes with sound in only one ear.
+
+## Where the newer channels come from
+
+Most of the 170+ channels use whole Internet Archive collections, which are cleaner than keyword searches: `gorelicktv` (US TV 1986-2014), `vhstvshows`, `vhsmovies`, `televisionmovies`, `classic_tv_1950s` to `classic_tv_1990s`, `gameshow_jeopardy`, `gameshow_tpir`, `flemishdog` (Australian/Japanese off-air), `louisbbcvhs`, `cliffhangers`, `Comedy_Films` and more. Nirvanna the Band the Show and Matt Johnson are small (about 20-60 tapes), so those two channels repeat sooner than the rest.
+
+Also wired in: `musicvideobin` + `artsandmusicvideos` (Music Video Vault), `nasa` (NASA TV), `anime-series`, `tvprograms`, `worldTV`, `quebec-tele`, `southkoreantv`, `411vm`, `professionaldartscorporation`, `georgesretrochannel`. Left out on purpose: political ads, US news-station captures (`TV-*`), classroom films and lectures (not broadcasts), and the G4 website clip dump (74,000 tiny clips).
+
+## On Demand and checking the searches
+
+- **On Demand** (button in the top bar, or the tab under the player): pick any channel's tapes and play them right now with full seeking, or search all of archive.org. "Back to live TV" returns to the schedule.
+- Every channel is shown as "Evil <name>" (a parody). The funny Frank name shows as "aka".
+- `npm run verify` (and the first Build catalog run on GitHub) tests each channel search against the real archive and lists empty or thin ones in the run's Summary page. Channels that find fewer than 40 tapes are automatically retried with looser wording.
+
+## Less repeats, no bad recordings (automatic checks)
+
+Every catalog build now does these (details in the run's Summary page on GitHub):
+
+- **Duplicate uploads dropped:** the same show uploaded twice is kept once (the most-viewed copy), so the schedule doesn't "repeat" an episode under two names.
+- **Bad picture dropped:** videos with a starved bitrate (under 90 kbps) or tiny height (under 180 px) are skipped, and so are tapes whose real archive title looks like junk. Tune with `minKbps` / `minHeight` in `public/lineup.json`.
+- **Playability spot-check:** `tools/audit-catalog.mjs` requests the first bytes of a few videos per channel, removes dead or non-video files, and remembers them in `tools/dead-tapes.json` so they never come back.
+- **Repeat report:** it simulates the next 14 days of every channel and lists channels that will show the same tape twice, so you know which ones need more tapes or a looser search.
+- Run by hand with `npm run audit` (after `npm run catalog`).

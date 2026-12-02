@@ -53,7 +53,8 @@
    "fx": "Adult Scream",
    "group": "Cartoons & Kids",
    "desc": "Late-night cartoons for grown-up weirdos.",
-   "q": "(\"adult swim\" OR \"adultswim\" OR \"[adult swim]\") AND $VHS"
+   "q": "(\"adult swim\" OR \"adultswim\" OR \"[adult swim]\") AND $VHS",
+   "must": "^(?!.*(?:stupid morning|last stream|starplanet|stream on the left|wiggles))"
   },
   {
    "n": 4,
@@ -62,7 +63,7 @@
    "fx": "Nickelodeath",
    "group": "Cartoons & Kids",
    "desc": "Nickelodeon, Nicktoons and the whole slimy lineup.",
-   "q": "(((\"nickelodeon\" OR \"nick at nite\" OR \"nick in the afternoon\") AND $VHS) OR ((\"nicktoons\" OR \"rugrats\" OR \"hey arnold\" OR \"ren and stimpy\" OR \"doug\" OR \"rocko\" OR \"angry beavers\" OR \"fairly oddparents\" OR \"jimmy neutron\" OR \"catdog\" OR \"aaahh real monsters\") AND $VHS))",
+   "q": "(((\"nickelodeon\" OR \"nick at nite\" OR \"nick in the afternoon\") AND $VHS) OR ((\"nicktoons\" OR \"rugrats\" OR \"hey arnold\" OR \"ren and stimpy\" OR \"doug funnie\" OR \"nickelodeon doug\" OR \"rocko\" OR \"angry beavers\" OR \"fairly oddparents\" OR \"jimmy neutron\" OR \"catdog\" OR \"aaahh real monsters\") AND $VHS))",
    "max": 150,
    "slot": 60,
    "cap": 1.25
@@ -74,7 +75,7 @@
    "fx": "Frank Jr.",
    "group": "Cartoons & Kids",
    "desc": "Preschool shows from the little-kid block.",
-   "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS"
+   "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin the turtle\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS"
   },
   {
    "n": 6,
@@ -129,7 +130,8 @@
    "q": "(((((\"disney channel\" OR \"zoog disney\" OR \"disney channel original\" OR \"lizzie mcguire\" OR \"even stevens\" OR \"kim possible\" OR \"that's so raven\") AND $VHS) OR ((\"toon disney\" OR \"disney afternoon\" OR \"duck tales\" OR \"darkwing duck\" OR \"gargoyles\" OR \"goof troop\" OR \"talespin\" OR \"chip n dale\" OR \"bonkers\" OR \"recess\") AND $VHS))) OR ((\"mickey mouse\" OR \"donald duck\" OR \"goofy\" OR \"silly symphony\" OR \"disney short\" OR \"pluto\" OR \"disney cartoon\" OR \"walt disney presents\" OR \"disneyland\" OR \"mickey mouse club\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 1.25
+   "cap": 1.25,
+   "must": "^(?!.*(?:turbografx|game system|software))"
   },
   {
    "n": 11,
@@ -172,7 +174,8 @@
    "fx": "Treehouse of Frank",
    "group": "Cartoons & Kids",
    "desc": "Canadian preschool TV.",
-   "q": "(\"treehouse tv\" OR \"treehouse\" OR \"caillou\" OR \"arthur\" OR \"max and ruby\" OR \"little bear\" OR \"franklin\") AND $VHS"
+   "q": "(\"treehouse tv\" OR \"treehouse\" OR \"caillou\" OR \"arthur\" OR \"max and ruby\" OR \"little bear\" OR \"franklin the turtle\") AND $VHS",
+   "must": "^(?!.*(?:arthur (murray|godfrey)|arthur the king|treehouse of horror|tree house of horror)).*(treehouse|tree house|caillou|arthur|max (and|&) ruby|little bear|franklin)"
   },
   {
    "n": 15,
@@ -313,7 +316,8 @@
    "minLen": 4200,
    "slot": 120,
    "max": 200,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:seasons? \\d|complete series|ancient aliens|subtitle|dublado|dual lat|cinecalidad|hevc|x ?26[45]|hdtvrip|dual audio|\\bep \\d+|[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]))"
   },
   {
    "n": 31,
@@ -341,7 +345,8 @@
    "max": 200,
    "minLen": 3000,
    "cap": 2.0,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:mignon|musicals|cbeebies|full franchise|all episodes|eps? ?1-))"
   },
   {
    "n": 33,
@@ -362,10 +367,11 @@
    "fx": "Fists of Frank",
    "group": "Movies",
    "desc": "Shaolin, drunken masters and five deadly venoms.",
-   "q": "title:(\"kung fu\" OR shaolin OR \"drunken master\" OR \"martial arts\" OR \"five deadly\" OR karate OR ninja) AND mediatype:movies",
+   "q": "title:(\"kung fu\" OR shaolin OR \"drunken master\" OR \"martial arts\" OR \"five deadly\") AND mediatype:movies",
    "slot": 120,
    "max": 200,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:karate (tournament|championship)|ninja warrior|turtles|hattori|panda|tutorial|lesson|seminar|gameplay)).*(kung|shaolin|drunken|venom|martial|bruce lee|jackie chan|iron monkey|crane|36th|chamber|fist|fury|dragon|tiger|master|kick|monk|temple|boxer|swordsman)"
   },
   {
    "n": 35,
@@ -392,7 +398,8 @@
    "max": 200,
    "slot": 60,
    "cap": 1.25,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:kiss dragon|herbie|dragon ?ball|dbz|dragon gate|asterix|your name|big idea|musicals))"
   },
   {
    "n": 37,
@@ -472,7 +479,8 @@
    "max": 200,
    "minLen": 3000,
    "cap": 1.75,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:\\bnova\\b|documentar|rapeman|dick tracy))"
   },
   {
    "n": 43,
@@ -499,7 +507,8 @@
    "q": "collection:feature_films AND (family OR children OR \"fairy tale\" OR kids OR animal OR holiday)",
    "slot": 120,
    "max": 200,
-   "lj": false
+   "lj": false,
+   "must": "^(?!.*(?:three stooges|fed up|violent years|kept husbands|high gear|forgotten|death rides|satan|gunman|buck jones|chandler|girl-getters|east side kids|blood on))"
   },
   {
    "n": 45,
@@ -666,7 +675,7 @@
    "fx": "Anime After Dark",
    "group": "Anime & Japan",
    "desc": "Cowboy Bebop, Akira, Ghost in the Shell, Berserk and mature anime.",
-   "q": "(\"cowboy bebop\" OR \"ghost in the shell\" OR \"akira\" OR \"berserk\" OR \"serial experiments lain\" OR \"death note\" OR \"hellsing\" OR \"trigun\" OR \"samurai champloo\" OR \"paranoia agent\" OR \"ergo proxy\" OR \"vampire hunter d\" OR \"ninja scroll\" OR \"perfect blue\" OR \"monster\") AND $VHS"
+   "q": "(\"cowboy bebop\" OR \"ghost in the shell\" OR \"akira\" OR \"berserk\" OR \"serial experiments lain\" OR \"death note\" OR \"hellsing\" OR \"trigun\" OR \"samurai champloo\" OR \"paranoia agent\" OR \"ergo proxy\" OR \"vampire hunter d\" OR \"ninja scroll\" OR \"perfect blue\") AND $VHS"
   },
   {
    "n": 60,
@@ -802,7 +811,8 @@
    "q": "((((collection:sportstelevision OR collection:vhssports) OR ((\"espn classic\" OR \"espn\" OR \"sportscenter\" OR \"wide world of sports\" OR \"sports center\" OR \"abc sports\") AND $VHS))) OR ((\"sumo\" OR \"strongman\" OR \"worlds strongest man\" OR \"arm wrestling\" OR \"lumberjack\" OR \"log rolling\" OR \"demolition derby\" OR \"tractor pull\" OR \"monster truck\" OR \"highland games\" OR \"bull riding\" OR \"rodeo\" OR \"dog sled\" OR \"curling\" OR \"darts\" OR \"snooker\" OR \"kabaddi\" OR \"sepak takraw\" OR \"hurling\" OR \"gaelic football\" OR \"roller derby\" OR \"wife carrying\" OR \"cheese rolling\" OR \"pro bowlers\") AND $VHS) OR ((\"water polo\" OR \"waterpolo\" OR \"handball\" OR \"european championships\" OR \"tour de france\" OR \"biathlon\" OR \"ski jumping\" OR \"cyclocross\" OR \"six nations\" OR \"rugby union\" OR \"rugby league\" OR \"eurosport\" OR \"ice hockey\" OR \"speed skating\" OR \"european cup\") AND $VHS) OR ((\"kabaddi\" OR \"indian hockey\" OR \"doordarshan sports\" OR \"ranji trophy\" OR \"asian games\" OR \"commonwealth games\" OR \"ipl\" OR \"india cricket\" OR \"indian cricket\" OR \"indian sports\" OR \"kho kho\" OR \"indian football\" OR \"cricket test match\") AND $VHS) OR ((\"paralympic\" OR \"paralympics\" OR \"wheelchair basketball\" OR \"wheelchair rugby\" OR \"special olympics\" OR \"wheelchair racing\" OR \"goalball\" OR \"para athletics\" OR \"invictus games\" OR \"sitting volleyball\")) OR ((\"olympic games\" OR \"olympics\" OR \"opening ceremony\" OR \"closing ceremony\" OR \"winter olympics\" OR \"summer olympics\") AND $VHS) OR ((collection:wrestlingtelevision OR ((\"wwf\" OR \"wcw\" OR \"ecw\" OR \"pro wrestling\" OR \"wrestling\" OR \"nwa\" OR \"world class championship wrestling\") AND $VHS))) OR ((\"nhl\" OR \"hockey night in canada\" OR \"stanley cup\" OR \"hockey game\" OR \"nhl game\") AND $VHS) OR ((\"nfl\" OR \"super bowl\" OR \"monday night football\" OR \"nfl films\" OR \"cfl\" OR \"college football\" OR \"bowl game\") AND $VHS) OR ((\"mlb\" OR \"world series\" OR \"major league baseball\" OR \"baseball game\" OR \"all-star game\" OR \"baseball broadcast\") AND $VHS) OR ((\"nba\" OR \"nba finals\" OR \"ncaa tournament\" OR \"march madness\" OR \"college basketball\" OR \"basketball game\") AND $VHS) OR ((\"world cup\" OR \"premier league\" OR \"match of the day\" OR \"champions league\" OR \"fifa\" OR \"football match\" OR \"soccer match\" OR \"copa america\" OR \"euro 96\" OR \"euros\") AND $VHS) OR ((\"boxing\" OR \"fight night\" OR \"ufc\" OR \"kickboxing\" OR \"mixed martial arts\" OR \"pride fc\" OR \"ufc 1\" OR \"heavyweight title\") AND $VHS) OR ((collection:formula1tv OR ((\"nascar\" OR \"formula one\" OR \"indycar\" OR \"indy 500\" OR \"grand prix\" OR \"motocross\" OR \"monster jam\" OR \"drag racing\" OR \"rally\" OR \"speed channel\") AND $VHS))) OR ((collection:411vm OR ((\"skateboarding\" OR \"x games\" OR \"bmx\" OR \"snowboarding\" OR \"surfing\" OR \"extreme sports\" OR \"skate video\") AND $VHS))) OR ((\"golf\" OR \"tennis\" OR \"wimbledon\" OR \"us open\" OR \"the masters\" OR \"pga tour\" OR \"snooker\") AND $VHS) OR ((\"fishing\" OR \"hunting\" OR \"outdoor life\" OR \"bass fishing\" OR \"in-fisherman\" OR \"wild america\" OR \"outdoor channel\") AND $VHS) OR (cricket AND (match OR test OR odi OR \"world cup\" OR ipl OR ashes)) OR ((collection:professionaldartscorporation OR ((darts OR snooker OR billiards) AND $VHS))) OR ((skiing OR \"figure skating\" OR curling OR \"ski jumping\" OR luge OR bobsled OR \"ice skating\" OR \"winter games\") AND $VHS) OR ((\"horse racing\" OR \"kentucky derby\" OR \"triple crown\" OR preakness OR belmont OR \"breeders cup\") AND $VHS) OR ((futbol OR \"lucha libre\" OR \"liga mx\" OR \"copa libertadores\" OR deportes OR \"box mexicano\" OR charreria OR \"eurocopa\") AND $VHS) OR ((\"pro bowlers\" OR bowling OR billiards OR \"pool tournament\" OR \"straight pool\" OR \"nine ball\") AND $VHS) OR ((\"world series of poker\" OR \"world poker tour\" OR \"celebrity poker\" OR \"poker after dark\" OR \"poker tournament\" OR \"high stakes poker\")) OR ((\"monster truck\" OR \"monster jam\" OR \"demolition derby\" OR \"tractor pull\" OR \"truck pull\" OR \"big foot truck\" OR \"mud bogging\" OR \"destruction derby\") AND $VHS) OR ((\"ufc\" OR \"pride fc\" OR \"mixed martial arts\" OR \"no holds barred\" OR \"vale tudo\" OR \"kickboxing\" OR \"k-1\" OR \"muay thai\" OR \"shooto\") AND $VHS) OR ((\"wimbledon\" OR \"us open tennis\" OR \"french open\" OR \"mcenroe\" OR \"tennis match\" OR \"davis cup\" OR \"roland garros\" OR \"borg\" OR \"sampras\") AND $VHS) OR ((\"rugby\" OR \"afl\" OR \"aussie rules\" OR \"six nations\" OR \"rugby league\" OR \"super rugby\" OR \"all blacks\" OR \"state of origin\") AND $VHS) OR ((\"tour de france\" OR \"cycling\" OR \"giro\" OR \"cycle race\" OR \"velodrome\" OR \"bike race\" OR \"tour of\") AND $VHS) OR ((\"strongest man\" OR \"strongman\" OR \"bodybuilding\" OR \"mr olympia\" OR \"powerlifting\" OR \"arm wrestling\" OR \"arnold classic\" OR \"worlds strongest man\") AND $VHS) OR ((\"american gladiators\" OR \"gladiators\" OR \"battlebots\" OR \"robot wars\" OR \"junkyard wars\" OR \"wipeout\" OR \"robot combat\" OR \"mad max beyond\") AND $VHS) OR ((\"figure skating\" OR \"gymnastics\" OR \"olympic gymnastics\" OR \"ice dancing\" OR \"ice skating\" OR \"nancy kerrigan\" OR \"tonya harding\" OR \"nadia comaneci\") AND $VHS))",
    "max": 150,
    "slot": 60,
-   "cap": 3
+   "cap": 3,
+   "must": "^(?!.*(?:noitcelloc|etelpmoc))"
   },
   {
    "n": 110,
@@ -971,7 +981,8 @@
    "q": "(((\"australian tv\" OR \"channel 9\" OR \"channel 7\" OR \"abc australia\" OR \"neighbours\" OR \"home and away\" OR \"countdown\" OR \"sbs\" OR \"australian television\") AND $VHS) OR ((\"tvnz\" OR \"new zealand tv\" OR \"nz television\" OR \"new zealand television\" OR \"kiwi tv\" OR \"tv one new zealand\") AND $VHS) OR ((\"sabc\" OR \"south african tv\" OR \"south african television\" OR \"tv1 sabc\" OR \"afrikaans tv\" OR \"springbok\") AND $VHS) OR ((\"cbc\" OR \"ctv\" OR \"global tv\" OR \"citytv\" OR \"cfrn\" OR \"access alberta\" OR \"family channel\" OR \"treehouse\" OR \"hockey night\" OR \"canadian tv\") AND $VHS) OR (collection:quebec-tele))",
    "max": 150,
    "slot": 60,
-   "cap": 2.0
+   "cap": 2.0,
+   "must": "^(?!.*(?:\\bwgn\\b|\\bwls\\b|\\bwor\\b|\\bmtv\\b|\\bads\\b|whdh|wmaq|magnum|bozo|stooges|sesame|ads-\\d|with ads|demento))"
   },
   {
    "n": 162,
@@ -1281,11 +1292,11 @@
    "mode": "best"
   }
  ],
- "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bxxx\\b|porn|\\bnude\\b|\\bnaked\\b|erotic|\\bboobs?\\b|\\bbooty\\b|\\blesbians?\\b|hentai|stripper|\\bsexy\\b|\\bsex\\b|annie sprinkle|\\bhardcore\\b|\\bfetish\\b|\\bbdsm\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
+ "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bxxx\\b|porn|\\bnude\\b|\\bnaked\\b|erotic|\\bboobs?\\b|\\bbooty\\b|\\blesbians?\\b|hentai|stripper|\\bsexy\\b|\\bsex\\b|annie sprinkle|\\bhardcore\\b|\\bfetish\\b|\\bbdsm\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|\\brape\\w*|puberteta|\\bfuck\\w*|\\bhorny\\b|\\bharlot\\b|spermageddon|adult games|\\bpenis\\b|\\bvagina\\b|menstru\\w*|\\bslut\\w*|\\bwhore\\w*|\\borgy\\b|\\bmilf\\b|playboy|\\bfkk\\b|freik[öo]rper|nackt|porrk\\w*|ron jeremy|\\bnudist\\w*|hot wife|sexploitation|admercial|\\b[0-9a-f]{32}\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
  "minViews": 20,
  "minLen": 240,
  "ban": "\\b(porn\\w*|xxx|hentai|nsfw|snuff|beheading\\w*|gore ?fest|neo-?nazi\\w*|white (power|supremac\\w*|nationalis\\w*)|ku klux|kkk|isis|jihad\\w*|terrorist training|erotic\\w*|nude|nudity|adult (film|video|only))\\b",
  "warBan": "\\b(hitler\\w*|nazi\\w*|third reich|swastika|holocaust|auschwitz|wehrmacht|waffen|gestapo|concentration camps?|mein kampf|goebbels|mussolini|fascis\\w*|ss troops|wwii|ww2|world war (ii|2|two))\\b",
  "sections": [],
- "liveJunk": "complete (series|season|seasons|collection)|full (series|season|seasons)|entire (series|season)|all (episodes|seasons)|every episode|series (collection|compilation|box)|season (collection|compilation)|seasons? \\d+ ?(-|to|thru|through|&|and) ?\\d+|\\bs\\d+ ?(-|to) ?s\\d+|episodes? \\d+ ?(-|to|thru|through|&) ?\\d+|s\\d+ ?e\\d+ ?(-|to|&) ?e?\\d+|\\be\\d+ ?(-|to) ?e?\\d+\\b|box ?set|dvd ?rip|dvdrip|bd ?rip|blu-?ray|web-?dl|web ?rip|1080p|720p|480p|x264|x265|h\\.?264|hevc|\\bcompilations?\\b|dvd (rip|collection|set|menu|edition)|\\bdvd\\b|\\bmega[- ]?pack\\b"
+ "liveJunk": "opening (and |& )?closing to|\\bopening to\\b|\\bclosing to\\b|laserdisc|\\bgmod\\b|^blank vhs|unlabeled|untitled|^tape #?\\d+$|rock video monthly|complete (series|season|seasons|collection)|full (series|season|seasons)|entire (series|season)|all (episodes|seasons)|every episode|series (collection|compilation|box)|season (collection|compilation)|seasons? \\d+ ?(-|to|thru|through|&|and) ?\\d+|\\bs\\d+ ?(-|to) ?s\\d+|episodes? \\d+ ?(-|to|thru|through|&) ?\\d+|s\\d+ ?e\\d+ ?(-|to|&) ?e?\\d+|\\be\\d+ ?(-|to) ?e?\\d+\\b|box ?set|dvd ?rip|dvdrip|bd ?rip|blu-?ray|web-?dl|web ?rip|1080p|720p|480p|x264|x265|h\\.?264|hevc|\\bcompilations?\\b|dvd (rip|collection|set|menu|edition)|\\bdvd\\b|\\bmega[- ]?pack\\b"
 }

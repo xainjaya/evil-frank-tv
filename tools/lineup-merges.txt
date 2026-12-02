@@ -53,7 +53,7 @@ anime('mecha','Mecha Anime','Mecha Mayhem','Giant robots: Gundam, Macross, Robot
 anime('shojo','Magical Girl & Shojo','Magical Girl Misery','Sailor Moon, Cardcaptor Sakura, Utena and shojo classics.',['sailor moon','cardcaptor sakura','magical girl','shojo','fruits basket','ouran','revolutionary girl utena','pretty cure','magic knight rayearth','tokyo mew mew','creamy mami','kodocha'])
 anime('oldanime','Classic Anime (70s & 80s)','Retro Anime Rot','Astro Boy, Speed Racer, Battle of the Planets, Star Blazers and old dubs.',['astro boy','speed racer','kimba','gatchaman','battle of the planets','star blazers','lupin','ulysses 31','mazinger','space adventure cobra','captain harlock','ninja scroll','tezuka','mach go go go'])
 anime('darkanime','Dark & Seinen Anime','Anime After Dark','Cowboy Bebop, Akira, Ghost in the Shell, Berserk and mature anime.',['cowboy bebop','ghost in the shell','akira','berserk','serial experiments lain','death note','hellsing','trigun','samurai champloo','paranoia agent','ergo proxy','vampire hunter d','ninja scroll','perfect blue','monster'])
-anime('animecom','Anime Comedy & Sports','Anime Chaos Cafe','Ranma, Slayers, Inuyasha, Slam Dunk and slice-of-life.',['ranma','slayers','inuyasha','slam dunk','azumanga','k-on','lucky star','haruhi','initial d','prince of tennis','urusei yatsura','hajime no ippo','yu yu hakusho','kenichi','great teacher onizuka','gto'])
+anime('animecom','Anime on TV: Dubs & Broadcasts','Dubbed Dread','Anime as it aired on American TV: 4Kids, Fox Box, Toonami, Cartoon Network and Kids WB dubs.',['4kids','fox box','foxbox','kids wb','toonami','yu-gi-oh','dragon ball','digimon','sonic x','shaman king','one piece','tokyo mew mew','mew mew power','cyborg 009','medabots','beyblade'])
 # Music: one channel
 merge('mtv',['mtv2','vh1','much','hb','soul','totp','concert','cmt','rap','karaoke','opera','jazz','mvbin','dance','latin','reggae','kpop','punk','rave','blues','newwave','classicrock','pop'],'MTV & Music TV','Empty TV','MTV, VH1, MuchMusic, concerts, music videos and every music genre on one channel.')
 # Sports: one channel
@@ -162,6 +162,7 @@ def _gi(c): return ORDER.index(c['group']) if c['group'] in ORDER else 99
 C.sort(key=lambda c:(_gi(c),c['n']))
 _n=2; _last=None
 for c in C:
+    if c['k']=='ntbts': c['n']=1; continue
     if c['group']!=_last:
         if _last is not None: _n=(_n+9)//10*10
         _last=c['group']

@@ -24,6 +24,20 @@
  ],
  "channels": [
   {
+   "n": 1,
+   "k": "ntbts",
+   "name": "Nirvanna the Band the Show",
+   "fx": "Nirvanna the Band the Frank Show",
+   "group": "Classic TV",
+   "desc": "Nirvanna the Band the Show, plus Matt Johnson's films: The Dirties, Operation Avalanche and BlackBerry.",
+   "q": "(identifier:ntbts* OR identifier:nirvanna* OR identifier:nirvana-the-band* OR title:\"nirvanna the band\" OR title:\"nirvana the band\" OR identifier:matt-and-jay* OR identifier:no-apologies-nirvanna* OR identifier:the-dirties* OR identifier:operation-avalanche* OR (title:\"the dirties\" AND year:2013) OR (title:\"operation avalanche\" AND year:2016) OR (title:\"blackberry\" AND year:2023 AND (movie OR film OR \"jay baruchel\" OR \"matt johnson\" OR \"glenn howerton\")))",
+   "minViews": 0,
+   "minLen": 60,
+   "slot": 30,
+   "must": "ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry",
+   "fav": true
+  },
+  {
    "n": 2,
    "k": "cn",
    "name": "Cartoon Network",
@@ -657,28 +671,14 @@
   {
    "n": 60,
    "k": "animecom",
-   "name": "Anime Comedy & Sports",
-   "fx": "Anime Chaos Cafe",
+   "name": "Anime on TV: Dubs & Broadcasts",
+   "fx": "Dubbed Dread",
    "group": "Anime & Japan",
-   "desc": "Ranma, Slayers, Inuyasha, Slam Dunk and slice-of-life.",
-   "q": "(\"ranma\" OR \"slayers\" OR \"inuyasha\" OR \"slam dunk\" OR \"azumanga\" OR \"k-on\" OR \"lucky star\" OR \"haruhi\" OR \"initial d\" OR \"prince of tennis\" OR \"urusei yatsura\" OR \"hajime no ippo\" OR \"yu yu hakusho\" OR \"kenichi\" OR \"great teacher onizuka\" OR \"gto\") AND $VHS"
+   "desc": "Anime as it aired on American TV: 4Kids, Fox Box, Toonami, Cartoon Network and Kids WB dubs.",
+   "q": "(\"4kids\" OR \"fox box\" OR \"foxbox\" OR \"kids wb\" OR \"toonami\" OR \"yu-gi-oh\" OR \"dragon ball\" OR \"digimon\" OR \"sonic x\" OR \"shaman king\" OR \"one piece\" OR \"tokyo mew mew\" OR \"mew mew power\" OR \"cyborg 009\" OR \"medabots\" OR \"beyblade\") AND $VHS"
   },
   {
    "n": 70,
-   "k": "ntbts",
-   "name": "Nirvanna the Band the Show",
-   "fx": "Nirvanna the Band the Frank Show",
-   "group": "Classic TV",
-   "desc": "Nirvanna the Band the Show, plus Matt Johnson's films: The Dirties, Operation Avalanche and BlackBerry.",
-   "q": "(identifier:ntbts* OR identifier:nirvanna* OR identifier:nirvana-the-band* OR title:\"nirvanna the band\" OR title:\"nirvana the band\" OR identifier:matt-and-jay* OR identifier:no-apologies-nirvanna* OR identifier:the-dirties* OR identifier:operation-avalanche* OR (title:\"the dirties\" AND year:2013) OR (title:\"operation avalanche\" AND year:2016) OR (title:\"blackberry\" AND year:2023 AND (movie OR film OR \"jay baruchel\" OR \"matt johnson\" OR \"glenn howerton\")))",
-   "minViews": 0,
-   "minLen": 60,
-   "slot": 30,
-   "must": "ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry",
-   "fav": true
-  },
-  {
-   "n": 71,
    "k": "med",
    "name": "Medical TV",
    "fx": "Surgery Frank",
@@ -690,7 +690,7 @@
    "cap": 1.25
   },
   {
-   "n": 72,
+   "n": 71,
    "k": "soap",
    "name": "Soap Operas",
    "fx": "Soap Scum",
@@ -699,7 +699,7 @@
    "q": "(\"general hospital\" OR \"days of our lives\" OR \"all my children\" OR \"one life to live\" OR \"guiding light\" OR \"young and the restless\" OR \"as the world turns\" OR \"dark shadows\" OR \"santa barbara\" OR \"soap opera\" OR \"bold and the beautiful\" OR \"another world\") AND $VHS"
   },
   {
-   "n": 73,
+   "n": 72,
    "k": "sitcom",
    "name": "TV Land & Classic TV",
    "fx": "TV Landfill",
@@ -711,7 +711,7 @@
    "cap": 3
   },
   {
-   "n": 74,
+   "n": 73,
    "k": "late",
    "name": "Late Night & Talk Shows",
    "fx": "Late Night Frank",
@@ -723,7 +723,7 @@
    "cap": 1.75
   },
   {
-   "n": 75,
+   "n": 74,
    "k": "prize",
    "name": "Game Show Network",
    "fx": "Game Show Network (Evil Edition)",
@@ -735,7 +735,7 @@
    "cap": 1.5
   },
   {
-   "n": 76,
+   "n": 75,
    "k": "comedy",
    "name": "Comedy & Variety",
    "fx": "Comedy Cemetery",

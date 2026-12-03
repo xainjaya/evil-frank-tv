@@ -1,4 +1,4 @@
-# Ch 15 CBBC & CITV (cbbc): 456 tapes
+# Ch 16 CBBC & CITV (cbbc): 457 tapes
 # [flags] views | length | archive id | title
 [LONG] 699141 | 4h15 | 11May2017 | Steve Rimmer
 [SERIES] 78057 | 2h12 | pingu-the-complete-series-1-and-2-original-audio-version | Pingu - The Complete Series 1 & 2 (Original audio version)
@@ -10,6 +10,7 @@
 [SERIES] 8761 | 2h15 | pingu-the-complete-series-3-1995-96 | Pingu: The Complete Series 3 (1995-96)
 [SERIES] 8586 | 1h06 | spots-musical-adventures-the-complete-collection-2000 | Spot's Musical Adventures - The Complete Collection (2000)
 6602 | 4m | DreamStreetBestOfDreamStreet1999 | Dream Street - Best Of Dream Street (1999)
+[LONG] 5710 | 3h22 | grange-hill-series-1 | Grange Hill Series 1 (Uncut)
 [SERIES,LONG] 5141 | 4h11 | engie-benjy-the-complete-series-1-4-2002-04 | Engie Benjy: The Complete Series 1-4 (2002-04)
 [LONG] 4964 | 6h08 | 200103-bbc2-teletubbies-tweenies | [2001-03] Teletubbies - Tweenies [BBC 2] [Teletext Included]
 [SERIES] 4764 | 1h01 | funnybones-the-complete-collection-1992 | Funnybones - The Complete Collection (1992)
@@ -24,21 +25,29 @@
 [SERIES] 3612 | 1h27 | the-greatest-bbc-childrens-video-ever-1995-full-vhs | The Greatest BBC Children's Video Ever! (1995, Full VHS)
 [SERIES,LONG] 3476 | 6h06 | simon-and-the-witch-1987-88 | Simon and the Witch (1987 - 88) Complete Series
 [SERIES] 3420 | 1h26 | CitvTellyTots2CompleteVHS2002 | CITV: Tellytots 2 (2002 VHS)
+[LONG] 3186 | 7h34 | grange-hill-season-4-s-04-e-09-episode-9 | Grange Hill Series 4 (Uncut)
+[LONG] 3072 | 7h11 | grange-hill-series-2 | Grange Hill Series 2 (Uncut)
+[LONG] 3029 | 8h06 | grange-hill-series-11 | Grange Hill Series 11 (uncut)
 [LONG] 3010 | 10h03 | cbbc-choice-volume-1-custom-vhs-bbc-1999 | My Custom VHS Tapes
 [SERIES] 3007 | 1h46 | teletubbies-vol.-11-greek-dubbed-vhs-modern-times-sa | Teletubbies - Vol. 12 (Modern Times S.A. - Greek-dubbed VHS)
+[LONG] 2986 | 5h58 | grange-hill-series-3 | Grange Hill Series 3 (Uncut)
 [SERIES] 2854 | 2h07 | the-shoe-people-the-complete-collection-1987 | The Shoe People: The Complete Collection (1987)
 2784 | 1h37 | cbbc-and-bbc-schoold-1999-1-1-1-1-1-1-1-1 | BBC 2: CBBC and BBC Schools (1999)
 [SERIES] 2707 | 1h02 | captain-scarlet-the-indestructible-vhs-uk-2001-carlton-version | Captain Scarlet The Indestructible (2001 UK VHS)
 [LONG] 2648 | 3h42 | tots-video-collection | Tots Video (Collection)
 [SERIES,LONG] 2588 | 14h59 | captain-scarlet-the-mysterons-vol.-06-2001-uk-vhs_202403 | Captain Scarlet And The Mysterons Complete Volume 1 To 9 Boxset (2001 UK VHS)
 [LONG] 2349 | 9h23 | victorandhugobunglersincrime | Victor & Hugo: Bunglers in Crime - ALL 30 EPISODES!
+[LONG] 2281 | 7h22 | grange-hill-series-6 | Grange Hill Series 6 (Uncut)
 [SERIES] 2274 | 42m | thepuppysnewadventuresakathepuppysfurtheradventuresandmoominfromcbbcin19982episodes | 1998 Moomin and Puppy Tape #1
 2267 | 9m | youtube-_E9Uw1jOLcI | Youtube: _E9Uw1jOLcI - Dream Street - Glow For It!
 [LONG] 2264 | 4h25 | chris-cross-1993-94 | Chris Cross (1993-94) rare UK comedy series ft Rachel Blanchard
 [SERIES] 2259 | 1h46 | captain-scarlet-the-mysterons-vol.-01-1967-vhs-uk-2001-carlton-version | Captain Scarlet & The Mysterons Vol. 01 (2001 UK VHS)
 [LONG] 2234 | 5h02 | citv-and-cbbc-collection-1997 | CITV and CBBC Collection (1997)
+[LONG] 2199 | 9h38 | grange-hill-series-9 | Grange Hill Series 9 (Uncut)
+[LONG] 2175 | 8h04 | grange-hill-series-12 | Grange Hill Series 12 (Uncut)
 2074 | 12m | fireman-sam-safe-with-sam-s4c-video-classics-vhsrip | Fireman Sam: Safe with Sam (S4C Video Classics - VHSrip)
 [LONG] 2031 | 32h45 | smtv-vhs-dumps | SMTV Live VHS Dumps
+[LONG] 2019 | 9h12 | grange-hill-series-10 | Grange Hill Series 10 (Uncut)
 2013 | 55m | TotsTVBedtimeStories1999VHS | Tots TV Bedtime Stories ( 1999 VHS)
 [LONG] 1991 | 9h51 | jungle-run-game-show | Jungle Run (British Game Show)
 [LONG] 1971 | 4h01 | zzzap-the-complete-volumes-1-5-1996-99-contender-and-bonkers-vhsrips | Zzzap! - The Complete Volumes 1-5 (1996-99, Contender and Bonkers - VHSrips)
@@ -46,10 +55,14 @@
 [SERIES,LONG] 1749 | 4h56 | brum-the-complete-series-1-2-1991-94_202509 | Brum: The Complete Series 1 & 2 (1991-94)
 1747 | 59m | themagichousemovingpicturesandotherstoriesvhs1994 | The Magic House Moving Pictures And Other Stories [ VHS] [ 1994]
 [SERIES] 1697 | 31m | hole-in-the-wall-.-s-2-e-3-cbbc | Hole in the Wall - S02E03 - 10th October 2009
+[LONG] 1690 | 7h27 | grange-hill-series-7 | Grange Hill Series 7 (Uncut)
 [SERIES] 1671 | 1h08 | bbc-children-in-need-party-for-pudsey-1997-full-vhs | BBC Children in Need: Party For Pudsey (1997, Full VHS)
 [LONG] 1665 | 9h44 | Grange-Hill.Series.1-10 | Grange Hill. 1978 - 1987
+[LONG] 1660 | 8h06 | grange-hill-series-13 | Grange Hill Series 13 (Uncut)
+[LONG] 1619 | 8h03 | grange-hill-series-14 | Grange Hill Series 14 (Uncut)
 1611 | 19m | videoplayback_20181113 | CBBC 2001
 [SERIES,LONG] 1596 | 3h10 | bertha-the-complete-series-1985-86 | Bertha: The Complete Series (1985-86)
+[LONG] 1589 | 7h48 | grange-hill-series-8 | Grange Hill Series 8 (Uncut)
 [SERIES,LONG] 1589 | 3h06 | the-complete-ivor-the-engine-2000-full-vhs | The Complete Ivor the Engine (2000, Full VHS)
 [SERIES] 1537 | 1h23 | jackanory-the-complete-collection-2006 | Jackanory: The Complete Collection (2006)
 [SERIES] 1532 | 1h02 | bbc-toybox-3-1998-full-vhs | BBC Toybox 3 (1998, Full VHS)
@@ -59,6 +72,7 @@
 1494 | 58m | bbc-education-words-and-pictures-alphabet-fun-time-1994 | Words and Pictures: Alphabet Fun Time (1994)
 [SERIES] 1489 | 57m | bbc-childrens-sensational-summer-fun-1996-full-vhs | BBC Children's Sensational Summer Fun (1996, Full VHS)
 1422 | 2h11 | the_telebugs_partially_complete_series | The Telebugs (1986-1987) [Animated British Series]
+[LONG] 1417 | 7h24 | grange-hill-series-5 | Grange Hill Series 5 (Uncut)
 [SERIES] 1393 | 54m | rosiejimspring | Rosie and Jim: Spring Cleaning (1998 VHS)
 [SERIES] 1392 | 1h00 | rosie-and-jim-soapy-duck-and-other-stories-vhs | Rosie And Jim - Soapy Duck and Other Stories (1996 VHS)
 [SERIES] 1384 | 2h10 | angelmouse-e-15.-the-rainy-day | Angelmouse: The Complete Series (1999-2000)
@@ -98,10 +112,12 @@
 [SERIES] 974 | 43m | thepuppysnewadventuresakathepuppysfurtheradventuresandmoominfromcbbcin19982episodes3 | 1998 Moomin and Puppy Tape #3
 [SERIES] 968 | 1h26 | citv-favourites-for-over-5s-uk-vhs-1999 | CITV Favourites For Over 5's UK VHS (1999)
 [SERIES] 936 | 41m | sootycofun | Sooty & Co - World of Fun & Clocks Galore (1994 VHS)
+[SERIES,LONG] 888 | 4h00 | serious-desert-episode-1-480p-30fps-h-264-128kbit-aac | Serious Desert 2003 All Episodes
 880 | 1h11 | mr.-blobby-the-video-1993 | Mr Blobby (1993)
 [LONG] 878 | 4h09 | collection-of-childrens-programmes-from-cbbc-and-citv-1992-1993 | Collection Of Children's Programmes From CBBC And CITV 1992 1993
 [SERIES] 872 | 2h07 | pingu-pingu-forever-2003-full-vhs | Pingu: Pingu Forever! (2003, Full VHS)
 [SERIES] 860 | 1h37 | early-2000s-british-television-5-citv-bbc-two-nostalgic-adverts-music-videos-more-pal-vhs | Early 2000s British Television #5 (CITV, BBC Two, nostalgic adverts, music videos & more!)
+860 | 11m | sitting-ducks-season-1-episode-1-a-running-duck-uk-tv-airing-citv-2002 | Sitting Ducks - Season 1, Episode 1A: Running Duck (UK TV Airing 14:9) CITV (2002)
 852 | 2h03 | s-01-e-07-meg-at-the-circus | Meg and Mog - Full TV series (2003)
 [SERIES,LONG] 847 | 3h11 | little-miss-and-mr.-men-the-complete-series-1983_20260416 | Little Miss and Mr. Men: The Complete Series (1983)
 844 | 2h05 | timbuctoo-the-complete-tv-series-1998-99 | Timbuctoo: The Complete TV Series (1998-99)
@@ -132,9 +148,10 @@
 [SERIES] 654 | 40m | 90stvintros_united_kingdom_citv | 90s TV Show Intro Collection: United Kingdom, CITV
 653 | 38m | tots-tv-snowy-adventure | Tots TV: Snowy Adventure
 642 | 30m | tv-ark-1984-the-lenny-henry-show-s-01-e-01 | THE LENNY HENRY SHOW S01E01 (BBC ONE - 4th September 1984)
+639 | 1h44 | the-magic-roundabout-nigel-planer-redub | The Magic Roundabout: 20-Episode Collection (Nigel Planer redub)
 [LONG] 621 | 4h36 | horrid-henry-season-1-VHS-Rips | Horrid Henry Series 1 VHS Rips
 [SERIES] 618 | 50m | title-01_20250916 | Maisy: Fun in the Sun (2006 UK DVD)
-[SERIES] 614 | 53m | teletubbies-vol.-12-2002-full-vhs-greek-dub | Teletubbies: Vol. 12 (2002, Full VHS) (Greek dub)
+[JUNK,SERIES] 614 | 53m | teletubbies-vol.-12-2002-full-vhs-greek-dub | Teletubbies: Vol. 12 (2002, Full VHS) (Greek dub)
 [SERIES] 602 | 12m | atomic.-betty.-mission.-earth.-ci-tv.-16.5.12 | Atomic Betty Misson Earth - S03E32 - 2008 (CITV Channel May 2012 repeat)
 [LONG] 589 | 5h44 | the-story-of-tracy-beaker-series-1_20250106_1714 | The Story Of Tracy Beaker Series 1
 [SERIES] 585 | 41m | pingu-2-building-igloos-1992-full-vhs | Pingu 2: Building Igloos (1992, Full VHS)
@@ -142,6 +159,7 @@
 [SERIES] 581 | 46m | pingu-1-a-barrel-of-fun-1991-full-vhs | Pingu: A Barrel of Fun (1991, Full VHS)
 577 | 26m | pingu-the-first-5-episodes-from-series-3-original-titles-included | Pingu: The First 5 Episodes from Series 3 (Original titles included)
 [SERIES] 566 | 43m | rainbowbunglesbirthday | Rainbow - Bungle's Birthday and Other Stories (1994 VHS)
+[SERIES,LONG] 565 | 9h50 | ThreeDeliveryInWidescreenV2 | Three Delivery: The Complete Series (in Widescreen) [English + French] (v2)
 557 | 1h09 | blobbyvision-1994 | BlobbyVision (1994)
 556 | 51m | tots-tv-big-treasure-adventure | Tots TV: Big Treasure Adventure
 [SERIES] 554 | 1h01 | williams-wish-wellingtons-william-and-barksure-1995-bbc-video-vhsrip_202602 | William's Wish Wellingtons: William and Barksure (1995, Full VHS)
@@ -167,10 +185,12 @@
 [SERIES] 456 | 1h12 | dragon-flyz-dragon-dawn-2-other-stories-1996-uk-vhs | Dragon Flyz - Dragon Dawn & 2 Other Stories (1996 UK VHS)
 450 | 1h30 | 20010330-1005-bbc2-teletubbies-tweenies-daytime-on-two | [2001-03-30 10-05] Teletubbies - Tweenies - Daytime On Two [BBC 2] [Teletext Included]
 449 | 1h04 | teletubbies-nursery-rhymes-1998-full-vhs | Teletubbies: Nursery Rhymes (1998)
+[LONG] 441 | 8h50 | my-goldfish-is-evil-ep-10-18 | My Goldfish Is Evil citv uk episode tv recordings collection
 432 | 1h06 | teletubbies-happy-christmas-from-the-teletubbies-1998-full-vhs | Teletubbies: Happy Christmas from the Teletubbies (1998)
 430 | 43m | boom-town | Doctor Who - S01E11 - Boom Town - 4th June 2005 (BBC Three repeat)
 [SERIES] 428 | 57m | el-nombre-el-nombre-to-the-rescue-2001-bbc-video-vhsrip_202510 | El Nombre: El Nombre to the Rescue (2001, Full VHS)
 426 | 22m | citv-engie-benjy-the-big-sleep-flying-high | CITV: Engie Benjy - The Big Sleep/Flying High
+[JUNK] 425 | 11m | sitting-ducks-season-1-episode-1-b-duck-naked-uk-tv-airing-citv-2002 | Sitting Ducks - Season 1, Episode 1B: Duck Naked (UK TV Airing 14:9) CITV (2002)
 [LONG] 423 | 3h05 | the-saturday-show-january-2003-cbbc-one-2003 | The Saturday Show January 2003 (CBBC One 2003)
 [SERIES] 422 | 17m | blue-peter-makes-a-thunderbirds-tracy-island-1993-uk-vhs | Blue Peter Makes A Thunderbirds Tracy Island (1993 UK VHS)
 422 | 24m | citv-engie-benjy-the-night-flight-lost-horizon | CITV: Engie Benjy - The Night Flight/Lost Horizon
@@ -187,28 +207,34 @@
 [SERIES] 406 | 51m | brum-soccer-hero | Brum: Soccer Hero and other stories (2004 UK DVD)
 [SERIES] 404 | 1h07 | 02.-mopatops-shop-grand-opening | Mopatop's Shop: Grand Opening (2005 UK DVD)
 396 | 23m | citv-engie-benjy-nightline-bad-hand-day | CITV: Engie Benjy - Nightline/Bad Hand Day
+395 | 4m | bad-influence-season-4-episode-11-shoshinkai-feature | Bad Influence Season 4 Episode 11 Shoshinkai 1995 Feature
 [SERIES] 395 | 2h09 | project-1_202510 | Teletubbies: Musical Rhyme Time! (2008 UK DVD)
 393 | 59m | art-attack-lets-party-1996-pal-vhs | Art Attack Let's Party! (1996) (PAL VHS)
 387 | 20m | citv-engie-benjy-a-horn-for-spaceship-traffic-trouble | CITV: Engie Benjy - A Horn For Spaceship/Traffic Trouble (Part Recorded)
+[LONG] 384 | 3h04 | smart-and-art-attack-with-bitsa-and-a-complete-episode-of-fireman-sam-90s | Smart And Art Attack With Bitsa And A Complete Episode Of Fireman Sam (90s)
 [SERIES] 378 | 1h26 | 02.-ci-tv-favourites-for-over-5s-1999-bonkers-vhsrip | CiTV Favourites for Over 5's (1999, Full VHS)
 [SERIES] 376 | 1h04 | sooty-speedy-sweep-other-stories-1996-full-vhs | Sooty: Speedy Sweep & Other Stories (1996, Full VHS)
 [LONG] 373 | 3h08 | november-1994-the-childrens-channel-tcc-and-citv-programmes | November 1994 The Children's Channel ( TCC) and CITV programmes
 [SERIES] 373 | 50m | the-great-noddy-video-1995-full-vhs | The Great Noddy Video (1995, Full VHS)
 [LONG] 370 | 3h04 | schools-and-childrens-programmes-including-art-attack-90s | Schools And Children's Programmes Including Art Attack (90s)
+366 | 7m | citv-fingertips-episode-part-recorded | CITV: Fingertips Episode (Part Recorded)
 [LONG] 365 | 3h05 | august-1997-cbbc-and-citv-yorkshire-tv-mix-of-shows | CITV, CBBC, BBC Two and ITV (Yorkshire) - August 1997
 364 | 11m | thomas-and-the-guard-thomas-goes-fishing-original-1984-citv-airing. | Thomas and the Guard/Thomas Goes Fishing (Original Broadcast; Nov. 13th 1984)
 [LONG] 362 | 3h04 | march-1999-and-october-programmes-from-1998-cbbc-bbc-one-neighbours-etc | March 1999 and October programmes from 1998 CBBC, BBC One, Neighbours etc
 358 | 10m | rotten-ralph-elementary-my-dear-ralph-icelandic | Rotten Ralph: Elementary, My Dear Ralph (Found Lost Media - Icelandic)
+[LONG] 357 | 3h15 | episode-2_202310 | Wolf It! Season 1
 [SERIES] 355 | 45m | sootys-amazing-adventures-things-that-go-mc-squeak-in-the-night-1999-channel-5-vhsrip_202510 | Sooty's Amazing Adventures: Things That Go McSqueak in the Night (1999, Full VHS)
 [SERIES] 350 | 51m | oakie-doke-1996-bbc-video-vhsrip_202510 | Oakie Doke (1996, Full VHS)
 [LONG] 349 | 3h04 | october-and-december-2001-programmes-from-cbbc-tweenies-teletubbies-and-much-more | October and December 2001 programmes from CBBC Tweenies, Teletubbies and much more
 344 | 5m | tng-original-1984-broadcast-remake | Thomas and Gordon (S1E1) Original 1984 airing remake
+343 | 15m | timekeepers-first-episode | Timekeepers of the Millennium, lost CITV show never released on home media
 335 | 14m | bbc-licensing-character-building-1995 | BBC Licensing: Character Building (1995)
 334 | 1h04 | teletubbies-musical-playtime-1999-full-vhs | Teletubbies: Musical Playtime (1999)
 333 | 30m | mr.-men-the-great-alphabet-hunt-1992 | Mr. Men: The Great Alphabet Hunt (1992)
 [LONG] 330 | 3h05 | citv-thursday-30th-april-1998 | CITV from Thursday 30th April 1998
 [SERIES] 328 | 1h05 | teddy-trucks-the-complete-collection-1994_202507 | Teddy Trucks: The Complete Collection (1994)
 [SERIES] 327 | 1h39 | sooty-heights-to-share-is-to-care-and-other-stories-2001-uk-vhs | Sooty Heights - To Share Is To Care And Other Stories (2001 UK VHS)
+325 | 6m | CBBC_20101110_2882930 | KIKORIKI - BANK.mpg
 323 | 1h01 | tv-ark-2018-blue-peter-60-16.10.18 | BLUE PETER S2018E43 (BBC ONE - 16th October 2018)
 321 | 11m | troublesome-trucks-james-gets-the-express-original-1984-citv-airing. | Troublesome Trucks & James and the Express (Original Broadcast;Nov. 6th 1984).
 [SERIES] 317 | 1h38 | ci-tv-telly-tots-vol.-1-2001-nippers-vhsrip | CiTV Telly Tots (2001, Full VHS)
@@ -231,6 +257,7 @@
 [LONG] 281 | 4h34 | 1995-childrens-programmes-from-november-and-december-plus-shows-etc-may-1996-and-september-1997 | CITV from November and December 1995 plus shows etc May 1996 and September 1997
 280 | 27m | pingus-treat-sized-video-2025 | Pingu's Treat-Sized Video (2025)
 279 | 1h00 | news-1982-10-05-itv | CITV 10pm News, October 5, 1982
+273 | 6m | CBBC_20140411_0599573 | Kikoriki - butterfly
 [SERIES] 272 | 55m | fireman_sam_let_it_snow | Fireman Sam: Let it Snow (2005 UK DVD)
 [LONG] 272 | 3h09 | retro-programmes-from-tiny-living-and-old-citv-from-1998 | Retro programmes from Tiny Living and Old CITV from 1998
 269 | 9m | citv-art-attack-11-10-2008 | Art Attack Mini Makes - 2003 (CITV Channel 2008 repeat)
@@ -239,10 +266,13 @@
 [SERIES] 265 | 1h00 | bbc-schools-numbertime-1994-full-vhs | Numbertime (1994, Full VHS)
 [LONG] 264 | 3h06 | childhood-classics-hammads-favourite-shows-from-april-1998 | Childhood classics Hammad’s favourite shows from April 1998
 [SERIES] 263 | 2h08 | rosie-ruff-in-puppydog-tales-the-complete-series-1992 | Rosie & Ruff in Puppydog Tales: The Complete Series (1992)
+262 | 6m | cbbc_20071102_2773783 | KIKORIKI - NO MORE.mpg
+262 | 23m | rescue-robots-episode-13-crashed-plane | Rescue Robots Episode 13 Crashed Plane
 [SERIES] 261 | 34m | tales-of-aesop-volume-two-1990-full-vhs | Tales of Aesop: Volume Two (1990, Full VHS)
 257 | 24m | citv-engie-benjy-big-rigs-big-mess-the-big-kite | CITV: Engie Benjy - Big Rig's Big Mess/The Big Kite
 [SERIES] 255 | 37m | penny-crayon-1994-hallmark-vhsrip_202602 | Penny Crayon (1994, Full VHS)
 [LONG] 254 | 3h03 | childhood-classics-hammads-favourite-shows-from-june-and-july-1996 | Childhood classics Hammad’s favourite shows from June and July 1996
+250 | 6m | CBBC_20140430_7142639 | Kikoriki - Hospital
 [SERIES] 244 | 1h07 | tales-of-aesop-1990-childrens-bbc | Tales of Aesop: The Complete Series (1990)
 241 | 28m | cbbc-the-slammer-s-01-e-04 | CBBC The Slammer S01E04
 [SERIES,LONG] 238 | 4h16 | 12.-chuckle-vision-d.-i.-y. | ChuckleVision: The Complete Series 1 (2016 UK DVD)
@@ -293,30 +323,37 @@
 [SERIES,LONG] 168 | 3h17 | camberwick-green-ep-001-peter-the-postman-1966 | Camberwick Green (1966) (The Complete Series)
 167 | 31m | march-1999-and-october-1998-bbc-one-and-cbbc-vhs-tape-part-6-of-12 | March 1999 and October 1998 BBC One and CBBC VHS tape
 167 | 43m | read-along-with-postman-pat-1994_202601 | Read Along with Postman Pat (1994)
+[LONG] 165 | 5h10 | big-kids-episode-1-2000 | Big Kids (2000 Children's TV series)
 [SERIES] 165 | 49m | title-01_20251029 | Roger and the Rottentrolls: Combat Without Contact (2002 UK DVD)
 164 | 5m | InTheShed | Steve's In The Shed - Cold
 [SERIES] 163 | 19m | powers-s-01-e-04-28th-january-2004-incomplete | Powers - S01E04 - 28th January 2004 (incomplete)
 [SERIES] 163 | 8m | rainbow-days-s-02-e-02-13th-january-1997 | Rainbow Days - S02E02 - 13th January 1997
 162 | 1h14 | thomas-friends-series-6-citv-airings_202601 | thomas-friends-series-6-citv-airings
 [SERIES] 159 | 1h58 | rosie-and-jim-sticky-honey-dvd | Rosie and Jim: Sticky Honey and other stories (2002 UK DVD)
+153 | 1h40 | episode-3_202402 | Wolf It! Season 3
 [SERIES] 153 | 56m | rotten-ralph-cat-astrophe-1999-bbc-video-vhsrip_202510 | Rotten Ralph: Cat-Astrophe! (1999, Full VHS)
 152 | 28m | postman-pats-abc-1990_202601 | Postman Pat's ABC (1990)
 151 | 9m | blips-ice-cream-maker | Blips - Ice Cream Maker
+150 | 12m | tots-tv-october-1994-episode-sleepy-day-1996-repeat | Tots TV Autumn 1994 episode Sleepy Day
 [SERIES] 149 | 59m | y-2mate.is-the-riddlers-mossop-the-hero-other-stories-uk-dvd-2002-oonc-0uyo-g-6-i-720p-1710144193 | The Riddlers, Mossop The Hero & Other Stories (UK DVD 2002)
 [LONG] 148 | 4h23 | citv-plus-cbbc-and-tiny-tcc-shows-1996-1997 | CITV plus CBBC and Tiny TCC shows from 1996-1997
 146 | 11m | merrie-melodies-cartoon-short-dog-pounded-citv-broadcast-1994 | Merrie Melodies cartoon short Dog pounded (CITV broadcast) 1994
 [SERIES] 146 | 14m | mortimer-and-arabel-s-02-e-13-14th-november-1994-cbbc-on-choice-repeat | Mortimer and Arabel - S02E13 - 14th November 1994 (CBBC on Choice repeat)
+146 | 24m | rescue-robots-episode-2-meltdown | Rescue Robots Episode 2 Meltdown
 [SERIES,LONG] 145 | 3h09 | trumpton-ep-01-the-bill-poster-1967 | Trumpton (1967) (The Complete Series)
 [SERIES] 144 | 44m | title-02_202601 | Tots TV: Birthday Surprise (2003 UK DVD)
 [SERIES] 142 | 1h13 | mr-blobby-1993-full-vhs | Mr Blobby (1993, Full VHS)
 [LONG] 141 | 3h05 | friday-19th-december-2003-christmas-programmes | Christmas programmes from Friday 19th December 2003 CITV and regular ITV programmes
 [LONG] 141 | 4h09 | hammads-childhood-favourites-2nd-3rd-and-5th-september-1997-childrens-bbc-plus-citv | Hammad's childhood favourites - 2nd, 3rd and 5th September 1997 Children's BBC plus CITV (
 [LONG] 140 | 4h47 | hammads-favourite-childhood-programmes-shows-recorded-on-the-2nd-3rd-and-5th-september-1997 | Autumn 1997 programmes recorded on the 2nd, 3rd and 5th September CITV and Children's BBC
+139 | 2h26 | episode-6_202401 | Wolf It! Season 2
 [SERIES] 139 | 43m | pinky-perky-co.-1990-full-vhs | Pinky & Perky & Co. (1990, Full VHS)
 138 | 29m | cbbc-the-slammer-s-01-e-01 | CBBC The Slammer S01E01
 137 | 29m | cbbc-the-slammer-s-01-e-09 | CBBC The Slammer S01E09
 137 | 7m | march-1999-and-october-1998-bbc-one-and-cbbc-vhs-tape-part-5-of-12 | March 1999 and October 1998 BBC One and CBBC VHS tape
+136 | 9m | rosie-jim-musical-instruments-1995-incomplete | Rosie & Jim - Series 3 Episode 6: Musical Instruments [Friday 10th February 1995] (INCOMPL
 135 | 7m | the-making-of-the-first-snow-of-winter-1998 | The Making Of 'The First Snow of Winter' (1998)
+134 | 10m | 09-december-2021-episode-1 | 09 December 2021 Episode 1
 [SERIES] 134 | 45m | teddybears-circus-and-other-stories-1999-vci-vhsrip_202510 | Teddybears: Circus and Other Stories (1999, Full VHS)
 [SERIES] 134 | 2h23 | title-01_20260106 | Engie Benjy: Fun and Adventures (2004 UK DVD)
 [SERIES] 133 | 59m | 03.-happy-birthday-sooty_202509 | The Sooty Show: Happy Birthday Sooty (2010 UK DVD)
@@ -327,15 +364,18 @@
 [LONG] 131 | 3h05 | hammads-favourite-childhood-programmes-from-tuesday-3rd-september-1996-tiny-tcc-and-citv | Hammad's favourite childhood programmes from Tuesday 3rd September 1996 Tiny TCC and CITV
 130 | 29m | cbbc-the-slammer-s-01-e-02 | CBBC The Slammer S01E02
 130 | 2h57 | tiny-tcc-citv-and-nickelodeon-programmes-from-april-1996 | Tiny TCC, CITV and Banana Sandwich from Nickelodeon: 24th 25th and 26th April 1996
+129 | 23m | rescue-robots-episode-9-unexploded-bomb | Rescue Robots Episode 9 Unexploded Bomb
 [LONG] 128 | 3h37 | june-1999-citv-cbbc-and-other-programmes-damaged-at-end-and-in-parts | June 1999 CITV, CBBC and other programmes (damaged) at end and in parts
 127 | 29m | cbbc-the-slammer-s-01-e-05 | CBBC The Slammer S01E05
 [SERIES] 127 | 41m | the-ratties-the-budgie-and-other-stories-1988-full-vhs | The Ratties: The Budgie and Other Stories (1988, Full VHS)
 126 | 28m | cbbc-the-slammer-s-01-e-14 | CBBC The Slammer S01E14
 [LONG] 124 | 3h03 | citv-programmes-from-june-and-july-1996-the-riddlers-wizadora-mollys-gang-old-bear-stories-and-more | CITV programmes from June and July 1996 The Riddlers, Wizadora, Molly's Gang, Old Bear Sto
+124 | 24m | rescue-robots-episode-6-mineshaft | Rescue Robots Episode 6 Mineshaft
 [LONG] 124 | 3h05 | thursday-11th-march-1999-cbbc-and-citv-programmes | Thursday 11th March 1999 CBBC and CITV programmes: Home Farm Twins, Short Change and Child
 [SERIES] 123 | 1h01 | sooty-co.-animal-magic-2000-full-vhs | Sooty & Co.: Animal Magic (2000, Full VHS)
 [LONG] 122 | 3h02 | childrens-summer-shows-june-and-july-1996 | Children's summer shows from June and July 1996
 [SERIES] 122 | 1h23 | jackanory-the-complete-series-2006 | Jackanory: The Complete Series (2006)
+121 | 1h20 | episode-3_20240315 | Wolf It! Season 4
 [LONG] 120 | 4h09 | july-september-and-october-2000-part-one | July, September and October 2000 Part One
 [SERIES] 120 | 45m | tots-tv-the-lighthouse-and-other-stories-1995-uk-vhs | Tots TV - The Lighthouse And Other Stories (1995 UK VHS)
 [SERIES] 118 | 1h29 | detn-e11-mowl-restoration-v2 | [NEW v3 Restoration] Don't Eat the Neighbours — E12 "Fox Comes to Stay" [Mowl's Restoratio
@@ -348,13 +388,16 @@
 111 | 29m | cbbc-the-slammer-s-01-e-08 | CBBC The Slammer S01E08
 [SERIES] 111 | 21m | detn-e7-mowl-restoration-v2 | Don't Eat the Neighbours — E7 "Lucy and Woodland Massive" [Mowl's Restoration v2.0]
 [SERIES] 111 | 22m | detn-e8-mowl-restoration-v2 | Don't Eat the Neighbours — E8 "Vote for Lucy" [Mowl's Restoration v2.0]
+110 | 23m | rescue-robots-episode-12-desert-research-station | Rescue Robots Episode 12 Desert Research Station
 108 | 29m | cbbc-the-slammer-s-01-e-10 | CBBC The Slammer S01E10
 108 | 30m | paddingtons-alphabet-treasure-hunt-1993 | Paddington's Alphabet Treasure Hunt (1993)
 108 | 11m | youtube-q4lb0gXOq4I | Mike Oldfield recording the Blue Peter theme (FULL VERSION) (25.1.79)
+106 | 23m | rec-tab-online-video-cutter.com | Rescue Robots Episode 11 Inferno
 105 | 8m | the-blobs-cheese-sweet-cheese | The Blobs - Cheese Sweet Cheese
 104 | 2h03 | thursday-3rd-and-friday-4th-october-1996-childhood-favourites-from-citv | Thursday 3rd and Friday 4th October 1996 childhood favourites from CITV
 [SERIES] 103 | 14m | butt-ugly-martians-special-edition-2001-just-entertainment-vhsrip-001_202510 | Butt-Ugly Martians: Special Edition (2001, Full VHS)
 103 | 15m | its-fun-to-learn-with-spot-spots-first-word-game-1994 | It's Fun to Learn with Spot: Spot's First Word Game (1994)
+103 | 23m | rescue-robots-episode-10-volcanic-reservoir-online-video-cutter.com | Rescue Robots Episode 10 Volcanic Reservoir
 102 | 30m | cbbc-the-slammer-s-01-e-11 | CBBC The Slammer S01E11
 [SERIES,LONG] 102 | 3h03 | dvd-video-recording-title-1-2_202607 | Hammad's childhood favourites - January and February 1996 CITV and much more
 101 | 1h21 | 92-squadron-50-years-down-the-line-vhs | 92 Squadron: 50 Years Down The Line VHS
@@ -363,6 +406,7 @@
 [SERIES] 101 | 45m | teddybears-the-garden-fair-and-other-stories-1999-full-vhs | Teddybears: The Garden Fair and Other Stories (1999, Full VHS)
 100 | 5m | logos-and-endcaps-from-citv-old-skool-weekend-january-2013 | Logos And Endcaps From CITV Old Skool Weekend (5/1/13 & 6/1/13)
 [LONG] 98 | 6h08 | citv-cbbc-gmtv-and-yorkshire-tv-programmes-from-november-december-1997 | CITV, CBBC, GMTV and Yorkshire TV programmes from November and December 1997
+98 | 23m | rescue-robots-episode-1-thunderstorm | Rescue Robots Episode 8 Thunderstorm
 98 | 6m | youtube-L59xEQsy2r4 | 1995 : BLUE PETER discovers the INTERNET | Retro Tech | BBC Archive
 [LONG] 97 | 3h03 | childrens-tv-pre-school-shows-1996-january-and-february-plus-channel-4-ytv-etc | Children's TV pre-school shows ( 1996) January and February plus Channel 4, YTV etc
 [LONG] 97 | 3h15 | hammads-favourite-childhood-shows-from-august-1997-citv-cbbc-and-yorkshire-tv | Yorkshire Television, CITV and Children's BBC shows August 1997
@@ -372,8 +416,10 @@
 [LONG] 95 | 3h03 | april-1996-bananas-in-pyjamas-and-tiny-tcc-pre-school-programmes | April 1996 Bananas In Pyjamas and Tiny TCC pre-school programmes
 [LONG] 95 | 3h48 | hammads-childhood-favourites-from-june-1998-citv-plus-programmes-recorded-in-the | Hammad's childhood favourites from June 1998 CITV plus programmes and adverts recorded in 
 [LONG] 95 | 4h48 | monday-30th-november-and-wednesday-2nd-december-1998-citv-cbbc-bbc-2-and-itv-programmes | Monday 30th November and Wednesday 2nd December 1998 CITV, CBBC, BBC2 and ITV programmes
+95 | 11m | teddy-et-annie-episode-6-quel-spectacle-french-dub | Teddy et Annie (The forgotten toys (TV series)) : épisode 6 Quel spectacle, en VF (French 
 [SERIES,LONG] 95 | 4h50 | the-new-adventures-of-the-shoe-people-the-complete-series-1992 | The New Adventures of The Shoe People: The Complete Series (1992)
 [LONG] 94 | 4h04 | august-1996-yorkshire-television-emmerdale-bbc-1-with-east-enders-and-channel-4- | August 1996 Yorkshire Television Emmerdale, BBC1 with EastEnders and Channel 4 with Brooks
+94 | 23m | rescue-robots-episode-14-military-robots | Rescue Robots Episode 14 Military Robots
 93 | 15m | its-fun-to-learn-with-spot-spots-alphabet-1990 | It's Fun to Learn with Spot: Spot's Alphabet (1990)
 92 | 2h16 | cbbc-one-and-party-at-the-palace-bbc-one-2002 | CBBC One And Party At The Palace (BBC One 2002)
 92 | 31m | march-1999-and-october-1998-bbc-one-and-cbbc-vhs-tape-part-8-of-12 | March 1999 and October 1998 BBC One and CBBC VHS tape
@@ -381,6 +427,7 @@
 [SERIES] 92 | 45m | tots-tv-the-runaway-horse-and-other-stories-1996-uk-vhs | Tots TV - The Runaway Horse And Other Stories (1996 UK VHS)
 [SERIES] 90 | 22m | httpsarchive.orgdetailsdetn-e15-mowl-restoration-v2 | Don't Eat the Neighbours — E15 "Dave Eats The Grass" [Mowl's Restoration v2.0]
 90 | 4m | march-1999-and-october-1998-bbc-one-and-cbbc-vhs-tape-part-12-of-12 | March 1999 and October 1998 BBC One and CBBC VHS tape
+90 | 6m | rosie-jim-series-5-episode-7-ducks-friday-21st-february-1997-incomplete | Rosie & Jim Series 5 Episode 7; Ducks [Friday 21st February 1997] [1998 re-airing] (INCOMP
 [SERIES] 89 | 50m | bothebuildersstdrip2009 | Bob the Builder: Scoop Saves the Day and other stories (2009 UK DVD)
 89 | 29m | cbbc-the-slammer-s-01-e-03 | CBBC The Slammer S01E03
 [SERIES] 89 | 50m | fireman-am-to-the-rescue-2003 | Fireman Sam: To the Rescue! (2005 UK VHS)
@@ -400,59 +447,13 @@
 81 | 20m | blue-peter-makes-a-thunderbirds-tracy-island-complete-vhs | Blue Peter Makes A Thunderbirds Tracy Island Complete VHS (My Version)
 81 | 15m | its-fun-to-learn-with-spot-spot-looks-at-opposites-1994 | It's Fun to Learn with Spot: Spot Looks at Opposites (1994)
 80 | 28m | cbbc-the-slammer-s-01-e-12 | CBBC The Slammer S01E12
+79 | 14m | 09-december-2021-episode-2 | 09 December 2021 Episode 2
+79 | 10m | citv-telly-tots-hilltop-hospital-s01-episode-17-a-perfect-wedding | CITV | Telly Tots: Hilltop Hospital - S01 Episode 17 (A Perfect Wedding)
 79 | 23m | kappatoo-1x-03-time-slime-and-the-tiswas | Kappatoo 1x 03 Time Slime And The Tiswas
 [SERIES] 76 | 21m | detn-e2-mowl-restoration | Don't Eat the Neighbours — E2 "Action Rabbit" [Mowl's Restoration]
 76 | 10m | finger-tips-christmas-special-december-2001-december-2003-repeat | Finger Tips - Christmas Special - December 2001 (December 2003 repeat)
 [SERIES,LONG] 76 | 4h13 | rottentrolls-complete-series-1-4 | Roger and the Rottentrolls: Complete Series 1-4
 [LONG] 74 | 9h14 | bear-behaving-badly-2007 | Bear Behaving Badly (2007)
+73 | 15m | timekeepers-episode-3 | Timekeepers of the Millennium, lost CITV show never released on home media - Episode 3
 72 | 13m | julia-jekyll-and-harriet-hyde-3x-05-best-girl | Julia Jekyll And Harriet Hyde 3x 05 Best Girl
 [SERIES] 72 | 45m | tots-tv-owl-and-other-stories-1993-uk-vhs | Tots TV - Owl and Other Stories (1993 UK VHS)
-[LONG] 70 | 5h02 | hammads-favourite-childhood-programmes-from-1996-1997-citv-cbbc-channel-4-bbc-1- | Hammad's favourite childhood programmes from 1996-1997
-67 | 8m | youtube-OfGJn3oI6sA | 1985: The WEATHER Goes ELECTRIC | Blue Peter | Retro Tech | BBC Archive
-[LONG] 66 | 3h43 | absolute-genius-super-tech-with-dick-and-dom | Absolute Genius Super Tech with Dick and Dom
-65 | 29m | adventureflorida | Adventure Florida
-64 | 27m | cbbcs-evacuation | CBBC's Evacuation
-[SERIES] 64 | 51m | deleting-15-august-dream-street-surprise-surprise-and-other-stories-uk-vhs-rip-1999-480p | Dream Street Surprise Surprise And Other Stories UK VHS
-64 | 14m | julia-jekyll-and-harriet-hyde-3x-04-astro-nuts | Julia Jekyll And Harriet Hyde 3x 04 Astro Nuts
-64 | 7m | you-can-do-magic-citv-2003-3 | You Can Do Magic - CITV - 2003 (3)
-63 | 13m | julia-jekyll-and-harriet-hyde-s-02-e-10-not-all-there | Julia Jekyll And Harriet Hyde S 02 E 10 Not All There
-62 | 14m | julia-jekyll-and-harriet-hyde-s-02-e-03-the-new-caretaker | Julia Jekyll And Harriet Hyde S 02 E 03 The New Caretaker
-[SERIES] 59 | 46m | art-attack-vol.-3-1997-vhs-480-p | Art Attack Vol. 3 ( 1997)
-59 | 2h53 | bbc-1-and-bbc-2-programmes-taped-in-the-bbc-north-west-and-granada-region-in-oct | BBC1 and BBC2 programmes taped in the BBC North West and Granada region in October, Novemb
-[LONG] 59 | 3h06 | hammads-favourite-childhood-programmes-from-april-1998-citv | Hammad's favourite childhood programmes from April 1998 CITV
-[SERIES] 59 | 46m | tots-tv-the-naughty-puppies-and-other-stories-1995-uk-vhs | Tots TV - The Naughty Puppies And Other Stories (1995 UK VHS)
-58 | 5m | bbc-one-continuity-1983-11-07-november-7th-1983-childrens-programmes-today | BBC One Continuity November 7th 1983
-58 | 5m | smtv-live-fart-attack | SMTV Live - Fart Attack - 2001 (ft. Neil Buchanan, Matt Hardy & Lita)
-[SERIES] 58 | 1h28 | title-02_20260913 | 64 Zoo Lane: The Story of Nelson the Elephant (2004 UK DVD)
-57 | 13m | julia-jekyll-and-harriet-hyde-3x-12-which-witch | Julia Jekyll And Harriet Hyde 3x 12 Which Witch
-57 | 11m | the-riddlers-tiddlup-at-tthe-wicket-1994 | The Riddlers Tiddlup at the Wicket (1994)
-56 | 14m | its-fun-to-learn-with-spot-spot-tells-the-time-1990 | It's Fun to Learn with Spot: Spot Tells the Time (1990)
-56 | 23m | kappatoo-1x-02-ravages-of-time | Kappatoo 1x 02 Ravages Of Time
-55 | 14m | julia-jekyll-and-harriet-hyde-s-02-e-05-i-spy | Julia Jekyll And Harriet Hyde S 02 E 05 I Spy
-54 | 5m | ajyal-1-hello-ajyal-original-vhs-version-hq-restored_202403 | Ajyal - 1 - Hello Ajyal (Original VHS version - HQ - Restored)ajyal-1-hello-ajyal-original
-[SERIES] 54 | 1h06 | horrid-henry-season-1-citv-vhs-version-480p | Horrid Henry Season 1 CITV VHS Rips Version
-53 | 15m | its-fun-to-learn-with-spot-spot-learns-to-count-1990 | It's Fun to Learn with Spot: Spot Learns to Count (1990)
-52 | 13m | its-fun-to-learn-with-spot-spots-busy-year-1990 | It's Fun to Learn with Spot: Spot's Busy Year (1990)
-51 | 23m | blue-peter-24th-march-2000-damaged | Blue Peter - 24th March 2000 (damaged)
-[SERIES] 50 | 49m | feral-tv-feral-peril-1996-vhs | Feral TV Feral Peril (1996 VHS)
-49 | 13m | julia-jekyll-and-harriet-hyde-s-02-e-08-granny-jekyll | Julia Jekyll And Harriet Hyde S 02 E 08 Granny Jekyll
-[SERIES] 48 | 1h06 | detn-uke11-mowlrestoration | [NEW v3 RESTORATION] Don't Eat the Neighbours — E11 "Terrapin's Hot Date" [Mowl's Restorat
-46 | 13m | julia-jekyll-and-harriet-hyde-s-02-e-15-a-rocket-christmas | Julia Jekyll And Harriet Hyde S 02 E 15 A Rocket Christmas
-44 | 14m | julia-jekyll-and-harriet-hyde-3x-14-mrs-rocket-and-the-mermaid-potion | Julia Jekyll And Harriet Hyde 3x 14 Mrs Rocket And The Mermaid Potion
-[SERIES] 43 | 1h01 | art-attack-top-20-1997-uk-vhs | Art Attack Top 20 (1997 UK VHS)
-[SERIES] 43 | 46m | art-attack-vol.-3-1997-aus-vhs | Art Attack Vol. 3 ( 1997 AUS VHS)
-43 | 13m | julia-jekyll-and-harriet-hyde-3x-10-with-a-smile-and-a-song | Julia Jekyll And Harriet Hyde 3x 10 With A Smile And A Song
-43 | 14m | julia-jekyll-and-harriet-hyde-s-02-e-02-the-magic-cabinet-of-mr-rocket | Julia Jekyll And Harriet Hyde S 02 E 02 The Magic Cabinet Of Mr Rocket
-43 | 14m | julia-jekyll-and-harriet-hyde-s-02-e-07-the-big-prize | Julia Jekyll And Harriet Hyde S 02 E 07 The Big Prize
-42 | 13m | julia-jekyll-and-harriet-hyde-3x-06-im-henry-viii-i-am | Julia Jekyll And Harriet Hyde 3x 06 I'm Henry VIII I Am
-41 | 24m | kappatoo-1x-05-time-fuse | Kappatoo 1x 05 Time Fuse
-40 | 13m | julia-jekyll-and-harriet-hyde-3x-03-julias-birthday | Julia Jekyll And Harriet Hyde 3x 03 Julias Birthday
-40 | 14m | julia-jekyll-and-harriet-hyde-s-02-e-06-young-musician-of-the-century | Julia Jekyll And Harriet Hyde S 02 E 06 Young Musician Of The Century
-39 | 13m | julia-jekyll-and-harriet-hyde-3x-13-fangs | Julia Jekyll And Harriet Hyde 3x 13 Fangs
-39 | 14m | julia-jekyll-and-harriet-hyde-s-02-e-14-famed | Julia Jekyll And Harriet Hyde S 02 E 14 Famed
-38 | 13m | julia-jekyll-and-harriet-hyde-s-02-e-01-little-mrs-rocket | Julia Jekyll And Harriet Hyde S 02 E 01 Little Mrs Rocket
-[SERIES] 37 | 46m | art-attack-vol.-3-1997-vhs-480-p_202610 | Art Attack Volume 3
-37 | 1h08 | tales-from-st.-tiggywinkles-vhs-1994 | Tales from St. Tiggywinkles VHS (1994)
-36 | 13m | julia-jekyll-and-harriet-hyde-3x-08-dear-aunt-aggie | Julia Jekyll And Harriet Hyde 3x 08 Dear Aunt Aggie
-35 | 13m | julia-jekyll-and-harriet-hyde-3x-02-tiddles | Julia Jekyll And Harriet Hyde 3x 02 Tiddles
-35 | 24m | kappatoo-1x-07-out-of-time | Kappatoo 1x 07 Out Of Time

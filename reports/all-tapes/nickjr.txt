@@ -1,4 +1,4 @@
-# Ch 5 Nick Jr. (nickjr): 430 tapes
+# Ch 6 Nick Jr. (nickjr): 442 tapes
 # [flags] views | length | archive id | title
 [LONG] 223705 | 27h33 | img-4382 | Nick Jr. Tapes/Nick Jr. Shows
 [SERIES] 169815 | 54m | StoryTime_201902 | Full VHS Tape: Blue's Clues: Story Time [1998]
@@ -90,8 +90,10 @@
 [SERIES] 4807 | 1h01 | blues-first-holiday | Blue's Clues: Blue's First Holiday (2003 VHS)
 [SERIES] 4794 | 2h34 | 20231108_202311 | Thomas & Friends: The US Nick Jr. Collection - Seasons 19-21 (2017-2018) WiP
 [SERIES] 4778 | 1h00 | blues-clues-bluestock-2004-vhs | Blue's Clues: Bluestock (2004 VHS)
+[SERIES] 4554 | 56m | telling-time-with-blue-2002-vhs_202604 | Blue's Clues: Telling Time with Blue (2002 VHS)
 4309 | 36m | vintage-vhs-maurice-sendaks-little-bear-family-tales-and-interview-with-maurice-sendak | [Vintage VHS] Maurice Sendak's Little Bear: Goodnight Little Bear
 4184 | 29m | www-widgets-wild-ride-2-6-2008-noggin-movie-5-full | Wow! Wow! Wubbzy!: Widget's Wild Ride (February 6, 2008, Noggin)
+[SERIES] 4147 | 1h00 | blues-clues-the-100th-episode-celebration-2003-vhs | Blue's Clues: 100th Episode Celebration (2003 VHS)
 [SERIES] 4087 | 54m | blue-s-clues-let-s-play-along-with-blue-volume-24-blue-s-big-band-2003-vhs | Blue's Clues: Blue's Big Band (2003 VHS)
 [SERIES] 3976 | 1h02 | blue-s-clues-let-s-play-along-with-blue-volume-26-blue-takes-you-to-school-2003-vhs | Blue's Clues: Blue Takes You to School (2003 VHS)
 [SERIES] 3941 | 51m | blues-clues-rhythm-and-blue-2001-uk-vhs | Blue's Clues Rhythm And Blue (2001 UK VHS)
@@ -177,9 +179,11 @@
 [SERIES] 1461 | 57m | you-cut-20251025-191649561 | Blue’s Clues: Happy Valentine’s Day (Full VHS)
 [SERIES] 1431 | 8m | opening-to-dora-the-explorer-dora-saves-the-prince-2002-vhs-2003-reprint | Opening to Dora the Explorer Dora Saves the Prince 2002 VHS (2003 Reprint)
 1383 | 34m | maisys-springtime | Maisy's Springtime
+[SERIES] 1374 | 1h51 | thomas-the-tank-engine-friends-biggest-party-video-ever-1998-full-vhs | Thomas the Tank Engine & Friends: Biggest Party Video Ever! (1998, Full VHS)
 [SERIES] 1370 | 6m | opening-to-dora-the-explorer-dance-to-the-rescue-2005-vhs | Opening to Dora the Explorer Dance to the Rescue 2005 VHS
 [SERIES] 1341 | 2h13 | sali-mali-the-complete-series-2000-02 | Sali Mali: The Complete Series (2000-02)
 [SERIES] 1340 | 9m | img-5086_202304 | Opening to Dora the Explorer Save the Day 2006 VHS (Rare)
+[SERIES] 1319 | 11m | videoplayback_20250805_2145 | Opening to Blue's Clues: 100th Episode Celebration 2003 VHS
 [SERIES] 1319 | 8m | videoplayback_20250904_1400 | Opening to Blue's Clues: Blue's Discoveries 1999 VHS
 1317 | 51m | blues-clues-blues-big-treasure-hunt-2000-vhs_202601 | Blue's Clues Blue's Big Treasure Hunt (2000) VHS
 [SERIES] 1297 | 7m | opening-to-dora-the-explorer-musical-school-days-2007-dvd | Opening to Dora the Explorer Musical School Days 2007 DVD
@@ -191,6 +195,7 @@
 1201 | 51m | blues-clues-rhythm-and-blue_202601 | Blue's Clues: Rhythm And Blue
 [SERIES] 1201 | 10m | opening-closing-to-blues-clues-magenta-comes-over-2000 | Opening/Closing To Blue's Clues: Magenta Comes Over 2000 VHS
 [SERIES] 1190 | 6m | img-8508_202306 | Opening to Little Bear Winter Tales 1997 VHS (1999 Reprint)
+[SERIES] 1182 | 1h38 | thomas-the-tank-engine-friends-the-biggest-ever-christmas-collection-1996-full-vhs | Thomas the Tank Engine & Friends: The Biggest Ever Christmas Collection (1996, Full VHS)
 [LONG] 1165 | 4h09 | december-2001-shows-nick-jr-etc | December 2001 shows Nick Jr etc
 [LONG] 1164 | 4h09 | december-2001-nick-jr-and-cbbc-on-bbc-one-programmes | December 2001 Nick Jr and CBBC on BBC One programmes
 [SERIES] 1140 | 1h06 | bbc-toybox-2-1997-full-vhs | BBC Toybox 2 (1997, Full VHS)
@@ -208,8 +213,10 @@
 985 | 2h54 | noggin-nick-jr-vhs-2006-2007 | "Moose and Zee + Backyardigans" VHS tape (Noggin + Nick Jr. Footage from December 2006 - F
 979 | 28m | bob-the-builder-and-that-80s-show-vhs-tape-2002 | Bob the Builder + That '80s Show (Winter 2002)
 [SERIES] 979 | 9m | opening-to-little-bear-little-goblin-bear-1999-vhs | Opening to Little Bear: Little Goblin Bear 1999 VHS
+974 | 34m | thomas-friends-my-little-thomas-and-the-royal-visitor-2002-2025-fan-remaster | Thomas & Friends: My Little Thomas and the Royal Visitor (2002) (2025, Recreation)
 [SERIES] 961 | 2h10 | bbc-toybox-2-on-1-2000-full-vhs | BBC Toybox: 2 on 1 (2000, Full VHS)
 [SERIES] 927 | 5m | videoplayback_20250806 | Opening to Blue's Room: Alphabet Power 2005 DVD
+[SERIES] 915 | 50m | thomas-the-tank-engine-friends-story-and-song-collection-1996-full-vhs | Thomas the Tank Engine & Friends: Story and Song Collection (1996, Full VHS)
 [SERIES] 907 | 5m | videoplayback_20250816_1402 | Opening to Blue's Room: Holiday Wishes 2005 DVD
 [SERIES] 885 | 5m | videoplayback_20250805_2203 | Opening/Closing to Blue's Clues: Blue's Jobs 2006 VHS
 [SERIES] 885 | 5m | videoplayback_20250822_1611 | Opening to Blue's Clues: ABC's and 123's 1999 VHS
@@ -248,6 +255,7 @@
 600 | 56m | nick-jr_202601 | Jack's Big Music Show 2 Full Episodes ( Nick Jr 12 26 2014) VHS Tape RIP
 [SERIES] 599 | 11m | img-3508_202312 | Opening and Closing to Little Bear: Friends 1999 VHS (Lyrick Studios Print)
 [SERIES] 596 | 10m | videoplayback-1_20250805_2156 | Opening to Little Bear: Feel Better, Little Bear 2003 DVD
+[SERIES] 581 | 8m | blues-clues-blues-big-holiday-2001-vhs-opening-1 | Opening To Barbie Princess And The Popstar 2001 VHS
 [LONG] 570 | 5h28 | october-1999-afternoon-shows-from-yorkshire-television-and-nick-jr-shows-from-october-2001 | October 1999 afternoon shows from Yorkshire Television and Nick Jr shows from October 2001
 [SERIES] 564 | 25m | nick-jr-vol-1-lazy-town-or-barbie-life-in-the-dreamhouse-2001-vhs | Nick Jr Vol 1 Lazy Town Or Barbie Life In The Dreamhouse 2001 VHS
 [SERIES] 550 | 8m | videoplayback_20250903_1447 | Opening to Blue's Clues: Cafe Blue 2001 VHS
@@ -274,8 +282,9 @@
 [SERIES] 467 | 54m | bubble-guppies-all-kinds-of-bees-2015-vhs | Bubble Guppies: All Kinds Of Bees (2015 VHS)
 [SERIES] 459 | 16m | obscure-media-dora-personalized-vhs-and-dvd-partially-found | (OBSCURE MEDIA) Dora Personalized VHS and DVD (Partially Found)
 [SERIES] 454 | 13m | img-3507_202312 | Opening and Closing to Little Bear: Goodnight Little Bear 1999 VHS (Lyrick Studios Print)
+[SERIES] 450 | 7m | opening-to-rugrats-decade-in-diapers-vol.-1-2001-vhs_202508 | Opening to Rugrats: Decade in Diapers, Vol. 1 2001 VHS
 [SERIES] 448 | 5m | thomas-terence-and-the-snow-nick-jr-classics-2006 | Thomas the Tank Engine - S01E13 - 20th November 1984 (Nick Jr Classics repeat)
-[SERIES] 447 | 1h12 | thomas-friends-vol.-8-modern-times-s.-a.-greek-dubbed-vhs_202512 | Thomas & Friends: Vol. 8 (2003, Full VHS) (Greek dub)
+[JUNK,SERIES] 447 | 1h12 | thomas-friends-vol.-8-modern-times-s.-a.-greek-dubbed-vhs_202512 | Thomas & Friends: Vol. 8 (2003, Full VHS) (Greek dub)
 [SERIES] 445 | 10m | dora-the-explorer-doras-backpack-adventure-2002-vhs-opening | Opening to Dora the Explorer: Dora's Backpack Adventure 2002 VHS
 [SERIES] 442 | 57m | elmos-world-babies-dogs-more-paramount-home-video-au | Elmo's World: Babies, Dogs & More (2000 VHS) (Paramount Home Video AU)
 [SERIES] 434 | 10m | dora-the-explorer-to-the-rescue-2001-vhs-opening | Opening to Dora the Explorer: To The Rescue 2001 VHS
@@ -300,6 +309,7 @@
 [SERIES] 368 | 12m | img-3506_202312 | Opening and Closing to Little Bear: Winter Tales 1998 VHS (Lyrick Studios Print)
 [SERIES] 366 | 1h03 | elmos-world-flowers-bananas-more-paramount-home-video-au | Elmo's World: Flowers, Bananas & More (2000 VHS) (Paramount Home Video AU)
 361 | 2h37 | october-2000-nick-jr-programmes-plus-shows-from-july-2000 | October 2000 Nick Jr programmes plus shows from July 2000
+[JUNK,LONG] 354 | 3h36 | uml_ep71 | UltraMediaList: Episode 71
 350 | 1h01 | kids-for-character_202604 | Kids for Character (1996)
 348 | 55m | nick-jr-broadcast | Nick Jr 2010 Custom Made Broadcast
 [SERIES,LONG] 345 | 4h07 | full-recording_202602 | Billy - Full Series
@@ -355,6 +365,7 @@
 [SERIES,LONG] 215 | 3h19 | nick-jr.s-imagine-that-2001-vhs_20230814 | Nick Jr.'s Imagine That! and Nick Pick Vol 5 (2023 VHS)
 215 | 1h51 | teletubbies-reboot-knock-knock-other-episodes-nick-jr-airing-2016-homemade-vhs-full-video | Teletubbies Nick Jr Airing (2016)
 [SERIES] 209 | 33m | allegras-window-sing-along-with-allegra-lindi-1998-vhs-rip | Allegra's Window: Sing Along With Allegra and Lindi (1998 VHS)
+[JUNK] 206 | 2h01 | uml_ep120 | UltraMediaList: Episode 120
 [SERIES] 205 | 53m | elmos-world-food-water-exercise-paramount-home-video-au | Elmo's World: Food, Water & Exercise (2005 VHS) (Paramount Home Video AU)
 [SERIES] 204 | 6m | dora-the-explorer-catch-the-stars-2005-vhs-opening | Opening to Dora the Explorer: Catch the Stars 2005 VHS
 [SERIES,LONG] 204 | 6h10 | vts-01-1_20260809_1411 | Ghost Hunters VHS Tape 14 WOC
@@ -373,6 +384,7 @@
 [SERIES] 164 | 41m | little-bear-summertime-tales-1999-vhs-rip | Little Bear: Summertime Tales (1999 VHS)
 164 | 2h24 | noggin-spring-has-sprung-on-vhs-2009-power-mount-home-entertainment | Noggin Spring Has Sprung On VHS 2009 ( Power Mount Home Entertainment)
 [LONG] 157 | 3h19 | nick-jr.s-imagine-that-2001-vhs_20231116 | Nick Jr.'s Imagine That! (2020)
+[JUNK,LONG] 152 | 4h16 | youtube-collection-63_more-best-newgrounds-hits-and-flash-games | YOUTUBE COLLECTION 63 - More Best Newgrounds Hits and Flash Games
 [SERIES] 143 | 10m | youtube-HcP2kxDSyqg | Opening to Dora the Explorer: We're a Team! 2006 VHS
 [LONG] 141 | 5h41 | nick-jr.s-imagine-that-2001-vhs_20260611 | Nick Jr.'s Imagine That! ( 2001 VHS)
 [LONG] 138 | 3h05 | friday-17th-november-2000-nick-jr-and-fox-kids-plus-playing-games-on-opens-service | Friday 17th November 2000 Nick Jr and Fox Kids plus playing games on Open's interactive se

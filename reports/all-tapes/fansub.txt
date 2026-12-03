@@ -30,7 +30,7 @@
 [LONG] 151545 | 9h46 | hp-1_20201106 | Hp 1
 [SERIES,LONG] 151227 | 9h15 | yo-kai.watch.s01e74.dubbed.720p.hdtv.x264-w4f | Yo-Kai Watch Full (or mostly full) Series (Official US English dub)
 [SERIES] 149478 | 12m | MEMEMEDaokofeat.TeddyLoid1080p60fpsByDuhSnafu1080p60fpsH264128kbitAAC | ME!ME!ME! Daoko (feat. TeddyLoid) (1080p 60fps)
-147609 | 29m | xvideos.com_c9550486a98db6a63f2ccfa21b3887e0 | Milia Wars [Echidna Wars DX] All Vore scenes
+[JUNK] 147609 | 29m | xvideos.com_c9550486a98db6a63f2ccfa21b3887e0 | Milia Wars [Echidna Wars DX] All Vore scenes
 [LONG] 143878 | 10h51 | zatch-bell-collection | Zatch Bell - English Dub Collection
 [LONG] 141979 | 3h24 | 02_20210924_20210924 | 02
 [LONG] 141197 | 9h37 | hp-11 | Hp 11
@@ -231,7 +231,6 @@
 [SERIES] 43028 | 2h13 | mobile-suit-gundam-ii-soldiers-of-sorrow-1981-1080p-blu-ray-x-265-sampa | Mobile Suit Gundam II (1981)
 [SERIES] 43008 | 2h20 | mobile-suit-gundam-iii-encounters-in-space-1982-1080p-blu-ray-x-265-sampa | Mobile Suit Gundam III (1982)
 42789 | 24m | ytfma2 | ytfma2
-42692 | 57m | new-video_20230625 | Episode 79 | Lolita (1962 & 1997) [video version]
 [SERIES] 42583 | 1h12 | 9fjycwhqn69bk5b6 | 9fjycwhqn69bk5b6
 [LONG] 42308 | 9h00 | hp-10 | Hp 10
 [SERIES] 42216 | 23m | bsk-13-720p | BSK 13 720p
@@ -335,7 +334,7 @@
 [LONG] 29382 | 4h38 | smovie-02sn | Smovie02
 [SERIES] 29185 | 1h12 | djb4artnc22skv18 | djb4artnc22skv18
 [LONG] 29141 | 5h21 | paranoia-agent-jolli | Paranoia Agent Anime Complete English Sub Season 1 (2004)
-[LONG] 29046 | 9h37 | digimon-adventure-greek-dub | Digimon Adventure Greek Dub
+[JUNK,LONG] 29046 | 9h37 | digimon-adventure-greek-dub | Digimon Adventure Greek Dub
 [SERIES] 28981 | 23m | nonton-anime-id-tok-rev-s-2-6-720p | [ Nonton Anime ID] Tok Rev S 2 6 720p
 [SERIES] 28954 | 1h10 | k68w4hsm92jwyk2f | k68w4hsm92jwyk2f
 [SERIES] 28917 | 23m | bsk-12-720p | BSK 12 720p
@@ -459,3 +458,4 @@
 23458 | 24m | ytfma38 | ytfma38
 [SERIES] 23352 | 22m | ryuzunime.my.id-tsugumomo-ova-480p | [ Ryuzunime.my.id] Tsugumomo OVA 480p
 [LONG] 23335 | 11h21 | kyouryuuwakusei | Kyouryuu Wakusei [恐竜惑星]
+23299 | 21m | Secuengggcia011 | Secuengggcia 01 1

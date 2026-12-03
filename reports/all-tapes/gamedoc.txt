@@ -1,17 +1,21 @@
-# Ch 140 Video Game Documentaries (gamedoc): 56 tapes
+# Ch 140 Video Game Documentaries (gamedoc): 60 tapes
 # [flags] views | length | archive id | title
 [LONG] 10425 | 12h00 | StellaAt20 | Stella at 20 - An Atari 2600 Retrospective
 4425 | 41m | 20200616_20200616_0151_mamamax_aleph | "This Simulation Game is Linked to a Disturbing Cult." & "The Educational Kid's Game That 
 [LONG] 3448 | 4h00 | power-on-the-story-of-xbox | Power On: The Story Of Xbox
+1867 | 51m | Pure_Pwnage_Episode_9 | Pure Pwnage Episode 9 - The Story of Dave
 1786 | 29m | youtube-_UkonUttmSE | Sewerslvt: A Complete History Of Controversies
 [LONG] 1475 | 7h21 | garbage-retrospective-to-star-wars-the-original-trilogy-and-rogue-one-with-a-hint-of-rebels | Kilian Expierence Near Complete Archive
 1462 | 59m | the-history-of-pinball | The History Of Pinball
 1352 | 1h55 | io-la-conoscevo-bene-antonio-pietrangeli-1965-b-n-690p | IO LA CONOSCEVO BENE ( Antonio Pietrangeli, 1965 B N 690p)
+1256 | 54m | Pure_Pwnage_Episode_10 | Pure Pwnage Episode 10 - The Story of Dave
 [SERIES] 1254 | 47m | ME2-CE-DVD | Mass Effect 2 Collector's Edition Bonus Disc
+1241 | 31m | Consolevania-02x07-Idependants_Day | Consolevania S02 E07 "Independants Day"
 1184 | 15m | AdventuresOnLEGOIsland-BehindTheScenes | Behind The Scenes of "Adventures On LEGO Island"
 1111 | 21m | youtube-92nLzMC-_kc | Pieces of Lost Media That Will Be Lost Forever
 1086 | 51m | making-oni-3_202501 | MAKING OF ONIMUSHA 3
 1026 | 38m | ME1-CE-bonus-disc | Mass Effect 1: Limited Collector's Edition Bonus Disc
+1001 | 19m | bad_influence_se4ep5 | Bad Influence Season 4 Episode 5
 [SERIES] 996 | 41m | TecmoDeceptionDocumentary | History of TRAP GAME by Movie & Picture [DVD ISO + Artbook] (TECMO-4)
 966 | 59m | youtube-PLn044B7gQs | Documental: The Secret Life of Brian (2007) (Subtitulado)
 929 | 25m | bliptv-20131012-222324-5DG-TheBloodyRoarRetrospectiveBloodyRoar1486 | The Bloody Roar Retrospective: Bloody Roar 1
@@ -54,5 +58,5 @@
 304 | 23m | the-making-of-severance-part-4 | The Making Of Severance Part 4
 304 | 1h02 | youtube-ejz5JUIjhjw | Do you remember Marble Blast? A "Series" Retrospective
 300 | 34m | youtube-abmiv22Q7xA | Unreal Tournament 2004 20 Years Later: An LGR Retrospective
-293 | 28m | the-crazy-story-of-the-super-mario-bros-movie-1993-failure | Secret Galaxy: The Crazy Story of the Super Mario Bros Movie (1993) Failure
+[JUNK] 293 | 28m | the-crazy-story-of-the-super-mario-bros-movie-1993-failure | Secret Galaxy: The Crazy Story of the Super Mario Bros Movie (1993) Failure
 292 | 22m | s-2-e-1-the-problem-solverz-making-of-the-problem-solverz-video-game | S 2 E 1 The Problem Solverz Making Of The Problem Solverz Video Game

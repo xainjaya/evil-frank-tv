@@ -1,4 +1,4 @@
-# Ch 18 Looney Tunes & Merrie Melodies (looney): 245 tapes
+# Ch 19 Looney Tunes & Merrie Melodies (looney): 258 tapes
 # [flags] views | length | archive id | title
 183851 | 7m | HaveYouGotAnyCastles | Have You Got Any Castles?
 [SERIES,LONG] 33435 | 5h50 | dvd-transfer-46 | DVD Transfer 47 (Miscellaneous - Mostly Christmas Specials from 1987/1988)
@@ -36,6 +36,7 @@
 2598 | 1h15 | VHSNLUnk1 | Unknown cartoon VHS (VHS, Dutch)
 [LONG] 2576 | 4h26 | vhs-tape-atari-800-8-bit-demos-late-night-with-david-letterman-njn-art-of-the-we | VHS Tape - Atari 800 8-Bit Demos, Late Night with David Letterman, NJN Art of the Western 
 2534 | 28m | bugsbunny_publicdomain_95 | Bugs Bunny And Friends United Kids VHS
+2312 | 7m | september271990merriemelodiesepisode9partial | September 27, 1990 Merrie Melodies (Episode 9 - Partial)
 2309 | 29m | VHS-DWT007 | Bugs Bunny (VHS, Dutch, WonderToons DWT007)
 2226 | 30m | VHSNLUnk2 | Unknown cartoon VHS tape 2 (Star Cartoon Festival, VHS, Dutch)
 2162 | 54m | vintage-vhs-warner-bros-golden-jubilee-24-karat-collection-road-runner-vs-wile-e-coyote | [Vintage VHS] Warner Bros. Golden Jubilee 24 Karat Collection: Road Runner vs. Wile E. Coy
@@ -69,6 +70,7 @@
 1265 | 32m | elmer-and-bugs-uav-1991 | Elmer And Bugs (VHSRip)
 1229 | 29m | merrie-melodies-a-peck-o-trouble-shishkabugs-a-street-cat-named-sylvester-kcpq-dec-1992-woc | Merrie Melodies A Peck O' Trouble, Shishkabugs, A Street Cat Named Sylvester ( KCPQ Dec 19
 1210 | 2h08 | elisabth-1998-vienna-proshot-deutsch | Elisabeth das Musical 1998 Vienna Proshot
+[LONG] 1166 | 4h11 | 20240501-063244-1.mp-4-cartoon-network-wb-kids-2000s-vhs | Cartoon Network Early 2000s? WB Kids Yugioh
 1157 | 1h15 | cbs-thanksgiving-day-nov-22nd-1989-garfield-thanksgiving-bugs-bunny-thanksgiving | CBS Nov 22nd 1989 Garfield Thanksgiving Bugs Bunny Thanksgiving Diet & Pres. Thanksgiving 
 1145 | 1h03 | the-shoemaker-elves-show-1987-video-gems-vhsrip_202306 | The Shoemaker Elves Show (1987, Video Gems - VHSrip)
 1094 | 1h38 | dr.-who-the-7th-doctor-paradise-towers | Doctor Who - Paradise Towers
@@ -148,16 +150,25 @@
 260 | 30m | sing-along-with-porky-pig-1991 | Sing Along with Porky Pig (1991)
 241 | 44m | cartoon-all-stars-06-jul-2024 | Cartoon All Stars 05 Jul 2024
 235 | 25m | daffy-ducks-easter-egg-citement-1992-vhs | Daffy Duck's Easter Egg Citement ( 1992 VHS)
+[SERIES] 234 | 20m | wonder-toons-robin-hood-and-many-more-1990-uk-vhs-print | Wonder Toons: Robin Hood and Many More (1990, UK VHS print)
 232 | 6m | merrie-melodies-pigs-in-a-polka-1943-wb | Merrie Melodies: Pigs in a Polka (1943, WB)
+231 | 54m | video-super-historias-do-gato-rato-sapo-e-pato | [VHS] Histórias Do Gato, Rato, Sapo E Pato [1986] [Video Super]
 228 | 5m | merrie-melodies-have-you-got-any-castles-1938-philip-loro-print | Merrie Melodies: Have You Got Any Castles? (1938, Philip L'Oro print)
 [SERIES] 227 | 59m | bugs-bunny-friends-case-of-the-missing-hare-1989-palace-video-vhsrip | Bugs Bunny & Friends: Case of the Missing Hare (1989, Full VHS)
 226 | 6m | merrie-melodies-a-day-at-the-zoo-1939-philip-loro-print | Merrie Melodies: A Day at the Zoo (1939, Philip L'Oro print)
 [SERIES] 225 | 29m | cartoons-r-fun-hvs-111-bugs-bunny-came-to-supper | Cartoons R Fun: Bugs Bunny - Came To Supper (1989, Full VHS)
 [SERIES] 223 | 27m | hollywood-cartoon-superstars-vol.-8-baby-huey-tweety-bird | Hollywood Cartoon Superstars: Vol. 8 - Baby Huey & Tweety Bird (2026)
+223 | 14m | merrie-melodies-1939-42-dutch-dub | Merrie Melodies (1939-42, Dutch dub)
+[SERIES] 220 | 1h00 | porky-pig-1993-full-vhs-dutch-dub | Porky Pig (1993, Full VHS) (Dutch dub)
+218 | 41m | sylvesteri-ja-tipi-dekkarit | Sylvesteri ja Tipi Dekkarit VHS
 217 | 6m | cheiro-do-passado-sincrovideo-vhs | Cheiro Do Passado (Sincrovídeo)
 217 | 6m | youtube-Im27FD077zk | Jungle Jitters
+[SERIES] 209 | 27m | screen-original-presents-cartoon-show-no.-5-daffy-duck-1986-full-vhs | Screen Original Presents - Cartoon Show No. 5 - Daffy Duck (1986, Full VHS)
+207 | 26m | c.v.n.-prasentiert-bugs-bunny-und-siene-freunde | C.V.N. Präsentiert - Bugs Bunny und Siene Freunde
+205 | 6m | porkys-last-stand-1940-computer-colorized_202502 | Porky’s Last Stand (1940) Computer Colorized
 205 | 30m | sing-along-with-daffy-duck-1991 | Sing Along with Daffy Duck (1991)
 202 | 32m | rewind-sacramento-rsvp-cartoon-greats-superman-c0042 | RSVP Cartoon Greats! — The Magnetic Telescope & Others (c. late 1980s–early 1990s) — Comme
+200 | 29m | Kisumirrimurheita | Kisumirrimurheita (Finnish dub)
 200 | 32m | elmer-fudd-and-great-adventures-carrousel-usa | Elmer Fudd and Great Adventures (Carrousel USA, 1986)
 [SERIES] 196 | 27m | volume-3_202309 | Cartoon Story : Volume 3 (France)
 [SERIES] 194 | 22m | volume-4_20230928 | Cartoon Story : Volume 4 (France)
@@ -174,6 +185,7 @@
 [SERIES] 176 | 30m | cartoons-r-fun-hvs-122-daffy-duck-daffy-duckaroo | Cartoons R Fun: Daffy Duck - Daffy Duckaroo (1989, Full VHS)
 176 | 28m | daffy-duck-unicorn-communications | Daffy Duck (Unicorn Communications, 1989)
 174 | 1h14 | the-making-of-doctor-who_202602 | The Making Of Doctor Who WHA Airing
+171 | 34m | VaultingEpisode16 | Vaulting - The Earth Day Special
 166 | 30m | c.v.n.-prasentiert-kater-felix-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Kater Felix und Andere Cartoon-Klassiker
 165 | 1h07 | survival_202602 | Doctor Who: Survival WHA Airing
 [SERIES] 164 | 29m | cartoons-r-fun-hvs-113-porky-pig-porkys-garden | Cartoons R Fun: Porky Pig - Porky’s Garden (1989, Full VHS)
@@ -210,6 +222,7 @@
 123 | 30m | tweety-and-friends-1993-vhs | Tweety And Friends (1993 Goodtimes/Kids Klassics VHS)
 120 | 1h03 | bugs-bunny-french-public-domain-vhs | Bugs Bunny French Public Domain VHS (SECAM)
 118 | 56m | stardust-fantastimondo-daffy-duck-1988 | Daffy Duck [Stardust Fantastimondo] (1988)
+115 | 18m | templo-dos-jogos-031 | Templo dos Jogos - 031
 110 | 2h13 | espectaculo_bugs_bunny | Espéctaculo Bugs Bunny
 108 | 1h07 | dragonfire_202602 | Doctor Who: Dragonfire WHA Airing
 107 | 30m | cartoon-favorites-bugs-bunny | Cartoon Favorites: Bugs Bunny (Trans-Atlantic Video, 1991)
@@ -224,7 +237,7 @@
 [SERIES,LONG] 91 | 21h59 | DoctorWhoClassicRestored | Doctor Who - Classic (1963-1996) 1080p Restored
 91 | 1h04 | rsa-The_changing_face_of_21st_century_education_and_learning_I_RSA_REPLAY | The changing face of 21st century education and learning I RSA REPLAY
 [SERIES] 85 | 6m | videoplayback-1_20260919_1215 | Opening to The Bugs Bunny/Road Runner Movie 1998 VHS
-84 | 7m | looney-tunes-the-ducksters-1950-redoblaje-cartoon-network-2003 | Looney Tunes - The Ducksters (1950) [redoblaje] (Cartoon Network 2003)
+[JUNK] 84 | 7m | looney-tunes-the-ducksters-1950-redoblaje-cartoon-network-2003 | Looney Tunes - The Ducksters (1950) [redoblaje] (Cartoon Network 2003)
 74 | 30m | mmivhs103 | Bugs Bunny VHS tape (MMI VHS 103, Hollywood Classics, Dutch)
 72 | 29m | chalak-khargosh | Chalak Khargosh – Pakistani Punjabi Dub of Bugs Bunny Cartoon
 71 | 1h27 | tweetys-high-flying-adventure-boomerang-broadcast-from-2026 | Tweety's High Flying Adventure Boomerang Broadcast From 2026

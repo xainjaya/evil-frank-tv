@@ -1,19 +1,24 @@
-# Ch 121 Ancient & Medieval History (ancient): 458 tapes
+# Ch 121 Ancient & Medieval History (ancient): 457 tapes
 # [flags] views | length | archive id | title
 81179 | 10m | vikingfive | The Viking Five
 [LONG] 41719 | 7h43 | MagicalEgypt | John Anthony West - Magical Egypt: A Symbolist Tour of Ancient Egypt
 [LONG] 19493 | 12h12 | Historical-Jesus | The Life of Jesus - The Historical Jesus
 [SERIES,LONG] 18457 | 6h25 | galavant | Galavant (2015) Complete Series
 17672 | 16m | ClaudiusBoyOfAncientRome | Claudius: Boy of Ancient Rome (Latin Dialogue)
+[SERIES,LONG] 17666 | 6h35 | the-cleopatras-1983-episode-1 | The Cleopatras (1983) Full Series
+[SERIES] 16316 | 11m | vts-01-1_20240903_1941 | Official StarStorm Pilot Episode (unwatermarked)
 11736 | 26m | theancientegyptian | The Ancient Egyptian
+[LONG] 11174 | 8h33 | mystic-knights-of-tir-na-nog-episode-12-tyrune-the-three-headed-dragon | Mystic Knights of Tir Na Nog
 [LONG] 9909 | 3h58 | the-dark-ages-an-age-of-light | The Dark Ages An Age Of Light
 [LONG] 8102 | 4h22 | SatanHollywoodHervvRyssen | Satan À Hollywood Hervé Ryssen
 [SERIES,LONG] 7986 | 10h07 | maid-marian-and-her-merry-men-1989-94 | Maid Marian and Her Merry Men (1989 - 94) Complete Series
 7907 | 4m | nights | lego knights
 [SERIES,LONG] 7702 | 3h15 | backyardigans-taleknights_202605 | The Backyardigans: Tale of the Mighty Knights (2008 DVD ISO)
 7468 | 1h46 | docs_2fS9ixfQ_no | The Revelation Of The Pyramids
+[LONG] 7322 | 18h52 | watch-vikings-season-6-episode-10-the-best-laid-plans | ALL VIKINGS (1-6)
 7235 | 51m | lastuikingsreel2 | Last Vikings
 7219 | 42m | upenn-f16-4021_1930_Excavation_Seneferu_Pyramid | Excavation at the Site of Seneferu's Pyramid
+6677 | 1h26 | WelcomeToPoohCorner042CloudsCDCB | Welcome To Pooh Corner - 3 Episodes "Clouds", "The Long, Long Walk" & "Day for Knights"
 [LONG] 6643 | 20h31 | houston-knights-tv-series | Houston Knights (1987) TV Series (Almost Complete)
 [LONG] 6423 | 12h12 | famous-greeks-j-rufus-fears | J. Rufus Fears - Famous Greeks (The Great Courses)
 [LONG] 6222 | 4h45 | HeroesOfTheMiddleAgesAudiobookEvaMarchTappanWith47Illustrations | Heroes of the Middle Ages - Audiobook - Eva March Tappan - With 47 Illustrations
@@ -22,7 +27,7 @@
 5958 | 27m | MiddleAgesAWanderersGuideToLife | Middle Ages - A Wanderer's Guide To Life and Letters
 5918 | 1h24 | GOLEM1920PaulWegener | GOLEM 1920 Paul Wegener
 5783 | 13m | VarienKnightsPROPER | The Varien Knights - a very funny movie made with plastic bricks
-5621 | 9m | FreemasonTemplars | Freemason Templars
+[JUNK] 5621 | 9m | FreemasonTemplars | Freemason Templars
 5423 | 59m | caligula-with-mary-beard | The Emperor Caligula
 5384 | 1h48 | 20131009SnowdenAndTheFuturePartI_201310 | 2013 10 09 Snowden And The Future Part I
 5239 | 59m | how-the-devil-got-his-horns-bbc-documentary-576p-sd | How the Devil Got His Horns : A Diabolical Tale (BBC Documentary, 2012, imdb score: 7.2)
@@ -37,7 +42,7 @@
 4415 | 2h59 | the-fall-of-the-roman-empire-1964_202511 | The Fall of the Roman Empire (1964)
 4276 | 2h19 | the.-egyptian.-1954 | The Egyptian (1954)
 4144 | 19m | VaticansHolocaust | Vatican's Holocaust
-4109 | 49m | KnightsTemplarToFreemason | Knights Templar to Freemason
+[JUNK] 4109 | 49m | KnightsTemplarToFreemason | Knights Templar to Freemason
 4075 | 10m | knights_club | Knight Clubs
 4075 | 2h31 | virtual-rome-a-digital-reconstruction-of-the-ancient-city | Ancient Rome Video Buffett
 4019 | 8m | SearchingForAncientEgyptV321 | Searching For Ancient Egypt V 321
@@ -55,6 +60,7 @@
 3472 | 1h46 | the-revelation-of-the-pyramids-documentary | The Revelation Of The Pyramids (Documentary) (Be Careful With Some Conclusions)
 3470 | 1h40 | hearts-and-armour-1983 | Hearts And Armour (1983)
 3381 | 46m | RomanLegionnaire | The Life and Training of a Roman Legionnaire (1996)
+[SERIES,LONG] 3363 | 4h44 | knights-of-the-zodiac-saint-seiya-episode-12 | Knights Of The Zodiac Saint Seiya (Blu-Ray/DVDRip Quality)
 3315 | 1h30 | virginspring-60 | The Virgin Spring (1960)
 [LONG] 3304 | 4h50 | visionaries-knights-of-the-magical-light-s-01-e-13-dawn-of-the-sun-imps | Visionaries: Knights of the Magical Light
 3297 | 4m | knightsOnBikes1956 | "Knights on Bikes" [1956]
@@ -86,7 +92,9 @@
 2288 | 1h11 | RiseAndFallOfConstantinople | Rise and fall of Constantinople
 2286 | 25m | TheOdysseyTheReturnOfOdysseus | The Odyssey, Part II : The Return of Odysseus
 [SERIES] 2278 | 2h55 | the-eagle-of-the-ninth-1977-4-the-lost-legion | The Eagle Of The Ninth (1977) Complete Series
+2276 | 48m | Fgtyyu481732 | Vikings Season 5 Episode 11 (The Revelation ) #2018 - History Channel
 [LONG] 2256 | 5h53 | roman-empire-part-1 | Meet the Ancient Romans
+2225 | 19m | cbeebies-tweenies-series-5-episode-29-knights | CBEEBIES Tweenies Series 5 Episode 29 Knights
 2177 | 15m | lifeinamedievaltown | Life in a Medieval Town
 2154 | 1h43 | tales-of-the-vikings-1959 | Tales Of The Vikings 1959
 [SERIES,LONG] 2040 | 4h43 | visionaries-full-series | Visionaries: Knights of the Magical Light (Full Series)
@@ -115,6 +123,7 @@
 1649 | 19m | upenn-f16-0475_1956-62_Tikal | 1956-62 Tikal Pyramids
 1642 | 16m | upenn-f16-0476_1956-1957_Tikal | 1956-1957 Tikal Early Pyramids
 1640 | 1h40 | ClintonDocumentary1990s | Clinton Documentary Mena rockefeller arkansas nwo illuminati freemasons
+1637 | 1h35 | english-dub-of-chronology-2-2-la-fake-rome-antique | Chronology 2.2 (en dub) - Third Episode, Fake Ancient Rome - based on CHRONOLOGY 2.2 TROIS
 1632 | 12m | StonehengeBeingBuilt | 1954 Film and Photographs of Stonehenge Being Built
 1559 | 2h38 | GoyGuideToWorldHistoryCompleteEMichaelJonesEtAl | Goy Guide To World History E Michael Jones Et Al nwo illuminati freemasons british-israel 
 1558 | 9m | JackFallsForMorgantheBucketListRecut | Jack Falls For Morgan (''The Bucket List'' Recut)
@@ -123,6 +132,7 @@
 [LONG] 1540 | 21h32 | 01-ancient-americas | Ancient Americas
 1527 | 47m | the-mysteries-of-the-sphinx-1993 | The Mysteries Of The Sphinx - 1993
 [LONG] 1522 | 6h17 | eleusinian-mysteries-documentary-sacred-rites-of-ancient-greece | The Eleusinian Mysteries
+1487 | 22m | dickotz-32 | Knights Of The Zodiac Episode 32: Island Of Doom Explodes
 1479 | 1h23 | ThegreatjewishmasquePart21 | The Great Jewish Mask: Part 2 – Jewish forgery
 1473 | 8m | 56074CastleFilmsLandOfThePyramids | LAND OF THE PYRAMIDS 1950s EGYPT TRAVELOGUE PYRAMIDS, CAIRO 56074
 [LONG] 1456 | 3h52 | s-01-e-09-transcending-the-mind-matrix-illusion | Code X with Robert Grant
@@ -147,6 +157,7 @@
 1264 | 1h31 | theseus-and-the-minotaur-1960_202012 | The Legend of Theseus and The Minotaur
 [SERIES] 1258 | 57m | pyramid-1988 | Pyramid (1988 VHS)
 1234 | 59m | lost-stories-of-ancient-romes-citizens | Lost Stories of Ancient Rome
+[SERIES] 1225 | 1h32 | mst-3-k-913-questofdelt-full-episode-1080p-24 | MST3K - 913 - Quest of the Delta Knights (Remastered) - Project MSTie
 1208 | 1h57 | BoysForSaleDallasUndergroundChildSlaves1981 | Boys For Sale Dallas Houston Underground Child Slaves ( 1981) satanism nwo illuminati free
 1192 | 1h20 | shoguns_sadism | Shogun's Sadism (1976)
 1187 | 9m | ancientgreece_201702 | Ancient Greece
@@ -163,7 +174,7 @@
 1091 | 1h36 | shoguns_joy_of_torture | Shogun's Joy of Torture (1968)
 [SERIES] 1087 | 1h35 | revenge-of-the-barbarians-1982-vista-home-video-1986 | Full VHS Tape: Revenge of the Barbarians (1982) - VISTA HOME VIDEO (1986)
 1077 | 12m | medievalsocietythevillagers | Medieval Society: The Villagers
-1062 | 59m | shadowofthetemplarsbyhenrylincoln1979 | Shadow Of The Templars By Henry Lincoln 1979
+[JUNK] 1062 | 59m | shadowofthetemplarsbyhenrylincoln1979 | Shadow Of The Templars By Henry Lincoln 1979
 [JUNK] 1043 | 28m | night-of-the-seagulls | The Video Nasty Project: Night Of The Seagulls
 1027 | 48m | physics-its-birth-in-greek-ionia | Ancient Greek Physics (Ionia)
 1024 | 18m | flying-ship-over-medieval-ireland | Medieval UFOs? The Story of the "Flying Ship" over Ireland
@@ -171,7 +182,7 @@
 [SERIES] 1016 | 27m | predator-dark-ages-fanfilm | Predator : Dark Ages (Fanfilm )
 [SERIES] 1009 | 2h47 | arabian-knights_202601 | Arabian Knights (1968) Complete Series
 1008 | 1h02 | ThegreatjewishmasquePart11 | Video: The Great Jewish Mask: Part 1
-1006 | 44m | john-the-baptist-jesus-the-knights-templar-and-the-johannite-heresy | John The Baptist, Jesus, The Knights Templar And The Johannite Heresy
+[JUNK] 1006 | 44m | john-the-baptist-jesus-the-knights-templar-and-the-johannite-heresy | John The Baptist, Jesus, The Knights Templar And The Johannite Heresy
 1003 | 2h13 | the.-robe-53 | The Robe (1953) Türkçe Dublaj
 999 | 42m | TheVistaGroup-SplendorsofAncientEgypt1996 | 1996 VHS • Splendors of Ancient Egypt 60 FPS
 994 | 48m | bbc.-crusades.with.-terry.-jones.-2of-4.-jerusalem.-xvi-d.-ac-3.-mvgroup.org | BBC Crusades with Terry Jones "Jerusalem"
@@ -181,7 +192,7 @@
 911 | 1h24 | braquage-a-legyptienne-fr-usa.-2011-fr-5.2016-02-24-clo-2 | Braquage À L'égyptienne - Documentaire
 908 | 1h31 | ThegreatjewishmasquePart31 | The Great Jewish Mask: Part 3 - The Ass in the Lion's Skin Explained
 [LONG] 887 | 47h55 | the-decline-and-fall-of-the-roman-empire | The History of the Decline and Fall of the Roman Empire
-883 | 1h16 | youtube-DMVVndaqvgs | Red Ice Radio - Scott Wolter - The Kensington Runestone, The Hooked X & Templars In Americ
+[JUNK] 883 | 1h16 | youtube-DMVVndaqvgs | Red Ice Radio - Scott Wolter - The Kensington Runestone, The Hooked X & Templars In Americ
 [SERIES] 880 | 12m | bliptv-20131014-173636-Captainbritish-NostalgiaramaLegoIsland2456 | Nostalgiarama - Lego Island 2
 879 | 29m | cactvmav-The_Cambridge_Calendar_July_2018_Edition | The Cambridge Calendar July 2018 Edition
 876 | 1h30 | 2FlatEarthTheBiggestLieOfAllPart2 | Satans biggest lie globe flat earth nasa royal society nwo illuminati freemasons
@@ -191,6 +202,7 @@
 856 | 44m | AntarcticaIsNOTWhatYouThinkNo24HourSun_20190330 | Antarctica Forbidden Continent Documentary
 [SERIES,LONG] 855 | 18h02 | dark-knight_202601 | Dark Knight (2000) Complete Series
 848 | 49m | crusades-part-1 | Crusades, Part 1: Pilgrims in Arms
+848 | 29m | guardians-of-the-cosmos-full-episode-unwatermarked | Guardians Of The Cosmos FULL Episode Unwatermarked
 830 | 1h30 | the-dark-ages_202210 | The Dark Ages (Documentary)
 822 | 13m | youtube-m8qTsO4iRDY | FURRY CRUSADES - Collection 1
 [LONG] 812 | 5h51 | royal-armouries-yt | Royal Armouries YT Archive
@@ -210,15 +222,17 @@
 731 | 57m | how-to-give-yourself-a-classical-education | How To Give Yourself A Classical Education!!!
 727 | 1h16 | TheYOUNGAGEOfTheEARTH | The YOUNG AGE Of The EARTH Documentary scientism nwo illuminati freemasons
 722 | 57m | armand-marie-leroi-the-lagoon-how-aristotle-invented-science | How Aristotle Invented Science
-719 | 25m | clive-prince-templar-revelation | The Mandaeans, the Templars and John the Baptist. The Johannite Tradition
-717 | 1h22 | Mystery_History_-_Knights_Templar | Mystery & History : Knights Templar
+[JUNK] 719 | 25m | clive-prince-templar-revelation | The Mandaeans, the Templars and John the Baptist. The Johannite Tradition
+[JUNK] 717 | 1h22 | Mystery_History_-_Knights_Templar | Mystery & History : Knights Templar
 [SERIES,LONG] 712 | 3h41 | dvd-transfer-114b | DVD Transfer 114 (January 1999 ESPN Recordings)
 [LONG] 709 | 7h21 | homers-the-iliad-and-the-odyssey-class-6 | Homer’s The Iliad And The Odyssey (6 Classes)
+[SERIES,LONG] 709 | 4h13 | knights-of-the-zodiac-saint-seiya-battle-for-sanctuary-episode-6 | Knights Of The Zodiac Saint Seiya Battle For Sanctuary (Blu-Ray/DVDRip Quality)
 [SERIES,LONG] 707 | 9h26 | vikingskool-full-series | Vikingskool - Full Series
 703 | 1h17 | DasMdchenJohanna1935RusEngSubs | Virgin Jeanne - 1935
 702 | 1h29 | TheVikings_201605 | The Vikings (Technicolor, silent)
 698 | 56m | europefromitsorigins-1 | Europe from its Origins 1. AD 300-390: Constantinian Revolution
 693 | 11m | upenn-f16-4034_Leptis_Magna | Leptis Magna: Outpost of Roman Trade (Replacement Footage)
+[SERIES,LONG] 692 | 4h13 | saint-seiya-knights-of-the-zodiac-battle-for-sanctuary-part-2-episode-8 | Saint Seiya Knights Of The Zodiac Battle For Sanctuary Part 2 (Blu-Ray/DVDRip Quality)
 689 | 48m | AdolfHitlerTheMessiahPart1YT | Adolf Hitler: The Messiah - Part 1
 683 | 50m | MysteryOfTheCocaineMummiesAncientEgyptHiddenHistory | Mystery Of The Cocaine Mummies tobacco Ancient Egypt Hidden History nwo illuminati freemas
 682 | 1h02 | youtube-RIiSg5OYf0o | Red Ice Radio - Jordan Maxwell - The Dark Side of Occult Symbolism & Christianity
@@ -245,7 +259,7 @@
 628 | 49m | youtube-iunVxIlAGkI | Who Were The Celts?
 623 | 57m | youtube-MogXpSR8yYw | Red Ice Radio - Peter Levenda - Secret Space Program & NASA's Nazis
 619 | 1h00 | BillyGrahamExposedFullDocumentary | Billy Graham Exposed
-617 | 1h11 | the-templar-revelation-and-the-johannite-tradition | The Templar Revelation And The Johannite Tradition
+[JUNK] 617 | 1h11 | the-templar-revelation-and-the-johannite-tradition | The Templar Revelation And The Johannite Tradition
 615 | 31m | TheVistaGroup-MythManMetalBronzeSculptureofAncientGreeceRome | 1996 VHS • Myth, Man & Metal: Bronze Sculpture of Ancient Greece & Rome 60 FPS
 611 | 1h02 | The_Santa_Barbara_Maritime_Museum_Sea_Monsters_on_Medieval_and_Renaissance_Maps | The Santa Barbara Maritime Museum "Sea Monsters on Medieval and Renaissance Maps"
 [SERIES,LONG] 610 | 3h18 | 15-1994-dvd-nobitas-three-visionary-swordsmen | Doraemon: Nobita's Three Visionary Swordsmen (1994) [DVD Preservation Edition]
@@ -314,11 +328,13 @@
 429 | 6m | AncientAndMedievalNotes | Ancient and Medieval Notes
 428 | 54m | youtube-h7GCKbPz28A | Illuminati Knights of the Golden Circle - The Civil War, Abraham Lincoln's Assassination &
 [SERIES] 427 | 4m | g4tv.com-video53136-flvhd | g4tv.com-video53136-flvhd: DVD: True Grit, Green Lantern: Emerald Knights, Drive Angry
+[LONG] 423 | 4h30 | vikings-the-rise-and-fall-episode-1-the-road-to-lindisfarne | Vikings: The Rise and Fall
 422 | 49m | Number33 | The number 33 The secret reason why they use it revealed for the first time / Part 1
 [SERIES] 421 | 2h18 | dvd-transfer-223 | DVD Transfer 223 (1975 NFC Divisional Playoff Game: Dallas Cowboys at Minnesota Vikings - 
 421 | 53m | the-theatre-of-dionysus | Ancient Theatre of Dionysus, Athens
 415 | 1h44 | land-of-the-pharoahs-1955_202512 | Land Of The Pharoahs 1955
 414 | 56m | introduction-to-classical-studies | Introduction To Classical Studies
+411 | 1h04 | trainlover-16-vhs-reviews-episode-31-bob-the-builder-the-knights-of-can-a-lot | Trainlover 16 VHS Reviews Episode 31 Bob The Builder The Knights Of Can A Lot
 409 | 5m | youtube-851-1XVHUOg | Crusaders and Crusades
 408 | 18m | youtube-ZIEU_um0GfQ | Thirty Years' War - White Mountain 1620 DOCUMENTARY
 403 | 33m | q30ct-Severance_Season_Two_The_Alto_Knights_New_Playboi_Carti_Album_THAT | Severance Season Two, The Alto Knights, New Playboi Carti Album - #THAT
@@ -329,6 +345,7 @@
 [LONG] 388 | 15h50 | roman-empire-part-1_202312 | Ancient Roman Vids I
 387 | 46m | the-normans-the-fierce-descendants-of-the-vikings-history-makers | The Normans The Fierce Descendants Of The Vikings
 [SERIES,LONG] 384 | 5h13 | tigtone_2018 | Tigtone (2018) [Complete Series + Extras]
+383 | 1h28 | roman-empire-master-of-rome-season-2-episode-2-the-triumvirate-english-subbed | ROMAN EMPIRE MASTER OF ROME SEASON 2 EPISODE 2 THE TRIUMVIRATE ENGLISH SUBBED
 382 | 19m | TheDifferenceBetweenTypesOfCastleTOWERS | The Difference Between Types Of Castle TOWERS
 381 | 31m | cabaretcrusades1 | Cabaret Crusades: The Horror Show File
 378 | 8m | oaancientromeinafrica | Ancient Rome In Africa
@@ -353,6 +370,7 @@
 352 | 56m | the-mysteries-of-john-the-baptist-the-johannite-heresy-in-gnosticism-paganism-by-tobias-churton | The Mysteries Of John The Baptist The Johannite Heresy In Gnosticism Paganism
 350 | 29m | works-of-sappho-pindar-and-aeschylus | Works of Sappho, Pindar, and Aeschylus
 346 | 48m | crusades-part-2 | Crusades, Part 2: Jerusalem
+[SERIES] 345 | 44m | curse-of-the-mummy-full-episode-lost-treasures-of-egypt-national-geographic-1080p-h-264 | Curse Of The Mummy
 [SERIES,LONG] 345 | 10h59 | se-1-ep-23-the-lady-lilith | The Adventures Of Sir Lancelot ★★★½ 1956 -1957 [Episodes 1-30]
 345 | 6m | youtube-Z12NS26TbpM | Vikings: Valhalla Exclusive Opening Six Minutes - IGN Fan Fest 2022
 342 | 1h56 | les-vikings-1958 | Les Vikings
@@ -368,6 +386,7 @@
 331 | 1h11 | the-human-body-in-ancient-greek-art-and-thought | The Human Body and Ancient Greece
 330 | 53m | ancient-earth-mysteries-documentary-pt-1 | Ancient Earth Mysteries Documentary Part 1
 330 | 7m | youtube-DD65K4VR6Lw | Wardruna - Helvegen (The Way To Hel)
+329 | 1h00 | JackOtto07.14.07 | Jack Otto - Episode 07.14.2007
 328 | 4m | TheOldCityOfGoslar | The old city of Goslar
 328 | 1h07 | youtube-jWogVvi9TX0 | Red Ice Radio - Brit Dee & Tom Secker - Hour 1 - The Anders Behring Breivik Case & Trial
 327 | 9m | 20114airforcethunderbirdswincedwizardsmosvwr | GOLDEN KNIGHTS AIRPLANE CRASH / AIR FORCE THUNDERBIRDS 20114
@@ -396,6 +415,7 @@
 308 | 41m | youtube-V18uG5HG1iI | Sabbatean (Part 1 - Origins) Origins of Subversion and Corruption
 307 | 2h28 | history-channel-the-vikings | The Vikings
 307 | 42m | history-vs.-hollywood-kingdom-of-heaven | History vs. Hollywood: Kingdom of Heaven (2005) [History Channel Featurette]
+306 | 8m | youtube-Q1pPcp2E7-k | The Legend of StarStorm - FULL PILOT EPISODE (AMERICAN SAINT SEIYA ADAPTATION)
 303 | 51m | archeologists-investigate-the-3-000-year-old-mummy-of-ramesses-ii | Archeologists Investigate The 3, 000 Year Old Mummy Of Ramesses II
 302 | 1h56 | the-founding-of-rome | The Founding of Rome
 [LONG] 302 | 21h33 | works-of-sappho-pindar-and-aeschylus_202312 | Ancient Greece Vids I
@@ -403,6 +423,7 @@
 [SERIES] 302 | 18m | youtube-ew2UWskZJtI | Rout of Winchester, 1141 ⚔️ When things don't go as planned ⚔️ The Anarchy (Part 3)
 302 | 1h02 | youtube-gT0NbTiJ7dc | Aliens & Pyramids | Conspiracy | Ancient Egypt | FULL ENGLISH DOCUMENTARY
 302 | 9m | youtube-gcarZdzLAS8 | Ring of Power - The 3 Rulers Of The World!
+301 | 33m | lpama-Knights_Roundtable_Season_1_Episode_4_-_ESL_Services | Knights Roundtable Season 1, Episode 4 - ESL Services
 301 | 58m | youtube-4-lHyUYaAIU | Science and Islam - Medieval Islam Influences | Science Documentary | Reel Truth. Science
 300 | 43m | the-name-of-the-rose-bts-sub | The Name of the Rose (1986) | Behind the Scenes
 297 | 45m | youtube-MjGxdSJTdv8 | John Derbyshire: “The Great Encounters: When Races First Met”
@@ -436,25 +457,3 @@
 269 | 58m | youtube-bqCpK-1tRmY | The Voynich Manuscript: The World's Most Mysterious and Elegant Enigma
 269 | 52m | youtube-wwXk0CLU8P0 | Seven Wonders of Ancient Rome (2004, Documentary)
 [LONG] 268 | 14h29 | llt-180-the-heroic-quest-lecture-4-gilgamesh-iii | The Heroic Quest
-267 | 43m | vikings-fury-from-the-north | Vikings Fury From The North
-266 | 4m | SaintGuilhemLeDesert | Saint Guilhem le Desert
-266 | 49m | youtube-UYOADhvRfq4 | Frigga - All Mother - Norse Mythology - Thule Productions - H. A. Guerber
-265 | 5m | youtube-_u-fI9pYzB8 | Penguins of Madagascar (2014) Interview - Tom McGrath (Skipper)
-264 | 45m | the-great-pyramids | Ancient Mysteries: The Great Pyramids of Giza
-263 | 5m | bliptv-20131014-235243-Blacktreetv-WillSmithInterviewForMIB3142 | Will Smith Interview for MIB3
-[LONG] 263 | 3h11 | s-01-e-01-octopus-would-you-believe-a-beanstalk-which-wizard-versus-which-witch | Arthur! and the Square Knights of the Round Table (1966-1968)
-262 | 23m | the-jews-infiltrated-and-destroyed-ancient-egypt-greece-and-rome | GLI EBREI SI INFILTRARONO E DISTRUSSERO L'ANTICO EGITTO, LA GRECIA E ROMA
-[SERIES] 262 | 43m | youtube-M-hFqrj_PkA | ✡ Satanic Jew Adolf Hitler was a creation of Satanist Freemason Knights Templar & Zionist 
-[LONG] 260 | 5h11 | the-letter-for-the-king_202601 | The Letter For The King (2020)
-260 | 23m | youtube-hPRBWPxsHss | Battle of Sagrajas, 1086 - An ambush that almost stopped the Reconquista
-259 | 1h13 | dni.ncaa.CVI-BETA_428-BC | Documentation of Pyramids of Egypt (Vol. I)
-259 | 7m | the-land-of-harran-city-of-ur-what-did-abraham-leave-behind | What Did Abraham Leave Behind? (The Land Of Harran City Of Ur)
-[SERIES] 255 | 19m | youtube-5SjqnAzkn5g | When the King fights like a lion ⚔️ Battle of Lincoln, 1141 ⚔️ The Anarchy (Part 2)
-254 | 35m | youtube-ChgUvnSmQ-M | I FINALLY Found the CANCELLED American Saint Seiya Series - Finding Starstorm (Part 3) | T
-254 | 4m | youtube-s6xjUCYRkmQ | Penguins of Madagascar (2014) Interview - Benedict Cumberbatch (Agent Classified)
-[LONG] 253 | 29h35 | final-fantasy-xiv-dark-knight-story-ep-1 | Final Fantasy XIV Dark Knight Story EP1
-252 | 15m | WNmBCSfgdNc6zyOpBKiGGNncL6o5Pn | " THE VIKINGS – LIFE AND CONQUEST ” 1959 EDUCATIONAL FILM VOYAGES OF NORSEMEN SCANDINAVIA 
-[SERIES] 252 | 9m | delfic-games-1927-film-restoration-by-george-nikas-and-jaff-seijas | DELPHIC GAMES 1927 Film Restoration By George Nikas And Jaff Seijas
-251 | 33m | dystopia_202203 | Dystopia: This Horrible Time We Live In
-251 | 1h10 | the-templar-revelation-minerva-study-circle | The Templar Revelation. Understanding The Johannite Esoteric Traditon
-[SERIES] 251 | 22m | youtube-eU3JqWyNfS4 | How did China lose Central Asia? ⚔️ Battle of Talas, 751 AD - ALL PARTS - Abbasid Caliphat

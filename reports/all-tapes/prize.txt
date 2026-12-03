@@ -34,6 +34,7 @@
 13217 | 28m | j20011015 | Jeopardy 2001-10-15
 [LONG] 13088 | 9h55 | christiancarrion | rare and unusual game shows
 [LONG] 12763 | 10h10 | nickelodeon-global-guts-season-4 | Global GUTS (Nickelodeon GUTS Season 4)
+[LONG] 12617 | 9h01 | divided-full-episodes | Divided: Episode Collection
 [LONG] 12164 | 6h28 | family-feud-gsn_202504 | Family Feud Episodes (GSN)
 [LONG] 12129 | 11h02 | the-crystal-maze-season-1-1990 | The Crystal Maze - Season 1 [1990]
 [LONG] 11665 | 10h43 | password_202212 | Password
@@ -51,6 +52,7 @@
 [LONG] 9300 | 12h00 | animal-planet-zoo-venture-collection-cdcb | Animal Planet ZooVenture collection [CDCB]
 8988 | 2h48 | stanley-cdcb | Stanley episodes [CDCB]
 [LONG] 8535 | 8h55 | GakiNoTsukai-Kiki | Kiki - Downtown no Gaki no Tsukai ya Arahende!!
+8512 | 17m | jeopardy-first-episode-without-set-turning-red-10-6-1997-part-1 | Jeopardy 1997-10-06
 8385 | 12m | dom-on-jeopardy-pt.-3-of-4 | Jeopardy 2006-02-21
 8327 | 28m | j20010927 | Jeopardy 2001-09-27 Back to School Week
 [LONG] 8289 | 8h42 | whammy-the-all-new-press-your-luck-season-2 | Whammy The All New Press Your Luck (Season 2)
@@ -58,6 +60,7 @@
 8235 | 40m | videoplayback-1_20210329 | Jeopardy Epsiodes That were found via the wayback machine
 [LONG] 8150 | 8h55 | classicconcentration-bmp | Classic Concentration
 8125 | 2h25 | jeopardy-monday-november-13-2006 | Celebrity Jeopardy At New York 2006
+8055 | 28m | queenforaday1963 | ''Queen for a Day'' - Misc 1963 episode
 [LONG] 7945 | 4h52 | the-game-show-channel-youtube-backup-1 | The Game Show Channel YouTube Backup #1
 7651 | 25m | YouBetYourLife-secretword_door | Secret Word Door
 7647 | 2h11 | PasswordJoanCrawfordVs.BarryNelson_201509 | Password Joan Crawford Vs. Barry Nelson
@@ -68,6 +71,7 @@
 [LONG] 7236 | 8h15 | HollyWood-Squares-Tom-Bergeron-Woopi-Goldburg-Gilbert-Gottfried | HollyWood Squares Tom Bergeron Woopi Goldburg Gilbert Gottfried
 7233 | 25m | The.Price.is.Right.09.04.64 | The.Price.is.Right.09.04.64.
 7099 | 17m | 1998-j-college-championship-part-3. | Jeopardy 1998-05-06 College Championship
+7041 | 29m | TwentyOne_630 | TWENTY ONE HERB STEMPEL EPISODE
 6939 | 26m | The.Price.is.Right.03.10.57 | The.Price.is.Right.03.10.57
 [LONG] 6444 | 8h52 | cardsharks1986-bmp | Card Sharks (1986)
 6398 | 25m | jeopardy-1984-pilot-netflix-quality_202012 | Jeopardy! (1984) Pilot (Netflix Quality)
@@ -105,6 +109,7 @@
 4900 | 24m | jeopardy-1984-hq | Jeopardy! 1984 Pilot (Full/HQ)
 4852 | 20m | 2000-09-08 | 2000 09 08
 4797 | 20m | TheGongShowOctober191977 | The Gong Show (October 19, 1977)
+4779 | 23m | episode-235-robert-maureen-vs.-dawn-isaac-1992 | Nick Arcade (S2E35)
 4767 | 30m | family-feud-s14-e174 | Family Feud (May 16, 2013 | S14 E174): McNulty/Adams
 4745 | 33m | tvup-roc_WROC_20190411_233000_Jeopardy_James_Holzhauer_Stephanie_Stein_Lewis_Black | Jeopardy! James Holzhauer Stephanie Stein Lewis Black : WROC : April 11, 2019 7:30PM-8:00P
 4741 | 1h18 | PasswordAnneBancroftVs.RobertGoulet_201510 | Password Anne Bancroft Vs. Robert Goulet
@@ -136,16 +141,19 @@
 3957 | 21m | jeopardy-november-2-1993 | Jeopardy November 2 1993
 3941 | 17m | bing-on-jeopardy-021609-part-3 | Jeopardy 2009-02-16
 3941 | 30m | family-feud-s14-e71 | Family Feud (October 31, 2012, 2 | S14 E71): Sudduth/Littleton
+3908 | 30m | jeopardys-4000th-episode-special-from-radio-city-music-hall-240-x-320 | Jeopardy!'s 4000th Episode Special From Radio City Music Hall
 3891 | 47m | PasswordNancySinatraVs.WoodyAllen_20150913 | Password Nancy Sinatra Vs. Woody Allen
 3868 | 30m | family-feud-s14-e179 | Family Feud (May 23, 2013 | S14 E179): Fisher/Flowers
 [LONG] 3842 | 6h34 | thechallenge-gauntlet | Real World/Road Rules Challenge: The Gauntlet
 3838 | 30m | family-feud-s14-e169 | Family Feud (May 9, 2013 | S14 E169): McNulty/Mayfield
 [LONG] 3827 | 7h19 | jeopardy1964-bmp | Jeopardy!
+3801 | 29m | TwentyOneJamesSnodgrassEpisode | TWENTY ONE JAMES SNODGRASS EPISODE
 3788 | 29m | family-feud-s15-e64 | Family Feud (November 11, 2013, 2 | S15 E64): Quinn/Wong
 [LONG] 3775 | 4h28 | most-extreme-elimination-challenge-mxc-4-incomplete | Most Extreme Elimination Challenge MXC - Season 4 (Incomplete)
 3775 | 18m | tommy-on-jeopardy-part-1 | Jeopardy 2007-07-19 Teen Tournament Summer Games
 3772 | 29m | family-feud-s15-e18 | Family Feud (September 26, 2013, 2 | S15 E18): Strom/Brewer
 3756 | 29m | family-feud-s15-e132 | Family Feud (February 25, 2014, 2 | S15 E132): Sass/Blackmon
+3712 | 47m | weakest-link-1000th-episode-special-18th-december-2006 | Weakest Link 1000th Episode Special 18th December 2006
 3687 | 30m | family-feud-s14-e173 | Family Feud (May 15, 2013 | S14 E173): McNulty/Halsell
 3675 | 30m | family-feud-s14-e140 | Family Feud (February 15, 2013, 2 | S14 E140): Gallagher/Christner
 3670 | 29m | family-feud-s15-e124 | Family Feud (February 19, 2014, 2 | S15 E124): Merritt/Hays
@@ -170,6 +178,7 @@
 3448 | 18m | jeopardy-2009-college-championship-part-1 | Jeopardy 2009-05-07 College Championship
 3422 | 23m | Jeopardy1978Finale | Jeopardy! 1978 Finale
 3412 | 43m | the25000pyramidrochellevs.donna | The New $ 25,000 Pyramid (The First Two $25,000 Wins!)
+3376 | 29m | PriceIsRight_0464D_1973-07-19 | Price Is Right episode 0464D 1973-07-19
 3372 | 29m | family-feud-s15-e12 | Family Feud (September 23, 2013, 2 | S15 E12): Johnson/Reed
 3361 | 20m | jeopardy-may-8-th-2002 | JEOPARDY MAY 8TH 2002
 3335 | 1h00 | the-chase-celebrity-special-uk-s1-e1 | The Chase Celebrity Special (29 October 2011 | S1 E1): Jenny/Barry/Shaun/Sally
@@ -181,6 +190,7 @@
 3305 | 29m | family-feud-s14-e180 | Family Feud (May 24, 2013 | S14 E180): Fisher/Grant
 3304 | 30m | family-feud-s22-e153 | Family Feud (May 18, 2021, 2 | S22 E153): Lloyd/Lozano
 [LONG] 3302 | 18h44 | QueenForADayPassTheLine_201605 | Queen For A Day & Pass The Line
+[LONG] 3296 | 8h44 | 1vs-100-e-2 | 1 VS 100(GSN), Episode Collection
 3294 | 29m | family-feud-s15-e40 | Family Feud (October 23, 2013, 2 | S15 E40): Stevenson/Struewing
 3266 | 29m | family-feud-s14-e123 | Family Feud (February 5, 2013, 1 | S14 E123): Burns/Bennett
 3266 | 22m | win-lose-or-draw-106 | Win, Lose, Or Draw (S1E31) (4/29/2014)
@@ -262,6 +272,7 @@
 2745 | 31m | tvup-roc_WROC_20190514_233000_Jeopardy_S35_Teachers_Tournament_Semifinal_Game_2 | Jeopardy! S35 Teachers Tournament Semifinal Game 2 : WROC : May 14, 2019 7:30PM-8:00PM EDT
 2743 | 30m | family-feud-s14-e40 | Family Feud (October 5, 2012, 2 | S14 E40): High/Charest
 2710 | 21m | jeopardy-7.5.1993-part-1 | Jeopardy 1993-07-05
+2709 | 19m | jeopardy_202109 | Jeopardy! Episode Segment (February 23, 1990)
 2705 | 17m | issac-segals-2nd-jeopardy-appearance-july-5th-1995-1 | Jeopardy 1995-07-05
 2681 | 1h00 | the-chase-celebrity-special-uk-s3-e6 | The Chase Celebrity Special (9 November 2013 | S3 E6): Stephen/Shane/Fiona/Colin
 2675 | 29m | family-feud-s16-e78 | Family Feud (November 19, 2014, 2 | S16 E78): Wardlaw/Rosado
@@ -302,14 +313,17 @@
 2489 | 29m | family-feud-s16-e84 | Family Feud (November 24, 2014, 2 | S16 E84): Rosado/Neubert
 2487 | 21m | jeopardy-september-10-1984 | Jeopardy December 31 1999
 2484 | 21m | family-feud-s15-e98 | Family Feud (January 31, 2014, 2 | S15 E98): Simmons/Dickens
+2481 | 22m | capture-a-3566 | The New Newlywed Game episode, March 1986-A
 [SERIES] 2472 | 38m | jeopardy-the-navy-seals-2008-in-hd-1080p | Jeopardy 2008-07-21
 2465 | 29m | family-feud-s16-e57 | Family Feud (November 5, 2014, 1 | S16 E57): Styles/Nelson
 2448 | 30m | family-feud-s16-e65 | Family Feud (November 11, 2014, 1 | S16 E65): Shearer/Wilkerson
 2447 | 20m | jeopardy-may-29-1989-rich-2 | Jeopardy 1989-05-29
 [LONG] 2446 | 9h32 | lovemelovemenot-bmp | Love Me Love Me Not
+2443 | 28m | dreamhouse_201506 | ''Dream House'' - Misc episode
 2442 | 31m | tvup-roc_WROC_20190506_233000_Jeopardy_S35_Teachers_Tournament_Quarterfinal_Game_1 | Jeopardy! S35 Teachers Tournament Quarterfinal Game 1 : WROC : May 06, 2019 7:30PM-8:00PM 
 2436 | 29m | family-feud-s15-e32 | Family Feud (October 16, 2013, 2 | S15 E32): Strom/Stevenson
 2436 | 1h00 | the-chase-celebrity-special-uk-s4-e16 | The Chase Celebrity Special (29 November 2014 | S4 E16): Jonathan/Jo/Katy/Chris
+[SERIES] 2431 | 44m | you-are-the-weakest-link-goodbye-final-episode-31-03-2012 | You Are The Weakest Link Goodbye Final Episode 31-03-2012
 2426 | 4m | deal-or-no-deal-australia-unlucky | Deal or No Deal (Australia) - Unlucky
 [LONG] 2425 | 13h30 | the-adventure-game | The Adventure Game
 2424 | 1h00 | the-chase-usa-2013-s3-e1 | The Chase (July 8, 2014 | S3 E1): Lindsay/Erik/Rene
@@ -369,6 +383,7 @@
 2228 | 1h00 | the-chase-celebrity-special-uk-s3-e3 | The Chase Celebrity Special (19 October 2013 | S3 E3): Keith/Natasha/Alastair/Kim
 2227 | 59m | the-chase-celebrity-special-uk-s1-e3 | The Chase Celebrity Special (19 November 2011 | S1 E3): John/Sue/Paul/Carol
 2226 | 29m | family-feud-s17-e15 | Family Feud (September 23, 2015, 1 | S17 E15): Tucker/Karg
+2221 | 29m | quizkids_201403 | ''Quiz Kids'' - a 1951 episode
 2216 | 1h00 | feud-tape-2012-kayu | Family Feud Tape (KAYU)
 [SERIES,LONG] 2209 | 7h41 | WGTW48-7hrTape1998 | Blank VHS Tape: Crime Shows, Game Shows, Kids Shows, BKN & More! (1998)
 2208 | 30m | family-feud-s19-e142 | Family Feud (February 26, 2018, 1 | S19 E142): Ricketson/Dennis
@@ -418,6 +433,7 @@
 2045 | 29m | family-feud-s18-e186 | Family Feud (May 15, 2017, 2 | S18 E186): Day/Mayfield
 2045 | 30m | family-feud-s20-e4 | Family Feud (September 11, 2018, 2 | S20 E4): Friend/Price
 2039 | 30m | family-feud-s14-e91 | Family Feud (November 14, 2012, 2 | S14 E91): Newkirk/Brown
+2038 | 21m | jeopardy-i-alex-trebeks-final-episode.-friday-1-8-2021 | Jeopardy! I Alex Trebek's Final Episode Friday 1-8-2021
 2037 | 30m | family-feud-s14-e4 | Family Feud (September 11, 2012, 2 | S14 E4): Hartman/Thomas
 2029 | 29m | family-feud-s24-e168 | Family Feud (May 11, 2023, 1 | S24 E168): Fingal/Kowalewicz
 2027 | 29m | family-feud-s17-e31 | Family Feud (October 7, 2015 | S17 E31): Nelson/Dudley
@@ -445,6 +461,7 @@
 1970 | 42m | the-price-is-right-survivor-edition | The Price Is Right - Survivor Edition
 1968 | 30m | family-feud-s23-e59 | Family Feud (November 16, 2021, 2 | S23 E59): Turner/Goffredo
 1968 | 33m | tvup-roc_WROC_20190503_233000_Jeopardy_James_Holzhauer_Pete_Vanderhyden_Carol_Hansen | Jeopardy! James Holzhauer Pete Vanderhyden Carol Hansen : WROC : May 03, 2019 7:30PM-8:00P
+[LONG] 1966 | 6h51 | wheel-of-fortune-january-20-2025 | Wheel of Fortune and Jeopardy! Episode Collection
 1962 | 29m | family-feud-s15-e173 | Family Feud (May 16, 2014, 1 | S15 E173): Gunn/Correggio
 1962 | 29m | family-feud-s17-e120 | Family Feud (February 5, 2016, 1 | S17 E120): Nelson/Hill
 1957 | 30m | family-feud-s14-e69 | Family Feud (October 30, 2012, 2 | S14 E69): Sudduth/Fritts
@@ -559,6 +576,7 @@
 1758 | 1h00 | the-chase-celebrity-special-uk-s3-e12 | The Chase Celebrity Special (15 December 2013 | S3 E12): Harry/Naga/Gareth/Chris
 1758 | 1h00 | the-chase-celebrity-special-uk-s3-e7 | The Chase Celebrity Special (16 November 2013 | S3 E7): Rory/Jessica/Robbie/Andrea
 1756 | 27m | catch-21-2002 | Catch 21 (April 14, 2009 | 2002): Seth/Nicola/Elaine
+1753 | 21m | jeopardy-first-episode-with-alex-trebek | Jeopardy! First Episode With Alex Trebek
 1749 | 29m | family-feud-s14-e175 | Family Feud (May 17, 2013 | S14 E175): Adams/Gates
 1745 | 29m | family-feud-s17-e113 | Family Feud (February 1, 2016, 2 | S17 E113): Fincher/Davis
 1744 | 30m | family-feud-s21-e9 | Family Feud (September 20, 2019, 1 | S21 E9): Conte/Joseph
@@ -624,6 +642,7 @@
 1629 | 30m | family-feud-s23-e85 | Family Feud (February 1, 2022, 2 | S23 E85): Gonzales/Holley
 1627 | 30m | family-feud-s18-e138 | Family Feud (February 16, 2017, 1 | S18 E138): Susini/Simmons
 1627 | 30m | family-feud-s18-e53 | Family Feud (October 26, 2016, 1 | S18 E53): Stewart/Venkataram
+1624 | 21m | randomlingogsnepisode | Lingo Episode - Dylan & Corine vs. James & Melissa
 1623 | 29m | family-feud-s15-e70 | Family Feud (November 14, 2013, 2 | S15 E70): Siler/Yaldai
 1623 | 1h00 | the-chase-celebrity-special-uk-s4-e4 | The Chase Celebrity Special (20 September 2014 | S4 E4): Julian/Annabel/Alex/Samia
 1620 | 30m | family-feud-s19-e72 | Family Feud (November 7, 2017, 2 | S19 E72): Jorgenson/Kendrick
@@ -665,22 +684,3 @@
 1578 | 4m | 1088-20200810-123730 | Jeopardy! #5397, #5401, and #5404 (Teen Tournament, taped January 14-15, 2008; LONG credit
 1574 | 29m | family-feud-s15-e14 | Family Feud (September 24, 2013, 2 | S15 E14): Reed/Frates
 1573 | 29m | family-feud-s16-e76 | Family Feud (November 18, 2014, 2 | S16 E76): Hughes/Wardlaw
-1571 | 30m | family-feud-s21-e13 | Family Feud (September 24, 2019, 1 | S21 E13): Cantillon/Bautista
-[SERIES] 1570 | 18m | jeopardy-quotes-2009-vhs-480p | Jeopardy 2008-10-23
-[SERIES] 1568 | 17m | jeopardy-spoof-2008-in-hd-1080p | Jeopardy 2008-09-25
-1564 | 20m | family-feud-april-26-2021 | Family Feud (April 26, 2021 | S22 E120): Stark/Sears
-1558 | 29m | TheNew25000PyramidAugust81984 | The New $25,000 Pyramid (August 8, 1984)
-1553 | 38m | tpir-0294l | The Price is Right (July 3, 2023) - 4th of July Special
-1552 | 29m | WSBK_20010911_223000_Jeopardy | Jeopardy! : WSBK : September 11, 2001 6:30pm-6:59pm EDT
-1550 | 29m | family-feud-s20-e32 | Family Feud (October 4, 2018 | S20 E32): Newman/Hudson
-1549 | 30m | family-feud-s19-e127 | Family Feud (February 14, 2018, 2 | S19 E127): Daly/Boyce
-[LONG] 1549 | 3h44 | family-feud-season-17-all-wins | Family Feud Season 17 All Fast Money Wins
-1548 | 29m | family-feud-s18-e124 | Family Feud (February 7, 2017, 1 | S18 E124): Borden/Davison
-[JUNK] 1547 | 15m | capture-a-563 | GSN commercials, 2/8/2007
-1547 | 29m | family-feud-s25-e25 | Family Feud (October 12, 2023, 1 | S25 E25): Henderson/Altemeyer
-1545 | 29m | family-feud-s20-e164 | Family Feud (April 26, 2019, 2 | S20 E164): Hu/Schieve
-1542 | 29m | family-feud-s20-e25 | Family Feud (September 26, 2018, 1 | S20 E25): Loe/Damico
-1541 | 29m | family-feud-s15-e116 | Family Feud (February 13, 2014, 2 | S15 E116): Allen/Danquah
-1541 | 29m | family-feud-s17-e69 | Family Feud (November 9, 2015, 1 | S17 E69): Minner/Oh-Ho
-1540 | 21m | win-tuition-12-10-02 | WinTuition 12-10-02
-1535 | 29m | family-feud-s19-e76 | Family Feud (November 9, 2017, 2 | S19 E76): Kendrick/Green

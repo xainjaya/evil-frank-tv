@@ -1,6 +1,7 @@
-# Ch 71 Christmas Movies & Cartoons (xmov): 123 tapes
+# Ch 71 Christmas Movies & Cartoons (xmov): 132 tapes
 # [flags] views | length | archive id | title
 [LONG] 29839 | 11h22 | all-dogs-go-to-heaven-the-series-full | All Dogs Go to Heaven
+[LONG] 11556 | 9h12 | foxs-peter-pan-the-pirates-episode-38-ages-of-pan-part-2 | Fox's Peter Pan & the Pirates
 [SERIES,LONG] 7976 | 6h21 | dvd-transfer-72 | DVD Transfer 72 (TV Land Leave It to Beaver Fandemonium Marathon - Father's Day Weekend 20
 [SERIES] 5706 | 7m | opening-to-shrek-2001-vhs-first-version | Opening To Shrek 2001 VHS
 [SERIES,LONG] 4855 | 4h42 | sleeping-beauty-2003-dvd | All Animated VHS and DVD Posters
@@ -15,6 +16,11 @@
 [LONG] 652 | 4h51 | mickey-and-the-beanstalk-1993-vhs_202609 | All Animated VHS and DVDS
 [SERIES,LONG] 620 | 4h21 | dvd-transfer-165 | DVD Transfer 165 (May 27, 2023 PlutoTV Recordings)
 554 | 2h00 | wishin-and-hopin-premiere-broadcast | Complete Broadcast: WISHIN' AND HOPIN'—Lifetime—December 6, 2014
+483 | 24m | soulmateslostshort | The Christmas Gift Of Light 1991 AKA " The Soulmates In The Gift Of Light"
+482 | 2h31 | cbs-mrs-santa-clause-1997-walker-epi-run | VHS CBS 1997 Mrs Santa Claus Walker Texas Ranger Episode
+480 | 12m | chi_000043 | [Christmas] 1947, La Quinta
+[LONG] 477 | 5h20 | White_Christmas_VHS_Tape | White Christmas VHS Tape
+[SERIES] 468 | 33m | 1.-opening-to-beauty-and-the-beast-the-enchanted-christmas-1997-vhs | Beauty and the Space Ranger The Enchanted Christmas (1997 VHS)
 458 | 52m | how-the-grinch-stole-chistmas-1999-screeing-copy-vhs | How The Grinch Stole Chistmas! 1999 Screeing Copy VHS
 [SERIES] 457 | 22m | the-city-that-forgot-about-christmas-full-vhs | The City That Forgot About Christmas [Full VHS]
 455 | 12m | youtube-cvewZBhcpp4 | WGN Channel 9 - Family Classics Holiday Party -"Meet Me In St. Louis" (Open, Breaks, & End
@@ -29,6 +35,7 @@
 424 | 1h42 | miracle-down-under-1987-movie-with-dee-wallace | Miracle Down Under (1987 movie with Dee Wallace)
 420 | 1h24 | unclewaldo | Hoppity Hooper (1964-1967)
 414 | 1h38 | extremecinemathereffullepisode | Extreme Cinema Show 301 The Ref Christmas Special
+407 | 30m | VaultingEpisode41 | Vaulting - Ernest Saves Christmas
 404 | 1h57 | youtube-Nt4wzWeWAcI | CBS Special Movie - "A Christmas Without Snow" - WBBM-TV (Complete Broadcast, 12/9/1980) �
 403 | 25m | a-christmas-carol-1971- | A Christmas Carol
 392 | 52m | the-ghosts-of-oxford-street | The Ghosts of Oxford Street (1991) Malcolm McLaren - Full Show
@@ -76,6 +83,7 @@
 261 | 30m | uav-holiday-classics-collection | UAV Holiday Classics Collection 1991
 260 | 17m | dead-space-part-6 | Dead Space Part 6 | Finale
 260 | 1h45 | san-jose-holiday-parade-2002 | The San Jose Holiday Parade 2002
+254 | 28m | vctv7bc-Valemount_Live_Episode_54_It_s_a_wonderful_life | Valemount Live Episode 54 It's a wonderful life
 250 | 32m | youtube-NmZDFhdyIhg | CBS Network - Phyllis - "The Christmas Party" - KNXT Channel 2 (Complete Broadcast, 12/20/
 242 | 1h35 | christmas-cartoon-adventures | Christmas Cartoon Adventures (1995)
 240 | 1h27 | holiday-affair-vhs-feature-films-for-families | Holiday Affair VHS Feature Films For Families
@@ -118,6 +126,7 @@
 [SERIES] 160 | 5m | km_20240804-5_720p_25f_20240804_181032 | Maisy Mouse (1999) S1 - S3:"The Christmas Tree!"
 [SERIES] 160 | 7m | screen-20250827-102709 | Opening to Mickey's Twice a Upon a Christmas 2004 VHS (20th Anniversary special)
 159 | 23m | frosty-2 | Frosty Returns
+154 | 41m | dspr-happy-holidays-special | Dino Squad Power Rangers Happy Holidays Special
 153 | 1h27 | screen-two-mothertime-1997 | Screen Two - Mothertime (1997)
 [SERIES] 153 | 4m | y-2mate.com-opening-and-closing-to-ill-be-home-for-christmas-wdhe-vhs-new-zealand-2004-retail-1080p | Opening and Closing To "I'll Be Home for Christmas" (WDHE) VHS New Zealand (2004) Retail
 [SERIES] 150 | 24m | cranberry-christmas-2008-720p-hdtv-dd-5.1-mpeg-2-troll-hd | Cranberry Christmas (2008 ABC Family animated Christmas special) [720p HDTV]

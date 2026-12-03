@@ -1,4 +1,4 @@
-# Ch 56 Mecha & Classic Anime (mecha): 216 tapes
+# Ch 56 Mecha & Classic Anime (mecha): 210 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 164432 | 11h34 | neon-genesis-evangelion-adv-dvd-iso | Neon Genesis Evangelion ADV DVD ISO
 42786 | 1h31 | neongenesisevangelionendofevangelionvideoeditionbootlegvhs1 | Neon Genesis Evangelion - End Of Evangelion - Video Edition - Bootleg - VHS
@@ -80,8 +80,6 @@
 928 | 20m | KimbaEpisode10 | Kimba Episode 10
 [LONG] 871 | 9h25 | robotech-2x-02-false-start_20241118 | Robotech - The Masters (Broadcast Edition 4K DTS 5.1)
 858 | 51m | vintage-vhs-speed-racer-challenge-of-the-masked-racer | [Vintage VHS] Speed Racer: Challenge of the Masked Racer
-805 | 1h59 | macross-plus-the-movie | Macross Plus The Movie Sub VHS
-758 | 2h47 | z-gundam-betamax-captures | 機動戦士Ζガンダム (Various Episodes; Betamax Rips)
 [LONG] 754 | 9h24 | gundam-x-fansubs | Gundam X Fansubs (2000)
 745 | 1h22 | take-2-plus-choppy-the-princess | Choppy & The Princess - The Poison Dart & The Three Wishes
 713 | 1h49 | rupan-iii-legend-of-the-gold-of-babylon-english-subtitled-vhs | Rupan III Legend Of The Gold Of Babylon (English Subtitled VHS)
@@ -95,10 +93,7 @@
 671 | 29m | zeonic-scanlations-mobile-suit-gundam-gx-g-unit | [ZeonicScanlations]_Mobile_Suit_Gundam_GxG_UNIT
 668 | 1h39 | dr.-ochanokos-horror-theater-1981 | Dr. Ochanoko’s Horror Theater / お茶の子博士のホラーシアター ( 1981)
 660 | 23m | neon-genesis-evangelion-ep-16-2-prob-4 | Neon Genesis Evangelion Episode 16 2K Upscale
-[LONG] 658 | 10h27 | neon-genesis-evangelion-the-baliscon-cut-2025 | Neon Genesis Evangelion - The Baliscon Cut (2025)
 637 | 10m | youtube-V7X-uh1ZHpM | Even More VHS Anime Tapes! + News on Next videos
-[LONG] 631 | 9h59 | getter-robo-space-robot-ita-tv-anime | Getter Robo (1974) Italian Dubbing – Space Robot (1980) / Collection [Toei Animation]
-[LONG] 628 | 9h17 | detailsc0mbatter-v-the-qulntet-hero-ar-sherif-wahid-1987-tv-rip-dubal | [TV RIP] CH0DENJl R0B0 C0MBATTER V (THE QUlNTET HERO) ARABlC DUB (1987) DUBAl ZAMAN BROADC
 [SERIES] 624 | 2h06 | robot-boi-3 | Astro Boy: Volume 3 (2002 Manga Entertainment VHS)
 616 | 1h09 | genmu-senki-leda-1985-dublado | Genmu Senki Leda (1985) - Dublado
 605 | 29m | captain-harlock-original-soundtrack-album-ziv-international-video-version-9-10-2022 | Captain Harlock - Original Soundtrack Album (Ziv International) (Video Version)
@@ -107,7 +102,6 @@
 583 | 1h19 | rupan-iii-the-fuma-conspiracy-english-subtitled-vhs | Rupan III The Fuma Conspiracy (English Subtitled VHS)
 568 | 20m | KimbaEpisode4 | Kimba Episode 4
 567 | 1h28 | 1996-bj-3 | Black Jack 3 Futari no Kuroi Isha (ブラック・ジャック３ ふたりの黒い医者)
-547 | 1h36 | g-gundam-prologue | G Gundam Prologue
 [SERIES] 544 | 2h30 | asv-7 | Astro Boy: Volume 7 (2002 Manga Entertainment VHS)
 [SERIES] 537 | 2h10 | arcadia-of-my-youth-hardsub | Capitão Harlock: Arcadia of My Youth (Dublado) (1080p)
 537 | 1h45 | garaga_screener | Garaga (VHS Screener Tape)
@@ -118,10 +112,9 @@
 506 | 6m | gundam-0080-dub-vhs-episode-6-credits | Gundam 0080 Dub VHS Credits
 501 | 48m | new-treasure-island-aka-treasure-island-revisited-1965-mushi-pro-english-dub-partial | New Treasure Island Aka Treasure Island Revisited ( 1965) Mushi Pro English Dub (partial)
 [SERIES,LONG] 501 | 5h54 | super-dimentional-fortress-macross-ep-17-dublado-1080p | Super Dimentional Fortress Macross (1982) -Dublado
-[SERIES] 494 | 2h37 | KaixeRho-Detonator-Orgun-LD-480p-AAC | Detonator Orgun (1991–1992) — LD 480p AAC Encode by KaixeRho
+[JUNK,SERIES] 494 | 2h37 | KaixeRho-Detonator-Orgun-LD-480p-AAC | Detonator Orgun (1991–1992) — LD 480p AAC Encode by KaixeRho
 [LONG] 486 | 3h45 | thundersub-askbaten | Åskbåten (Thundersub/Blue Noah) [Swedish Dub] [YoutubeRip]
 [SERIES] 464 | 56m | nge-genesis-0-10 | Neon Genesis Evangelion: Genesis 0:10 (UK VHS rip)
-439 | 28m | go-go-go-mach-go-go-go-restart-ep-06-1997.02.13-tv-tokyo-vhs | マッハ Go Go Go ( Mach Go Go Go Restart) EP 06 [ 1997.02.13 TV Tokyo VHS]
 [LONG] 439 | 11h59 | victoryisosandmds | TF Victory ISOs
 [SERIES] 435 | 6m | mecha-nick-s-01-e-30-5th-december-2003-december-2004-repeat | MechaNick - S01E30 - 2003 (December 2004 repeat)
 429 | 1h36 | manga-video-three-eyed-one | Manga Video Presents: The Three-Eyed One (RAW)
@@ -133,7 +126,6 @@
 [SERIES] 379 | 52m | nge-genesis-0-2mpg | Neon Genesis Evangelion: Genesis 0:2 (UK VHS rip)
 370 | 28m | 1440p-sub-evangelion-broadcast-30th-anniversary-special-screening-digital-leak | EVG:30+ E26+1/27 2K 1440p
 [SERIES] 366 | 2h30 | yup-another-astro-boy-tape-again | Astro Boy: Volume 4 (2002 Manga Entertainment VHS)
-[SERIES] 357 | 4m | evangelion-3.0-1.0-720p-24fps-h-264-128kbit-aac | until You come to me
 356 | 8m | manga-video-fan-club-new-release-reel-anime-vhs | Manga Video Fan Club New Release Reel Anime VHS
 [LONG] 349 | 9h04 | 00-generic-titles-original-blue-card-prints | In The Beginning - EWTN English language version
 [SERIES] 348 | 1h36 | mobile-suit-gundam-wing-1-shooting-stars-vhs | Mobile Suit Gundam Wing: Shooting Stars (UK VHS rip)
@@ -167,7 +159,7 @@
 240 | 28m | anime-manga-explosion-the-mobile-police-patlabor-special.compressed | ANIME MANGA EXPLOSION THE MOBILE POLICE PATLABOR Special (2024)
 [SERIES] 231 | 58m | nge-genesis-0-9mpg_20251122 | Neon Genesis Evangelion: Genesis 0:9 (UK VHS rip)
 224 | 26m | neon-genesis-evangelion-the-light-from-the-darkness-1997 | Neon Genesis Evangelion The Light From The Darkness ( 1997)
-223 | 20m | the-real-story-of-mighty-orbots-the-1984-robot-craze | Secret Galaxy: The REAL Story of MIGHTY ORBOTS & the 1984 Robot Craze
+[JUNK] 223 | 20m | the-real-story-of-mighty-orbots-the-1984-robot-craze | Secret Galaxy: The REAL Story of MIGHTY ORBOTS & the 1984 Robot Craze
 221 | 1h00 | ufo-robo-grendizer-vs-great-mazinger-grendizer-getter-robo-g-great-mazinger-fina | UFO Robo Grendizer Vs. Great Mazinger & Grendizer, Getter Robo G, Great Mazinger: Final Ba
 219 | 27m | neon_genesis_0_0_light_from_darkness_jap_vhs | Neon Genesis Evangelion - Genesis 0:0' The Light From the Darkness - Japanese VHS
 218 | 50m | neon_genesis_0_3_jap_vhs | Neon Genesis Evangelion - Genesis 0:3 - Japanese VHS
@@ -180,15 +172,17 @@
 192 | 1h55 | macross-do-you-remember-love-kiseki-films-uk-subtitled-vhs | Macross: Do You Remember Love? - Kiseki Films UK subtitled VHS
 187 | 50m | genesis_0_2_jap_vhs | Neon Genesis Evangelion - Genesis 0:2 - Japanese VHS
 177 | 25m | neon-genesis-evangelion_202602 | Neon Genesis Evangelion
-176 | 1h04 | encode-72 | G-Force Guardians of Space VHS
+[JUNK] 176 | 1h04 | encode-72 | G-Force Guardians of Space VHS
 159 | 6m | 2024-01-23-18-27-22 | LupinIII 2002 PachiTape
 158 | 47m | dangaio-part-1 | Dangaio Part 1 (U.S. Renditions Subtitled VHS)
 [LONG] 152 | 9h53 | muteki-roboG7 | Muteki Robo Trider G7 DUAL AUDIO ENG SUBBED
 [LONG] 147 | 9h47 | robotech-restored | Robotech: Restored
 140 | 1h20 | mobile-suit-gundam-wing-endless-waltz-valsa-infinita-ot-br | Mobile Suit Gundam Wing Endless Waltz (Valsa Infinita)
-[SERIES] 133 | 1h47 | super-mars-episode-1 | Jetter Mars Greek Dub(Episodes 1-3 and 5-6)
+[LONG] 136 | 7h13 | myopic-vhs-no-07 | VHS #7 - Zoids Final Four and More
+[JUNK,SERIES] 133 | 1h47 | super-mars-episode-1 | Jetter Mars Greek Dub(Episodes 1-3 and 5-6)
 130 | 28m | anime-manga-explosion-anime-encyclopedia-mechanical-designer-1 | ANIME MANGA EXPLOSION Anime Encyclopedia MECHANICAL DESIGNER (2023)
 129 | 1h05 | youtube-DRjMqTCPCJw | The Lost Anime of Renaissance Atlantic (Part 1) - Tales of the Lost
+128 | 1h56 | dragon-ball-kai-majin-vegeta-vs-goku-evangelion-styled-movie-re-cut | Dragon Ball Kai Majin Vegeta Vs Goku! Evangelion Styled Movie Re Cut
 125 | 1h32 | transformers-super-god-masterforce-collection-8 | Transformers: Super-God Masterforce Collection 8
 123 | 11m | httpswww.youtube.comwatchvcmw1d0vmeos | Neon Genesis South Park
 118 | 2h17 | transformers-super-god-masterforce-collection-10 | Transformers: Super-God Masterforce Collection 10
@@ -203,7 +197,7 @@
 89 | 51m | youtube-BgdFCJ7W8og | Discovering America's LOST Anime Adaptations (Part 2) | Tales of the Lost
 [LONG] 83 | 8h46 | sd-gundam-force-korean-dub-full | [Korean Dub] SD 건담 포스 01화~52화
 82 | 1h32 | transformers-super-god-masterforce-collection-3 | Transformers: Super-God Masterforce Collection 3
-75 | 17m | the-failure-of-robotix-a-casualty-of-the-1984-robot-wars | Secret Galaxy: The FAILURE of ROBOTIX | A Casualty of the 1984 Robot Wars
+[JUNK] 75 | 17m | the-failure-of-robotix-a-casualty-of-the-1984-robot-wars | Secret Galaxy: The FAILURE of ROBOTIX | A Casualty of the 1984 Robot Wars
 75 | 1h32 | transformers-super-god-masterforce-collection-7_202509 | Transformers: Super-God Masterforce Collection 7
 [SERIES] 74 | 1h54 | marcross-do-you-remember-love-1984-1080p-vhs-remaster-kor-dob | Marcross ~ Do You Remember Love Korean dub
 [LONG] 70 | 6h17 | jetix_202511 | Project Jetix fan broadcast concept

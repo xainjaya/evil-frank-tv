@@ -1,8 +1,9 @@
-# Ch 9 Disney Channel & Disney Classics (disney): 568 tapes
+# Ch 10 Disney Channel & Disney Classics (disney): 571 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 239658 | 30h51 | a-goofy-movie-1995-vhs_20221030 | All Animated VHS and DVD Capture (Hauppauge USB-Live 2)
 [LONG] 175295 | 11h30 | disney-sing-along-songs | Disney Sing Along Songs
 [SERIES,LONG] 111439 | 9h24 | evenstevensclips | Even Stevens (Season 1-3 & Films)
+[LONG] 70841 | 11h08 | welcome-to-pooh-corner-episode-collection | Welcome to Pooh Corner Episode Collection
 47838 | 2h04 | LionKing1.5DisneyChannel | Lion King 1 1/2 Disney Channel Movie Early 2000s TV Recording with JoJo's Circus on Playho
 [SERIES] 42520 | 1h25 | 69as_20210705 | Mickey Mouse and Donald Duck Cartoon Collection: Volume 1 (Laserdisc)
 [SERIES] 42349 | 1h19 | captured-file-035 | Fantasia 2000 Full VHS Tape New (2000)
@@ -143,7 +144,7 @@
 6229 | 49m | jiminy-crickets-christmas-1986-1990-vhs | Jiminy Cricket's Christmas (1986, 1990 VHS)
 6207 | 1h01 | disney-sing-along-songs-i-love-to-laugh-1990-vhs | Disney Sing-Along Songs: I Love to Laugh (1990) US VHS Variants
 [LONG] 6147 | 6h10 | tptiiwhitexmas1986 | VHS Tape: Parent Trap II, VVhi19 Uhri51m@5, Brigadoon (1986)
-6008 | 50m | mickeys-christmas-carol-greek-dub | Mickey's Christmas Carol (Greek Dub)
+[JUNK] 6008 | 50m | mickeys-christmas-carol-greek-dub | Mickey's Christmas Carol (Greek Dub)
 5932 | 49m | D61-507 | The Coyote's Lament (MCA DiscoVision)
 5916 | 29m | vintage-vhs-disneys-sing-along-songs-disneyland-fun-its-a-small-world | [Vintage VHS] Disney's Sing Along Songs: Disneyland Fun, It's A Small World
 5907 | 1h41 | disney-favorite-stories-mickey-and-the-beanstalk-1994-vhs | Disney Favorite Stories: Mickey and the Beanstalk (1994) VHS Recordings
@@ -162,6 +163,7 @@
 [JUNK,SERIES] 5436 | 55m | cartoon-classics-limited-gold-edition-donald-duck-1986-uk-vhs-freedownloadvideo.net | Walt Disney Home Video Cartoon Classics Limited Gold Edition: Donald Duck (1986 UK VHS)
 5426 | 1h03 | disneys-very-merry-christmas-sing-along-songs-2002 | Disney's Very Merry Christmas Sing-Along Songs (2002) VHS
 [SERIES] 5350 | 1h00 | PILA-1408 | Disney's Favorite Stories: Three Little Pigs (JP Laserdisc)
+5342 | 1h27 | talespin-themovie | TaleSpin: The Movie - Plunder and Lightning (1990)
 [SERIES] 5309 | 28m | walt-disney-cartoon-classics-volume-1-heres-mickey-1987-vhs | Walt Disney Cartoon Classics Volume 1: Here's Mickey! (1987) VHS
 5249 | 1h29 | 01-disney-sing-along-songs-very-merry-christmas-songs-1988-vhs | Disney Sing-Along Songs: Very Merry Christmas Songs (1988) US VHS Variants
 [SERIES] 5230 | 7m | opening-to-rollie-polie-ollie-great-defender-of-fun-2002-vhs-480p | Rolie Polie Olie The Great Defender of Fun 2002 VHS Opening
@@ -196,6 +198,7 @@
 [SERIES] 4383 | 47m | goofy-salute-to-father | Goofy's Salute To Father (VHS Rip)
 [SERIES] 4365 | 1h19 | SF078-1126 | Once Upon a Mouse and other Mousetime Stories (JP Laserdisc)
 4335 | 34m | youtube-rAbAd4QBL1s | Youtube: rAbAd4QBL1s - Tim Burton's "Hansel and Gretel" (1982)
+4298 | 50m | inkpaint50sdonaldlost | Ink & Paint Club - 50's Donald (Lost Episode)
 4233 | 55m | walt-disney-cartoon-classics-limited-gold-edition-daisy-1984-vhs | Walt Disney Cartoon Classics: Limited Gold Edition - Daisy (1984) VHS
 4221 | 1h26 | a-goofy-movie-1995-vhs_202411 | A Goofy Movie 1995 VHS
 4206 | 22m | zackandcodytheghostinsuite613 | The Suite Life of Zack & Cody: The Ghost in Suite 613
@@ -211,6 +214,7 @@
 [SERIES] 3967 | 2h05 | vts-01-1_20230709_0957 | CBS Saturday Mornings VHS (1992-93)
 3950 | 1h18 | cats-dont-dance-disney-channel-airing-vhs-capture | Cats Don't Dance - Disney Channel Airing (VHS Capture)
 3921 | 1h28 | an-extremely-goofy-movie-2000-vhs_202505 | Disney's An Extremely Goofy Movie VHS 2000
+3895 | 15m | welcometopoohcornerepisodeoctober1984pt1of2taleofatailmostlikely | Welcome To Pooh Corner episode, October 1984 Pt 1 of 2 (Tale Of A Tail most likely)
 3894 | 8m | yt-5s.com-opening-to-rolie-polie-olie-an-easter-egg-stravaganza-2002-vhs-360p | "Rolie Polie Olie: An Easter Egg-Stravaganza" VHS Opening
 3869 | 12m | DisneyChannelFall1992PreviewShow | The Disney Channel Fall 1992 Preview Show
 3844 | 1h22 | disney-learning-adventures-mickeys-reading-math-fun-2005-vhs | Disney Learning Adventures: Mickey's Reading & Math Fun (2005) VHS
@@ -227,11 +231,13 @@
 [LONG] 3479 | 4h00 | disney-channel-hauntober-2006-pt-2 | Disney Channel Hauntober 2006 Pt 2
 3473 | 49m | flywithvondrake | Fly With Von Drake
 [SERIES,LONG] 3458 | 3h45 | vintage-mickey_202601 | Vintage Mickey (DVD ISO)
+3435 | 4m | welcometopoohcornerepisodeoctober1984part2of2taleofatailmostlikely | Welcome To Pooh Corner episode, October 1984 part 2 of 2 (Tale of a Tail most likely)
 [LONG] 3419 | 3h03 | 1989-the-disney-channel-good-morning-mickey-donald-duck-presents-dtv-the-raccoons | Disney Channel Programming Block: 1989
 3387 | 1h23 | video-ts_20210720 | Coyote Tales (Disney Channel)
 3350 | 41m | disneyland-a-day-at-the-happiest-place-on-earth-1993-vhs | Disneyland: A Day at the Happiest Place on Earth (1993) VHS
 3331 | 45m | vintage-vhs-walt-disney-chip-n-dale-rescue-rangers-undercover-critters | [Vintage VHS] Walt Disney Chip 'n' Dale Rescue Rangers: Undercover Critters
 3310 | 1h00 | walt-disney-cartoon-classics-limited-gold-edition-silly-symphonies-1984-vhs | Walt Disney Cartoon Classics: Limited Gold Edition - Silly Symphonies (1984) VHS
+3309 | 50m | boo-busters-vhs | Boo Busters (1993) VHS - Disney Afternoon Halloween Episode Tape
 3267 | 2h29 | disneys-halloween-treat-fan-recreation-tvprint-pack | Disney's Halloween Treat - 1983 TV Special Fan Recreations
 3258 | 1h02 | duckforhire | Duck For Hire
 [SERIES,LONG] 3185 | 4h37 | srmthfg-season-3-2005-and-06 | Super Robot Monkey Team Hyperforce Go!: The Complete Season 3 (2005-06)
@@ -267,6 +273,7 @@
 2715 | 12m | disneychannelfebruary28th1998 | Disney Channel - February 28th, 1998
 [LONG] 2679 | 4h04 | vol-209-the-disney-channel-dumbo-mickey-henson-fraggle-donald-yogi-teddy-avonlea | Disney Channel Programming Block: 1990
 [SERIES] 2670 | 25m | walt-disney-cartoon-classics-volume-7-starring-donald-daisy-1987-vhs | Walt Disney Cartoon Classics Volume 7 Starring Donald & Daisy (1987) VHS
+2614 | 23m | AllNewMMCS6E19 | All New Mickey Mouse Club - Season 6, Episode 19
 [SERIES] 2612 | 10m | opening-and-closing-to-rolie-polie-olie-tooth-on-the-loose-2002-vhs | Opening and Closing to Rolie Polie Olie: Tooth On The Loose 2002 VHS
 2548 | 51m | musse-piggs-julafton-vhs | Musse Piggs julafton - Komplett VHS-film med originaldubb av Musse Piggs julsaga
 2506 | 1h36 | thebravelittletoasterdamageddisneychannelrecording | The Brave Little Toaster ( Damaged Disney Channel Recording)
@@ -305,6 +312,7 @@
 [SERIES] 2132 | 44m | mickey-donald-and-goofy-the-three-musketeers-vhs-opening | Mickey, Donald and Goofy The Three Musketeers (2004 VHS)
 2123 | 1h00 | vhs-tape-the-disney-channel-cool-nights-the-best-of-the-blues-brothers | VHS Tape - The Disney Channel - Cool Nights - The Best of the Blues Brothers
 2118 | 1h31 | notquitehuman2 | Not Quite Human II
+2113 | 25m | buzz-lightyear-of-star-command-planet-of-the-lost-2003-vhs_202603 | Buzz Lightyear Of Star Command: Planet Of The Lost (Episode Sampler) ( 2003 VHS)
 2103 | 2h02 | race-for-your-life-charlie-brown-toon-disney-woc-tape-jan-2001 | Toon Disney WOC VHS Recording (January 1, 2001)
 2102 | 33m | disney-favorite-stories-mickey-and-the-beanstalk-1994-vhs-new-and-improved-copy | New, Improved VHS Copy #2: Disney Favorite Stories - Mickey and the Beanstalk (1994)
 2102 | 28m | disney-sing-along-songs-vhs-disneyland-fun-its-a-small-world-1990 | Disney Sing Along Songs VHS Disneyland Fun It's A Small World (1990)
@@ -319,6 +327,7 @@
 [SERIES,LONG] 2006 | 5h51 | dvd-transfer-128 | DVD Transfer 128 (Mostly February 2023 Pluto TV Recordings)
 [LONG] 1974 | 5h56 | fox-kids-disney-afternoon-1997-woc | Fox Kids/Disney Afternoon 1997 (WOC)
 [SERIES] 1964 | 1h18 | an-extremely-goofy-movie_202508 | An Extremely Goofy Movie (en-US, VHS Rip)
+[JUNK] 1943 | 2h30 | uml_ep150 | UltraMediaList: Episode 150
 [SERIES] 1932 | 1h36 | dvd-transfer-19 | DVD Transfer 19 (Kids Incorporated recordings from 1994)
 [SERIES,LONG] 1931 | 33h29 | mickry-donald-and-goofy-the-three-musketeers-2004-vhs | All Animated VHS and DVD
 [SERIES,LONG] 1913 | 5h40 | gummi-bears-s-01-e-09-a-gummi-by-any-other-name_202602 | Disney's Adventures of the Gummi Bears Season 1 to 3
@@ -356,6 +365,7 @@
 [SERIES] 1431 | 1h58 | unlabeled-6 | VHS Tape - Unlabeled #6
 1427 | 2h44 | felix-the-cat-the-movie-1988-the-disney-channel | Felix The Cat: The Movie (1988) (The Disney Channel)
 1426 | 6m | 32435436573624513154653w-254565537 | Betty Boop in Zula Hula (1937, 2021)
+[LONG] 1411 | 29h00 | cbc-playground-vhs-recordings-assorted | CBC Playground VHS Recordings - Assorted 1990s Canadian Kids Shows
 [LONG] 1411 | 3h41 | renderedgraphicsdisneycartoonarcade | [View-Master Interactive Vision] Disney Cartoon Arcade
 1403 | 53m | walt-disneys-hier-ist-donald-1994-german-hi-fi-vhsrip-h-264 | Walt Disneys Hier Ist Donald 1994 German Hi-Fi VHSRip
 [SERIES] 1383 | 1h32 | dvd-transfer-79 | DVD Transfer 79 (Even Stevens; NFL Films Highlights and a Pink Panther cartoon)
@@ -387,6 +397,7 @@
 [LONG] 1184 | 5h36 | td-1-tttora | VHS AMC disney tora tora tora hunchback of notredame city of angels
 1173 | 28m | disney-family-album-17-marc-davis | Disney Family Album: Marc Davis
 1162 | 45m | vintage-vhs-duck-tales-masked-maurauders | [Vintage VHS] Duck Tales: Masked Maurauders
+1147 | 32m | mmc-season-6-episode-12-party-day-october-21-1993 | The All-New Mickey Mouse Club ("Party Day" {S6E12} - Where You MMC'd Them First)
 1139 | 28m | mickey-mouse-new-age-1988 | MICKEY MOUSE
 [SERIES] 1131 | 45m | aladdins-arabian-adventures-vol.-3-treasures-of-doom-1995-full-vhs_202508 | Aladdin's Arabian Adventures: Vol. 3 - Treasures of Doom (1995, Full VHS)
 1131 | 23m | vintage-vhs-walt-disney-cartoon-classics-heres-donald | [Vintage VHS] Walt Disney Cartoon Classics: Here's Donald!
@@ -395,14 +406,17 @@
 [SERIES,LONG] 1104 | 5h50 | 20250802_20250802_0700 | Toon Disney (2004; 6 Hours, 3 Discs) Vol. 11 H 264
 1102 | 1h11 | mickey-mouse-club-the-volume-one-featuring-mousekateer-entertainment-1985-reprinted-1994-vhs | The Mickey Mouse Club: Volume One Featuring Mousekateer Entertainment (1985, Reprinted 199
 1091 | 1h59 | disney-on-parade-1971 | Disney On Parade (1971)
+1091 | 1h25 | my-vhs-saga-part-57-promotional | (My VHS Saga #57) Gargoyles The Movie Demo Tape Not For Sale
 [SERIES] 1085 | 2h51 | vts-01-1_20260901 | Disney Channel WOC VHS Recording (May 11/October 13, 2003)
 [SERIES,LONG] 1080 | 3h11 | zoo-life-vhs-with-jack-hanna-bonkers-for-babies-o-60-fps-1995 | Zoo Life Collection Vol.1
+1078 | 49m | ghosts-for-sale-cheap | The Edison Twins (1984) Ghosts For Sale -- Cheap Halloween Episode & How to Haunt a House 
 1072 | 28m | AllNewMMCSeason4Ep.28 | All New Mickey Mouse Club Season 4 Ep. 28
 [LONG] 1064 | 6h08 | old-cartoons-woc-vol.-316-toon-disney-2004-6-hours-vol.-10-h-264 | Saturday Morning Cartoons Toony Disney #316
 1047 | 26m | AllNewMMCSeason5Ep.2 | All New Mickey Mouse Club Season 5 Ep. 2
 1044 | 31m | history-of-disney-halloween-syndication-tv-halloween-specials | History Of Disney Halloween Syndication TV & Halloween Specials
 [LONG] 1034 | 3h06 | disney-channel-robin-hood-bbc1-bbc2-channel-3-north-east-1997-vhs | Disney Channel c. Late-90s – Robin Hood (1973), The Investigators | BBC1 14/09/1997 & 13/1
 1032 | 59m | walt-disney-cartoon-classics-limited-gold-edition-mickey-1984-vhs | Walt Disney Cartoon Classics: Limited Gold Edition - Mickey (1984) VHS
+1027 | 25m | MMCS6E18 | The All New Mickey Mouse Club (MMC) - Season 6, Episode 18 (1993)
 [LONG] 1023 | 3h22 | 2024-03-27-13-51-58_202404 | VHS - Christmas '88 + More
 [SERIES] 1018 | 55m | walt-disney-cartoon-classics-limited-gold-edition- | Walt Disney Cartoon Classics: Limited Gold Edition - Mickey (1986, Full VHS)
 1016 | 1h09 | mickey-mouse-club-the-volume-seven-featuring-guest-star-day-1993-vhs | The Mickey Mouse Club: Volume Seven Featuring 'Guest Star Day'! (1993) VHS
@@ -415,6 +429,8 @@
 973 | 45m | vintage-vhs-duck-tales-lost-world-wonderers | [Vintage VHS] Duck Tales: Lost World Wonderers
 972 | 32m | walt-disney-mini-classics-the-prince-and-the-pauper-1994-japanese-vhs | Walt Disney Mini Classics: The Prince and the Pauper (1994) Japanese VHS
 968 | 7m | capture-a-10_20201028 | Kids Incorporated, 10/23/1989 (partial - rerun from 1987-88)
+[LONG] 966 | 3h05 | 11-episodes-of-digimon-on-jetix-2004_202406 | Digimon Episodes On Jetix / VHS Capture / 2004 Recordings
+962 | 1h40 | disney-event-vhs-recordings-1 | Disney Event Pilot: VHS Recordings #1 (featuring Darkwing Duck: Darkly Dawns the Duck)
 958 | 30m | walt-disney-mini-classics-mickey-and-the-beanstalk-japanese-vhs | Walt Disney Mini Classics: Mickey and the Beanstalk (1991) Japanese VHS
 [LONG] 948 | 3h55 | the-disney-channel-vhs-rip-90s | The Disney Channel VHS Rip 90s
 947 | 2h02 | toon-disney-8-6-2006 | Toon Disney 8/6/2006 VHS Recording
@@ -441,6 +457,7 @@
 [SERIES] 886 | 52m | a-scrooge-mc-duck-movie-part-01-main-titles-what-a-dream | A Scrooge McDuck Movie (1995 VHS)
 886 | 2h02 | the-disney-channel-late-1990s | The Disney Channel- 1997. 2 Full Hours, Goof Troop & Tail Spin
 883 | 1h28 | my-date-with-the-presidents-daughter-1998-disney-channel-vhs-rip | My Date With The President's Daughter 1998
+882 | 23m | ultra-maniac-episode-1-on-disney-channel-usa-december-2005-totally-real-and-rare-vhs-3 | Ultra Maniac Episode 1 On Disney Channel USA, December 2005 (totally Real And Rare, Read d
 869 | 1h28 | disney-sing-along-songs-happy-haunting-party-at-disneyland-in-hd | Disney Sing Along Songs Happy Haunting Party At Disneyland In HD
 861 | 25m | disney-channel-1990-december-3rd | [VHS Recording] Disney Channel Footage [Circa 1989]
 859 | 26m | vintage-vhs-walt-disney-cartoon-classics-silly-symphonies | [Vintage VHS] Walt Disney Cartoon Classics: Silly Symphonies
@@ -457,6 +474,7 @@
 810 | 29m | fb-vid-449084705331479321 | Sabrina The Animated Series: Extreme Harvey (Toon Disney USA Earth Day VHS Tape Recording 
 809 | 48m | disney-channel-more-about-silly-symphonies | Disneyland: More About the Silly Symphonies (Vault Disney Airing, Circa Late 1990s)
 [LONG] 806 | 12h15 | abc-family-disc-two | '05,'06,'07 Recorded VHS Tape: Disney Channel, ABC Family
+803 | 29m | youtube-aPKfFtP0PiE | Dumbo's Circus | "Sebastian's Treasure" (Full Episode)
 797 | 51m | OnceUponATreeVolumeSevenCantWaitToPaintAndDuckTales | Once Upon A Tree Volume Seven Can't Wait To Paint And Duck Tales
 779 | 1h14 | WTXL_27-1_WTXL-HD_20231215_020200_Disney_100_A_Century_of_Dreams_-_A_Special__Edition_of_2020 | Disney 100: A Century of Dreams - A Special Edition of 20/20 : WTXL : December 14, 2023 9:
 775 | 1h00 | 20250125_20250125_1836 | 1992 04 Disney Afternoon Talespin & Darkwing Duck
@@ -470,11 +488,13 @@
 [SERIES] 752 | 55m | a-goofy-movie-2000-v-hs-1of-22 | A Owl Movie (2000 VHS)
 748 | 30m | dumbos-circus-a-lion-needs-a-mane-tman | Dumbo's Circus- A Lion Needs A Mane
 [SERIES] 747 | 33m | www.ssvid.net--Sabrina-the-Animated-Series-on-Disney-Channel-October-2002 | Sabrina The Animated Series on Disney Channel (October 2002) VHS 📼
+743 | 46m | darkwingduck-themovie | Darkwing Duck: The Movie - Darkly Dawns the Duck
 739 | 23m | capture-a-5321 | Disney Channel Spring Preview Show (March 1995)
 737 | 25m | ArmoredAnimals | Armored Animals
 [SERIES] 725 | 46m | tale-spin-volume-1-true-baloo-1991-vhs-better-bitrate | TaleSpin Volume 1: True Baloo (1991) VHS
 [SERIES] 723 | 50m | a-goofy-movie-2000-vhs_202311 | A Scrooge McDuck Movie (2000 VHS)
 699 | 2h03 | Disney-Channel-2008-VHS-RIP | Disney Channel June 2008 VHS RIP
+[SERIES] 697 | 1h01 | disney-cast-tv-69 | Disney's Cast TV: Episode 69 (VHS Rip)
 695 | 58m | MickeyMouseClubMMCRocksThePlanetT | The All New Mickey Mouse Club (MMC) Rocks The Planet
 [SERIES] 695 | 4m | img-6366 | Closing to An Extremely Goofy Movie 2000 VHS
 693 | 1h52 | donaldundco-1 | Donald Duck und Co. Part 1
@@ -494,6 +514,7 @@
 659 | 46m | duck-tales-lost-world-wanderers-1989-vhs-better-bitrate | DuckTales: Lost World Wanderers (1989) VHS
 657 | 46m | duck-tales-masked-marauders-1988-vhs-better-bitrate | DuckTales: Masked Marauders (1988) VHS
 [SERIES] 654 | 1h56 | chucklevison-uk-vhs-and-dvd-collection | ChuckleVision - Goofy Golfers (BBCV 4906)
+[LONG] 651 | 3h05 | digimononjetix | 11 Episodes Of Digimon On Jetix / VHS Capture / 2004 Recordings
 642 | 46m | duck-tales-daredevil-ducks-1988-vhs-better-bitrate | DuckTales: Daredevil Ducks (1988) VHS
 633 | 46m | duck-tales-raiders-of-the-lost-harp-1990-vhs | DuckTales: Raiders of the Lost Harp (1990) VHS
 632 | 50m | goof-troop-the-race-is-on-1993-vhs | Goof Troop: The Race is On! (1993) VHS
@@ -513,11 +534,13 @@
 551 | 1h28 | disney-channel-good-morning-mickey-pooh-corner-donald-duck-presents-july-8-1985 | ARCHIVE - #53 (Disney Channel - Good Morning Mickey!, Pooh Corner, Donald Duck Presents (J
 550 | 46m | duck-tales-high-flying-hero-1988-vhs | DuckTales: High-Flying Hero (1988) VHS
 [SERIES] 550 | 27m | walt-disney-cartoon-classics-volume-4-silly-symphonies-1987-vhs-better-bitrate | Walt Disney Cartoon Classics Volume 4: Silly Symphonies! (1987) VHS
+549 | 23m | bear-in-the-big-blue-house-the-big-sleep | Bear In The Big Blue House - The Big Sleep
 [LONG] 548 | 4h50 | 1985-disney-channel-house-of-dies-drear-dtv-the-point-misadventures-of-me | 1985 - Disney Channel - House of Dies Drear, DTV, The Point, Misadventures of Merlin Jones
 545 | 20m | april-2021-4-k-japan-tripig-in-4-k | Splash Mountain, Tokyo Disneyland - April 2021 (Recovered 4K Video)
 544 | 56m | tape-2-tex-avery-spawn-nbc-goosbumbs-werewolf | Tape 2 - Tex Avery & Spawn NBC & Goosbumbs Werewolf
 543 | 49m | walt-disney-cartoon-classics-volume-5-disneys-best-of-1931-1948-1983-vhs-new-improved-copy | Walt Disney Cartoon Classics: Disney's Best of 1931-1948 (1983) VHS - New, Improved Copy
 541 | 47m | mickeys-60th-birthday-japanese-dub | Mickey's 60th Birthday Japanese Dub
+540 | 28m | 001-40-winks-for-dink-tdc | Dumbo Circus Episode 40 Winks For Dink - Disney Channel
 540 | 24m | uncommon-ephemera-vhs-V98 | The Art of Disney Animation (Disney Channel Documentary)
 [SERIES] 538 | 58m | vid-20230404-083500 | ChuckleVision: Goofy Golfers (1993 UK VHS)
 536 | 9m | disneyland-christmas-spectacular-vhs-opening | Disneyland Christmas Spectacular VHS Opening
@@ -535,6 +558,7 @@
 513 | 20m | disney-channel-quest-ce-que-vous-allez-imaginer | Disney Channel : Qu'est Ce Que Vous Allez Imaginer ?
 [LONG] 513 | 3h25 | mmc-marathon | VHS Recording: Where'd You MMC Them? Marathon (Disney Channel Sept. 9, 1999)
 513 | 1h50 | molly_201912 | What if Molly of Denali was a Long Running Program
+[SERIES] 510 | 47m | disney-cast-tv-37 | Disney's Cast TV: Episode 37 (VHS Rip)
 510 | 2h50 | fish-hooks-tvrips | Fish Hooks (Disney Channel TV Rips)
 507 | 40m | the-disney-channel-dumbos-circus-everybodys-doing-it-welcome-to-pooh-corner-slee | ARCHIVE - #19 (The Disney Channel - Dumbo's Circus - Everybody's Doing It, Welcome to Pooh
 500 | 27m | sport-goofys-vacation-1989-japanese-vhs_202604 | Sport Goofy's Vacation (1989) Japanese VHS
@@ -547,24 +571,3 @@
 488 | 37m | disney-favorite-stories-peter-and-the-wolf-1994-vhs-new-improved-copy_202603 | Disney Favorite Stories: Peter and the Wolf (1994) VHS - New, Improved Copy
 [LONG] 487 | 5h27 | 1985.12.00-kdaf-friendly-persuasion-1986-disney-channel-hans-christian | December 1985 - KDAF - Friendly Persuasion - 1986 - Disney Channel - Hans Christian Anders
 487 | 24m | cartoon-classics-with-mickey-mouse-and-friends | Cartoon Classics With Mickey Mouse And Friends VHS Copy
-485 | 43m | disneys-all-american-sports-nuts | The Magical World of Disney: Disney's All American Sports Nuts (Disney Channel Airing, Cir
-[LONG] 483 | 6h10 | toon-disney-movie-and-one-piece-episodes | Toon disney movie and One Piece episodes
-480 | 1h28 | for-our-children-the-concert | For Our Children The Concert
-478 | 55m | donalds-greatest-hits | Donald's Greatest Hits (1996)
-477 | 28m | walt-disney-mini-classics-the-prince-and-the-pauper-1991-vhs-brand-new-copy | Walt Disney Mini Classics: The Prince and the Pauper (1991) VHS - Brand New Copy
-474 | 28m | disney-2-x-2 | Walt Disney Cartoon Classics: Starring Silly Symphonies: Animals Two by Two (VHS)
-472 | 1h36 | FTBDisneyChannel | Follow That Bird (Disney Channel Airing)
-471 | 4m | youtube-g6tuepmUmJg | Mickey Mouse Hacks a Military Computer
-[LONG] 466 | 9h24 | sister-sister-s-4 | Sister, Sister - Season 4
-[LONG] 465 | 6h14 | mickey-donald-and-goofy-the-three-musketeers-2004-vhs | All Animated VHS and DVDS
-456 | 23m | 01-sidekicks-1986-are-these-your-kicks | 01 Sidekicks 1986 Are These Your Kicks)
-449 | 2h04 | 20250102_20250102_0641 | Disney Channel Cartoons (1994)
-[LONG] 447 | 5h34 | 20220609-165114 | The Brave Little Toaster & Not Quite Human (July 18th 1999 TV Airings) Tape
-447 | 8m | the-final-broadcast-of-fox-channels-disney-channel-philippines | The FInal Broadcast of FOX Channels + Disney Channel (Philippines)
-446 | 1h58 | mickey-and-donalds-greatest-hits-2026 | Mickey and Donald's Greatest Hits (2026)
-[SERIES] 446 | 19m | the-lone-chipmunks | The Lone Chipmunks (DVD ISO)
-445 | 6m | crazy-over-daisy-sc | Um Amor de Bicicleta
-[SERIES] 444 | 27m | full-vhs-tape-the-unsinkable-donald-duck-with-huey-dewey-and-louie-1986-vhs_202507 | Full VHS Tape The Unsinkable Donald Duck With Huey, Dewey And Louie 1986 Vhs
-440 | 54m | walt-disney-cartoon-classics-volume-13-silly-symphonies-fanciful-fables-1986-vhs_202602 | Walt Disney Cartoon Classics: Silly Symphonies - Fanciful Fables (1986) VHS
-[SERIES] 420 | 1h10 | 2022-06-02-00-44-11 | (Tricks Tapes) Duck Tales - Fool of The Nile - Full VHS
-[SERIES] 418 | 5m | opening-to-gargoyles-the-movie-australian-vhs-1997 | Opening To Gargoyles The Movie Australian VHS 1997

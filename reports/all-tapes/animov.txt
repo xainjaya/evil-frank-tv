@@ -1,4 +1,4 @@
-# Ch 41 Animated Features (animov): 456 tapes
+# Ch 41 Animated Features (animov): 459 tapes
 # [flags] views | length | archive id | title
 101130 | 1h41 | street-fighter-ii-the-animated-movie-uncensored-1994 | Street Fighter II The Animated Movie UNCENSORED (1994)
 77470 | 19h16 | cmodeal_gmail_Ncc | The Ten Commandments ( 2009) Bible Animated Movie HD
@@ -28,6 +28,7 @@
 4432 | 8m | missile_named_mac | Missile Named Mac, A
 4387 | 1h14 | gullivers-travels-1939...-bbc-video-laser-disc | Gulliver's Travels (1981, Full Laserdisc)
 4340 | 8m | achristmasgift_20170601 | A Christmas Gift
+4043 | 39m | the-pink-panthers-zaniest-adventures-1993-vhs | All Animated Movie and TV and Episode and VHS and DVD Capture
 3928 | 1h17 | mr.-bug-goes-to-town-1941 | Mr. Bug Goes to Town (1941)
 3780 | 1h14 | valhalla-1986 | Valhalla (1986) Animated Film in Danish/Dansk
 3707 | 1h41 | street-fighter-ii-the-animated-movie-1994-720p-blu-ray-yts.-mx | Street Fighter II The Animated Movie ( 1994) [ 720p] [ Blu Ray] [ YTS. MX]
@@ -41,11 +42,13 @@
 2752 | 6h32 | nezha-2-2025 | Ne Zha 2 ( 2025)
 2719 | 1h32 | daisy-a-hen-into-the-wild-2011_202501 | Leafie, A Hen Into The Wild (2011) (UNCUT, EN subtitles)
 2713 | 1h21 | goat-story-old-prague-legends-full-animaton-movie-english-family-cartoon-free-animated-movie | Goat Story Old Prague Legends Full Animaton Movie English Family Cartoon Free Animated Mov
+2695 | 1h03 | bear-in-the-big-blue-house-live-2003-dvd_202307 | All Animated Movie and TV and Episode and VHS and DVD Capture
 2599 | 6m | wuc7Zieci2aiBeiThoph | The Very Hungry Caterpillar - Animated Film
 2559 | 8m | thefly_201705 | The Fly
 2531 | 4h52 | the-batman-superman-movie | The Batman Superman Movie (1997) DVD ISO
 2515 | 8m | santastoys_201705 | Santa's Toys
 2495 | 1h16 | hellboy-blood-and-iron-full-animated-movie | Hellboy: Blood and Iron
+2465 | 2h26 | tom-jerry-shiver-me-whiskers-2006 | All Animated Movie and TV and Episode and VHS and DVD Capture
 2434 | 28m | precious-moments-timmys-gift | PRECIOUS MOMENTS TIMMYS GIFT
 2419 | 4h53 | balto-dvds | Balto (1995) & Balto Wolf Quest (2002) DVD ISOs
 2417 | 25m | the-cat-in-the-hat-1971-animated-film-vhs-rip | The Cat In The Hat 1971 Animated Film VHS RIP
@@ -75,6 +78,7 @@
 1541 | 1h46 | treasure-island-ussr-1988-kievnauchfilm-with-english-subtitles-480p-25fps-h-264-128kbit-aac | Treasure Island/Return To Treasure Island (USSR Animated Movie)
 1539 | 1h09 | the-snow-queen-1957-1959-english-dub_202507 | The Snow Queen (1957) - 1959 English Dub
 1512 | 24m | the_strip_show_1995 | The Strip Show (1995)
+1508 | 2h51 | sabrina-friends-forever-2003-vhs | All Animated Movie and TV and Episode Parts and VHS and DVD Capture Parts
 1487 | 1h19 | fears_of_the_dark | Fear(s) of the Dark (2007)
 1478 | 22h03 | dcamu-complete | DCAMU - DC Animated Movie Universe Collection
 1470 | 37m | hulk-vs-wolverine | H VS. W
@@ -211,6 +215,7 @@
 381 | 9m | youtube-57VTEKhZW3Q | CRUELLA (2021) | Behind the Scenes of Emma Stone Disney Movie
 378 | 28m | you-cut-20250318-162244895 | ANIMATED RANDOM MOVIE VILLAINS DEFEATS/DEATHS (PART 2)
 378 | 25m | you-cut-20260315-185715081 | ANIMATED RANDOM MOVIE VILLAINS DEFEATS/DEATHS (PART 6) (FINAL PART) (INCLUDING HOPPERS)
+377 | 5h49 | the-pink-panthers-zaniest-adventures-1997-vhs | All Animated Movie and TV and Episode and VHS and DVD Capture
 375 | 1h12 | extraordinary-tales-2013-christopher-lee-bela-lugosi-guillermo-del-toro-roger-co | Extraordinary Tales (2013) Christopher Lee, Bela Lugosi, Guillermo Del Toro, Roger Corman
 374 | 1h18 | animal-treasure-island | Animal Treasure Island
 374 | 1h15 | crulic-the-path-to-beyond | Crulic - The Path to Beyond (2011)
@@ -227,7 +232,7 @@
 344 | 23m | xd-44974-nasa-electric-propulsion-in-space-vwr-1 | “ ELECTRIC PROPULSION ” 1960s NASA SPACE RACE ELECTRIC THRUSTER CONCEPT ANIMATED FILM XD44
 341 | 1h36 | the_star_of_cottonland | The Star of Cottonland (1984)
 340 | 24m | the_grinch_grinches_the_cat_in_the_hat | The Grinch Grinches the Cat in the Hat (1982)
-337 | 3h22 | super-kid-1994-english-and-greek-dubs_202308 | Super Kid (1994, English and Greek dubs)
+[JUNK] 337 | 3h22 | super-kid-1994-english-and-greek-dubs_202308 | Super Kid (1994, English and Greek dubs)
 333 | 13m | youtube-fT_LdcWFHkA | How Pixar’s ‘Toy Story 4’ Was Animated | Movies Insider
 332 | 1h19 | hakujaden-the-tale-of-the-white-serpent_202605 | Hakujaden: The Tale Of The White Serpent (1958) [English Sub]
 331 | 18m | captain_sturdy | Captain Sturdy: Back in Action (2001) and Captain Sturdy: The Originals (2003)
@@ -422,7 +427,7 @@
 120 | 34m | youtube-I4cB9CBVddo | What the HELL is Roadside Romeo? (FAILED Foreign Disney Movie)
 119 | 47m | avseq-02_20211008 | Nien Resurrection
 119 | 57m | computer-animation_202506 | COMPUTER ANIMATION MARVELS
-119 | 1h25 | u-0026-raggedy-ann-u-0026-andy-a-musical-adventure-1977 | Ρακένδυτοι Άνν & Άντυ (1977) | Greek Dub of Raggedy Ann & Andy: A Musical Adventure
+[JUNK] 119 | 1h25 | u-0026-raggedy-ann-u-0026-andy-a-musical-adventure-1977 | Ρακένδυτοι Άνν & Άντυ (1977) | Greek Dub of Raggedy Ann & Andy: A Musical Adventure
 118 | 1h08 | the-adventures-of-ichabod-and-mr.-toad-1949_202610 | The Adventures of Ichabod and Mr. Toad (1949)
 117 | 40m | 9-bts | 9 (2009) | Behind the Scenes
 117 | 1h30 | ratchet-and-clank-hebrew | Ratchet And Clank: The Movie (Hebrew DUB)
@@ -453,6 +458,4 @@
 106 | 22m | uncle_gus | Uncle Gus: For the Love of Monkeys (2000) and Uncle Gus: Not So Fast! (2001)
 106 | 1h31 | ytdown.com-you-tube-atlas-the-animated-movie-official-releas-media-qj-nh-74-d-0-yci-001-1080p | Atlas: The Animated Movie
 105 | 25m | YoureInLoveCharlieBrown-1967-1080p | You're In Love CharlieBrown1967
-105 | 11m | that_crookd_sipp | That Crook'd 'Sipp (2007)
 105 | 8m | youtube-QsRi4VaJKlk | TOGO (2019) | Behind the Scenes of Disney Dog Movie
-103 | 17m | zolushka-1979-cinderella-vintage-russian-animation-film | Cinderella - Zolushka (1979) 1080p | Vintage Animation Film

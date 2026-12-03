@@ -1,4 +1,4 @@
-# Ch 21 80s Toy & Superhero Cartoons (toytoon): 412 tapes
+# Ch 22 80s Toy & Superhero Cartoons (toytoon): 460 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 386950 | 9h23 | 1983-alvin-and-the-chipmunks-complete | Alvin & The Chipmunks 1983 Complete Series + Bonus
 [SERIES,LONG] 182996 | 9h39 | the-real-ghostbusters | The Real Ghostbusters - Complete Series
@@ -11,6 +11,7 @@
 [LONG] 50975 | 9h52 | Reboot-HD | ReBoot Hd
 38711 | 2h39 | jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010 | Most Offensive Videos
 [LONG] 36652 | 9h21 | filmations-ghostbusters-19860 | Filmation's Ghostbusters (1986) (Complete)
+[SERIES,LONG] 34990 | 6h06 | transformers-season-1 | Transformers Season 1 1984 (1080p)
 [LONG] 29971 | 9h21 | filmations-ghostbusters | Filmation's Ghostbusters (1986)
 [LONG] 27966 | 9h48 | alvin83 | Alvin & The Chipmunks (1983) - WITH CORRECTED PITCH AND SPEED
 [SERIES] 25536 | 52m | Mr.MagoosChristmasCarol1962 | Mr. Magoo's Christmas Carol (1962) [Laserdisc]
@@ -18,26 +19,39 @@
 [LONG] 22390 | 6h42 | MaverickTF | Transformers - Complete Original Series: Deluxe Edition
 [LONG] 20353 | 8h27 | transformers-super-god-masterforce-english-dub | Transformers Super God Masterforce ENGLISH DUB
 [SERIES] 19923 | 1h24 | rainbow-brite-and-the-star-stealer-full-length-feature-film | 🎬🌈 Rainbow Brite And The Star Stealer ( Full Length Feature Film) 🌈🎬
+[SERIES,LONG] 18055 | 8h10 | tmnt-season-3-2 | Teenage Mutant Ninja Turtles 1987 Season 3 Part 2 (1080p Upscale)
 [LONG] 17891 | 6h34 | TMNT2K3RadPack | Teenage Mutant Ninja Turtles (2003) - Radical Pack (Volumes 1-4)
 [LONG] 16654 | 11h27 | a-boy-named-charlie-brown_202603 | Peanuts Specials
 [LONG] 16615 | 9h07 | transformers-headmasters-english-dub | Transformers Headmasters ENGLISH DUB
+[SERIES,LONG] 16600 | 9h52 | re-boot-episode-7-the-crimson-binome | ReBoot ★ Complete TV Series with Subtitles and MKV
+[SERIES,LONG] 16566 | 5h10 | real-ghostbusters-1 | The Real Ghostbusters Season 1 (1080p Upscale)
+[SERIES,LONG] 16416 | 6h20 | tmnt-season-9-10 | Teenage Mutant Ninja Turtles 1987 Season 9 & 10 (1080p Upscale)
 [LONG] 14748 | 21h18 | digitalized-serbian-bought-and-dubbed-old-cartoons-and-movies-digitalizovani-srp | Digitalized Serbian Bought And Dubbed Old Cartoons And Movies Digitalizovani Srpski Sinhro
 [SERIES,LONG] 14636 | 5h16 | bbcavengers | The BBC Avengers VHS Box Set No.01
 [LONG] 13497 | 3h38 | CharlieBrownAndGarfieldChristmasAndStarTrekNextGen | Charlie Brown/Garfield Christmas/Star Trek Next Generation Episodes TV Broadcasts (VHS Rip
 [LONG] 13378 | 29h59 | metv-toons | MeTV Toons Classic Cartoon Blocks
 [SERIES,LONG] 13339 | 4h40 | inhumanoidsCompleteSeriesAIUpscale | Inhumanoids Complete Series (Upscale)
 [LONG] 13031 | 8h51 | transformersrobotsindisguise2001 | Transformers RID 2001
+12756 | 35m | alvin-and-the-chipmunks-sing-along-ragtime-cowboy-joe | Alvin and the Chipmunks Sing Alongs - Ragtime Cowboy Joe
+[LONG] 12619 | 5h59 | Thundercats_Cartoon | Thundercats Cartoon
 12243 | 2h05 | track-02-5 | Fairly Odd Parents Wishology Part 3, Transformers Animated, Big O and Jimmy Two-Shoes
 [SERIES] 11953 | 2h09 | vts-01-1_202010 | Afternoon Cartoons WOC - Fat Albert - GI Joe - Batman (1980's, 1996)
 11665 | 1h24 | thundercats-exodus-vhs | ThunderCats 'Exodus' VHS
+11491 | 56m | spiderman-thevenomsaga-restored | Spider-Man: The Venom Saga - The Spidey VHS Cut (1996)
 [SERIES,LONG] 11453 | 6h09 | rainbow-brite-complete-vhs-set | Rainbow Brite Complete Series from VHS
+[LONG] 11417 | 11h43 | action-force-episode-collection | Action Force episode collection
 [LONG] 11276 | 9h01 | transformers-beast-wars | Transformers Beast Wars
+[LONG] 11153 | 6h22 | the-new-adventures-of-he-man-episode-14-the-seeds-of-resistance | The New Adventures Of He Man
 [SERIES] 10606 | 25m | youreinthesuperbowlcharliebrown | Full VHS: You're In The Super Bowl, Charlie Brown (1994 Shell VHS)
+[SERIES,LONG] 10226 | 9h20 | real-ghostbusters-2-1 | The Real Ghostbusters Season 2 Part 1 (1080p Upscale)
+[SERIES,LONG] 10028 | 9h19 | inspector-gadget-1-1 | Inspector Gadget Season 1 Part 1 (1080p Upscale)
+[SERIES,LONG] 9874 | 9h20 | real-ghostbusters-2-2 | The Real Ghostbusters Season 2 Part 2 (1080p Upscale)
 9718 | 1h49 | 2005_02_26_4KidsTV_vhs | 4Kids TV - February 26, 2005 VHS
 [SERIES,LONG] 9540 | 9h10 | challenge-of-the-gobots | GOBOTS - Challenge of the GoBots (1984) 720p
 9482 | 27m | alvin-and-the-chipmunks-christmas-special | Alvin and the Chipmunks Christmas Special (VHS)
 9093 | 28m | a-charlie-brown-thanksgiving-original-cbs-nov.-20th-1973-airing. | A Charlie Brown Thanksgiving (Original TV Broadcast -1973)
 [LONG] 9042 | 9h43 | visionaries-disc-1 | VISIONARIES Knights of the Magical Light (PAL)
+[SERIES,LONG] 8928 | 4h58 | slimer-complete-series | Slimer Complete Series 1988 (Real Ghostbusters Spin-Off)
 [SERIES] 8892 | 46m | strawberry-shortcake-housewarming-surprise-1983-family-home-entertainment-1984 | Full VHS Tape: Strawberry Shortcake: Housewarming Surprise (1983) - FAMILY HOME ENTERTAINM
 [SERIES] 8454 | 2h09 | return-of-the-green-goblin | Spider-Man: The Return of the Green Goblin (2002 VHS rip)
 8406 | 2h39 | full-1st-ever-toonami-block-3-17-96 | Full 1st Ever Toonami Block 3-17-97
@@ -45,7 +59,9 @@
 7788 | 1h40 | inspector-gadget-2-vhs | Inspector Gadget 2 VHS
 7771 | 1h31 | vhs-tape-inspector-gadget-1999 | VHS Tape: Inspector Gadget (1999)
 [SERIES,LONG] 7325 | 9h16 | silverhawks-hd | Silverhawks 720p
+[SERIES,LONG] 7233 | 6h13 | real-ghostbusters-5 | The Real Ghostbusters Season 5 (1080p Upscale)
 [LONG] 7028 | 9h08 | g.-i.-joe-extreme-s-01-e-08-crawling-from-the-wreckage | G.I. Joe Extreme
+[SERIES,LONG] 6970 | 4h58 | real-ghostbusters-3 | The Real Ghostbusters Season 3 (1080p Upscale)
 [LONG] 6818 | 6h23 | vhs-tape-november-1988-carebears-movie-ii-cartoons-childrens-shows-national-geog | VHS Tape - November 1988 - Carebears Movie II, Cartoons, Childrens Shows, National Geograp
 [LONG] 6568 | 9h10 | tfraw-g-2s-1-05-heavy-metal-war | Transformers: Generation 2
 [SERIES,LONG] 6448 | 4h43 | blackstar-complete-series-1981 | Blackstar - Complete Series 1981
@@ -64,17 +80,21 @@
 5528 | 1h43 | the-avengers-1998-vhs-screener-mediahoarderz.com | The Avengers 1998 [VHS Screener] [MediaHoarderz.com]
 [LONG] 5404 | 11h51 | tmnt-tape-1-btq-7-1990 | TMNT Tapes (BTQ-7, 1990)
 [LONG] 5374 | 4h44 | 13-the-zombie-masters | Blackstar
+5362 | 21m | youtube-GlRMunEPAYg | Battletoads - The Cartoon - Pilot Episode - Full Episode - Battletoads TV Series
 5316 | 52m | the-care-bears-battle-the-freeze-machine-1984-etc. | The Care Bears Battle The Freeze-machine (1984) (1985 (FHE) VHS)
+[SERIES,LONG] 5267 | 3h02 | real-ghostbusters-4 | The Real Ghostbusters Season 4 (1080p Upscale)
 [SERIES] 5257 | 46m | full-vhs-teenage-mutant-ninja-turtles-case-of-the-killer-pizzas-family-home-entertainment-1990-vhs | FULL VHS: Teenage Mutant Ninja Turtles - Case of the Killer Pizzas [Family Home Entertainm
 5067 | 7m | thisisamericacharliebrownthemayflowervoyagespartial | This Is America, Charlie Brown (The Mayflower Voyages: Partial)
 [LONG] 5061 | 9h16 | she-ra-princess-of-power_202506 | She-Ra Princess Of Power
 4992 | 28m | garfieldgoeshollywood1990vhs | Garfield Goes Hollywood 1990 VHS
 4953 | 2h46 | cartoon-wrestling-block-late-80s-early-90s | Cartoon & Wrestling Block Late 80s Early 90s
 [LONG] 4910 | 8h51 | extreme-ghostbusters | Extreme Ghosbusters
+[SERIES,LONG] 4902 | 7h25 | inspector-gadget-2 | Inspector Gadget Season 2 (1080p Upscale)
 [SERIES] 4893 | 1h49 | full-vhs-teenage-mutant-ninja-turtles-season-1-family-home-entertainment-2004-vhs | FULL VHS: Teenage Mutant Ninja Turtles - Season 1 [Family Home Entertainment] (2004 VHS)
 4791 | 28m | centurions-premiere-4-7-1986 | Centurions "The Sky Is Burning" - April 7, 1986 (W/O/C)
 [LONG] 4788 | 9h18 | thunder-cats-season-01-1985 | ThunderCats Season 01 (1985)
 4650 | 1h15 | care-bears-adventures-in-wonderland | Care Bears Adventures In Wonderland
+4611 | 1h40 | jem-truly-outrageous-extended | Jem and the Holograms The Movie: Truly Outrageous (1986) (Starlight Video Extended Edition
 [LONG] 4557 | 5h20 | TCBClassic19851988 | The Care Bears (Classic) - TV Series - (1985 - 1988) (Complete)
 [SERIES] 4550 | 1h00 | 2023-10-21-16-55-52 | Balamory, Archie's Inventions (UK DVD 2004)
 4546 | 1h02 | felix-the-cat-1990s-tv-prints | Felix the Cat: Season 2 (1960) (1990's TV prints)
@@ -82,20 +102,28 @@
 4438 | 1h12 | inspector-gadget-gadget-s-greatest-gadgets-2000-us-vhs | Inspector Gadget Gadget S Greatest Gadgets 2000 US VHS
 4430 | 25m | itwasmybestbirthdayevercharliebrown1997 | It Was My Best Birthday Ever, Charlie Brown! (1997)
 [SERIES,LONG] 4293 | 11h35 | blackstar-dvd-iso | Blackstar - The Complete Series DVD ISOs (BCI Set)
+[SERIES,LONG] 4219 | 9h07 | episode-25-the-final-demise-of-the-king-of-destruction | Transformers - The Headmasters (English Dub) Complete Series
 [SERIES] 4207 | 1h40 | vts-01-1_20210129 | GIJOE 1st miniseries (FHE VHS)
 [SERIES] 4199 | 21m | tf-animated-battlepack-dvd | TRANSFORMERS ANIMATED THE BATTLE BEGINS DVD (PAL)
 4161 | 1h33 | g.-i.-joe-the-movie-1987_202201 | G. I. JOE: The Movie (1987)
+[SERIES,LONG] 4120 | 9h21 | inspector-gadget-1-2 | Inspector Gadget Season 1 Part 2 (1080p Upscale)
+[SERIES,LONG] 4098 | 7h52 | tmnt-s05 | Teenage Mutant Ninja Turtles 1987 Season 5 (1080p Upscale)
 4082 | 1h10 | alvin-and-the-chipmunks-sing-along-ragtime-cowboy-joe_202405 | Alvin And The Chipmunks Sing Alongs VHS Collection
 [LONG] 4051 | 5h04 | toxic-crusaders-1991_202403 | Toxic Crusaders (1991)
 4046 | 44m | the-care-bears-rainy-day-activities | The Care Bears Rainy Day Activities
 [LONG] 4036 | 7h21 | rbtch-cent-spring1986 | Robotech & Centurions - KTVT-TV 11 / March 31-April 11, 1986 (W/O/C)
 3972 | 2h27 | she-ra-thebattleofbrightmoon | She-Ra and the Princesses of Power: The Battle of Bright Moon - The Animated Movie
+[LONG] 3957 | 8h27 | cobra-strike-g.-i.-joe-sigma-6-episode-1-full-episode-g.-i.-joe-official | G. I. JOE Sigma 6 (2005-2006)
+3812 | 1h21 | mask-the-movie-1989-uk-vhs_202412 | M.A.S.K. The Movie
 3745 | 1h18 | alvin-and-the-chipmunks-the-chipmunk-adventure-1998-rare-avon-vhs | Alvin And The Chipmunks The Chipmunk Adventure 1998 RARE AVON VHS
 [SERIES] 3712 | 26m | NostalgiaCriticTeenageMutantNinjaTurtlesCartoon | Nostalgia Critic Teenage Mutant Ninja Turtles Cartoon
 [SERIES,LONG] 3683 | 6h14 | widget-season-1 | Widget the World Watcher - The Complete Season 1
 [SERIES] 3586 | 1h12 | garfield-as-himself-uk-dvd-2004 | Garfield As Himself (UK DVD 2004)
 3585 | 58m | a-cbs-special-presentation-christmas | A CBS Special Presentation (WOC) (1987-12-21)
+3541 | 2h52 | DownstairsTheaterEpisode3.5 | Downstairs Theater Episode 3.5
+[LONG] 3534 | 9h42 | voltron-the-third-dimension-episode-24-mind-games | [Bad Quality Version] Voltron: The Third Dimension
 3505 | 1h47 | televisator-2-la-derniere | Televisator 2 La Derniere
+[SERIES] 3494 | 1h09 | TFG1JPENSUB | Transformers G1 Episode 1-3 Japanese dub English subs
 3428 | 58m | WCBScartoons1985woc | WCBS-TV 2 Primetime Cartoons - March 23, 1985 (W/O/C)
 3360 | 42m | pony.-mov-the-movie | PONY. MOV The Movie
 [SERIES] 3360 | 1h25 | vts-01-1_20210203 | TF TM (FHE VHS)
@@ -106,6 +134,7 @@
 3254 | 23m | voltron_the_third_dimension-ep1 | Voltron: The Third Dimension Ep 1"Escape from Bastille-12" (1998)
 [SERIES] 3227 | 2h12 | Teenage-Mutant-Ninja-Turtles-1987-Laserdisc-FM-RF | Teenage Mutant Ninja Turtles [1987] LaserDisc Collection - FM RF Rips
 [SERIES] 3222 | 1h07 | inspector-gadget-volume-1-1987-uk-vhs | Inspector Gadget Volume 1 (1987 UK VHS)
+[LONG] 3182 | 7h03 | its-the-easter-beagle-charlie-brown-1998-vhs_202305 | House Projects
 3174 | 1h20 | m.-a.-s.-k.-the-movie-2-1986-mobile-armoured-strike-kommand | M.A.S.K. The Movie II
 [LONG] 3152 | 9h18 | el-inspector-gadget | El Inspector Gadget
 3114 | 1h31 | voltron.-legendary.-defender.-s-01-e-01.-web.-x-264-deflate | Voltron. Legendary. Defender. S 01 E 01. WEB. X 264 DEFLATE
@@ -126,6 +155,7 @@
 2878 | 1h00 | gi-joe-spy-troops | GI JOE SPY TROOPS
 [SERIES] 2861 | 1h08 | vts-01-1_20210201_2320 | TF - MTMTE (FHE volume 1 VHS)
 2850 | 1h34 | teenage-mutant-ninja-turtles-the-coming-out-of-their-shells-tour | Teenage Mutant Ninja Turtles - The Coming Out of Their Shells Tour
+2826 | 2h52 | she-ra-princess-of-power-episode-21-the-stone-in-the-sword | She Ra Princess Of Power Episode (1985)
 2807 | 1h31 | teenage-mutant-ninja-turtles-ii-1991-vhs-rip | TEENAGE MUTANT NINJA TURTLES II 1991 VHS RIP
 2806 | 1h53 | s-01e-01-the-m.-a.-s.-s.-device-1-the-cobra-strikes-extended-edition-dtv-4-chf-3 | G.I. Joe A Real American Hero HD Remaster
 [SERIES,LONG] 2798 | 9h37 | transformers-super-god-masterforce-the-complete-series | Transformers Super-God Masterforce: The Complete Series
@@ -148,6 +178,7 @@
 [SERIES,LONG] 2444 | 9h23 | conan-the-adventurer-complete-series-1992 | Conan - The Adventurer - Complete series 1992
 2432 | 26m | MastersOfTheUniverseVideobook1985 | Masters Of The Universe Videobook
 [SERIES] 2388 | 25m | family-home-entertainment | Care Bears Gram Bears Thanksgiving Surprise ( 2004 VHS Rip)
+[SERIES] 2373 | 23m | gadget-christmas | Inspector Gadget Saves Christmas (1080p Upscale)
 2365 | 1h29 | Transformersanduntik | Transformers Animated and a little Huntik
 [SERIES] 2341 | 14m | img-6140_202304 | Closing to It's the Pied Piper, Charlie Brown 2000 VHS
 2327 | 24m | here-comes-garfield | Here Comes Garfield
@@ -156,6 +187,7 @@
 2289 | 25m | charlie-brown-super-bowl | You're in the Super Bowl,Charlie Brown VHS Copy
 [LONG] 2283 | 9h48 | my-little-pony-equestria-girls-extended-version_202507 | Extended Versions of Equestria Girls movies
 [SERIES] 2254 | 17m | garfield-and-friends-season-7-rap-intro-outro | Garfield and Friends Season 7 Rap Intro & Outro Restored
+[LONG] 2248 | 9h08 | episode-25-the-final-demise-of-the-king-of-destruction_202502 | Transformers: The Headmasters [Omni Dub]
 [SERIES,LONG] 2218 | 9h25 | mask-season-1 | M.A.S.K. 1985 Season 1 (720p)
 2184 | 56m | ThreeMenandaBalloon | Three Men and a Balloon
 [LONG] 2172 | 8h20 | me-tv-toons-launch-6-25-24 | MeTV Toons Inaugural Launch (6/25/24)
@@ -165,6 +197,7 @@
 2078 | 1h04 | vintage-vhs-care-bears-bedtime-stories | [Vintage VHS] Care Bears: Bedtime Stories
 [SERIES] 2077 | 2h14 | transformers-headmasters-omni-dub-takara-dvd-version | Transformers Headmasters (Omni Productions dub - Takara DVD versions)
 2059 | 2h43 | vlc-record-2025-03-24-13h14m24s-dvd____E__- | Complete Broadcast: MY LITTLE PONY—EQUESTRIA GIRLS—RAINBOW ROCKS—Discovery Family Channel—
+2043 | 1h30 | 1986-jem-truly-outrageous | Jem: Truly Outrageous!
 [SERIES] 2013 | 1h13 | the-smurfs-lazys-slumber-party | The Smurfs: Lazy's Slumber Party (1996 UK VHS)
 [LONG] 1972 | 3h51 | scramblesubtitledvhs | Transformers: Scramble City
 1958 | 5m | telebugs | Telebugs
@@ -181,6 +214,7 @@
 [SERIES] 1824 | 1h04 | my-little-pony-twinkle-wish-adventure-2009 | All Animated TV and Episodes and Movies, and VHS and DVD Capture
 [LONG] 1816 | 5h57 | turtlesscrubsandnbc | TMNT Fast Forward, Scrubs and NBC Super Block
 [LONG] 1814 | 3h48 | gi-joe-1 | G.I. Joe 1983/84 Complete Mini-Series
+1805 | 1h00 | SpookShowEpisode12TheMadMonsterParty | SPOOK SHOW EPISODE 12 The Mad Monster Party
 [SERIES,LONG] 1774 | 6h01 | he-man-dvd-dansk | He-Man DVD Dansk / Danish
 [LONG] 1768 | 4h48 | transformers-animated-trans-warped-c-p | Some Transformers Animated Season 3 Cartoon Network TVRips
 [SERIES] 1763 | 1h06 | ghostbusters-bird-of-kildarby-and-other-stories-1989-vhs | Ghostbusters - Bird Of Kildarby And Other Stories [1989 VHS]
@@ -215,13 +249,16 @@
 [SERIES,LONG] 1421 | 3h55 | MeTV-Toons-Weekend-Night-Toons-03-15-2026-WOC | MeTV Toons - Weekend Night Cartoons W/O/C (March 15th, 2026) DVD-R
 [SERIES] 1397 | 11m | img-6139_202304 | Opening to It's the Pied Piper, Charlie Brown 2000 VHS
 1394 | 1h07 | mirakel-smurfen-1983-swe-vhs | Mirakel Smurfen 1983 Swedish VHS
+[SERIES] 1374 | 22m | thundercats-s03e15 | Thundercats S03E15 Bracelet Of Power 1080p
 [LONG] 1362 | 4h21 | the-best-of-home-video-openings-closings-miscellaneous-edition-1-featuring-5-full-cartoon-vhs-tapes | The Best of Home Video Openings & Closings - Miscellaneous Edition #1 (Featuring 5 Full Ca
+1356 | 2h44 | 2026-09-01-20-36-56 | Cartoon Network and NASCAR (2006)
 [LONG] 1345 | 9h43 | voltron-the-third-dimension_202509 | Voltron: The Third Dimension
 [SERIES,LONG] 1325 | 5h12 | mightyorbotscomplete-seriesupscale | Mighty Orbots Complete Series (Upscale)
 1315 | 1h27 | my-little-pony-the-movie | My Little Pony: The Movie (1986) (G1) VHS
 [SERIES] 1306 | 1h16 | care.-bears.-movie.-ii.-a.-new.-generation.-1986.1080p.x-264.-aac | Care Bears Movie II: A New Generation 1986 [1080p]
 [LONG] 1296 | 9h43 | voltron-the-third-dimension | Voltron The Third Dimension 1998 Series
 [SERIES,LONG] 1275 | 3h59 | up-in-arms-vol4 | Rambo: Up In Arms Vol 4 (Animated)
+1266 | 21m | teenage-mutant-ninja-turtles-season-3-episode-1-the-christmas-aliens_20230815 | Teenage Mutant Ninja Turtles Season 3 Episode 1 The Christmas Aliens
 [SERIES] 1254 | 1h53 | vts-01-1_20210125_1646 | VHS - TF - 4 episodes (1987)
 [JUNK] 1251 | 28m | exorcist_202110 | The Video Nasty Project: The Exorcist
 1249 | 1h06 | format_202205 | Transformers Prime Includes 3 episodes from Season 1
@@ -245,13 +282,16 @@
 [SERIES] 1156 | 1h31 | s-01-e-04-frame-up | Jem and the Hologams S01 E04 to E07
 1156 | 51m | the-care-bears-in-the-land-without-feelings-vhs-by-family-home-entertainment | The Care Bears In The Land Without Feelings VHS By Family Home Entertainment
 [SERIES,LONG] 1152 | 4h58 | transformersanimatedseries-s2 | Transformers Animated Series-Season 2 (DVD-MKV)
+1148 | 30m | VaultingEpisode81 | Vaulting - Bride of Boogedy
 [LONG] 1142 | 3h34 | august-2024-tape-finds-23-some-more-gi-joe-episodes | TNT/WGN TV 9/Fox 11 WVAH TV WOC VHS Recording (September/October 1991)
 [SERIES] 1141 | 10m | img-7361_202305 | Closing to Spider-Man 2002 VHS
 [SERIES] 1130 | 44m | the-real-ghostbusters-chicken-he-clucked-1987-uk-vhs | The Real Ghostbusters Chicken He Clucked (1987 UK VHS)
 [SERIES] 1123 | 50m | my-little-pony-a-very-minty-christmas-2005-vhs | My Little Pony - A Very Minty Christmas (2005 VHS)
 [SERIES] 1100 | 49m | the-smurfs-tailors-magic-needle-petrified-smurfs-1990-uk-vhs | The Smurfs Tailor's Magic Needle/Petrified Smurfs (1990 UK VHS)
 [SERIES,LONG] 1097 | 7h44 | he-man-vol-02 | He-Man and the Masters of the Universe: Volume 2 (UK DVD ISO)
+1084 | 1h51 | transformers-headmasters-dub-episode-21 | Transformers Headmasters
 [LONG] 1081 | 7h31 | teenage-mutant-ninja-turtles-vhs-releases-live-action | Teenage Mutant Ninja Turtles VHS Releases [Live Action]
+[SERIES] 1074 | 7m | AngryVideoGameNerd-Episode5 | Angry Video Game Nerd - Episode 5
 [SERIES] 1068 | 9m | opening-to-p-3-k-pinocchio-3000-2005-vhs-480p | Pinocchio 3000 2005 VHS Opening
 [SERIES] 1055 | 1h10 | a-chipmunk-christmas-full-dvd | Alvin And The Chipmunks A Chipmunk Christmas (Full DVD)
 1047 | 1h22 | prime-cut_202105 | Prime Cut
@@ -265,6 +305,7 @@
 1017 | 2h42 | mtv-disney-speed-racer-my-little-pony-care-bears-disney-mickey-mouse-the-painter | MTV Disney ~ Speed Racer ~ My Little Pony ~ Care Bears ~ Disney ~ Mickey Mouse The Painter
 [LONG] 1008 | 22h47 | 10.-transformers-cybertron-ep-39-43-vhs-recording | transformers cybertron KIX! tv recordings collection
 1006 | 1h31 | spider-man-schlagt-zuruck-1978-vhs-film-deutsch | Spider Man Schlägt Zurück 1978 Vhs Film Deutsch
+992 | 1h54 | episode-1the-rise-of-voltron | Voltron: Legendary Defender
 983 | 1h00 | the-care-bears-battle-the-freeze-machine-vhs-by-family-home-entertainment | The Care Bears Battle The Freeze Machine VHS By Family Home Entertainment
 [LONG] 981 | 10h02 | she-ra-and-the-princesses-of-power-s2x03-signals | She-Ra and the Princesses of Power S2x03 - "Signals"
 [SERIES] 977 | 1h01 | vts-03-1_202102 | TF - Villains (out of print DVD)
@@ -282,6 +323,7 @@
 914 | 4m | stan-bush-the-touch-music-video-transformers-the-movie-soundtrack-1986-v-720-p | Stan Bush - The Touch MV
 [SERIES] 911 | 13m | opening-and-closing-to-spider-man-2002-vhs | Opening and Closing to Spider Man 2002 VHS
 [SERIES] 910 | 45m | 1.-opening-to-101-dalmatians-1992-vhs | 101 Cartoons (1992 VHS)
+910 | 24m | transformers-g-1-season-two-episode-50-one-shall-stand | Transformers G 1 Season Two Episode 50 One Shall Stand
 905 | 2h14 | ghostbusters-ii-1992-abc-airing | Ghostbusters II 1992 ABC Premiere
 905 | 7m | youtube-opM3T2__lZA | #3 The Smurfette Principle (Tropes vs. Women)
 898 | 1h35 | vhs-rip-teenage-mutant-ninja-turtles-1990-family-home-entertainment | [VHS Rip] Teenage Mutant Ninja Turtles (1990) - Family Home Entertainment
@@ -294,6 +336,7 @@
 873 | 26m | youtube-4soeXHbSfGs | Turtles Forever - Phelous
 871 | 14m | youtube-1OUCI3oLYss | He-Man VS Lion-O | DEATH BATTLE!
 868 | 1h24 | spider-man-dr-doom-conquers-the-world | The Amazing Spider-Man: Dr Doom Conquers The World 4K UHD
+[LONG] 867 | 9h20 | pilot-episode-winter-olympics_202607 | Inspector Gadget (FHD) (1982-1985)
 [SERIES] 867 | 1h39 | the-avengers-volume-1-1993-uk-vhs | The Avengers Volume 1 (1993 UK VHS)
 [SERIES] 866 | 5m | opening-to-inspector-gadgets-biggest-caper-ever-2005-vhs-480p | Inspector Gadget's Biggest Caper Ever 2005 VHS Opening
 860 | 1h40 | g.-i.-joe-arise-serpentor-arise-f.h.e. | G. I. Joe Arise, Serpentor, Arise! (f.h.e.)
@@ -302,6 +345,7 @@
 [SERIES,LONG] 849 | 9h42 | saturday-morning-cartoons-super-saturday-morning-65-saturdaymorningcartoons-cartoon | 🔴 Saturday Morning Cartoons Super Saturday Morning # 65
 [SERIES] 846 | 1h39 | g.-i.-joe-vol.-2-f.h.e. | G. I. Joe Vol. 2 (f.h.e.)
 846 | 8m | voltron-legendary-defender-real-time-fandub | ZARKON DOESN'T KNOW HIS MOTIVES - Voltron Legendary Defender Real-Time Fandub
+[SERIES] 841 | 7m | youtube-hkJ3-oYOOjw | Youtube: hkJ3-oYOOjw - Episode II - The IRATE Gamer Volume 1 DVD Review
 [LONG] 840 | 5h04 | Kidd-Video-1S | Kidd Video Season 1 Spanish
 [LONG] 831 | 6h07 | 1991-new-york-state | Street Justice | Quantum Leap | Lightning Force | Eerie, Indiana x 2 | Monsters x 2 | Incr
 [LONG] 829 | 9h36 | beast-wars-ii-super-lifeform-transformers-series-movie-raw | Beast Wars II: Super Lifeform Transformers Series + Movie (Raw)
@@ -335,6 +379,7 @@
 [SERIES] 749 | 16m | opening-to-spider-man-2-2004-vhs-true-hq_202212 | Opening to Spider-Man 2 2004 VHS [True HQ]
 [SERIES] 732 | 30m | 1.-opening-to-101-dalmatians-live-action-1997-vhs | 101 Cartoons (Live Action) (1997 VHS)
 728 | 19m | spider-man-night-of-the-lizard | Spider-Man Night of the Lizard
+720 | 21m | Inspector_Gadget_Arabic | Inspector Gadget's Field Trip - Episode 1 (Arabic)
 [SERIES] 720 | 2h16 | s-01-e-08-starbright-pt.-3-rising-star | Jem and the Hologams S01 E08 to E13
 [SERIES,LONG] 720 | 9h34 | saturday-morning-cartoons-christmas-vibes-59-saturdaymorningcartoons-cartoon | 🔴 Saturday Morning Cartoons CHRISTMAS VIBES # 59
 717 | 1h05 | 2024-08-03-03-07-13 | Care Bears - 1985 - DiC VHS Rip
@@ -372,6 +417,7 @@
 600 | 35m | he-man-and-the-masters-of-the-universe-orkos-missing-magic-woc-ksla-12-shreveport-1987-07-25_202508 | He Man And The Masters Of The Universe ' Orko's Missing Magic' WOC ( KSLA 12 Shreveport, 1
 [SERIES] 594 | 1h12 | alvin-and-the-chipmunks-a-chipmunk-christmas-extremely-rare-2005-dvd-only-demo-vhs-rip | Alvin And The Chipmunks A Chipmunk Christmas (EXTREMELY RARE 2005 DVD Only Demo VHS Rip)
 593 | 22m | vintage-vhs-care-bears-camp-2-warm-n-cuddly-episodes | [Vintage VHS] Care Bears: Camp, 2 Warm 'n' Cuddly Episodes
+590 | 43m | episode-20-video | The Horror of Babylon Episode 20 | Firestarter 2: Rekindled (2002) [video version]
 588 | 26m | care-bears-golden-book-videos-1986 | Care Bears Golden Book Videos 1986
 584 | 59m | storagebatterieschargers | Electrical Maintenance Training - Transformers, Switchgear and Batteries: Storage Batterie
 584 | 35m | youtube-UJ9V4mB1ES4 | Cartoon All Stars to the Rescue - Phelous
@@ -385,12 +431,14 @@
 559 | 45m | teenage-mutant-ninja-turtles-de-laskiga-pizzorna-hq | Teenage Mutant Ninja Turtles De Läskiga Pizzorna [SVENSKA]
 [SERIES,LONG] 555 | 9h44 | saturday-morning-cartoons-christmas-vibes-60-saturdaymorningcartoons-cartoon | 🔴🟢🎅🎄☃ Saturday Morning Cartoons CHRISTMAS VIBES # 60
 [SERIES,LONG] 554 | 10h04 | transformers-legends-of-the-microns-complete-series-eng.-subbed-karyuudo-fansubs | Transformers Legends Of The Microns | complete series | ENG. subbed (karyuudo fansubs)
+548 | 59m | transformers-armada-pilot | Transformers: Armada - First Encounter
 546 | 1h49 | 20241130_20241130_0929 | GoBots and Transformers Disc One
 546 | 26m | transformers-roll-for-it-1984-f.-h.-e-ia-copy | Transformers: Roll For It (1984) F.H.E
 535 | 23m | making-of-voltron-the-third-dimension | Making Of Voltron The Third Dimension
 [SERIES] 532 | 2h16 | s-02-e-03-the-scandal | Jem and the Hologams S02 E01 to E06
 [SERIES] 529 | 1h26 | cr-2_20210314 | CR Ctenosaur Video fansubs VHS Rip - Volume 2
 528 | 58m | SPOOKSHOW132Macnee | SPOOK SHOW 132 Mr. Macnee, You're Needed
+[LONG] 527 | 9h11 | transformers-rescue-bots-s-01-e-01-full-episode-cartoons-for-kids-transformers-junior | Transformers Rescue Bots
 [SERIES] 523 | 2h16 | s-01-e-24-the-jem-jam-pt.-2 | Jem and the Hologams S01 E20 to E26
 [SERIES] 522 | 50m | 1.-opening-to-101-dalmatians-1999-vhs | 101 Cartoons (1999 VHS)
 [LONG] 514 | 4h34 | joe-and-trek | Recordings of Several Shows on VHS

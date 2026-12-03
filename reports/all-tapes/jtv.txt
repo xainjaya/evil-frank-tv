@@ -1,4 +1,4 @@
-# Ch 52 Japanese TV (jtv): 797 tapes
+# Ch 52 Japanese TV (jtv): 794 tapes
 # [flags] views | length | archive id | title
 [LONG] 206901 | 19h50 | FuruhataNinzaburo | Furuhata Ninzaburō
 [SERIES,LONG] 96699 | 10h41 | urusei-yatsura-1981 | Urusei Yatsura (1981) TV Series + Specials [720p]
@@ -44,7 +44,6 @@
 [LONG] 8603 | 18h22 | hojo-tokimune | Hojo Tokimune (2001)
 [LONG] 8602 | 19h11 | shinsengumi-2004 | Shinsengumi! (2004)
 [LONG] 8372 | 9h51 | tetsuwan-atom-2003 | Tetsuwan Atom / Astro Boy 2003 (576p English Hardsub)
-8006 | 23m | digimon_adventure_2020_episode_1 | Digimon Adventure (2020) - Episode 01 - Tokyo Digital Crisis
 7949 | 24m | new-maple-town-story-palm-town-chapter-episode-24-watashino-yuuenchi-jocx-tv-06-28-87 | 新メイプルタウン物語-パームタウン編/New Maple Town Story Palm Town Chapter Ep 24 (JOEX-TV, 06/28/87)
 7544 | 2h40 | asanama180831_32sw1280x720 | asanama180831_32sw1280x720
 7539 | 1h12 | iin180812_sd | iin180812_sd
@@ -211,7 +210,6 @@
 2640 | 53m | joshi181022_184_360 | joshi181022_184_360
 2632 | 1h14 | seigi190223_480a | seigi190223_480a
 2621 | 49m | tamori-club-1996-12-06 | Tamori Club 1996-12-06
-2616 | 23m | digimon_adventure_2020_episode_2 | Digimon Adventure (2020) - Episode 02 - War Game
 2599 | 1h07 | iin181028_363 | iin181028_363
 2590 | 53m | joshi180903_720 | joshi180903_720
 [LONG] 2588 | 18h20 | musashibo-benkei | Musashibo Benkei (1986)
@@ -221,7 +219,6 @@
 2546 | 1h11 | iin180909_480 | iin180909_480
 2539 | 1h13 | seigi190309_480 | seigi190309_480
 2535 | 1h12 | iin190217_238 | iin190217_238
-2531 | 29m | dragon-ball-z-001-fuji-tv | Dragon Ball Z, episode 1 (Fuji TV broadcast)
 [SERIES] 2522 | 55m | PILA-1392 | Disney's Aladdin's Arabian Adventures Vol. 5: Magic Makers (JP Laserdisc)
 [SERIES] 2507 | 42m | GOTW_VOL3 | GUNS OF THE WORLD VOL. 3
 2504 | 48m | tamori-club-1994-02-04 | Tamori Club 1994-02-04
@@ -263,34 +260,27 @@
 [LONG] 2233 | 4h41 | asanama191231_33s1280x720 | asanama191231_33s1280x720
 2230 | 53m | joshi181015_360 | joshi181015_360
 2215 | 1h34 | television-misc-japanese-tv-3 | Television - Misc Japanese TV # 3
-2213 | 23m | digimon_adventure_episode_2 | Digimon Adventure - Episode 02 - Explosive Evolution! Greymon
 2197 | 24m | 07zonefighter | Zone Fighter Episode 07 (English Subs)
 [LONG] 2195 | 3h44 | njpw-wpw-94.5.28-best.of-the-super-junior-tv-asahi | NJPW - 1994.5.26~6.15 - Best of The Super Jr. & Super Strong Men Declaration 5
 2185 | 44m | fujiko-fujio-wide-incomplete-joex-tv-06-02-1987 | Fujiko Fujio Wide (Incomplete, JOEX TV, 06/02/87)
 [LONG] 2175 | 18h15 | kaze-to-kumo-to-niji-to | Kaze To Kumo To Niji To (1976)
-2173 | 22m | aaronalfarozamora_gmail_95 | Dragon Ball Z - Episode 95 (Toonami Broadcast)
 [LONG] 2171 | 19h02 | onna-taikoki_202303 | Onna Taikoki (1981)
 2159 | 24m | 09zonefighter | Zone Fighter Episode 09 (English Subs)
 2159 | 24m | 26zonefighter | Zone Fighter Episode 26 (English Subs) FINAL EPISODE
 [JUNK] 2155 | 8m | JPCM_50_8-16-1984 | 1980年代CM集 (その50) 1984年7月/80s Japanese commercials #50 (JOEX-TV, 1984)
-2155 | 23m | digimon_adventure_episode_11 | Digimon Adventure - Episode 11 - The Dancing Ghosts! Bakemon
 2146 | 53m | joshi190121_197_720 | joshi190121_197_720
 2124 | 10m | JOCXTVSignOff1988 | フジテレビクロージング 1988年/Fuji TV Sign Off (JOCX-TV, 1988)
 [JUNK] 2121 | 12m | JPCM22_JOEKTV_1986 | 1980年代CM集 (その22) 1986年3月2日/80s Japanese commercials #22 (JOEX-TV, 2/3/86)
 2120 | 24m | 10zonefighter | Zone Fighter Episode 10 (English Subs)
-2117 | 23m | digimon_adventure_2020_episode_3 | Digimon Adventure (2020) - Episode 03 - And to the Digital World
 2095 | 1h12 | iin190113_720 | iin190113_720
 2090 | 1h14 | seigi181013_480 | seigi181013_480
 2087 | 1h12 | iin190310_396 | iin190310_396
 2085 | 2h06 | 2019.04.28-cpe-catfight-fight-treasure-legend-laugh | CPE - 2019/04/28 - Todoukan x ACF x CPE Golden Week Special Event
-2075 | 23m | digimon_adventure_2020_episode_4 | Digimon Adventure (2020) - Episode 04 - Birdramon Soars
 2070 | 24m | 12zonefighter | Zone Fighter Episode 12 (English Subs)
 [SERIES] 2065 | 55m | PILA-1391 | Disney's Aladdin's Arabian Adventures Vol. 4: Creatures of Invention (JP Laserdisc)
 [SERIES,LONG] 2063 | 5h34 | armitage-iii-ova-and-movie-collection-dvd-052025 | Armitage III: OVA and Movie Collection [DVD ISO]
 2062 | 24m | 08zonefighter | Zone Fighter Episode 08 (English Subs)
 [SERIES,LONG] 2059 | 4h49 | venus-versus-virus-complete-collection-dvd-062025 | Venus Versus Virus: Complete Series [DVD ISO]
-2036 | 23m | digimon_adventure_episode_7 | Digimon Adventure - Episode 07 - Roar! Ikkakumon
-2035 | 23m | digimon_adventure_episode_9 | Digimon Adventure - Episode 09 - Clash! The Freezing Digimon
 2029 | 53m | joshi180917_360 | joshi180917_360
 [SERIES] 2021 | 2h59 | asanama190830full33n1280x720 | asanama190830full33n1280x720
 2019 | 1h23 | ultragoji_yahoo_8Man | 8 Man
@@ -302,7 +292,6 @@
 2009 | 53m | joshi180903_360 | joshi180903_360
 2004 | 53m | joshi180806_360 | joshi180806_360
 [LONG] 2001 | 5h08 | yami-to-boushi-to-hon-no-tabibito-anime-subbed | Yami To Boushi To Hon No Tabibito (Anime Series)
-1998 | 22m | aaronalfarozamora_gmail_96 | Dragon Ball Z - Episode 96 (Toonami Broadcast)
 1997 | 1h12 | seigi180804_360 | seigi180804_360
 1993 | 1h11 | iin190224_544 | iin190224_544
 1987 | 2h07 | ultragoji_yahoo_Real | Real
@@ -328,15 +317,12 @@
 [LONG] 1862 | 6h05 | television-japanese-television-02 | Television - Japanese Television #02
 1854 | 1h12 | seigi180825_480 | seigi180825_480
 1853 | 24m | 19zonefighter | Zone Fighter Episode 19 (English Subs)
-1840 | 23m | digimon_adventure_2020_episode_6 | Digimon Adventure (2020) - Episode 06 - The Targeted Kingdom
 1833 | 1h12 | iin181021_480 | iin181021_480
 [JUNK] 1832 | 10m | tv-asahi-joex-commercials-october-18-2002 | TV Asahi JOEX Commercials | October 18, 2002 (日本語)
 1830 | 1h12 | iin181021_288 | iin181021_288
 1830 | 2h54 | wc180619w_26in640x360 | wc180619w_26in640x360
 1829 | 24m | 14zonefighter | Zone Fighter Episode 14 (English Subs)
 1824 | 1h00 | 20240226-m | Visitor 22's Japanese VHS Tape - Hour 2
-1820 | 23m | digimon_adventure_episode_4 | Digimon Adventure - Episode 04 - Red Hot! Birdramon
-1818 | 24m | aaronalfarozamora_gmail_97 | Dragon Ball Z - Episode 97 (Toonami Broadcast)
 1813 | 53m | joshi190204_199_360 | joshi190204_199_360
 1805 | 24m | 16zonefighter | Zone Fighter Episode 16 (English Subs)
 1803 | 2h40 | asanama191130_33n1280x720 | asanama191130_33n1280x720
@@ -357,7 +343,6 @@
 1746 | 12m | JOAX-TV_SignOff_1982 | 日本テレビ クロージング1982年8月8日/Nippon TV Sign Off (JOAX-TV, 08/08/82)
 [LONG] 1740 | 4h29 | 63rd-uta-2 | 63rd Kōhaku Uta Gassen
 1732 | 1h00 | 20240227-t | Visitor 22's Japanese VHS Tape - Hour 3
-1730 | 23m | digimon_adventure_2020_episode_13 | Digimon Adventure (2020) - Episode 13 - The Crimson-winged Garudamon
 [JUNK] 1727 | 9m | jpcm_90_1988 | 1980年代CM集 (その90) 1988年04月/80s Japanese commercials #90 (JOTX-TV, April 1988)
 1727 | 2h04 | nippontvbenhur | 1990 Nippon TV Friday Roadshow: Ben-Hur (Japanese Dub) woc
 [SERIES,LONG] 1725 | 5h08 | food-channel-vhs | Blank VHS #21- Food Network
@@ -365,7 +350,6 @@
 1723 | 1h11 | iin180916_288 | iin180916_288
 1723 | 1h58 | ultragoji_yahoo_S201 | Spectreman 2: The Wrath Of Dr. Gori
 1720 | 24m | 18zonefighter | Zone Fighter Episode 18 (English Subs)
-1709 | 23m | digimon_adventure_2020_episode_5 | Digimon Adventure (2020) - Episode 05 - Holy Digimon
 1705 | 1h14 | tamori-club-1994-09-30 | Tamori Club 1994-09-30
 1704 | 1h12 | iin181014_480 | iin181014_480
 1699 | 24m | 24zonefighter | Zone Fighter Episode 24 (English Subs)
@@ -398,7 +382,6 @@
 1534 | 53m | joshi190114_360 | joshi190114_360
 1521 | 53m | joshi190225_202_360 | joshi190225_202_360
 1500 | 2h40 | asanama190927_33fr1280x720 | asanama190927_33fr1280x720
-1499 | 23m | digimon_adventure_episode_21 | Digimon Adventure - Episode 21 - Koromon, the Great Clash in Tokyo!
 1498 | 51m | i-tabi.-yume-kibun-jotx-tv-1991 | いい旅・夢気分/Ī Tabi. Yume Kibun (JOTX TV, 1991)
 [LONG] 1495 | 5h38 | httpsarchive.orgdetailsbleach-sennen-kessen-hen-part-2-japanese-tv | Bleach TYBW Part 2: The Separation (Japanese TV Version)
 [SERIES] 1487 | 53m | PILA-1314 | Disney Princess Collection: Jasmine's Enchanted Tales: Magic Mask (JP Laserdisc)
@@ -459,7 +442,6 @@
 1272 | 1h12 | iin190317_544 | iin190317_544
 [JUNK] 1268 | 6m | JPCM_63_Dec1983 | 1980年代CM集 (その63) 1983年12月/80s Japanese commercials #63 (JOEX-TV December 1983)
 1268 | 1h13 | iin200913_28sr1280x720 | iin200913_28sr1280x720
-1260 | 23m | digimon_adventure_episode_10 | Digimon Adventure - Episode 10 - Centalmon the Guardian!
 1258 | 10m | NHKworldMangaSegment | NHK
 1254 | 1h13 | seigi190112_480 | seigi190112_480
 1252 | 2h41 | asanama200925_33s1280x720 | asanama200925_33s1280x720
@@ -488,7 +470,6 @@
 [LONG] 1171 | 5h40 | bleach-sennen-kessen-hen-part-3-japanese-tv-2024 | Bleach TYBW Part 3: The Conflict (Japanese TV Version)
 1156 | 28m | idoling-2009-07-09 | Idoling!!! 2009-07-09
 [LONG] 1154 | 6h11 | wpm_20200331 | Bridge Of Dreams ~ Dome Spring Full Bloom - 1995/04/02
-1153 | 23m | digimon_adventure_2020_episode_7 | Digimon Adventure (2020) - Episode 07 - That Boy is Kido Joe
 1149 | 1h00 | jd-09-05-09-12-2004-kakutomi-13-14 | Jd' Star - 2004/09/05+09/12 - Kakutomi 13 & 14
 1143 | 12m | JOAXTVSignoff1982 | JOAX-TV End Of Broadcast Day & Sign Off (8/8/82) - Japanese TV
 1143 | 59m | joshi190924_232_720 | joshi190924_232_720
@@ -520,8 +501,6 @@
 1078 | 2h43 | wc180711w_26in640x360 | wc180711w_26in640x360
 1074 | 28m | gamewave-2002-03-21 | GameWave (ゲームウェーブ) 2002-03-21
 1068 | 1h12 | iin190908sd | iin190908sd
-1067 | 23m | digimon_adventure_episode_22 | Digimon Adventure - Episode 22 - The Whispering Imp, Pico Devimon
-1057 | 23m | digimon_adventure_episode_6 | Digimon Adventure - Episode 06 - Palmon, Raging Evolution!
 [LONG] 1055 | 5h11 | neo-angelique-abyss-anime-complete | Neo Angelique Abyss (Season 1 Complete)
 1053 | 1h12 | iin200112 | iin200112
 1052 | 42m | vlc-record-2026-04-11-22h07m37s-program- | Kansai TV broadcast (11:07 PM JPT / 10:07 PM PHT)
@@ -539,7 +518,6 @@
 1025 | 1h00 | jd-09-23-2004 | Jd' Star - 2004/09/23
 1024 | 2h06 | television-misc-japanese-tv-4 | Television - Misc Japanese TV #4
 1022 | 1h00 | ntoron200621_33s1280x720 | ntoron200621_33s1280x720
-1018 | 23m | digimon_adventure_episode_16 | Digimon Adventure - Episode 16 - Dark Evolution! SkullGreymon
 1018 | 1h12 | iin190908 | iin190908
 1013 | 59m | joshi191105_238_720 | joshi191105_238_720
 1012 | 1h55 | ultragoji_yahoo_Jump | Jump
@@ -624,7 +602,6 @@
 [SERIES] 891 | 59m | mutant-turtles-choujin-densetsu-hen-01 | Mutant Turtles: Choujin Densetsu-Hen Complete Series
 891 | 48m | tamori-club-1997-03-14 | Tamori Club 1997-03-14
 887 | 1h12 | iin191208 | iin191208
-886 | 7m | 20jpanimemasterpiecesshinchan | "20 Japanese Anime Masterpieces Chosen by the World" #13: Crayon Shin-chan
 [JUNK] 886 | 6m | JPCM_95_1988 | 1980年代CM集 (その95) 1988年03月/80s Japanese commercials #95 (JOTX-TV, March 1988)
 [LONG] 886 | 9h45 | ginga-densetsu-weed-2005-s01-ai-enhanced-soft-subs | Ginga Densetsu Weed 2005 S01 AI Enhanced Soft Subs
 886 | 1h12 | iin190915sd | iin190915sd
@@ -684,7 +661,6 @@
 821 | 53m | joshi181008_720 | joshi181008_720
 821 | 2h59 | wc180715w_26in640x360 | wc180715w_26in640x360
 819 | 1h12 | iin200412_28sr1280x720 | iin200412_28sr1280x720
-819 | 1h12 | superanimeofthecentury | Sekai no Super Anime: Uchū Senkan Yamato, Ginga Tetsudō 999, Soshite Nazo no Onna 1000-nen
 817 | 1h13 | seigi200919_28sr1280x720 | seigi200919_28sr1280x720
 817 | 2h29 | tahara190317_33s1280x720 | tahara190317_33s1280x720
 815 | 47m | tvt180902_33fr1280x720 | tvt180902_33fr1280x720
@@ -754,7 +730,6 @@
 744 | 1h12 | iin200322 | iin200322
 743 | 2h58 | neo-2006-07-17 | NEO - 2006/07/17 - Summer Stampede 2006
 742 | 1h12 | iin200524_28sr1280x720 | iin200524_28sr1280x720
-[LONG] 742 | 4h44 | witchblade-censored | Witchblade (12 episode sub from Japanese tv broadcast version by Bakakozou Conclave)
 740 | 42m | abep181031_33n1280x720 | abep181031_33n1280x720
 739 | 59m | joshi190730_224_720 | joshi190730_224_720
 739 | 49m | manben-behind-the-scenes-of-manga-with-urasawa-naoki-terada-katsuya | Manben Behind The Scenes Of Manga With Urasawa Naoki Terada Katsuya
@@ -775,7 +750,6 @@
 730 | 1h00 | joshi190715_222_720 | joshi190715_222_720
 730 | 28m | television-japanese-television-03 | Japanese Television # 0
 729 | 1h12 | iin200412 | iin200412
-[LONG] 729 | 10h29 | rod-tv-broadcast-version | R.O.D The TV (Japanese Broadcast Version)
 728 | 52m | jd-star-2001.02.10_202104 | Jd' Star - 2001/02/10 (TV airing part 1)
 726 | 1h13 | iin200809_28sr1280x720 | iin200809_28sr1280x720
 726 | 1h59 | jwp-07-19-09 | JWP - 2009/07/19 - Pure Slam 2009
@@ -788,7 +762,6 @@
 [SERIES] 718 | 2h25 | hustle15.08.2007hustlehousevol.27 | HUSTLE - 2007/08/15 - HUSTLE House Vol. 27
 717 | 2h12 | wc180615y_26in640x360 | wc180615y_26in640x360
 [LONG] 716 | 5h43 | fmw-05.05.2001-kawasakistadium12thanniversary | FMW - 2001/05/05 - 12th Anniversary Show Kawasaki Stadium
-716 | 2h26 | journey-to-the-west-betamax | 西遊記 (Various Episodes; Betamax Rips)
 716 | 1h24 | tokubetsu-kikaku-watari-tetsuya-geino-seikatsu-20-shunenkinen-bangumi | 特別企画 渡哲也 芸能生活20周年記念番組 (テレビ朝日、1986年）/Tokubetsu Kikaku Watari Testuya Geinoseikatsu 20 Shūne
 715 | 46m | crossf181021_32n1280x720 | crossf181021_32n1280x720
 715 | 1h54 | tora180824 | tora180824
@@ -797,3 +770,27 @@
 710 | 1h13 | seigi200905_28sr1280x720 | seigi200905_28sr1280x720
 709 | 1h12 | iin200503 | iin200503
 709 | 1h55 | tora190305 | tora190305
+[SERIES] 708 | 1h04 | genron180914a | genron180914a
+[SERIES] 708 | 1h00 | japanarama.vol.122 | Japanarama. Vol. 1 2-2
+708 | 1h05 | mino190223_480a | mino190223_480a
+707 | 1h55 | tora190311 | tora190311
+706 | 59m | joshi200107_247_720 | joshi200107_247_720
+706 | 1h00 | mino181027_33n1280x720a | mino181027_33n1280x720a
+706 | 1h16 | tamori-club-1994-02-11 | Tamori Club 1994-02-11
+[SERIES] 705 | 2h58 | asanama190628full33fr1280x720 | asanama190628full33fr1280x720
+[SERIES] 705 | 1h02 | genron200313a | genron200313a
+705 | 1h59 | hustle27.05.2009hustletour2009 | HUSTLE - 2009/05/27 - Hustle Tour 2009 Day 10
+705 | 1h15 | seigi200801_28sr1280x720 | seigi200801_28sr1280x720
+704 | 1h53 | tora180827 | tora180827
+704 | 47m | tvt190120_33fr1280x720 | tvt190120_33fr1280x720
+703 | 1h11 | iin190217_245_20n | iin190217_245_20n
+703 | 11m | jugyo180929 | jugyo180929
+703 | 2h32 | various-soul-train-nhk-airings | Various Soul Train NHK Airings (Performances Only)
+703 | 2h14 | wc180710w_26in640x360 | wc180710w_26in640x360
+[LONG] 701 | 3h13 | hustle22.09.2007hustle26 | HUSTLE - 2007/09/22 - HUSTLE 26
+701 | 27m | tamori-club-1997-11-28 | Tamori Club 1997-11-28
+[LONG] 699 | 6h14 | 2022-08-02-15-09-22 | Japanese weather reports, musical concerts, news, historical documentaries, and talk shows
+698 | 1h13 | iin200614_28sr1280x720 | iin200614_28sr1280x720
+698 | 2h00 | kirin180911_31n1280x720 | kirin180911_31n1280x720
+698 | 1h48 | mino190302_480 | mino190302_480
+697 | 1h12 | iin190623 | iin190623

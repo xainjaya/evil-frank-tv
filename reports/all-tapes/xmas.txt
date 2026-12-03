@@ -1,4 +1,4 @@
-# Ch 70 The Christmas Channel (xmas): 682 tapes
+# Ch 70 The Christmas Channel (xmas): 681 tapes
 # [flags] views | length | archive id | title
 52926 | 54m | rudolph-1993-fhe-vhs | Rudolph The Red Nosed Reindeer 1993 Family Home Entertainment VHS (Full Tape)
 41447 | 30m | frosty-1993-vhs | Frosty The Snowman 1993 Family Home Entertainment VHS (Full Tape)
@@ -126,7 +126,7 @@
 3753 | 27m | disneys-sing-along-songs-video-very-merry-christmas-songs-1988 | Disney's Sing Along Songs Very Merry Christmas Songs (1988)
 3736 | 2h50 | vintage-vhs-christmas-classics-3-hours-of-holiday-merriment | [Vintage VHS] Christmas Classics: 3 Hours of Holiday Merriment
 3735 | 49m | 1982-donald-duck-og-vennene-hans-nrk | Donald Duck og Vennene Hans 1982 NRK
-3732 | 6m | silly-symphonies-santas-workshop-1932-greek-dub | Silly Symphonies - Santa's Workshop (1932, Greek dub)
+[JUNK] 3732 | 6m | silly-symphonies-santas-workshop-1932-greek-dub | Silly Symphonies - Santa's Workshop (1932, Greek dub)
 3730 | 25m | Consumer_3 | Consumers Buying Guide 1993
 3712 | 29m | rolie-polie-olie-a-rolie-polie-christmas-2000-vhs | Rolie Polie Olie: A Rolie Polie Christmas (2000) VHS
 3654 | 1h06 | a.-christmas.-carol-1969-anmtd-ron-haddrick | A. Christmas. Carol (1969 & 1971 Anmtd)
@@ -197,6 +197,7 @@
 2543 | 31m | Christmas_TOY_STORY_1996_VHSRip | Christmas TOY STORY
 2542 | 1h41 | lokomotivet-thomas-feirer-jul | Lokomotivet Thomas Feirer Jul Thomas the Tank Engine Celebrates Christmas Norwegian VHS 19
 2523 | 24m | murphy-brown-s01E21-the-bickners | Murphy Brown - S01E21 - The Bickners
+2521 | 55m | new-video_20230820 | Episode 87 | The Last Voyage of the Demeter (2023)
 [SERIES] 2515 | 35m | 20608_202210 | Spot's Magical Christmas (2000 VHS)
 2514 | 23m | youtube-9pvC7huYUfY | Youtube: 9pvC7huYUfY - George and the Christmas Star ** RARE ** Ripped from VHS
 [SERIES] 2467 | 8m | opening-to-mickeys-twice-upon-a-christmas-2004-vhs-true-hq | Opening To Mickey's Twice Upon A Christmas 2004 VHS [ True HQ]
@@ -266,6 +267,7 @@
 1913 | 8m | a_christmas_story_201412 | Santa Claus Story - Santa tells children a story about monkeys and christmas
 1909 | 35m | vintage-vhs-disneys-sing-along-songs-the-twelve-days-of-christmas | [Vintage VHS] Disney's Sing Along Songs: The Twelve Days of Christmas
 1906 | 26m | vintage-vhs-christmas-cartoons-jingle-bells--other-songs | [Vintage VHS] Christmas Cartoons: Jingle Bells & Other Songs
+1903 | 32m | VaultingEpisode42 | Vaulting - Ernest Goes to Jail
 [SERIES] 1901 | 2h04 | p1_20231220 | Merry Christmas, Mr. Lawrence (Full VHS Rip)
 [SERIES] 1866 | 8m | opening-closing-to-balto-1996-vhs-true-hq | Opening & Closing to Balto 1996 VHS [True HQ]
 1862 | 4m | 202708_Billie_Holiday_Special | Billie Holiday Special
@@ -330,6 +332,7 @@
 1458 | 58m | 13-bob-the-builder-a-christmas-to-remember-sprout-broadcast-2012-goodnight-show-movie-night | Bob The Builder, A Christmas To Remember Sprout Broadcast, 2012 (Found Media/Rare)
 [SERIES] 1452 | 1h06 | disney-princess-a-christmas-of-enchantment-full-vhs_202508 | Disney Princess: A Christmas of Enchantment (Full VHS)
 [SERIES] 1442 | 8m | img-2141_202312 | Closing to Mickey's Twice a Upon a Christmas 2004 VHS
+1441 | 2h03 | img-6673_202212 | My Little Pony Fan Est 2004 VHS Reviews Episode 19 Tweenies Merry Tweenie Christmas
 1432 | 31m | thechristmastree_201908 | The Christmas Tree
 [SERIES] 1429 | 5m | img-2135_202312 | Opening to Mickey's Once Upon a Christmas 2000 VHS
 1427 | 4m | Chiarastella | Chiarastella
@@ -371,6 +374,7 @@
 [SERIES] 1243 | 5m | img-8247 | Closing to The Wiggles Wiggly Wiggly Christmas 2002 VHS (HiT Entertainment Reprint)
 [SERIES] 1240 | 4m | opening-to-santa-vs-the-snowman-2004-vhs-universal-720p | Santa vs. the Snowman 3D 2004 VHS Opening
 1232 | 56m | mumfies-hvite-jul | Britt Allcroft's Magic Adventures Of Mumfie - Mumfies Hvite Jul (Mumfie's White Christmas)
+[SERIES] 1231 | 10m | img-8521_202306 | Opening to The Powerpuff Girls 'Twas the Fight Before Christmas 2003 VHS (Canadian Version
 1228 | 1h16 | 90-xmas | Aidoru Ou Collection #1
 1227 | 29m | 15AYxnLU1TBAXvgh44t9IyqLRC6Rr8 | "YOUR HIT PARADE" 1954 MUSICAL TV SHOW w/ SNOOKY LANSON CROSLEY RADIO & LUCKY STRIKE ADS X
 1227 | 48m | vintage-vhs-walt-disney-jiminy-crickets-christmas | [Vintage VHS] Walt Disney: Jiminy Cricket's Christmas
@@ -464,6 +468,7 @@
 919 | 1h08 | vintage-vhs-a-bob-hope-christmas | [Vintage VHS] A Bob Hope Christmas
 918 | 50m | a-bing-crosby-christmas-1977 | Christmas With Bing Crosby 1977
 [SERIES] 916 | 47m | the-teddy-bears-christmas | The Teddy Bears' Christmas (1993 UK VHS)
+910 | 48m | pee-wees-playhouse-christmas-special-full-episode-in-1080-hd | Pee-Wee's Playhouse - Christmas Special
 910 | 45m | sctvwi-Capote_s_A_Christmas_Memory | Capote's \A Christmas Memory\""
 [SERIES] 907 | 58m | santa-and-the-three-bears-1997-uk-vhs | Santa And The Three Bears (1997 UK VHS)
 905 | 54m | franklins-magic-christmas-full-2001-sandstar-family-entertainment-vhs | Franklin's Magic Christmas (Full 2001 Sandstar Family Entertainment VHS)
@@ -494,6 +499,7 @@
 [SERIES] 837 | 4m | img-8105_202306 | Closing to Christmas Eve on Sesame Street 1987 VHS (1995 Reprint)
 836 | 1h00 | vintage-vhs-christmas-in-norway-a-timeless-tradition | [Vintage VHS] Christmas in Norway: A Timeless Tradition
 [SERIES] 827 | 46m | the-sooty-christmas-show-vhs-1988 | The Sooty Christmas Show (1988 UK VHS)
+823 | 1h41 | new-video_20230529 | Episode 75 | Pet Sematary (1989) [video version]
 822 | 49m | the-honeymooners-1977-christmas-special | The Honeymooners 1977 Christmas Special
 822 | 59m | veggie-tales-classics-the-toy-that-saved-christmas-warner-bros-vhs_202506 | VeggieTales Classics The Toy That Saved Christmas (2002)
 [SERIES] 819 | 4m | img-8213 | Opening to Teletubbies Christmas in the Snow! The Snow Tubby 2000 VHS
@@ -514,7 +520,7 @@
 790 | 49m | a-flintstone-christmas-1977-1988-vhs-hq | A Flintstone Christmas (1977) 1988 VHS [HQ]
 [SERIES] 788 | 24m | y-2mate.com-the-magic-of-christmas-at-walt-disney-world-usa-pal-vhs-1992-480p | The Magic Of Christmas At Walt Disney World
 [SERIES] 787 | 58m | vid-20220428-173817 | The Fast Show: Christmas Special (1997 UK VHS)
-785 | 2h30 | son-of-frankenstein-vhs-mkv-encode | Son Of Frankenstein (1939 VHS Rip from AMC) & Incomplete Rip of Santa Claus: The Movie fro
+[JUNK] 785 | 2h30 | son-of-frankenstein-vhs-mkv-encode | Son Of Frankenstein (1939 VHS Rip from AMC) & Incomplete Rip of Santa Claus: The Movie fro
 [SERIES] 779 | 17m | 1.-opening-to-mickeys-once-upon-a-christmas-1999-vhs | Lumiere's Once Upon a Christmas (1999 VHS)
 778 | 20m | jeopardy-christmas-1994 | Jeopardy! (December 23, 1994)
 778 | 4m | opening-to-raymond-briggs-the-bear-1998-vhs-360p | Raymond Briggs' The Bear 1998 VHS Opening
@@ -524,6 +530,7 @@
 770 | 40m | winnie-the-pooh-and-christmas-too-1994-1996-vhs | Winnie the Pooh and Christmas Too (1994, 1996 VHS)
 769 | 1h04 | c-3-twas-the-night-before-christmas-the-honeymooners | Retro Christmas Stocking Stuffers 7 of 8
 [LONG] 767 | 4h39 | beta-38-christmas-story-1988-rose-bowl | Beta #38: A Christmas Story, 1988 Tournament of Roses parade
+764 | 45m | VaultingEpisode73Fix | Vaulting - The Incredible Shrinking Woman
 761 | 28m | cbeebies-christmas-panto-jack-and-jill-2009 | Cbeebies Christmas Panto Jack And Jill ( 2009)
 759 | 49m | the-wiggles-wiggly-wiggly-christmas-2000-vhs-2002-reprint | The Wiggles Wiggly Wiggly Christmas 2000 VHS ( 2002 Reprint)
 753 | 27m | vintage-vhs-christmas-classics-frosty-the-snowman-full-length-screener | [Vintage VHS] Christmas Classics: Frosty The Snowman (Full-Length Screener)
@@ -558,6 +565,7 @@
 681 | 42m | christmas-1990 | Christmas 1990 (VHS Home Video)
 681 | 43m | morecambe-and-wise-show-1971-12-25 | Morecambe And Wise Christmas Show 1971
 681 | 23m | the-fourth-king | The Fourth King (1977)
+680 | 25m | b-the-partridge-family-christmas-episode | A Partridge Family Christmas
 679 | 2h21 | the-best-of-home-video-openings-closings-disney-edition-1 | The Best of Home Video Openings & Closings - Disney Edition #1
 [SERIES] 678 | 25m | santas-first-christmas-1993-uk-vhs | Santa's First Christmas (1993 UK VHS)
 [SERIES] 673 | 37m | teletubbies-merry-christmas-teletubbies-vol-2-tinky-winky | Teletubbies Merry Christmas, Teletubbies! Vol 2 Tinky Winky
@@ -581,6 +589,7 @@
 631 | 32m | 9167Dynamite5ChristmasShow_Avg15MbpsVBR | Dynamite [Christmas Show]
 [SERIES] 630 | 46m | mickeys-once-upon-a-christmas-part-01 | Mickey's Once Upon a Christmas (1999 VHS)
 [SERIES] 630 | 8m | opening-to-dr.-seuss-how-the-grinch-stole-christmas-canadian-vhs-2001 | Opening To Dr. Seuss' How The Grinch Stole Christmas (Canadian VHS; 2001)
+623 | 39m | new-video_20230522 | The Blob-a-Thon Episode 3 | The Blob (1988) [video version]
 622 | 41m | alabastars-story | Alabaster's Song
 [JUNK] 618 | 14m | youtube-yjDKbEhMlx0 | ABC Network - The Year Without a Santa Claus - KTXS-TV (Commercial Breaks & Excerpts, 12/9
 617 | 1h36 | a-christmas-carol-1999-4-k-remaster-widescreen | A Christmas Carol ( 1999) 4 K Remaster Widescreen
@@ -599,6 +608,7 @@
 592 | 50m | berrybearchristmas_20230814_2310 | A Berry Bear Christmas VHS
 [JUNK] 590 | 15m | capture-a-4995 | KIMA/CBS commercials, Christmas Eve 1996 part 1
 590 | 1h23 | y-2mate.com-how-the-toys-saved-christmas-1997-vhs-360p | How The Toys Saved Christmas
+588 | 26m | christmas-in-tattertown-1988 | Christmas In Tattertown (1988)
 588 | 1h59 | the-christmas-list-1997-fox-family-broadcast | The Christmas List ( 1997) Fox Family Broadcast
 585 | 1h59 | vintage-tv-the-nutcracker-with-ads-2004-12-24-wgn | [Vintage TV] The Nutcracker (with Ads) 2004-12-24 (WGN)
 [SERIES] 584 | 46m | a-walt-disney-christmas-vhs-rip | A Walt Disney Christmas ( VHS Rip)
@@ -608,6 +618,7 @@
 579 | 2h01 | c-the-carpenters-a-christmas-portrait-1978 | Retro Christmas Stocking Stuffers 2 of 8
 573 | 25m | dr.-seuss-grinch-night-sing-along-classics-vhs | Dr. Seuss Grinch Night Sing Along Classics VHS
 573 | 33m | three-wishes-1.9 | Three Wishes - Amy Grant
+[SERIES] 572 | 14m | img-3520_202312 | Opening and Closing to Rocko's Modern Life: Rocko's Modern Christmas 1998 VHS (Lyrick Stud
 570 | 48m | johnny-cash-family-1978-christmas-show | Christmas 1978 With Johnny Cash & Family
 [SERIES] 569 | 41m | the-wiggles-wiggly-wiggly-christmas-1997-restoration | The Wiggles - Wiggly, Wiggly Christmas (1997 Restoration)
 [SERIES] 564 | 23m | the-twelve-days-of-christmas-1997-uk-vhs | The Twelve Days Of Christmas (1997 UK VHS)
@@ -656,6 +667,7 @@
 506 | 52m | vintage-vhs-christmas-classics-santa-claus-is-coming-to-town | [Vintage VHS] Christmas Classics: Santa Claus Is Coming To Town
 504 | 2h16 | 1987.11.27-jethro-tull-at-the-cobo-arena-in-detroit-mi-audience-recording-camcorder | 1987.11.27 - Jethro Tull at the Cobo Arena in Detroit, MI [Audience Recording][Camcorder][
 501 | 1h37 | 01-the-star-wars-holiday-special-50fps-upgraded | 01 The Star Wars Holiday Special 50fps (upgraded+)
+[SERIES] 500 | 1h19 | rugrats-christmas-2002 | Rugrats Christmas (2002 VHS Rip)
 497 | 12m | 1578Ageistheragegussayer | Holiday Footage
 [SERIES] 496 | 2h30 | 001-merril-mc-kay-xmas-concerts | Manitoba Home Movie Archives - Donated and Filmed by Merril & Rick MacKay
 [JUNK] 496 | 11m | capture-a-5005 | TBS commercials, Christmas Eve 1989
@@ -669,16 +681,3 @@
 488 | 2h19 | mannheim-steamroller-the-christmas-angel | Mannheim Steamroller VHS Recording
 [SERIES] 487 | 24m | jingle-bell-rock-full-vhs | Jingle Bell Rock [Full VHS]
 487 | 59m | youtube-cljAAMmQhZs | The outer solar system and life - Carl Sagan's 1977 Christmas Lectures 2/6
-483 | 1h30 | calauem_000328 | Young Saints Christmas Show 1988
-480 | 12m | chi_000043 | [Christmas] 1947, La Quinta
-[LONG] 477 | 5h20 | White_Christmas_VHS_Tape | White Christmas VHS Tape
-477 | 24m | soulmateslostshort | The Christmas Gift Of Light 1991 AKA " The Soulmates In The Gift Of Light"
-[JUNK] 474 | 45m | riders-reba-christmas | A Riders In The Sky Christmas (TNN; 1993) (WITHOUT COMMERCIALS)
-473 | 33m | real-wheels-santa-claus-songs | Real Rockin' Wheels: Santa Claus Songs - 1995 VHS
-[LONG] 472 | 4h36 | the-fool-of-the-world-and-the-flying-ship_202208 | The Fool Of The World And The Flying Ship
-470 | 42m | 19981216PamGrierChicagoTheRoseanneShow | The Roseanne Show - Pam Grier, Chicago (the band) (1998)
-470 | 1h18 | 2000-walt-disney-world-christmas-day-parade-the-night-before-christmas | 2000 Walt Disney World Christmas Day Parade ( The Night Before Christmas)
-470 | 52m | vhs-christmas-with-luciano-pavarotti-montreals-notre-dame-cathedral-1978 | [ Vhs] Christmas With Luciano Pavarotti Montreal's Notre Dame Cathedral 1978
-470 | 34m | vintage-vhs-christmas-carols | [Vintage VHS] Christmas Carols
-[SERIES] 468 | 33m | 1.-opening-to-beauty-and-the-beast-the-enchanted-christmas-1997-vhs | Beauty and the Space Ranger The Enchanted Christmas (1997 VHS)
-468 | 1h24 | no-diggin-the-story-of-the-bbc-ghost-stories-for-christmas-2024 | "No Diggin'!": The Story of the BBC Ghost Stories for Christmas (2024)

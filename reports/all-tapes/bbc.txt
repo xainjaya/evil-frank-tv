@@ -1,4 +1,4 @@
-# Ch 150 BBC, ITV & Irish TV (bbc): 683 tapes
+# Ch 150 BBC, ITV & Irish TV (bbc): 682 tapes
 # [flags] views | length | archive id | title
 [LONG] 382608 | 6h14 | FawltyTowers | Fawlty Towers Series
 [SERIES,LONG] 272809 | 15h16 | blackadder-remastered | Blackadder Remastered: The Ultimate Collection [PAL DVD ISO]
@@ -23,9 +23,7 @@
 [LONG] 33699 | 4h32 | doctor-who-2005-s6 | Doctor Who(2005) Season 6 Part 1
 [LONG] 29537 | 12h13 | 1-tv-vhs-rip | Eastenders 1985
 29451 | 2h02 | basic-instinct-vhs-recording | Basic Instinct VHS Recording
-[LONG] 27429 | 4h50 | only-fools-specials-1 | Only Fools & Horses Specials 1991-1993 (Uncut)
 [SERIES,LONG] 27075 | 3h25 | leagueofgentlemen | The League of Gentlemen: The Complete Collection (DVD ISO PAL)
-24620 | 2h55 | only-fools-specials-2 | Only Fools & Horses 1996 Specials (Uncut)
 [LONG] 19826 | 12h56 | topofthepops | Top Of The Pops (1965-2008)
 [SERIES,LONG] 18139 | 11h56 | living-planet | The Living Planet ★ BBC Nature series - with MKV Files
 [LONG] 16225 | 16h23 | Achachaslide | BBC
@@ -54,14 +52,17 @@
 [SERIES] 8838 | 1h20 | only-fools-and-horses-dates-1998-uk-vhs | Only Fools And Horses Dates (1998 UK VHS)
 [LONG] 8658 | 12h42 | doctor-who-years-vhs-collection_202405 | Doctor Who Years VHS Collection
 [SERIES] 8633 | 2h56 | vid-20230922-144532 | The Complete Absolutely Fabulous: Series One (1995 UK VHS)
-[SERIES,LONG] 8622 | 3h25 | yt-TheButler191 | YouTube Account - TheButler191
+[JUNK,SERIES,LONG] 8622 | 3h25 | yt-TheButler191 | YouTube Account - TheButler191
 8619 | 1h14 | time-masters-1982-les-maitres-du-temps-english-dubbed-version-for-the-bbc-moebius-80s | Time Masters Les Maitres du temps 1982 Dubbed Version
 [SERIES] 8465 | 1h24 | MicroMen720p2009 | Micro Men ( 2009)
 [LONG] 8434 | 6h10 | les-miserables-ep1-6 | Les Misérables «悲慘世界»
 [SERIES] 8274 | 2h25 | vid-20230319-133639 | Only Fools and Horses: Miami Twice (1998 UK VHS)
 [SERIES] 8225 | 1h27 | walking-with-dinosaurs-the-complete-series-tape-one-1999-uk-vhs | Walking With Dinosaurs The Complete Series Tape One (1999 UK VHS)
+[LONG] 8163 | 5h48 | FrenchExperience2Ep10 | BBC - French Experience I & II (Audio/Video) (1992)
 [SERIES] 8084 | 1h24 | the-box-of-delights-part-1-1989-uk-vhs | The Box Of Delights Part 1 (1989 UK VHS)
+[LONG] 8052 | 7h52 | last-of-the-summer-wine-s-9-e-14-big-day-at-dream-acres | Last of the Summer Wine (Series 9)
 [SERIES,LONG] 8044 | 8h44 | the-story-of-tracy-beaker-all-episodes | The Story Of Tracy Beaker All Episodes
+8041 | 50m | the-day-the-universe-changed-s01e06-the-way-we-are | The Day The Universe Changed - S01E06 - Credit Where Its Due
 [SERIES] 7982 | 1h33 | vid-20221127-174549 | Only Fools and Horses: To Hull and Back (1995 UK VHS)
 7973 | 1h25 | BoysFromBrazil | Boys From Brazil: The Official BBC History Of The Brazilian World Cup Team
 [SERIES,LONG] 7886 | 6h36 | vid-20231108-124912 | The Human Body (1998 UK VHS)
@@ -125,7 +126,6 @@
 [SERIES] 4343 | 1h10 | animal-farm-1986-uk-vhs | Animal Farm (1986 UK VHS)
 [SERIES] 4333 | 1h33 | allo-allo-the-early-years-volume-1-1996-uk-vhs | Allo' Allo' The Early Years Volume 1 (1996 UK VHS)
 [SERIES] 4332 | 1h36 | the-hitchhikers-guide-to-the-galaxy-part-one-1992-uk-vhs | The Hitchhiker's Guide To The Galaxy Part One (1992 UK VHS)
-4317 | 49m | casualty-s-01-e-01-gas-h-264-512x-384 | BBC Casualty Series 1 Episode 1 ‘Gas’
 [LONG] 4307 | 14h04 | GrandstandBBC20thMay2001 | BBC Sport 2000-01
 [LONG] 4197 | 10h10 | Season_14 | Doctor Who: Season 14 (Not complete yet)
 4187 | 1h41 | the-greatest-bbc-childrens-video-ever-vhs-uk-1995-remake_202103 | The Greatest BBC Children's Video Ever! VHS UK (1995) Remake
@@ -158,7 +158,6 @@
 [SERIES] 3506 | 1h06 | vid-20231213-132318 | Only Fools and Horses: Mother Nature's Son (1999 UK VHS)
 [SERIES] 3505 | 53m | agatha-christies-miss-marple-a-murder-is-announced-part-1-1997-uk-vhs | Agatha Christie's Miss Marple A Murder Is Announced Part 1 (1997 UK VHS)
 3466 | 11m | BREMA_Colour_TV | BBC/BREMA Colour Television Receiver Film
-3465 | 30m | EastEnders1987Episode | EastEnders (1987 Episode)
 [SERIES,LONG] 3439 | 4h55 | dino-babies-season-1 | Dino Babies - The Complete Season 1
 3432 | 2h49 | brass.eye.ep7 | Brass Eye (1997)
 [SERIES] 3417 | 2h54 | vid-20220505-144657 | The Complete Bottom: Series Two (1995 UK VHS)
@@ -271,7 +270,6 @@
 [SERIES] 2392 | 2h47 | the-little-polar-bear-the-ice-floe-bbcv-5386-1994-uk-vhs | The Little Polar Bear - The Ice Floe (BBCV 5386) 1994 UK VHS
 [SERIES] 2390 | 2h59 | the-league-of-gentlemen-the-entire-first-series-2000-uk-vhs | The League Of Gentlemen The Entire First Series (2000 UK VHS)
 [LONG] 2389 | 4h54 | wild-australasia-2003-bbc | Wild Australasia [Wild Down Under originally titled in the UK] (2003)
-[LONG] 2369 | 3h43 | episode-1-new-blood | Walking with Dinosaurs 1999
 2362 | 35m | BBC_Top_of_the_Pops_1979_02_01 | BBC Top of the Pops 1979-02-01
 [SERIES,LONG] 2359 | 3h57 | vid-20230323-122859 | Yes Prime Minister: The Complete Series Two (1992 UK VHS)
 [SERIES,LONG] 2352 | 3h30 | the-complete-young-ones-series-2-full-uk-vhs-tape-1992 | The Complete Young Ones Series 2 Boxset (1992 UK VHS)
@@ -394,11 +392,9 @@
 [SERIES] 1761 | 2h56 | vid-20250421-090429 | The Complete Blackadder Goes Forth: The Historic Fourth Series (1992 UK VHS)
 1758 | 39m | BBC_Top_of_the_Pops_1979_03_09 | BBC Top of the Pops 1979-03-09
 [SERIES] 1748 | 52m | agatha-christies-miss-marple-the-body-in-the-library-part-2-1997-uk-vhs | Agatha Christie's Miss Marple The Body In The Library Part 2 (1997 UK VHS)
-1743 | 15m | nick-jr.-uk-rainbow-episode | Nick Jr. UK (Nick Jr. Classics): Rainbow Episode
 1737 | 35m | BBC_Top_of_the_Pops_1979_02_15 | BBC Top of the Pops 1979-02-15
 [SERIES] 1719 | 53m | BBCV6984 | Noddy's Bouncing Ball and other stories (2000 UK VHS)
 [LONG] 1718 | 11h10 | DoctorWhoT5 | Doctor Who - Temporada 5 [DUAL]
-[SERIES,LONG] 1718 | 10h09 | episode-1-welcome-to-the-future-the-future-is-wild-2002 | The Future Is Willd: Complete series + Animal Planet Version
 1715 | 2h57 | vhs-tape-two-episodes-of-battlestar-galactica-wmfe-great-railway-journeys-of-the | VHS Tape - Two Episodes of Battlestar Galactica - WMFE - Great Railway Journeys of the Wor
 1711 | 2h54 | the-bbc-comedy-collection-vhs-uk-1999 | The BBC Comedy Collection VHS UK (1999)
 1702 | 1h58 | bbc-animal-crime-scene-ep-4-of-5-african-assassin-1-sept-2005 | BBC Animal Crime Scene (David Attenborough) (2005)
@@ -483,7 +479,6 @@
 [SERIES] 1446 | 1h39 | vid-20230302-132402 | Up Pompeii: Vestal Virgins (1991 UK VHS)
 1445 | 1h06 | s-01-e-01-contact | S01E01 Contact
 [SERIES] 1442 | 36m | the-first-snow-of-winter-1998-uk-vhs | The First Snow Of Winter (1998 UK VHS)
-1441 | 2h03 | img-6673_202212 | My Little Pony Fan Est 2004 VHS Reviews Episode 19 Tweenies Merry Tweenie Christmas
 1439 | 58m | Sharon-and-Ozzy-Osbourne-Coming-Home-Documentary-BBC | Sharon and Ozzy Osbourne : Coming Home Documentary (BBC)
 1438 | 1h02 | 10-basic-tape-1 | How To Use Your Computer - Basic BBC Micro Computer - Tape 1 (1983) Full Video
 1437 | 2h17 | aliens-in-the-family-1987 | Aliens In The Family (1987, BBC)
@@ -683,3 +678,7 @@
 [SERIES] 1028 | 1h53 | fawlty-towers-the-germans-1998-uk-vhs | Fawlty Towers The Germans (1998 UK VHS)
 [SERIES] 1025 | 2h44 | around-the-world-in-80-days-with-michael-palin-part-one-1993-uk-vhs | Around The World In 80 Days With Michael Palin Part One (1993 UK VHS)
 1025 | 1h06 | my-movie-3-540p-30_202406 | My Little Pony Fan Est 2004 VHS Reviews Episode 47 Tweenies It’s Messy Time
+[SERIES] 1024 | 2h55 | i-claudius-parts-1-and-2-1991-uk-vhs-tape-one | I Claudius Parts 1 And 2 (1991 UK VHS) (Tape One)
+[LONG] 1021 | 6h48 | bbc-one-continuity-2001-09-11-11th-september-2001-hq | BBC One & BBC Two Continuity September 11th 2001
+[SERIES] 1020 | 1h19 | balamory-days-out-uk-dvd-2004_202601 | Balamory, Days Out (UK DVD 2004)
+1018 | 51m | gay-rock-roll-years-the-1993 | Gay Rock & Roll Years, The ( 1993)

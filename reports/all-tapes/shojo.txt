@@ -1,4 +1,4 @@
-# Ch 57 Magical Girl & Shojo (shojo): 108 tapes
+# Ch 57 Magical Girl & Shojo (shojo): 105 tapes
 # [flags] views | length | archive id | title
 [SERIES] 29594 | 1h23 | midoridvd | Midori (少女椿) International DVD
 10279 | 42m | sailor-moon-evil-eyes | Sailor Moon: Evil Eyes (1995)
@@ -48,10 +48,9 @@
 [SERIES] 673 | 1h04 | tokyo-mew-mew-italian-vhs | Tokyo Mew Mew Vol. 3 (Italian VHS)
 [LONG] 644 | 13h12 | TOKIMEKl-TONIGHT-AR-SHARIF-WAHID-1987-VHS | [VHS RIP] TOKIMEKl TONIGHT ARABlC DUB (1987)
 [SERIES] 627 | 24m | 31-you-and-idol-precure-english | KIPC 31 Engsub "Who's The Center Of Idol Pretty Cure!?" - Kimi to Idol Precure♪ HD
-[LONG] 620 | 15h10 | smoonslat-tv7 | Grabaciones VHS Sailor Moon S TV Azteca 90's TV7
+[JUNK,LONG] 620 | 15h10 | smoonslat-tv7 | Grabaciones VHS Sailor Moon S TV Azteca 90's TV7
 619 | 1h01 | sailor-moon-r-the-primrose-of-the-rose | Sailor Moon R: The Promise Of The Rose Original Dub (Uncut)
 599 | 28m | an-entire-uncut-sailor-moon-broadcast-1995 | An Entire Uncut Sailor Moon Broadcast 1995
-[LONG] 599 | 9h28 | sandybeII-ar-1983-dub-kw-tv-2020 | [Disorganized TV RIP] HeIIo!! SandybeII ARABlC DUB (1983) (KUWAlT QURAlN TV BROADCASTS, 20
 [SERIES] 564 | 1h37 | fansub-vhs-utena-vol-8-reflex-studio | Revolutionary Girl Utena Vol. 8 (VHS, Fansub)
 [SERIES] 560 | 1h38 | fansub-vhs-utena-vol-7-noanime | Revolutionary Girl Utena Vol. 7 (VHS, Fansub)
 [SERIES] 558 | 1h37 | fansub-vhs-utena-vol-5-noanime | Revolutionary Girl Utena Vol. 5 (VHS, Fansub)
@@ -63,7 +62,6 @@
 460 | 30m | sailor-moon-episode-1-dic-english-dub-us-premiere | Sailor Moon - Episode 1 (DiC English Dub) (KDFI 21 US Premiere, 9-11-1995)
 [SERIES] 411 | 1h37 | fansub-vhs-utena-vol-9-reflex-studio | Revolutionary Girl Utena Vol. 9 (VHS, Fansub)
 [LONG] 400 | 5h45 | 20250320-013610 | VHS-1997 UPN Kids,Sailor moon,KBHK44
-[LONG] 381 | 8h53 | CardcaptorSakuraCNBR | Cardcaptor Sakura - Cartoon Network Brasil 2000 (TV-Rip)
 [SERIES] 361 | 1h34 | fansub-vhs-utena-vol-10-reflex-studio | Revolutionary Girl Utena Vol. 10 (VHS, Fansub)
 [SERIES] 355 | 1h13 | reflex-studiorevolutionary-girl-utena-vol-11 | Revolutionary Girl Utena Vol. 11 + Comédie Musicale Utena La Fillette Révolutionnaire (VHS
 [LONG] 348 | 10h25 | cardcaptor-sakura-legendado-ptbr-pa-fansub | CardCaptor Sakura - Legendado PT-BR | PA FANSUB
@@ -76,7 +74,6 @@
 221 | 21m | sailormoon_202603 | Sailor Moon S03E08 Das Wettschwimmen RTL2
 217 | 1h36 | youtube-9yaad4GVTRs | Green Requiem (1985) - English Subtitles
 201 | 23m | utena | revolutionary girl utena episode 1 sub
-199 | 21m | cardcaptors-animax-english-dub-episode-1-part-2 | Cardcaptor Sakura Animax English Dub Episode 1
 193 | 43m | sailor-moon-secret-identities.-di-c.-buena-vista.-1995 | Sailor Moon Secret Identities.DiC.Buena Vista.1995
 162 | 12m | youtube-hh6kNL3qa8s | Markers Speedpaint CardCaptor Sakura
 153 | 1h03 | w.-i.-t.-c.-h.-the-power-of-five-2005 | W. I. T. C. H. Collection

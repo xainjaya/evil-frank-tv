@@ -1,4 +1,4 @@
-# Ch 151 Australia, NZ, Canada & South Africa (aus): 530 tapes
+# Ch 151 Australia, NZ, Canada & South Africa (aus): 522 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 72810 | 11h52 | radio.enfer | Radio Enfer S01-S06 1995-2001 Complete FRENCH DVDRiP x264 AAC LCDS Intégrale canal famille
 [LONG] 20835 | 9h30 | il-etait-une-fois-dans-le-trouble-s-05-e-07-tanguy | Il était une fois dans le trouble Saison 1-2-4-5
@@ -47,7 +47,6 @@
 [LONG] 2185 | 6h13 | rage-20080126-TISM-HoodooGurus-CountdownAwards | rage - rage goes retro with TISM and Hoodoo Gurus live, Countdown Awards, and more for Aus
 [SERIES,LONG] 2170 | 9h08 | 6teen.-s-03.-vfq.-hdtv.x-264-akarow | 6teen S03 VFQ HDTV x264 Akarow
 [SERIES,LONG] 2126 | 5h49 | dvd-transfer-144 | DVD Transfer 144 (Odds and Ends - 1994-96 VHS Recordings, Portion of Michael Jordan's Retu
-1913 | 1h45 | episode-of-24-and-simpsons-treehouse-of-terror-iv-vhs-home-recording | Episode Of 24 And Simpsons Treehouse Of Terror IV VHS Home Recording
 1867 | 1h50 | ToutLeMondeEnParle_S10E26_04-05-2014 | Tout Le Monde En Parle S 10 E 26 ( 04-05-2014) VFQ HDTV
 [SERIES,LONG] 1859 | 18h44 | un.-tueur.-si.-proche.-s-10.-frenchqc.-720p.-hdtv.x-264-zellers | Un tueur si proche VFQ
 1825 | 1h11 | eat-carpet-11-07-91 | SBS - Eat Carpet (11/07/91)
@@ -83,7 +82,6 @@
 1230 | 1h50 | stereo-future-2002 | Stereo Future (2002)
 1193 | 23m | star-wars-ewoks | Star Wars: Ewoks
 1164 | 1h22 | vh1s-the-greatest-40-greatest-one-hit-wonders-of-the-90s | VH1's The Greatest - 40 Greatest One Hit Wonders Of The 90's
-1160 | 27m | new-video_20230523 | Treehouse of Horror...of Babylon Episode VII | Married to the Blob (2006) [video version]
 1152 | 58m | vintage-vhs-battlefield-vietnam-part-1-countdown-to-tet | [Vintage VHS] Battlefield Vietnam: (Part 1) Countdown to Tet
 1134 | 2h59 | rage-comp-13 | Rage Block 13
 [SERIES,LONG] 1129 | 9h19 | Braceface.S02.MULTI.VFQ.480p.WEBRiP.x264-SCREAM | Braceface.S02.MULTI.VFQ.480p.WEBRiP.x264-SCREAM
@@ -91,12 +89,10 @@
 [LONG] 1109 | 4h48 | solar-empire-ep-5-alien-neighbours | 2. Solar Empire (1997)
 1079 | 2h23 | random-kids-shows | Random Kids Shows From 80s and 90s
 1078 | 1h21 | abctvtimeshift-17-09-93 | ABC TV Timeshift (ABV-2, 17/09/93)
-1065 | 26m | peg-cat-season-1-episode-7-the-parade-problem-the-halloween-problem_202508 | Peg + Cat Season 1 Episode 7 The Parade Problem/The Halloween Problem:Treehouse Airing
 1059 | 29m | home-and-away-21-april-1998 | Home and Away (ATN-7 21 April 1998)
 [LONG] 1057 | 7h54 | 2007-07-chiller-fmc-msnbc-pbs | Freddy's Nightmares | Twilight Zone: The Movie | Tales from the Crypt x 2 | Edward Scissor
 [LONG] 1050 | 4h29 | various_201911 | Various VHS
 [SERIES,LONG] 1046 | 6h21 | dvd-transfer-78 | DVD Transfer 78 (Week 1 of ESPN NFL Coverage)
-1045 | 21m | dead-ringer-video | Treehouse of Horror...of Babylon Episode VI | Dead Ringer (2021) [video version]
 1038 | 1h22 | final-cut_202404 | THOMAS AND THE MAGIC RAILROAD (VOCALS ONLY)
 1037 | 52m | wild-south-champions-of-the-wave-1996 | Wild South: Champions of the Wave (1996)
 [LONG] 1033 | 9h28 | frank-vs-girard-saison-1-2-3 | Frank vs Girard Saison 1-2-3
@@ -152,7 +148,6 @@
 791 | 2h35 | sbs-block-2 | Sbs Block 2 (90s)
 [SERIES,LONG] 784 | 9h07 | Les.Appendices | Les.Appendices.S01-S09.VFQ.WEB-DL.1080P.VP9.OPUS-EpicSnoopyQc
 [SERIES,LONG] 782 | 9h11 | 6teen.S01.FRENCH.QC.DVDRiP.XviD-bobette12 | 6teen.S01.FRENCH.QC.DVDRiP.XviD-bobette12
-[LONG] 778 | 3h16 | 1978.03.19-wtop-its-the-easter-beagle-charlie-brown-the-first-easter-rabb | 1978.03.19 - WTOP - It's the Easter Beagle, Charlie Brown, The First Easter Rabbit - WJZ -
 774 | 1h58 | the-love-bug-2005-australian-tv-airing | The Love Bug (1997) - 2005 Australian TV Airing
 [SERIES] 768 | 1h39 | 1-01-running-man-philippines-operation-pinoy-running-man-720p-hs | 1 01 Running Man Philippines Operation Pinoy Running Man ( 720p Hs)
 754 | 31m | fabday01 | Fabulicious Day Video 1: Thanks For My Family (VHS)
@@ -171,7 +166,6 @@
 688 | 21m | home-and-away-partial-tvw-7-01-12-88 | Home And Away (Partial, TVW-7, 01/12/88)
 670 | 9m | CBCFashionFile-2008 | CBC Fashion File - 2008
 [LONG] 669 | 3h37 | around-3-and-a-half-hours-of-sydney-2000-channel-7-live-coverage | Sydney 2000 - Soccer - Australia vs Italy (Southern Cross, 13-09-2000)
-664 | 22m | wiggle-and-learn-episode-9 | Wiggle and Learn Episode 9 (Treehouse TV)
 [SERIES] 657 | 2h01 | vts-01-1_20210705_2146 | Classic Cars Old TV Series
 [LONG] 656 | 22h43 | wrestling-worldwide-aust-broadcast | Wrestling Worldwide Aust Broadcast TV - Channel 9 / WIN TV Tasmania - Mid 90's
 [LONG] 655 | 6h08 | 911_kabc | 9/11/2001, KABC Channel 7 Los Angeles.
@@ -186,7 +180,6 @@
 [SERIES,LONG] 637 | 3h54 | zacherley-04 | Zacherley From the Vaults Volume 4
 [LONG] 635 | 4h04 | KingofKensingtonCBCGem | King of Kensington (10 selected episodes on CBC Gem)
 [LONG] 633 | 40h52 | macaroni-tout-garni | Macaroni tout garni
-630 | 39m | treehouse-of-horror...of-babylon-episode-i-not-it-2022-video-version | Treehouse of Horror...of Babylon | Episode I - Not It (2022) [video version]
 [SERIES,LONG] 630 | 9h18 | une-grenade-avec-ca-saison-8-1080p | Une Grenade Avec Ça - Saison 8 - (1080p)
 [SERIES,LONG] 628 | 6h07 | dvd-transfer-218 | DVD Transfer 218 (Miscellaneous New York Recordings Between April 1989 and January 1990)
 623 | 32m | fabday07 | Fabulicious Day Video 7: You Can Always Come Back to Me! (VHS)
@@ -257,7 +250,6 @@
 [LONG] 446 | 3h05 | weekend-programmes-from-itv-channel-4-and-bbc-1-friday-and-sunday-10.07.92-12.07.92 | 1992 Summer weekend programmes The White Friars (partial) and Nawrang (full except partial
 444 | 58m | Unyk.Virus.Tv | Unyk 2011 S01 Web-Série Virus.TV
 442 | 29m | floyd-on-spain-barcelona-sbs-26-06-92 | Floyd On Spain: Barcelona (SBS, 26/06/92)
-441 | 17m | countdown-19860518 | Countdown - 18/05/1986 (The Sweet hosting - partial episode)
 425 | 51m | february-9-1988-channel-surfing-canadian-tv | VHS TV February 9, 1988 - Channel Surfing Canadian TV WOC
 423 | 1h25 | fesseln-missingstart | Fesseln / Till Death Do Us Part (missing start - 1995)
 416 | 1h32 | doomsday-rock-remastered_202303 | Doomsday Rock - Remastered

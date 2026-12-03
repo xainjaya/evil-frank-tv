@@ -1,6 +1,7 @@
-# Ch 131 Food Network (food): 169 tapes
+# Ch 131 Food Network (food): 184 tapes
 # [flags] views | length | archive id | title
 [LONG] 25345 | 10h37 | thefrugalgourmetcjeffsmithvhscollection | Frugal Gourmet VHS Collection
+20066 | 7m | LCEpisode64.1 | L C Episode 64.1
 [LONG] 9643 | 11h43 | frugal-gourmet | The Frugal Gourmet (various episodes)
 [LONG] 5800 | 3h23 | Emeril_2001 | Emeril (2001)
 3860 | 27m | frugal-gourmet-fancy-chicken-1986 | The Frugal Gourmet Collection: Fancy Chicken Dishes (1986)
@@ -41,6 +42,7 @@
 [LONG] 230 | 9h48 | the-french-chef-with-julia-child-s-07-e-01-the-french-chef-chocolate-souffle | The French Chef With Julia Child (Season 4)
 [LONG] 229 | 9h44 | the-french-chef-with-julia-child-s-09-e-02-the-french-chef-roast-goose | The French Chef With Julia Child (Season 2)
 224 | 9m | tccca-Weekends_in_Torrance_-_Burke_Williams_Day_Spa | Weekends in Torrance - Burke Williams Day Spa
+216 | 20m | first-molto-mario-episode-pasta | Molto Mario Pilot "The Pasta Episode" 1996 (5600)
 [LONG] 214 | 4h36 | 2006-found-vhs | Random VHS from ~2006
 [LONG] 212 | 9h43 | the-french-chef-with-julia-child-s-08-e-03-the-french-chef-babas-au-rhum | The French Chef With Julia Child (Season 3)
 210 | 27m | Community_Cooking_36.17_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 36.17 - Hosted by Maria Prekeges - Torrance CitiCABLE
@@ -66,12 +68,16 @@
 144 | 36m | 2025-08-08-21-45-13 | 2006 PBS Break Me Off A Piece of That Johnny C ( Cooking Show KERA TEXAS )
 142 | 24m | tccca-Community_Cooking_16.18_-_Debby_Bernstein_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 16.18 - Debby Bernstein with Maria Prekeges - Torrance CitiCABLE
 140 | 25m | tccca-Community_Cooking_46.18_-_Guest_Chef_Randy_Fuhrman_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 46.18 - Guest Chef Randy Fuhrman - Hosted by Kirk Leins - Torrance CitiC
+139 | 20m | 1996-roasted-sausages-olive-oil-cake | Molto Mario Full Episode: Roasted Sausages, Polenta, and Olive Oil Cake (1996)
+139 | 20m | molto-mario-pasta-sauce-the-essence-of-ingredients | Molto Mario Full Episode "Pasta Sauce: The Essence of Ingredients" (1996) [Season 1]
 136 | 1h00 | the-way-to-cook-poultry-with-julia-child | The Way To Cook Poultry With Julia Child
 134 | 26m | NEWSBREAK_LIVE_-_December_26_2017_with_Hibah_Samad | NEWSBREAK LIVE: December 26, 2017 with Hibah Samad
+133 | 26m | the-frugal-gourmet-recipes-from-monticello-episode-late-january-1988 | The Frugal Gourmet- Recipes From Monticello episode (Late January 1988)
 132 | 29m | tccca-Community_Cooking_06.18_Jessica_Beaudoin_-_White_Bean_Stew_with_Millet_Polenta_Cakes | Community Cooking 06.18 Jessica Beaudoin - White Bean Stew with Millet Polenta Cakes
 128 | 28m | Community_Cooking_13.14_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 13.14 - Hosted by Kirk Leins - Torrance CitiCABLE
 127 | 29m | tccca-Community_Cooking_42.18_-_Guest_Chef_Seeja_Pon_Chakravarthy_-_Hosted_by_Kirk_Leins | Community Cooking 42.18 - Guest Chef Seeja Pon Chakravarthy - Hosted by Kirk Leins
 126 | 28m | Community_Cooking_40.17_-_Guest_Chef_Lisa_Worth_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 40.17 - Guest Chef Lisa Worth with Maria Prekeges - Torrance CitiCABLE
+126 | 20m | molto-mario-5601-mastering-pasta | Molto Mario First Episode "Mastering Pasta" (1996) 5601
 124 | 24m | Community_Cooking_35.17_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 35.17 - Hosted by Maria Prekeges - Torrance CitiCABLE
 123 | 25m | Community_Cooking_33.17_-_Guest_Chef_Debbie_Bernstein_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 33.17 - Guest Chef Debbie Bernstein with Maria Prekeges - Torrance CitiC
 120 | 28m | tccca-Comunity_Cooking_08.18_Elisabeth_Sercio_Spaghetti_with_Mussels_and_Bruschetta | Comunity Cooking 08.18 Elisabeth Sercio Spaghetti with Mussels and Bruschetta
@@ -81,8 +87,10 @@
 116 | 28m | tccca-Community_Cooking_23.18_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 23.18 - Hosted by Maria Prekeges - Torrance CitiCABLE
 116 | 26m | tccca-Community_Cooking_41.18_-_Guest_Chef_Sheeja_Pon_Chakravarthy_-_Hosted_by_Kirk_Leins | Community Cooking 41.18 - Guest Chef Sheeja Pon Chakravarthy - Hosted by Kirk Leins
 112 | 15m | iron-chef-japan-rice-04.08.1994u-pc-partial | Iron Chef Japan Rice ( 04.08.1994)u PC (partial)
+111 | 19m | 1995-molto-mario-tapenade-bbq-italian-chicken-1995 | Molto Mario Full Episode: Making Tapenade and Italian BBQ Chicken (1996)
 110 | 28m | tccca-Community_Cooking_11.19_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 11.19 - Hosted by Kirk Leins - Torrance CitiCABLE
 107 | 29m | Community_Cooking_21.14_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 21.14 - Hosted by Kirk Leins - Torrance CitiCABLE
+106 | 20m | 1996-28-molto-mario-mushroom-episode | Molto Mario "The Mushroom Episode" Season 1 (1996)
 105 | 24m | Community_Cooking_48.17_-_Guest_Chef_Samuel_Sellona_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 48.17 - Guest Chef Samuel Sellona - Hosted by Kirk Leins - Torrance Citi
 104 | 21m | tccca-Community_Cooking_10.18_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 10.18 - Hosted by Kirk Leins - Torrance CitiCABLE
 104 | 27m | tccca-Community_Cooking_18.18_-_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 18.18 - with Maria Prekeges - Torrance CitiCABLE
@@ -94,9 +102,11 @@
 96 | 28m | Community_Cooking_18.14_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 18.14 - Hosted by Maria Prekeges - Torrance CitiCABLE
 96 | 28m | Community_Cooking_38.17_-_Guest_Chef_Jeff_Lavia_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 38.17 - Guest Chef Jeff Lavia with Maria Prekeges - Torrance CitiCABLE
 95 | 29m | tccca-Community_Cooking_08.19_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 08.19 - Hosted by Kirk Leins - Torrance CitiCABLE
+94 | 20m | 1996-molto-mario-the-cheese-episode | Molto Mario Full Episode: "Italian Cheese Desserts" Cooking Show (1996)
 94 | 29m | Community_Cooking_28.17_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 28.17 - Hosted by Maria Prekeges - Torrance CitiCABLE
 94 | 27m | tccca-Community_Cooking_22.18_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 22.18 - Hosted by Maria Prekeges - Torrance CitiCABLE
 93 | 28m | tccca-Community_Cooking_12.18_-_Guest_Chef_-_Anne_Apra_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 12.18 - Guest Chef: Anne Apra with Maria Prekeges - Torrance CitiCABLE
+92 | 18m | stltvmo-In_The_Kitchen_Episode_-_Creole_with_a_Splash_of_Soul | In The Kitchen Episode: Creole with a Splash of Soul
 90 | 28m | Community_Cooking_19.14_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 19.14 - Hosted by Kirk Leins - Torrance CitiCABLE
 89 | 20m | how-to-boil-water-mocha-brownies-bread-pudding-and-baseball-trivia | How To Boil Water: Mocha Brownies, Bread Pudding, and Flirty Cooking
 89 | 24m | how-to-boil-water-pizza | How To Boil Water "Lets Make Some Pizzas!" Food Network Show (1995)
@@ -110,6 +120,8 @@
 85 | 26m | Community_Cooking_13.17_-_Guest_Sarada_Nilakantan_with_Host_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 13.17 - Guest Sarada Nilakantan with Host Maria Prekeges - Torrance Citi
 84 | 27m | tccca-Community_Cooking_18.18_-_Hosted_by_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 18.18 - Hosted by Maria Prekeges - Torrance CitiCABLE
 84 | 57m | the-way-to-cook-vegetables-with-julia-child | The Way To Cook Vegetables With Julia Child - VHS
+83 | 21m | stltvmo-In_The_Kitchen_Episode_-_CC_s_Vegan_Spot | In The Kitchen Episode: CC's Vegan Spot
+82 | 59m | iron-chef-food-network-episode-broadcast-from-may-2003-tofu-battle | Iron Chef (Food Network) episode broadcast from May, 2003 (Tofu battle)
 82 | 25m | tccca-Community_Cooking_07.18_Elisabeth_Sercio_-_Parmesan_Crust_Salmon_and_Quinoa_Risotto | Community Cooking 07.18 Elisabeth Sercio - Parmesan Crust Salmon and Quinoa Risotto
 77 | 26m | molto-mario-and-david-rosengarten-live | Molto Mario and David Rosengarten LIVE Cooking Shows from The Food Network (1997) [Partial
 77 | 59m | the-way-to-cook-fish-eggs-with-julia-child | The Way To Cook Fish & Eggs With Julia Child - VHS
@@ -122,6 +134,7 @@
 74 | 33m | CookingShowSept07RumBannaPudding | It's that Cooking Show: Rum Banana Pudding
 74 | 2h18 | iron-chef-japan-mr.-iron-chef-1994-tournament | Iron Chef Japan - Mr. Iron Chef 1994 Tournament
 73 | 28m | tccca-Taste_of_Torrance_04.17_HD_Yellow_Fever_and_Torrid | Taste of Torrance 04.17 HD Yellow Fever and Torrid
+71 | 19m | malto-mario-the-olive-episode-1994 | Malto Mario The Olive Episode (1996)
 69 | 40m | CookingShowLobster | It's that Cooking Show: Lobster
 69 | 40m | CookingShowVealMay07 | It's that Cooking Show: Veal
 69 | 59m | the-way-to-cook-first-courses-desserts-with-julia-child | The Way To Cook First Courses & Desserts With Julia Child - VHS
@@ -137,6 +150,7 @@
 58 | 40m | CookingShowFallAppleOct5 | It's that Cooking Show: Fall Apple
 58 | 29m | tccca-Community_Cooking_07.19_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 07.19 - Hosted by Kirk Leins - Torrance CitiCABLE
 57 | 21m | cooking-right-john-ash-1996 | Cooking Right "American Game Cooking with Quail" John Ash (1996)
+57 | 1h17 | gma-life-tv-day-off-summer-special-idol-sa-kusina-ruru-madrid-guesting-27-sep-2024 | GMA Life TV (full broadcast): Day Off - Episode 157 (2014) + Idol Sa Kusina - Ruru Madrid 
 57 | 29m | tccca-Community_Cooking_09.19_-_Hosted_by_Kirk_Leins_-_Torrance_CitiCABLE | Community Cooking 09.19 - Hosted by Kirk Leins - Torrance CitiCABLE
 57 | 59m | the-way-to-cook-soups-salads-bread-with-julia-child | The Way To Cook Soups, Salads & Bread With Julia Child
 56 | 40m | CookingShowStripeBass03 | It's that Cooking Show: Stripe Bass
@@ -148,6 +162,7 @@
 50 | 29m | Community_Cooking_27.17_-_Guest_Chef_Susanne_Alexander_with_Maria_Prekeges_-_Torrance_CitiCABLE | Community Cooking 27.17 - Guest Chef Susanne Alexander with Maria Prekeges - Torrance Citi
 49 | 51m | CookingShowGrilledChicken2003 | It's that Cooking Show: Grilled Chicken
 48 | 33m | CookingShowSept06LambTips | It's that Cooking Show: Lamb Tips 2006
+47 | 20m | molto-mario-leg-of-lamb | Molto Mario Full Episode: "Cooking A Roast Leg of Lamb" (Season 1) 1996
 45 | 33m | CookingShowJan07StuffShrimp | It's that Cooking Show: Stuffed Shrimp
 43 | 11m | 90s-japanese-cooking-show | 90s Japanese Cooking Show
 43 | 40m | CookingShowBurbonPork | It's that Cooking Show: Bourbon Pork

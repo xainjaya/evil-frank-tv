@@ -1,4 +1,4 @@
-# Ch 22 Stop-Motion & Claymation (stopmo): 456 tapes
+# Ch 23 Stop-Motion & Claymation (stopmo): 458 tapes
 # [flags] views | length | archive id | title
 150307 | 2h09 | GumbyAdventuresPigeonInAPlumTree1 | Gumby
 114605 | 51m | RudolphTheRedNosedReindeer1964_201812 | Rudolph The Red Nosed Reindeer
@@ -7,8 +7,9 @@
 24634 | 1h35 | the-flight-of-dragons-1982-rankinbass | The Flight of Dragons (1982) Rankin/Bass
 21927 | 28m | Aluminum1956_2 | Aluminum on the March (Part II)
 [SERIES] 19160 | 24m | wallaceandgromit_202003 | Wallace and Gromit - A Grand Day Out UK VHS (1993)
-17078 | 2h37 | yt-MegComedy | YouTube Account - Meg Comedy
+[JUNK] 17078 | 2h37 | yt-MegComedy | YouTube Account - Meg Comedy
 [SERIES] 16579 | 2h44 | pingu-korean-english-dub-complete | Pingu Korean English Dub Complete Collection
+[SERIES] 12618 | 2h15 | mybestfriendsvhs | My Best Friends (1993 UK VHS)
 12329 | 1h50 | magicroundaboutcomplete_202208 | The Magic Roundabout (1965 - 77) Complete Available Series
 [SERIES] 11227 | 1h27 | BBCTelevisionChildrensFavouritesVHS1993 | BBC Television Children's Favourites (1993 UK VHS)
 10851 | 6m | WillisHObriensTheDinosaurAndTheMissingLink-APrehistoricTragedy | Willis H O'Brien's THE DINOSAUR AND THE MISSING LINK - A Prehistoric Tragedy (1915)
@@ -216,6 +217,7 @@
 [SERIES] 831 | 43m | postman-pat-1-1986-uk-vhs | Postman Pat 1 (1986 UK VHS)
 [SERIES] 826 | 40m | fireman-sam-3-sams-day-off-1988-uk-vhs | Fireman Sam 3 Sam's Day Off (1988 UK VHS)
 811 | 45m | postman-pats-secret | Postman Pat's Secret
+803 | 1h06 | img-1859_202310 | My Little Pony Fan Est 2004 VHS Reviews Episode 13 Pingu Bouncy Fun (700 Subscribers Speci
 [LONG] 790 | 4h28 | here-comes-peter-cottontail-1990-vhs_202505 | Here Comes Peter Cottontail (1990 and 1996 Prints)
 [LONG] 783 | 4h48 | vhs-fb-market-box-1-tape-2-rankin-bass-father-dowley-soaps-woc-1992 | VHS FB Market Box 1 Tape 2 Rankin Bass Father Dowling Soaps WOC 1992
 770 | 2h37 | dick-spanner-p.-i.-1987 | Dick Spanner, P. I. (1987)
@@ -234,6 +236,7 @@
 [SERIES] 728 | 1h47 | vts-01-1_20231230_1342 | Ewoks/Silverhawks - The Origin Story (Incomplete)
 [SERIES] 726 | 1h42 | vid-20231214-115301 | Postman Pat: 2 on 1 - More Adventures with Pat and His Friends (1999 UK VHS)
 [SERIES] 719 | 1h04 | fireman-sam-saves-the-day-uk-dvd-2005 | Fireman Sam, Saves The Day (UK DVD 2005)
+717 | 1h01 | trainlover-16-vhs-reviews-episode-47-fireman-sam-saves-the-day | Trainlover 16 VHS Reviews Episode 47 Fireman Sam Saves The Day
 715 | 1h57 | you-cut-20241213-220625791 | Rudolph The Red-Nosed Reindeer 1964 Broadcast Recreation (Black and White)
 707 | 48m | will-vinton-easter-pickles-prod | A Claymation Easter (1992)
 [SERIES] 697 | 1h18 | fireman-sam-2-on-1-1996-uk-vhs | Fireman Sam 2 On 1 (1996 UK VHS)
@@ -285,6 +288,8 @@
 486 | 1h03 | doggone-gumby-vhs-by-family-home-entertainment | Doggone Gumby VHS By Family Home Entertainment
 [SERIES] 478 | 50m | a-gumby-adventure-vol-1-vhs-by-family-home-entertainment | A Gumby Adventure Vol 1 VHS By Family Home Entertainment
 473 | 43m | fireman-sam-deep-trouble-1995-australian-vhs | Fireman Sam Deep Trouble ( 1995 Australian VHS)
+470 | 52m | my-little-pony-fan-est-2004-vhs-reviews-episode-2-pingu-4-pingu-the-chef | My Little Pony Fan Est 2004 VHS Reviews Episode 2 Pingu 4 Pingu The Chef
+[SERIES] 470 | 1h27 | play-time-2013-uk-vhs | Play Time (2013 UK VHS)
 469 | 38m | i-grandi-racconti-davventura-il-giro-del-mondo-in-80-giorni-trim | I Grandi Racconti D'avventura: Il Giro Del Mondo In 80 Giorni
 468 | 39m | lost-cat_202302 | Fireman Sam 2 - Lost Cat VHS Rip (BBCV 4137) 1988
 [SERIES] 464 | 54m | here-comes-peter-cottontail-1997-vhs_202510 | Here Comes Peter Cottontail (1997 VHS)
@@ -307,9 +312,11 @@
 [SERIES] 401 | 1h21 | vid-20230607-170004 | Fireman Sam: 2 on 1 - Tales From Pontypandy (1998 UK VHS)
 397 | 30m | videoplayback_20251005_1734 | Christmas with Gumby
 [SERIES] 391 | 1h31 | the_fat_slags | The Fat Slags (1992) [Complete Series]
+390 | 35m | pzaz-21092022-1 | S4C - Cyw - Blociau Rhif, Do Re Mi Dona & Sam Tan (September 21, 2022)
 [SERIES] 388 | 53m | postman-pat-in-a-muddle-and-other-stories-uk-dvd-2004 | Postman Pat In A Muddle And Other Stories (UK DVD 2004)
 387 | 57m | gumby-for-president-vhs-by-family-home-entertainment | Gumby For President VHS By Family Home Entertainment
 [LONG] 384 | 5h50 | kxlyspokane1980sbroadcasts | KXLY Spokane 1980s TV Broadcasts- Ewoks Battle for Endor and Christmas Specials
+366 | 1h09 | trainlover-16-vhs-reviews-episode-34-the-very-best-of-fireman-sam-2 | Trainlover 16 VHS Reviews Episode 34 The Very Best Of Fireman Sam 2
 363 | 22m | fireman-sam-4-snow-business-1990-australian-vhs | Fireman Sam 4 Snow Business ( 1990 Australian VHS)
 361 | 51m | fireman-sam-brass-band-1993-australian-vhs | Fireman Sam Brass Band ( 1993 Australian VHS)
 361 | 8m | peter-kays-animated-all-star-band-original-2009-airing | Peter Kay’s Animated All Star Band ( Original 2009 Airing)
@@ -352,6 +359,7 @@
 [SERIES] 251 | 2h01 | the-morph-files-uk-dvd-2004 | The Morph Files (UK DVD 2004)
 244 | 5m | breakdance-my-vhsrip | Breakdance [live action with claymation / stop motion]
 244 | 5m | youtube-t93uGgpI7_w | Neve Campbell vs. Sarah Michelle Gellar | Celebrity Deathmatch
+243 | 1h12 | trainlover-16-vhs-reviews-episode-11-the-very-best-of-fireman-sam | Trainlover16 VHS Reviews Episode 11 The Very Best Of Fireman Sam
 242 | 9m | prehistoric-beast-phil-tippett | Prehistoric Beast, 1984 Short Film by Phil Tippett
 240 | 57m | gumbys-incredible-journey-vhs-by-family-home-entertainment | Gumby's Incredible Journey VHS By Family Home Entertainment
 236 | 1h19 | 758415887098 | Dougal and the Blue Cat (Original French Audio)
@@ -364,6 +372,7 @@
 [SERIES,LONG] 226 | 3h11 | postman-pat-complete-series-1-uk-dvd-2014 | Postman Pat, Complete Series 1 (UK DVD 2014)
 220 | 2h03 | the-adventures-of-parsley-1970_202601 | The Adventures of Parsley (1970)
 219 | 7m | closing-to-the-gumby-movie-1995-vhs | Gumby: The Movie (1995 VHS Closing)
+[JUNK,LONG] 219 | 3h33 | uml_ep112 | UltraMediaList: Episode 112
 214 | 22m | tarraccass-hs-films | H.S. on VHS Films
 212 | 39m | wallacegromitccfr | [INCOMPLET] Wallace & Gromit - Cracking Contraptions French Dub (08/10)
 211 | 4m | youtube-yxs67AMQw5Q | Late Night Claymation Christmas Special
@@ -398,7 +407,7 @@
 122 | 6m | sandor_reisenbuchler_ecotopia | Sandor Reisenbuchler's Ecotopia (1995) (HD)
 120 | 30m | 25AirJere7 | Air Jere 7
 [SERIES,LONG] 116 | 8h48 | pingu-barrel-of-fun-1991-uk-vhs_20260711 | Pingu Barrel Of Fun ( 1991 UK VHS)
-[SERIES] 114 | 13m | the-repeated-failures-of-silverhawks-thundercats-but-birds-in-space-1080p | Secret Galaxy: The Repeated Failures of Silverhawks - Thundercats But Birds in Space
+[JUNK,SERIES] 114 | 13m | the-repeated-failures-of-silverhawks-thundercats-but-birds-in-space-1080p | Secret Galaxy: The Repeated Failures of Silverhawks - Thundercats But Birds in Space
 [LONG] 113 | 5h26 | the-pogles-1965 | The Pogles (1965)
 112 | 25m | night_202602 | NIGHT
 110 | 17m | pingu-collection-4-japan-vhs_202608 | Pingu Collection 4 Japan VHS
@@ -421,6 +430,8 @@
 85 | 19m | Santos_Co_mics_-_El_arte_del_stop_motion_-_Laika_Entertainment_-_30_09_2017 | Santos Cómics - El arte del stop motion: Laika Entertainment - 30/09/2017
 81 | 9m | mwf-482-paul-richmond | The Organization and Rockpile
 80 | 1h18 | pingu-collection-4-1999-japan-vhs | Pingu Collection 4 (1999 Japan VHS
+79 | 24m | playhouse_episode_1 | Pee Wee's Playhouse episode 1: Ice Cream Soup (HD)
+77 | 16m | ask-a-black-belt-episode-10 | Ask A Black Belt (Episode 10)
 [LONG] 77 | 4h10 | contos-maravilhosos | Contos Maravilhosos: Rip Van Winkle, O Pequeno Príncipe e Martin, o Sapateiro
 [SERIES] 77 | 50m | pingu-the-photographer-uk-vhs | Pingu the Photographer UK VHS
 75 | 42m | fireman-sam-treasure-hunt-1991-australian-vhs-1993-reprint_20260730 | Fireman Sam Treasure Hunt ( 1991 Australian VHS) (1993 Reprint)
@@ -443,16 +454,7 @@
 [SERIES] 62 | 5m | american-history-restored-1080p | American History by Trey Parker Restored
 60 | 51m | fireman-sam-brass-band-1993-australian-vhs_202608 | Fireman Sam Brass Band (1993)
 60 | 14m | postman-pat-s-01-e-02-postman-pat-and-the-magpie-hen-1981 | Postman Pat: S01 E02 Postman Pat And The Magpie Hen (1981)
+59 | 14m | andy-pandy-1952-introducing-andy-pandy | Andy Pandy (1952) Episode 1: Introducing Andy Pandy
 58 | 43m | fireman-sam-treasure-hunt-australian-vhs-roadshow-re-release-1993 | Fireman Sam Treasure Hunt (Australian VHS) (Roadshow Re Release) [1993]
 [SERIES] 58 | 31m | the-california-raisins-ii-raisins-sold-out | Raisins Sold Out!: The California Raisins II (1990) Full VHS Rip
 57 | 13m | hump-back-angel | The Hump Back Angel (1987)
-56 | 47m | pingu-8-leger-superhelt-1996-danish-vhs-50fps | Pingu 8: Leger Superhelt (1996 Danish VHS - 50fps)
-56 | 15m | postman-pat-s-02-e-01-postman-pat-and-the-hole-in-the-road-1996 | Postman Pat: S02 E01 - Postman Pat And The Hole In The Road (1996)
-56 | 5m | super_luigi_movie | Super Luigi
-53 | 44m | pingu-and-the-lost-ball-vhs-1998 | Pingu and the Lost Ball [VHS] (1998)
-53 | 34m | pingu-collection-4-1999-japan-vhs_202608 | Pingu Collection 4 ( 1999 Japan VHS
-50 | 1h16 | gumby-the-movie_202608 | Gumby: The Movie
-[SERIES] 50 | 35m | pingu-4-pingu-the-chef-1993-uk-vhs_202607 | Pingu 4: Pingu the Chef (1993 UK VHS)
-49 | 23m | kojin_toshi_personal_city | Kojin Toshi's Personal City (SD)
-48 | 42m | fireman-sam-treasure-hunt-1993-australian-abc-video-roadshow-re-release-vhs-50p_20260828 | Fireman Sam Treasure Hunt (1993 Australian) (ABC Video)
-48 | 53m | planet_grabo_castillan_spanish | Les grabonautes - Castilian Spanish Dubbed Episodes

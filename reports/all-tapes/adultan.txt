@@ -1,4 +1,4 @@
-# Ch 20 Adult & Primetime Animation (adultan): 360 tapes
+# Ch 21 Adult & Primetime Animation (adultan): 403 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 208334 | 4h09 | aeonfluxfullseries | Æon Flux Full Series
 [SERIES,LONG] 73745 | 8h41 | liquid-television-complete | Liquid Television - Complete Series
@@ -7,9 +7,11 @@
 [LONG] 66924 | 8h56 | dr-katz-professional-therapist-0205-bees-and-sids-dom-irerra-louis-ck | Dr Katz Professional Therapist
 [SERIES,LONG] 41490 | 9h16 | Home-Movies-Cartoon-Series | Home Movies Cartoon Series
 [SERIES,LONG] 29873 | 8h26 | the-tick-full-series | The Tick (Full Series)
+21263 | 1h26 | sp97_20221202 | South Park Season 1 Episode 2, 4 & 5 1997 Comedy Central Broadcast
 [SERIES] 20384 | 1h48 | dvd-video-recording | Fox KOTH The Simpsons & Family Guy Tape 2005
 [SERIES] 14178 | 47m | the-simpsons-vol-7-the-simpsons-xmas-special-bart-gets-an-f-uk-vhs-1992 | The Simpsons Vol 7, The Simpsons Xmas Special & Bart Gets An ' F' (UK VHS 1992)
 14057 | 1h54 | 7-days-in-may | Seven Days in May
+13346 | 57m | IfYouWannaBeHappy | Classic Educational Television: ''Mr. Wizard'' - Episode on ''Electricity''
 [LONG] 13160 | 3h27 | vhs-tape-the-simpsons-family-guy-whyy-salvador-dali-then-bush-news-frontlines-ru | VHS Tape - The Simpsons, Family Guy, WHYY Salvador Dali, Then Bush News, Frontline's Rumse
 12930 | 6m | the-simpsons-adult-lisa-and-teen-maggies-scenes-when-nelson-met-lisa-act-1 | [The Simpsons] Adult Lisa and Teen Maggie's Scenes (When Nelson Met Lisa - Act 1)
 [LONG] 12072 | 3h47 | aeon_flux_S03 | aeon_flux_S03
@@ -27,6 +29,7 @@
 [LONG] 7700 | 8h09 | 2025-12-29-23-31-05-1 | Comedy Central WOC VHS Recording (2000/2001)
 7504 | 26m | cartman-gets-an-anal-probe_202302 | Cartman Gets An Anal Probe (Unaired Pilot)
 [SERIES,LONG] 7082 | 3h11 | mary-shelleys-frankenhole-s-01-e-01-yawn-of-the-dead | Mary Shelley's Frankenhole (1080p) - Complete Series
+[LONG] 7074 | 4h07 | mtv-4-hours-of-music-videos-and-beavis-and-butt-head-july-1993-full-episode-of-h | MTV 4 Hours Of Music Videos And Beavis And Butt Head, July 1993 Full Episode Of Home Impro
 [LONG] 6735 | 9h05 | treehouse-of-horror-cholerascum | Saplinghome of Spookies
 [SERIES] 6352 | 1h30 | BerkowitzFamilyHomeMovies | Berkowitz Family Home Movies
 [SERIES] 6203 | 5m | the-spirit-of-christmas-santa-vs.-jesus-dvd-raw | The Spirit of Christmas: Santa vs. Jesus - Before South Park (DVD Raw Quality)
@@ -37,10 +40,14 @@
 [SERIES,LONG] 5764 | 19h19 | duckman-dvd | Duckman: The Complete Series [DVDISO]
 [SERIES] 5671 | 46m | the-simpsons-vol-4-life-in-the-fast-lane-aka-bjorn-to-be-wild-the-tell-tale-head-uk-vhs-1991 | The Simpsons Vol 4, Life In The Fast Lane AKA Bjorn To Be Wild & The Tell Tale-Head (UK VH
 [SERIES,LONG] 5570 | 3h37 | JamesA.MahoneySr.HomeMovies | James A. Mahoney Sr. Home Movies
+5398 | 20m | the-simpsons-full-episode-with-theme-song-and-end-credits | The Simpsons Full Episode With Theme Song And End Credits
+5360 | 5m | the-simpsons-some-enchanted-evening-pilot-episode | The Simpsons - Some Enchanted Evening (Pilot Episode)
 5353 | 9m | Tokyo1964Part3of3 | Tokyo 1964 Part 3 of 3 (Back in the States)
+5339 | 12m | TavisJosephBairdTheHippieSpacedShipEpisode0LostInTheSpaces_3 | The Hippie Spaced Ship Episode 0 Lost In The Spaces
 5061 | 9m | colby-college-me-promotional-vhs-video-1993-d.-d.-teoli-jr.-a.-c. | Found Footage Colby College ME Promotional VHS Video 1993 D. D. Teoli Jr. A. C.
 [LONG] 4908 | 4h44 | Ted-the-complete-tv-show | Ted | The Complete TV Series
 [SERIES] 4759 | 9m | 0059_HM_Air_Travel_San_Francisco_Salt_Lake_City_New_York_City_11_00_52_17 | [Home Movies: Air Travel, San Francisco, Salt Lake City, New York City]
+4624 | 21m | getvid_202412 | Family Guy Season 23 Episode 2 Gift of the White Guy
 4242 | 1h24 | simpsons-tracey-ullman-shorts | The Simpsons Original Tracey Ullman Shorts
 [LONG] 4236 | 5h05 | beavis-butt-head-1992-97 | Beavis and Butt-Head (1992 - 97) Complete Classic Series & Film Restored
 [SERIES] 4164 | 1h29 | office.-space.-1999.1080p.-blu-ray.x-264.-aac-5.1-yts.-mx | Office Space
@@ -69,14 +76,17 @@
 [SERIES] 2476 | 25m | ALCF_Gonzalez_3959 | [Home Movie: González Family Home Movies, circa 1970s, Spain and Portugal]
 [LONG] 2447 | 5h04 | my-vhs-saga-part-64-woc | (My VHS Saga #64) FOX Shows (WOC)
 2426 | 1h26 | riverdance_202209 | South Park on Comedy Central October 29, 1997 and November 26, 1997
+2392 | 45m | Popcornarchive-familyGuySeason6Episode1BlueHarvest | Family Guy Season 6 Episode 1 – Blue Harvest
 [SERIES] 2383 | 1h01 | ALCF_Perez_0041 | [Home movie: Mario Perez Video Collection, 2008, Cuba]
 [SERIES,LONG] 2383 | 9h19 | king-of-the-hill-s-01-e-07-westie-side-story_202607 | king of the hill season 1-3
 [LONG] 2374 | 7h00 | the-simpsons-full-series | The Simpsons Season 1 + Partial Season 2 (Pilot Included)
 [SERIES] 2364 | 1h28 | ALCF_Perez_0003 | [Home movie: Mario Perez Video Collection, 1995-2003, Christopher Street Pier, gay bar Sne
+[SERIES,LONG] 2364 | 9h11 | king-of-the-hill-episode-10-keeping-up-with-our-joneses | King Of The Hill All Episodes
 [SERIES] 2322 | 16m | duckman-pilot-1992-vhs | Duckman - Pilot (1992) (VHS Rip)
 2315 | 2h41 | fox-seinfeld-king-of-the-hill-news-1 | Fox: Seinfeld/King Of The Hill/News
 2291 | 2h03 | LL04SP0814 | Comedy Central's Last Laugh '04 + South Park S08E14 (first airing)
 [SERIES] 2274 | 11m | ALCF_Perez_0002 | [Home movie: Mario Perez Video Collection, April 22, 1996, Jose's birthday at St. Vincent'
+2254 | 1h23 | madtv-david-boreanaz-full-episode-tnn | MADtv - David Boreanaz (FULL EPISODE)
 2147 | 1h29 | south-park-episodes-sbs-viceland-10-1-2023 | South Park episodes (SBS Viceland, 10-1-2023)
 [LONG] 2116 | 5h55 | cartoon-mixtape-winter-2002-spring-2003 | Cartoon Mixtape (Winter 2002-Spring 2003)
 [SERIES,LONG] 2116 | 9h20 | neil-innes-and-the-rutles-beatlefest-home-movies-90s | Neil Innes and the Rutles Beatlefest Home Movies 90s, etc
@@ -94,9 +104,11 @@
 [SERIES] 1882 | 29m | ALCF_Perez_0045 | [Home movie: Mario Perez Video Collection, 2008, Chely's house, Havana and New Year's Day]
 1878 | 1h26 | VHSTapeTwelve | Full VHS Recording Tape #12 (March 26/1?, 2006/August 14, 2022)
 [SERIES] 1865 | 15m | ALCF_Perez_0048 | [Home movie: Mario Perez Video Collection, 2009, Last day in Cuba at La Lisa]
+1862 | 1h45 | episode-of-24-and-simpsons-treehouse-of-terror-iv-vhs-home-recording | Episode Of 24 And Simpsons Treehouse Of Terror IV VHS Home Recording
 1802 | 1h07 | aeon-flux-mission-infinite-vhs | Aeon Flux Mission Infinite VHS
 1770 | 13m | Old_School_VHS_Recordings | Old School VHS Recordings
 [SERIES] 1756 | 1h22 | michael-jacksons-private-home-movies-2003 | Michael Jackson's Private Home Movies - Mark Thompson
+1711 | 6m | rugrats-tommy-pickles-and-the-great-white-thing-1990-pilot-episode | Rugrats: Tommy Pickles and the Great White Thing (1990 Pilot Episode)
 1702 | 7m | advice-to-the-class-of-99-d.-d.-teoli-jr.-a.-c. | VHS Advice To The Class Of ' 99 D. D. Teoli Jr. A. C.
 1686 | 4m | youtube-3jD2iE9VpcY | Youtube: 3jD2iE9VpcY - The Simpsons Original Pilot [READ THE DESCRIPTION]
 [SERIES,LONG] 1656 | 6h21 | vts-01-1_202603 | Fox Primetime WOC VHS Recording (October 1994)
@@ -108,6 +120,7 @@
 1589 | 5m | HarryShearerInterviewWithJonHammond | Harry Shearer Interview With Jon Hammond
 1588 | 16m | family-guy-pilot-original | Family Guy Pilot Original
 [LONG] 1567 | 4h25 | CloneHighSeries | Clone High ENTIRE 2002 RUN
+1521 | 1h27 | every-single-beavis-and-butt-head-episode-ranked | EVERY Single Beavis And Butt Head Episode Ranked [ht700OksQH8]
 [SERIES] 1501 | 9m | ALCF_Perez_0004 | [Home movie: Mario Perez Video Collection, 1996, friends, Washington DC]
 [SERIES] 1501 | 2h19 | fox-network-july-19-2008 | Blank VHS (July 19, 2008)
 [SERIES] 1464 | 33m | ALCF_Heydari_0016 | [Home movie: Recovering American and Puerto Rican Narratives from the Caribbean, Brazil, P
@@ -122,10 +135,12 @@
 [LONG] 1404 | 5h15 | vhs-tape-2007-pbs-anywhere-alaska-rick-steves-europe-travel-bite-wjrt-americas-f | VHS Tape - 2007 - PBS - Anywhere Alaska, Rick Steves' Europe Travel Bite - WJRT - America'
 1403 | 1h59 | roller-coaster | Roller Coaster
 [SERIES] 1394 | 10m | opening-to-ice-age-the-meltdown-2006-dvd-disney-print | Opening To Ice Age: The Meltdown 2006 Dvd ( Disney Print )DVD
+1384 | 2h18 | RumbleEmbed-v6uo9ge | South Park Goes FULL CHARLIE KIRK, Latest Episode ROASTS Trump Again | Timcast IRL
 1351 | 13m | the-simpsons-movie-fxx-recording | The Simpsons Movie (FXX Recording)
 [SERIES,LONG] 1344 | 6h19 | vts-01-1_20260309 | Fox/ABC/CBS WOC VHS Recording (May 2, 1991-September 12, 1991)
 1332 | 25m | the-debarted | The Simpsons: The Debarted Animatic (S19E13)
 [SERIES] 1330 | 4m | ALCF_Schmidt_0003 | [Home Movie: William Schmidt Collection, circa 1960s, Schmidt children, Minot, ND]
+1322 | 23m | Popcornarchive-futuramaSeason4Episode13BendHerfullEpisode | Futurama Season 4 Episode 13 Bend Her (Full Episode)
 [SERIES] 1306 | 7m | OpeningToSouthParkBiggerLongerUncutUKVHS2000 | Opening To South Park Bigger, Longer & Uncut UK VHS ( 2000)
 [LONG] 1306 | 3h45 | SmokesVHSTape848 | Tape #848: WFTC; KITN-TV (May 31, 1998; Mar. 25, 1994)
 [SERIES] 1296 | 1h19 | homemoviesvhs | Home Movies (VHS)
@@ -148,6 +163,7 @@
 1105 | 29m | king-of-the-hill-meet-the-manger-babies-woc | King of the Hill Meet the manger babies WOC
 [LONG] 1090 | 4h04 | 2001.11.30-channel-surfing-with-techtv-cnn-comedy-central-c-span-e-abc-news-hgtv | 2001.11.30 - Channel Surfing with TechTV, CNN, Comedy Central, C-SPAN, E!, ABC News, HGTV,
 1086 | 1h58 | koth-vhs-1 | Koth WOC complitation
+[JUNK,LONG] 1085 | 4h40 | uml_ep52 | UltraMediaList: Episode 52
 [SERIES] 1072 | 5m | the-spirit-of-christmas-480p | The Spirit Of Christmas (1995)
 [SERIES] 1052 | 59m | dvd-collection-part-13-the-simpsons-season-dvd-collection-plus-the-simpsons-movie-dvd | DVD Collection Part 13 ( The Simpsons Season DVD Collection) ( Plus The Simpsons Movie DVD
 1046 | 4m | AShapiro_Building_demolition | Richmond Department Store Demolition
@@ -174,6 +190,7 @@
 [SERIES] 931 | 28m | ALCF_Gonzalez_3961 | [Home Movie: González Family Home Movies, Amsterdam, Mexico and the Dominican Republic]
 [LONG] 931 | 10h53 | watch-odd-squad-full-season-on-123moviestv-2-f | Odd Squad Season 1 (2014)
 930 | 12m | p-17-act-3-v-11-010312 | The Simpsons: Treehouse of Horror XXIII Animatics (S24E2)
+914 | 1h03 | mr-bean-roadworks-episode-from-citv-and-simpsons-from-c-4-in-2020 | Mr Bean Roadworks Episode From CITV And Simpsons From C4 In 2020
 [LONG] 913 | 3h00 | goodwill-tape-539-part-2-comedy-central-paid-programing-october-2003 | Comedy Central Paid Programing October 2003
 [SERIES] 893 | 18m | 97299_hm_eastern_star_installation_inspection | Home Movie: 97299: Eastern Star Installation Inspection
 868 | 34m | SmokesVHSTape2267 | Tape #2267: KMSP-TV; KSTC-DT3 (Mar 25, 2012; 2012)
@@ -187,6 +204,7 @@
 [SERIES] 834 | 29m | Home_Movies_Unlabelled_VHS | Home Movies (Unlabelled VHS)
 [SERIES] 825 | 26m | ALCF_Heydari_0019 | [Home movie: Recovering American and Puerto Rican Narratives from the Caribbean, Austria, 
 [SERIES] 823 | 12m | prelinger_000462_rescan | Home Movie: 000462: Charles E. Smith Collection: Agriculture, Labor and Landscape, Kern Co
+817 | 1h36 | new-video_20230702 | Episode 80 | MW [video version]
 808 | 8m | partially-lost-family-guy-original-pilot-1998 | [partially Lost] Family Guy Original Pilot ( 1998)
 [SERIES] 808 | 18m | simpsons-s-01-e-07-call-of-the-simpsons-workprint | Simpsons S01E07 Call Of The Simpsons Workprint
 805 | 2h05 | green-with-evil-1995-australian-vhs-rip | Green With Evil (1995) Australian VHS RIP
@@ -197,6 +215,7 @@
 [SERIES] 797 | 1h18 | michaeljacksonsprivatehomemoviesyorindutchsubtitlesjune12003broadcast | "Michael Jackson's Private Home Movies" (Yorin, Dutch subtitles) (June 1, 2003 Broadcast)
 [SERIES] 794 | 17m | MovieUntitledFilmToVHSTransfer | Unknown Home Movies - Film To VHS Transfer
 [SERIES] 790 | 1h51 | southpark-v1-vhs | South Park Volume 1 (VHS)
+[SERIES] 788 | 4m | niconico-sm27485556 | Niconico: sm27485556 - South Park - BL Parody Episode♂♥
 779 | 1h01 | grandma-grunch-productions-2003-2007 | Grandma Grunch Productions Collection 2003-2007
 [SERIES] 773 | 1h14 | ALCF_Perez_0009 | [Home movie: Mario Perez Video Collection, circa 2003, Damian, New Jersey, New York City, 
 770 | 23m | the-monkey-suit | The Simpsons: The Monkey Suit Animatic (S17E21)
@@ -222,6 +241,7 @@
 676 | 20m | simpsons-s21e3-animatic | The Simpsons - "The Great Wife Hope" Animatic (S21E3)
 673 | 1h19 | the-simpsons-couch-gags | The Simpsons: Couch Gags
 667 | 2h01 | Radiohead_2001-07-07_video | Radiohead Live - 2001-07-07 South Park, Oxford, England [Video]
+664 | 13m | TheSimpsonsAntiIslamSubliminalIlluminatiMessagesPart1 | The Simpsons anti-Islam subliminal Illuminati messages - Part 1
 664 | 27m | eternal-moonshine-of-the-simpson-mind | The Simpsons: Eternal Moonshine Of The Simpson Mind Animatic (S19E9)
 [LONG] 664 | 4h27 | king-of-the-hill-s-01-e-07-westie-side-story_202311 | King Of The Hill S 01 E 07 Westie Side Story
 664 | 25m | mighty-morphin-power-rangers-s-1-e-16-switching-places-woc-ktvu-october-27-1993 | Mighty Morphin Power Rangers S 1 E 16 Switching Places ( WOC, KTVU, October 27 1993)
@@ -268,6 +288,8 @@
 [SERIES] 526 | 10m | opening-to-the-simpsons-movie-us-dvd-2007-full-screen | Opening to The Simpsons Movie (US DVD; 2007) [Full-Screen]
 [SERIES] 523 | 6m | 2002-the-simpsons-creepy-classic-s-set-of-10-burger-king-kid-s-meal-toy-s-video-review | 2002 THE SIMPSONS CREEPY CLASSIC'S SET OF 10 BURGER KING KID'S MEAL TOY'S VIDEO REVIEW
 521 | 12m | youtube-MgIDHWzH1QM | ISRAEL TO ATTACK A US SHIP AND BLAME IRAN
+517 | 17m | South20Party | South Party
+516 | 8m | youtube-jIurtEBJ4Jk | King Of The Hill Lost Episode
 [SERIES] 512 | 23m | ALCF_Heydari_0009 | [Home movie: Recovering American and Puerto Rican Narratives from the Caribbean, 1947, Car
 496 | 1h26 | the-simpsons-movie-2007_20260627 | The Simpsons Movie (2007)
 [SERIES] 495 | 19m | youtube-JZdYR3Lpvx4 | Chicago 1973 Home Movies - "A Union of Images" (1973)
@@ -282,11 +304,15 @@
 466 | 1h45 | dondons-20th-century-fox-surprises | DonDon's 20th Century Fox Surprises
 [LONG] 465 | 4h27 | 101-pilot_202303 | 101 Pilot
 [SERIES,LONG] 462 | 3h47 | untitled-xxxxx-1-ia-copy | Untitled tape (The Simpsons, CNN War in Iraq 2002-2003 era)
+457 | 12m | hptvca-The_Joy_of_Drawing_Episode_1_The_Simpsons | The Joy of Drawing - Episode 1 - The Simpsons
 449 | 14m | Zwerdling_002 | Teitelbaum Family Thanksgiving
+[SERIES] 448 | 2h08 | fgpartial-terms | Family Guy: Partial Terms Of Endearment (DVD ISO)
+[JUNK] 448 | 1h30 | uml_ep204 | UltraMediaList: Episode 204
 448 | 12m | youtube-Pgo6q7VSIMg | Youtube: Pgo6q7VSIMg - Top 10 South Park Songs (EXPLICIT)
 447 | 56m | y-1970s-christmas-home-movies | Christmas in the 1970s Part 1
 [SERIES] 446 | 59m | ALCF_Perez_0022 | [Home movie: Mario Perez Video Collection, circa 2003, Cuba, photo albums, Mario's house]
 446 | 43m | BeavisTOMABARRIOVHS | Beavis and Butt-Head - Toma Barrio (Spanish VHS) [There Goes The Neighborhood]
+445 | 10m | beavis-and-butt-head-citizen-butthead | Beavis And Butt Head Citizen Butthead
 [SERIES] 433 | 5m | ALCF_Perez_0031 | [Home movie: Mario Perez Video Collection, 2006, Last Day in Cuba]
 433 | 10m | Madrid_201705 | Madrid
 431 | 35m | SouthParkSEZON0 | SouthPark Sezon 0!
@@ -295,7 +321,9 @@
 426 | 59m | 2015_MIX_Brandlandingham_002 | The Wedding
 [SERIES] 426 | 1h50 | southpark-v2-vhs | South Park Volume 2 (VHS)
 423 | 15m | dondons-20th-century-fox-surprise-the-simpsons-christmas-special | DonDon's 20th Century Fox Surprise: The Simpsons Christmas Special
+422 | 44m | bonus-episode-pearl-2022_202209 | Bonus Episode | Pearl (2022) [video version]
 [SERIES,LONG] 422 | 10h24 | dvd-6832-the-late-show-with-david-letterman-2006-02-22 | DVD-6832 - The Late Show with David Letterman - February 22, 2006
+422 | 21m | south-park-s-14-e-06-201-end-uncut | SOUTH PARK S 14 E 06 201( END UNCUT)
 [SERIES] 420 | 6m | alaska_201411 | Strub family home movies, Alaska, early 1980s
 [SERIES] 415 | 12m | opening-to-south-park-bigger-longer | Opening to South Park: Bigger Longer & Uncut 1999 VHS
 412 | 11m | beavis-and-butt-head-peace-love-and-understanding-1993 | Beavis & Butt-Head March 1993 tape
@@ -309,8 +337,10 @@
 [LONG] 406 | 10h35 | the-objecters-with-the-simpsons | The Objecters With The Simpsons Season 1: Part 1
 404 | 11m | BeavisS3E21TrueCrimeVH1Europe | Beavis and Butt-Head - S03E21 True Crime (VH1 Europe)
 399 | 1h13 | Harvey_Birdman_Footage_1_of_2 | Harvey Birdman Footage 1 of 2
+394 | 28m | treehouse-of-horror...of-babylon-episode-iv-barts-simposons-dracula-1993-video-version | Treehouse of Horror...of Babylon | Episode IV - Bart Simpson's Dracula (1993) [video versi
 [SERIES] 393 | 21m | futurama-s2ep5-workprint | Futurama - "Why Must I Be a Crusteacen in Love" Animatic/Workprint
 388 | 14m | youtube-M1IRjEn3Jxg | Top 10 Most Controversial Things on 90s TV
+385 | 41m | SpoilerAlertShowEpisode25-SimpsonsArcade | Spoiler Alert Show Episode 25 - Simpsons Arcade
 [SERIES] 385 | 15m | hayla-studios-boot-up-pilot-vhshi-fi-480p | Boot-Up Pilot [VHS/Hi-Fi]
 [SERIES] 377 | 22m | ALCF_Heydari_0003 | [Home movie: Recovering American and Puerto Rican Narratives from the Caribbean, April, 19
 372 | 28m | 2005-0418-tv-abc-vtnyqc-wvny-king-of-the-hill | King of the Hill • S08E04 • The Incredible Hank (VHS Recoding, W/O/C, April 18, 2005)
@@ -320,32 +350,42 @@
 [LONG] 367 | 29h11 | dr.-katz-season-1-2-3 | Dr. Katz Season 1, 2, 3
 [SERIES] 366 | 8m | opening-and-closing-to-the-rose-1996-vhs | Opening and Closing to The Rose 1996 VHS
 [SERIES] 365 | 35m | capehlm_000035 | George Nitzberg Home movies
+[JUNK] 359 | 1h11 | uml_ep223 | UltraMediaList: Episode 223
 [SERIES] 357 | 4m | ALCF_Renner_0009 | [Home Movie: Casper J. Renner Collection, 1964, Christmas]
-357 | 9m | the-simpsons-hit-run-2003-cutscenes-only | The Simpsons: Hit & Run (2003, Cutscenes Only)
+[JUNK] 357 | 9m | the-simpsons-hit-run-2003-cutscenes-only | The Simpsons: Hit & Run (2003, Cutscenes Only)
 355 | 38m | amnesia-the-dark-descent-part-5 | The Horror of Babylon Plays Amnesia: The Dark Descent - Part 5
 [SERIES] 353 | 30m | 1994-the-critic-s-1-e-1-pilot-wkbw-buffalo-woc-720p | 1994 The Critic S1E1 Pilot (WKBW Buffalo) WOC 720p
 [LONG] 352 | 4h24 | king-of-the-hill-s-09-e-10-arlen-city-bomber | King Of The Hill S 09 E 10 Arlen City Bomber
 [SERIES] 351 | 9m | opening-to-far-from-home-the-adventures-of-yellow-dog-australian-vhs-1995 | Opening To Far From Home The Adventures Of Yellow Dog Australian VHS 1995
 349 | 12m | venice-beach-1995 | Los Angeles Trip: Venice Beach (1995 home video)
+[SERIES] 348 | 20m | sky-1-michael-jacksons-private-home-movies | Sky 1: Michael Jackson's Private Home Movies Episode
 [LONG] 345 | 4h38 | tape-3-sci-fi-channel-comedy-central-2003 | Tape 3 - Sci-Fi, Comedy Central (2003)
 [SERIES] 338 | 16m | ALCF_Heydari_0008 | [Home movie: Recovering American and Puerto Rican Narratives from the Caribbean, 1993, Mia
 337 | 8m | PrinceOfPainFinal | The Prince of Pain (1992)
 [LONG] 330 | 4h30 | king-of-the-hill-s-05-e-20-kidney-boy-and-hamster-girl-a-love-story | King Of The Hill S 05 E 20 Kidney Boy And Hamster Girl A Love Story
+[SERIES] 328 | 14m | south-park-episode-1508-smiling-cherub-2011-dvd-rip-lost-episode | South Park Episode 1508: Smiling Cherub (2011 DVD Rip) [Lost Episode]
 [LONG] 326 | 5h30 | king-of-the-hill-s-10-e-07-you-gotta-believe-in-moderation | King Of The Hill S 10 E 07 You Gotta Believe (in Moderation)
 324 | 57m | amnesia-the-dark-descent-part-3 | The Horror of Babylon Plays Amnesia: The Dark Descent - Part 3
+321 | 9m | TheSimpsonsAntiIslamSubliminalIlluminatiMessagesPart2 | The Simpsons anti-Islam subliminal Illuminati messages - Part 2
 320 | 1h47 | the-n-broadcast-unknown-date-summer-2002 | N Broadcast
 [SERIES] 319 | 21m | beaviswdmwpart12 | Beavis and Butt-Head - S02E10 & 11 Way Down Mexico Way (Part 1 & 2) [MTV US]
+316 | 2h25 | LGCBEpisode38KillHimFasterBullies | ( LG) CB Episode 38 Kill Him Faster, Bullies!
 [SERIES] 315 | 4m | ALCF_Renner_0004 | [Home Movie: Casper J. Renner Collection, Late 1960s, parade and Carol Renner]
 312 | 2h59 | beavis-and-butt-head-most-wanted | Beavis and Butt-Head: Mike Judge's Most Wanted (MP4 Files Only)
-312 | 47m | the-simpsons-hit-and-run-ps2-cutscenes-uk-pal-pitch-high-tone | The Simpsons Hit and Run PS2 cutscenes (UK PAL Pitch-High Tone)
+[JUNK] 312 | 47m | the-simpsons-hit-and-run-ps2-cutscenes-uk-pal-pitch-high-tone | The Simpsons Hit and Run PS2 cutscenes (UK PAL Pitch-High Tone)
+[SERIES] 310 | 21m | sky-1-michael-jacksons-private-home-movies-2 | Sky 1: Michael Jackson's Private Home Movies Episode
 310 | 12m | youtube-y3_esPpwGPY | South Park: Everything is Q
 [LONG] 308 | 6h09 | fox-and-the-wb-2002-tape-august-12-2002 | Fox And The WB 2002 Tape (August 12, 2002)
 [LONG] 308 | 8h39 | south-park-madarin-s5-cm | South Park Mandarin Dub - Season 5 w/ CM
+305 | 1h10 | episode-26-video | The Horror of Babylon Episode 26 | Dog Soldiers [video version]
 304 | 1h00 | mad-father-part-1 | The Horror of Babylon Plays Mad Father Part 1
 [LONG] 302 | 5h15 | 223-propane-boom-part-1 | 223 Propane Boom Part 1
+300 | 1h51 | getvid-1_202511 | South Park Episode
 299 | 1h36 | space-and-the-comedy-network-vcds | Space and The Comedy Network VCDs
+[SERIES,LONG] 296 | 6h15 | ITYSLVHS | Every Episode of I Think You Should Leave (VHS)
 295 | 8m | Zwerdling_001 | Marti and Tim Wedding
 294 | 2h02 | volver-volver-a-sonora-1988 | Volver Volver A Sonora (1988)
+291 | 22m | FG-S1E1-Comentary | Family Guy - Season 1 Episode 1 - Death Has A Shadow (COMMENTARY)
 290 | 1h23 | inside-futurama-1999-electronic-press-kit | Inside Futurama 1999 Electronic Press Kit
 286 | 4m | let_me_sleep | Futurama / S-Club 7 - Let Me Sleep Fan Video
 283 | 14m | 20th-century-fox-logo-the-simpsons-movie-varent-2007 | 20th Century FOX Logo ( The Simpsons Movie Varent) 2007
@@ -353,9 +393,12 @@
 279 | 59m | youtube-YM-r0RUxt4k | Replay – Game Of Thrones
 [LONG] 277 | 4h02 | 1-5-2025-tape-label-simpsons-1-10-91-part-1 | 1 5 2025 Tape Label Simpsons 1 10 91 Part 1
 276 | 2h04 | 20241211_20241211_0357 | Fox Kids 'The Tick Vs. The Mole Men' (November 19, 1994) 'The Tick Vs. Arthurs Bank Accoun
+[LONG] 276 | 6h03 | ranking-every-simpsons-episode-ever_202107 | Ranking EVERY Simpsons Episode Ever
 [SERIES] 275 | 9m | blitz-home-movies-wdw-1 | Blitz Home Movies—Walt Disney World and Cypress Gardens (c. 1974)
+[JUNK] 275 | 1h53 | uml_pilot | UltraMediaList: Pilot Episode
 [SERIES] 275 | 47m | vv711lt39jv4 | The Simpsons - Strangulation Moments Season 1-32 (Movie & Crossovers included)
 273 | 5m | trey-parker-american-history | American History by Trey Parker
+273 | 30m | www_screencapture_com_2023-8-7_20_58 | King of the Hill (TV-14 Episode) High Anxiety Airing on CN [adult swim]
 [SERIES] 271 | 23m | ALCF_Heydari_0005 | [Home movie: Recovering American and Puerto Rican Narratives from the Caribbean, December,
 [SERIES] 267 | 4m | now-official-sora-does-impressions-of-austin-from-puz-productions-1080p | [NOW OFFICIAL] Sora Does Impressions of Austin! (from Puz Productions)
 266 | 4m | the-simpsons-unaired-pilot | The Simpsons unaired pilot

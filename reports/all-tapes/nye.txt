@@ -1,7 +1,6 @@
-# nye (nye): 121 tapes
+# nye (nye): 120 tapes
 # [flags] views | length | archive id | title
 16437 | 54m | PHISH_BIG_CYPRESS_Y2K_NYE | PHISH: BIG CYPRESS Y2K New Years Eve 2000
-11076 | 29m | YourHitParade1955NewYearsEveEpisodeclassicTvPopMusic | Your Hit Parade: 1955 New Years Eve episode (Classic TV, Pop Music)
 6985 | 1h41 | 1982.12.31_MTV_New_Years_Eve_Rock_n_Roll_Ball_December_31st_1982-1983 | MTV: 2nd Annual New Years Eve Rock and Roll Ball (Live)
 6425 | 59m | GuyLombardo1957-1958TV | Guy Lombardo New Years Eve Party
 [LONG] 6218 | 3h47 | 1985.12.31_MTV_New_Years_Eve_Rock_n_Roll_Ball_No_Commercials_December_31st_1985 | MTV New Year's Eve Rock n' Roll Ball

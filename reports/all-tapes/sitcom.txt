@@ -59,6 +59,7 @@
 [SERIES,LONG] 101622 | 10h27 | CaptainScarlet | Captain Scarlet and the Mysterons (Complete Series)
 99638 | 19m | 3StoogesPilot | "The Three Stooges" Failed Pilot
 98653 | 25m | TLS_Lucy_And_Carol_In_Palm_Springs | Lucy And Carol In Palm Springs
+98505 | 52m | DateWithTheAngels-1950sFamilySitcom-ChristmasEpisode | Date with the Angels - 1950s Family Sitcom - Christmas Episode
 98333 | 28m | BettyWhiteShow | Betty White Show
 98272 | 24m | Beverly_Hillbillies_Ep02_Getting_Settled | Beverly Hillbillies Ep02 Getting Settled
 97216 | 25m | TLS_Lucy_Gets_Caught_In_The_Draft | Lucy Gets Caught In The Draft
@@ -99,6 +100,7 @@
 80605 | 21m | TLS_Lucy_Gets_Jack_Bennys_Account | Lucy Gets Jack Bennys Account
 [LONG] 80477 | 18h20 | popular-1999-2001 | Popular (1999-2001) WB dramedy - all 43 eps
 80450 | 29m | Red_Skelton_CarolChanningGuest | Carol Channing Guests
+80068 | 35m | QuatermassAndThePit-EpisodeOne | Quatermass and the Pit - Episode One
 79564 | 49m | CheckmateTheHumanTouch1961 | Checkmate: The Human Touch (1961)
 78849 | 24m | Annie_Oakley_Sharp_Shootin_Annie | Sharp Shootin' Annie
 77981 | 23m | Tales_Of_Tomorrow_-_Ahead_Of_His_Time | Ahead of His Time
@@ -122,6 +124,7 @@
 73070 | 26m | 26Men-TroubleAtPinnaclePeak | 26 Men - Trouble at Pinnacle Peak
 72894 | 27m | Time_Out_For_Ginger | Failed TV Pilot: 'Time Out for Ginger' (Unknown Year)
 [SERIES,LONG] 72667 | 11h12 | monty-pythons-flying-circus-ntsc-dvd-set | Monty Python's Flying Circus (1969-1974)
+72612 | 56m | Pinky_Lee_Show | 1954 Episode of "The Pinky Lee Show" (Classic TV)
 72161 | 25m | TLS_Lucy_Meets_Pat_Collins | Lucy Meets Pat Collins
 [LONG] 71190 | 13h46 | bbc-connections-1978 | Connections (James Burke / BBC Documentary Series)
 71164 | 26m | Tales_Of_Tomorrow_-_Sneak_Attack | Sneak Attack
@@ -165,6 +168,7 @@
 59938 | 25m | Beverly_Hillbillies_Ep03_Meanwhile_Back_At_The_Cabin | Meanwhile Back at the Cabin
 [LONG] 59876 | 11h13 | yes-minister-1980-1984 | Yes Minister (1980 - 1984)
 59383 | 25m | DragnetTheHumanBomb | Dragnet: The Human Bomb
+59024 | 57m | Queen_For_A_Day | 1960 episode of 'Queen for a Day'
 59000 | 26m | Tales_Of_Tomorrow_-_Flight_Overdue | Flight Overdue
 58859 | 26m | GE_Presents_The_Bing_Crosby_Show_-_Debut | GE Presents The Bing Crosby Show ep Debut
 58562 | 25m | DragnetTheBigActor | Dragnet: The Big Actor
@@ -213,6 +217,7 @@
 49121 | 27m | SherlockHolmes-TheCaseoftheTexasCowgirl | Sherlock Holmes - The Case of the Texas Cowgirl
 48941 | 26m | Tales_Of_Tomorrow_-_Age_Of_Peril | Age Of Peril
 48716 | 1h58 | dn2006-0329_vid | Democracy Now! Wednesday, March 29, 2006
+48675 | 57m | captainvideo | 1949 episode of the TV series "Captain Video"
 [SERIES,LONG] 48556 | 10h38 | alf-complete | ALF (Complete Series)
 48552 | 26m | InvisibleMan-SecretExperiment1958 | Invisible Man - Secret Experiment (1958)
 48511 | 25m | batman31 | BATMAN S3 E1 "Enter Batgirl, Exit Penguin"
@@ -259,13 +264,16 @@
 39694 | 24m | Beverly_Hillbillies_Ep21_Jed_Plays_Soloman | Jed Plays Solomon
 39613 | 25m | Lucy_Show_Main_Street | "The Lucy Show" - Main Street U.S.A.
 39524 | 25m | Beverly_Hillbillies_Ep08_Jethro_Goes_To_School | Jethro Goes To School
+39519 | 29m | Ozzie_and_Harriet_Christmas | "The Adventures of Ozzie and Harriet" 1956 Christmas episode
 39494 | 24m | Andy_Griffith_A_Wife_for_Andy_Upgraded_ep | A Wife For Andy (upgrade)
 39354 | 25m | Dragnet_The_BigGrandma | The Big Grandma
 [SERIES,LONG] 39243 | 11h15 | the-twilight-zone-s-3e-1-colorized-720p-hd | The Twilight Zone – Complete Season 3 (37 episodes) (restored, colorized) (1961, TV series
 [LONG] 39206 | 6h14 | LDFT7579 | Fawlty Towers Complete
 [SERIES,LONG] 39144 | 19h25 | due-south-1994-99 | Due South (1994 - 99) Complete Series HD Remaster
 [LONG] 38918 | 9h07 | NewhartSeries | Newhart Season 1
+[LONG] 38847 | 16h54 | buck-rogers-s-2-episode-06-the-golden-man-3 | Buck Rogers season 2
 [LONG] 38757 | 20h06 | ironside-S05 | Ironside Season 5
+38421 | 36m | QuatermassAndThePit-EpisodeTwo | Quatermass and the Pit - Episode Two
 38389 | 25m | Dragnet_TheBigCast | The Big Cast
 38331 | 24m | Beverly_Hillbillies_Ep16_Back_To_Californy | Back To Californy
 [SERIES,LONG] 38323 | 11h09 | alfred-hitchcock-presents-s-1e-1-colorized-720p-hd | Alfred Hitchcock Presents - Complete Season 1 (39 Episodes) (restored, colorized) (1955, T
@@ -293,6 +301,7 @@
 36249 | 29m | talesOfTomorrow-Blunder1951 | 'Tales of Tomorrow' - Blunder (1951)
 [LONG] 36019 | 10h50 | manwithacamera_202002 | Man with a Camera (1958-1960 TV series)
 [LONG] 35917 | 9h53 | 20230323_20230323_1949 | Murphy Brown 2-10 Candice Bergen
+35515 | 58m | LoveOfKinescope | Fifties Television: ''You Asked for It'' (Undated Episode No. 5)
 35304 | 25m | Death_Valley_Days_-_Sego_Lillies | Death Valley Days - Sego Lillies
 34957 | 25m | dick_van_dyke_show_34_bank_book_6565696 | The Dick Van Dyke Show #34: Bank Book 6565696
 34891 | 24m | Beverly_Hillbillies_Ep50__Christmas_At_The_Clampetts | Christmas At The Clampetts
@@ -312,7 +321,10 @@
 33252 | 59m | Climax-DrJekyllAndMrHyde | Climax - Dr Jekyll and Mr Hyde
 33121 | 26m | 26Men-TradeMeDeadly | 26 Men - Trade Me Deadly
 [LONG] 32990 | 16h52 | farscape-s-04 | Farscape Season 4
+32943 | 29m | dingdongschool | 1953 Episode of "Ding Dong School"
 [LONG] 32908 | 3h19 | to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi | To The Manor Born - Season 1 of 3 - TV Series - 1979 - XviD AVI
+[LONG] 32902 | 9h21 | the-lucy-show-lucy-buys-a-boat | The Lucy Show ▲ 54 Hours + / 152 Episodes - Incomplete TV Series
+32881 | 31m | QuatermassAndThePit-Episode3 | Quatermass and the Pit - Episode 3
 32878 | 28m | RedMenace | RED NIGHTMARE 1962
 32872 | 26m | DragnetTheBigChildren | Dragnet: The Big Children
 [LONG] 32796 | 11h07 | SherlockHolmes1954-55 | Sherlock Holmes 1954-55
@@ -339,25 +351,31 @@
 30922 | 15m | watch_with_mother_the_flowerpot_men | Watch with Mother - Bill and Ben: The Flowerpot Men (The Potato Man)
 30921 | 28m | Daddy-O_TV-Pilot_1961 | Failed TV Pilot: 'Daddy-O' (1961)
 [LONG] 30803 | 10h00 | come-buttercup-come-daisy | Out Of The Unknown Series 1
+30693 | 24m | lucyshow | Episode of the Classic TV series "The Lucy Show" with Lucille Ball
 30691 | 52m | ColgateComedyHourMartinAndLewisLastAppearance | Colgate Comedy Hour: Martin and Lewis Last Appearance
 [SERIES] 30653 | 24m | s01e04_The-Dark-Room-720p | s01e04_The-Dark-Room-720p
 [SERIES,LONG] 30575 | 11h53 | the-adventures-of-ozzie-and-harriet-the-complete-series | The Adventures of Ozzie and Harriet (The Complete Series) [1952 - 1966]
 30504 | 8m | YouAskedForIt_BelaLugosi | You Asked For It - BelaLugosi
 30456 | 24m | Beverly_Hillbillies_Ep15_Jed_Rescues_Pearl | Jed Rescues Pearl
 30393 | 26m | TheBigShow | The Big Show
+30317 | 35m | QuatermassAndThePit-EpisodeSix | Quatermass and the Pit - Episode Six
 30092 | 25m | PJ_Spurline | Petticoat Junction "Spur Line To Shady Rest"
 29969 | 43m | bionic-woman-black-magic | Bionic Woman "Black Magic" (1976)
 29818 | 2h35 | 1958NflChampionship | 1958 NFL Championship
 29693 | 25m | DragnetTheBigMother | Dragnet: The Big Mother
+29529 | 48m | the-seniors-family-supernanny-uk-full-episode | The Seniors Family Supernanny UK FULL EPISODE
 [SERIES,LONG] 29511 | 6h14 | fawlty-towers-complete-series-1975 | Fawlty Towers - Complete Series 1975
 [SERIES,LONG] 29466 | 8h48 | bottom-the-complete-series | Bottom The Complete Series
 29384 | 24m | Beverly_Hillbillies_Ep12_The_Great_Feud | The Great Feud
 [LONG] 29365 | 10h07 | geminiman_202203 | Gemini Man Season 1
+29158 | 14m | Perry_Como_1952 | "The Perry Como Show" - 1952 Episode
 [SERIES,LONG] 29101 | 8h33 | the-chronicles-of-narnia-the-complete-series-1988 | The Chronicles Of Narnia - The Complete Series 1988
 28944 | 58m | frank_sinatra_show_welcome_home_elvis | Frank Sinatra's Welcome Home Party for Elvis Presley (The Frank Sinatra Timex Show)
+28847 | 29m | georgeburnsandgracieallen | Episode of "The George Burns and Gracie Allen Show"
 [SERIES,LONG] 28804 | 18h47 | onefootinthegrave_202207 | One Foot in the Grave Complete Series [PAL DVD ISO]
 28763 | 25m | OSB-78_Dead_Mans_Tale | Dead Man's Tale
 28699 | 26m | DeathValleyDays-DearTeacher | Death Valley Days - Dear Teacher
+28547 | 32m | QuatermassAndThePit-Episode4 | Quatermass and the Pit - Episode 4
 28522 | 14m | watch_with_mother_woodentops_horseshoe | Watch With Mother - The Woodentops (Horseshoe)
 [SERIES,LONG] 28453 | 10h28 | sapphire-and-steel-1979-1982 | Sapphire & Steel (1979 - 82) Complete Series
 28408 | 2h46 | PhotosbyHaroldQuatermassIIAllSixPartsCompiledintoOneFile | Quatermass II - All Six Parts Compiled into One File
@@ -371,8 +389,11 @@
 [LONG] 27624 | 4h09 | GangBusters195455CreatedByPhillipsH.Lord | Gang Busters! (1954/55) created by Phillips H. Lord
 27592 | 4m | PledgeOfAllegiance | Pledge of Allegiance
 [LONG] 27438 | 6h00 | High_Society_1995-1996 | High Society (1995)
+[LONG] 27429 | 4h50 | only-fools-specials-1 | Only Fools & Horses Specials 1991-1993 (Uncut)
 [SERIES,LONG] 27390 | 11h47 | the-adventures-of-ozzie-and-harriet-season-8-to-14 | The Adventures Of Ozzie And Harriet Season 8 to 14
+27333 | 35m | QuatermassAndThePit-EpisodeFive | Quatermass and the Pit - Episode Five
 27284 | 49m | I_Married_Joan | "I Married Joan" - Talent Scout (Classic TV)
+27257 | 58m | GracieAllen | Early TV Comedy: ''Burns and Allen" (Episode Title: Gracie's Checking Account)
 27248 | 28m | TheBigLittleJesus | The Big Little Jesus
 [LONG] 27156 | 10h39 | mister-ed-s-02- | Mister Ed Season 2
 27133 | 49m | The_Beulah_Show | 'The Beulah Show' - Beulah Goes Gardening
@@ -385,6 +406,7 @@
 26722 | 26m | Robin_Hood_03_Dead_Or_Alive | Dead Or Alive
 26384 | 26m | VAS_15_D-DAY | D-Day
 26380 | 24m | Beverly_Hillbillies_Ep23_Jed_Buys_The_Freeway | Jed Buys The Freeway
+26378 | 31m | Quatermass_II_Episode_1of6_1955 | Quatermass II Episode 1 of 6
 26127 | 25m | Dragnet_The_Big_Phone_Call | The Big Phone Call
 26116 | 26m | JudgeRoyBeanTheRunaway | ''Judge Roy Bean'' - The Runaway
 25886 | 24m | Beverly_Hillbillies_Ep22_Duke_Steals_A_Wife | Duke Steals A Wife
@@ -410,8 +432,11 @@
 24744 | 24m | OSB-15_The_Aerialist | The Aerialist
 24666 | 25m | Beverly_Hillbillies_Ep52_The_Giant_JackRabbit | The Giant JackRabbit
 24620 | 30m | StoriesOfTheCentury1954 | STORIES OF THE CENTURY (1954)
+24620 | 2h55 | only-fools-specials-2 | Only Fools & Horses 1996 Specials (Uncut)
+24588 | 24m | OneStepBeyondEarthquake | One Step Beyond : Earthquake ( Season 2, Episode 17)
 [LONG] 24542 | 16h44 | hart-to-hart-s05 | Hart To Hart Season 5
 24428 | 26m | Dragnet_The_Big_Look | The Big Look
+24213 | 29m | Game_Show_Lucille_Ball | "I've Got a Secret" - Episode with Lucille Ball & Desi Arnaz (Classic TV)
 24125 | 58m | Lucy_Desi | "What's My Line" with Lucille Ball & Desi Arnaz (Classic TV)
 24102 | 26m | TheBigBetty | The Big Betty
 24068 | 25m | Beverly_Hillbillies_Ep41_The_Clampett_Look | The Clampett Look
@@ -456,6 +481,7 @@
 22609 | 25m | Beverly_Hillbillies_Ep33_The_Clampetts_Get_Psychoanalyzed | The Clampetts Get Psychoanalyzed
 22600 | 25m | Beverly_Hillbillies_Ep31_The_Clampetts_Entertain | The Clampetts Entertain
 22592 | 25m | Robin_Hood_04_Friar_Tuck | Friar Tuck
+22587 | 59m | Price_Is-Right_1957 | 1957 episode of "The Price is Right"
 22470 | 25m | The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John | Goodbye Little John
 22451 | 24m | Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father | Duke Becomes A Father
 22440 | 25m | ShotgunSlade-FlowerOnBootHill | Shotgun Slade - Flower on Boot Hill
@@ -465,6 +491,7 @@
 [SERIES,LONG] 22205 | 13h42 | the-prisoner-complete-series-1967 | The Prisoner - Complete Series 1967
 22196 | 26m | DragnetTheBigWinchester | Dragnet: The Big Winchester
 22143 | 25m | PeterGunn-LetsKillTimothy | Peter Gunn - Lets Kill Timothy
+22106 | 25m | lifeWithElizabeth-MiscEpisodeNo.16 | ''Life with Elizabeth'' - Misc episode No. 16
 22086 | 24m | OZZIE_AND_HARRIET_An_Evening_With_Hamlet | Ozzie and Harriet : An Evening With Hamlet
 [LONG] 22010 | 15h52 | jake-and-the-fatman-s05 | Jake And The Fatman Season 5
 21948 | 25m | Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted | The Psychiatrist Gets Clampetted
@@ -493,12 +520,14 @@
 21092 | 22m | OurMissBrooks-MadisonMascot | Our Miss Brooks - Madison Mascot
 21026 | 26m | SherlockHolmes-CaseOfTheBlindMansBluff | Sherlock Holmes - Case of the Blind Mans Bluff
 21025 | 25m | Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon | Bob Goes To The Moon
+20953 | 24m | moreyamsterdamshow | Episode of the Classic TV series "The Morey Amsterdam Show"
 20947 | 26m | VAS_09_Sea_And_Sand | Sea And Sand
 20881 | 26m | Cisco_Kid_-_Vigilante_Story | Vigilante Story
 20855 | 29m | talesOfTomorrow-WhatYouNeed1952 | 'Tales of Tomorrow' - What you need (1952)
 [SERIES,LONG] 20850 | 16h11 | voyagers-complete-series-1982 | Voyagers - Complete Series 1982
 20804 | 26m | TheAdventuresOfDrFuManchuS1e1 | The Adventures of Dr Fu Manchu S1E1
 20741 | 58m | Yugi-Moto_likes-to_Fart | Educational TV from the 50's: 'Watch Mr. Wizard'
+20715 | 29m | Kleebob | Early Television Comedy: ''Burns and Allen" (Episode Title: 'Kleebob Card Game')
 20692 | 21m | OneStepBeyondTheRiddle | One Step Beyond : The Riddle
 20590 | 24m | THE_BUCCANEERS_Blackbeard | "The Buccaneers" Blackbeard
 20543 | 24m | TIYL_Lou_Costello | This is your Life Lou Costello
@@ -520,6 +549,7 @@
 19798 | 26m | Cisco_Kid_-_Ghost_Story | Ghost Story
 19750 | 25m | OZZIE_AND_HARRIET_ep_Halloween_Party | Halloween Party
 19748 | 24m | Jack_Benny_09_15_1953 | The Jack Benny Show from September 15 1953
+19701 | 26m | TheLiberaceShow-1954ChristmasEpisode | The Liberace Show - 1954 Christmas episode
 [LONG] 19648 | 20h23 | ghost-story-circle-of-fear-complete | Ghost Story-Circle of Fear (1972-1973)
 [SERIES,LONG] 19619 | 9h17 | shadow-raiders-complete-series-1998 | Shadow Raiders Complete Series (1998)
 [LONG] 19609 | 9h12 | thelifeofbirds1998BBC | The Life of Birds (1998 TV documentary series)
@@ -539,6 +569,7 @@
 19153 | 26m | DragnetTheBigHate | Dragnet: The Big Hate
 [LONG] 19148 | 12h18 | a-nero-wolfe-mystery-s-01 | A Nero Wolfe Mystery Season 1
 19124 | 29m | SpacePatrol1951 | Space patrol (1951)
+19102 | 25m | CandidCamera1953 | ''Candid Camera'' - Misc 1953 episode
 [LONG] 19089 | 10h39 | mister-ed-s-04 | Mister Ed Season 4
 18988 | 29m | VOICE_YBYL | 1950's Television: ''You Bet Your Life'' - Secret Word: Voice
 18977 | 25m | SergeantPrestonOfTheYukon-KingOfHershelIsland | Sergeant Preston of the Yukon - King of Hershel Island
@@ -550,6 +581,7 @@
 [LONG] 18871 | 4h38 | the-martian-chronicles-1980_202312 | The Martian Chronicles Complete.[1980]
 18729 | 21m | ginger-snaps-bikini-contest-june-1985 | Ginger Snaps Bikini Contest June 1985
 18560 | 26m | DragnetTheBigFraud | Dragnet: The Big Fraud
+18537 | 27m | FMAM_TV_PILOT | Pilot Episode
 [LONG] 18527 | 16h58 | hill.street.blues.s-07 | Hill Street Blues Season 7
 [LONG] 18490 | 9h37 | robins-nest-1977-81 | ROBIN'S NEST (1977-81)
 18471 | 24m | TheAlienSmugglerStory | Dangerous Assignment: The Alien Smuggler Story
@@ -558,6 +590,8 @@
 18433 | 26m | TheBigRun | The Big Run
 18431 | 25m | JudgeRoyBeanBlackJack | ''Judge Roy Bean'' - Black Jack
 [LONG] 18418 | 12h24 | brimstone-1998_202210 | Brimstone (1998)
+18405 | 48m | the-ball-family-supernanny-uk-full-episode | The Ball Family Supernanny UK FULL EPISODE
+18329 | 33m | Quatermass_II_Episode_6of6_1955 | Quatermass II Episode 6 of 6
 [LONG] 18324 | 20h14 | the-undersea-world-of-jacques-cousteau-1976 | The Undersea World of Jacques Cousteau (1976)
 18317 | 24m | Beverly_Hillbillies_Ep43_Chickadee_Returns | Chickadee Returns
 18296 | 24m | RangeRiderTreasureOfSantaDolores | ''Range Rider'' - Treasure Of Santa Dolores
@@ -592,6 +626,7 @@
 [SERIES,LONG] 17442 | 10h35 | danger-uxb-1979 | DANGER UXB (1979) (Full Series)
 17436 | 29m | Ozzie_and_Harriet_Riding_Lesson | "The Adventures of Ozzie and Harriet" - Rick's Riding Lesson
 17434 | 24m | Cisco_Kid_-_Dog_Story | Dog Story
+17420 | 26m | DecoyThePilotEpisode | Decoy: The Pilot Episode
 17364 | 26m | Dragnet-TheBigDeal1956 | Dragnet - The Big Deal (1956)
 [LONG] 17363 | 10h55 | the-adventures-of-ozzie-and-harriet-season-two | The Adventures Of Ozzie And Harriet Season Two
 17356 | 27m | murphy-brown-s01E01-respect | Murphy Brown - S01E01 - Respect
@@ -607,6 +642,7 @@
 17194 | 25m | Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde | Bob and the Dumb Blonde
 [LONG] 17190 | 14h10 | all-creatures-great-and-small-series-3_202303 | All Creatures Great and Small (1978 Series 3)
 [LONG] 17189 | 10h02 | duet-open-house | Duet / Open House (1987-1990)
+17170 | 25m | wkrp-in-cincinnati-season-01-episode-06-baileys-show | WKRP In Cincinnati: Season 01 Episode 06 Bailey's Show
 17160 | 25m | Love_That_Bob_Ep4x25_Bob_Saves_Harvey | Bob Saves Harvey
 17160 | 29m | TheJackBennyProgram-01171954 | The Jack Benny program - 01/17/1954
 17138 | 23m | Jack_Benny_-_Honeymooners_Show | Honeymooners Spoof
@@ -615,6 +651,7 @@
 17080 | 26m | schoolHouse1949 | "School House" (1949)
 17026 | 20m | StripteaseAnIntimateAct1996 | Striptease: An Intimate Act (1996)
 17010 | 26m | Cisco_Kid_-_Carrier_Pigeon | Carrier Pigeon
+16973 | 26m | perrycomoshow | 1954 episode of "The Perry Como Show"
 16941 | 27m | Tales_Of_Tomorrow_-_Appointment_On_Mars | Appointment on Mars
 16922 | 24m | Robin_Hood_10_The_Ordeal | The Ordeal
 16914 | 26m | The_Mickey_Rooney_Show_Misc_ep_06 | The Mickey Rooney Show Misc 06
@@ -638,6 +675,7 @@
 16443 | 1h58 | dn2006-0221_vid | Democracy Now! Tuesday, February 21, 2006
 16430 | 1h28 | FrankSinatra1951 | ''The Frank Sinatra Show'' - May 5, 1951
 16415 | 26m | FrontierDoctorSanFranciscoStory | ''Frontier Doctor'' - San Francisco Story
+16404 | 33m | Quatermass_II_Episode_3of6_1955 | Quatermass II Episode 3 of 6
 [SERIES,LONG] 16387 | 8h47 | veronicascloset | Veronica's Closet (1997-2000) complete series
 16377 | 25m | TheAdventuresOfKitCarsonSingingWires | ''The Adventures Of Kit Carson'' - Singing Wires
 16374 | 25m | OSB-49_The_Clown | The Clown
@@ -651,6 +689,8 @@
 16177 | 23m | DustysTrail5 | 70's TV: 'Dusty's Trail' - Love Means Bananas
 16164 | 24m | OSB-33_Dead_Ringer | Dead Ringer
 16160 | 22m | electra-woman | Electra Woman and Dyna Girl "The Spider Lady"
+16140 | 56m | Okay_Mother | DuMont Network episode of 'Okay, Mother'
+16083 | 14m | EpisodeOfTheDinahShoreShowFrom1956 | Episode of "The Dinah Shore Show" from 1956
 16027 | 26m | Dragnet-TheBigTrunk1954 | Dragnet - The Big Trunk (1954)
 [SERIES,LONG] 16023 | 3h26 | 2-stupid-dogs-season-1 | 2 Stupid Dogs - Complete Season 1
 16003 | 25m | The_Mickey_Rooney_Show_Misc_ep_07 | The Mickey Rooney Show Misc 07
@@ -662,6 +702,7 @@
 15928 | 29m | Jack_Benny_10_25_1953 | The Jack Benny Show from October 25 1953
 15919 | 26m | Dragnet_-_4x04_The_Big_Pair | The Big Pair
 15898 | 49m | Beulah_3 | 'Beulah' - The New Arrival (50's Sitcom) (Classic Television)
+15871 | 48m | the-bixley-family-supernanny-uk-full-episode | The Bixley Family Supernanny UK FULL EPISODE
 [LONG] 15866 | 5h30 | townies.-s-01-e-04-the-mcp | Townies (1996)
 15841 | 25m | theAdventuresOfElleryQueen-DeathSpinsAWheel1951 | 'The Adventures of Ellery Queen' - Death Spins a Wheel (1951)
 [SERIES,LONG] 15817 | 10h33 | heres-lucy-the-complete-series-1968-1974 | Here's Lucy (The Complete Series) [1968 - 1974]
@@ -680,6 +721,7 @@
 [SERIES,LONG] 15609 | 11h07 | planet-of-the-apes-complete-series-1974 | Planet of the Apes - Complete Series 1974
 15601 | 28m | TheAdventuresOfOzzieAndHarriet_119 | The Adventures of Ozzie and Harriet
 15590 | 25m | Stage7-TheTimeOfTheDay | ''Stage 7'' - The Time of Day
+15556 | 33m | 1950EpisodeOftheBusterKeatonShow | 1950 Episode of ''The Buster Keaton Show''
 15528 | 24m | TheAdventuresOfSirLancelot-TheKnightWithTheRedPlume_122 | The Adventures of Sir Lancelot - The Knight with the Red Plume
 15517 | 24m | ImAFoolgeTheater | I'm A Fool (GE Theater)
 [LONG] 15475 | 8h44 | capn-nice-tv-show | Captain Nice (1967)
@@ -688,10 +730,14 @@
 15381 | 35m | ThePlotThickensunsoldPilotFrom1963 | The Plot Thickens (Unsold Pilot from 1963)
 15371 | 29m | Howdy_Doody_4 | 1940's Television: ''Howdy Doody'' - 3rd August 1949
 15284 | 50m | StudioOne-TwelveAngryMen | Studio One - Twelve Angry Men
+[LONG] 15270 | 9h15 | dilbert-season-1-episode-05-testing | The Dilbert Collection.
+15227 | 14m | CokeTime1953 | Episode of the Classic 50's TV series "Coke Time"
 15208 | 25m | The_Mickey_Rooney_Show_Misc_ep_12 | The Mickey Rooney Show Misc 12
 15205 | 1h58 | dn2005-1111_vid | Democracy Now! Friday, November 11, 2005
+15177 | 29m | Quatermass_II_Episode_2of6_1955 | Quatermass II Episode 2 of 6
 15162 | 25m | Robin_Hood_66_-_The_York_Treasure | Robin_Hood_66_-_The_York_Treasure
 15142 | 25m | The_Mickey_Rooney_Show_Misc_ep_08 | The Mickey Rooney Show Misc 08
+15133 | 30m | Quatermass_II_Episode_5of6_1955 | Quatermass II Episode 5 of 6
 15117 | 25m | Love_That_Bob-5x09_Bob_becomes_A_Stage_Uncle | Bob Becomes A Stage Uncle
 [SERIES,LONG] 15104 | 20h59 | special-branch-1969-73 | SPECIAL BRANCH (1969-73) (Full Series)
 15086 | 59m | StudioOne_FlowersFromAStranger | Studio One - Flowers From A Stranger
@@ -708,6 +754,7 @@
 14840 | 24m | Robin_Hood_14_The_Betrothal | The Betrothal
 14806 | 25m | The_Mickey_Rooney_Show_Misc_ep_10a | The Mickey Rooney Show Misc 10
 14761 | 28m | Burns_Allen_E68 | Burns and Allen # 68
+14754 | 29m | Quatermass_II_Episode_4of6_1955 | Quatermass II Episode 4 of 6
 14743 | 28m | 1967_PD_Soapie | 1967 TV Soap: ''Love is a Many Splendored Thing'' - 1st of December 1967
 [SERIES,LONG] 14734 | 8h55 | duty-free-1984-86 | DUTY FREE (1984-86) (Full Series)
 14733 | 26m | TheBigTrunk | The Big Trunk
@@ -733,6 +780,7 @@
 14495 | 26m | SherlockHolmes-TheCaseOfTheWinthropLegend | Sherlock Holmes - The Case of the Winthrop Legend
 14491 | 21m | jeannie-cartoon-series-e-01 | Jeannie Ep 1 Surf's Up (1973)
 14485 | 25m | LoveThatBob-5x14-1958-12-30-GrandpaMovesWest | Grandpa Moves West
+14483 | 26m | DragnetTheBigHitRunKiller | Dragnet- The Big Hit-Run Killer (Season 3, Episode 29)
 [LONG] 14480 | 11h05 | space-patrol-s-01e-01-low-480x-360p | Space Patrol 1950 TV Series
 [LONG] 14462 | 20h21 | super-heroi-americano_202007 | Super Heroi Americano
 14453 | 25m | S2E7THEOPENWINDOW_201804 | One Step Beyond S2 E7 THE OPEN WINDOW
@@ -746,6 +794,7 @@
 14374 | 29m | youBetYourLife1955-SecretWordFace | 'You Bet Your Life' (1955) - Secret Word: Face
 14344 | 24m | RacketSquadTheSaltedMine1951 | Racket Squad The Salted Mine (1951)
 14309 | 24m | OSB-10_The_Vision | The Vision
+14305 | 24m | SpacePatrolEpisode2TheWanderingAsteroid | Space Patrol Episode 2 The Wandering Asteroid
 14264 | 22m | Christmas_1234567890 | Classic Christmas TV: 'You Asked for It'
 [LONG] 14262 | 4h10 | FilmingOtheloByOrsonWelles | FILMING OTHELO by Orson Welles
 14259 | 50m | disneyland-goes-to-the-worlds-fair | Disneyland Goes To The World's Fair
@@ -757,11 +806,14 @@
 14153 | 25m | Colonel_March_Silver_Curtain | Colonel March - Silver Curtain
 14124 | 25m | Love_That_Bob_Ep4x31_Grandpa_Attends_A_Convention | Grandpa Attends A Convention
 [LONG] 14124 | 4h38 | captain-n-the-game-master-season-2-mkv | Captain N: The Game Master - Season 2 - MKV
+14115 | 26m | SanfordSonSeason1Episode01CrossingSwords | Sanford & Son Season 1 Episode 01 Crossing Swords
+14111 | 28m | Captain_Video-3 | 'Captain Video' - Misc episode no. 2 (Circa 1950)
 14110 | 29m | theAdventuresOfElleryQueen-MurderToMusic1951 | 'The Adventures of Ellery Queen' - Murder to Music (1951)
 14085 | 23m | Jeice_Murdered_My_Family | Classic Crap: 'Dusty's Trail' - Duel for Daphne
 [SERIES,LONG] 14075 | 9h55 | doctor-in-the-house-1979 | DOCTOR IN THE HOUSE (1969-70) (Full Series)
 14066 | 25m | S1E3EMERGENCYONLY | One Step Beyond S1 E3 EMERGENCY ONLY
 14066 | 25m | The_Mickey_Rooney_Show_Misc_ep_17 | The Mickey Rooney Show Misc 17
+14064 | 28m | Captain_Video_3_Uploaded_By_Yugi_Moto | ''Captain Video and His Video Rangers'' - Misc episode 3
 14054 | 26m | Dragnet_TheBigCrime | The Big Crime
 [LONG] 14053 | 6h41 | delta-burke-1992 | The Delta Burke Show (1992-1993)
 13990 | 24m | DickTracyAndFlatTop | Dick Tracy and Flat Top
@@ -769,6 +821,7 @@
 13898 | 25m | The_Mickey_Rooney_Show_Misc_ep_15 | The Mickey Rooney Show Misc 15
 13883 | 25m | OZZIEANDHARRIETMISC03 | Ozzie and Harriet misc 03
 [SERIES,LONG] 13877 | 10h23 | a-fine-romance-1981-84 | A FINE ROMANCE (1981-84) (Full Series)
+[SERIES,LONG] 13865 | 9h49 | the-invisible-man-shadow-bomb | The Invisible Man ★ (Complete TV Series)
 13842 | 39m | NbcMatineeTheater-theDarkOfTheMoon | NBC Matinee Theater - "The Dark Of The Moon"
 13834 | 24m | DickTracyTvShow | DICK TRACY TV SHOW
 13777 | 21m | The_Mike_Wallace_Interview___Rod_Serling | The Mike Wallace Interview featuring Rod Serling
@@ -790,6 +843,7 @@
 13506 | 26m | Sea_Hunt_Mark_of_the_Octopus | Sea Hunt: Mark of the Octopus
 13504 | 51m | RanchParty1957 | Ranch Party (1957)
 13493 | 49m | ColgateComedyHourWithAbbottAndCostelloAndGuestsGeorgeRaftAndLouie | Colgate Comedy Hour with Abbott and Costello and Guests George Raft and Louie Armstrong
+13491 | 50m | Life_With_Elizabeth_5 | ''Life with Elizabeth'' - Misc episode No. 4
 13483 | 26m | SherlockHolmes-TheMotherHubbardCase | Sherlock Holmes - The Mother Hubbard Case
 13473 | 25m | Marple_Brothers--Trackdown | The Marple Brothers (Trackdown)
 13471 | 24m | Robin_Hood_24_Will_Scarlett | Will Scarlett
@@ -808,7 +862,9 @@
 13251 | 19m | Jack_Benny_05_23_1954 | The Jack Benny Show from 05 23 1954
 13241 | 50m | StudioOne19841953 | Studio One: 1984 (1953)
 [SERIES,LONG] 13217 | 5h46 | vts-01-1_20220124_2321 | I LOVE LUCY DISK 13
+[SERIES] 13203 | 26m | unknownuntitledredoneavi | An Episode of the Red Skelton Show
 13188 | 1h49 | ArtFordsjazzParty1958 | Art Ford's "Jazz Party" (1958)
+[SERIES] 13163 | 28m | Burns-Allen-Show_S2E7_Christmas | The George Burns and Gracie Allen Show: S2E7, Christmas Episode (DVD Quality)
 13141 | 59m | SteveAllen1December1957 | ''The Steve Allen Show'' - 1 December 1957
 [SERIES,LONG] 13109 | 9h25 | JeffFoxworthyShow | The Jeff Foxworthy Show (1995-1997) complete series
 13088 | 25m | sheriffOfCochiseLynchingPartydrama1957 | ''Sheriff of Cochise'' Lynching Party (Drama, 1957)
@@ -817,14 +873,17 @@
 [LONG] 13063 | 8h29 | jesse-1998-2000-sitcom | Jesse (1998-2000) Sitcom -Christina Applegate
 13008 | 26m | Robin_Hood_12_The_Highlander | The Highlander
 12988 | 26m | InvisibleMan-BlindJustice1958 | Invisible Man - Blind Justice 1958
+12955 | 1h52 | Cavalcade | Misc episode of 'Cavalcade of Stars'
 12923 | 26m | LockUpFlyingHigh | Lock Up: Flying High
 12911 | 24m | OSB-11_The_Devils_Laughter | The Devil's Laughter
 12909 | 25m | RacketSquadKiteHigh | Racket Squad: Kite High
 [LONG] 12909 | 10h01 | ThePowersThatBe1992 | The Powers That Be (1992)
 12907 | 25m | OSB-38_The_Justice_Tree | The Justice Tree
 12878 | 25m | TheJackBennyProgram3april1955 | The Jack Benny Program (3/April/1955)
+12861 | 29m | OzzieBox | ''The Adventures of Ozzie and Harriet'' (Episode Title: ''Little Black Box'', aired 13 May
 12848 | 29m | Jack_Benny_-_Ernie_Kovacs_Guests | Ernie Kovacs Guests
 12847 | 29m | aStarIsBorn-Premiere09291954 | "A Star is born" - Premiere (09/29/1954)
+12829 | 25m | LifeWithBusterKeaton | ''Life with Buster Keaton'' - Misc episode
 12822 | 22m | title-02-x-264-001 | Tales From The Darkside "Trick or Treat" (1983)
 12744 | 57m | WinkyDinkAndYou1 | 1950's Popular Culture: ''Winky Dink and You'' (Unknown date)
 [LONG] 12728 | 19h36 | BBCAnimalZone19971130Ep8bNaturalWorldAtTheEdgeOfTherSea | BBC Animal Zone Series 1 (Oct 1997-Apr 1998)
@@ -834,6 +893,7 @@
 12686 | 24m | Robin_Hood_23_The_Ladies_Of_Sherwood | The Ladies Of Sherwood
 12672 | 21m | life_of_riley_-_4x19_-_babs_wedding | Bab's Wedding
 12670 | 26m | Jack_Benny_New_Years_Eve | New Years Eve
+12660 | 55m | Your_Hit_Parade_Complete_Episode | 'Your Hit Parade' - April 12, 1952 episode
 12655 | 25m | S1E8PREMONITION | One Step Beyond S1 E8 PREMONITION
 [SERIES,LONG] 12653 | 20h24 | pie-in-the-sky-94-97 | Pie in the Sky (1994 - 97) Complete Series
 [SERIES,LONG] 12647 | 9h41 | vo-d-s-01-e-04-the-window-and-the-weather.avi | 1994 Vicker of Dibley Complete Series
@@ -849,8 +909,11 @@
 12491 | 25m | Robin_Hood_67_The_Borrowed_Baby | Robin_Hood_67_The_Borrowed_Baby
 12485 | 27m | Rocky_King_Detective_2 | "Rocky King, Detective" - Murder Scores a Knockout (Classic TV)
 12480 | 21m | The_Match_Game_Pilot | 'The Match Game' 1962 Pilot
+12480 | 29m | magic1952clown | 1952 episode of TV series "The Magic Clown"
+12443 | 43m | 1958EpisodeOfqueenForADay | 1958 Episode of ''Queen for a Day''
 12440 | 29m | Howdy_Doody_51 | 1950's Pop Culture: ''Howdy Doody'' - April 6, 1951
 12427 | 26m | SherlockHolmes-TheCaseOfTheRedHeadedLeague | Sherlock Holmes - The Case of the Red Headed League
+12418 | 42m | honey-i-shrunk-the-kids-tv-show-episode-1-honey-weve-been-swallowed-by-grandpa | Honey, I Shrunk The Kids TV show Episode 1 Honey, We've Been Swallowed By Grandpa
 12411 | 24m | Robin_Hood_35_The_Traitor | The Traitor
 [LONG] 12400 | 10h23 | its-garry-shandlings-show-complete-ish | It's Garry Shandling's Show
 12357 | 26m | VAS_05_Mediterranean_Mosaic | Mediterranean Mosaic
@@ -864,12 +927,15 @@
 [SERIES,LONG] 12243 | 10h42 | the-patty-duke-show-the-complete-series-1963-1966 | The Patty Duke Show (The Complete Series) [1963 - 1966]
 12242 | 26m | InvisibleMan-TheMinkCoat | Invisible Man - The Mink Coat 1958
 [LONG] 12221 | 7h05 | cafe_americain | Cafe Americain (1993-1994)
+12188 | 29m | OzzieBridge | Classic TV: ''Ozzie and Harriet'' (Episode Aired 4 June 1958)
 12166 | 21m | House_Party_Daytime_TV | Excerpt from 'Art Linkletter's House Party'
+12162 | 58m | Super-Circus_1956 | 1956 Episode of "Super Circus"
 [LONG] 12156 | 9h51 | all-creatures-great-and-small-series-6 | All Creatures Great and Small (1978 Series 6)
 12126 | 24m | OSB-37_The_Hand | The Hand
 12118 | 25m | Stage7BillyandtheBride | ''Stage 7'' - Billy and the Bride
 12116 | 24m | Cisco_Kid_-_Oil_Land | Oil Land
 12108 | 23m | AndyGriffith_Opie-SpoiledKid_3D | The Andy Griffith Show - Opie and the Spoiled Kid in 3D
+[LONG] 12103 | 11h32 | the-classic-electric-company-episode-166 | The Electric Company - 1971-1977 TV Series (Incomplete)
 12100 | 58m | RandolphChurchill_DesiArnaz_KimNovak | "What's My Line" with Randolph Churchill, Desi Arnaz and Kim Novac
 12087 | 24m | Robin_Hood_30_The_Wanderer | The Wanderer
 12066 | 20m | Jack_Benny_01_17_1954 | The Jack Benny Show from January 17 1954
@@ -904,10 +970,12 @@
 11731 | 24m | Robin_Hood_60_-_The_Bandit_of_Brittany | Robin_Hood_60_-_The_Bandit_of_Brittany
 [LONG] 11726 | 11h21 | all-creatures-great-and-small-series-7 | All Creatures Great and Small (1978 Final Series 7)
 11725 | 24m | Robin_Hood_37_The_Knight_Who_Came_To_Dinner | The Knight Who Came To Dinner
+11717 | 50m | Life_with_Elizabeth | ''Life with Elizabeth'' - Misc episode No. 1
 11699 | 1h58 | TheEdselShow1957 | 1957 CBS-TV Special ''The Edsel Show'' with Guests
 [LONG] 11699 | 5h22 | s2e03_202002 | S 2 E 03
 11695 | 33m | TheNutHouse | The Nut House!!
 11690 | 26m | S1E2NightOfApril14 | One Step Beyond S1 E2 Night Of April 14
+11686 | 57m | Secret_2222222222222 | Another episode of 'I've Got a Secret' (Classic TV)
 11682 | 25m | Robin_Hood_36_The_Thorkill_Ghost | The Thorkill Ghost
 11681 | 25m | Liberace-MusicOfTheDances | Liberace - Music of the Dances
 11678 | 25m | RacketSquadTheBillOfSaleRacket | Racket Squad: The Bill of Sale Racket
@@ -915,6 +983,8 @@
 [LONG] 11673 | 6h00 | teen-angel-1997-1998 | Teen Angel (1997-98, TGIF)
 11649 | 25m | Robin_Hood_73_-_The_Little_People | Robin_Hood_73_-_The_Little_People
 11644 | 1h58 | dn2005-1223_vid | Democracy Now! Friday, December 23, 2005
+11623 | 29m | senseandnonsense1954 | Episode of Classic TV show "Sense and Nonsense"
+11605 | 49m | miamivicedefinitleymiamiseason2episode12 | Miami Vice Definitley Miami Season 2 Episode 12
 11602 | 25m | Robin_Hood_63_The_Secret_Pool | Robin_Hood_63_The_Secret_Pool
 [LONG] 11595 | 15h02 | the-net-complete-tv-series | The Net (Complete TV Series) 1998-1999
 11594 | 25m | SecondAvenueAssassin | Man With a Camera - Second Avenue Assassin
@@ -965,6 +1035,7 @@
 11102 | 59m | Yet_More_Lucy | Another "What's My Line" with guest Lucille Ball (Classic TV)
 [SERIES,LONG] 11099 | 10h31 | The-Cat-1966-Series | T.H.E Cat (1966) - Complete Series
 [LONG] 11095 | 8h00 | george-and-leo | George & Leo (1997-1998)
+11076 | 29m | YourHitParade1955NewYearsEveEpisodeclassicTvPopMusic | Your Hit Parade: 1955 New Years Eve episode (Classic TV, Pop Music)
 11074 | 28m | AlanWatts-TheSilentMind-Kqed-1959 | Alan Watts - The Silent Mind - KQED - 1959
 [LONG] 11055 | 3h59 | dead-of-night-1972 | Dead of Night (1972) Complete Surviving Episodes inc. The Stone Tape
 11039 | 25m | The_Roy_Rogers_Show_ep_Hard_Luck_Story | Hard Luck Story
@@ -981,6 +1052,7 @@
 10893 | 46m | TheMaster-Max | The Master - Max
 10875 | 26m | SherlockHolmes-TheCaseOfTheThistleKiller | Sherlock Holmes - The Case of the Thistle Killer
 10875 | 10m | Valiant_Lady | 'Valiant Lady' - 8/December/1953
+10867 | 51m | the-outer-limits-tv-1963-s01e05-the-sixth-finger | The Outer Limits TV 1963 colorized s01e05 The Sixth Finger
 10843 | 26m | VAS_24_The_Road_To_Mandalay | The Road To Mandalay
 10826 | 25m | SpikeJones1952 | ''The Spike Jones Show'' - Unsold Pilot
 10792 | 25m | DoulglasFairbanksJrPresentsBulldogDrummond | DOULGLAS FAIRBANKS JR presents Bulldog Drummond
@@ -1043,10 +1115,12 @@
 10261 | 2h33 | whoops-apocalypse-tv-show-1982-mp4 | Whoops Apocalypse - TV Show - 1982 - MP4
 10260 | 25m | Follow_That_Man_EP4x06_Paradise_Lost | Paradise Lost
 10249 | 29m | TruthConsequences1955 | ''Truth or Consequences'' - Circa March 1956
+10237 | 24m | wkrp-in-cincinnati-season-04-episode-22-up-and-down-the-dial-last-final-episode | WKRP In Cincinnati: Season 04 Episode 22 Up And Down The Dial (Last Final Episode)
 10228 | 26m | SherlockHolmes-TheCaseOfTheFrenchInterpreter_714 | Sherlock Holmes - The Case of the French Interpreter
 [LONG] 10215 | 8h23 | s03e05_202002 | S 03 E 05
 10213 | 59m | dn2005-0415_vid | Democracy Now! Friday, April 15, 2005
 10210 | 1h13 | captain-n-the-game-master-season-3-mkv | Captain N: The Game Master - Season 3 - MKV
+10194 | 29m | PantomimeQuizmisc1955Episode | Pantomime Quiz (misc 1955 episode)
 [SERIES,LONG] 10193 | 4h33 | ripping-yarns-1976 | RIPPING YARNS (1976) (Full Series)
 10183 | 25m | S3E22THESTRANGER | One Step Beyond S3 E22 THE STRANGER
 10174 | 29m | toTellTheTruth-May221967 | ''To Tell the Truth'' - May 22, 1967
@@ -1055,6 +1129,7 @@
 [SERIES] 10161 | 49m | wkrp-in-cincinnati-season-02-episodes-03-04-baseballbad-risk | WKRP In Cincinnati: Season 02 Episodes 03-04 Baseball/Bad Risk
 10149 | 24m | Joe_Santa_Clause | Classic Christmas TV: 'Joe Santa Claus'
 10138 | 26m | InvisibleMan-Jailbreak1958 | Invisible Man - Jailbreak 1958
+10116 | 29m | Sweater1960 | Old Time Television: ''Ozzie and Harriet'' (Episode: ''A Sweater for Rick'', 9 November 19
 10112 | 50m | the-day-the-universe-changed-s01e04-the-way-we-are | The Day The Universe Changed - S01E04 - A Matter of Fact
 [SERIES,LONG] 10108 | 8h29 | the-fantastic-journey-1977_202504 | The Fantastic Journey - The Complete Series 1977
 10092 | 29m | BeatTheClock13October1951 | ''Beat the Clock'' - 13 October 1951
@@ -1072,6 +1147,7 @@
 10046 | 25m | JackBenny-JackAtTheSupermarket | Jack Benny - Jack at the Supermarket
 10042 | 24m | S3E25THEROOMUPSTAIRS | One Step Beyond S3 E25 THE ROOM UPSTAIRS
 [LONG] 10037 | 9h01 | enostvshow | Enos (Season 1)
+10022 | 23m | Dustys_Trail | Episode of "Dusty's Trail" (Classic TV) (70's Sitcom)
 10021 | 29m | Your_Hit_Parade_4 | 'Your Hit Parade' - June 9, 1956
 [SERIES,LONG] 10020 | 21h20 | father-brown-complete-series-1974 | Father Brown - Complete Series 1974
 [LONG] 10006 | 6h01 | degrassi-jr-high-season-01_202208 | Degrassi Junior High Season 1
@@ -1089,11 +1165,14 @@
 9927 | 21m | S3E30BLOODFLOWER | One Step Beyond, S3 E30 BLOOD FLOWER
 9918 | 20m | S3E32THEVILLA | One Step Beyond S3 E32 THE VILLA
 9915 | 59m | StudioOneJaneEyre | Studio One Jane Eyre
+9915 | 26m | Treasure_Hunt | Episode of 'Treasure Hunt' (50's TV) (Classic Television)
 9914 | 21m | S3E27THECONFESSION | One Step Beyond S3 E27 THE CONFESSION
 9911 | 59m | dn2005-0613_vid | Democracy Now! Monday, June 13, 2005
 9910 | 26m | RacketSquadTheCaseOfTheMatchmaker | Racket Squad: The Case of the Matchmaker
+9907 | 26m | TheLawlessYears-Episode01-TheNickJosephStory1959_92 | The Lawless Years - Episode 01 - The Nick Joseph Story (1959)
 9904 | 29m | WhatsMyLine18October1953 | ''What's My Line'' - 18 October 1953
 9897 | 29m | Jack_Benny_-_Jacks_Maxwell_Is_Stolen | Jacks Maxwell Is Stolen
+9891 | 54m | 1953MiltonBerle | 1953 Episode of ''Texaco Star Theatre'' with Gertrude Berg
 9873 | 29m | MyHero-TheBigCrush | ''My Hero'' - The Big Crush
 [LONG] 9873 | 5h22 | last-of-the-summer-wine-series-12 | Last of the Summer Wine (Series 12)
 [LONG] 9847 | 17h49 | cagney-lacey-s-04 | Cagney & Lacey Season 4
@@ -1102,6 +1181,7 @@
 9837 | 59m | theMiltonBerleShow-3April1956 | ''The Milton Berle Show'' - 3 April 1956
 9832 | 25m | Jack_Benny_64000_Dollar_Question_Spoof | $64,000 Question Spoof
 9821 | 24m | RacketSquadTheHomeWreckers | Racket Squad: The Home Wreckers
+9817 | 57m | HeyGracieUplift | ''Burns and Allen'' - Beverly Hills Uplift Society (Episode aired 11 October 1951)
 9814 | 24m | OSB-23_Delusion | Delusion
 9800 | 25m | theAdventuresOfElleryQueen-ManWhoEnjoyedDeath1951 | 'The Adventures of Ellery Queen' - Man who enjoyed death (1951)
 9794 | 25m | TelephoneTimePitAPitAndTheDragon | ''Telephone Time'' - Pit-a-Pit And the Dragon
@@ -1114,6 +1194,7 @@
 9742 | 49m | The_Waltz | 'The Beulah Show' - The Waltz
 9731 | 24m | RangeRiderShotgunStage | ''Range Rider'' - Shotgun Stage
 9724 | 25m | CrossroadsGodsHealing | Crossroads: God's Healing
+9722 | 53m | soul-train-season-1-episode-1 | Soul Train (Season 1, Episode 1)
 9718 | 26m | RacketSquadTheStrangeCaseOfJamesDoyle | Racket Squad: The Strange Case of James Doyle
 [LONG] 9711 | 29h37 | 89300642 | Schmidteinander
 9706 | 1h18 | Playhouse90--Days_of_Wine_and_Roses | Playhouse 90: Days of Wine and Roses
@@ -1150,6 +1231,7 @@
 9476 | 25m | FlashGordon-ThePlanetOfDeath-1954 | Flash Gordon - The Planet of Death - 1954
 9470 | 1h34 | the-a-team-s-01-e-01-e-02-mexican-slayride_202312 | The A Team S 01 E 01 Mexican Slayride
 [LONG] 9460 | 21h37 | s-01-e-01-murder-in-monmartre-1 | Maigret (1959)
+9459 | 58m | Circus_4 | Classic 1950's Television: Super Circus - Misc Episode 2
 [SERIES,LONG] 9440 | 9h41 | Beyond-Reality-Series | Beyond Reality (1991-1993) - Complete Series
 9428 | 1h58 | dn2000-0802_vid | Democracy Now! Wednesday, August 02, 2000
 [SERIES,LONG] 9424 | 10h43 | the-new-statesman-1987-94 | THE NEW STATESMAN (1987-94) (Full Series)
@@ -1166,12 +1248,15 @@
 9340 | 59m | dn2005-0603_vid | Democracy Now! Friday, June 03, 2005
 9337 | 25m | S1E9THEDEADPARTOFTHEHOUSE_201804 | One Step Beyond S1 E9 THE DEAD PART OF THE HOUSE
 [LONG] 9332 | 3h40 | boston-common-tv-series-season-1-of-2-1996-xvid-avi | Boston Common - TV Series - Season 1 of 2 - 1996 - XviD AVI
+9320 | 29m | GeorgeParty | Comedic Early Television: ''Burns and Allen'' (Episode: ''George's Birthday'')
 [LONG] 9312 | 4h13 | perversions-of-science-HBO | Perversions Of Science Complete TV Series HBO (1997) SPACE TV
 9312 | 24m | richard_diamond_-_1x07_the_big_score | The Big Score
+9310 | 29m | DriversLicence | ''The George Burns and Gracie Allen Show'' (Episode aired 1/November/1954)
 9309 | 27m | Tales_Of_Tomorrow_-_The_Duplicates | The Duplicates
 9303 | 26m | AdventuresOfRobinHoodEp1TheComingOfRobinHood | Adventures Of Robin Hood (HQ) Ep 1 The Coming Of Robin Hood
 9298 | 26m | 32AdventuresOfRobinHoodEp32SecretMissionHQ | Adventures Of Robin Hood ( Ep 32 Secret Mission) HQ
 [SERIES,LONG] 9283 | 17h47 | nypd-blue-s01-dvdrip | NYPD Blue (1993) Season 1 S01 DVDRip
+9272 | 29m | TheJackBennyProgramSeason4Episode3HumphreyBogartGuest-Aired | The Jack Benny Program, Season 4, Episode 3 â Humphrey Bogart guest - Aired: 10/25/1951
 9269 | 29m | BarkingDog1961 | Classic Sitcom Comedy: ''Ozzie and Harriet'' (''The Barking Dog'', 16 November 1961)
 9254 | 28m | EveArdenCoverGirl | 50's TV: 'The Eve Arden Show' - 'Cover Girl'
 9250 | 7m | DiverDan_Ep22_Lost_In_The_Sargasso_Sea | Diver Dan: Ep 22 Lost In The Sargasso Sea
@@ -1273,88 +1358,3 @@
 8722 | 24m | MyHero-ArabianNights | ''My Hero'' - Arabian Nights
 8716 | 50m | the-day-the-universe-changed-s01e05-the-way-we-are | The Day The Universe Changed - S01E05 - Infinitely Reasonable
 [LONG] 8715 | 15h52 | night-man.-s-01-e-08.-takin.-it.to.the.-streets | Night Man s01 complete with Subtitles{NICKLAUS}
-8712 | 1h47 | suddenly-susan-1996-2000 | Suddenly Susan (1996–2000) Brooke Shields in her first regular series
-[LONG] 8709 | 8h17 | geena-davis-show | The Geena Davis Show (2000)
-[SERIES,LONG] 8686 | 11h05 | alfred-hitchcock-presents-1959-s-5e-1-colorized-sd | Alfred Hitchcock Presents - Complete Season 5 (38 episodes) (restored, colorized) (1959, T
-8679 | 24m | MyHero-TheDuel | ''My Hero'' - The Duel
-8674 | 25m | Blessed_Expense--Racket_Squad | Blessed Expense (Racket Squad)
-8671 | 29m | MakeRoomForDaddy-TheLittleLeague1955 | Make Room For Daddy - The Little League (1955)
-[SERIES,LONG] 8660 | 20h12 | Garrisons-Gorillas-1967-Series | Garrison's Gorillas (1967) - Full Series
-8642 | 44m | first-wave-1.1 | First Wave - Traci Lords, Sebastian Spence
-8621 | 24m | FlashGordon-TheForbiddenExperiment-1955-Ep1x25 | Flash Gordon - The Forbidden Experiment - 1955 - Ep 1x25
-8621 | 26m | LockUpSacrificePlay | Lock Up: Sacrifice Play
-8617 | 23m | LockUpFramedEx-con | Lock Up: Framed Ex-Con
-8611 | 58m | TheFatManThirty-twoFriendsOfGinaLardelli | The Fat Man: Thirty-Two Friends of Gina Lardelli
-8594 | 24m | MyHero-TheTiger | ''My Hero'' - The Tiger
-8593 | 24m | MyHero-SaltWaterDaffy | ''My Hero'' - Salt Water Daffy
-8543 | 7m | DiverDan_Ep35_The_Volcano | Diver Dan: Ep 35 The Volcano
-8541 | 26m | RichardNixoncheckersSpeech | Richard Nixon ''Checkers'' Speech (23/September/1952)
-8541 | 26m | VAS_13_Melanesian_Nightmare | Melanesian Nightmare
-8540 | 24m | Sure_Thing--Racket_Squad | The Sure Thing (Racket Squad)
-[LONG] 8538 | 9h04 | all-creatures-great-and-small-series-4 | All Creatures Great and Small (1978 Series 4)
-8531 | 24m | Babies_for_Sale--Racket_Squad | Babies for Sale (Racket Squad)
-8526 | 26m | FourStarPlayhouse-TheManOnATrain | ''Four Star Playhouse'' - The Man on the Train
-8514 | 24m | WilliamTell1x01 | The Adventures of William Tell - 1x01
-8508 | 7m | DiverDan_Ep14_Triggers_Revenge | Diver Dan: Ep 14 Triggers Revenge
-8503 | 26m | GOLDBERG_MISC_01 | The Goldbergs Misc ep 01
-8502 | 27m | TheAdventuresOfOzzieAndHarriet-TheExplodingBook1959 | The Adventures of Ozzie and Harriet - The Exploding Book (1959)
-8498 | 23m | LockUpWithMaliceForOne | Lock Up: With Malice for One
-8486 | 25m | CrossroadsTheGoodThief | Crossroads: The Good Thief
-8486 | 23m | LockUpDesignForMurder | Lock Up: Design for Murder
-8482 | 23m | ArmstrongCircleTheatre-TheBellsOfCockaigne1953 | Armstrong Circle Theatre - The Bells of Cockaigne (1953)
-[SERIES,LONG] 8478 | 7h22 | supertrain-complete-series-1979 | Supertrain - Complete Series 1979
-8476 | 22m | life_of_riley_-_1x16_-_riley_steps_out | Riley Steps Out
-8460 | 48m | Galactica1980S01E10TheReturnOfStarbuck | Galactica 1980 S 01 E 10 The Return Of Starbuck
-8451 | 29m | KovacsOnTheCorner1952 | Kovacs on the corner (1952)
-8449 | 22m | LightsOut-MartianEyes | Lights Out - Martian Eyes
-8437 | 23m | LockUpLikeFatherLikeSon | Lock Up: Like Father, Like Son
-8435 | 24m | LockUpRedConfetti | Lock Up: Red Confetti
-[LONG] 8431 | 7h58 | amen-season-2 | Amen: Season 2
-8427 | 59m | ColgateComedyHour-April29th1951 | Colgate Comedy Hour - April 29th, 1951
-8423 | 59m | dn2005-1103_vid | Democracy Now! Thursday, November 03, 2005
-8422 | 59m | TexacoStarTheatre-29May1951 | Texaco Star Theater - 29 May 1951
-8412 | 26m | FlashGordon-StruggleToTheEnd-1955 | Flash Gordon - Struggle to the End - 1955
-8411 | 2h39 | dn-unembedding-tour-launch | Un-Embed the Media! Tour Launch
-8410 | 29m | Eve_Arden_14 | Classic 50's TV: 'The Eve Arden Show' - Liza's Nightmare
-8367 | 26m | SherlockHolmes-TheCaseOfTheVanishedDetective | Sherlock Holmes - The Case of the Vanished Detective
-[LONG] 8365 | 7h21 | movie-stars-1999 | Movie Stars (1999-2000)
-8360 | 27m | AlanWatts-Recollection-Kqed-1959 | Alan Watts - Recollection - KQED - 1959
-8355 | 15m | 01-coupcoeur-naturisme-ex-001666-450k | Téléjournal de la TSR 1988
-[LONG] 8351 | 3h02 | walkingwithdinosaurs1999miniseries | Walking with Dinosaurs (1999 TV documentary miniseries)
-[LONG] 8345 | 10h48 | gw-24-whos-who-pt-2-lilazn | Ghostwriter
-8337 | 29m | CATC_SycamoreLodge | Sycamore Lodge
-[SERIES] 8328 | 1h00 | Cosmos-1980-S01E01-The-Shores-Of-The-Cosmic-Ocean-720p-by-Vaibhav-khade | cosmos 1980 S01E01 ( The Shores Of The Cosmic Ocean ) 720p by Vaibhav khade
-8325 | 22m | AdventuresOfOzzieAndHarriet-ARoseADay | Adventures of Ozzie and Harriet - A Rose A Day
-8307 | 59m | dn2005-0826_vid | Democracy Now! Friday, August 26, 2005
-8305 | 48m | perfect_strangers | Perfect Strangers
-8292 | 22m | LockUpTheFrameUp | Lock Up: The Frame Up
-8290 | 58m | GracieAllenSpaceGirls | ''Burns and Allen'' - Space Patrol Kids Visit (Episide aired 16 August 1951)
-8289 | 25m | FlashGordon-TheWitchOfNeptune-1955 | Flash Gordon - The Witch of Neptune - 1955
-8285 | 22m | S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out_793 | S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out
-8285 | 22m | electra-woman-and-dyna-girl | Electra Woman and Dyna Girl - The Sorcerer's Golden Trick
-8264 | 59m | dn2005-1108_vid | Democracy Now! Tuesday, November 08, 2005
-8255 | 26m | AnnieOakleyTvShow1954 | ANNIE OAKLEY TV SHOW (1954)
-8255 | 25m | VAS_22_The_Fate_Of_Europe | The Fate Of Europe
-[LONG] 8247 | 9h24 | head-of-the-class-1.01 | Head Of The Class - Howard Hesseman, Robin Givens
-8214 | 26m | Romance_Unlimited--Racket_Squad | Romance Unlimited (Racket Squad)
-[SERIES] 8209 | 49m | wkrp-in-cincinnati-season-01-episodes-15-16-never-leave-me-lucillei-want-to-keep-my-baby | WKRP In Cincinnati: Season 01 Episodes 15-16 Never Leave Me, Lucille/I Want To Keep My Bab
-8186 | 28m | KoreanWar | The Big Picture: The Korean War
-[LONG] 8182 | 4h23 | angieseason1 | Angie (Season 1)
-8181 | 26m | VAS_20_Return_Of_The_Allies | Return Of The Allies
-8176 | 20m | S2E21THEDAYTHEWORLDWEPT | OneStep Beyond S2 E21 THE DAY THE WORLD WEPT
-[LONG] 8163 | 5h48 | FrenchExperience2Ep10 | BBC - French Experience I & II (Audio/Video) (1992)
-8143 | 25m | Staff_of_Life--Racket_Squad | Staff of Life (Racket Squad)
-8123 | 1h21 | AbbottAndCostelloInJackAndTheBeanstalk | Abbott and Costello in Jack and The Beanstalk
-8104 | 25m | ManWithACamera-TheKiller | Man With a Camera - The Killer
-8097 | 27m | iRememberMama-QueenOfTheBee1950 | ''I Remember Mama'' - Queen of the Bee (1950)
-8095 | 51m | the.-avengers.-s-04-e-01.-the.-town.of.-no.-return | The. Avengers. S 04 E 01. The. Town.of. No. Return
-8072 | 26m | SherlockHolmes-TheCaseOfTheCarelessSuffragette | Sherlock Holmes - The Case of the Careless Suffragette
-8054 | 26m | ManWithACamera-Close-upOnViolence | Man With a Camera - Close-up on Violence
-[LONG] 8052 | 7h52 | last-of-the-summer-wine-s-9-e-14-big-day-at-dream-acres | Last of the Summer Wine (Series 9)
-8047 | 25m | DangerousAssignmentTheMissingDiplomatStory | Dangerous Assignment: The Missing Diplomat Story
-8046 | 42m | HollywoodPalace091766 | Hollywood Palace - September 17, 1966
-8041 | 50m | the-day-the-universe-changed-s01e06-the-way-we-are | The Day The Universe Changed - S01E06 - Credit Where Its Due
-8039 | 26m | martinKanePrivateEye-NightclubMurder1952 | "Martin Kane Private Eye" - Nightclub murder (1952)
-8036 | 59m | dn2005-0331_vid | Democracy Now! Thursday, March 31, 2005
-8029 | 25m | richard_diamond_-_2x05_arson | Arson
-[SERIES] 8024 | 1h39 | 101.-brass-1983-90 | BRASS (1983-90) (Full Series)

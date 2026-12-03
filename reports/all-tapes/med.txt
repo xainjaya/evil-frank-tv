@@ -1,4 +1,4 @@
-# Ch 60 Medical TV (med): 271 tapes
+# Ch 60 Medical TV (med): 284 tapes
 # [flags] views | length | archive id | title
 [LONG] 81693 | 20h24 | st.-elsewhere | St. Elsewhere (1982–88) medical drama -185 eps
 [LONG] 26826 | 9h51 | doogie-howser-m.d.-season-1-of-4-xvid-avi | Doogie Howser, M.D. - Season 1 of 4 - XviD AVI
@@ -6,8 +6,10 @@
 [LONG] 8260 | 9h13 | doogie-howser-m.d.-season-3-of-4-xvid-avi | Doogie Howser, M.D. - Season 3 of 4 - XviD AVI
 [LONG] 7717 | 6h10 | SmokesVHSTape1053 | Tape #1053: KMSP-TV; WCCO-TV; WUCW (Oct. 6, Nov. 3, 2010; Oct. 3-4, 2010; Sept. 23, 2010)
 [LONG] 6723 | 8h27 | doogie-howser-m.d.-season-4-of-4-xvid-avi | Doogie Howser, M.D. - Season 4 of 4 - XviD AVI
+4317 | 49m | casualty-s-01-e-01-gas-h-264-512x-384 | BBC Casualty Series 1 Episode 1 ‘Gas’
 [LONG] 3459 | 13h25 | madtv-s-01-e-10 | M@D s01
 [LONG] 3441 | 7h16 | dr-phil-2003-disc-1 | VHS Tape - WBZ TV-4 (CBS) Dr. Phil 2003 Tape
+[JUNK,SERIES] 2839 | 55m | chicago-hope-full-episode-with-commercials | Chicago Hope - Full Episode - With Commercials - NostalgiaVHS91
 [LONG] 2799 | 5h59 | vhs-tape-1993.05.17-kelo-major-dad-murphy-brown-ksfy-roseanne-coach-kdlt-cheers- | VHS Tape - 1993.05.17 - KELO - Major Dad, Murphy Brown - KSFY - Roseanne, Coach - KDLT - C
 [LONG] 2638 | 23h32 | quincy-m.-e.-s-02-e-01-e-02-snake-eyes | Quincy, M. E.
 2599 | 8m | VCD1041330 | Dr. Phil (partial), 2/7/2008 part 2/2
@@ -21,6 +23,7 @@
 1210 | 2h01 | a-country-practice-quincy-atn-7-07-08-84 | A Country Practice (ATN-7, 07/08/84)
 1192 | 56m | DeadlyShadowofVesuvius | Deadly Shadow of Vesuvius
 1179 | 1h32 | 2022.1.1-vh-1-1991-flix | VH1 1991 - Flix - The Soul of VH1: Cover Songs
+1160 | 27m | new-video_20230523 | Treehouse of Horror...of Babylon Episode VII | Married to the Blob (2006) [video version]
 [LONG] 1151 | 4h48 | 20250710_20250710_1712 | NBC WHDH Boston ~ Jennifer Lopez In Concert ~ Frasierr ~ Scrubs ~ WHDH 11pm News ~ Datelin
 1143 | 2h44 | hepd2024 | Harlem Emergency Preparedness Day 2024
 1104 | 1h03 | TWIRT365 | TWiRT Ep. 365 - EAS In Times of Trouble - with Rob Dale
@@ -33,6 +36,7 @@
 885 | 46m | MountainBikeMania | Mountain Bike Mania
 875 | 42m | oprah-2010-11-15-the-color-purple-reunion | Oprah: The Color Purple Reunion
 [LONG] 874 | 6h02 | dick-tracy-outer-limits-ben-casey-flying-nun-i-spy-mission-impossible | C.A.V,E. Tape #2 (The he goodness continues!)
+867 | 52m | 20240408-m-2 | Grumptastic Tornado Weekly (A Surviving Episode)Going Buoy! - Season 21, Episode 2
 860 | 20m | GulfWarEBN1991 | EBN - Gulf War: Air War & Ground War (1991)
 858 | 1h09 | TWIRT401 | TWiRT Ep. 401 - Ripped from the Headlines
 857 | 2h02 | vhs-tape-discovery-channel-life-of-grime-whyy-unknown-2005.05.02-wpvi-action-new | VHS Tape - Discovery Channel - Life of Grime - WHYY - Unknown - 2005.05.02 - WPVI - Action
@@ -46,6 +50,7 @@
 [JUNK] 747 | 28m | EBNCEP | Emergency Broadcast Network Commercial Entertainment Product (VHS)
 740 | 58m | ChildSurvivalTheSilentEmergency | Child Survival : The Silent Emergency
 [SERIES,LONG] 705 | 3h09 | dvd-6532-scrubs-january-17th-24th-2006 | DVD-6532 - Scrubs - January 17th & 24th, 2006
+[SERIES,LONG] 681 | 3h09 | dvd-6842-scrubs-2006-02-07 | DVD-6842 - Scrubs - February 7, 2006
 671 | 29m | coast-to-coast-st-elsewhere-partial-gtv-9-1990 | Coast To Coast (Partial, GTV-9, 12/02/90)
 [LONG] 656 | 9h40 | thehistoryofrocknrollvhs | Time Life The History of Rock 'n' Roll
 626 | 1h16 | ebn-vhs-tv-mix | EBN VHS TV MIX
@@ -80,6 +85,7 @@
 [LONG] 335 | 5h20 | cle-b-01-dateline-chicago-hope-er-wuab-woio-wkyc-1997-10-10 | CLE-B01
 330 | 2h28 | the-emergency-first-aid-videotape-library-1989 | The Emergency First Aid Videotape Library (1989)
 328 | 2h38 | 1985-dr.-who-2010.03-kyw-dr.-oz-1985-kyw-a-tale-of-two-cities-di | 1985 - Dr. Who - 2010.03 - KYW - Dr. Oz - 1985 - KYW - A Tale of Two Cities - Disney Sunda
+327 | 57m | bbc-one-holby-city-part-recorded-episode | BBC ONE: Holby City Episode (Part Recorded)
 [LONG] 302 | 6h10 | St.ElsewhereS01 | St. Elsewhere Season 01
 299 | 2h03 | 1985.02.20-hollywood-wives-part-3-kron-st.-elsewhere-soap-opera | 1985.02.20 - Hollywood Wives Part 3 - KRON - St. Elsewhere - Soap Opera
 299 | 19m | 2021-04-29-15-40-57 | The Great 9-1-1 Adventure
@@ -90,6 +96,7 @@
 267 | 59m | maritimevhs_P48 | Abnormal Conditions and Emergency Procedures
 261 | 1h29 | REPtownmeeting | Radiological emergency preparedness (REP) town meeting [videorecording]
 [SERIES,LONG] 260 | 4h59 | dvd-transfer-231 | DVD Transfer 231 (Odds and Ends - Mostly 2023 Pluto TV Recordings)
+[SERIES,LONG] 258 | 4h00 | dvd-transfer-176 | DVD Transfer 176 (Mostly 2023 700 Club Recordings)
 257 | 29m | What_to_do_in_an_emergency | What to do in an emergency
 256 | 38m | ebn-channel-zero | E.B.N. (Emergency Broadcast Channel) - Zero (2008)
 255 | 1h00 | EBNTVOrNotTV | STAY TUNED presents TV or Not TV starring EBN
@@ -110,6 +117,7 @@
 192 | 53m | youtube-K7i55BT33Tw | Emergency Alert Test September 20 as Netanyahu Pushes U.S. to War
 188 | 15m | Emergency_This_Family_is_Prepared_part_2 | Emergency! This Family is Prepared, part 2
 182 | 54m | HazardMatResponse12 | Hazardous Materials Response (part 1 & 2)
+178 | 58m | dr-phil | Dr Phil Perfectionists episode VHS
 174 | 29m | VWFromTheVault035MTMShowsII | Vast Wasteland From The Vault 035 - MTM Shows II
 172 | 54m | Sw148.avi | Stuff Weekly! - Dial S For Slaughter And Also Sandwich
 172 | 57m | rsa-Active_Democracy_in_Times_of_Emergency_RSA_Events | Active Democracy in Times of Emergency - RSA Events
@@ -132,6 +140,7 @@
 138 | 1h27 | jackson-family-honors-1994 | The Jackson Family Honors - Quincy Jones
 135 | 29m | VWFromTheVault026MedicalShows | Vast Wasteland From The Vault 026 - Medical Shows
 135 | 20m | emergency-call-glendale-fd-1991 | Emergency Call - Joseph Campanella
+133 | 49m | youtube-QtGLr0cMQv4 | Oddity Archive: Episode 300 – Emergency Broadcast Salute Vol. 3 (Changes)
 130 | 6m | rsa-The_Crisis_of_Liberal_Democracy_in_an_Age_of_Climate_Emergency_with_Caroline_Lucas | The Crisis of Liberal Democracy in an Age of Climate Emergency with Caroline Lucas
 [LONG] 130 | 3h41 | youtube-JxfSKkbIpMA | NYPD Officers To Stop Enforcing Social Distancing Order, Call City Leaders ‘Cowards’ 1915-
 128 | 1h48 | HandlRadiatAccidVic1 | Handling Radiation Accident Victims in the Emergency Room Teleconference [Tape 1 of 2]
@@ -152,6 +161,7 @@
 100 | 4m | whhisc-WHHI_NEWS_Stephen_Combs_-_Children_Emergency_Preparedness_Bluffton_Fire_District_WHHITV | WHHI NEWS - Stephen Combs: Children Emergency Preparedness - Bluffton Fire District - WHHI
 99 | 5m | sears-security-systems | Sears Security Systems
 97 | 36m | Emergency10252002 | Emergency: Paglalakbay Sa Pagdamay - October 25, 2002
+97 | 30m | Montgomery_al_Dia_Episode_275_September_19_2017 | Montgomery al Dia Episode 275 September 19, 2017
 89 | 44m | bitvil-CITY_COUNCIL_-_September_10th_2019 | CITY COUNCIL: September 10th, 2019
 88 | 55m | bitvil-Emergency_City_Council_Meeting_3_22_20 | Emergency City Council Meeting (3/22/20)
 88 | 5m | whhisc-WHHI_NEWS_Update_on_Hurricane_Idalia_Hilton_Head_Island_Emergency_Management_WHHITV | WHHI NEWS - Update on Hurricane Idalia - Hilton Head Island Emergency Management - WHHITV
@@ -168,6 +178,7 @@
 77 | 57m | theaspen-Emergency_Savings_Are_we_Re_Learning_Lessons_or_Have_we_Reached_its_Limits | Emergency Savings – Are we Re Learning Lessons or Have we Reached its Limits
 77 | 4m | whhisc-WHHI_NEWS_Tom_Dunn_-_Power_Outage_Preparedness_Town_of_Hilton_Head_Emergency_Management_WH | WHHI NEWS - Tom Dunn: Power Outage Preparedness - Town of Hilton Head Emergency Management
 76 | 27m | trunews-2020-02-26-trunews-headlines-february-26-2020 | 𝕋𝕣𝕦ℕ𝕖𝕨𝕤 ℍ𝕖𝕒𝕕𝕝𝕚𝕟𝕖𝕤 – 𝔽𝕖𝕓𝕣𝕦𝕒𝕣𝕪 𝟚𝟞, 𝟚𝟘𝟚𝟘 (TruNews Streamcast)
+[SERIES] 74 | 41m | mad-200th | Mad TV Season 9 Episode 6 [DVD RIP]
 73 | 59m | pegtvvt-COVID-19_Panel_Discussion_-_Rutland_Regional_Medical_Center | COVID-19 Panel Discussion - Rutland Regional Medical Center
 73 | 9m | youtube--Mq61ojD_BY | Solving 9-11: The Deception that Changed the World - Online Book Christopher Bollyn
 72 | 9m | youtube-jni8EyEX4e8 | Christopher Bollyn - Solving 9-11: The Deception that Changed the World - Online Book
@@ -232,9 +243,10 @@
 [JUNK] 38 | 1h44 | 8-4-21-emergency-saturday-broadcast-medical-regulators-across-the-world-awaken-to-covid-19-tyranny | Alex Jones Show 8/4/21 Emergency Saturday Broadcast! Medical Regulators Across The World A
 38 | 4m | emergency-broadcast-prank | Emergency broadcast prank
 38 | 29m | vvaa_mctv_024-001 | Health Matters: Neil Gruber
-38 | 40m | youtube-ZE_LPeh7BRg | Templar Emergency Broadcast - Day 9
+[JUNK] 38 | 40m | youtube-ZE_LPeh7BRg | Templar Emergency Broadcast - Day 9
 37 | 16m | youtube-IjmDrBvncuk | At Rob Reiner’s Crime Scene, Full Context: Lawful Filming, Harassment, and Media Misrepres
 37 | 8m | youtube-VcHj_BkjZaw | EAS Scenario | SCP-6096 The Blanket Ghost | Alert World
+36 | 30m | Montgomery_al_Dia_Episode_295_February_20_2018 | Montgomery al Dia Episode 295 February 20, 2018
 36 | 9m | ftpcb-261 | From the Pop Culture Bunker 261
 36 | 5m | theaspen-Emergency_Management_is_up_to_us | Emergency Management is up to us
 35 | 4m | youtube-pPyCBqYEPqo | Eagles Suck! | Emergency Football Show Weekly
@@ -263,6 +275,7 @@
 25 | 1h58 | video-dacceuil | Rock Larochelle //// Le directeur de la création monétaire planétaire, l’ange Rock Laroche
 24 | 7m | youtube-Oq0sh6tJecg | Animal Emergency | Full Measure
 23 | 5m | eas-scenarios-in-a-nutshell-shitpost | EAS Scenarios In A Nutshell (Shitpost)
+23 | 29m | mcmd-Montgomery_al_Dia_Episode_56_May_14_2013 | Montgomery al Día Episode 56 May 14, 2013
 23 | 9m | youtube-dY27Xv2PxYQ | EAS Scenario | The Rise of the Antichrist | Alert World
 23 | 1h17 | youtube-uTXFcI02g1c | Israel and Palestine: An Emergency Truth Broadcast with Joachim Hagopian
 [SERIES] 21 | 1h07 | tape-6514-fire-scene-video-magazine-volume-2-no.-1-early-1992 | Tape # 6514 Fire Scene Video Magazine Volume 2 No. 1 (Early 1992)

@@ -1,4 +1,4 @@
-# Ch 46 Biopics & True Stories (biopic): 192 tapes
+# Ch 46 Biopics & True Stories (biopic): 195 tapes
 # [flags] views | length | archive id | title
 111261 | 1h26 | TheStoryOfTheWeepingCamel | The Story of the Weeping Camel
 69773 | 54m | 216_TRIBUTE_and_TIMES_OF_SHEIKH_AHMED_DEEDAT | 216. Tribute and Times of Sheikh Amed Deedat
@@ -8,6 +8,7 @@
 53916 | 2h29 | TheSongOfBernadette1943 | The Song of Bernadette
 52859 | 1h30 | ThePrivateLifeofHenryVIII. | The Private Life of Henry VIII.
 51771 | 2h58 | The-Message-1976-StoryofIslam | The Message
+46588 | 58m | TheHypnoticEyeEpisode11 | The Hypnotic Eye episode 11
 45023 | 1h24 | RembrandtVideoQualityUpgrade | REMBRANDT video quality upgrade
 37994 | 1h34 | BushidoZeitenAendernDich | Bushido Zeiten Ändern Dich
 34715 | 1h28 | EvelKnievel_842 | Evel Knievel
@@ -27,6 +28,7 @@
 16594 | 1h20 | robin_hood_and_his_merrie_men_1952 | The Story of Robin Hood and His Merrie Men (1952)
 15679 | 1h44 | MartinLuther | Martin Luther
 15458 | 2h47 | dom-25409-manufacturingconsentnoamchomsk | Manufacturing Consent: Noam Chomsky And The Media
+15456 | 13h17 | the-roosevelts-an-intimate-history-episode-1-get-action | The Roosevelts: An Intimate History
 14641 | 1h26 | MobstersAlScarfaceCaponeChicagoOutfitBoss | Mobsters - Série do Biography Channel
 12795 | 3h48 | TheJacksonsAnAmericanDream | The Jacksons: An American Dream (1992) 4K UPSCALE
 12576 | 1h32 | riki-oh-the-story-of-ricky_202211 | Riki Oh The Story Of Ricky
@@ -94,6 +96,7 @@
 3840 | 2h00 | midnight-express-1978_202511 | Midnight Express (1978)
 3818 | 41h10 | sweet-and-lowdown-1999 | Musicians
 3816 | 3h23 | TheJayneMansfieldStoryCBSWednesdayNightMovieTVMovieFromOct.291980 | The Jayne Mansfield Story CBS Wednesday Night Movie TV Movie From Oct. 29, 1980
+3808 | 2h08 | american-experience-tr-the-story-of-theodore-roosevelt-episode-1-the-long-campaign | PBS TR: The Story of Theodore Roosevelt
 3802 | 1h26 | IntoTheUniverseWithStephenHawkingTheStoryOfEverything | Into The Universe With Stephen Hawking The Story Of Everything
 3784 | 55m | g-edward-griffin-a-world-without-cancer-the-story-of-vitamin-b-17 | G Edward Griffin A World Without Cancer The Story Of Vitamin B 17
 3708 | 3h07 | AbrahamLincoln1930FullMovie | Abraham Lincoln (1930) restored version
@@ -186,7 +189,7 @@
 1770 | 1h24 | vintage-vhs-frank-lloyd-wright-a-film-by-ken-burns--lynn-novick-part-1 | [Vintage VHS] Frank Lloyd Wright, A Film by Ken Burns & Lynn Novick, Part 1
 1746 | 1h36 | michael-landon-the-father-i-knew-1999-bio-family-drama | Michael Landon, the Father I Knew (1999 Bio, Family, Drama)
 1732 | 1h40 | mary-sillimans-war-1994-drama | Mary Silliman's War (1994 Drama)
-1732 | 56m | my-life-story-so-far | Gothickingcobra52 playlist
+[JUNK] 1732 | 56m | my-life-story-so-far | Gothickingcobra52 playlist
 [JUNK] 1729 | 1h30 | one-more-mountain-1994-western-1846-illinois | One More Mountain (1994 +++++ Western 1846 Illinois)
 1725 | 2h02 | TheWizardWhoSpatontheFloor | The Wizard Who Spat on the Floor
 1704 | 5h29 | schulmeister | Schulmeister, l'espion de l'empereur (Saison 1)

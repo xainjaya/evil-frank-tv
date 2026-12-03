@@ -1,4 +1,4 @@
-# Ch 163 Local News & Public Access (news): 571 tapes
+# Ch 163 Local News & Public Access (news): 572 tapes
 # [flags] views | length | archive id | title
 [LONG] 53785 | 19h47 | HeavensGateVideo | Heaven's Gate VHS Tapes
 24441 | 1h56 | Morearty_GetUp | Get Up, Stand Up: Pop and Protest
@@ -24,6 +24,7 @@
 [SERIES] 4396 | 30m | testigos-historia-vol-1 | Testigos de la Historia Vol.1 (1900-1909)
 4294 | 56m | TheSecretFileonJEdgarHoover | The Secret File on J. Edgar Hoover
 4064 | 50m | 9625WheelwrightCoalMiningTown_Avg15MbpsVBR | Wheelwright: Coal Mining Town
+3806 | 2h19 | jim-spagg-cable-access-episode | Jim Spagg Show from Portland Cable Access
 3733 | 44m | cnn-headline-news-september-11-2001 | CNN Headline News, September 11, 2001
 3666 | 1h29 | TvShowsnewsWeekOfJuly9th1982 | TV Shows/News Week of July 9th 1982
 3596 | 27m | the-eruption-of-mt-st-helens-1980 | The Eruption Of Mt. St. Helens (1980)
@@ -128,6 +129,7 @@
 1613 | 16m | nbc-news-special-report-january-31-1968 | NBC News Special Report, January 31, 1968
 1610 | 58m | IsraelThePriceofVictory | Israel : The Price of Victory
 1606 | 12m | Capture2_201904 | Entertainment Tonight Weekend, 10/27/1991 part 4/4
+1603 | 28m | 6842260312 | Jon Hammond Show Flashback Episode Preview for broadcast MNN TV Channel 1
 1585 | 1h00 | pbs-news-hour-may-6-2011 | PBS News Hour (May 6, 2011)
 1584 | 52m | television-60-minutes-1991-04-14-incomplete | Television - 60 Minutes - 1991-04-14 (incomplete)
 1579 | 58m | FrontlinePraisetheLord | Praise the Lord
@@ -139,6 +141,7 @@
 1527 | 21m | EntertainmentTonightFebruary221990 | Entertainment Tonight (February 22, 1990)
 1521 | 28m | capture-a-2665 | Entertainment Tonight (2/28/2001)
 1520 | 28m | capture-a-3381 | CNN Headline News (2/26/1985)
+1503 | 30m | wgn-news-nov-21-2002-episode-footage-x-264 | WGN News Nov 21 2002 Episode Footage X 264
 1498 | 22m | this-week-in-country-music-february-18-1984 | This Week In Country Music (February 18, 1984)
 [SERIES] 1496 | 24m | capture-a-1851 | Washington Week in Review (3/12/1993)
 [SERIES,LONG] 1495 | 6h07 | tape17-vhs | Blank VHS #17- Vision TV, ABC
@@ -148,6 +151,7 @@
 1465 | 40m | capture-a-4599 | Larry King Live (most), 12/2/2004
 1457 | 27m | capture-a-3200 | Entertainment Tonight (11/16/2001)
 [SERIES] 1454 | 21m | knoe-tv-8-aircheck-including-channel-eight-report-tv-8-news-may-2-1979 | KNOE TV 8 The Channel Eight Report May 2, 1979
+[SERIES] 1453 | 59m | AV_269-THE_ELITES_WHO_GOVERN_US_Bilderbergers_Trilateral_Commission_Council_on_Foreign_Relations | Alternative Views #269: THE ELITES WHO GOVERN US: Bilderbergers, Trilateral Commission, Co
 1451 | 57m | PolandTheMorningAfter | Poland, The Morning After
 1445 | 2h04 | 2000-09-09-brockton-high-school-football-vs-springfield-central | Brockton High School Football Vs Springfield Central (2000-09-09)
 1442 | 1h26 | BreastImplantsonTrial | Breast Implants on Trial
@@ -219,6 +223,7 @@
 1170 | 56m | pbs-frontline-why-america-hates-the-press-1996 | PBS Frontline: Why America Hates The Press (1996)
 1163 | 59m | vhs-tape-1991-09-26-mpt-news-hbo-live-madonna-blond-ambition-world-tour-90 | VHS Tape - 1991-09-26 - MPT - News - HBO - Live! Madonna - Blond Ambition World Tour 90
 [LONG] 1162 | 9h00 | DromeBox.com-2015-11-27 | DromeBox.com -- 2015-11-27 (NOVEMBER 27, 2015)
+1162 | 2h53 | T4P19news | Denver Area News (1990s)
 [LONG] 1158 | 11h43 | SkyOpenHouse2001 | ABC Britain 2000-03
 1157 | 56m | frontline-s-2000-e-06-war-in-europe-2 | PBS Frontline: War In Europe, Part 2 of 2 (2000)
 1152 | 30m | kabc-tv-watts-riot-coverage-august-1965 | KABC-TV Watts Riot Coverage, August 1965
@@ -272,7 +277,6 @@
 1023 | 22m | EntertainmentTonightDecember61985 | Entertainment Tonight (December 6, 1985)
 1022 | 19m | capture-a-4006 | Politically Incorrect with Bill Maher (8/12/1998)
 1021 | 28m | apsutn-The_Verdict_Jack_Nicholson_films-20191208 | The Verdict - Jack Nicholson films
-[LONG] 1021 | 6h48 | bbc-one-continuity-2001-09-11-11th-september-2001-hq | BBC One & BBC Two Continuity September 11th 2001
 1021 | 38m | montel-williams-female-anchors-stalked-august-12-2003 | Montel Williams: Female Anchors Stalked (August 12, 2003)
 1016 | 1h46 | dogma-kevin-smith-1 | Kevin Smith - DOGMA Director & Cast TV Appearances (1999)
 1013 | 1h55 | pho-ng-su-saigon-1004-ca-ch-a-n-cho-i-va-ca-ch-kie-m-tie-n | PHÓNG SỰ SAIGON 1004 CÁCH ĂN CHƠI VÀ CÁCH KIẾM TIỀN (FULL)
@@ -310,6 +314,7 @@
 [LONG] 941 | 6h02 | 2003-10-19-foxnews | Fox News Channel - October 19, 2003
 939 | 29m | Church1_201901 | Church of Shooting Yourself 1993 Episodes pt 1/4
 938 | 28m | abc-news-october-4-1976 | ABC Evening News, October 4, 1976
+938 | 24m | capture-a-5257 | Not Necessarily the News episode, July 1986
 937 | 2h07 | abc-news-and-tv-shows-1997 | VHS Recording: ABC News, Inside Edition, WCVB 5 Chronicle, And Roseanne, 5/20/1997
 933 | 27m | kare11news110401 | KARE 11 News - Full Newscast (11-4-2001)
 932 | 57m | YourFlightisCancelled | Your Flight is Canceled
@@ -335,11 +340,13 @@
 902 | 57m | StreetCop | Street Cop
 900 | 4m | capture-a-3453 | CNN Headline News (partial), 1/18/1998
 [LONG] 900 | 3h18 | vhs-10-it-miniseries-eyewitness-news-13 | VHS #10: It miniseries, Eyewitness News 13
+[SERIES] 899 | 58m | AV_550-SCHOOL_OF_ASSASSINS | Alternative Views #550: SCHOOL OF ASSASSINS
 899 | 27m | abc-world-news-tonight-july-10-1978_202103 | ABC World News Tonight, July 10, 1978
 898 | 22m | EntertainmentTonightJanuary291987 | Entertainment Tonight (January 29, 1987)
 898 | 12m | VCDVCD23214602585449141 | Entertainment Tonight, 10/5/1990 part 2/2
 897 | 37m | capture-a-11_20201115 | TNN Nashville Now (partial), sometime in Sept 1992
 894 | 5m | Explore_the_F-117_Nighthawk | Explore the F-117 Nighthawk
+892 | 47m | EntertainmentThisWeekSpecial1968ThemedEpisode1988_201904 | Entertainment This Week- Special 1968-themed episode (1988)
 [JUNK] 892 | 38m | sex-life-bbc-2001 | Sex Life? BBC (Sue Johnston & Jonathan Hewes) 2001?
 888 | 2h04 | 202305171339160 | The Jackson Family Honors - Kansas City WDAF Broadcast (1994)
 888 | 4m | youtube-zg3lIX5rOMY | The Jacksons Victory Tour 1984
@@ -409,8 +416,10 @@
 807 | 29m | cbs-evening-news-april-24-1980 | CBS Evening News, April 24, 1980
 804 | 22m | EntertainmentTonightNovember271985 | Entertainment Tonight (November 27, 1985)
 804 | 22m | this-week-in-country-music-august-11-1984-convert-video-online.com | This Week In Country Music (August 11, 1984)
+801 | 27m | JonHammondShow0128BroadcastMNNTVJazzBluesAndSoftNewsWinterNAMMEpisode | Jon Hammond Show 01 28 Broadcast MNN TV Jazz Blues And Soft News Winter NAMM Episode
 799 | 22m | EntertainmentTonightApril141986 | Entertainment Tonight (April 14, 1986)
 [LONG] 799 | 4h55 | vhs-fb-market-box-1-tape-36-part-1-the-river-wild-partial-broadcast-woc-nick-at- | VHS FB Market Box 1 Tape 36 The River Wild Partial Broadcast Woc Nick At Night AFV AFP The
+798 | 59m | AtomicTV200thEpisodeArchive.org | Atomic TV "200th Episode"
 798 | 14m | inside-edition-3-24-1999-part-2-of-2 | Inside Edition, 3 24 1999
 796 | 57m | KeepingtheFaith | Keeping the Faith
 794 | 7m | bcmmev-Jackie_Brown | Jackie Brown
@@ -509,7 +518,6 @@
 702 | 4m | 13-and-finally-43 | And Finally... - The Marion Stokes VHS Archive - DukeFest 2024
 701 | 37m | cbs-news-tiananmen-square-protest-coverage-may-19-1989 | CBS News Tiananmen Square Protest Coverage, May 19, 1989
 700 | 57m | WhoCaresAboutChildren | Who Cares About Children?
-[LONG] 699 | 6h14 | 2022-08-02-15-09-22 | Japanese weather reports, musical concerts, news, historical documentaries, and talk shows
 699 | 20m | nationalninemorningnews-20020504 | National Nine Morning News (incomplete - 05/04/2002)
 698 | 23m | Once_upon_a_time_-_Seasons | Once upon a time: Seasons
 696 | 30m | capture-a-6253 | KNDO NewsCenter 23 Late Edition (1/23/1989)
@@ -564,10 +572,3 @@
 650 | 10m | AssasinationofRobertFKennedy | Assasination of Robert F Kennedy
 649 | 19m | EntertainmentTonightJanuary91987 | Entertainment Tonight (January 9, 1987)
 649 | 26m | wwl-eyewitness-news-at-10-pm-feb-6-1990-b | WWL Eyewitness News At 10 PM 1990
-648 | 56m | TheHealthCareGamble | The Health Care Gamble
-647 | 24m | kprc-6pm-news-may-4-2000 | KPRC 6pm News, May 4, 2000
-[LONG] 645 | 6h10 | 2000.02.09-6-hours-of-zdtv-ddos-night-money-machine-zdnn-screen-savers-internet- | 2000.02.09 - 6 Hours of ZDTV - DDOS Night - Money Machine, ZDNN, Screen Savers, Internet T
-645 | 29m | fight-back-with-david-horowitz-1980 | Fight Back! With David Horowitz (1980)
-644 | 21m | KGWPMMagazineJanuary61988 | KGW PM Magazine (January 6, 1988)
-644 | 2h22 | vhs-fb-market-box-2-tape-31-secret-games-prism-nc-17-cbs-kyw-news-10-dec-31st-1990 | VHS FB Market Box 2 Tape 31 Secret Games Prism NC 17 CBS KYW NEWS 10 Dec 31st, 1990
-643 | 14m | Are_You_Runnin-Tokyo-1984 | Are You Runnin' - Tokyo (1984)

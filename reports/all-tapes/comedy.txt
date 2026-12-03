@@ -1,4 +1,4 @@
-# Ch 65 Comedy & Variety (comedy): 571 tapes
+# Ch 65 Comedy & Variety (comedy): 640 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 32677 | 9h10 | whose-line-is-it-anyway-us-s-07-webdl-1080p | Whose Line Is It Anyway! (US) Season 07
 [LONG] 29874 | 3h08 | holy-grail-interlaced | Monty Python and the Holy Grail
@@ -25,7 +25,8 @@
 4853 | 1h37 | 622bbiv | MST3K-622-Angels Revenge BBI Vault Copy
 [SERIES,LONG] 4623 | 4h02 | stella-comedy-central-vimeo | Stella (Comedy Central series) - All episodes + Bonus material
 4587 | 2h07 | comedycentral2005vhsrecord2 | Comedy Central VHS Recording Early 2005 #2
-4473 | 2h49 | yt-HalfbrickVHS | YouTube Account - HalfbrickVHS
+[JUNK] 4473 | 2h49 | yt-HalfbrickVHS | YouTube Account - HalfbrickVHS
+4435 | 1h00 | 2024-02-22-14-12-37 | Mad TV 1st Episode Full Broadcast 10/14/ 1995 w/ Ads
 [SERIES,LONG] 4300 | 4h58 | the-ben-stiller-show-complete-series | The Ben Stiller Show: Complete Series
 3876 | 2h10 | MST3K_Jungle_Goddess_Comedy_Central_WOC_1994-07 | MST3K Jungle Goddess Comedy Central WOC 1994 07
 3796 | 28m | vintage-vhs-the-tale-of-peter-rabbit-narrated-by-carol-burnett | [Vintage VHS] The Tale of Peter Rabbit, Narrated by Carol Burnett
@@ -36,9 +37,11 @@
 3427 | 1h07 | saturday-night-live-november-14-1992-s-18-e-7 | Saturday Night Live- November 14, 1992 (S18E7)
 3345 | 1h16 | sinbad_afrosbellbottoms | Sinbad - Afros & Bellbottoms
 3344 | 1h49 | the-paragon-of-comedy | The Paragon Of Comedy (1983)
+3340 | 22m | bizarre-episode-13-1981-most | Bizarre- Episode 13 (1981, most)
 [LONG] 3167 | 9h12 | AlmostLiveS7 | Almost Live! - Season 7
 [SERIES] 3142 | 1h57 | rutland-weekend-television-series-2-vol.-2-eric-idle-neil-innes-monty-python | Rutland Weekend Television Series 2 Vol. 2 Eric Idle Neil Innes Monty Python
 [SERIES,LONG] 3077 | 15h22 | missing_202403 | MTV's The State (1994) - 'The TapeFace Collection' - (ORIGINAL VHS & Restoration Project a
+3045 | 2h00 | MFT3K_Ep_F04 | Mystery Fandom Theater 3000 Episode 4 Eliminators
 [LONG] 3018 | 5h36 | vhs-tape-mst3000-used-mystery-science-theater-3000-rocketship-xm-time-of-the-ape | VHS Tape - MST3,000 - Used - Mystery Science Theater 3000 - Rocketship XM & Time of the Ap
 [LONG] 2949 | 4h01 | vhs-tape-mystery-science-theater-3000-i-vanishing-corpse-2-first-season-episodes | VHS Tape - Mystery Science Theater 3000 - I, Vanishing Corpse - 2 First Season Episodes
 [SERIES] 2930 | 1h29 | rutland-weekend-television-series-2-vol.-1-eric-idle-neil-innes-monty-python | Rutland Weekend Television Series 2 Vol. 1 Eric Idle Neil Innes Monty Python
@@ -58,6 +61,7 @@
 2252 | 2h18 | vhs-tape-one-hour-photo-bill-maher-victory-begins-at-home | VHS Tape - One Hour Photo, Bill Maher Victory Begins at Home
 [SERIES,LONG] 2210 | 4h35 | mix-tape-1 | Mix Tape 1
 2206 | 53m | the-state-incomplete-and-oddites-mtv-woc-1995-02-05-complete | MTV - 2/5/95 (The State & MTV Oddities: The Head)
+2202 | 23m | bizarre-1981-episode-32 | Bizarre (1981)- Episode 32
 2194 | 1h41 | Frankenstein_Island_1981 | Frankenstein Island (1981)
 2162 | 1h23 | chappelleauuughhh | random episodes of chappelle's show (2004)
 2080 | 2h29 | vhs-tape-mtv-standup-comedy-1991-liquid-television-wphl-channel-17-stand-by-me-n | VHS Tape - MTV Standup Comedy 1991, Liquid Television, WPHL Channel 17 Stand By Me, News B
@@ -82,6 +86,7 @@
 [LONG] 1701 | 9h04 | upright-citizens-brigade-tv-series-1998-2000 | Upright Citizens Brigade (TV Series 1998–2000)
 1649 | 10m | best-of-ed-sullivan-show | Best Of Ed Sullivan Show
 [SERIES] 1594 | 1h14 | a-portion-of-jethro-1993-uk-vhs | A Portion Of Jethro (1993 UK VHS)
+1581 | 13m | youtube--B7BWLi5xH4 | My experience on Tosh.0
 [LONG] 1580 | 6h11 | mst-3-k-finale-sci-fi | Mystery Science Theater 3000 (MST3K) Finale on Sci-Fi channel VHS tape
 1579 | 2h10 | mst3k521santaclausifc | MST3K (521) Santa Claus (IFC)
 [JUNK] 1557 | 18m | capture-a-311 | Comedy Central commercials, 10/18/2006
@@ -96,6 +101,7 @@
 [SERIES,LONG] 1440 | 7h50 | exit_57 | Exit 57 (1995) [Complete Series + Extras]
 [LONG] 1421 | 6h05 | 6-hours-of-mst-3-k-from-old-ebay-tape | 6 Hours Of MST3K (from Old Ebay Tape)
 1410 | 57m | ManosReeditComplete | Manos: The Hands of Fate Re-edit
+1389 | 31m | the-sketch-show-s1-e3 | The Sketch Show - Series 1 - Episode 3 (2001)
 1377 | 2h15 | vhs-fb-market-box-1-tape-38-in-living-color-broadcast-premiere-april-15-1990-wit | VHS FB Market Box 1 Tape 38 In Living Color Broadcast Premiere April 15 1990 With Commerci
 1366 | 1h19 | 07232003-phoenix-tv-excerpts | Selected Phoenix Area Television Recordings (July 23, 2003)
 1358 | 58m | the-best-of-tumbleweed-theater-riders-in-the-sky | The Best of Tumbleweed Theater (Riders In The Sky) (VHS)
@@ -143,6 +149,7 @@
 [LONG] 1008 | 3h39 | AlmostLiveS12 | Almost Live! Season 12
 1007 | 1h59 | 11372691 | MST3K-Broadcast Editions: 113-The Black Scorpion 07/26/1991
 [LONG] 1007 | 6h07 | buzzr_mst3k_retrotv_2016 | Some Buzzr, then MST3K on RetroTV (WROB-LD, 2016-17 WOC)
+[SERIES,LONG] 1005 | 5h48 | tape-1_202304 | MST3K broadcast episode collection - Tape 1
 1002 | 2h02 | 401-6-6-92 | MST3K-Broadcast Editions: 401-Space Travelers 6/06/1992
 1002 | 1h09 | BillCosby49WilliamH.CosbyJr.1987 | Bill Cosby - 49
 999 | 2h15 | mst3k314mightyjackifc | MST3K (314) Mighty Jack (IFC)
@@ -166,6 +173,7 @@
 885 | 2h33 | AlmostLiveS10 | Almost Live! Season 10
 879 | 1h00 | comedy-central-tape-nov-19-1997 | Comedy Central WOC VHS Recording (November 19, 1997)
 [LONG] 875 | 6h05 | AlmostLiveS14 | Almost Live! Season 14
+[SERIES,LONG] 871 | 6h09 | tape-33 | MST3K broadcast episode collection - Tape 33
 864 | 2h12 | AlmostLiveS9 | Almost Live! Season 9
 [SERIES] 845 | 51m | an-audience-with-billy-connolly-2002-uk-vhs | An Audience With Billy Connolly (2002 UK VHS)
 833 | 2h15 | mst3k305strandedinspaceifc | MST3K (305) Stranded in Space (IFC)
@@ -228,6 +236,7 @@
 582 | 29m | Bob.Hope.Dont.Shoot | Bob Hope - Don't Shoot, It's Only Me
 579 | 58m | 2025-08-09-09-23-50 | 1984 An Evening at the Improv Stand Up Comedy VHS Jerry Seinfeld Michael Keaton Howie Mand
 [SERIES] 577 | 1h10 | cool-head-1991-uk-vhs | Cool Head (1991 UK VHS)
+[SERIES,LONG] 576 | 6h02 | tape-18 | MST3K broadcast episode collection - Tape 18
 [LONG] 573 | 4h27 | the-kevin-bishop-show-s1-2 | The Kevin Bishop Show
 [SERIES] 572 | 1h24 | the-car-talk-video-1998-vhs | The Car Talk Video [1998 VHS]
 [LONG] 557 | 4h12 | sctv-3 | SCTV 3 (VHS)
@@ -235,6 +244,7 @@
 552 | 1h41 | vintage_vhs_dean_martin_celebrity_roasts | [Vintage VHS] The Dean Martin Celebrity Roasts: Dean Martin
 [SERIES] 548 | 1h13 | a-farties-guide-to-the-man-from-auntie-1991-uk-vhs | A Fartie's Guide To The Man From Auntie (1991 UK VHS)
 [SERIES] 547 | 1h12 | an-audience-with-jimmy-tarbuck-1996-uk-vhs | An Audience With Jimmy Tarbuck (1996 UK VHS)
+[SERIES,LONG] 547 | 8h00 | tape-30 | MST3K broadcast episode collection - Tape 30
 [JUNK,SERIES,LONG] 545 | 8h30 | dvd-6850-disc-4-of-4-playboy-after-dark-1969-10-23 | DVD-6850 - Disc 4 of 4 - Playboy After Dark - October 23, 1969
 544 | 1h32 | izzy-moe-1985 | VHS Tape: Izzy & Moe (CBS-TV Movie, 1985)
 544 | 39m | uncommon-ephemera-cassette-legwork-an-introduction-to-fitness-walking-for-patients-with-osteoporosis | Cassette: "LegWork: An Introduction to Fitness Walking for Patients With Osteoporosis Afte
@@ -243,9 +253,11 @@
 533 | 1h29 | stand-up-john-leguizamo-20040514-freak-1998 | Stand Up John Leguizamo 20040514 Freak (1998) Original Music TV Broadcast
 [JUNK] 532 | 11m | capture-a-658 | Comedy Central commercials, January 1997 part 3
 [JUNK] 529 | 28m | blood-song_202007 | The Video Nasty Project: Blood Song
+[SERIES,LONG] 526 | 6h08 | tape-4_202304 | MST3K broadcast episode collection - Tape 4
 522 | 42m | tonightlive-with-steve-vizard-19910211 | Tonight Live with Steve Vizard (11/02/1991)
 [LONG] 522 | 3h20 | you-wrote-it-you-watch-it | MTV's You Wrote It, You Watch It (1993)
 [SERIES] 516 | 1h31 | an-audience-with-elton-john-1997-uk-vhs | An Audience With Elton John (1997 UK VHS)
+[SERIES,LONG] 515 | 6h05 | tape-26 | MST3K broadcast episode collection - Tape 26
 515 | 1h00 | youtube-EaQJzTWt5VI | The DOWNFALL of Drawn Together: The Most OFFENSIVE Cartoon Ever Made
 [LONG] 509 | 3h06 | 1972.09.20-dick-cavett-show-with-jim-croce-1973-one-of-a-kind-with-jim-croce-198 | 1972.09.20 - Dick Cavett Show with Jim Croce - 1973 - One of a Kind with Jim Croce - 1984.
 504 | 42m | yo-yo-tricks-an-instructional-video | Yo Yo Tricks: An Instructional Video
@@ -261,8 +273,10 @@
 479 | 29m | johnny-b.-on-the-loose-june-25-1991-convert-video-online.com | Johnny B. On The Loose (June 25, 1991)
 475 | 1h57 | Online-Nation-2007-FULL-EPISODES-plus-bonus-TheCW-Network | Online Nation (2007) FULL EPISODES (plus bonus) - The CW Network
 [SERIES] 469 | 1h13 | lenny-henry-live-and-loud-1994-1994-uk-vhs | Lenny Henry Live And Loud 1994 (1994 UK VHS)
+[SERIES,LONG] 467 | 6h12 | tape-3_202304 | MST3K broadcast episode collection - Tape 3
 467 | 59m | the-n.-y.-friars-club-roast-of-jerry-stiller-october-27th-1999-woc | The N. Y. Friars Club Roast Of Jerry Stiller (1999) WOC
 465 | 2h21 | mst3k102aztecmummyifc | MST3K (102) The Robot Vs. The Aztec Mummy (IFC)
+[SERIES,LONG] 465 | 6h02 | tape-17 | MST3K broadcast episode collection - Tape 17
 [SERIES] 465 | 1h28 | untitled-mad-tv-woodstock-99-misc-june-1999-ia-copy | FOX Woodstock 1999
 458 | 1h01 | 1997-02-01-mad-tv | Mad TV | February 1, 1997
 457 | 2h02 | the-brain-1969-comedy-central-broadcast-march-1996 | The Brain ( 1969) Comedy Central Broadcast March 1996
@@ -271,11 +285,15 @@
 440 | 2h01 | 604-11-24-94-10pm | MST3K-Turkey Day '94 #14: 604-Zombie Nightmare (10pm)
 438 | 2h02 | 804-2-22-97 | MST3K-Broadcast Editions: 804-Deadly Mantis 2/22/1997
 435 | 2h55 | 20250629_20250629_2122 | MTV (January 29&30, 1994) B&B Videos and The State
+431 | 1h36 | episode-1-gamera-vs-viras | MSTvG2 001: "Gamera Vs. Viras"
 [SERIES] 430 | 1h03 | jimmy-jones-barefaced-cheeks-1994-uk-vhs | Jimmy Jones Barefaced Cheeks (1994 UK VHS)
 [SERIES] 418 | 10m | 90stvintros_united_states_comedy_central | 90s TV Show Intro Collection: United States, Comedy Central
+[LONG] 415 | 3h50 | 1986.07.00-wtxf-best-of-gleason-wphl-wgbs-nickelodeon-random-cartoons-an | July 1987 - WTXF - Best of Gleason - WPHL WGBS Nickelodeon - Random Cartoons and Shows
 [LONG] 414 | 5h00 | 2001.08.00-comedy-central-kevin-smith-wtxf-news-techtv-techlive-screen-savers-misc. | 2001.08.00 - Comedy Central - Kevin Smith - WTXF - News - TechTV - TechLive, Screen Savers
 [SERIES] 414 | 58m | cool-it-with-phil-cool-1986-uk-vhs | Cool It With Phil Cool (1986 UK VHS)
 412 | 40m | colgate-comedy-hour-donald-1952 | Colgate Comedy Hour with Donald O'Connor (1952)
+[SERIES,LONG] 412 | 6h09 | tape-2_202304 | MST3K broadcast episode collection - Tape 2
+[SERIES,LONG] 412 | 7h29 | tape-37 | MST3K broadcast episode collection - Tape 37
 405 | 39m | quatsch-comedy-club-das-beste-aus-drei-jahren-1999 | Quatsch Comedy Club - Das Beste aus drei Jahren (1999)
 [SERIES] 400 | 1h12 | joe-pasquale-twin-squeaks-1997-uk-vhs | Joe Pasquale Twin Squeaks (1997 UK VHS)
 [SERIES] 393 | 52m | an-audience-with-victoria-wood-1994-uk-vhs | An Audience With Victoria Wood (1994 UK VHS)
@@ -294,15 +312,19 @@
 354 | 56m | vintage-vhs-louie-anderson-mom-louies-looking-at-me-again | [Vintage VHS] Louie Anderson: MOM! Louie's Looking At Me Again!
 [SERIES] 352 | 1h00 | frank-carson-live-1993-uk-vhs | Frank Carson Live (1993 UK VHS)
 [SERIES] 352 | 1h02 | sean-hughes-live-and-seriously-funny-1992-uk-vhs | Sean Hughes Live And Seriously Funny (1992 UK VHS)
+[SERIES,LONG] 351 | 6h12 | tape-23-new | MST3K broadcast episode collection - Tape 23
 349 | 2h02 | 905-5-9-98 | MST3K-Broadcast Editions: 905-The Deadly Bees 5/9/1998
 348 | 2h06 | 20240913_20240913_0154 | Comedy Central (June 10, 2005) Stand Up Showdown Finals, Rocky La Porte, Dane Cook, Lisa L
 [LONG] 338 | 5h25 | drawn-together-s-02-e-15 | Drawn Together Season 2 German English
 [SERIES] 338 | 1h10 | harry-enfield-undressed-1997-uk-vhs | Harry Enfield Undressed (1997 UK VHS)
+[SERIES,LONG] 337 | 6h11 | tape-20_202307 | MST3K broadcast episode collection - Tape 20
 [SERIES] 332 | 6m | opening-to-mystery-science-theater-3000-reptilicus-2017-vhs-by-shout-factory-hq-video | Opening To Mystery Science Theater 3000 Reptilicus 2017 VHS By Shout Factory HQ Video
+[SERIES,LONG] 330 | 6h13 | tape-27 | MST3K broadcast episode collection - Tape 27
 330 | 1h01 | vintage-vhs-second-city-comedy-special | [Vintage VHS] Second City Comedy Special
 328 | 27m | martin-mull-presents-the-history-of-white-people-in-america-white-crime-1986 | Martin Mull Presents: The History Of White People In America- White Crime (1986)
 326 | 50m | anightatthefestivalclub-2010 | A Night At The Festival Club - Melbourne International Comedy Festival (2010)
 323 | 2h00 | 201-4-6-91 | MST3K-Broadcast Editions: 201-RXM 4/6/1991
+322 | 2h05 | mst-3k-broadcast-editions-bride-of-the-monster | Mst3k: Broadcast Editions - 423 - Bride of the Monster - 1/23/92 (7 PM)
 [LONG] 320 | 3h27 | mst-3k-broadcast-editions-marathon | Mst3k: Broadcast Editions marathon - This is Mst3k, 202 (partial) & 201 (91-92)
 [SERIES] 317 | 56m | ned-kelly-red-raw-and-blue-1992-uk-vhs | Ned Kelly Red Raw And Blue (1992 UK VHS)
 [LONG] 312 | 5h19 | comedy-central-short-attention-span-theatre-mtv-summer-1993-joan-rivers-show-jul | Comedy Central Short Attention Span Theatre ~ MTV ( Summer 1993) ~ Joan Rivers Show ( July
@@ -310,6 +332,7 @@
 [LONG] 311 | 5h01 | drawn-together-s-03-e-02 | Drawn Together Season 3 German English
 310 | 2h41 | cabeuaas_000188 | The State and Soul of Jamaica (Exhibit and Lecture), Sylvia Wynter
 [SERIES] 309 | 1h14 | phil-cool-cool-n-hot-1989-uk-vhs | Phil Cool Cool N Hot (1989 UK VHS)
+[SERIES,LONG] 309 | 6h04 | tape-12_202305 | MST3K broadcast episode collection - Tape 12
 308 | 59m | red-skelton-more-funny-faces | Red Skelton More Funny Faces (VHS)
 307 | 5m | copy_BBBAB793-1281-463C-9608-1C7C3985A99A | Saturday Night Live - Pinky Ringery (1992)
 [SERIES] 305 | 1h19 | live-and-rampant-les-patterson-has-a-stand-up-1996-uk-vhs | Live And Rampant Les Patterson Has A Stand Up (1996 UK VHS)
@@ -318,6 +341,7 @@
 [SERIES] 303 | 12m | yt-1z.net-opening-to-mystery-science-theater-3000-the-movie-1996-demo-vhs-mcauniversal-home-video | Opening to Mystery Science Theater 3000: The Movie 1996 Demo VHS [MCA/Universal Home Video
 302 | 19m | anything-for-laughs-special-1990-most | Anything For Laughs special (1990, most)
 302 | 1h00 | will-the-real-shotgun-red-please-stand-up-1991 | Will The Real Shotgun Red Please Stand Up (1991)
+[SERIES,LONG] 298 | 6h06 | tape-34 | MST3K broadcast episode collection - Tape 34
 294 | 2h16 | mst3k207wildrebelsifc | MST3K (207) Wild Rebels (IFC)
 291 | 1h01 | vintage-vhs-the-best-of-the-dean-martin-variety-show-special-edition | [Vintage VHS] The Best of the Dean Martin Variety Show: Special Edition
 290 | 38m | vhs-historyofthestatecollege | History Of The State College ( VHS Tape From Coleman Museum, Digitized 8 23 12)
@@ -327,29 +351,37 @@
 [LONG] 280 | 5h56 | 1984.08.23-wgn-9-episodes-of-rowan-martins-laugh-in-3-episodes-of-inn | 1984.08.23 - WGN - 9 Episodes of Rowan & Martin's Laugh-In, 3 Episodes of INN
 [SERIES] 279 | 2h59 | dvd-6837-bing-crosby-george-burns-jack-benny-1970-04-01 | DVD-6837 - Bing Crosby - George Burns - Jack Benny - April 1, 1970
 277 | 1h59 | 1991-02-xx-mst-3-k-213-woc_202506 | Mystery Science Theater 3000 #213 (Godzilla vs. the Sea Monster) WOC (Feb 1991)
+[SERIES,LONG] 277 | 6h04 | tape-8_202304 | MST3K broadcast episode collection - Tape 8
 [SERIES] 276 | 2h51 | dvd-6572-musical-comedy-tonight | DVD-6572 - Musical Comedy Tonight
+[SERIES,LONG] 274 | 5h29 | tape-36 | MST3K broadcast episode collection - Tape 36
 [LONG] 271 | 4h08 | 20240818_20240818_1440 | Dark Skies Sightings Mad TV SNL April 20 1886
 270 | 51m | vintage-vhs-red-skelton-a-royal-command-performance | [Vintage VHS] Red Skelton: A Royal Command Performance
 268 | 1h14 | michael-mittermeier-zapped-ein-tv-junkie-dreht-durch-1999 | Michael Mittermeier - Zapped! Ein TV Junkie dreht durch (1999)
 [LONG] 268 | 34h52 | pythonathon | Pythonathon
+267 | 2h01 | mst-3k-broadcast-editons-the-beast-of-yucca-flats | Mst3k: Broadcast Editions - 621 - The Beast of Yucca Flats - 1/22/95 (10 AM)
 265 | 30m | win-ben-steins-money-march-1999-with-ads | Win Ben Stein's Money March 30th, 1999
 263 | 2h15 | mst3k604zombienightmareifc | MST3K (604) Zombie Nightmare (IFC)
 261 | 19m | gong-show-last-show-1978 | Gong Show - The Last Show 1978 D.D.Teoli Jr. A.C.
 259 | 29m | AH-stand_up_humboldt_80s_night_club_triangle | Stand Up In Humboldt: Club Triangle 80's Night
+[SERIES,LONG] 259 | 6h04 | tape-9_202304 | MST3K broadcast episode collection - Tape 9
 [SERIES] 257 | 1h40 | cool-it-too-with-phil-cool-1988-uk-vhs | Cool It Too With Phil Cool (1988 UK VHS)
 [SERIES] 256 | 1h07 | the-crazy-world-of-joe-pasquale-live-1998-uk-vhs | The Crazy World Of Joe Pasquale Live (1998 UK VHS)
 [SERIES] 256 | 1h04 | vintage-vhs-the-best-of-the-dean-martin-variety-show-volume-4 | [Vintage VHS] The Best of the Dean Martin Variety Show (Volume 4)
 255 | 2h03 | 1978.01.27-donnie-marie-1978.09.29-donnie-marie-lts-lot | 1978.01.27 - Donnie & Marie - 1978.09.29 - Donnie & Marie [LTS Lot]
 252 | 1h28 | danny-marona-2 | Danny Marona The Entertainer!
+[SERIES,LONG] 252 | 5h26 | tape-16 | MST3K broadcast episode collection - Tape 16
 [SERIES,LONG] 251 | 12h40 | attentionscum | Attention Scum (DVD)
 248 | 1h28 | ed-sullivan-all-star-comedy-special-1995 | Ed Sullivan All Star Comedy Special - Mary Tyler Moore
 [SERIES] 248 | 1h22 | freddie-starr-live-1999-uk-vhs | Freddie Starr Live (1999 UK VHS)
 243 | 1h19 | youtube-4HZXGdTPzEw | 4 Episodes Of Trigger Happy TV Rare U.S. Version On Comedy Central
 241 | 2h11 | 423-1-23-93 | MST3K-Broadcast Editions: 423-Bride of the Monster 1/23/1993
 241 | 7m | stltvmo-Helium_Comedy_Club_February_Events | Helium Comedy Club February Events
+[SERIES,LONG] 239 | 6h02 | tape-31 | MST3K broadcast episode collection - Tape 31
 [SERIES] 238 | 1h35 | dvd-6730-the-best-of-sullivan-1968-09-29 | DVD-6730 - The Best of Sullivan - September 29, 1968
 [SERIES] 237 | 1h37 | dvd-6728-chris-elliott | DVD-6728 - Chris Elliott
+[SERIES,LONG] 237 | 6h05 | tape-13_202305 | MST3K broadcast episode collection - Tape 13
 236 | 19m | 1996.00.00-mtv-squirt-tv-with-kids-in-the-hall-discussing-brain-candy-the-kostars | 1996 - MTV Squirt TV with Kids In The Hall's Scott Thompson & Kevin McDonald Discussing Br
+[LONG] 235 | 4h05 | snl-10.17.1987-steve-martin-sting-10.24.1987-sean-penn-ll-cool-j-police-squad-woc_202503 | SNL 10.17.1987 Steve Martin Sting 10.24.1987 Sean Penn LL Cool J Police Squad WOC
 [SERIES,LONG] 234 | 5h59 | red-skelton-vhs | Red Skelton 6-Hour VHS 1990s VHS (DEC Corp) 720p60
 233 | 2h00 | 107-6-14-91 | MST3K-Broadcast Editions:107-Robot Monster 6/14/1991
 [LONG] 232 | 6h00 | miss-fitness-92-george-carlin-hbo-1992 | Miss Fitness 92 George Carlin HBO 1992
@@ -360,33 +392,51 @@
 [LONG] 228 | 5h15 | 2001-nbc-com-shwtme | Tape 01 - 2001 [SNL, Comedy Central, Showtime]
 228 | 1h04 | george-carlin-back-in-town-1996-hbo-comedy-hour-full-live-classic-stand-up-routine-special | George Carlin Back In Town 1996 HBO Comedy Hour Full LIVE Classic Stand Up Routine Special
 [SERIES] 227 | 8m | mst3k-ktma-intro-k03-star-force-fugitive-alien-ii-segments-1988 | MST3K KTMA Intro HQ K03 Star Force Fugitive Alien II Host Segments 1988
+226 | 2h23 | mst-3k-broadcast-editions-gamera-vs-guiron-turkey-day | Mst 3k Broadcast Editions Gamera Vs Guiron ( Turkey Day)
 [SERIES] 225 | 58m | jim-davidson-and-the-boys-live-1996-uk-vhs | Jim Davidson And ''The Boys'' Live (1996 UK VHS)
 [LONG] 225 | 3h53 | russell-brands-ponderland-childhood | Russell Brand's Ponderland
+224 | 1h42 | mst-3-k-k-03-star-force-found-episode | MST3K K03 found episode
+[SERIES,LONG] 224 | 6h06 | tape-10_202304 | MST3K broadcast episode collection - Tape 10
 [SERIES] 223 | 57m | jim-bowen-live-1993-uk-vhs | Jim Bowen Live (1993 UK VHS)
 [SERIES] 223 | 1h10 | jimmy-jones-twice-as-outragous-1991-uk-vhs | Jimmy Jones Twice As Outragous (1991 UK VHS)
 [LONG] 223 | 6h10 | wtbs-gilda-cbs-rosie-hbo-great-american-dream-machine-lovesick-wgn | 1984 - WTBS - Gilda - CBS - Rosie - HBO - Great American Dream Machine, Lovesick - WGNT - 
 222 | 5m | the-tonight-show-starring-johnny-carson-25th-anniversary-special-october-1-1987 | The Tonight Show Starring Johnny Carson 25th Anniversary Special October 1, 1987 (Brief Ex
 222 | 1h21 | vintage-vhs-whoopi-goldberg | [Vintage VHS] Whoopi Goldberg
 221 | 57m | 2004-mst-3-k-channel-flipz | 1999 MST3K Channel Flipz
+[SERIES,LONG] 220 | 6h02 | tape-14_202305 | MST3K broadcast episode collection - Tape 14
 219 | 2h04 | frank-leaves-for-the-orient-s-01-e-03-ed | Frank Leaves For The Orient
+[SERIES,LONG] 218 | 7h41 | tape-35new | MST3K broadcast episode collection - Tape 35
 216 | 2h08 | 303_20241225 | MST3K-Broadcast Editions: 303-Pod People 8/25/1995
+[SERIES,LONG] 215 | 6h03 | tape-7_202304 | MST3K broadcast episode collection - Tape 7
+213 | 2h00 | mst-3k-broadcast-editions-godzilla-vs-the-sea-monster | Mst3k: Broadcast Editions - 213 - Godzilla vs the Sea Monster - 11/28/91 (TD 91, 6 PM)
+[SERIES,LONG] 213 | 6h11 | tape-11_202304 | MST3K broadcast episode collection - Tape 11
 [SERIES] 212 | 1h10 | joe-pasquale-live-and-squeaky-2005-uk-dvd | Joe Pasquale Live And Squeaky (2005 UK DVD)
 212 | 1h10 | santabunny | Santa Clause & The Ice Cream Bunny (1972) [Both Versions]
 211 | 2h03 | 1978.12.08-wthr-donny-marie-rte-2-donnie-marie-1996.11.07-kiro- | 1978.12.08 - WTHR - Donny & Marie - RTE 2 - Donnie & Marie - 1996.11.07 - KIRO - News - Cr
 211 | 1h18 | vintage-vhs-the-dean-martin-celebrity-roasts-bob-hope--ronald-reagan | [Vintage VHS] The Dean Martin Celebrity Roasts: Bob Hope & Ronald Reagan
+210 | 1h40 | 1.-mst-3-k-gamara | MST3K: GAMERA VS. GUIRON (Improved quality) {Vintage VHS Home-Recording}
+[SERIES,LONG] 210 | 6h06 | tape-24 | MST3K broadcast episode collection - Tape 24
 209 | 1h35 | 1997-09-25-nbc | ER | WSAV 11pm News | Tonight Show | September 25, 1997
 208 | 1h00 | Steve_Vai_Appearance_on_Tonight_Show_1992-08-06 | Steve Vai Appearance on Tonight Show 1992 08 06
+[SERIES,LONG] 208 | 6h06 | tape-19_202307 | MST3K broadcast episode collection - Tape 19
+[SERIES,LONG] 208 | 6h03 | tape-22 | MST3K broadcast episode collection - Tape 22
 208 | 59m | yakov-i-bet-you-never-looked-at-it-that-way | Yakov I Bet You Never Looked At It That Way VHS Rip
 207 | 1h59 | 1991-02-xx-mst-3-k-213-woc | Mystery Science Theater 3000 #213 WOC (Feb. 1991)
 [LONG] 207 | 6h42 | south-park_202610 | 6 Hours Comedy Central, WWE, Monday Night Nitro, WWF, Wood TV 8, FOX 17 Grand Rapids, Hist
+[SERIES,LONG] 206 | 6h03 | tape-25 | MST3K broadcast episode collection - Tape 25
 204 | 27m | peacechild_202003 | Peace Child: The Classic True Missionary Drama In Living Color
+[SERIES,LONG] 204 | 6h08 | tape-6_202304 | MST3K broadcast episode collection - Tape 6
 201 | 1h13 | lee-hurst-1998-live-at-the-backyard-comedy-club | Lee Hurst 1998 Live At The Backyard Comedy Club
+[SERIES,LONG] 201 | 6h03 | tape-28 | MST3K broadcast episode collection - Tape 28
 [SERIES] 198 | 2h02 | mitchell-on-wgn | WGN Presents - "Mitchell" (Complete Broadcast, 10/20/1984) 📺 🧤
 [SERIES] 196 | 1h17 | a13.Diabolik.Vol39.Shout.DVDrip.TheLastDance | MST3K - The Last Dance Raw
+196 | 2h06 | mst-3k-broadcast-editions-the-magic-sword | Mst3k: Broadcast Editions - 411 - The Magic Sword - 11/14/92 (10 AM)
 196 | 1h54 | youtube-2V910s3TJt0 | TRAPPIN IN ＪＡＰＡＮ [Collector's Edition 0] Live | ＰＨＯＮＫ ＦＲＩＤＡＹ 009 [HD Encore]
 [SERIES] 194 | 9m | opening-to-south-park-volume-1-1998-vhs | Opening to South Park: Volume 1 1998 VHS
 193 | 1h23 | chappelle2004 | Comedy Central (2004) - Best of Chappelle's Show (rerip))
+[SERIES,LONG] 193 | 6h00 | tape-21_202307 | MST3K broadcast episode collection - Tape 21
 193 | 1h06 | the-films-of-joel-and-ethan-coen | Videos of Bennett Media
+[SERIES,LONG] 192 | 6h11 | tape-5_202304 | MST3K broadcast episode collection - Tape 5
 192 | 1h40 | vintage-vhs-the-dean-martin-celebrity-roasts-jimmy-stewart | [Vintage VHS] The Dean Martin Celebrity Roasts: Jimmy Stewart
 [SERIES] 190 | 1h28 | francie-and-josie-live-from-the-kings-theatre-glasgow-1989-uk-vhs | Francie And Josie Live From The Kings Theatre Glasgow (1989 UK VHS)
 190 | 1h06 | mark-lamarr-live | Mark Lamarr Uncensored & Live (1997)
@@ -396,6 +446,7 @@
 [LONG] 186 | 6h10 | 1996-11-11-wkyc-cleveland | WKYC 6pm News | NBC Nightly News | Hard Copy | Entertainment Tonight | Jeff Foxworthy Show
 183 | 21m | youtube-I-9paIggCDg | Woke Comedy Club BANS Kurt Metzger & 3 More Comedians!
 [LONG] 182 | 6h11 | shorts-tape-1 | Mst3k shorts tape collection (through personal broadcast recordings)
+[SERIES,LONG] 181 | 5h56 | tape-29 | MST3K broadcast episode collection - Tape 29
 180 | 52m | standupconfidential | Jerry Seinfeld's Stand Up Confidential (1987)
 179 | 40m | strange-wilderness | Peter Gaulke's Strange Wilderness - TV Show
 178 | 26m | StandUpKids2018 | Stand Up Kids Awards 2018
@@ -404,23 +455,28 @@
 176 | 1h02 | 1979.05.23-wkrc-the-3rd-barry-manilow-special-with-guest-john-denver-abc-ne | 1979.05.23 - WKRC - The 3rd Barry Manilow Special with guest John Denver, ABC News Brief
 [LONG] 175 | 4h59 | 1993-1995-comedy-central-mixtape | 1993 1995 Comedy Central Mixtape
 175 | 22m | bob-and-margaret-s-02-e-03-the-trouble-with-mummy-1999 | Bob And Margaret: The Trouble With Mummy
+[SERIES,LONG] 175 | 6h02 | tape-15_202305 | MST3K broadcast episode collection - Tape 15
 174 | 8m | viacomcbs_protest_broadcast | ViacomCBS 'I Can't Breathe' 2020 Anti-Racism Protest Broadcast
 169 | 15m | sketch-comedy-tv-show-1-mpeg-0-2-092819 | Sketch Comedy TV Show starring Little People # 1
 169 | 1h55 | vintage-vhs-the-funny-world-of-red-skelton-the-career-of-a-comedy-legend | [Vintage VHS] The Funny World of Red Skelton, The Career of a Comedy Legend
 168 | 1h45 | early-beatles-gold | Early Beatles Gold
 [LONG] 166 | 7h08 | shorts-tape-2 | Mst3k shorts tape collection 2 (through personal broadcast recordings, two tape combinatio
+[SERIES,LONG] 166 | 6h02 | tape-32 | MST3K broadcast episode collection - Tape 32
 [SERIES] 165 | 8m | opening-to-south-park-volume-2-1998-vhs | Opening to South Park: Volume 2 1998 VHS
 165 | 13m | stltvmo-Comedienne_Jill_Maragos | Comedienne Jill Maragos
 [LONG] 165 | 5h47 | you-cant-do-that-on-television-1979-season-02 | You Can't Do That On Television [1979] Season 02
 [LONG] 163 | 4h01 | 2024-09-15-10-38-21 | Karate Kid (Scribbled Out)
 162 | 2h15 | mst3k310fugitivealienifc | MST3K (310) Fugitive Alien (IFC)
+[LONG] 162 | 3h35 | sfcn-episode-1 | SFCN Episode 1
 162 | 4m | vhs_Chumbawamba_Tonight_Show_w-_David_Letterman | Chumbawamba Tonight Show w d Letterman
 [SERIES] 161 | 1h11 | bob-monkhouse-exposes-himself-1994-uk-vhs | Bob Monkhouse Exposes Himself (1994 UK VHS)
 160 | 57m | best-of-red-skelton-3 | Best Of Red Skelton 3
 160 | 44m | whose-line-s-3-fyc-vhs | Whose Line S3 FYC VHS
 [SERIES] 159 | 2h54 | dvd-6906-the-red-skelton-hour-1962-12-11 | DVD-6906 - The Red Skelton Hour - December 11, 1962
+159 | 2h09 | mst-3k-broadcast-editions-swamp-diamonds | Mst3k: Broadcast Editions - 503 - Swamp Diamonds - 8/1/93 (10 AM)
 158 | 53m | jack-dee-live-at-the-bohemia-club-london-christmas-1992-channel-4-full-show-hd. | Jack Dee Live At The Bohemia Club, London, Christmas 1992 Channel 4 Full Show HD.
 158 | 29m | kith1991hbobestof | The Best of Kids in the Hall (Part 1) - 1992 VHS HBO Broadcast
+[SERIES] 155 | 2h09 | the-hollow-men-episode-01 | The Hollow Men (2005) Complete Series
 [SERIES] 154 | 1h18 | snl-will-ferrell-2 | Saturday Night Live: The Best of Will Ferrell – Volume 2
 [SERIES] 153 | 58m | vintage-vhs-red-skelton-classic-comedy-from-americas-1-funnyman-vol-2 | [Vintage VHS] Red Skelton: Classic Comedy from America's #1 Funnyman Vol 2.
 152 | 2h07 | 1978.12.14-wnbc-a-holiday-tribute-to-the-radio-city-music-hall-rockettes-ne | 1978.12.14 - WNBC - A Holiday Tribute to the Radio City Music Hall Rockettes, NewsCenter 4
@@ -428,6 +484,8 @@
 [LONG] 148 | 5h20 | 1986.05.12-wics-nbc-60th-anniversary-celebration-1986.09.25-johnny-carso | 1986.05.12 - WICS - NBC 60th Anniversary Celebration - 1986.09.25 - Johnny Carson 24th Ann
 [SERIES] 148 | 1h26 | dave-allen-on-life-1990 | Dave Allen On Life (1990, VHS)
 148 | 4m | los-nones-gong-show-ay-jalisco-no-te-rajes | Los Nones - Gong Show ¡Ay, Jalisco, No Te Rajes! D.D.Teoli Jr. A.C.
+147 | 1h59 | mst-3k-broadcast-editions-hercules-unchained | Mst3k: Broadcast Editions - 408 - Hercules Unchained - 8/1/92 (10 AM)
+147 | 2h00 | mst-3k-broadcast-editions-the-indestructable-man | Mst3k: Broadcast Editions - 409 - The Indestructable Man - 8/15/92 (10 AM)
 [LONG] 146 | 3h21 | jon-mulrooney-full | Rascals Comedy Hour 1986
 143 | 1h15 | david-baddiel-live-the-too-much-information-tour | David Baddiel Live The Too Much Information Tour (1998)
 142 | 2h03 | vhs-tape-9 | VHS Tape # 9
@@ -435,9 +493,12 @@
 137 | 2h12 | ywca-seniors-golden-age-of-variety-show-2006 | YWCA Seniors Golden Age Of Variety Show 2006 VHS
 135 | 19m | IGM163InternetIphone | I've Got Munchies- Takes A Bite Out Of Stuffed Strawberries
 [SERIES] 133 | 1h55 | 1988-the-smothers-brothers-comedy-hour-20th-reunion-wsee-erie-woc-h-264-480p | 1988 The Smothers Brothers Comedy Hour 20th Reunion (WSEE Erie) WOC
+133 | 2h52 | mst-3k-broadcast-editions-the-killer-shrews-and-city-limits | Mst3k: Broadcast Editions - 407 - The Killer Shrews - 7/25/92 (10 AM) + a bonus half episo
 130 | 59m | vintage-vhs-red-skelton-king-of-laughter | [Vintage VHS] Red Skelton: King of Laughter
 129 | 1h33 | nl-0002-e-carol-burnett-show-a-reunion-ia-copy | NL 0002E (Carol Burnett Show, A Reunion)
 128 | 48m | its-ulrika-25th-august-1997 | It's Ulrika ( 25th August 1997)
+[JUNK] 124 | 30m | 890627b-leno-commercials | June 27, 1989 part 2: Jay Leno on the Tonight Show, Neville Brothers, Cathy Ladman
+[SERIES] 124 | 2h28 | dvd-6604-johnny-mathis-the-dean-martin-show-1973-02-15 | DVD-6604 - Johnny Mathis - The Dean Martin Show - February 15, 1973
 123 | 1h45 | auf-der-sonnenseite-des-lebens-1992-eric-idle-vhs-film-deutsch | Auf Der Sonnenseite Des Lebens 1992 Eric Idle VHS Film Deutsch
 [LONG] 123 | 6h21 | white-stripe | 6 Hours WWE Comedy Central MTV,UPN,Wood TV 8 Weather,News Channel 13 Grand Rapids,Ren and 
 122 | 59m | 20250323_20250323_1853 | Laugh In (Janueaey 25, 1971) Guest Andy Griffith And Wilt Chamberlin ~ ( October 21, 1969)
@@ -463,6 +524,7 @@
 106 | 2h52 | hbo-madonna-girlie-show-november-20-1993-nbc-the-tonight-show-with-jay-leno-may-1993 | ARCHIVE - #35 (HBO - Madonna Girlie Show (November 20, 1993) - NBC - The Tonight Show with
 [LONG] 105 | 26h34 | saturday-night-live_202610 | Saturday Night Live Season 1 (1975–76)
 [SERIES] 105 | 55m | vintage-vhs-red-skelton-classic-comedy-from-americas-1-funnyman-vol-1 | [Vintage VHS] Red Skelton: Classic Comedy from America's #1 Funnyman Vol 1.
+104 | 1h56 | mst-3k-broadcast-editions-space-travelers | Mst3k: Broadcast Editions - 401 - Space Travelers - 11/25/92 (Turkey Day 1992, 10 PM)
 103 | 56m | ZippCast-3268868f8d9ef072615 | ZippCast: 3268868f8d9ef072615 - Pop Tarts Comedy Video (1992)
 [LONG] 103 | 4h26 | cabeuaas_000185 | The State and Soul of Jamaica Exhibit, Sylvia Wynter
 102 | 4m | al-palermo-accordion-gong-show | Al Palermo Accordion Lady of Spain Gong Show D.D.Teoli Jr. A.C.
@@ -478,8 +540,10 @@
 [SERIES] 94 | 31m | 1972-monty-pythons-flying-circus-s-3-e-7-salad-days-1987-mtv-720p | 1972 Monty Pythons Flying Circus S3E7 Salad Days (1987 MTV) 720p
 [SERIES,LONG] 94 | 6h46 | ytdown-you-tube-beat-the-geeks-simpsons-geek-2001-media-yh-y-9-cs-10-pq-0-001-720p | Comedy Central Screen-Bugs/TV Airings Collection
 [SERIES] 93 | 57m | an-audience-with-shirley-bassey-1996-uk-vhs | An Audience With Shirley Bassey (1996 UK VHS)
+93 | 2h05 | mst-3k-broadcast-editions-12-to-the-moon | Mst3k: Broadcast Editions - 524 - 12 to the Moon - 2/6/94 (10 AM)
 [LONG] 92 | 9h18 | comedy-central-late-night-block-1997-10 | Comedy Central
 92 | 45m | wjar-10-vhs-nov-1988 | WJAR 10 News + The Tonight Show With Johnny Carson ( November 1988, Incomplete)
+91 | 7m | stanley.-mp4-2011 | STANLEY.MP4 (2011)
 90 | 22m | bob-and-margaret-s-02-e-04-the-fly-on-the-wall-1999 | Bob And Margaret: The Fly On The Wall
 90 | 21m | comedy-club-1987 | Comedy Club - Andrea Michaels, Blake Clark
 87 | 1h00 | Tonight_Show_with_Steve_Vai_and_Other_Guests_1992-08-06 | Tonight Show with Steve Vai and Other Guests 1992 08 06
@@ -487,6 +551,7 @@
 86 | 56m | daves-gone-by-interview-video-10-10-20-tammy-pescatelli-rabbi-sol-solomon | Dave's Gone By Interview video (10/10/20): TAMMY PESCATELLI & Rabbi Sol Solomon
 86 | 47m | daves-gone-by-interview-video-lenny-schultz-rabbi-sol-solomon-11-21-20 | Dave's Gone By Interview video (11/21/20): LENNY SCHULTZ & Rabbi Sol Solomon
 85 | 1h46 | bliptv-20131012-115614-AndrewZarianShow-TheAndrewZarianShowEp127WhereAreYouChristmas121511781 | The Andrew Zarian Show Ep. 127 - Where Are You Christmas 12-15-11
+84 | 31m | EntropyEpisode4 | Entropy Episode 4
 83 | 1h17 | cbs-late-movie-parts-the-clonus-horror | The CBS Late Movie - "Parts: The Clonus Horror" (First 1 Hr. & 15 Min., 4/9/1982)
 82 | 1h00 | youtube-HPftpnnQ4wI | Jack Paar "Smart Television" PBS documentary (2003)
 81 | 1h05 | kanadian-korner-kristmas-1 | Kanadian Korner Kristmas 1
@@ -494,6 +559,7 @@
 [LONG] 80 | 6h10 | lil-bush_202506 | Lil Bush (Almost) Complete Original Broadcast + Misc
 79 | 36m | gallagher-two-real-april-19-1982 | Gallagher Two Real (April 19, 1982)
 78 | 1h05 | cbs-us-open-tennis-championships-1981-wnbc-news-the-tonight-show-with-johnny-carson-partial-1981 | ARCHIVE - #47 (CBS - US Open Tennis Championships (1981) - WNBC - News, The Tonight Show w
+78 | 28m | for-all-practical-purposes-08 | For All Practical Purposes - 08: Stand Up Conic
 78 | 1h31 | the-lawrence-welk-show-christmas-reunion-and-new-years-party-vhs | The Lawrence Welk Show: Christmas Reunion and New Year's Party
 [SERIES] 77 | 8m | 1982-ebony-and-ivory-fridays-music-video-premiere-h-264-480p | 1982 Paul McCartney And Stevie Wonder Ebony And Ivory Fridays Music Video Premiere
 [LONG] 77 | 6h00 | mst-3-k-warrior-of-the-lost-world | MST3K Warrior Of The Lost World
@@ -507,6 +573,7 @@
 72 | 1h04 | kanadian-korner-kristmas-2 | Kanadian Korner Kristmas 2
 71 | 1h20 | tonight-show-w-jay-leno-may-26-1992 | Tonight Show W Jay Leno May 26, 1992
 70 | 25m | 6_20260420_20260420_1751 | The Last Tonight Show Starring Johnny Carson (5.22.1992)
+70 | 15m | apsutn-THE_RIP_OFF_Episode_1-20171015 | THE RIP OFF (Episode 1)
 70 | 2h11 | daves-gone-by-interview-video-03-13-2021-bill-kirchenbauer-rabbi-sol-solomon-dav | Dave's Gone By Interview video (3/13/2021): BILL KIRCHENBAUER & Rabbi Sol Solomon
 70 | 21m | downer-channel | Downer Channel
 68 | 28m | suzanne-westenhoefer-hbo-comedy-special-1994 | Suzanne Westenhoefer HBO Comedy Special (1994)
@@ -521,7 +588,7 @@
 62 | 41m | daves-gone-by-interview-1-15-2022-tom-papa-rabbi-sol-solomon-lefkowitz | Dave's Gone By Interview video (1/15/2022): TOM PAPA & Rabbi Sol Solomon
 [LONG] 62 | 5h53 | mst-3-k-code-name-diamond-head-1996 | MST3K (Kev The Ripper)
 61 | 59m | the-sunday-comics-s-01-e-01-april-28-1991-host-altman-franklin-ajaye | The Sunday Comics S01E01 April 28 1991 Host Altman Franklin Ajaye
-61 | 12m | the-top-10-1980s-sci-fi-tv-series-secret-galaxy-list-show | The Secret Galaxy List Show: The Top 10 1980's Sci-Fi TV Series
+[JUNK] 61 | 12m | the-top-10-1980s-sci-fi-tv-series-secret-galaxy-list-show | The Secret Galaxy List Show: The Top 10 1980's Sci-Fi TV Series
 60 | 4m | pimp-my-stroller-2004-old-rhett-link-sketch | Pimp My Stroller - 2004 (Old Rhett & Link Sketch)
 59 | 57m | the-honeymooners-vcr-game-1986 | The Honeymooners VCR Game ( 1986)
 57 | 1h17 | superstar-20th-special | Superstar (20th Anniversary Special)
@@ -538,6 +605,7 @@
 52 | 49m | 2008.002.091.046 | A-Fest 2000: Pork Filled Players, Part 1
 52 | 41m | 3998-1-stand-up-kids-052022 | Stand Up Kids
 52 | 28m | kids-in-the-hall-1980s-rivoli-1 | The Kids in the Hall 1980s Rivoli 1
+52 | 2h02 | mst-3k-broadcast-editions-santa-claus | Mst3k: Broadcast Editions - 521 - Santa Claus - 12/26/93 (10 AM)
 51 | 4m | Katie_Couric_on_Stand_Up_to_Cancer | Katie Couric on Stand Up to Cancer
 51 | 19m | youtube-Z_nnn_s6yWk | George Carlin - UFOs, aliens, opioids, and alcohol the hidden world of comedy 2004
 50 | 22m | bob-and-margaret-s-04-e-04-the-getaway-2001 | Bob And Margaret: The Getaway
@@ -558,6 +626,7 @@
 44 | 22m | bob-and-margaret-s-04-e-10-mastermind-2001 | Bob And Margaret: Mastermind
 44 | 9m | mulray-19950924-partial | Mulray (partial - 24/09/1994)
 43 | 2h35 | 20241114_20241114_0554 | Mental Health Docs&Comefy (Late February 1991)
+43 | 15m | apsutn-THE_RIP_OFF_Episode_1-20171016 | THE RIP OFF (Episode 1)
 [LONG] 43 | 3h40 | carol-burnett-reunion-93 | Carol Burnett Reunion '93 [VHS]
 43 | 1h38 | channelnine-best-of-the-don-lane-show-II | Channel Nine - "The Very Best of The Don Lane Show II" (20/06/1995)
 43 | 46m | daves-gone-by-interview-video-09-09-2023-jimmytingle-rabbi-sol-solomon-lefkowitz | Dave's Gone By Interview video (9/9/2023): JIMMY TINGLE & Rabbi Sol Solomon

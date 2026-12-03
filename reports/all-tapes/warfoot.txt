@@ -1,4 +1,4 @@
-# Ch 110 War Footage (warfoot): 996 tapes
+# Ch 110 War Footage (warfoot): 1011 tapes
 # [flags] views | length | archive id | title
 13506502 | 37m | Doctorin1946 | Doctor in Industry (Part I)
 1134333 | 36m | TheLastBomb1945 | The Last Bomb
@@ -130,9 +130,10 @@
 19404 | 2h11 | ltmmsnafu | Looney Tunes WW2/Misc. Shorts (Snafu, Mr. Hook, Quick Facts, etc.)
 19239 | 17m | WinningYourWings | Winning Your Wings
 19111 | 16m | NegroCol1944 | Negro Colleges in Wartime
-19085 | 1h48 | ukraine-war-combat-footage | Russo-Ukrainian War Combat Footage Playlist
+[JUNK] 19085 | 1h48 | ukraine-war-combat-footage | Russo-Ukrainian War Combat Footage Playlist
 18781 | 28m | gov.archives.arc.13042 | Aerial Torpedo Attach - High Speed Hig Altitude
 [LONG] 18607 | 28h06 | surrenderofgermanuboats1945 | War Cinema III
+[SERIES,LONG] 18525 | 11h02 | a-biography-of-america | A Biography of America (Original) ★ "Lost" Annenberg Media
 [LONG] 18444 | 15h50 | bbc-the-great-war-full-collection | BBC The Great War Full Collection
 18425 | 26m | WarNeurosesNetleyHospital1917-wellcome | War Neuroses : Netley Hospital,1917
 17552 | 1h14 | youtube-nHI-2XUqxY4 | EUROPA - The Last Battle Part 1
@@ -141,6 +142,7 @@
 17439 | 24m | gov.dod.dimoc.21569 | ASSEMBLING THE DEEP SEA OUTFIT
 [LONG] 17287 | 5h33 | the-seventies | The Seventies
 17281 | 4m | 1967-06-06_Mid-East | Mid-East. Israeli-Egyptian Battle Erupts, 1967/06/06
+[SERIES,LONG] 17223 | 10h48 | american-cinema-06-the-hollywood-style | American Cinema ★ The Complete "Lost" Annenberg Series
 16944 | 39m | TheArmy-NavyScreenMagazine55 | The Army-Navy Screen Magazine 55
 [SERIES] 16936 | 59m | AV_179-THE_WAR_GAME-_THE_REALITY_OF_NUCLEAR_WAR | Alternative Views #179: THE WAR GAME: THE REALITY OF NUCLEAR WAR
 16920 | 49m | sir_no_sir | Sir! No Sir! - The Suppressed Story of the GI Movement to End the War in Vietnam
@@ -263,6 +265,7 @@
 8583 | 41m | 201360_202146_The_Winter_Soldier_Investigation | The Winter Soldier Investigation
 8558 | 2h58 | 01thepacificineruption | CRUSADE IN THE PACIFIC
 [LONG] 8545 | 12h06 | europa-the-last-battle-part-1_202405 | movies EUROPA – The Last Battle ~ The Full Documentary (2017)
+8541 | 26m | VAS_13_Melanesian_Nightmare | Melanesian Nightmare
 8467 | 2h05 | midway-1976_202011 | Battle of Midway
 8445 | 57m | scm-476089-hellstorm-therealgenocideofna | Hellstorm - The Real Genocide of Nazi Germany 2 of 2
 [SERIES,LONG] 8433 | 7h12 | dvd-transfer-55 | DVD Transfer 55 (Miscellaneous Recordings from approx. May 1995 - including most of Honey,
@@ -294,6 +297,7 @@
 7667 | 8m | WwiiBasicTraining | WWII Basic Training
 7658 | 56m | theworldatwarIIredstarthesovietunion | The World at War: Part 2 Red Star, The Soviet Union 1941 - 1943
 7657 | 26m | HereIsCh1944_2 | Here Is China (Part II)
+[SERIES,LONG] 7647 | 8h05 | frozen-planet | Frozen Planet ★ BBC Nature Series with Subtitles, MKV, 2 Languages
 7635 | 9m | 0378_Today-and_Yesterday_Newsreel_1929 | Today -and Yesterday Newsreel (1929)
 7583 | 21m | gov.archives.arc.43889 | DIE DEUTSCHE WOCHENSCHAU, NO. 699
 7575 | 31m | theshockofthenewcultureasnaturepart2_201505 | The Shock of the New: Culture as Nature.
@@ -360,6 +364,7 @@
 5932 | 19m | PET997_R-2B | [Army Base, Soldiers Marching, Drills, etc.]
 5893 | 10m | gov.archives.arc.39053 | U.S. TROOPS RETURN TO CORREGIDOR [ETC]
 5873 | 30m | 75754TheAirForceNowPt28 | C-130 MILITARY AIRLIFT COMMAND VIETNAM WAR AIRFORCE NOW 75754
+[SERIES,LONG] 5873 | 12h41 | world-of-abnormal-psychology-01-looking-at-abnormal-behavior | World Of Abnormal Psychology (Original) ★ "Lost" Annenberg Series in HD1080
 5855 | 46m | HandToHandCombatInThreeParts | Hand To Hand Combat In Three Parts
 5839 | 48m | 85814TripToWhere | “ TRIP TO WHERE ” 1968 US NAVY DRUG SCARE FILM DANGERS OF HALLUCINOGENIC DRUG USE & ABUSE 
 5839 | 28m | HowtoFlytheB-17_FlightOperations | How to Fly the B-17: Flight Operations
@@ -515,6 +520,7 @@
 4055 | 30m | theshockofthenewthethresholdoflibertypart1_201505 | The Shock of the New: The Threshold of Liberty part 1
 4043 | 25m | MotionPicture0064 | Winter Soldier Investigation Americal Division
 4040 | 30m | 18294-chlorine-and-the-firefighter-vwr | " CHLORINE AND THE FIREFIGHTER " CHLORINE GAS LEAK EMERGENCY TRAINING FILM 18294
+[SERIES,LONG] 4039 | 7h34 | american-passages-01-native-voices | American Passages (Original) ★ "Lost" Annenberg Telecourse
 4038 | 5m | 81844ManFromLoxVwr | INFAMOUS LIQUID OXYGEN HANDLING SCARE FILM "THE MAN FROM LOX" 81844
 4030 | 4m | PrivateSnafu-ThreeBrothers1944 | Private Snafu - Three Brothers
 4024 | 1h15 | ektham-naheloz-2-2023 | Al Qassam video archive
@@ -600,6 +606,7 @@
 3332 | 19m | USAF-11022 | Stock Footage From "The Last Bomb," 1944-1945
 3331 | 2h04 | 13-nights-of-halloween-night-4-the-walking-dead-the-final-season | 13 Nights of Halloween: Night 4 - The Walking Dead: The Final Season
 3326 | 10m | NPC-4977 | Japanese Soldiers In Manchuria WW2
+[LONG] 3324 | 10h41 | a-family-at-war-series-1-episode-11-of-13 | A Family At War (S01)
 3306 | 10m | gov.archives.arc.39075 | JAPAN SURRENDERS
 3305 | 18m | 55024AfganistanDreams | SOVIET INVASION OF AFGHANISTAN USSR PROPAGANDA FILM 55024
 3297 | 11m | TheFinishedFighter | The Finished Fighter
@@ -611,6 +618,7 @@
 3279 | 28m | gov.dod.dimoc.25243 | SMALL BOAT NAVY, THE
 3277 | 7m | InfantryWeaponsandtheireffects | Infantry weapons and their effects
 3268 | 8m | CapturedNorthKoreanCombatFootage | Captured North Korean Combat Footage
+[SERIES,LONG] 3265 | 9h08 | a-science-odyssey | A Science Odyssey ★ "Lost" PBS Science History Series
 3262 | 23m | BaggioVietnampart2_0 | Vietnam part 2
 3256 | 41m | 20111207BobTuskin | on 'the bob tuskin show' - december 7, 2011
 3249 | 43m | wbmisc-publicdomain | Miscellaneous Warner Bros. cartoons in the public domain
@@ -709,6 +717,7 @@
 2749 | 58m | scm-332586-july4special-declaration-past | July 4 Special - Declarations - a Revered Past and a future foretold?
 2744 | 39m | TheFredLeuchterReport | The Fred Leuchter Report
 2731 | 28m | theshockofthenewviewfromtheedgepart2_20150427 | The Shock of the New: View From the Edge part 2
+2728 | 1h31 | JackOtto02.24.07 | Jack Otto - Episode 02.24.2007
 2721 | 16m | 79574F14ProgressReport5TheOperationalTomcatRexfer | F-14 TOMCAT PROGRESS REPORT #5 THE OPERATIONAL TOMCAT 79574
 2720 | 10m | NPC-4951 | Gun Camera Views Of P-38 In Attacks On Italy; Fighter Kills On D-Day
 2717 | 19m | AFVNRadioAndTelevisionStationApril081970 | AFVN Radio And Television Station
@@ -793,6 +802,7 @@
 2417 | 26m | gov.archives.arc.1661968 | Death of a Regime
 2417 | 1h55 | vintage-vhs-battlefield-the-battle-of-midway | [Vintage VHS] Battlefield: The Battle of Midway
 [LONG] 2416 | 6h32 | GreatestStoryNeverTold_201809 | Adolf Hitler: The Greatest Story Never Told [Sous-Titres FR]
+2414 | 51m | youtube-LC6_NNjZENU | World War II In Colour: Episode 1 - The Gathering Storm (WWII Documentary)
 2409 | 11m | gov.archives.arc.38686 | WOMEN IN DEFENSE
 [LONG] 2408 | 5h09 | studs-lonigan-1979 | Studs Lonigan TV Mini-Series (1979)
 2406 | 4m | AmazingRealCombatFootageFromWW2_201504 | Amazing Real Combat Footage From WW 2
@@ -808,6 +818,7 @@
 2377 | 2h45 | the-great-escape-1963 | Dramatic POW Escape
 2375 | 52m | vietnamjournalofawar | Vietnam: Journal of a War
 2369 | 9m | gov.archives.arc.44358.1 | BILDER VOM EINSATZ DER LUFTWAFFE IM POLENFELDZUR (Reel 1 of 2)
+2364 | 46m | youtube-h_LwdbFDuH0 | Apocalypse: The Second World War - Episode 1: Hitler's Rise To Power (WWII Documentary)
 [LONG] 2361 | 4h20 | Apocalypse-World_War_I | Apocalypse-World_War_I
 2358 | 11m | hitler-addresses-sa-and-ss-troops-new-party-flags-consecrated-1934 | Hitler Addresses SA and SS Troops New Party Flags Consecrated 1934
 2356 | 10m | NPC-3408 | "Out Takes And Supplements From "Attack In The Pacific" AFIF-3
@@ -851,6 +862,7 @@
 2262 | 44m | ImperialMarinesInShanghai | Imperial Japanese Marines In Shanghai 1943
 2257 | 1h01 | 21154TheFightingLady | "THE FIGHTING LADY" *RESTORED VERSION* USS YORKTOWN IN WWII EDWARD STEICHEN DOCUMENTARY 21
 2256 | 22m | DiaryofaSergeant | Diary of a Sergeant
+2255 | 54m | TheWorldAtWarEpisode16InsideTheReichGermany1940-1944 | The World At War Episode 16 Inside The Reich Germany ( 1940– 1944)
 2255 | 58m | scm-546033-c4ifeb23chiptatumscalia | C4I Feb 23 Chip Tatum Scalia
 2249 | 30m | howtocureinflationpart2_201505 | Free to Choose.
 2248 | 2h08 | WhenTrumpetsFade1998WW2 | When Trumpets Fade (1998) WW2
@@ -888,7 +900,9 @@
 2154 | 26m | destinationamerica4everythingisbetterinamericareel2 | Destination America: 4--Everything is Better in America
 [LONG] 2152 | 18h11 | 1x-01-pilot_202508 | American Dreams (2002-2005)
 2150 | 48m | the-sensational-seventies-1971 | The Sensational Seventies: 1971 (1979)
+[LONG] 2147 | 9h13 | episode-1-long-long-holiday | The Long Long Holiday
 [SERIES,LONG] 2141 | 4h01 | hacksaw.-ridge.-2016.1080p.-blu-ray.x-264-yts.-ag_202402 | Hacksaw Ridge and The Conscientious Objector
+2141 | 51m | youtube-TUanLhJ3IJA | World War II In Colour: Episode 2 - Lightning War (WWII Documentary)
 2140 | 21m | LC-53854 | Operation Holly, Bob Hope USO Christmas Show, 12/22/1968 - 12/28/1968
 2140 | 53m | MotionPicture0087.01a | The Selling of the Pentagon
 2138 | 11m | 59004GreatestDramaMisterNewYork | THE GREATEST DRAMA "MISTER NEW YORK" GROVER WHALEN BIOGRAPHY 59004
@@ -979,6 +993,7 @@
 1975 | 13m | 83414-david-plen-2-mos-vwr | 1967 VIETNAM WAR DAILIES 9TH INFANTRY DIVISION MEKONG DELTA PATROL OPERATIONS 83414
 1974 | 22m | iran-iraq-war-footage | Iran-Iraq War footage
 1972 | 9m | 71022GermanySurrenders | SURRENDER OF NAZI GERMANY NEWSREEL WWII 1945 71022
+1971 | 28m | gov.dod.dimoc.30171 | ARMY IN ACTION - EPISODE II - THE THREE FACES OF EVIL
 1963 | 2h24 | Midnight1934HumphreyBogart_201901 | World War I Documentary
 1963 | 8m | gov.archives.arc.44172 | MAY DAY 1950
 1962 | 8m | gov.ntis.ava10767vnb1 | Hell for Leather

@@ -1,4 +1,4 @@
-# Ch 17 The Muppets (muppet): 438 tapes
+# Ch 18 The Muppets (muppet): 449 tapes
 # [flags] views | length | archive id | title
 76136 | 1h37 | the-muppet-movie-extended-vhs | The Muppet Movie Extended VHS (1979)
 [LONG] 49932 | 3h35 | jim-hensons-the-storyteller-mkv | Jim Henson's The Storyteller - MKV
@@ -127,6 +127,7 @@
 3821 | 2h31 | muppets-go-hollywood-1979-german-cut-in-english | Muppets Go Hollywood 1979
 3819 | 8m | opening-to-jay-jay-the-jet-plane-something-special-in-everyone-2003-vhs-360p | Jay Jay the Jet Plane Something Special in Everyone 2003 VHS Opening
 [LONG] 3749 | 9h45 | the-jim-henson-hour-s-1-e-11-living-with-dinosuars | The Jim Henson Hour
+3722 | 58m | sesamestreetepisode2517convertvideoonline.com | Sesame Street (Episode 2517)
 3714 | 24m | bitbbh-ep-117-let-it-go | BITBBH Ep 117 Let It Go
 [SERIES] 3641 | 6m | closing-to-sesame-street-cinder-elmo-2000-vhs | Closing To Sesame Street Cinder Elmo 2000 VHS
 [LONG] 3498 | 14h50 | make-a-joyful-noise-1990-vhs | My Collection
@@ -156,6 +157,7 @@
 [LONG] 2491 | 9h28 | HumanBeingsTonight | Muppets Tonight
 2469 | 53m | fraggle-rock-down-in-fraggle-rock-2005-vhs-rip | Fraggle Rock: Down In Fraggle Rock (EXTREMELY RARE 2006 VHS)
 [LONG] 2435 | 5h45 | jim-hensons-muppet-babies-vhs_202408 | Jim Henson's Muppet Babies VHS
+2426 | 58m | sesame-street-3674-tape | [VHS Recordings] Sesame Street Episode 3674
 2417 | 29m | the-hoobs-shop-till-you-drop-1-1 | Channel 4: The Hoobs - Shop Till You Drop
 2412 | 50m | muppet-babies-time-to-play-1993-vhs | Muppet Babies Time To Play 1993 VHS
 [SERIES] 2387 | 26m | K6301 | Muppet Babies Video Storybook Vol. 1 (VHS)
@@ -178,6 +180,7 @@
 2098 | 54m | fraggle-rock-doin-things-that-doozers-do-2005-vhs-rip | Fraggle Rock: Doin Things That Doozers Do (RARE 2005 VHS)
 2081 | 40m | 20200101-000446-b | Splash and Bubbles VHS Double Block
 2040 | 1h29 | cristal-oscuro-videoclub-1982-60fps-3000kps | Cristal Oscuro (VHS, Videoclub)
+2039 | 1h35 | teddy-ruxpin-the-movie-restored | Teddy Ruxpin: The Movie - Remastered Edition (1999)
 2031 | 22m | bear-in-the-big-blue-house-sing-along-singing-and-dancing-with-bear-and-friends-vhs-2000_202207 | Bear In The Big Blue House Sing Along Singing And Dancing With Bear And Friends (VHS 2000)
 2029 | 49m | fraggle-rock-live-by-the-rule-of-the-rock-2005-vhs-rip | Fraggle Rock: Live By The Rule Of The Rock (RARE 2005 VHS)
 [SERIES] 2027 | 5m | opening-to-the-muppet-christmas-carol-1993-vhs | Opening To 'The Muppet Christmas Carol' 1993 VHS
@@ -258,6 +261,7 @@
 802 | 47m | muppets-at-walt-disney-world-1990 | The Magical World of Disney - The Muppets at Walt Disney World
 [SERIES] 788 | 6m | img-8447_202306 | Closing to The Muppet Christmas Carol 1993 VHS
 [SERIES] 782 | 50m | tales-from-muppetland-the-frog-prince-1971-laserdisc-rip | The Frog Prince (1971)
+[LONG] 778 | 3h16 | 1978.03.19-wtop-its-the-easter-beagle-charlie-brown-the-first-easter-rabb | 1978.03.19 - WTOP - It's the Easter Beagle, Charlie Brown, The First Easter Rabbit - WJZ -
 771 | 39m | the-best-of-elmo-1994-vhs-disney-.-mgm | The Best of Elmo FAKE Disney · MGM 1994 VHS
 [SERIES] 770 | 33m | hey-youre-as-funny-as-fozzie-bear | Jim Henson Play Along Video: Hey, You're as Funny as Fozzie Bear (1988, VHS)
 [LONG] 755 | 6h05 | the-letter-people-tv-28-29-long-vowel-sounds-silent-e | The Letter People (TV Series, 1974-1976)
@@ -265,6 +269,7 @@
 750 | 1h30 | jim-henson-doc | Jim Henson Documentary TV Recording
 730 | 58m | sing-sesame-street-remembers-joe-raposo-and-his-music-1990 | Sing! Sesame Street Remembers Joe Raposo And His Music - Jon Stone
 [LONG] 720 | 6h06 | kids-tv-woc-vhs-recording-december-1985 | Kids TV WOC VHS Recording (December 1985)
+717 | 31m | VaultingEpisode78 | Vaulting - Jim Henson's The Storyteller
 [JUNK] 710 | 58m | the-muppets-at-walt-disney-world-may-6th-1990-with-commercials | The Muppets At Walt Disney World (May 6th 1990 With Commercials)
 707 | 2h19 | jack-and-the-beanstalk-the-real-story-2003-australian-tv-broadcast | Jack And The Beanstalk The Real Story 2003 Australian TV Broadcast - Incomplete
 693 | 1h04 | cinderelmo-original-1999-fox-airing | CinderElmo [original 1999 FOX airing, complete]
@@ -301,6 +306,8 @@
 503 | 58m | 20240803_20240803_1521 | ABC The Muppets Go to Hollywood (May 16, 1979)
 496 | 48m | a-muppet-family-christmas-1987 | A Muppet Family Christmas (1987)
 [LONG] 494 | 5h40 | video-buddy-vhstapes | Video Buddy — 1999 VHS Collection
+475 | 24m | bear-in-the-big-blue-house-051-love-is-all-you-need | Bear In The Big Blue House Episode 051 Love Is All You Need (English, HQ)
+472 | 1h36 | FTBDisneyChannel | Follow That Bird (Disney Channel Airing)
 [SERIES] 472 | 47m | the-muppets-at-walt-disney-world-the-magical-world-of-disney-hd-720p | The Muppets at Walt Disney World (1990) (The Magical World Of Disney version)
 460 | 1h55 | its-time-to-put-the-damn-tape-back-in-the-box | Barney Home Video: It's Time for Counting (1998) (Original VHS Release)
 444 | 1h10 | 20240804_20240804_2102 | The Muppets Celebrate 30 Years (January 21, 1986)
@@ -367,6 +374,7 @@
 160 | 7m | Spooky_Storytellers_-_Big_Joe_the_storyteller_-_The_Laughing_Skull | Spooky Storytellers: Big Joe, the storyteller - "The Laughing Skull"
 157 | 1h13 | pm-magazine | "PM Magazine" and Misc. News & Entertainment - 1987
 [SERIES] 149 | 1h52 | a-fantastica-miss-piggy-dvd | A Fantástica Miss Piggy 2003 DVD
+145 | 1h55 | 1987-09-12-nbc-saturday-morning-cartoons-woc | NBC Saturday Morning Cartoons 1987 WOC Fraggles Alvin & The Chipmunks The New Archies Rick
 [SERIES] 145 | 59m | deleting-15-august-mopatops-shop-oh-christmas-tree-and-other-stories-uk-vhs-rip-2002-480p | Mopatops Shop Oh Christmas Tree And Other Stories UK VHS
 141 | 1h12 | big-bird-in-china-1983 | Big Bird In China ( 1983)
 140 | 50m | 2025-08-09-14-46-11 | Muppet Babies - Time To Play 2 Full Eps Next Generation / Beauty and the Schnoz
@@ -384,6 +392,7 @@
 114 | 9m | streeds-guide-to-fraggle-rock-45 | Streed's Guide To Fraggle Rock 2x21: Wembley & The Great Race
 113 | 50m | 2025-08-09-12-34-27 | Muppet Babies 2 Full Episodes Kermo Polo / Transcontinental Whoo
 111 | 31m | russell-harty-interview | The Dark Crystal Russell Harty Show Interview (Featuring UrAmaj the Cook and SkekEkt the O
+111 | 22m | templo-dos-jogos-029 | Templo dos Jogos - 029
 [LONG] 110 | 3h28 | saurian-cinema-capitalism-killed-the-dinosaurs-and-were-next | Saurian Cinema: Capitalism Killed The Dinosaurs (And We're Next)
 [SERIES] 103 | 57m | km_12-2003_1080p_30f_20231122_225920 | Muppet Musicians of Bremen (1972) in its first broadcast of CBS (December 4, 2003)
 101 | 6m | youtube-6GKB622u-ug | THE HAPPYTIME MURDERS (2018) | Behind the Scenes of Comedy Movie
@@ -392,10 +401,12 @@
 [SERIES] 88 | 4m | the-muppet-movie-1979-opening-intro-scene-original-version-hq-vhs-capture | The Muppet Movie (1979) - Opening Intro Scene (Original Version) (HQ VHS Capture)
 [SERIES] 86 | 1h03 | catherine-cookson-the-storyteller-1999-uk-vhs | Catherine Cookson The Storyteller (1999 UK VHS)
 81 | 9m | streeds-guide-to-fraggle-rock-2x-10-a-friend-in-need | Streed's Guide To Fraggle Rock 2x10: A Friend In Need
+[JUNK] 77 | 16m | the-tragic-history-of-dinosaurs-1991-and-its-unforgettable-final-episode | Secret Galaxy: The Tragic History of Dinosaurs (1991) and Its Unforgettable Final Episode
 76 | 10m | streeds-guide-to-fraggle-rock-42 | Streed's Guide To Fraggle Rock 2x18: The Day The Music Died
 [JUNK] 73 | 44m | 1988-11-01-muppet-family-christmas-original-partial-broadcast-with-commercials-katu-2-portland-or | 1988-11-01 | Muppet Family Christmas | Original Partial Broadcast with Commercials | KATU 
 72 | 9m | streeds-guide-to-fraggle-rock-2x-11-the-wizard-of-fraggle-rock | Streed's Guide To Fraggle Rock 2x11: The Wizard Of Fraggle Rock
 72 | 9m | streeds-guide-to-fraggle-rock-47 | Streed's Guide To Fraggle Rock 2x23: Boober's Quiet Day
+71 | 1h01 | chetvbc-Media_Minute_Roundtable_-_Episode_13 | Media Minute Roundtable: Episode 13
 66 | 10m | streeds-guide-to-fraggle-rock-2x-1-wembleys-egg | Streed's Guide To Fraggle Rock 2x1: Wembley's Egg
 65 | 9m | streeds-guide-to-fraggle-rock-44 | Streed's Guide To Fraggle Rock 2x20: A Cave Of One's Own
 63 | 11m | kkkh-488ka-wz-f | Streed's Guide To Fraggle Rock 2x17: Fraggle Wars

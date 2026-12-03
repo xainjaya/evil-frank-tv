@@ -38,6 +38,7 @@
 [LONG] 15113 | 12h47 | uanvideo | Up All Night Video Archives
 [SERIES,LONG] 14980 | 6h10 | dvd-transfer-3 | DVD Transfer 3 (Miscellaneous - Mostly from early 1990 and February 1, 1992)
 [LONG] 14841 | 6h05 | 1998_tbs_lhotp_marathon | Superstation TBS Little House on the Prairie Marathon (WOC) (1998)
+[SERIES,LONG] 14839 | 4h41 | the-amazing-digital-circus-all-episodes_20250903 | THE AMAZING DIGITAL CIRCUS: All Episodes (1440pHD and Subtitles)
 [SERIES] 14700 | 1h44 | 101022-0731-1 | Tales From the Darkside Vol 1
 [LONG] 14418 | 7h29 | mr-terrific | Mr. Terrific (1967)
 14323 | 30m | Malcolm_In_The_Middle_FOX_WOC_2003-06-22 | Malcolm In The Middle FOX WOC 2003 06 22
@@ -54,6 +55,7 @@
 [LONG] 11368 | 3h53 | teen.-wolf.-kdlt.-5.4.1987deraq | Teen Wolf KDLT 5.4.1987
 11221 | 1h26 | hold-that-ghost-abbot-costello-ia-copy | Hold That Ghost, Abbot & Costello
 10951 | 2h23 | liquid_television_S01 | liquid_television_S01
+10677 | 1h55 | 1997-10-31-texas-chainsaw-massacre-1974 | Cassandra Peterson episode 1997 10 31 Texas Chainsaw Massacre (1974)
 10520 | 2h06 | vhs-tape-music-videos-from-mtv-and-vh1-80s-90s | VHS Tape - Music Videos from MTV and VH1 - 80s & 90s
 10497 | 47m | married-with-children-its-bundyful-life-1992-vhs-full-sony-pictures | Married With Children It's a Bundyful Life 1992 VHS FULL
 [LONG] 10405 | 6h16 | TokyoPig | Tokyo Pig
@@ -72,6 +74,7 @@
 [LONG] 9002 | 18h14 | LargoWinchTVSeries | Largo Winch (TV Series 2001 - 2003)
 [LONG] 8745 | 5h49 | steambath-1984 | Steambath (1984)
 [LONG] 8723 | 35h46 | 2000-winter-twilight-zone-marathon-e.-converted | 2000 New Years Eve Twilight Zone Marathon WOC
+[LONG] 8709 | 8h17 | geena-davis-show | The Geena Davis Show (2000)
 8606 | 55m | dvd_CBS_Primetime_Cartoons_1-13-84_WOC | CBS Primetime Cartoons 1-13-84 WOC
 8604 | 2h56 | vhs-tape-wgn-three-episodes-of-magnum-pi | VHS Tape - WGN - Three Episodes of Magnum PI
 [LONG] 8533 | 20h44 | Found-VHS-Rips | Found-VHS-Rips
@@ -91,6 +94,7 @@
 [SERIES] 7595 | 1h45 | tales-from-the-darkside-vol-3 | Tales From The Darkside Vol 3
 7418 | 15m | AmericasFunniestHomeVideos2181990Part1Of2 | America's Funniest Home Videos, 2/18/1990
 7414 | 1h57 | 1997-11-07-the-tgif-time-warp | The TGIF Time Warp (1997)
+7398 | 26m | crashbox_ep1 | Crashbox TV Show - Episode 1
 7290 | 1h42 | Barbra_Streisand_Concort_HBO_1994 | Barbra Streisand Concort HBO 1994
 7289 | 1h34 | doctor-who-the-tenth-planet-2013-animated_202305 | Doctor Who - The Tenth Planet [2013 ANIMATED]
 [LONG] 7207 | 3h23 | 1992.12.05-mtv-headbangers-ball-hosted-by-riki-rachtman-with-stone-temple-pilots | 1992.12.05 - MTV Headbangers Ball - Hosted by Riki Rachtman With Stone Temple Pilots Count
@@ -99,9 +103,11 @@
 7097 | 58m | Goosebumps_Fox_Kids_WOC_1996-01-27 | Goosebumps Fox Kids WOC 1996 01 27
 [LONG] 7086 | 16h37 | doctor-who-wliw-recordings-black-and-white-pertwee | Doctor Who - Black and White Pertwee NTSC Live-off Air Recordings (WLIW, 1987-1990)
 [SERIES] 7074 | 2h56 | vts-01-1_20200824_1033 | ABC Primetime 11/30/80 Sunday Night - Charlie's Angels
+6944 | 41m | MTVTrueLifeParents | MTV True Life "I Have Embarrassing Parents" (Season 3, Episode 13)
 [LONG] 6783 | 4h28 | TheBestOf-SMBSuperShow | The Best Of - SMB Super Show
 6720 | 1h32 | 20200101-005129-b | VHS Recording: Romy & Michele's High School Reunion
 [LONG] 6713 | 9h12 | happy-tree-friends-and-friends-g4-version-vhs | Happy Tree Friends And Friends G4 Version VHS
+6663 | 54m | the-jeremy-kyle-show-4th-july-2005 | The Jeremy Kyle Show - Episode 1 (4th July 2005)
 6661 | 2h00 | 1988.10.15-mtv-headbangers-ball-hosted-by-yngwie-j.-malmsteen-october-15th-1988 | 1988.10.15 - MTV Headbangers Ball - Hosted by Yngwie J. Malmsteen - October 15th, 1988
 [SERIES] 6652 | 1h43 | perry-mason-ancrom-fesfel-1998-vhs | Perry Mason - Ancient Romeo(1962) Festive Felon(1963) [1998 VHS]
 6569 | 2h00 | The_Battle_Over_Citizen_Kane_KCET_PBS_1996-01 | The Battle Over Citizen Kane KCET PBS 1996 01
@@ -147,9 +153,10 @@
 5335 | 26m | twilight-original-moonlight-unaired-pilot-2007 | Twilight ( Original Moonlight Unaired Pilot) ( 2007)
 5317 | 1h27 | The_Best_Of_Benny_Hill_1994_Republic_Pictures_Tape | The Best Of Benny Hill 1994 Republic Pictures Tape
 [LONG] 5308 | 5h41 | the-nutt-house-1989 | The Nutt House (1989)
+5258 | 2h56 | 1990.06.16-mtv-headbangers-ball-mtv-headbangers-ball-riki-rachtmans-birthday-epi | 1990.06.16 - MTV Headbangers Ball - MTV Headbangers Ball - Riki Rachtman's Birthday Episod
 [LONG] 5247 | 16h06 | flashgordon07 | FG07
 [LONG] 5244 | 3h00 | vhs-tape-cinemax-the-original-max-headroom-talking-show-abc-max-headroom-wfme-dr | VHS Tape - Cinemax - The Original Max Headroom Talking Show, ABC - Max Headroom, WFME - Dr
-[LONG] 5224 | 4h17 | SilverhawksGreekDubVHSRip | Silverhawks Greek Dub VHS Rip
+[JUNK,LONG] 5224 | 4h17 | SilverhawksGreekDubVHSRip | Silverhawks Greek Dub VHS Rip
 5203 | 59m | star-trek-tngs-3-e-17 | Star Trek: The Next Generation - S3E17 [VHS]
 5153 | 2h03 | vhs-tape-654-music-63-mtv-various-music-videos-february-25-1992-34th-annual-gram | VHS Tape - 654 - Music 63 - MTV - Various Music Videos - February 25, 1992 34th Annual Gra
 5131 | 32m | charmed-original-unaired-pilot | Charmed Original Unaired Pilot
@@ -174,6 +181,7 @@
 4796 | 1h52 | laughithoughtiddie1999 | Laugh? I Thought I'd Die! (1999)
 4792 | 26m | the-elvira-show-1993-unaired-pilot | The Elvira Show ( 1993) Unaired Pilot
 [LONG] 4761 | 9h18 | one-west-waikiki-season-2-of-2-avi | One West Waikiki - Season 2 of 2 - AVI
+[SERIES] 4761 | 1h15 | starship-troopers-ova-episode-1-3-vhs-fansub | Starship Troopers (OVA) Episode 1-3 (Ctenosaur Video)
 [JUNK] 4725 | 40m | 2018-hd | Victoria`s Secret Fashion Show 2018 HD
 4691 | 1h28 | Star_Trek_Sci-Fi_Channel_WOC_1998-11-09_0730PM | Star Trek Sci Fi Channel WOC 1998 11 09 0730PM
 [SERIES] 4664 | 1h58 | vts-01-1_20200818_2023 | ABC 9-12-79 Charlie's Angels VHS WOC
@@ -199,10 +207,12 @@
 4404 | 59m | the-addams-family-album | The Addams Family Album with John Astin (1992)
 4388 | 10m | VCD2044420 | Jeopardy! (partial), 10/29/1999
 [SERIES,LONG] 4382 | 6h02 | 14-may-1993-lawrence-welk-major-dad-roanna-murphy-brown-last-cheers-dr.-quinn | C.A.V.E. Tape #6
+4375 | 1h55 | 1984-03-03-attack-of-the-killer-tomatoes-1978 | Cassandra Peterson episode 1984 03 03 Attack Of The Killer Tomatoes (1978)
 [LONG] 4370 | 3h02 | mtv-headbangers-ball-3-hours-riki-rachtman-hosts-banging-in-the-new-year-with-sl | 1992.01.04 - MTV Headbangers Ball - 3 Hours - Riki Rachtman Hosts Banging In the New Year 
 [LONG] 4353 | 10h46 | thetwilightzonetvrecordings | The Twilight Zone TV recordings
 [SERIES,LONG] 4307 | 3h47 | TheXFilesWBWednesday1999 | Blank VHS Tape: The X-Files - Full Disclosure (1999)
 4303 | 14m | VCD1812590 | America's Funniest Home Videos, 3/4/1990
+4277 | 1h58 | 1982-02-28-frankenstein-1973 | Cassandra Peterson episode 1982 02 28 Frankenstein ( 1973)
 4276 | 1h17 | VHSArchives2-Tape6 | VHSArchives2 - Tape 6 2000
 4275 | 1h32 | the-legend-of-billie-jean-vhs-recording | VHS Recording: The Legend of Billie Jean
 4271 | 1h25 | 1989.12.30-mtv-headbangers-ball-hosted-by-adam-curry-adams-last-show-december-30th-1989 | 1989.12.30 - MTV Headbangers Ball - Hosted by Adam Curry (Adam's Last Show) - December 30t
@@ -232,9 +242,11 @@
 [SERIES] 3988 | 58m | barney-barneys-super-singing-circus-2000-vhs-rip | Barney: Barney's Super Singing Circus (2000 VHS)
 3985 | 2h59 | 1990.07.07-mtv-headbangers-ball-hosted-by-riki-rachtman-on-the-road-with-winger-july-7th-1990 | 1990.07.07 - MTV Headbangers Ball - Hosted by Riki Rachtman On The Road With Winger - July
 [LONG] 3977 | 6h36 | vhs-tape-1991.01.27-ktvk-super-bowl-xxv-buffalo-bills-vs.-new-york-giants-january-27th-1991 | VHS Tape - 1991.01.27 - KTVK - Super Bowl XXV - Buffalo Bills vs. New York Giants - Januar
+3974 | 1h53 | 1983-02-06-the-monster-club-1981-vincent-price | Cassandra Peterson episode 1983 02 06 The Monster Club (1981 Vincent Price)
 3963 | 1h56 | 23rd-annual-hooters-international-pageant | 23rd Annual Hooters International Pageant
 3949 | 41m | Felicity_S01E01_2002-10-05_0700PM_Incomplete | Felicity S01E01 2002 10 05 0700PM Incomplete
 3947 | 2h24 | jake_effect | The Jake Effect
+3942 | 2h24 | 2004-10-29-touch-of-hope-1999-movies-to-die-for | Cassandra Peterson episode 2004 10 29 Touch Of Hope (1999 Movies To Die For)
 3919 | 26m | that-70s-show-5-x-25-celebration-day | That 70s Show 5x25 Celebration Day (super-sized) May 14 2003
 [SERIES,LONG] 3905 | 9h13 | BLANKVHSRECORDINGSOFFTV | BLANK VHS RECORDING 1989
 3893 | 32m | Claymation_Christmas_Celebration_CBS_WOC_1987-12-21 | Claymation Christmas Celebration CBS WOC 1987 12 21
@@ -260,12 +272,14 @@
 3689 | 1h31 | a-perry-mason-mystery-the-case-of-the-grimacing-governor-1994-vhsrip | A Perry Mason Mystery: The Case Of The Grimacing Governor (1994) [VHSRip]
 3688 | 1h28 | 10.from.Your.Show.of.Shows | Ten from Your Show of Shows
 [SERIES,LONG] 3688 | 6h21 | dvd-transfer-75 | DVD Transfer 75 (Mostly Star Trek from April 1989)
+3680 | 22m | HalloweenOfHorrorS1Ep3TheHalloweekWillContinue | Halloween of Horror - S1 Ep 3 - The Halloweek Will Continue
 3668 | 2h01 | vhs-tape-music-videos-from-mtv-mtv2-vh1-night-tracks-80s-90s | VHS Tape - Music Videos from MTV, MTV|2, VH1 & Night Tracks - 80s & 90s
 3656 | 1h01 | The_Mystery_Of_The_Sphinx_Discovery_Channel_WOC_1996 | The Mystery Of The Sphinx Discovery Channel WOC 1996
 [LONG] 3648 | 4h51 | MovilleMysteriesSeason1 | Moville Mysteries Season 1
 3646 | 31m | oldest-surviving-color-videotape-recording..-wrc-tv-dedication-may-22-1958 | Oldest surviving color videotape recording..WRC-TV dedication May 22, 1958
 3645 | 1h36 | vlc-record-2024-08-22-01h07m45s-dvd____D__- | Touched By An Angel: Collector's Edition—1st and 100th Episodes VHS (04-27-99) (USA)
 3639 | 2h58 | 1993.00.00-yo-mtv-raps-tape-12-of-14-1993 | 1993.00.00 - Yo! MTV Raps - Tape 12 of 14 - 1993
+3629 | 1h39 | 1985-05-04-the-great-alligator-1979 | Cassandra Peterson episode 1985 05 04 The Great Alligator (1979)
 [LONG] 3618 | 3h55 | inthenameofloveatexastragedy1995 | In The Name Of Love A Texas Tragedy (1995)
 3617 | 58m | 1994.08.09-mtv-headbangers-ball-hosted-by-riki-rachtman-movie-premier-of-airhead | 1994.08.09 - MTV Headbangers Ball - Hosted by Riki Rachtman - Movie Premier Of Airheads Sp
 3609 | 44m | lifestyles-of-the-rich-and-famous-resorts-1988 | Lifestyles of the Rich & Famous: The World's Most Exotic Vacation Resorts (1988)
@@ -274,8 +288,10 @@
 [SERIES,LONG] 3580 | 6h16 | vts-01-1_20260717_0312 | PBS WOC VHS Recording (Kid's shows/Late '90s) Part 1/2
 [LONG] 3573 | 3h08 | zoboomafoo-sony-memorex | [VHS Recording] Zoboomafoo on PBS Kids
 [LONG] 3562 | 9h09 | XPlay-2004 | X-Play (2004)
+3551 | 1h39 | 1982-11-13-the-day-it-came-to-earth-1977 | Cassandra Peterson episode 1982 11 13 The Day It Came To Earth (1977)
 [LONG] 3545 | 18h28 | MiscVHSTape687071 | Misc VHS Tapes 68 70 71
 3539 | 59m | the-amazing-adventures-of-mr-bean-uk-vcd-1994 | The Amazing Adventures Of Mr. Bean (UK VCD 1994)
+3523 | 1h53 | 1985-02-09-yeti-1977 | Cassandra Peterson episode 1985 02 09 Yeti (1977)
 3522 | 35m | vhs-tape-rush-rock-concert-75-76-77 | VHS Tape - Rush - Rock Concert - 75 - 76 - 77
 3518 | 59m | 3rd-rock-3-d | 3rd Rock From the Sun 3-D (W.O.C.)
 [LONG] 3504 | 8h18 | ITV2000-01 | ITV 2000-01
@@ -295,8 +311,10 @@
 [JUNK] 3401 | 1h26 | hooters-19th-annual-international-swimsuit-pageant | Hooters 19th Annual International Swimsuit Pageant
 3398 | 1h09 | roy-chubby-brown-clitoris-allsorts-1995-pal-vhs | Roy Chubby Brown: Clitoris Allsorts (1995) (PAL VHS)
 [SERIES] 3391 | 2h56 | the-royle-family-the-complete-series-2-2000-uk-vhs | The Royle Family The Complete 2nd Series (2000 UK VHS)
+3386 | 1h51 | 1984-06-30-the-godsend-1980 | Cassandra Peterson episode 1984 06 30 The Godsend (1980)
 3373 | 48m | TV_Picket_Fences_Dog_Eat_Dog | TV Picket Fences Dog Eat Dog
 3359 | 2h03 | vhs-tape-five-episodes-of-fat-albert-and-the-cosby-kids | VHS Tape - Five Episodes of Fat Albert and the Cosby Kids
+3357 | 1h47 | 1982-05-22-mad-magician-3-d-1954-vincent-price | Cassandra Peterson episode 1982 05 22 Mad Magician 3 D (1954 Vincent Price)
 [SERIES,LONG] 3350 | 8h11 | the-twilight-zone-vol-4-pbs-tv-whyy-tape | the twilight zone vol 4 pbs tv whyy tape
 3348 | 1h29 | 1993.09.05-mtv-120-minutes-hosted-by-they-might-be-giants-september-5th-1993 | 1993.09.05 - MTV 120 Minutes Hosted by They Might be Giants - September 5th, 1993
 [SERIES,LONG] 3348 | 5h32 | recordedyoungstownvhs4 | Blank VHS Tape: Widow On The Hill, Thursday Night Network Stuff (2005)
@@ -311,6 +329,7 @@
 3259 | 1h15 | nuevos-destinos-1-5 | Nuevos Destinos episodes1 to 5
 [LONG] 3254 | 13h59 | vhstaperecordingsummer2018 | VHS Tape Recording #11
 3253 | 2h16 | vhs-tape-mtv-the-unplugged-collection-bob-dylan-the-30th-anniversary-concert-celebration | VHS Tape - MTV - The Unplugged Collection, Bob Dylan - The 30th Anniversary Concert Celebr
+3229 | 1h35 | 1986-07-06-kill-and-go-hide-1977 | Cassandra Peterson episode 1986 07 06 Kill And Go Hide (1977)
 [SERIES] 3229 | 2h41 | Ranma_12_My_Concubine_Ranma_12_Vol_9 | Ranma 12 My Concubine Ranma 12 Vol 9
 3229 | 2h03 | vhs-tape-supersize-me-copy | VHS Tape - Supersize Me - Copy
 3224 | 59m | Homicide_Life_On_The_Street_Lifetime_WOC_1997-05 | Homicide Life On The Street Lifetime WOC 1997 05
@@ -318,19 +337,25 @@
 [LONG] 3220 | 4h07 | beavis-butthead-november-1997 | MTV Beavis & Butt-Head Marathon WOC - November 1997
 3210 | 1h27 | nasty-boys-e01-pilot | Nasty Boys e1 Pilot
 [LONG] 3209 | 14h02 | EE2001 | EE 2000
+3193 | 2h10 | 1982-10-30-house-that-dripped-blood-1971-lee-cushing | Cassandra Peterson episode 1982 10 30 House That Dripped Blood (1971 Lee & Cushing)
 3186 | 18m | TurboTeen1984TheSinisterSoupedUpSeven | Turbo Teen (1984)- The Sinister Souped Up Seven
 3180 | 28m | capture-a-5535 | Siskel & Ebert (6/21/1998)
 3170 | 49m | birds-of-prey-2002-2003-t-01-e-00-unaired-pilot-2002 | Birds Of Prey T 01 E 00 Unaired Pilot ( 2002)
 3167 | 1h26 | Babylon_5_Face_of_the_Enemy | Babylon 5 (Face of the Enemy)
+3166 | 1h37 | 1982-11-20-blood-on-satans-claw-1971 | Cassandra Peterson episode 1982 11 20 Blood On Satan's Claw (1971)
 [LONG] 3160 | 3h26 | Voyager_and_TNG_Broadcasts_1995 | Voyager and TNG Broadcasts 1995
 3145 | 2h03 | Star_Trek_Next_Generation_July_1993 | Star Trek Next Generation July 1993
 3145 | 7m | VCDVCD15340701974532901 | Judge David Young (partial), 11/14/2008
+3143 | 1h39 | 1982-03-06-the-devils-rain-1975-william-shatner | Cassandra Peterson episode 1982 03 06 The Devils Rain (1975 William Shatner)
 3142 | 26m | capture-a-3884 | Hometime (10/10/1998)
 [SERIES] 3138 | 1h48 | halloween-vhs-1 | BLANK VHS Halloween Specials
 3134 | 58m | dvd_JT__WOC__80s_rerun | JT, WOC, 80s rerun
 3120 | 2h36 | vhs-tape-tbs-superstation-hawaii-five-o-tape-2-of-4 | VHS Tape - TBS Superstation - Hawaii Five-O - Tape 2 of 4
 [SERIES,LONG] 3108 | 4h12 | learydvd_1 | Bob Costas Show (1980s) and Return Engagement (1984) - Leary Videos (DVD #1)
+3101 | 23m | bizarre-1981-episode-25 | Bizarre (1981)- Episode 25
 3098 | 1h03 | o-doutor-slump-e-arale-tres-vhs-rips-en-galego | O Doutor Slump e Arale: Tres VHS rips en galego
+3097 | 1h47 | 1986-08-10-scream-baby-scream-1969 | Cassandra Peterson episode 1986 08 10 Scream Baby Scream (1969)
+3075 | 1h35 | 1984-09-08-tombs-of-the-blind-dead-1972 | Cassandra Peterson episode 1984 09 08 Tombs Of The Blind Dead (1972)
 3069 | 1h26 | 1987.08.22-mtv-headbangers-ball-hosted-by-kevin-seal-with-jack-russell-michael-l | 1987.08.22 - MTV Headbangers Ball - Hosted by Kevin Seal With Jack Russell & Michael Lardi
 [LONG] 3064 | 6h13 | zaboomafoo-memorex-tape | [VHS Recording] 6 Hours of Zoboomafoo and PBS
 3059 | 1h41 | snl-the-best-of-will-ferrell-vol-02 | SNL: The Best of Will Ferrell (Volume #02)
@@ -345,29 +370,38 @@
 2983 | 2h52 | 1991.00.00-yo-mtv-raps-tape-01-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 01 of 14 - 1991
 2977 | 46m | laurel-and-hardy-show-1986 | The Laurel and Hardy Show (1986 Syndication Package)
 2966 | 57m | Beakmans_World_CBS_WOC_1996-01 | Beakmans World CBS WOC 1996 01
+2965 | 15m | divorce-court-episode-season-1-1999-part-2-2 | Divorce Court episode (1999 season 1, June 2000 rerun)
+2963 | 1h54 | 1984-08-05-human-duplicators-1965 | Cassandra Peterson episode 1984 08 05 Human Duplicators (1965)
 [LONG] 2959 | 5h56 | vhs-tape-1989.01.07-kelo-the-fullfillment-of-mary-gray-news-wtbs-bewitched-ksfy- | VHS Tape - 1989.01.07 - KELO - The Fullfillment of Mary Gray, News - WTBS - Bewitched - KS
 2949 | 2h54 | 1994.00.00-yo-mtv-raps-tape-13-of-14-1994 | 1994.00.00 - Yo! MTV Raps - Tape 13 of 14 - 1994
 2945 | 56m | LandOfTheKiwi | Land of the Kiwi
 [SERIES] 2943 | 1h32 | the-green-slime-old-vhs-recording-from-super-scary-saturday-on-tbs-with-intro-by-al-grandpa-lewis-1 | The Green Slime Old Vhs Recording From Super Scary Saturday On Tbs With Intro By Al Grandp
 2942 | 2h17 | macysthanksgivingdayparade2000 | Macy's Thanksgiving Day Parade 2000 (full)
 2919 | 2h15 | my-vhs-saga-part-3_woc | (My VHS Saga #3) Monstervision Presents: Halloween 3: Season Of The Witch (WOC)
+2898 | 1h54 | 1984-11-25-the-other-1972-john-ritter | Cassandra Peterson episode 1984 11 25 The Other (1972 John Ritter)
 [LONG] 2887 | 5h29 | Beauty_and_the_Beast_Episodes | Beauty and the Beast Episodes
 2885 | 1h02 | vhs-tape-1983-u2-live-at-red-rocks-under-a-blood-red-sky | VHS Tape - 1983 - U2 - Live at Red Rocks - Under a Blood Red Sky
 [SERIES,LONG] 2880 | 6h02 | CountryMusicPBSstuff94-06 | Blank VHS Tape: Country Music Award Shows, PBS Stuff (1994/1995/2006)
 [LONG] 2871 | 9h55 | itv-corrie | ITV Corrie
+2868 | 1h39 | 1986-08-31-tomb-of-the-living-dead-1969 | Cassandra Peterson episode 1986 08 31 Tomb Of The Living Dead (1969)
 [LONG] 2864 | 4h33 | vhs-tape-2010.02.07-wcbs-super-bowl-xliv-new-orleans-saints-vs.-indianapolis-col | VHS Tape - 2010.02.07 - WCBS - Super Bowl XLIV - New Orleans Saints vs. Indianapolis Colts
 2864 | 2h01 | vhs-tape-rush-fresno-ca-february-8th-1994 | VHS Tape - Rush - Fresno, CA - February 8th, 1994
 [SERIES,LONG] 2859 | 6h15 | march2000tape | Blank VHS Tape: March 2000 Tape
+2858 | 7m | ThePeoplesCourtpartialEarly1993Part22WGNSummer1994 | The People's Court (partial), 1987 episode taped in summer 1994 off WGN part 1/2
 2847 | 1h00 | Monk_USA_Network_WOC_2004-01-30 | Monk USA Network WOC 2004 01 30
+2845 | 1h43 | 1984-08-11-mark-of-the-devil-1970 | Cassandra Peterson episode 1984 08 11 Mark Of The Devil (1970)
 2837 | 59m | angel-s02e07-tnt-woc-2004-xx | angel s02e07 tnt woc 2004 xx
 2833 | 29m | vintage-vhs-barney-barneys-exercise-circus | [Vintage VHS] Barney: Barney's Exercise Circus
 [LONG] 2832 | 5h30 | pig-sty-1995 | Pig Sty (1995)
 2827 | 58m | Buffy_WB_WOC_2001-05-22 | Buffy WB WOC 2001 05 22
 [LONG] 2825 | 3h01 | Declassified_Sci_Fi_Channel_Block_WOC_2003-04-15 | Declassified Sci Fi Channel Block WOC 2003 04 15
 [LONG] 2804 | 3h07 | benny-hill-the-lost-years-benny-and-the-jests | Benny Hill The Lost Years Collection (VHS)
+2802 | 31m | the-hillbillies-of-beverly-hills-unaired-pilot-episode-for-the-beverly-hillbillies-1962 | The Hillbillies Of Beverly Hills Unaired Pilot Episode For The Beverly Hillbillies (1962)
 2793 | 1h27 | 0091-0092-es-castell-encantat | Doraemon (Balearic Dub, 2005)
 [SERIES] 2790 | 47m | the-amanda-show-the-girls-room-volume-2-2004-promotional-screener-vhs | The Amanda Show: The Girls' Room - Volume 2 (2004 Promotional Screener VHS)
 2779 | 2h01 | 1987.12.05-mtv-headbangers-ball-hosted-by-robin-mccauley-michael-schenker-of-mcc | 1987.12.05 - MTV Headbangers Ball - Hosted by Robin McCauley & Michael Schenker of McCaule
+2774 | 1h51 | 1984-08-26-night-of-the-zombies-1981 | Cassandra Peterson episode 1984 08 26 Night Of The Zombies (1981)
+2770 | 1h36 | 1984-03-24-alien-contamination-1980 | Cassandra Peterson episode 1984 03 24 Alien Contamination (1980)
 2765 | 5m | ebtbmb | The Beatles Cartoon - S01E12 - HQ Version w/ Remastered Music
 [LONG] 2764 | 6h09 | Boomerang_Battle_Of_The_Planets_GForce_WOC_2004-04-25 | Boomerang Battle Of The Planets GForce WOC 2004 04 25
 [SERIES,LONG] 2756 | 3h00 | blank-vhs-golden-girls | BLANK VHS Golden Girls 2003 Lifetime (WOC)
@@ -377,6 +411,7 @@
 [JUNK] 2730 | 4m | 2013-hooters-30th-anniversary-swimsuit-pageant-behind-the-scenes | 2013 Hooters 30th Anniversary Swimsuit Pageant Behind The Scenes
 2716 | 2h03 | 1994-05-12_David_Copperfield_15_Years_of_Magic | 1994-05-12 David Copperfield 15 Years of Magic
 2712 | 1h01 | kcal-halloween-scream-1997-with-elvira | KCAL Halloween Scream 1997
+2708 | 22m | takeshis-castle-1 | Challenge: Takeshi's Castle Episode
 [LONG] 2706 | 4h10 | Hypernauts_Babylon_5 | Hypernauts Babylon 5
 [JUNK] 2703 | 1h52 | hooters-21st-international-swimsuit-pageant-2017 | Hooters 21st International Swimsuit Pageant ( 2017)
 2701 | 13m | capture-a-1389 | Showtime Aerobicise (1/20/1984)
@@ -388,13 +423,16 @@
 2685 | 27m | capture-a-2837 | The Insider (5/20/2008)
 2681 | 1h51 | ParrotsLookWhosTalking | Parrots : Look Who's Talking
 [LONG] 2679 | 4h14 | vhs-tape-2001.10.06-whyy-the-mclaughlin-group-cnn-america-strikes-back-october-6th-2001 | VHS Tape - 2001.10.06 - WHYY The McLaughlin Group, CNN America Strikes Back, October 6th, 
+[SERIES] 2675 | 22m | ep5_20240123 | The Beatles Cartoon - Episode 5 - 16mm Film Print
 [LONG] 2672 | 41h44 | pbs-mystery-poirot-vhs | PBS Mystery: Poirot [VHS home recording]
 2672 | 1h57 | title-t-00-1r | Robocop The Series VHS Rip
 2669 | 1h58 | Dragonball_Z_Episodes_135-139 | Dragonball Z Episodes 135 139
 2666 | 32m | 318v_20240321 | The Walt Disney Comedy and Magic Revue (VHS-RIP)
+2657 | 24m | teletubbies-this-is-our-park-full-episode | Teletubbies: This Is Our Park FULL EPISODE VHS Recording
 2656 | 1h57 | KYWandWTAF1985 | Various Philadelphia TV Recordings from 1985 (Sara, Fame, Check It Out!)
 2641 | 2h01 | 1982-11-27-crucible-of-horror-1971 | Cassandra Peterson espisode 1982 11 27 Crucible Of Horror (1971)
 2627 | 57m | UFO_TLC_WOC_1996 | UFO TLC WOC 1996
+2626 | 1h57 | 1982-09-11-the-oblong-box-1969-price-lee | Cassandra Peterson episode 1982 09 11 The Oblong Box (1969 Price & Lee)
 [LONG] 2607 | 4h47 | nick-or-treat | Ultimate Nick-Or-Treat
 [LONG] 2607 | 3h22 | vhs-tape-tnn-farm-aide-iv-mtv-music-videos | VHS Tape - TNN - Farm Aide IV - MTV - Music Videos
 2598 | 1h09 | Buffy_S06E07_UPN_WOC_2001-11-06 | Buffy S06E07 UPN WOC 2001 11 06
@@ -403,6 +441,7 @@
 2595 | 2h00 | Buffy_And_Angel_WB_WOC_1999-10-19 | Buffy And Angel WB WOC 1999 10 19
 2593 | 20m | Walt_Disney_World_Resort_Holiday_Planner_Video_1996-97_1996_VHSRip | Walt Disney World Resort Holiday Planner Video 1996-97
 2588 | 1h31 | vhs-recording-the-odd-couple-ii-1998 | The Odd Couple II (1998) VHS Recording
+2586 | 24m | doctor-who-the-tenth-planet-episode-4-2000-vhs-reconstruction | Doctor Who - The Tenth Planet: Episode 4 [2000 VHS RECONSTRUCTION]
 2586 | 1h52 | whatmadeamericalaughclassiccomedyofthe30s40s50s1997 | What Made America Laugh - Classic Comedy of the '30s, '40s & '50s (1997)
 2584 | 2h01 | Richie_Rich_NBC_WOC_2000-08-12 | Richie Rich NBC WOC 2000-08-12
 [SERIES] 2582 | 1h29 | jeff-dunhams-christmas-special | Jeff Dunham's Very Special Christmas Special (DVD ISO)
@@ -412,6 +451,7 @@
 2568 | 2h25 | 1978elvisnbcspecialsvhsvcrrip | 1978 Elvis NBC Special ( SVHS VCR Rip)
 [LONG] 2568 | 4h07 | vhs-tape-july-3-1996-channel-2-wesh-jag-sliders-twin-peaks-babylon-5-roseanne | VHS Tape - July 3, 1996 - Channel 2 WESH - JAG, Sliders, Twin Peaks, babylon 5, Roseanne
 2567 | 1h53 | Night_Flight_NBC_WOC_1991-05 | Night Flight NBC WOC 1991 05
+2564 | 1h53 | 1993-10-30-the-spell-1993-schlock-o-thon | Cassandra Peterson episode 1993 10 30 The Spell (1977 Schlock O Thon)
 [SERIES] 2555 | 42m | 20210906_20210906_1711 | Unhappily Ever After WOC S5E1-2 KUSI May 2000
 2552 | 1h02 | Inside_The_Actors_Studio_Whoopi_Goldberg_Bravo_WOC_1998-10 | Inside The Actors Studio Whoopi Goldberg Bravo WOC 1998 10
 [LONG] 2551 | 17h42 | TheBigBreakfastBBC | The BB 2000-01
@@ -428,19 +468,25 @@
 [LONG] 2498 | 10h23 | best-of-the-west-abc-1981 | Best of the West (ABC 1981) - all 22 episodes (syn)
 2497 | 1h53 | IntimateEnemiesLionsandBuffalo | Intimate enemies--lions and buffalo
 [SERIES,LONG] 2494 | 8h11 | g4tape2004 | Full VHS Tape #5 - G4 (2004)
+2491 | 1h44 | 1983-10-29-screamers-1979 | Cassandra Peterson episode 1983 10 29 Screamers (1979)
 2491 | 2h27 | control-freaks | Control Freaks
+2489 | 1h23 | 2007-10-31-horrors-of-spider-island-1960 | Cassandra Peterson episode 2007 10 31 Horrors Of Spider Island (1960)
+2486 | 1h40 | 1984-06-24-schizoid-1980-klaus-kinski | Cassandra Peterson episode 1984 06 24 Schizoid (1980 Klaus Kinski)
 2485 | 2h56 | 1991.00.00-yo-mtv-raps-tape-05-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 05 of 14 - 1991
 [LONG] 2476 | 3h57 | my-vhs-saga-part-8-woc | (My VHS Saga #8) Tales From The Crypt 8 Episodes WOC
 [LONG] 2475 | 6h10 | my-vhs-saga-part-71-woc | (My VHS Saga #71) The WB, ABC Family - Smallville Episodes And Special
 [LONG] 2473 | 6h01 | Twin_Peaks_Part_2_of_2_Season1_Do_the_Right_Thing | Twin Peaks Part 2 of 2 Season1 Do the Right Thing
 2469 | 1h58 | The_Stand_Part_3_ABC_WOC_1994-05-11 | The Stand Part 3 ABC WOC 1994 05 11
+[LONG] 2464 | 4h00 | secret-adventures-episode-4-shrug-the-self-doubting-thomas | Secret Adventures Complete VHS Series
 2462 | 1h28 | Star_Trek_Sci-Fi_Channel_WOC_1998-10-16_0730PM | Star Trek Sci Fi Channel WOC 1998 10 16 0730PM
 2461 | 1h00 | Alien_Autopsy_Fact_or_Fiction_FOX_WOC_1995-08-28 | Alien Autopsy Fact or Fiction FOX WOC 1995 08 28
 [LONG] 2451 | 8h04 | my-vhs-saga-part-46-woc | (My VHS Saga #46) The WB, CBS, Sci-Fi, A&E, ABC (WOC)
 2449 | 10m | vhsvault_The_Movie_Show_-_Outbreak | The Movie Show - Outbreak
+2443 | 9m | bob-the-builder-bob-and-the-badgers-full-episode | Bob The Builder: Bob And The Badgers FULL EPISODE VHS Recording
 2439 | 59m | Everybody_Dance_Now_PBS_1992 | Everybody Dance Now PBS 1992
 2439 | 17m | malucos-do-riso-2004-inc | Malucos Do Riso 2004 INC
 2437 | 2h04 | Disney_s_Very_Merry_Christmas_Parade_1995-ncfNslABxsU | Disney s Very Merry Christmas Parade 1995-ncfNslABxsU
+2426 | 2h07 | 1984-06-17-pigs-1972 | Cassandra Peterson episode 1984 06 17 Pigs (1972)
 [LONG] 2425 | 4h02 | vhs-tape-the-greatest-american-hero-tape-7-of-8 | VHS Tape - The Greatest American Hero - Tape 7 of 8
 2421 | 13m | VCD1453130 | America's Funniest Home Videos, 2/18/1990
 2414 | 1h00 | abc-tgif-12-13-96-family-matters-boy-meets-world-lily-tomlin-hosts-woc | ABC TGIF 12 13 96 Family Matters, Boy Meets World Lily Tomlin Hosts WOC
@@ -452,12 +498,15 @@
 2390 | 2h03 | 1996.06.28-mtv-2-hours-of-120-minutes-with-guest-vjs-the-butthole-surfers-june-28th-1996 | 1996.06.28 - MTV 2 Hours of 120 Minutes with Guest VJs The Butthole Surfers - June 28th, 1
 2388 | 1h28 | terrorvision-1986-vhs | Terrorvision 1986 VHS
 2386 | 1h04 | Inside_The_Actors_Studio_Francis_Ford_Coppola_Bravo_WOC_2001-08 | Inside The Actors Studio Francis Ford Coppola Bravo WOC 2001 08
+2375 | 1h35 | 1986-08-17-straight-jacket-1982 | Cassandra Peterson episode 1986 08 17 Straight Jacket (1982)
 [SERIES] 2374 | 42m | fox-family-tape | Blank VHS Fox Family WOC 1999
 2373 | 37m | Creature_Comforts_1997_Tape | Creature Comforts 1997 Tape
 2373 | 2h04 | vhs-tape-1991-mtv-rockumentary-rod-stewart-30-minutes-with-vj-adam-curry-rod-ste | VHS Tape - 1991 - MTV - Rockumentary - Rod Stewart, 30 Minutes with VJ Adam Curry - Rod St
+2369 | 2h01 | 1983-02-19-beast-of-the-dead-1971 | Cassandra Peterson episode 1983 02 19 Beast Of The Dead (1971)
 2369 | 1h26 | 1993.09.19-mtv-120-minutes-hosted-by-lewis-largent-september-19th-1993 | 1993.09.19 - MTV 120 Minutes Hosted by Lewis Largent - September 19th, 1993
 2365 | 58m | VCD2226190 | Comedy Showcase (10/11/1998)
 [LONG] 2363 | 11h16 | hetty-wainthropp-investigates-vhs | PBS Mystery: Hetty Wainthropp Investigates [VHS home recordings]
+2359 | 1h36 | 1983-12-31-new-years-evil-1980 | Cassandra Peterson episode 1983 12 31 New Year's Evil (1980)
 2358 | 12m | 2024-01-29-12-52-40 | JoJo's Circus Segment 13 A: The Watchamadoodle
 2358 | 1h03 | vhs-tape-rush-chronicles-copy | VHS Tape - Rush - Chronicles - Copy
 2354 | 2h45 | vhs-tape-once-upon-a-time-in-america | VHS Tape - Once Upon a Time in America
@@ -466,6 +515,8 @@
 2334 | 2h01 | vhs-tape-qvc-battle-angel-qvc | VHS Tape - QVC, Battle Angel, QVC
 2333 | 1h00 | The_OC_FOX_WOC_2003-08-12 | The OC FOX WOC 2003 08 12
 2333 | 46m | The_Stand_Part_2_First_47min_ABC_WOC_1994-05-09 | The Stand Part 2 First 47min ABC WOC 1994 05 09
+2331 | 1h41 | 1986-06-29-horror-of-death-1973 | Cassandra Peterson episode 1986 06 29 Horror Of Death (1973)
+2327 | 2h22 | 2004-10-30-the-lottery-1996-movies-to-die-for | Cassandra Peterson episode 2004 10 30 The Lottery (1996 Movies To Die For)
 2327 | 2h04 | VHS161096 | VHS 16-10-96 WOC
 2326 | 1h41 | usa-network-march-1997 | USA Network March 1997 VHS Recording
 2321 | 2h56 | 1991.00.00-yo-mtv-raps-tape-02-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 02 of 14 - 1991
@@ -475,11 +526,14 @@
 2319 | 1h00 | Monk_USA_Network_WOC_2004-02-27 | Monk USA Network WOC 2004 02 27
 2315 | 1h00 | vhs-tape-1984-american-bandstand-shannon | VHS Tape - 1984 - American Bandstand - Shannon
 2305 | 2h57 | 1993.00.00-yo-mtv-raps-tape-11-of-14-1993 | 1993.00.00 - Yo! MTV Raps - Tape 11 of 14 - 1993
+2299 | 22m | Liquid_Television_Episode_20_Master | Liquid Television Episode 20 Master
 [JUNK] 2298 | 1h32 | blank-vhs-1988-star-trek-documentary-no-commercials | The Star Trek Saga: From One Generation To The Next
+2295 | 1h32 | 1982-12-04-dr-black-mr-hyde-1976 | Cassandra Peterson episode 1982 12 04 Dr Black & Mr Hyde (1976)
 [SERIES,LONG] 2292 | 5h05 | dvd-6883-two-and-a-half-men-2006-01-23 | DVD-6883 - Two and a Half Men - January 23, 2006
 [LONG] 2292 | 10h18 | easy-street-nbc-1986 | Easy Street (NBC 1986) - all 22 episodes (syn)
 2290 | 1h02 | Inside_The_Actors_Studio_Dennis_Hopper_Bravo_1995 | Inside The Actors Studio Dennis Hopper Bravo 1995
 2290 | 55m | X-Files_Incomplete_FOX_WOC_1994-05-27 | X-Files Incomplete FOX WOC 1994-05-27
+2284 | 1h41 | 1984-03-17-dr-heckyl-and-mr-hype-1980-oliver-reed | Cassandra Peterson episode 1984 03 17 Dr Heckyl And Mr Hype (1980 Oliver Reed)
 [JUNK] 2284 | 1h28 | 2013-hooters-30th-anniversary-swimsuit-pageant | 2013 Hooters 30th Anniversary Swimsuit Pageant
 [LONG] 2283 | 11h36 | EE2002 | EE 2000
 2283 | 29m | horton-hatches-the-egg-1992 | Horton Hatches the Egg (1992) VHS
@@ -491,6 +545,7 @@
 2271 | 26m | capture-a-813 | Babes S1-14 "Hello, Dolly"
 [LONG] 2265 | 4h57 | cmtsplitscreencreditsaugust2006 | VHS Tape Recording #13
 [SERIES,LONG] 2259 | 4h04 | oct1999tape | Blank VHS Tape: NBC October 1999 Tape
+2257 | 2h11 | 1983-01-08-inn-of-the-frightened-people-1971 | Cassandra Peterson episode 1983 01 08 Inn Of The Frightened People (1971)
 [SERIES] 2249 | 54m | sheena-queen-of-the-jungle-1955-vhs | Sheena - Queen Of The Jungle (1955) [1994 VHS]
 2239 | 40m | Dr_Katz_Comedy_Central_WOC_1997-10 | Dr Katz Comedy Central WOC 1997 10
 2231 | 28m | capture-a-3400 | Totally Hidden Video (2/17/1990)
@@ -503,11 +558,13 @@
 [LONG] 2212 | 7h35 | inaheartbeat2000 | In a Heartbeat
 2212 | 1h59 | wkrptape1acrylic | Tape #7 (1) VHSRip
 2210 | 1h25 | vhs-tape-pbs-digital-american-masters-woody-guthrie-aint-got-no-heart | VHS Tape - PBS Digital - American Masters - Woody Guthrie - Ain't Got No Heart
+2207 | 1h38 | 1984-05-19-beast-in-the-cellar-1970 | Cassandra Peterson episode 1984 05 19 Beast In The Cellar (1970)
 2206 | 25m | meetin_wa_1986 | MEETIN' W.A. (1986) - Jean Luc Godard talks to Woody Allen
 2200 | 24m | capture-a-15 | Jack Hanna's Animal Adventures, 8/15/1998
 2199 | 2h52 | 1991.00.00-yo-mtv-raps-tape-10-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 10 of 14 - 1991
 2196 | 1h03 | Babylon_5_S05E18_TNT_WOC_1998-10-28 | Babylon 5 S05E18 TNT WOC 1998 10 28
 2194 | 2h04 | Walt_Disney_World_Christmas_Day_parade_2004-4IgMiWRhdUM | Walt_Disney_World_Christmas_Day_parade_2004-4IgMiWRhdUM
+2190 | 24m | wkrp-in-cincinnati-season-04-episode-16-circumstantial-evidence | WKRP In Cincinnati: Season 04 Episode 16 Circumstantial Evidence
 [LONG] 2182 | 4h52 | vhs-tape-july-1983-pbs-brideshead-revisited-parts-7-11-tape-2-of-2 | VHS Tape - July 1983 - PBS - Brideshead Revisited - Parts 7-11 - Tape 2 of 2
 2166 | 55m | NatureHumpbackWhales | Humpback Whales
 2163 | 1h37 | the-great-houdini-1976 | The Great Houdini [1976]
@@ -522,6 +579,7 @@
 [LONG] 2149 | 4h39 | i-married-dora-ABC-1987 | I Married Dora (ABC 1987) - 10 episodes
 [SERIES,LONG] 2147 | 4h04 | vts-03-1_20230425_b | Various Television Broadcasts (July-August 1997)
 2146 | 32m | talez-1 | Tales From The DarkSide 1986 WGN9 #garbagepailflixmix
+2145 | 1h39 | 1984-08-19-so-sad-about-gloria-1975 | Cassandra Peterson episode 1984 08 19 So Sad About Gloria (1975)
 [SERIES] 2137 | 2h00 | japanarama-volume-1-h-264-vhsrip-octohex | Japanarama! Volume 1
 [LONG] 2136 | 3h44 | wb-s-2-gilmore-girls-angel-and-abc-thieves | VHS Recordings: Season 2 Premier of Gilmore Girls, Angel, And ABC Thieves [2001, WLVI 56]
 [SERIES] 2133 | 2h02 | nbcoctober2001_201912 | Blank VHS Tape: NBC October 2001
@@ -543,6 +601,7 @@
 [LONG] 2081 | 11h02 | shining-time-station-vhs-recording-collection | Shining Time Station VHS Recording Collection
 [SERIES] 2081 | 2h24 | the-very-best-of-men-behaving-badly-1997-uk-vhs | The Very Best Of Men Behaving Badly (1997 UK VHS)
 [SERIES] 2078 | 1h58 | vts-02-1_20230907 | Complete Broadcast: AMERICAN MASTERS (Vaudeville)—WNET-TV13 Newark, N.J.—November 26, 1997
+2077 | 2h13 | 1983-02-27-island-of-living-horror-1968 | Cassandra Peterson episode 1983 02 27 Island Of Living Horror (1968)
 [LONG] 2076 | 3h11 | vhs-tape-1991.07.11-wesh-magnum-pi-entertainment-tonight-personalities-all-acces | VHS Tape - 1991.07.11 - WESH Magnum PI, Entertainment Tonight, Personalities, All Access N
 2072 | 1h58 | i-love-lucy-woc-2 | TV Land 2004 I Love Lucy WOC #2
 2068 | 27m | capture-a-821 | The Insider (November 16th, 2005)
@@ -555,6 +614,7 @@
 2056 | 2h32 | nbc-2008 | NBC 2008 (WOC)
 2041 | 1h57 | Wild_Texas_Wind_NBC_WOC_1991-09-23 | Wild Texas Wind NBC WOC 1991 09 23
 [LONG] 2041 | 5h33 | brand-new-life-honeymooners_202311 | A Brand New Life (1989)
+2039 | 28m | naturallysadieseason2episode25 | Naturally Sadie Season 2 Episode 25
 2036 | 23m | Comedy_Central_Presents_Dane_Cook | Comedy Central Presents Dane Cook
 2035 | 7m | AmericasFunniestHomeVideos1042002Part4Of4 | America's Funniest Home Videos (10-4-2002)
 2033 | 2h23 | room-for-two-1992-1993 | Room For Two (1992-1993)
@@ -567,6 +627,7 @@
 2014 | 2h55 | 1991.00.00-yo-mtv-raps-tape-06-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 06 of 14 - 1991
 2012 | 2h03 | wb-xena-1 | WB Xena VHS # 1 (WOC)
 2009 | 22m | ray-stevens-amazing-rolling-revue | Ray Stevens Amazing Rolling Revue
+2007 | 2h07 | 1984-09-01-inn-of-the-damned-1975 | Cassandra Peterson episode 1984 09 01 Inn Of The Damned (1975)
 [LONG] 2007 | 4h44 | vhs-tape-1991.01.27-kdvr-super-bowl-xxv-buffalo-bills-vs.-new-york-giants-january-27th-1991 | VHS Tape - 1991.01.27 - KDVR - Super Bowl XXV - Buffalo Bills vs. New York Giants - Januar
 [SERIES] 2005 | 30m | 3x-3-eyes-vhs-2 | 3x 3 Eyes Vol. 2 (English Dub)
 [LONG] 2000 | 7h59 | red-green-show-pbs-telethon | Red Green Show PBS Telethon 1999-2000
@@ -581,12 +642,14 @@
 1964 | 1h28 | vhs-tape-rumplestilskin | VHS Tape - Rumplestilskin
 1963 | 1h02 | Faith2000FaithHillTVSpecial | The Faith Hill Special (2000) WOC
 1962 | 29m | capture-a-790 | Chicken Soup (Pilot), 9/12/1989
+1959 | 1h24 | 1984-07-14-kiss-daddy-goodbye-1981 | Cassandra Peterson episode 1984 07 14 Kiss Daddy Goodbye (1981)
 [SERIES,LONG] 1958 | 6h01 | dvd-transfer-8 | DVD Transfer 8 (Mostly late 1992 - 1 partial and 1 full Little Mermaid at beginning)
 [LONG] 1953 | 6h01 | Degrassi_Junior_High_S01E01_to_S01E12_The_N_WOC_2005-10 | Degrassi Junior High S01E01 to S01E12 The N WOC 2005 10
 1952 | 1h32 | Rolling_Stones_Rock_and_Roll_Circus | Rolling Stones Rock and Roll Circus
 [SERIES] 1946 | 49m | wkrp-in-cincinnati-season-02-episodes-09-10-baby-if-youve-ever-wonderedbaileys-big-break | WKRP In Cincinnati: Season 02 Episodes 09-10 Baby, If You've Ever Wondered/Bailey's Big Br
 1945 | 1h10 | 1973-12-22-poco-isley-brothers-billy-joel-mahavishnu-orchestra-timing-strip-on-screen | Don Kirshner's Rock Concert (December 22, 1973) Poco, Isley Brothers, Billy Joel, Mahavish
 1944 | 1h18 | TheVistaGroup-BeAClownRinglingBrosBarnumBailey | 1987 VHS • Be a Clown VHS: Ringling Bros. and Barnum & Bailey 60 FPS
+1944 | 2h53 | episode-6-episode-7 | Ambassadors of Death (NTSC Live Off-Air from WLIW in Long Island, NY) [1990-07-28 & 1990-0
 1938 | 2h00 | vhs-tape-five-episodes-of-cheers_20231216 | VHS Tape Five Episodes Of Cheers
 [SERIES] 1927 | 2h01 | vts-01-1_20250412_1551 | ABC TGIF (January 11, 1991)
 [LONG] 1925 | 3h45 | vhs-tape-1985.12.31-5th-annual-mtv-new-years-eve-rock-n-roll-ball-night-flight | VHS Tape - 1985.12.31 - 5th Annual MTV New Years Eve Rock N' Roll Ball - Night Flight
@@ -611,6 +674,7 @@
 [LONG] 1856 | 4h08 | 3rd-rock-from-the-sun-wull-and-grace-the-jeff-foxworthy-show-mr.-rock-the-ring-o | 3rd Rock From The Sun Wull And Grace The Jeff Foxworthy Show Mr. Rock The Ring Orlando Nig
 1853 | 2h52 | 1991.00.00-yo-mtv-raps-tape-07-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 07 of 14 - 1991
 [LONG] 1853 | 3h00 | takeshis-castle-woc | takeshi's castle japanese broadcasts w/o/c
+1846 | 22m | Liquid_Television_Episode_22_Master | Liquid Television Episode 22 Master
 1846 | 2h03 | vhs-tape-vh1-classic-direct-tv-queensryche-the-art-of-live-2003-mtv2-vh1-classic | VHS Tape - VH1 Classic - Direct TV - Queensryche - The Art of Live 2003 - MTV2 - VH1 Class
 1843 | 55m | Nova_Kidnapped_By_UFOs_PBS_1996 | Nova Kidnapped By UFOs PBS 1996
 1841 | 56m | SpermWhalesTheRealMobyDick | Sperm Whales : The Real Moby Dick
@@ -619,67 +683,3 @@
 1837 | 31m | q.e.d.-nuclear-war-a-guide-to-armageddon-mp4 | Q.E.D. - Nuclear War A Guide To Armageddon - MP4
 [SERIES] 1835 | 22m | TheNerd1989Pilot | The Nerd (1989) Unsold Pilot
 1834 | 2h01 | vhs-tape-1996-the-cure-live-in-london | VHS Tape - 1996.05.12 - MTV - The Cure - Live in London - May 12th, 1996
-[LONG] 1831 | 5h00 | WildBrain-Shows-On-Light-TV | Wimzie's House, Country And City Mouse, Paddington, Richard Scarry, and Madeline on Light 
-[LONG] 1824 | 4h32 | vhs-tape-tcm-parachute-batallion-tcm-fanatic-powder-town-china-venture | VHS Tape - TCM - Parachute Batallion, TCM Fanatic, Powder Town, China Venture
-1818 | 1h08 | The_Stand_Part_2_Last_68min_ABC_WOC_1994-05-09 | The Stand Part 2 Last 68min ABC WOC 1994 05 09
-[LONG] 1817 | 4h01 | Episodes_of_Taxi | Episodes of Taxi
-1815 | 2h03 | alfred-hitchcocks-foreign-correspondent-amc | Alfred Hitchcock's Foreign Correspondent [AMC]
-1812 | 1h51 | Best_Of_SNL_Steve_Martin_1992_StarMaker_Tape | Best Of SNL Steve Martin 1992 StarMaker Tape
-1812 | 59m | E_True_Hollywood_Story_Gary_Busey_WOC_1998 | E True Hollywood Story Gary Busey WOC 1998
-[SERIES] 1809 | 2h00 | japanarama-volume-2-h-264-vhsrip-octohex | Japanarama! Volume 2
-[LONG] 1805 | 11h54 | wral-tv-5-february-1993-tape-disc-1 | VHS Tape - WRAL TV-5 (CBS) February 14-15 1993 Tape
-1804 | 28m | Computer_Chronicles_Software_Piracy_S07E10_PBS_1990-06 | Computer Chronicles Software Piracy S07E10 PBS 1990 06
-1802 | 56m | Great_Performances_The_Tailor_Of_Gloucester_PBS_1989 | Great Performances The Tailor Of Gloucester PBS 1989
-[SERIES,LONG] 1801 | 4h12 | kath-and-kim-series-3-tape-1 | Kath And Kim - Series 3 (2004 VHS)
-1800 | 56m | IcelandFireAndIce | Iceland : Fire and Ice
-[LONG] 1798 | 7h12 | my-vhs-saga-part-36-woc | (My VHS Saga #36) UPN, ABC, The WB, Sci-Fi (WOC)
-1797 | 2h42 | GET_SMART_and_THE_TRIP | GET SMART and THE TRIP
-1797 | 49m | John_F_Kennedy_Jr_Biography_1999_Tape | John F Kennedy Jr Biography 1999 Tape
-1796 | 1h17 | i-spy-a-runaway-robot-and-other-stories-2003 | I SPY A Runaway Robot and Other Stories (2003) VHS
-[LONG] 1794 | 5h59 | Lipstick_On_Your_Collar_3_Volumes | Lipstick On Your Collar 3 Volumes
-1793 | 2h05 | Inside_The_Actors_Studio_Clint_Eastwood_Bravo_WOC_2003-10-24 | Inside The Actors Studio Clint Eastwood Bravo WOC 2003 10 24
-1790 | 57m | The_Unit_CBS_WOC_2006-10-03 | The Unit CBS WOC 2006 10 03
-[LONG] 1787 | 11h59 | the-good-life-s-1-ep-1-1975 | The Good Life (1975-78 TV Sitcom)
-1784 | 2h48 | inferno-ntsc-live-off-air | Inferno (NTSC Live Off-Air from WLIW in Long Island, NY) [1990-08-11]
-1782 | 4m | vhsvault_Moviedrome_-_Kiss_Me_Deadly | Moviedrome - Kiss Me Deadly
-1780 | 28m | Movie_Magic_Creating_With_Characters_Discovery_Channel_WOC_1996 | Movie Magic Creating With Characters Discovery Channel WOC 1996
-1777 | 55m | The_Practice_ABC_WOC_1999-04-18 | The Practice ABC WOC 1999 04 18
-[LONG] 1777 | 7h57 | whatsonthetapesunsorted | What's On The Tapes? Random UK TV VHS Rips (Part 1)
-1775 | 1h01 | Inside_The_Actors_Studio_Harvey_Keitel_Bravo_WOC_1998-10 | Inside The Actors Studio Harvey Keitel Bravo WOC 1998 10
-1770 | 10m | AntiquesRoadshow2142000Part4Of4 | Antiques Roadshow (2-14-2000)
-1767 | 21m | whose-line-is-it-anyway-s03e09 | Whose Line Is It Anyway S03E09
-[SERIES,LONG] 1765 | 6h03 | g4aotsxplayfebmarch2007 | Full VHS Tape #39 - G4 (2007)
-1764 | 14m | HitTripDollyPartonSegment1998 | Hit Trip - Dolly Parton segment (1998)
-1764 | 28m | Superman-cartoons-r-fun-vhs | Superman Cartoons R Fun (VHS)
-1764 | 2h44 | vhs-tape-rush-albany-ny-october-19th-1996 | VHS Tape - Rush - Albany, NY - October 19th, 1996
-1760 | 8m | star-trek-adventure-prod-1230-1 | Star Trek Adventure: Production 1230-1
-1759 | 2h05 | all-in-the-family-norman-lears-picks-vhs-mkv-encode | All In The Family (VHS Rip from TVLand - Norman Lear's Picks)
-[LONG] 1753 | 5h06 | christy-wral-tv-5-cbs-1994 | VHS Tape - Christy WRAL TV 5 CBS (1994)
-[SERIES,LONG] 1750 | 18h36 | techtvtape1 | Full VHS Tape #7 - TechTV (2002)
-1744 | 57m | KingdomOfTheIceBearTheFrozenOcean | Kingdom of the Ice Bear. The Frozen Ocean
-1744 | 1h00 | Monk_USA_Network_WOC_2004-01-23 | Monk USA Network WOC 2004 01 23
-1742 | 58m | TheGreatAirRaceof1924 | The Great Air Race of 1924
-1734 | 2h55 | 1991.00.00-yo-mtv-raps-tape-04-of-14-1991 | 1991.00.00 - Yo! MTV Raps - Tape 04 of 14 - 1991
-1733 | 1h13 | 1982.09.27-kron-friday-night-videos-music-videos | 1982.09.27 - KRON - Friday Night Videos - Music Videos
-1731 | 1h31 | mtv-journey-at-the-summit-theater-houston-tx-november-1981-profiles-in-rock-roger-daltrey-1983 | MTV - Journey at the Summit Theater Houston, TX - November 1981, Profiles in Rock - Roger 
-[SERIES] 1731 | 57m | sooty_202003 | Sooty's Magic Show UK VHS (2001)
-1726 | 59m | 24_FOX_WOC_2005-04-25 | 24 FOX WOC 2005 04 25
-1723 | 2h02 | garth-and-rudy | Garth Live in Central Park - VHS Recording - HQ
-[SERIES,LONG] 1722 | 5h25 | DancingNewsandMore1990 | Blank VHS Tape: Unlabeled Maxell T-120 Tape (1990/1991)
-1721 | 35m | capture-a-3806 | Late Late Show with Craig Ferguson (partial), 4/30/2007
-[LONG] 1720 | 3h37 | 1985.06.12-mtv-1.5-hours-with-vjs-nina-blackwood-alan-hunter-june-12th-1985 | 1985.06.12 - MTV Rock 'n Roll of the 80s, a Visual History Part 2 & VJs Nina Blackwood & A
-[SERIES,LONG] 1719 | 3h01 | vts-01-1_20221024 | Various Television Recordings (May 1999)
-1718 | 57m | MonkeyIsland | Monkey Island
-[SERIES,LONG] 1716 | 6h11 | vts-01-1_20220914_0616 | Various Television Recordings (June 1999)
-1712 | 1h22 | Brooklyn_Bridge_PBS_2_WPBT_2001 | Brooklyn Bridge PBS 2 WPBT 2001
-[SERIES] 1712 | 2h00 | foxfamilymichaeljordan1999 | Full VHS Tape #22 - Fox Family (1999)
-[LONG] 1703 | 7h44 | my-vhs-saga-part-47-woc | (My VHS Saga #47) FOX, ABC, CBS (WOC)
-1702 | 51m | FungiTheRottenWorldAboutUs | The Rotten World About Us
-1701 | 1h02 | JAG_USA_Network_WOC_2003-06-27_0630PM | JAG USA Network WOC 2003 06 27 0630PM
-1697 | 2h18 | Driving_Miss_Daisy_VHS_Recording_1993 | Driving Miss Daisy VHS Recording 1993
-1697 | 28m | Movie_Magic_Its_A_Jungle_Out_There_Discovery_Channel_WOC_1995 | Movie Magic Its A Jungle Out There Discovery Channel WOC 1995
-1696 | 2h01 | Spin_City_S04_Finale_and_2020_ABC_WOC_2000-05-24 | Spin City S04 Finale and 2020 ABC WOC 2000 05 24
-1691 | 1h00 | Inside_The_Actors_Studio_Melanie_Griffith_Bravo_WOC_2001-07 | Inside The Actors Studio Melanie Griffith Bravo WOC 2001 07
-1688 | 1h39 | The_Waltons_The_Childrens_Carol_1991_Warner_Home_Video_Tape | The Waltons The Childrens Carol 1991 Warner Home Video Tape
-1687 | 57m | fullhouse-michelle | FH-Michelle Rides Again(uncut)
-1685 | 2h28 | 1982.05.30-mtv-2.5-hours-with-vjs-martha-quin-alan-hunter-may-30th-1982 | 1982.05.30 - MTV 2.5 Hours with VJs Martha Quin & Alan Hunter - May 30th, 1982

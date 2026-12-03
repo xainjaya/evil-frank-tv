@@ -1,4 +1,4 @@
-# Ch 130 Home, Garden & Travel (hgtv): 413 tapes
+# Ch 130 Home, Garden & Travel (hgtv): 429 tapes
 # [flags] views | length | archive id | title
 [LONG] 250879 | 11h28 | the-joy-painting-almost-hd | The Joy of Painting (Almost HD Collection)
 [LONG] 7521 | 65h27 | this-old-house-carlisle-vhs-home-recordings | This Old House [VHS home recordings]
@@ -43,11 +43,13 @@
 1198 | 56m | BasicCarpentry | Home Improvement Videos Basic Carpentry
 [SERIES] 1186 | 1h17 | HometimeContractingAHomeVol2-1994 | Hometime - Contracting a Home Vol. 2
 1155 | 2h02 | vintage-tv-ren--stimpy-wpwr-wads-home-improvement-misc-programs-wciu-wads | [Vintage TV] Ren & Stimpy (WPWR w/ads); Home Improvement; Misc Programs (WCIU w/ads)
+1123 | 26m | 20181012193704 | Martha's Sewing Room Program 101
 1098 | 32m | HometimeHowToClinicRoofing1998 | Hometime How-to Clinic - Roofing
 1096 | 1h01 | sewing-with-nancy-carefree-machine-embroidery | Sewing With Nancy Carefree Machine Embroidery
 1091 | 44m | HometimeHowToClinicBasicLandscaping1994 | Hometime How-to Clinic - Basic Landscaping
 1079 | 1h16 | fine-woodworking-router-joinery-with-gary-rogowski | Fine Woodworking Router Joinery With Gary Rogowski
 1067 | 20m | VietnameseWaterPuppetry | Water Puppetry, Vietnamese
+1066 | 27m | capture-a-3131 | Room By Room episode (most), February 1998
 1055 | 35m | corazones-de-terciopelo-1992 | Corazones De Terciopelo (1992) [No English Subtitles]
 1048 | 33m | HometimeHowToClinicBasicDecks1994 | Hometime How-to Clinic - Basic Decks
 1024 | 1h13 | pbs-hometown-decks-hevrolet-vhs-1987 | PBS Hometime Decks video presented by Chevrolet (VHS, 1987)
@@ -71,6 +73,7 @@
 747 | 28m | works-in-my-house-1998 | Works: In My House (1998) VHS
 741 | 41m | PortraitOfAGardener | Portrait Of A Gardener
 740 | 1h28 | couture-techniques-for-sewing-pants-1989 | Couture Techniques For Sewing Pants (1989)
+726 | 29m | capture-a-3134 | Interiors by Design episode, February 1998
 721 | 26m | GardeningForRealPeople | Gardening For Real People
 706 | 1h11 | CarCareSeminarBrakeSystemRepairsChampionAutoStoresInc.1990 | Car Care Seminar - Brake System Repairs
 702 | 2h06 | home-improvement-segments-1998 | Various Home Improvement Segments (1998)
@@ -81,6 +84,7 @@
 637 | 28m | MorgusPresentsDIYHomeNuclearPowerPlant1987WGNOTVNewOrleansLa | Morgus Presents - DIY Home Nuclear Power Plant
 637 | 55m | TheVistaGroup-ShopSecretsfromMasterCraftsmen1993 | 1993 VHS • Shop Secrets from Master Craftsmen 60 FPS
 [LONG] 616 | 6h08 | td-4-raiders | VHS 1989 WBGU PBS WNWO-TV ABC sunday night movie the movie channel raiders lost arc raw co
+614 | 29m | capture-a-3133 | Room for Change episode, February 1998
 586 | 1h00 | TheVistaGroup-SewingWithNancySilkRibbonElegance | 1995 VHS • Sewing with Nancy: Silk Ribbon Elegance 60 FPS
 583 | 1h43 | ArtSafety_1988 | Art Safety: Hazards and Precautions (1988)
 582 | 1h03 | CarCareSeminarAutoBodyRepairChampionAutoStoresInc.1990 | Car Care Seminar - Auto Body Repair
@@ -88,6 +92,7 @@
 [SERIES] 572 | 1h59 | TheVistaGroup-ElizabethZimmermannsKnittingGlossaryVol1_1987 | 1987 VHS • Elizabeth Zimmermann's Knitting Glossary Vol 1 60 FPS
 [LONG] 566 | 5h51 | pt-5-5-oldmovie | VHS 1990 PBS HBO new yankee workshop movies hot to trot condorman animal crackers
 [LONG] 549 | 5h43 | pbs-4-6 | VHS 1990 WBGU PBS 4 new yankee workshop the woodrights shop
+536 | 26m | 20181012200352 | Martha's Sewing Room Program 102
 527 | 43m | burkes-backyard-20031017 | Burke's Backyard - New Zealand special (missing start - 17/10/2003)
 504 | 1h04 | auto-body-repair | Auto Body Repair
 501 | 1h05 | CrossStitchForFun | Cross Stitch For Fun (VHS)
@@ -147,10 +152,12 @@
 [LONG] 308 | 5h45 | wpbs-2-5-cweav-2 | VHS 1990 WBGU PBS country basket weaving new yankee workshop woodcarving
 [LONG] 303 | 5h05 | all-dogs-go-to-heaven-1-2 | All Dogs Go To Heaven 1& 2
 [LONG] 302 | 5h24 | 1988-04-njn-new-jersey | Homestretch x 6 | Joy of Painting | Good Health | World of Survival | NJN News | Nightly B
+299 | 29m | capture-a-671 | Home Front episode, December 1996
 295 | 1h25 | japanese-pottery-denver-art-museum | Japanese Pottery Techniques Lecture and Demonstration (Denver Art Museum, 1999)
 294 | 29m | the-fix-hgtv-taped-1-29-2000 | The Fix (HGTV), 1/29/2000
 [LONG] 293 | 3h13 | cle-b08 | CLE-B08
 291 | 59m | vintage-vhs-sewing-with-nancy-bridal-gowns | [Vintage VHS] Sewing With Nancy: Bridal Gowns
+290 | 23m | bonus-episode-roar-1981-video-version.mp-3 | Bonus Episode | Roar (1981) [video version].mp 3
 290 | 30m | quick-n-easy-crafts | QUICK 'n EASY CRAFTS - Carol Duvall (1991) [VHS]
 286 | 1h03 | at-home-for-the-holidays-your-guide-to-decorating-entertaining-craft-ideas-from- | At Home For The Holidays: Your Guide To Decorating, Entertaining & Craft Ideas From The Ex
 286 | 8m | bitter-harvest-1983 | Bitter Harvest (Farming) 1983 D.D.Teoli Jr. A.C.
@@ -171,7 +178,7 @@
 241 | 8m | techno_202606 | TechNO
 241 | 1h01 | vintage-vhs-sewing-with-nancy-amazing-machine-embroidery | [Vintage VHS] Sewing With Nancy: Amazing Machine Embroidery
 239 | 27m | TheVistaGroup-MaryKayTheRunwayCollection1997 | 1997 VHS • Mary Kay The Runway Collection 60 FPS
-[LONG] 237 | 3h53 | youtube-collection-91 | Youtube Collection 91 - How-To Video (FULL)
+[JUNK,LONG] 237 | 3h53 | youtube-collection-91 | Youtube Collection 91 - How-To Video (FULL)
 235 | 33m | baby-lock-function-fashion | Babylock Function and Fashion: How, When & Where to Use Your Serger
 234 | 1h08 | sewingwithnancydecoratingonthedoubleaonehourvideobytvsnancyzieman1 | Sewing With Nancy Decorating On The Double A One Hour Video By Tv's Nancy Zieman
 234 | 53m | travel-the-world-switzerland | Travel the World - Switzerland (1996) [VHS]
@@ -214,6 +221,7 @@
 179 | 54m | walking-the-line-2001 | Walking The Line (2001)
 [SERIES] 178 | 30m | vid-20230910-163004 | Gardeners' World Pocket Guide: Herbs (1997 UK VHS)
 177 | 15m | UTileItYourselfFloorsLambProductions1987 | U-Tile It Yourself - Floors
+176 | 2h18 | tykotv-ep-1 | TYKO:TV Episode 1
 176 | 4m | winnie-the-pooh-scrapbooking-with-tigger_202508 | Winnie The Pooh Scrapbooking With Tigger VHS Capture
 174 | 2h12 | beavis-and-butthead-and-home-inprovements-tape-6 | Beavis And Butthead And Home Inprovements Tape # 6
 [SERIES] 173 | 1h30 | cabaret_voltaire | Mute Film presents Cabaret Voltaire (Doublevision Present, VHS rip)
@@ -235,6 +243,7 @@
 152 | 20m | echo-hedge-trimmer-safety-1996-vhs-d.-d.-teoli-jr.-a.-c. | Echo Hedge Trimmer Safety 1996 VHS D. D. Teoli Jr. A. C.
 [LONG] 151 | 4h05 | tape-221_202404 | TVSN timeshift - 24 April 2009
 148 | 29m | homeright-how-to-paint-1997 | HomeRight How To Paint (1997)
+[LONG] 146 | 5h02 | 0prah_Ellen_The-Critic_Animainiacs_Spring-1995 | Oprah, Ellen, The Critic, Animaniacs, More! Spring 1995
 [LONG] 146 | 6h06 | cle-b05 | CLE-B05
 145 | 31m | grip-tite-magnetic-featherboard | "Grip-Tite Magnetic Featherboard" VHS
 [SERIES] 145 | 35m | thejoyofgardeningvol2 | The Joy of Gardening Vol.2: Tomatoes & Salads
@@ -266,6 +275,7 @@
 123 | 24m | designerschallenge210 | Designer's Challenge S2E10 "Dunbar" (2001)
 123 | 10m | dr-vacuum-chipper-d.-d.-teoli-jr.-a.-c. | DR Vacuum Chipper D. D. Teoli Jr. A. C.
 123 | 54m | object-praha-v-momentument | OBJECT:PRAHA V : Momentument (2025)
+122 | 8m | capture-a-3132 | Bed & Bath Design episode (partial), February 1998
 122 | 22m | gene-the-pumpkin-man-vhs-tapes | Gene The Pumpkin Man VHS tapes
 [SERIES] 121 | 30m | vid-20230910-170042 | Gardeners' World Pocket Guide: Plants for Shade (1997 UK VHS)
 120 | 4m | mmc-improvement-93 | (1993) Mickey Mouse Club 'Home Improvement' Guest Day Segment
@@ -277,19 +287,23 @@
 114 | 8m | dr-power-grader-d.-d.-teoli-jr.-a.-c. | DR Power Grader D. D. Teoli Jr. A. C.
 [SERIES] 113 | 30m | vid-20240327-131553 | Gardeners' World Pocket Guide: Winter Colour (1997 UK VHS)
 112 | 30m | singer-3-4-thread-overlock-instructional-video-pn-64-505255-109-with-differential-feed-1992 | Singer 3/4 Thread Overlock Instructional Video - PN 64-505255-109 With Differential Feed (
+112 | 2h47 | the-ornamental-kitchen-garden-1990-episode-1 | The Ornamental Kitchen Garden (1990 TV Series)
 111 | 1h06 | 1988_Fashion_Show_for_the_Fresno_FiberArts_Guild. | 1988 Fashion Show for the Fresno FiberArts Guild.
 [SERIES] 111 | 28m | come-quilt-with-georgia-lap-quilting-full-vhs | Come Quilt With Georgia: Lap Quilting [Full VHS]
+111 | 20m | excerpt-from-2002-episode-of-doll-house | Excerpt from 2002 episode of Doll House
 111 | 1h26 | robyn-thompsons-rehabbing-houses-from-beginning-to-end-tape-2-rehabbing-the-interior-2000 | Robyn Thompson’s Rehabbing Houses from Beginning to End - Tape 2: Rehabbing the Interior (
 110 | 16m | dr-wood-chipper-d.-d.-teoli-jr.-a.-c. | DR Wood Chipper D. D. Teoli Jr. A. C.
 110 | 17m | the-carol-duvall-show-partial-1-29-2000 | The Carol Duvall Show (partial), 1/29/2000
 [SERIES] 110 | 30m | vid-20240327-124509 | Gardeners' World Pocket Guide: House Plants (1997 UK VHS)
 109 | 1h01 | TheVistaGroup-SewingwithNancyCarefreeMachineEmbroidery1997 | 1997 VHS • Sewing with Nancy Carefree Machine Embroidery 60 FPS
 109 | 20m | easy-does-it-january-17-1994 | Easy Does It (January 17, 1994)
+108 | 15m | excerpts-from-a-2000-episode-of-doll-house | Excerpts from a 2000 episode of Doll House
 108 | 1h09 | ujamaa-s2e3 | The Ujamaa Hour S2E3 (Divesting From Capitalism Thru Cooperative Social Provisioning) w/La
 106 | 58m | ANA-DIG-COL-HUBERT-TIEL-AVV-001 | Modeshow di Knockout models agency (2001)
 103 | 33m | dann-vazquezs-short-films-video-to-go-free-vhs-rental | Dann Vazquez's Short Films Video To Go Free VHS Rental
 103 | 27m | vintage-vhs-common-sense-cupboard-cooking-with-kitchen-craft-cookware-by-west-bend | [Vintage VHS] Common Sense Cupboard Cooking with Kitchen Craft Cookware by West Bend
 102 | 28m | 1994-0615-tv-abc-oh-wewstv-home-improvement | Home Improvement • S03E13 • Slip Sleddin' Away (VHS Recording, W/O/C, June 15, 1994)
+102 | 12m | excerpt-from-a-1998-episode-of-doll-house | Excerpt from a 1998 episode of Doll House
 96 | 43m | exploring-bonsai | EXPLORING BONSAI with Robin Tate (1990) [VHS]
 95 | 19m | runway-safety-listen-up-read-back-fly-right | Runway Safety Listen Up Read Back Fly Right
 94 | 19m | echo-brush-weed-cutter-safety-1993-vhs-d.-d.-teoli-jr.-a.-c. | Echo Brush Weed Cutter Safety 1993 VHS D. D. Teoli Jr. A. C.
@@ -304,6 +318,7 @@
 80 | 2h10 | mwf-bingalo-bungalow | Bingalo Bungalow at the Knitting Factory
 79 | 1h48 | mwf-241-sophie-vielle | Sophie Vielle Sampler
 78 | 7m | dr-walk-behind-leaf-lawn-vac-d.-d.-teoli-jr.-a.-c. | DR Walk Behind Leaf & Lawn Vac D. D. Teoli Jr. A. C.
+77 | 7m | excerpt-from-a-1998-episode-of-doll-house-2 | Excerpt from a 1998 episode of Doll House (2)
 76 | 14m | clob_000013 | Long Beach Airport, The Reopening of Runway 25 Right
 76 | 21m | echo-chainsaw-safety-2004-d.-d.-teoli-jr.-a.-c. | Echo Chainsaw Safety 2004 D. D. Teoli Jr. A. C.
 75 | 56m | dni.ncaa.IGRMS-VHSC_29-VHS | Jakhau Embroidery and Fishing Work of Kutch, Gujarat
@@ -374,6 +389,7 @@
 33 | 1h16 | ujamaa-s2e2 | The Ujamaa Hour S2E2 (Cultivating A Community Wealth Agenda) w/Danielle Mkali & M'lea Conn
 32 | 1h17 | ujamaa-s3e7 | The Ujamaa Hour S3E7 (Transforming Our Vision of Justice) w/LaSaia Wade
 31 | 5m | 1990-selover-library-quilt-display-setup | 1990 Selover Library Quilt Display Setup (Chesterville, Ohio)
+[SERIES] 31 | 22m | a-house-for-all-seasons-partial-episode-circa-mid-1980s | A House For All Seasons (partial episode, circa mid-1980s)
 [JUNK] 31 | 2h56 | hardcore-party-kotka-21-04-1990-02-teurasjate-kohina-tv | Hardcore Party, Kotka 21.04.1990
 31 | 58m | ujamaa-s2e1 | The Ujamaa Hour S2E1 (Building Upon Informal Economies)
 30 | 55m | 1999-movie-adobe-photoshop-for-beginners | Adobe Photoshop for Beginners with Scott Kelby (1999)

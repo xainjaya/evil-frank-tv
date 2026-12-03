@@ -1,4 +1,4 @@
-# Ch 32 Horror Movies (horror): 652 tapes
+# Ch 32 Horror Movies (horror): 661 tapes
 # [flags] views | length | archive id | title
 171067 | 1h45 | young.-frankenstein.-1974.1080p.-brrip.x-264.-yify-62553139-alq-13 | Young. Frankenstein 1974
 165593 | 3h03 | Nosferatu1922 | Nosferatu (1922)
@@ -59,6 +59,8 @@
 55391 | 1h32 | TheDrillerKillerwithSpanishSubtitles | The Driller Killer (with spanish subtitles)
 55146 | 1h05 | TheDrumsofJeopardy | The Drums of Jeopardy
 55008 | 2h34 | Stalker_20161028 | Andrei Tarkovsky: "Stalker"
+54156 | 52m | TheHypnoticEyeEpisode4 | The Hypnotic Eye Episode 4
+53783 | 53m | CountrockulasTheaterForTheInsaneHalloweenEpisode9 | Countrockula's Theater for the Insane! Halloween Episode 9
 53577 | 1h30 | SnakePeople | Snake People
 53381 | 3h02 | The_Vampire_Bat_1933 | The Vampire Bat
 52958 | 1h30 | thehowling1981_202002 | The Howling ( 1981)
@@ -76,6 +78,7 @@
 49565 | 2h45 | violence-jack-all-ovas | VIOLENCE JACK ALL OVAs(1986-1990) WIDESCREEN
 49257 | 1h02 | TheInvisibleGhost | Invisible Ghost
 49111 | 1h33 | TheRevengeOfDr.X | The Revenge Of Dr. X
+49088 | 59m | TheHypnoticEyeEpisode9 | The Hypnotic Eye episode 9
 48317 | 2h58 | ShockerInternetDriveIn-Week17maniacMayhem_175 | Shocker Internet Drive In - Week 17: "Maniac Mayhem"
 48200 | 1h27 | DevilTimesFive_977 | Devil Times Five
 48142 | 50m | mysterious_mr_wong | Mysterious Mr. Wong, The
@@ -83,7 +86,9 @@
 47742 | 52m | CountrockulasTheaterForTheInsaneShow8 | Countrockula's Theater for the Insane! show #8
 47288 | 1h03 | CurseOfTheAztecMummylaMaldicionDeLaMomiaAzteca1957-English | Curse of the Aztec Mummy (La Maldicion De La Momia Azteca) 1957 - English
 46950 | 1h31 | the-house-on-the-edge-of-the-park-1980 | The House On The Edge Of The Park( 1980)
+46728 | 58m | TheHypnoticEyeEpisode5 | The Hypnotic Eye episode 5
 46485 | 1h30 | DestroyAllMonstersRedMenace | Destroy All Monsters (AIP version - HD reconstruction)
+46023 | 50m | CountrockulasTheaterForTheInsaneEpisode5 | Countrockula's Theater for the Insane episode 5
 45452 | 1h18 | KeepMyGraveOpen_1976 | Keep My Grave Open
 45175 | 1h32 | sisters.-1972.720p.-blu-ray.x-264-838479055489 | Sisters (1972)
 45031 | 1h42 | videoplayback_20180203_1534 | The Mountain of the Cannibal God
@@ -92,6 +97,7 @@
 43913 | 1h11 | WhitePongo | White Pongo
 43639 | 1h27 | SistersofDeath | Sisters of Death
 43033 | 56m | curious-george-a-halloween-boo-fest-2013-universal-dvd-video | Curious George: A Halloween Boo Fest (DVD)
+42692 | 57m | new-video_20230625 | Episode 79 | Lolita (1962 & 1997) [video version]
 42611 | 1h15 | TheHumanMonster720p1939 | The Human Monster
 42199 | 1h23 | The_Cat_and_the_Canary | The Cat and the Canary
 42145 | 1h20 | jess-franco-5557 | Jess Franco 5557
@@ -413,6 +419,7 @@
 9730 | 1h35 | reincarnation-2005 | Reincarnation [2005]
 9720 | 1h08 | the.-pearl.-of.-death.-1944 | The Pearl of Death (1944)
 9715 | 1h31 | the-vampire-lovers-1970_202406 | The Vampire Lovers (1970)
+9617 | 57m | SpookShowEpisode13UnluckyForSome | SPOOK SHOW EPISODE 13 Unlucky For Some
 9585 | 1h33 | halloween-ii-1987-mca-vhs-rip | HALLOWEEN II 1987 MCA VHS RIP
 9566 | 18h31 | saga-viernes-13-microhd-1080-px | Saga Viernes 13
 9561 | 1h29 | the-victim-1980 | The Victim (1980)
@@ -456,6 +463,7 @@
 8597 | 1h29 | CountSchlockulasShockShowVolume12 | Count Schlockula's Shock Show Volume 12
 8573 | 4h50 | 1BandhDarwazaEnglishSubs | Bandh Darwaza (The Closed Door) ( English Subs)
 8546 | 1h24 | killer-bean-forever-4-k-official-full-movie_202103 | Killer Bean Forever 4 K Official FULL MOVIE
+8536 | 51m | some-mothers-2 | Some Mothers Do 'Ave 'Em Series 2 & Christmas Specials
 8513 | 58m | tom-and-jerry-halloween-special | TOM AND JERRY HALLOWEEN SPECIAL (1987)
 8508 | 1h18 | izbavitelj-1976 | Izbavitelj (1976)
 8446 | 1h23 | countess-perverse-1973 | Countess Perverse (1973) (french+subs)
@@ -619,6 +627,7 @@
 5766 | 1h16 | IBuryTheLiving720p1958 | I Bury the Living
 5752 | 1h35 | y-2-mate.is-ultimo-deseo-hd-1976-con-nadiuska-gd-0-ay-7k-2wx-e-720p-1628558015960 | Último deseo(1976)
 5748 | 17h59 | oldvideomanscariest | Old Video Man's Scariest Movies Archive
+5746 | 2h26 | HorrorHabitHS1 | The HorrorHabit Roku Channel 2017 Halloween Special - episode #1
 5742 | 57m | thomas-halloween-adventures | Thomas & Friends: Thomas' Halloween Adventures (Original 2006 Release)
 5740 | 1h41 | evil-dead-trap-3-1993 | Evil Dead Trap 3 - Broken Love Killer (1993) (DVDRip)
 5739 | 1h23 | PsychoFromTXVHSripRomppainenT3 | Psycho From TX VHSrip [ Romppainen][ T 3]

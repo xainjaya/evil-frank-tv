@@ -1,4 +1,4 @@
-# Ch 42 Action, Spy & Disaster Movies (action): 411 tapes
+# Ch 42 Action, Spy & Disaster Movies (action): 416 tapes
 # [flags] views | length | archive id | title
 110805 | 21h27 | secret.agent.aka.danger.man.complete.series | Secret Agent aka Danger Man Complete Series
 106237 | 12h01 | the.-amazing.-spider.-man.-2.2014 | The. Amazing. Spider. Man. 2.2014
@@ -10,6 +10,7 @@
 71893 | 1h08 | The_Bloody_Brood_movie | The Bloody Brood
 71693 | 58m | FlyingFists | Flying Fists
 71671 | 1h00 | devil_diamond_ipod | Devil Diamond
+71588 | 57m | CountrockulasTheaterForTheInsaneEpisode2 | Countrockula's Theater for the Insane episode 2
 70595 | 1h01 | Gang.Bullets | Gang Bullets
 69792 | 7h22 | robocop-1987_202311 | The Complete Robocop Four Film Collection
 69737 | 1h56 | spider-man-into-the-spider-verse-2018-1080p-blu-ray-yts.-mx | Spider Man Into The Spider Verse ( 2018) [ 1080p] [ Blu Ray] [ YTS. MX]
@@ -17,6 +18,7 @@
 69346 | 1h44 | WonInTheClouds | Won In The Clouds
 68815 | 1h00 | hats_off | Hats Off
 68464 | 1h02 | TomorrowWeLive | Tomorrow We Live
+68314 | 59m | TheHypnoticEyeEpisode2 | The Hypnotic Eye Episode 2
 68244 | 1h15 | batman-the-brave-and-the-bold-full-series | Batman: The Brave and the Bold (Full Series)
 66905 | 2h18 | the-hidden-fortress | The Hidden Fortress
 66711 | 2h13 | pilot_x | Death in the Air
@@ -56,6 +58,7 @@
 47625 | 2h19 | spider-man.-3.2007.-uhd.-720p.-blu-ray.x-264-pahe.in | Spider Man. 3.2007. UHD. 720p. Blu Ray.x 264 Pahe.in
 47282 | 1h12 | PrisonBreak_566 | Prison Break
 45933 | 1h27 | Manfish_ | Manfish
+45633 | 58m | TheHypnoticEyeEpisode6 | The Hypnotic Eye Episode 6
 45113 | 1h51 | flash-gordon-1980-1980-blu-ray-high-fzmovies.net-6e-008c-06a-38b-9cc-94a-080fd-7139b-0d-67 | Flash Gordon 1980 ( 1980) Blu Ray High (fzmovies.net) 6e 008c 06a 38b 9cc 94a 080fd 7139b 
 44555 | 1h10 | Mr.MotosLastWarningcompleteUpgraded | Mr. Moto's Last Warning (complete & upgraded)
 44513 | 1h13 | CORSAIR1931JRChesterMorrisThelmaTodd | Corsair
@@ -253,6 +256,7 @@
 12245 | 16h17 | the-sandbaggers-1978-80 | The Sandbaggers (1978 - 80) Complete Series
 12088 | 15h28 | rog56_mail_501 | 501
 12021 | 2h45 | koi-mil-gaya-2003-untouched-eros-dvd-9-captain-america-dus-ic-tv-2 | Koi Mil Gaya (2003) Untouched { EROS} DVD9
+11960 | 1h10 | The_Civil_War_Episode_6_Valley_of_the_Shadow_of_Death_1864_PBS_1990_Tape | The Civil War Episode 6 Valley of the Shadow of Death 1864 PBS 1990 Tape
 11960 | 55m | vaccine-dna-mind-control-technology-dr-charles-morgan-west-point-2018 | Vaccine DNA Mind Control Technology: Dr Charles Morgan, West Point, 2018
 11949 | 4h36 | the-amazing-spider-man-complete-series-1977 | The Amazing Spider-Man - Complete Series 1977
 11915 | 2h03 | spider-man-2002-eyelesss-cut-35mm-open-matte-version-1080-p-bdrip | Spider Man ( 2002) Eyeless's Cut 35mm Open Matte Version 1080 P BDRip
@@ -392,7 +396,7 @@
 7030 | 1h18 | hue-cry | Hue and Cry
 7027 | 1h10 | KilinkSoyVeldr | Kilink Istanbul'da (Kilink in Istanbul)
 7012 | 1h06 | Deluge_1933 | Deluge (1933)
-7000 | 23h27 | NPTEL-CivilEngr-Geotechnical_Earthquake_Enginee | NPTEL Lectures: Civil Engineering - Geotechnical Earthquake Engineering
+[JUNK] 7000 | 23h27 | NPTEL-CivilEngr-Geotechnical_Earthquake_Enginee | NPTEL Lectures: Civil Engineering - Geotechnical Earthquake Engineering
 6998 | 1h23 | HerMan1930HelenTwelvetreesMarjorieRambeauRicardoCortezPhillipsHolmes | Her Man 1930 Helen Twelvetrees, Marjorie Rambeau, Ricardo Cortez, Phillips Holmes
 6965 | 59m | notp543534534 | The Murder Party
 6955 | 1h20 | y-2-mate.is-santa-claus-conquers-the-martians-1964-adventure-comedy-sci-fi-chris | Santa Claus Conquers The Martians ( 1964) HD VERSION
@@ -404,6 +408,7 @@
 6829 | 1h37 | backyardigans-volcano_202605 | The Backyardigans: The Legend of the Volcano Sisters (Canadian 2007 DVD ISO)
 6790 | 1h57 | the-poseidon-adventure-1972-brrip-xvi-d-cody | The Poseidon Adventure [ 1972] BRRip Xvi D CODY
 6761 | 1h26 | Bedelia | Bedelia
+6745 | 6h57 | pilot-eps-from-youtuber-the-viewing-room | Pilot Eps from Youtuber The Viewing Room
 6691 | 57m | TheFightingPilot1935 | The Fighting Pilot 1935
 6673 | 1h19 | faceofterror | Face of Terror
 6668 | 1h33 | crying-freeman-killers-romance-1990-480p-dvdrip | Killer's Romance ( 1990) 480p DVDRip

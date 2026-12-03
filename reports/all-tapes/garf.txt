@@ -1,4 +1,4 @@
-# Ch 24 Garfield, Peanuts & Comic-Strip Toons (garf): 360 tapes
+# Ch 25 Garfield, Peanuts & Comic-Strip Toons (garf): 363 tapes
 # [flags] views | length | archive id | title
 59514 | 2h43 | popeye-colorized-collection | Popeye Colorized Collection (incomplete)
 [SERIES] 56559 | 1h17 | race-for-your-life-charlie-brown-1982-laserdisc | Race For Your Life Charlie Brown! ( 1982) Laserdisc
@@ -111,6 +111,7 @@
 1030 | 23m | balamory-the-actor-2004 | Balamory: The Actor [Monday 13th December 2004]
 [SERIES] 1016 | 33m | kid-flicks-popeye-vol-1 | Kid Flicks Popeye Vol. 1 VHS
 1014 | 31m | kids-klassics-popeye-sindbad | KIDS KLASSICS: POPEYE MEETS SINDBAD/ POPEYE MEETS ALI BABA
+1002 | 27m | cn-tbsaugust-1995-trim | Full Episode of Late Night Black & White
 [LONG] 946 | 6h02 | 2025-10-04-11-38-52 | VHS - Winnie The Poo, Dumbo's Circus, Big Bird in China, Peanuts
 941 | 25m | 1004_20250929 | "It's the Great Pumpkin, Charlie Brown" | #AVerySpecialPresentations
 [SERIES,LONG] 891 | 9h50 | garfield-and-friends-the-grumpy-cat-collection | [Remastered] Garfield and Friends - The Grumpy Cat Collection (Seasons 1 - 3)
@@ -254,6 +255,7 @@
 [SERIES] 203 | 6m | img-6118 | Opening to You're in the Super Bowl, Charlie Brown 1994 VHS
 203 | 7m | popeye-1948x-08-robin-hood-winked | Popeye 1948x 08 Robin Hood Winked
 [SERIES] 202 | 58m | popeye-friends-in-the-wild-west-1989-full-vhs | Popeye & Friends in the Wild West (1989, Full VHS)
+199 | 1h53 | covacheando-137-archi-y-los-adolecentes-calenturientos-de-riverdale-y-otras-historias-teen | Covacheando 137 Archi Y Los Adolecentes Calenturientos De Riverdale (y Otras Historias Tee
 182 | 5m | music-movies-shorty-its-flashbeagle-charlie-brown | Music Movies Shorty - It's Flashbeagle, Charlie Brown
 [SERIES] 177 | 9m | 20260612-131524 | Opening to It's the Pied Piper Charlie Brown 2000 VHS
 177 | 23m | garfields-thanksgiving_202511 | Garfields Thanksgiving ( 1989)
@@ -283,6 +285,7 @@
 133 | 24m | cartoon-favorites-popeye | Cartoon Favorites: Popeye (Trans-Atlantic Video, 1990)
 [SERIES] 133 | 48m | introducing-garfield-and-friends-volume-1-vhs | Garfield And Friends: Volume 1 (VHS)
 129 | 2h26 | charlie-brown-boa-viagem-charlie-brown-by-tvflashback | desenhos 80s
+127 | 1h06 | collectors-call-michaellefevre-snoopy | "Michael Lefevre- Snoopy" - Collector's Call Episode
 127 | 37m | short-summer-charlie-the-1984-tv-experience | Short Summer Charlie B. - The 1984 TV Experience
 126 | 8m | youtube-Q2O34qYehh0 | CBC Edmonton ads, December 1992
 125 | 4m | youtube-iWv525UcJk8 | Donahue - "Ringo Starr & Barbara Bach" - WGN-TV (Open & Break, 1981)
@@ -308,7 +311,7 @@
 81 | 2h00 | the-occult-aspects-of-9-11 | The Occult Aspects Of 9 11
 78 | 49m | calypso-cricket-ft.-sir-garfield-sobers-sir-vivian-richards-everton-weeks-tony-cozier | Calypso Cricket Ft. Sir Garfield Sobers Sir Vivian Richards Everton Weeks Tony Cozier
 76 | 1h00 | Santos_Comics_-19_de_abril_2016-_Colectivo_Sketch_Comics_historieta_entre_papel_y_pixel-HD | Santos Cómics -19 de abril 2016- Colectivo "Sketch Cómics", historieta entre papel y pixel
-76 | 13m | the-failure-of-phantom-2040-the-future-sucks-no-one-cares | Secret Galaxy: The Failure of PHANTOM 2040 | The Future Sucks & No One Cares
+[JUNK] 76 | 13m | the-failure-of-phantom-2040-the-future-sucks-no-one-cares | Secret Galaxy: The Failure of PHANTOM 2040 | The Future Sucks & No One Cares
 75 | 52m | daves-gone-by-interview-video-larry-kirwan-rabbi-sol-solomon-10-24-20 | Dave's Gone By Interview video (10/24/20):LARRY KIRWAN & Rabbi Sol Solomon
 [SERIES] 70 | 10m | inside-garfield-refining-the-video-tour-full-vhs | Inside Garfield Refining: The Video Tour [Full VHS]
 65 | 29m | grtvco-Nick_s_Journal-_The_Mammoth_of_Burning_Man_part_2 | Nick's Journal-'The Mammoth of Burning Man part 2'
@@ -321,14 +324,14 @@
 62 | 28m | vw-from-the-vault-111-elections-96 | Vast Wasteland From The Vault 111 - Elections '96
 61 | 4m | 20100619-the-happy-song-delirious | The Happy Song - Delirious？
 [SERIES] 61 | 52m | paramounts-snoopy-double-feature-vol.-7-vhs-1995_202610 | Snoopy Double Feature Vol.7 VHS 1995⛸️📼
-52 | 14m | the-history-of-heathcliff-the-catillac-cats-the-other-heathcliff-cartoon-also | Secret Galaxy: The History of Heathcliff & the Catillac Cats & the Other Heathcliff Cartoo
+[JUNK] 52 | 14m | the-history-of-heathcliff-the-catillac-cats-the-other-heathcliff-cartoon-also | Secret Galaxy: The History of Heathcliff & the Catillac Cats & the Other Heathcliff Cartoo
 51 | 22m | 3-le-vacanze-di-garfield_202602 | Le Vacanze Di Garfield (1984) HD ITA
 49 | 16m | dtvdks-DTV_-_The_Derby_High_School_Broadcast_2022_10-26 | DTV: The Derby High School Broadcast - 2022 - 10-26
 49 | 5m | lwvtx-Happy_October_Fall_Festivals_and_Halloween_-_City_Of_Lewisville | Happy October, Fall Festivals, and Halloween - City Of Lewisville
 [SERIES] 48 | 52m | paramounts-snoopy-double-feature-vol.-5-vhs-1995 | Snoopy Double Feature Vol.5 VHS 1995🫂📼
 47 | 31m | 2026-10-27-21-28-25 | It's The Great Pumpkin Charlie Brown 1997 VHS Full Video
 47 | 54m | garfields-xmas-vhs-2 | Garfield's Xmas & Claymation Xmas Special VHS TV Broadcast
-45 | 25m | vlc-record-2025-11-13-16h16m02s-playlist.m3u8- | Every Video From George Michael's Faith (Now 80s) (Part II)
+[JUNK] 45 | 25m | vlc-record-2025-11-13-16h16m02s-playlist.m3u8- | Every Video From George Michael's Faith (Now 80s) (Part II)
 41 | 28m | grtvco-Nick_s_Journal-_The_Mammoth_of_Burning_Man_part_1_of_3. | Nick's Journal-'The Mammoth of Burning Man part 1 of 3.
 [LONG] 37 | 3h19 | grtvco-Bobby_Mason_Day_Celebration_at_The_Aspen_Historical_Society_7_12_2025 | Bobby Mason Day Celebration at The Aspen Historical Society 7/12/2025
 36 | 4m | Jesse_Hagopian_-_Seattle_Opt_Out_Update | Jesse Hagopian: Seattle Opt Out Update

@@ -1,4 +1,4 @@
-# Ch 36 Sci-Fi, Fantasy & Creature Features (scifi): 183 tapes
+# Ch 36 Sci-Fi, Fantasy & Creature Features (scifi): 185 tapes
 # [flags] views | length | archive id | title
 256519 | 51m | UFO.complete | UFO. (Complete Series)
 253878 | 51m | the-twilight-zone-1959-s-01-e-00-original-pilot | The Twilight Zone 1959 S01
@@ -19,6 +19,7 @@
 63812 | 21h32 | the-outer-limits-s-1e-1-1963-colorized | The Outer Limits - Complete Season 1 (32 Episodes) (restored. colorized) (1963, TV Series)
 62748 | 1h21 | goodbye.-dragon.-inn.-2003.1080p.-blu-ray.x-265.-hevc.-aac-sartre | Goodbye Dragon Inn (2003)
 61637 | 1h20 | TheMagicSwordWidescreenQualityUpgrade | THE MAGIC SWORD widescreen & quality upgrade
+58363 | 58m | TheHypnoticEyeEpisode3 | The Hypnotic Eye Episode 3
 54891 | 16h07 | the-twilight-zone-s-4e-3-colorized-720p-hd | The Twilight Zone – Complete Season 4 (18 episodes) (restored, colorized) (1963, TV series
 54117 | 1h29 | HerculesUnchained1959 | Hercules Unchained ( 1959)
 53965 | 1h37 | Hercules1958Widescreen | Hercules 1958 Widescreen
@@ -28,6 +29,7 @@
 51618 | 3h53 | wiedzmin-witcher-polski-tv | Wiedźmin (The Witcher/The Hexer): Original Polish adaptations [720p HD]
 50953 | 1h12 | wild_women_of_wongo_ipod | Wild Women of Wongo, The
 48630 | 1h02 | indiawaronislam | India's War on Islam
+47957 | 1h02 | CountrockulasTheaterForTheInsaneEpisode10 | Countrockula's theater for the Insane episode 10
 46712 | 1h42 | 1992gojirataimosura.720p.ac3.cg | Godzilla vs. Mothra 1992 eng sub
 45089 | 1h37 | 213.GodzillaVsTheSeaMonster | Mystery Science Theater 3000 - Godzilla vs The Sea Monster
 43673 | 17h30 | fgtd5r | Faerie Tale Theatre - The Complete Series
@@ -81,7 +83,7 @@
 23079 | 1h30 | ever-after-high-dragon-games-full-movie | Ever After High: Dragon Games (Full Movie)
 22974 | 1h30 | touki-bouki | Touki bouki
 22969 | 57m | SpaceTransformer | Space Transformer
-22763 | 24h30 | MIT22.01F16 | MIT 22.01 Introduction to Nuclear Engineering and Ionizing Radiation, Fall 2016
+[JUNK] 22763 | 24h30 | MIT22.01F16 | MIT 22.01 Introduction to Nuclear Engineering and Ionizing Radiation, Fall 2016
 22744 | 41h13 | the-ultimate-mst3k | The Ultimate Mystery Science Theater 3000
 22729 | 51m | AliceofWonderlandinParis | Alice of Wonderland in Paris
 22565 | 2h07 | Caesar_And_Cleopatra_ | Caesar_And_Cleopatra_
@@ -89,7 +91,7 @@
 22442 | 8h18 | sci-fi-comedies | Sci-Fi Comedies
 22379 | 1h34 | PRISONERSOfTheLOSTUNIVERSE1983BMovie1 | PRISONERS Of The LOST UNIVERSE ( 1983) B Movie[ 1]
 22228 | 1h55 | FuryOfAchilles | Fury Of Achilles
-21703 | 3h28 | MIT21H.931S04 | MIT 21H.931 Seminar in Historical Methods, Spring 2004
+[JUNK] 21703 | 3h28 | MIT21H.931S04 | MIT 21H.931 Seminar in Historical Methods, Spring 2004
 21656 | 1h20 | Aelita-QueenOfMarsrussianScience-fictionFilm1924 | Aelita - Queen of Mars (Russian Science-Fiction Film English Intertitles)
 21454 | 2h22 | BenHurVOSEFredNiblo1925 | Ben-Hur (VOSE Fred Niblo, 1925)
 21049 | 1h28 | Beauty-and-the-beast-complete-tv-series-dvdrip | Beauty and the Beast (1987) Complete TV Series (DVD RIP)

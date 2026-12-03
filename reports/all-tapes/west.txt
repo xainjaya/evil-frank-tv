@@ -1,4 +1,4 @@
-# Ch 35 Westerns (west): 681 tapes
+# Ch 35 Westerns (west): 682 tapes
 # [flags] views | length | archive id | title
 515857 | 5h59 | theloneranger_201705 | The Lone Ranger TV Show
 383711 | 49m | Bonanza_-_The_Trail_Gang | Bonanza - The Trail Gang
@@ -120,6 +120,7 @@
 41317 | 55m | NoMansRange | No Man's Range
 40658 | 1h03 | Billy_the_Kid_in_Santa_Fe_1941 | Billy the Kid in Santa Fe
 39010 | 53m | TheOldCorral | The Old Corral
+38687 | 31m | lesVampires1915Episode1-theSeveredHead | "LES VAMPIRES" (1915) Episode 1-The Severed Head
 38509 | 54m | TheDesertTrail | The Desert Trail
 38249 | 1h04 | hard_hombre | Hard Hombre
 38049 | 2h11 | for-a-few-dollars-more-1965_202205 | For A Few Dollars More (1965) Dir. Sergio Leone
@@ -281,6 +282,7 @@
 17642 | 52m | SheriffofSageValley | Sheriff of Sage Valley
 17638 | 53m | SunsetontheDesert | Sunset on the Desert
 17512 | 51m | 900-bonanza-the-savage | 900 Bonanza The Savage
+17479 | 52m | TheEmperorNortonBonanza1966 | "The Emperor Norton" (1966) — Season 7, Episode 23, of Bonanza
 17459 | 53m | lightning_canson_rides_again | Lightning Carson Rides Again
 17447 | 29h50 | 01-mark-lester | 🎭🎥𝓜𝓪𝓻𝓴 𝓛𝓮𝓼𝓽𝓮𝓻🎥🎭
 17356 | 1h00 | LuckyTerror | Lucky Terror
@@ -482,6 +484,7 @@
 7351 | 1h17 | fright_201909 | Fright
 7349 | 56m | StraightShooter | Straight Shooter
 7346 | 55m | RidingTheSunsetTrail | Riding the Sunset Trail
+7227 | 6h05 | vhs-tape-encore-westerns-four-episodes-of-the-virginian-one-episode-of-gunsmoke | VHS Tape - Encore Westerns - Four Episodes of The Virginian, One Episode of Gunsmoke
 [JUNK] 7185 | 1h31 | hec-ramsey-1972-tv-pilot-western-more-eps. | Hec Ramsey (1972 +++++ TV Pilot Western) More Eps.
 7154 | 57m | DiamondTrail | Diamond Trail
 7135 | 1h56 | y-2-mate.is-la-ley-del-monte-widescreen-d-1-amdx-7o-hp-q-720p-1641780089832 | La Ley Del Monte(1976) WIDESCREEN VERSION
@@ -504,6 +507,7 @@
 6417 | 1h02 | Look-outSister | Look-Out Sister
 6395 | 56m | ForlornRiver | Forlorn River
 6267 | 1h01 | daughter-of-shanghai-1937 | Daughter Of Shanghai (1937) ,
+6156 | 49m | Bonanza_Denver-McKee_3d | Bonanza in 3D - Episode "Denver McKee"
 6065 | 1h34 | kit-carson-1940 | Kit Carson 1940 colorized (Jon Hall)
 6036 | 23h39 | 001.-wagon-train-s-08e-01-the-bob-stuart-story | WTnumber1
 6000 | 52m | TheNevadaBuckaroo | The Nevada Buckaroo
@@ -573,6 +577,7 @@
 [JUNK] 4465 | 21h13 | s14-18-gold-town-freedownloadvideo.net | s14-18-gold-town-freedownloadvideo.net
 4465 | 1h26 | the-spider-labyrinth | The Spider Labyrinth 1988
 4431 | 55m | GunGrit | Gun Grit
+4323 | 25m | have-gun-will-travel-tv-1962-colorized-s06e01-genesis | Have Gun Will Travel TV 1962 colorized s06e01 Genesis
 4314 | 56m | 1935BrandedACowardJohnnyMackBrown | 1935 Branded A Coward ( Johnny Mack Brown)
 4299 | 1h29 | abilene-town-1946-colorized | Abilene Town 1946 colorized (Randolph Scott)
 4298 | 16m | TheLoneRanger1938Chapter06-RedMansCourage | The Lone Ranger (1938) Chapter 06 - Red Man's Courage
@@ -608,6 +613,7 @@
 3759 | 30h23 | spaghetti-western-collection | Spaghetti Western Collection
 3751 | 53m | BelowTheBorder720p1942 | Below the Border
 3731 | 11m | TheLoneRanger1938Chapter10-FlamingFury | The Lone Ranger (1938) Chapter 10 - Flaming Fury
+3723 | 25m | have-gun-will-travel-tv-1958-s02e03-the-man-who-wouldnt-talk | Have Gun Will Travel TV 1958 colorized s02e03 The Man Who Wouldnt Talk
 3676 | 14m | TheRedMansView_201401 | "The Red Man's View" (1909) director D. W. Griffith, cinematographer Billy Bitzer
 3674 | 1h34 | the-case-of-the-bloody-iris-1972 | The Case Of The Bloody Iris 1972
 3672 | 1h12 | BattlesOfChiefPontiac | Battles of Chief Pontiac
@@ -631,6 +637,7 @@
 3349 | 1h22 | lfl46546456 | Lady from Louisiana
 3308 | 1h33 | waves-of-lust-1975-italiansubs | Waves of Lust (1975) (italian+subs)
 [JUNK] 3258 | 1h01 | home-town-story-1951-classic-family-drama | Home Town Story (1951 +++++ Classic Family Drama)
+3253 | 25m | have-gun-will-travel-tv-1957-s01e12-no-visitors | Have Gun Will Travel TV 1957 colorized s01e12 No Visitors
 3245 | 57m | BlackAces | Black Aces
 3234 | 1h15 | gunsmokewestern1953 | Gunsmoke Western (1953)
 3228 | 4h04 | vts-02-1_20220111_2151 | RAWHIDE DISK 1
@@ -675,9 +682,3 @@
 2875 | 2h01 | vhs-tape-more-wild-wild-west-cbn-cable-the-lone-ranger-western-saturday-the-lone-ranger | VHS Tape - More Wild Wild West, CBN Cable - The Lone Ranger, Western Saturday - The Lone R
 2873 | 55m | stagecoach-outlaws | Stagecoach Outlaws 1945 colorized (Buster Crabbe)
 2867 | 1h43 | a-lizard-in-a-womans-skin-1971_202405 | A Lizard In A Woman's Skin 1971
-2836 | 1h06 | silent-the-pony-express | The Pony Express
-2834 | 5m | TheGrubStake | "The Grub-Stake" (1923) starring Nell Shipman
-2809 | 1h24 | the-rawhide-years-1956 | The Rawhide Years 1956
-2809 | 1h26 | the.-cat.-in.-heat.-1972.-eng-subs.-bagger-inc | The. Cat. In. Heat. 1972. Eng Subs. Bagger Inc
-2802 | 1h24 | btc994353453411 | Beyond the Curtain
-2801 | 1h35 | pMuSW733y7EMfJyy | Canadian Pacific

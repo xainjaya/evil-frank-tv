@@ -34,11 +34,26 @@
    "minViews": 0,
    "minLen": 60,
    "slot": 30,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff])).*(?:ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry)",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff])).*(?:ntbts|nirvanna|nirvana the band|matt and jay|the[- ]?dirties|operation[- ]?avalanche|blackberry.*(2023|movie|film|baruchel|johnson|howerton)|(2023|movie|film|baruchel|johnson|howerton).*blackberry)",
    "fav": true
   },
   {
    "n": 2,
+   "k": "nathan",
+   "name": "Nathan Fielder",
+   "fx": "Nathan Fielder Frank Hour",
+   "group": "Classic TV",
+   "desc": "Nathan Fielder: Nathan For You, Nathan on Your Side, talk-show spots and his 2008 documentary Love and Cameras in America.",
+   "q": "(identifier:nathan_for_you* OR identifier:nathan-for-you* OR identifier:nathan-on-your-side OR identifier:nathan-fielder-* OR identifier:nathan-j-fielder OR identifier:love-and-cameras-in-america OR identifier:womenarentfunnyepisode11-nathanfielder OR identifier:*best-of-nathan-for-you*)",
+   "minViews": 0,
+   "minLen": 60,
+   "slot": 30,
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff])).*(?:nathan[ _-]?(fielder|for[ _-]?you|on[ _-]your[ _-]side)|love[ _-]and[ _-]cameras|women ?aren.?t ?funny.*nathan)",
+   "fav": true,
+   "lj": false
+  },
+  {
+   "n": 3,
    "k": "cn",
    "name": "Cartoon Network",
    "fx": "Cartoon Frankwork",
@@ -48,20 +63,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 3,
+   "n": 4,
    "k": "as",
    "name": "Adult Swim",
    "fx": "Adult Scream",
    "group": "Cartoons & Kids",
    "desc": "Late-night cartoons for grown-up weirdos.",
    "q": "(\"adult swim\" OR \"adultswim\" OR \"[adult swim]\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|stupid morning|last stream|starplanet|stream on the left|wiggles))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|stupid morning|last stream|starplanet|stream on the left|wiggles))"
   },
   {
-   "n": 4,
+   "n": 5,
    "k": "nick",
    "name": "Nickelodeon",
    "fx": "Nickelodeath",
@@ -71,20 +86,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 5,
+   "n": 6,
    "k": "nickjr",
    "name": "Nick Jr.",
    "fx": "Frank Jr.",
    "group": "Cartoons & Kids",
    "desc": "Preschool shows from the little-kid block.",
    "q": "(\"nick jr\" OR \"nick jr.\" OR \"blues clues\" OR \"dora the explorer\" OR \"little bear\" OR \"gullah gullah island\" OR \"franklin the turtle\" OR \"wonder pets\" OR \"backyardigans\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 6,
+   "n": 7,
    "k": "sponge",
    "name": "SpongeBob SquarePants",
    "fx": "SpongeBob SquareFrank",
@@ -92,10 +107,10 @@
    "desc": "Bikini Bottom, all day. Every episode we can find.",
    "q": "(spongebob OR \"sponge bob\") AND (episode OR season OR \"tv rip\" OR nickelodeon OR vhs OR broadcast OR \"full episode\")",
    "fav": true,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|suicide|nasty patty|animated atrocities|flash warning))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|suicide|nasty patty|animated atrocities|flash warning))"
   },
   {
-   "n": 7,
+   "n": 8,
    "k": "sesame",
    "name": "Classic Sesame Street",
    "fx": "Classic Sesame Streetwise",
@@ -108,10 +123,10 @@
    "max": 120,
    "share": true,
    "fav": true,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 8,
+   "n": 9,
    "k": "tt",
    "name": "Teletoon & YTV",
    "fx": "Teletoon of Terror",
@@ -121,10 +136,10 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|now that.s what i call|aflevering|\\bita\\b|recreation|mark of cain|big teeth))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|now that.s what i call|aflevering|\\bita\\b|recreation|mark of cain|big teeth))"
   },
   {
-   "n": 9,
+   "n": 10,
    "k": "disney",
    "name": "Disney Channel & Disney Classics",
    "fx": "Mouse Trap",
@@ -134,20 +149,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|turbografx|game system|software))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|turbografx|game system|software))"
   },
   {
-   "n": 10,
+   "n": 11,
    "k": "toonami",
    "name": "Toonami",
    "fx": "Toon-Frank-mi",
    "group": "Cartoons & Kids",
    "desc": "Action cartoons and anime with a robot host.",
    "q": "(\"toonami\" OR \"midnight run\" OR \"tom the host\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|youtube collection|tgwtvhs))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|youtube collection|tgwtvhs))"
   },
   {
-   "n": 11,
+   "n": 12,
    "k": "boom",
    "name": "Boomerang & Classic Cartoons",
    "fx": "Boomerangutan",
@@ -158,10 +173,10 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 12,
+   "n": 13,
    "k": "sat",
    "name": "Saturday Morning Cartoons",
    "fx": "Saturday Morning Mayhem",
@@ -171,20 +186,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.75,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 13,
+   "n": 14,
    "k": "treehouse",
    "name": "Treehouse TV",
    "fx": "Treehouse of Frank",
    "group": "Cartoons & Kids",
    "desc": "Canadian preschool TV.",
    "q": "(\"treehouse tv\" OR \"treehouse\" OR \"caillou\" OR \"arthur\" OR \"max and ruby\" OR \"little bear\" OR \"franklin the turtle\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|arthur (murray|godfrey)|arthur the king|treehouse of horror|tree house of horror)).*(treehouse|tree house|caillou|arthur|max (and|&) ruby|little bear|franklin)"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|arthur (murray|godfrey)|arthur the king|treehouse of horror|tree house of horror)).*(treehouse|tree house|caillou|arthur|max (and|&) ruby|little bear|franklin)"
   },
   {
-   "n": 14,
+   "n": 15,
    "k": "pbs",
    "name": "PBS Kids & Kids VHS Vault",
    "fx": "PBS Kids Frightmare",
@@ -195,20 +210,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.5,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 15,
+   "n": 16,
    "k": "cbbc",
    "name": "CBBC & CITV",
    "fx": "Creepy BBC",
    "group": "Cartoons & Kids",
    "desc": "British kids' TV: Blue Peter, Grange Hill, Live & Kicking.",
    "q": "(\"cbbc\" OR \"citv\" OR \"childrens bbc\" OR \"blue peter\" OR \"grange hill\" OR \"live and kicking\" OR \"going live\" OR \"tiswas\" OR \"trapdoor\" OR \"art attack\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 16,
+   "n": 17,
    "k": "pokemon",
    "name": "Pokemon, Digimon & Monster Toons",
    "fx": "Poke-Doom",
@@ -218,30 +233,30 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 17,
+   "n": 18,
    "k": "muppet",
    "name": "The Muppets",
    "fx": "The Muppet Massacre",
    "group": "Cartoons & Kids",
    "desc": "Muppets, Fraggles and Jim Henson.",
    "q": "(muppet OR muppets OR \"fraggle rock\" OR \"jim henson\" OR \"dark crystal\" OR \"the storyteller\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 18,
+   "n": 19,
    "k": "looney",
    "name": "Looney Tunes & Merrie Melodies",
    "fx": "Loony Tombs",
    "group": "Cartoons & Kids",
    "desc": "Bugs, Daffy, Porky and the Warner shorts.",
    "q": "(\"looney tunes\" OR \"merrie melodies\" OR \"bugs bunny\" OR \"daffy duck\" OR \"porky pig\" OR \"road runner\" OR \"tweety\" OR \"sylvester\" OR \"warner bros cartoon\" OR \"foghorn leghorn\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|demolition man|vrillon|hijack|comic toons))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|demolition man|vrillon|hijack|comic toons))"
   },
   {
-   "n": 19,
+   "n": 20,
    "k": "hanna",
    "name": "Hanna-Barbera & Scooby-Doo",
    "fx": "Hanna-Barberror",
@@ -251,10 +266,10 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 20,
+   "n": 21,
    "k": "adultan",
    "name": "Adult & Primetime Animation",
    "fx": "Simpsons Hell",
@@ -264,10 +279,10 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|japanese toilets|deleted and alternate|suspiria|family guy unaired))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|japanese toilets|deleted and alternate|suspiria|family guy unaired))"
   },
   {
-   "n": 21,
+   "n": 22,
    "k": "toytoon",
    "name": "80s Toy & Superhero Cartoons",
    "fx": "Toy Box Terror",
@@ -277,20 +292,20 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|nes |fan est|reviews? episode|countrockula))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|nes |fan est|reviews? episode|countrockula))"
   },
   {
-   "n": 22,
+   "n": 23,
    "k": "stopmo",
    "name": "Stop-Motion & Claymation",
    "fx": "Clay Crypt",
    "group": "Cartoons & Kids",
    "desc": "Gumby, Wallace and Gromit, Rankin/Bass and clay-mation oddities.",
    "q": "(\"claymation\" OR \"stop motion\" OR \"stop-motion\" OR \"rankin bass\" OR \"wallace and gromit\" OR \"gumby\" OR \"pingu\" OR \"davey and goliath\" OR \"morph\" OR \"fireman sam\" OR \"postman pat\" OR \"celebrity deathmatch\" OR \"the california raisins\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
-   "n": 23,
+   "n": 24,
    "k": "eurotoon",
    "name": "European & Soviet Cartoons",
    "fx": "Euro-Toon Terror",
@@ -300,14 +315,14 @@
    "must": "^(?!.*(?:family law|plastic surgery|zuckerman|knbc|kbvc|nightside|some prefer cake|sports illustrated|koons|\\bnews\\b))"
   },
   {
-   "n": 24,
+   "n": 25,
    "k": "garf",
    "name": "Garfield, Peanuts & Comic-Strip Toons",
    "fx": "Comic-Strip Chaos",
    "group": "Cartoons & Kids",
    "desc": "Charlie Brown, Garfield, Heathcliff and strip cartoons.",
    "q": "(\"garfield\" OR \"peanuts\" OR \"charlie brown\" OR \"heathcliff\" OR \"snoopy\" OR \"the family circus\" OR \"dennis the menace\" OR \"archie\" OR \"blondie\" OR \"popeye\" OR \"mr magoo\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|raw news|grp video|chicago buildings))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|raw news|grp video|chicago buildings))"
   },
   {
    "n": 30,
@@ -322,7 +337,7 @@
    "slot": 120,
    "max": 200,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|seasons? \\d|complete series|ancient aliens|subtitle|dublado|dual lat|cinecalidad|hevc|x ?26[45]|hdtvrip|dual audio|\\bep \\d+|[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|seasons? \\d|complete series|ancient aliens|subtitle|dublado|dual lat|cinecalidad|hevc|x ?26[45]|hdtvrip|dual audio|\\bep \\d+|[\\u0400-\\u04FF\\u0600-\\u06FF\\u3040-\\u30ff\\uac00-\\ud7af\\u4e00-\\u9fff]))"
   },
   {
    "n": 31,
@@ -337,7 +352,7 @@
    "minLen": 2400,
    "cap": 2.0,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 32,
@@ -352,7 +367,7 @@
    "minLen": 3000,
    "cap": 2.0,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|mignon|musicals|cbeebies|full franchise|all episodes|eps? ?1-))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|mignon|musicals|cbeebies|full franchise|all episodes|eps? ?1-))"
   },
   {
    "n": 33,
@@ -365,7 +380,7 @@
    "slot": 120,
    "max": 200,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 34,
@@ -392,7 +407,7 @@
    "max": 200,
    "cap": 1.5,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 36,
@@ -407,7 +422,7 @@
    "slot": 60,
    "cap": 1.25,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|kiss dragon|herbie|dragon ?ball|dbz|dragon gate|asterix|your name|big idea|musicals))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|kiss dragon|herbie|dragon ?ball|dbz|dragon gate|asterix|your name|big idea|musicals))"
   },
   {
    "n": 37,
@@ -422,7 +437,7 @@
    "minLen": 60,
    "cap": 1.25,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|janey reynolds|tanned legs|operation teapot))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|janey reynolds|tanned legs|operation teapot))"
   },
   {
    "n": 38,
@@ -450,7 +465,7 @@
    "minLen": 3000,
    "cap": 1.25,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 40,
@@ -464,7 +479,7 @@
    "max": 200,
    "war": true,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 41,
@@ -477,7 +492,7 @@
    "slot": 90,
    "max": 200,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 42,
@@ -492,7 +507,7 @@
    "minLen": 3000,
    "cap": 1.75,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|\\bnova\\b|documentar|rapeman|dick tracy))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|\\bnova\\b|documentar|rapeman|dick tracy))"
   },
   {
    "n": 43,
@@ -508,7 +523,7 @@
    "minLen": 1200,
    "cap": 1.5,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 44,
@@ -521,7 +536,7 @@
    "slot": 120,
    "max": 200,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|three stooges|fed up|violent years|kept husbands|high gear|forgotten|death rides|satan|gunman|buck jones|chandler|girl-getters|east side kids|blood on))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|three stooges|fed up|violent years|kept husbands|high gear|forgotten|death rides|satan|gunman|buck jones|chandler|girl-getters|east side kids|blood on))"
   },
   {
    "n": 45,
@@ -536,7 +551,7 @@
    "minLen": 3000,
    "cap": 1.25,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 46,
@@ -550,7 +565,7 @@
    "max": 200,
    "minLen": 3000,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 47,
@@ -565,7 +580,7 @@
    "minLen": 3000,
    "cap": 2.0,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 48,
@@ -580,7 +595,7 @@
    "minLen": 3000,
    "cap": 2.0,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 49,
@@ -594,7 +609,7 @@
    "slot": 30,
    "max": 90,
    "lj": false,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|casper|pokémon diamond))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|casper|pokémon diamond))"
   },
   {
    "n": 50,
@@ -713,7 +728,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|santa claus|torrance|duckboy|we will rock|wsav|eenet|radioactive))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|santa claus|torrance|duckboy|we will rock|wsav|eenet|radioactive))"
   },
   {
    "n": 61,
@@ -723,7 +738,7 @@
    "group": "Classic TV",
    "desc": "General Hospital, Days of Our Lives and the rest.",
    "q": "(\"general hospital\" OR \"days of our lives\" OR \"all my children\" OR \"one life to live\" OR \"guiding light\" OR \"young and the restless\" OR \"as the world turns\" OR \"dark shadows\" OR \"santa barbara\" OR \"soap opera\" OR \"bold and the beautiful\" OR \"another world\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 62,
@@ -736,7 +751,7 @@
    "max": 150,
    "slot": 60,
    "cap": 3,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|commodore|mac update|computer|herr doktor|granny.s garden|arabic|odyssey|new chairs))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|commodore|mac update|computer|herr doktor|granny.s garden|arabic|odyssey|new chairs))"
   },
   {
    "n": 63,
@@ -749,7 +764,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.75,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|sexual|blue review|x certificate|too hot for tv|beach babes|encounters))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|sexual|blue review|x certificate|too hot for tv|beach babes|encounters))"
   },
   {
    "n": 64,
@@ -762,7 +777,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.5,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|\\bvts\\b|mud wrestling|a team))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|\\bvts\\b|mud wrestling|a team))"
   },
   {
    "n": 65,
@@ -775,7 +790,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.5,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|get up, stand up|filmstrip|infantino|fast forward scenes|black worms))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|get up, stand up|filmstrip|infantino|fast forward scenes|black worms))"
   },
   {
    "n": 70,
@@ -788,7 +803,7 @@
    "slot": 60,
    "max": 150,
    "cap": 1.5,
-   "must": "^(?!.*(?:bruce show|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:bruce show|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 71,
@@ -801,7 +816,7 @@
    "slot": 60,
    "max": 200,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|george michael|adverts|fashion horses|pikachu|kazuyoshi|manitoba))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|george michael|adverts|fashion horses|pikachu|kazuyoshi|manitoba))"
   },
   {
    "n": 80,
@@ -816,7 +831,7 @@
    "max": 150,
    "slot": 30,
    "cap": 3,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|1990s vhs))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|1990s vhs))"
   },
   {
    "n": 90,
@@ -829,7 +844,7 @@
    "max": 150,
    "slot": 60,
    "cap": 3,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|yeah right|foxy|noitcelloc|etelpmoc))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|yeah right|foxy|noitcelloc|etelpmoc))"
   },
   {
    "n": 100,
@@ -839,7 +854,7 @@
    "group": "True Crime & Docs",
    "desc": "Only science: Bill Nye, Mr. Wizard, Beakman, Cosmos, Newton's Apple, 3-2-1 Contact and science documentaries.",
    "q": "(\"bill nye\" OR \"beakman\" OR \"mr. wizard\" OR \"mr wizard\" OR \"carl sagan\" OR \"cosmos\" OR \"3-2-1 contact\" OR \"newton's apple\" OR \"magic school bus\" OR \"mythbusters\" OR \"scientific american frontiers\" OR \"science show\" OR \"science experiments\" OR \"physics\" OR \"chemistry\" OR \"biology\" OR \"astronomy\") AND mediatype:movies",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|pandemic|propaganda masterpiece)).*(?:bill nye|beakman|wizard|cosmos|sagan|contact|newton|magic school bus|mythbusters|scientific american|science|experiment|physics|chemistry|biology|astronomy)",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|pandemic|propaganda masterpiece)).*(?:bill nye|beakman|wizard|cosmos|sagan|contact|newton|magic school bus|mythbusters|scientific american|science|experiment|physics|chemistry|biology|astronomy)",
    "slot": 30,
    "max": 200
   },
@@ -855,7 +870,7 @@
    "max": 150,
    "slot": 60,
    "cap": 2.0,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|rusty lake|warner bros \\d{4}x|bugs sam|too hot for tv))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|rusty lake|warner bros \\d{4}x|bugs sam|too hot for tv))"
   },
   {
    "n": 102,
@@ -868,7 +883,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:flea market|furjana|intuitive body|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:flea market|furjana|intuitive body|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 103,
@@ -882,7 +897,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.75,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 104,
@@ -896,7 +911,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|urdu translation))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|urdu translation))"
   },
   {
    "n": 105,
@@ -910,7 +925,7 @@
    "max": 200,
    "minLen": 300,
    "cap": 1.25,
-   "must": "^(?!.*(?:jsc20|rnasa|measurement|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:jsc20|rnasa|measurement|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 110,
@@ -924,7 +939,7 @@
    "max": 150,
    "slot": 60,
    "cap": 2.25,
-   "must": "^(?!.*(?:democracy now|staff film report|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:democracy now|staff film report|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 120,
@@ -938,7 +953,7 @@
    "slot": 30,
    "max": 150,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]))"
   },
   {
    "n": 121,
@@ -949,7 +964,7 @@
    "desc": "Rome, Egypt, Vikings, knights and the dark ages.",
    "q": "(\"ancient rome\" OR \"ancient egypt\" OR \"ancient greece\" OR \"vikings\" OR \"medieval\" OR \"knights\" OR \"crusades\" OR \"pyramids\" OR \"roman empire\" OR \"dark ages\" OR \"middle ages\") AND (\"documentary\" OR \"history\" OR \"series\" OR \"episode\" OR \"film\") AND mediatype:movies",
    "war": true,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|army of darkness|kicking it|digital tipping|usurped|parkettes|cruise movie|braveheart))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|army of darkness|kicking it|digital tipping|usurped|parkettes|cruise movie|braveheart))"
   },
   {
    "n": 130,
@@ -962,7 +977,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\bqvc\\b|shop at home|weather channel|fool time|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|object:vault|pawpaw|new wave|rivington|monttu))"
+   "must": "^(?!.*(?:\\bqvc\\b|shop at home|weather channel|fool time|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|object:vault|pawpaw|new wave|rivington|monttu))"
   },
   {
    "n": 131,
@@ -972,7 +987,7 @@
    "group": "Home & Hobbies",
    "desc": "Cooking shows and kitchen legends.",
    "q": "(\"food network\" OR \"emeril\" OR \"iron chef\" OR \"great chefs\" OR \"two fat ladies\" OR \"naked chef\" OR \"yan can cook\" OR \"julia child\" OR \"galloping gourmet\" OR \"cooking show\" OR \"frugal gourmet\") AND $VHS",
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|^l c episode))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|^l c episode))"
   },
   {
    "n": 140,
@@ -985,7 +1000,7 @@
    "minLen": 900,
    "slot": 60,
    "max": 180,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|guardie e ladri|borghese|longplay|monicelli|fan translation|warrior cats|super mario bros. movie|fantastic four))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|guardie e ladri|borghese|longplay|monicelli|fan translation|warrior cats|super mario bros. movie|fantastic four))"
   },
   {
    "n": 150,
@@ -1089,7 +1104,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:bam margera|full measure|our town live|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|big data|nineteen eighty|broken wings|delordmt|dmt\\d|real world tag|dismissed))"
+   "must": "^(?!.*(?:bam margera|full measure|our town live|\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|big data|nineteen eighty|broken wings|delordmt|dmt\\d|real world tag|dismissed))"
   },
   {
    "n": 161,
@@ -1102,7 +1117,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.5,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|nitro girls|hot couples))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|nitro girls|hot couples))"
   },
   {
    "n": 162,
@@ -1125,7 +1140,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|adobe|premiere pro|tutorial|art tv gallery|plunder|happy valley))"
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|adobe|premiere pro|tutorial|art tv gallery|plunder|happy valley))"
   },
   {
    "n": 164,
@@ -1140,7 +1155,7 @@
    "max": 150,
    "slot": 60,
    "cap": 1.25,
-   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|^tape #?\\d+( full rip)?$|unknown tapes?))",
+   "must": "^(?!.*(?:\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]|^tape #?\\d+( full rip)?$|unknown tapes?))",
    "lj": false
   }
  ],
@@ -1331,7 +1346,7 @@
    "mode": "best"
   }
  ],
- "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bxxx\\b|porn|\\bnude\\b|\\bnaked\\b|erotic|\\bboobs?\\b|\\bbooty\\b|\\blesbians?\\b|hentai|stripper|\\bsexy\\b|\\bsex\\b|annie sprinkle|\\bhardcore\\b|\\bfetish\\b|\\bbdsm\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|holohoax|holocaust (hoax|lie|lies|myths?|denial)|big lie|truth about the holocaust|zionists? (exposed|control)|hitler worked with|stoked ovens|not a single jew|new world order|crisis actors|false flag|chemtrails?|plane site|squidward.?s suicide|gore police|violencia gore|video nasty|bondage|mistresses|pen tor uncensored|ultramedialist|hannah minx|victoria.?s secret|swimsuit|oil wrestling|mud wrestling|wild women wrestling|foxy oil|adult (variety|footage)|geisha|penthouse|slave market|assentierung|devil in miss jonas|columbine high school|cctv|alex jones|child bride|sin censura|yarichin|ecchi|yaoi|wapo leaks|moderna|kvcd|freedownloadvideo|\\.mxf\\b|\\+{3}|brutalize|anti-ice|tammy stones|xyzjer|\\brape\\w*|puberteta|\\bfuck\\w*|\\bhorny\\b|\\bharlot\\b|spermageddon|adult games|\\bpenis\\b|\\bvagina\\b|menstru\\w*|\\bslut\\w*|\\bwhore\\w*|\\borgy\\b|\\bmilf\\b|playboy|\\bfkk\\b|freik[öo]rper|nackt|porrk\\w*|ron jeremy|\\bnudist\\w*|hot wife|sexploitation|admercial|\\b[0-9a-f]{32}\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
+ "junk": "bandicam|screen[-_ ]?recording|clideo|clipchamp|obs[-_ ]?studio|minecraft|roblox|fortnite|gacha|tiktok|reaction|unboxing|let'?s[-_ ]?play|crash[-_ ]?animation|speedrun|\\bvlog\\b|zakir|resident ?evil|muhammad|sermon|bible study|youtube[-_ ]?poop|\\bytp\\b|sparta|creepypasta|friday night funkin|\\bfnf\\b|\\bmeme\\b|\\bxxx\\b|porn|\\bnude\\b|\\bnaked\\b|erotic|\\bboobs?\\b|\\bbooty\\b|\\blesbians?\\b|hentai|stripper|\\bsexy\\b|\\bsex\\b|annie sprinkle|\\bhardcore\\b|\\bfetish\\b|\\bbdsm\\b|\\bcommercials?\\b|commercial[-_ ]?(break|compilation|collection|reel)|\\bpromos?\\b|\\bbumpers?\\b|\\btv spots?\\b|\\btv ads?\\b|\\bads? (reel|compilation|break|collection)|\\badvertis(ement|ements|ing)\\b|\\bsponsor(ed)? (break|message)|\\bstation ids?\\b|\\bcommercial(s)?\\b|holohoax|holocaust (hoax|lie|lies|myths?|denial)|big lie|truth about the holocaust|zionists? (exposed|control)|hitler worked with|stoked ovens|not a single jew|new world order|crisis actors|false flag|chemtrails?|plane site|squidward.?s suicide|gore police|violencia gore|video nasty|bondage|mistresses|pen tor uncensored|ultramedialist|hannah minx|victoria.?s secret|swimsuit|oil wrestling|mud wrestling|wild women wrestling|foxy oil|adult (variety|footage)|geisha|penthouse|slave market|assentierung|devil in miss jonas|columbine high school|cctv|alex jones|child bride|sin censura|yarichin|ecchi|yaoi|wapo leaks|moderna|kvcd|freedownloadvideo|\\.mxf\\b|\\+{3}|brutalize|anti-ice|tammy stones|xyzjer|youtube (collection|account)|youtube channel|\\bplaylist\\b|\\bencodes?\\b|cutscenes?|redoblaje|\\bmulti audio\\b|(greek|bulgarian|russian|polish|czech|hungarian|turkish) dub|svenskt tal|collector tape editions?|grabaciones vhs|lee hardcastle|xvideos|bodycam|\\bnptel\\b|\\bmit \\d|templar|porter wagoner|secret galaxy|\\brape\\w*|puberteta|\\bfuck\\w*|\\bhorny\\b|\\bharlot\\b|spermageddon|adult games|\\bpenis\\b|\\bvagina\\b|menstru\\w*|\\bslut\\w*|\\bwhore\\w*|\\borgy\\b|\\bmilf\\b|playboy|\\bfkk\\b|freik[öo]rper|nackt|porrk\\w*|ron jeremy|\\bnudist\\w*|hot wife|sexploitation|admercial|\\b[0-9a-f]{32}\\b|gameplay|walkthrough|playthrough|\\bamv\\b|\\bmmd\\b|vtuber|twitch|podcast|\\basmr\\b|lo-?fi|nightcore|slowed|\\bai[- ]?(generated|art|video|voice|upscal\\w*)|deepfake|upscaled|re-?upload|compilation|supercut|mash-?up|\\bremix\\b|fan[- ]?(made|edit)|\\bclips?\\b|\\bsample\\b|\\btest (video|clip|tape|recording)|^(vid|img|mov|dsc|video|untitled|new|clip|recording|tape|vhs|file)[-_ ]?\\d*$|\\((pc|n64|ps1|ps2|psx|nes|snes|gba|gbc|genesis|xbox|dreamcast|wii|3ds|ds|saturn)\\)|\\b\\d{1,2}:\\d\\d:\\d\\d\\b|\\bany%|\\b100%|level runs?|\\btas\\b|glitchless|world record|\\bspeed ?runs?|\\bmods?\\b|\\bsfm\\b|\\bsource filmmaker animation|^commercials?\\b|commercials?[-_ ]*(only|compilation|collection|reel|archive|vol|\\d)|\\b(tv )?commercials?$|(toy|cereal|christmas|holiday|retro|vintage|tv|80s|90s|1980s|1990s|\\d0s)[-_ ]+commercials?\\b|\\bads?[-_ ]*(compilation|collection)|promos?\\b|bumpers?|station[-_ ]?ids?|\\bidents?\\b|trailers?\\b|teasers?|infomercial|sizzle",
  "minViews": 20,
  "minLen": 240,
  "ban": "\\b(porn\\w*|xxx|hentai|nsfw|snuff|beheading\\w*|gore ?fest|neo-?nazi\\w*|white (power|supremac\\w*|nationalis\\w*)|ku klux|kkk|isis|jihad\\w*|terrorist training|erotic\\w*|nude|nudity|adult (film|video|only))\\b",

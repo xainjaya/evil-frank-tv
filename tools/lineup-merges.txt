@@ -139,16 +139,21 @@ C[:]=[c for c in C if c['k'] not in _RM]
 ch(0,'modern','Modern Movies','Modern Movie Mausoleum',MO,'Modern (2000s and newer) feature films that people actually watch: indie, festival, open-source and creative-commons favourites.',
    '(collection:feature_films OR collection:opensource_movies OR collection:moviesandfilms) AND year:[2000 TO 2026]',minViews=800,minLen=4200,slot=120,max=200)
 # favourites are flags now: they sit in their normal category and also show in the Favorites box at the bottom
+
+ch(0,'nathan','Nathan Fielder','Nathan Fielder Frank Hour',FAV,'Nathan Fielder: Nathan For You, Nathan on Your Side, talk-show spots and his 2008 documentary Love and Cameras in America.',
+   '(identifier:nathan_for_you* OR identifier:nathan-for-you* OR identifier:nathan-on-your-side OR identifier:nathan-fielder-* OR identifier:nathan-j-fielder OR identifier:love-and-cameras-in-america OR identifier:womenarentfunnyepisode11-nathanfielder OR identifier:*best-of-nathan-for-you*)',
+   minViews=0,minLen=60,slot=30,must=r'nathan[ _-]?(fielder|for[ _-]?you|on[ _-]your[ _-]side)|love[ _-]and[ _-]cameras|women ?aren.?t ?funny.*nathan',fav=True,lj=False)
 for c in C:
-    if c['k'] in ('ntbts','sesame','sponge'): c['fav']=True
+    if c['k'] in ('ntbts','sesame','sponge','nathan'): c['fav']=True
 # normal-cable categories
-regroup(['med','soap','late','prize','comedy','sitcom','ntbts'],'Classic TV')
+regroup(['med','soap','late','prize','comedy','sitcom','ntbts','nathan'],'Classic TV')
 regroup([c['k'] for c in C if c['group'] in (CC,'Cartoons & Kids')]+['sponge','sesame'],'Cartoons & Kids')
 for c in C:
     if c['k']=='sponge': c['n']=13.5
     if c['k']=='sesame': c['n']=15.5
     if c['k']=='modern': c['n']=0
     if c['k']=='ntbts': c['n']=0.5
+    if c['k']=='nathan': c['n']=0.6
 for c in C:
     if c['group']==MO or c['k']=='dvdx': c['lj']=False   # movies and DVD extras may use DVD/rip tapes
     if c['k']=='warfoot': c['group']='War'
@@ -235,7 +240,7 @@ for c in C:
     if c['k']=='gamedoc': c['must']=_neg('guardie e ladri','borghese','longplay','monicelli','fan translation','warrior cats','super mario bros. movie','fantastic four')
 
 # English-language channels: keep out foreign-language dubs and non-Latin titles
-_LANG='\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[eé]pisode|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]'
+_LANG='\\b(latino|latin american|dublado|dublagem|doblaje|doblada|espa[ñn]ol|castellano|svenskt|italiano|fran[cç]ais|german dub|singapore dub|japan dub|audio latino|stagione|temporada|aflevering|afsnit|[é]pisodes?|episodi|episodio|folge|pt-?br|pt-?pt|vostfr|subt[ií]tulos?|legendado|tv-?rip|hindi dub|hindi:|urdu|arabic dub)\\b|\\((french|german|spanish|italian|portuguese|dutch|swedish)\\)|[\\u3040-\\u30ff\\u4e00-\\u9fff\\u0400-\\u04ff\\uac00-\\ud7af\\u0e00-\\u0e7f\\u0600-\\u06ff]'
 _NOLANG=set('korea jtv india latam arab fr foreign eurotoon lost anime fansub animemov oldanime shonen mecha shojo tokusatsu darkanime animecom kungfu bbc aus'.split())
 for _c in list(C):
     if _c['k'] not in _NOLANG: _addneg(_c['k'],_LANG)
@@ -251,9 +256,10 @@ for c in C:
     if c['group'] not in ORDER: print('UNGROUPED',c['k'],c['group'])
 def _gi(c): return ORDER.index(c['group']) if c['group'] in ORDER else 99
 C.sort(key=lambda c:(_gi(c),c['n']))
-_n=2; _last=None
+_n=3; _last=None
 for c in C:
     if c['k']=='ntbts': c['n']=1; continue
+    if c['k']=='nathan': c['n']=2; continue
     if c['group']!=_last:
         if _last is not None: _n=(_n+9)//10*10
         _last=c['group']

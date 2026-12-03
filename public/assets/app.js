@@ -15,6 +15,7 @@ const POOLS={};for(const c of ALL)POOLS[c.k]=c;for(const p of CFG.pools)POOLS[p.
 let odQ={list:[],i:-1};
 const E=EFEngine.create(CFG),EPOCH=E.EPOCH;
 const JUNK=new RegExp(CFG.junk,'i');
+const BARE=/^\W*(?:\d{1,4}|(?:season|series|tape|volume|vol|part|disc|episode|ep|hp)\.? ?#?\d+|[a-z]{1,3} ?\d{0,2}|anime|romance|station breaks?|untitled|unknown|french|spanish|german|english)\W*$|brand new copy|\(\d{4}\)\s*vhs\b|^(?:youtube|vimeo)\s*:/i;   // bare or retail-listing titles never belong on live TV
 const LIVEJUNK=CFG.liveJunk?new RegExp(CFG.liveJunk,'i'):null;   // live TV = broadcasts only; On Demand may show series sets, DVDs and rips
 const RAWITEMS={},ODDATA={};
 const adKey=()=>null;                                   // no commercial breaks: broadcasts only
@@ -82,7 +83,7 @@ function loadPool(k){
       const raw=j.items.filter(x=>!JUNK.test(x[0]+' '+x[1])).map(x=>({id:x[0],title:prettyTitle(x[1]),orig:x[1],file:x[2],len:x[3],dl:x[4]||0}));RAWITEMS[k]=raw;
       const strict=LIVEJUNK&&!(POOLS[k]&&POOLS[k].lj===false);
       // live = real broadcasts: no series sets / rips by title, and nothing longer than 3 hours or shorter than 4 minutes (those are compilations, promos and bumpers)
-      POOLDATA[k]=EFEngine.prepPool(strict?raw.filter(x=>!LIVEJUNK.test(x.id+' '+x.orig)&&x.len<=10800&&x.len>=240):raw.filter(x=>x.len<=14400&&(x.len>=240||POOLS[k]&&POOLS[k].lj===false&&x.len>=0)),maxSecFor(k));return POOLDATA[k]}
+      POOLDATA[k]=EFEngine.prepPool(strict?raw.filter(x=>!LIVEJUNK.test(x.id+' '+x.orig)&&!BARE.test(String(x.orig).trim())&&x.len<=10800&&x.len>=240):raw.filter(x=>x.len<=14400&&(x.len>=240||POOLS[k]&&POOLS[k].lj===false&&x.len>=0)),maxSecFor(k));return POOLDATA[k]}
       catch(e){diag.add('catalog/'+k+'.json',e);await sleep(1500*(i+1))}}
     return null})().finally(()=>{poolState[k].done=true});
 }
@@ -529,6 +530,8 @@ const ODSORT={dl:['Most watched',(a,b)=>b.dl-a.dl],az:['A to Z',(a,b)=>a.t.local
 $('odSort').innerHTML=Object.entries(ODSORT).map(([k,v])=>'<option value="'+k+'">'+v[0]+'</option>').join('');
 const ODONLY='Only on Demand',odRowData={},odEntData={};let odIO=null,odHero=false;
 const odChName=c=>nm(c);
+// titles that are never worth a card: bare numbers/years, hashes, 'Season 5', 'Tape 3', one-word filler, YouTube dumps
+const ODJUNK=/^\W*(?:\d{1,4}|(?:season|series|tape|volume|vol|part|disc|episode|ep)\.? ?#?\d+|[a-z]{1,2} ?\d{0,2}|anime|romance|station break|untitled|unknown)\W*$|^[a-z0-9_-]{20,}$|youtube (?:collection|account)|\bplaylist\b|\bencodes?\b|cutscenes?/i;
 // ---- tidy the shelves: collapse duplicates and group episodes into shows and seasons ----
 const normT=t=>String(t||'').toLowerCase().replace(/[\(\[][^\)\]]*[\)\]]/g,' ').replace(/\b(vhs|hd|hq|high quality|full episode|part \d+( of \d+)?|woc|rip|remastered|restoration)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 // same name = same tape: keep the most-watched copy as the card and tuck the other copies behind a VERSION button
@@ -586,7 +589,7 @@ async function fillRow(sec){
   const k=sec.dataset.k,tr=sec.querySelector('.odtrack');await ready;let rows;
   try{rows=await libRows(k)}catch{tr.innerHTML='<p class="muted">No signal right now.</p>';return}
   if(exact){await loadPool(k);const seen=new Set();rows=((getOdPool(k)||{items:[]}).items).filter(a=>{const u=a.id+'|'+a.file;if(seen.has(u))return false;seen.add(u);return !a.off}).map(a=>({id:a.id,t:cleanT(a.title),len:a.len,dl:a.dl,file:a.file}))}
-  rows=dedupeRows(rows.filter(r=>!bad.has(r.id)).sort((a,b)=>b.dl-a.dl));odRowData[k]=rows;
+  rows=dedupeRows(rows.filter(r=>!bad.has(r.id)&&!ODJUNK.test(r.t)).sort((a,b)=>b.dl-a.dl));odRowData[k]=rows;
   if(!rows.length){sec.remove();return}
   const ent=buildEntries(k,rows);odEntData[k]=ent;
   let show=ent;
@@ -613,12 +616,18 @@ async function openChannel(k){
   const c=ALL.find(x=>x.k===k);$('odViewTitle').textContent=c?nm(c):k;$('odInfo').textContent='Loading…';$('odGrid').innerHTML='';
   if(!odRowData[k]){const sec=document.createElement('section');sec.dataset.k=k;sec.innerHTML='<div class="odtrack"></div>';await fillRow(sec)}
   odRows=(odRowData[k]||[]).slice();applyGrid()}
+function entName(e){return e.series?e.series.show:e.r.t}
+function entLen(e){return e.series?e.series.items.reduce((a,b)=>a+(b.len||0),0):(e.r.len||0)}
+const ENTSORT={dl:(a,b)=>b.dl-a.dl,az:(a,b)=>entName(a).localeCompare(entName(b),'en',{numeric:true}),za:(a,b)=>entName(b).localeCompare(entName(a),'en',{numeric:true}),long:(a,b)=>entLen(b)-entLen(a),short:(a,b)=>(entLen(a)||1e9)-(entLen(b)||1e9),rand:()=>Math.random()-.5};
 function applyGrid(){
-  const f=$('odFilter').value.trim().toLowerCase();let rows=odMode==='search'?odRows:odRows;
-  odEnt=null;
-  if(odMode==='grid'){rows=(odRowData[odK]||[]).filter(r=>!f||r.t.toLowerCase().includes(f)||r.id.toLowerCase().includes(f));
-    if(!f&&$('odSort').value==='dl'&&odEntData[odK]){odEnt=odEntData[odK];odRows=odRowData[odK];rows=odRows}else{rows.sort(ODSORT[$('odSort').value][1]);odRows=rows}
-    $('odInfo').textContent=rows.length.toLocaleString()+' tapes. Sorted: '+ODSORT[$('odSort').value][0].toLowerCase()+'. Pick one to play it right now, with full seeking.'}
+  const f=$('odFilter').value.trim().toLowerCase();odEnt=null;
+  if(odMode==='grid'){
+    // shows and seasons stay grouped whatever the sort or filter
+    odRows=odRowData[odK]||[];if(!odEntData[odK])odEntData[odK]=buildEntries(odK,odRows);
+    let ent=odEntData[odK].filter(e=>!f||(e.series?e.series.key.includes(f)||e.series.items.some(i=>i.t.toLowerCase().includes(f)):(e.r.t.toLowerCase().includes(f)||e.r.id.toLowerCase().includes(f))));
+    ent=ent.slice().sort(ENTSORT[$('odSort').value]);odEnt=ent;
+    const sc=ent.filter(e=>e.series).length;
+    $('odInfo').textContent=ent.length.toLocaleString()+' titles'+(sc?' ('+sc+' shows with episodes)':'')+'. Sorted: '+ODSORT[$('odSort').value][0].toLowerCase()+'. Pick one to play it right now, with full seeking.'}
   odShown=60;drawDemand()}
 function drawDemand(){
   $('odGrid').classList.remove('eps');

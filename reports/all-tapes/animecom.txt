@@ -1,181 +1,182 @@
-# Ch 59 Anime on TV: Dubs & Broadcasts (animecom): 179 tapes
+# Ch 59 Anime on TV: Dubs & Broadcasts (animecom): 180 tapes
 # [flags] views | length | archive id | title
-[SERIES,LONG] 46088 | 9h02 | loonatics-unleashed | Loonatics Unleashed Complete S01-2 Season 1-2 (2005-2007)
-[SERIES,LONG] 23715 | 10h15 | cyborg-009-1979-01-50-nora-inu-g | Cyborg 009 (1979) Episodes 01-50 [Nora Inu ''G'']
+[SERIES,LONG] 47723 | 9h02 | loonatics-unleashed | Loonatics Unleashed Complete S01-2 Season 1-2 (2005-2007)
+[SERIES,LONG] 23675 | 10h15 | cyborg-009-1979-01-50-nora-inu-g | Cyborg 009 (1979) Episodes 01-50 [Nora Inu ''G'']
 [LONG] 22352 | 12h50 | tenchi-muyo-ryo-ohki-toonami-semi-remaster | Tenchi Muyo! Ryo-Ohki {OVA Series 1 & 2} Toonami Dub (Semi-Remaster)
-[LONG] 5983 | 4h30 | the-batman-02x-01 | The Batman Season 2
-5011 | 4m | SonicXtremeVideos | Sonic X-treme Videos (Old)
-[LONG] 4715 | 5h02 | KidsWBMarch82008 | Kids' WB March 8, 2008
-4444 | 1h02 | DigimonVHS1Dansk | Digimon: Digitale Monstre Afsnit 1-3 (Dansk)
-3832 | 2h57 | ep-018-upgrade | Pokémon EP018 US Dub & JP Original (HD Upgrade & Extras) - Beauty and The Beach / アオプルコのきゅ
-3790 | 53m | digimon-adventure-our-war-game-2000-japanese-vhs | デジモンアドベンチャー ぼくらのウォーゲーム！ (Digimon Adventure: Our War Game!) (2000 Japanese VHS)
-[LONG] 3054 | 5h00 | kidswboctober62007_201908 | Kids' WB! October 6, 2007
-[LONG] 2933 | 4h19 | cyborg-009-movie-dub | Cyborg 009: Legend of the Super Galaxy (English dub)
-2854 | 21m | FunkyCopsEp14FREN | Funky Cops (1x14) - Double Life
-[SERIES,LONG] 2847 | 8h35 | gogoriki-star-gazing-me-myself-and-island-bad-hair-day-go-go-gogoriki | GoGoRiki - Full Series
-2593 | 2h31 | foxbox-march-13-2004 | FoxBox (Saturday, March 13 2004)
-2489 | 1h13 | digimon-adventure-02-digimon-hurricane-landing-transcendent-evolution-the-golden-digimentals-jp-vhs | デジモンアドベンチャー０２ デジモンハリケーン上陸!!／超絶進化!! 黄金のデジメンタル (Digimon Adventure 02: Digimon Hurricane Land
-2230 | 21m | the-batman-01x-01 | The Batman 01x 01
-2136 | 1h00 | digimon-vhs-3-2 | Digimon: Digitale Monstre Afsnit 7-9 (Dansk)
-2129 | 2h49 | dbhun-27-35 | Dragon Ball 27-35.rész (rtl klub tvrip)
-2029 | 57m | digimon-tamers-battle-of-adventurers-2002-japanese-vhs | デジモンテイマーズ 冒険者たちの戦い (Digimon Tamers: Battle of Adventurers) (2002 Japanese VHS)
-[LONG] 1837 | 4h10 | kidswbseptember152007_201908 | Kids' WB! September 15, 2007
-1739 | 42m | digimon-tamers-runaway-digimon-express-2002-japanese-vhs | デジモンテイマーズ 暴走デジモン特急 (Digimon Tamers: Runaway Digimon Express) (2002 Japanese VHS)
-1622 | 42m | digimon-adventure-02-diablomons-counterattack-2001-japanese-vhs | デジモンアドベンチャー０２ ディアボロモンの逆襲 (Digimon Adventure 02: Diablomon's Counterattack) (2001 Japanese 
-[LONG] 1481 | 3h05 | cousin-skeeter-cramp-funky-mucha-muscle-and-sonic | Cousin Skeeter, Cramp, Funky, Mucha, Muscle And Sonic
+[LONG] 5973 | 4h30 | the-batman-02x-01 | The Batman Season 2
+5108 | 4m | SonicXtremeVideos | Sonic X-treme Videos (Old)
+[LONG] 4731 | 5h02 | KidsWBMarch82008 | Kids' WB March 8, 2008
+4471 | 1h02 | DigimonVHS1Dansk | Digimon: Digitale Monstre Afsnit 1-3 (Dansk)
+3927 | 53m | digimon-adventure-our-war-game-2000-japanese-vhs | デジモンアドベンチャー ぼくらのウォーゲーム！ (Digimon Adventure: Our War Game!) (2000 Japanese VHS)
+3879 | 2h57 | ep-018-upgrade | Pokémon EP018 US Dub & JP Original (HD Upgrade & Extras) - Beauty and The Beach / アオプルコのきゅ
+[LONG] 3043 | 5h00 | kidswboctober62007_201908 | Kids' WB! October 6, 2007
+[LONG] 2975 | 4h19 | cyborg-009-movie-dub | Cyborg 009: Legend of the Super Galaxy (English dub)
+[SERIES,LONG] 2888 | 8h35 | gogoriki-star-gazing-me-myself-and-island-bad-hair-day-go-go-gogoriki | GoGoRiki - Full Series
+2860 | 21m | FunkyCopsEp14FREN | Funky Cops (1x14) - Double Life
+2641 | 1h13 | digimon-adventure-02-digimon-hurricane-landing-transcendent-evolution-the-golden-digimentals-jp-vhs | デジモンアドベンチャー０２ デジモンハリケーン上陸!!／超絶進化!! 黄金のデジメンタル (Digimon Adventure 02: Digimon Hurricane Land
+2595 | 2h31 | foxbox-march-13-2004 | FoxBox (Saturday, March 13 2004)
+2252 | 57m | digimon-tamers-battle-of-adventurers-2002-japanese-vhs | デジモンテイマーズ 冒険者たちの戦い (Digimon Tamers: Battle of Adventurers) (2002 Japanese VHS)
+2212 | 21m | the-batman-01x-01 | The Batman 01x 01
+2169 | 2h49 | dbhun-27-35 | Dragon Ball 27-35.rész (rtl klub tvrip)
+2160 | 1h00 | digimon-vhs-3-2 | Digimon: Digitale Monstre Afsnit 7-9 (Dansk)
+1852 | 42m | digimon-tamers-runaway-digimon-express-2002-japanese-vhs | デジモンテイマーズ 暴走デジモン特急 (Digimon Tamers: Runaway Digimon Express) (2002 Japanese VHS)
+[LONG] 1824 | 4h10 | kidswbseptember152007_201908 | Kids' WB! September 15, 2007
+1684 | 42m | digimon-adventure-02-diablomons-counterattack-2001-japanese-vhs | デジモンアドベンチャー０２ ディアボロモンの逆襲 (Digimon Adventure 02: Diablomon's Counterattack) (2001 Japanese 
+[LONG] 1478 | 3h05 | cousin-skeeter-cramp-funky-mucha-muscle-and-sonic | Cousin Skeeter, Cramp, Funky, Mucha, Muscle And Sonic
 [LONG] 1405 | 10h15 | yu-gi-oh-s-0-vhs | Toei Yu-Gi-Oh! season zero 1998 [ VHS]
-1357 | 31m | hero-club-digimon-adventure-1-digimon-saikyou-densetsu | HERO CLUB デジモンアドベンチャー 1 デジモン最強伝説 (Hero Club: Digimon Adventure #1 - Digimon Saikyou Denset
-[LONG] 1313 | 8h34 | g.-i.-joe-sigma-6g.i.-joe-sigma-seis-g.i.-joe-sigma-sixg.i.-joe-sigma-six-espano | G. I. Joe: Sigma 6/G.I. Joe: Sigma Seis (G.I. Joe: Sigma Six/G.I. Joe: Sigma Six Español L
+[LONG] 1343 | 8h34 | g.-i.-joe-sigma-6g.i.-joe-sigma-seis-g.i.-joe-sigma-sixg.i.-joe-sigma-six-espano | G. I. Joe: Sigma 6/G.I. Joe: Sigma Seis (G.I. Joe: Sigma Six/G.I. Joe: Sigma Six Español L
+1335 | 31m | hero-club-digimon-adventure-1-digimon-saikyou-densetsu | HERO CLUB デジモンアドベンチャー 1 デジモン最強伝説 (Hero Club: Digimon Adventure #1 - Digimon Saikyou Denset
 [LONG] 1306 | 5h02 | kidswb-february-22-2003-2 | (full tape) Kids WB February 22, 2003
-1190 | 1h01 | digimon-vhs-4 | Digimon: Digitale Monstre Afsnit 10-12 (Dansk)
-[JUNK] 1141 | 35m | Yt-TGWTVHS2.0 | YouTube Collection - TGWTVHS 2.0
-1101 | 20m | the-batman-01x-04 | The Batman 01x04
-[LONG] 1092 | 3h58 | the-cramp-twins-just-desserts-pirate-pans | The Cramp Twins on 4Kids TV
-1068 | 2h15 | digimon-cassete-pt | Digimon (VHS) (PT-PT)
-1057 | 21m | the-batman-01x-02 | The Batman 01x02
-985 | 9m | sonic-xtreme-4worlds | Sonic Xtreme 4worlds
-[LONG] 941 | 9h37 | digimon-4-frontier-tvrip-ptbr | Digim0n 4 Frontier jetix globo ptbr
-[JUNK,LONG] 933 | 8h04 | digimon-adventure-season-1-2-swedish-dub_202605 | Digimon Adventure säsong 1 och 2 - Svenskt tal
-857 | 1h02 | digimon-6 | Digimon: Digitale Monstre Afsnit 16-18 (Dansk)
+1201 | 1h01 | digimon-vhs-4 | Digimon: Digitale Monstre Afsnit 10-12 (Dansk)
+1133 | 2h15 | digimon-cassete-pt | Digimon (VHS) (PT-PT)
+1099 | 20m | the-batman-01x-04 | The Batman 01x04
+[LONG] 1074 | 3h58 | the-cramp-twins-just-desserts-pirate-pans | The Cramp Twins on 4Kids TV
+1053 | 21m | the-batman-01x-02 | The Batman 01x02
+1006 | 9m | sonic-xtreme-4worlds | Sonic Xtreme 4worlds
+[LONG] 995 | 9h37 | digimon-4-frontier-tvrip-ptbr | Digim0n 4 Frontier jetix globo ptbr
+865 | 1h02 | digimon-6 | Digimon: Digitale Monstre Afsnit 16-18 (Dansk)
 [LONG] 846 | 9h16 | medabots-tv-rip | Medabots jetix brasil
-[SERIES] 832 | 1h06 | dragon-ball-dvd-1-pt | Dragon Ball Nº 1 (DVD) (PT-PT)
-[SERIES] 777 | 24m | dbz-001-1080p-v-4 | Dragon Ball Z Cap1 Broadcast Latino
-770 | 47m | digimon-frontier-ancient-digimon-revival-2002-japanese-vhs | デジモンフロンティア 古代デジモン復活!! (Digimon Frontier: Ancient Digimon Revival!!) (2002 Japanese VHS)
-764 | 1h01 | digimon-dansk-vhs-2 | Digimon: Digitale Monstre Afsnit 4-6 (Dansk)
-736 | 1h09 | digimonvhs-xhgc | Digimon Adventure español latino capturas VHS (XHGC Canal 5 2000)
-736 | 1h28 | pu-su-superagentit | Superagentit 001-009 Fin dub VHS
-[SERIES,LONG] 733 | 10h16 | a-c-dragon-ball-gt-01-dvdrip-480p | [A&C] Dragon Ball GT CC [SoM] Español Latino
-[SERIES,LONG] 722 | 15h33 | static-shock-complete-series-dvd-isos | Static Shock (Complete Series/Season 1-4) DVD ISOs
+[SERIES,LONG] 810 | 15h33 | static-shock-complete-series-dvd-isos | Static Shock (Complete Series/Season 1-4) DVD ISOs
+793 | 47m | digimon-frontier-ancient-digimon-revival-2002-japanese-vhs | デジモンフロンティア 古代デジモン復活!! (Digimon Frontier: Ancient Digimon Revival!!) (2002 Japanese VHS)
+[SERIES] 779 | 24m | dbz-001-1080p-v-4 | Dragon Ball Z Cap1 Broadcast Latino
+765 | 1h01 | digimon-dansk-vhs-2 | Digimon: Digitale Monstre Afsnit 4-6 (Dansk)
+755 | 1h09 | digimonvhs-xhgc | Digimon Adventure español latino capturas VHS (XHGC Canal 5 2000)
+[SERIES,LONG] 751 | 10h16 | a-c-dragon-ball-gt-01-dvdrip-480p | [A&C] Dragon Ball GT CC [SoM] Español Latino
+734 | 1h28 | pu-su-superagentit | Superagentit 001-009 Fin dub VHS
 674 | 43m | vhs-devolva-me-gohan-imagem-filmes-sp | VHS Devolva Me Gohan ( Imagem Filmes) [ SP]
-665 | 21m | the-batman-01x-13 | The Batman 01x13
-661 | 41m | digimon-7-dansk | Digimon: Digitale Monstre Afsnit 19-20 (Dansk)
-658 | 20m | the-batman-01x-05 | The Batman 01x 05
-656 | 20m | the-batman-01x-03 | The Batman 01x03
-648 | 20m | the-batman-01x-07 | The Batman 01x07
-647 | 1h25 | 4-kids-tv-live-broadcast-dec-15-2021-6-pm-630-pm | 4KIDS TV Live Broadcast
-632 | 30m | dragon-knight-premiere | Kamen Rider Dragon Knight Sneak Preview Premiere (12-13-08)
+664 | 41m | digimon-7-dansk | Digimon: Digitale Monstre Afsnit 19-20 (Dansk)
+663 | 21m | the-batman-01x-13 | The Batman 01x13
+658 | 30m | dragon-knight-premiere | Kamen Rider Dragon Knight Sneak Preview Premiere (12-13-08)
+657 | 20m | the-batman-01x-05 | The Batman 01x 05
+653 | 20m | the-batman-01x-03 | The Batman 01x03
+650 | 1h25 | 4-kids-tv-live-broadcast-dec-15-2021-6-pm-630-pm | 4KIDS TV Live Broadcast
+644 | 20m | the-batman-01x-07 | The Batman 01x07
 632 | 9m | youtube-MP1yN7CxC_g | Youtube: MP1yN7CxC_g - TV's Forgotten Gems: Waynehead
-595 | 22m | pkmnxhgc | Pokémon Español Latino episodio 7 (XHGC Canal 5 1999)
-[SERIES] 587 | 27m | e3-2003-capcom-b-roll-vhs-2003 | E3 2003 Capcom B-Roll [VHS - 2003]
-[LONG] 574 | 5h27 | digimon-dansk-25-36 | Digimon: Digitale Monstre Afsnit 21-36 (Dansk)
-566 | 29m | naruto-shippuden-500-the-message-adult-swim-kobe-b. | Naruto Shippuden 500 The Message (Adult Swim Toonami TVRip 2024)
-[SERIES] 557 | 20m | parasyte.the.maxim.s01e15.dubbed.720p.hdtv.x264-w4f | Parasyte the maxim S01E15 English Dub (Adult Swim Toonami 2016)
-556 | 20m | the-batman-01x-11 | The Batman 01x11
-[LONG] 550 | 8h25 | DigimonAdventure2FoxKidsBR | Digimon Adventure Zero Two • Digimon 02 - Fox Kids Brasil 2001 (TV-Rip)
-548 | 20m | the-batman-01x-10 | The Batman 01x10
-531 | 1h03 | digimon-dansk-5 | Digimon: Digitale Monstre Afsnit 13-15 (Dansk)
-518 | 2h10 | 4kidscrossmyheart | 4kidstv Partial Broadcast Featuring Cross My Heart Morning
-[SERIES] 516 | 22m | 90stvintros_united_states_kids_wb | 90s TV Show Intro Collection: United States, Kids WB
-514 | 21m | the-batman-01x-08 | The Batman 01x 08
-510 | 2h20 | title_t02_202511 | One Piece (4kids) Marathon 2 - Cartoon Network (AU/NZ) - November 11th 2006 Broadcast Reco
-502 | 21m | 387761702-pokemon-lost-episode | Pokemon Lost Episode Beauty and the Beach (Kids WB 2000)
-496 | 21m | the-batman-01x-06 | The Batman 01x 06
-495 | 22m | dragon-ball-super-061-warner-2022-02-14 | Dragon Ball Super 061 (Warner 2022-02-14)
-494 | 21m | the-batman-01x-12 | The Batman 01x12
-[LONG] 483 | 6h10 | toon-disney-movie-and-one-piece-episodes | Toon disney movie and One Piece episodes
-476 | 2h04 | 4kidstvpartialbroadcast | 4kidstv Partial Broadcast
-474 | 31m | hero-club-digimon-adventure-4-digital-world-chou-kessen | HERO CLUB デジモンアドベンチャー 4 デジタルワールド超決戦 (Hero Club: Digimon Adventure #4 - Digital World Chou 
-455 | 20m | the-batman-01x-09 | The Batman 01x09
-[LONG] 454 | 8h24 | digimon-adventure-zero-two-dublado-tv-rip | Digim0n 2 adventure zero two fox kids jetix globo brasil
-[SERIES,LONG] 449 | 9h03 | fighting-foodons | Fighting Foodons (2002 English Dub - Complete Series)
-[LONG] 391 | 3h11 | Digimon-1-fox-kids-tvlat | Digimon Adventure (VHS RIP Fox Kids Latinoamerica)
-386 | 1h04 | ag-tape | Pokémon A Corphish Out of Water VHS
-361 | 2h09 | as-novas-tartarugas-ninja-vhs-pt | As Novas Tartarugas Ninja (VHS) (PT-PT)
-[SERIES,LONG] 353 | 8h22 | sonic-x-ep.-33-tvrip-sonic-fan-1-724433-c-1 | Sonic X - Alguns episódios pt-pt [SIC TVRip + DVDRip, ATEDOB]
-352 | 1h15 | jijjjooo | G.I. Joe Sigma 6 - First Strike (2006 Promotional Screener US VHS)
-349 | 2h33 | 4kidstvstrangebuttruemorning | 4kidstv Partial Broadcast featuring Strange but True Morning
-346 | 1h55 | 4kidsshoutouts | 4kidstv Partial Broadcast featuring 4kids Shout Outs
-[LONG] 335 | 9h28 | PKMLigaJohtoCNBR | Pokémon: Liga Johto - Cartoon Network Brasil 2007 (TV-Rip)
-333 | 1h47 | XiaolinShowdownHD | Xiaolin Showdown (HD)
+[LONG] 603 | 8h25 | DigimonAdventure2FoxKidsBR | Digimon Adventure Zero Two • Digimon 02 - Fox Kids Brasil 2001 (TV-Rip)
+[SERIES] 596 | 27m | e3-2003-capcom-b-roll-vhs-2003 | E3 2003 Capcom B-Roll [VHS - 2003]
+[LONG] 590 | 5h27 | digimon-dansk-25-36 | Digimon: Digitale Monstre Afsnit 21-36 (Dansk)
+583 | 22m | pkmnxhgc | Pokémon Español Latino episodio 7 (XHGC Canal 5 1999)
+570 | 29m | naruto-shippuden-500-the-message-adult-swim-kobe-b. | Naruto Shippuden 500 The Message (Adult Swim Toonami TVRip 2024)
+552 | 20m | the-batman-01x-11 | The Batman 01x11
+[SERIES] 543 | 20m | parasyte.the.maxim.s01e15.dubbed.720p.hdtv.x264-w4f | Parasyte the maxim S01E15 English Dub (Adult Swim Toonami 2016)
+543 | 20m | the-batman-01x-10 | The Batman 01x10
+536 | 1h03 | digimon-dansk-5 | Digimon: Digitale Monstre Afsnit 13-15 (Dansk)
+[SERIES] 529 | 22m | 90stvintros_united_states_kids_wb | 90s TV Show Intro Collection: United States, Kids WB
+523 | 2h10 | 4kidscrossmyheart | 4kidstv Partial Broadcast Featuring Cross My Heart Morning
+511 | 21m | the-batman-01x-08 | The Batman 01x 08
+507 | 21m | 387761702-pokemon-lost-episode | Pokemon Lost Episode Beauty and the Beach (Kids WB 2000)
+500 | 2h20 | title_t02_202511 | One Piece (4kids) Marathon 2 - Cartoon Network (AU/NZ) - November 11th 2006 Broadcast Reco
+499 | 22m | dragon-ball-super-061-warner-2022-02-14 | Dragon Ball Super 061 (Warner 2022-02-14)
+493 | 21m | the-batman-01x-06 | The Batman 01x 06
+492 | 21m | the-batman-01x-12 | The Batman 01x12
+483 | 2h04 | 4kidstvpartialbroadcast | 4kidstv Partial Broadcast
+[LONG] 471 | 6h10 | toon-disney-movie-and-one-piece-episodes | Toon disney movie and One Piece episodes
+[SERIES,LONG] 467 | 9h03 | fighting-foodons | Fighting Foodons (2002 English Dub - Complete Series)
+465 | 31m | hero-club-digimon-adventure-4-digital-world-chou-kessen | HERO CLUB デジモンアドベンチャー 4 デジタルワールド超決戦 (Hero Club: Digimon Adventure #4 - Digital World Chou 
+[LONG] 459 | 8h24 | digimon-adventure-zero-two-dublado-tv-rip | Digim0n 2 adventure zero two fox kids jetix globo brasil
+[LONG] 454 | 7h54 | ultraman-tiga-4kids-dub | Ultraman Tiga (4Kids Dub)
+453 | 20m | the-batman-01x-09 | The Batman 01x09
+[LONG] 412 | 3h11 | Digimon-1-fox-kids-tvlat | Digimon Adventure (VHS RIP Fox Kids Latinoamerica)
+387 | 1h04 | ag-tape | Pokémon A Corphish Out of Water VHS
+361 | 1h47 | XiaolinShowdownHD | Xiaolin Showdown (HD)
+353 | 2h33 | 4kidstvstrangebuttruemorning | 4kidstv Partial Broadcast featuring Strange but True Morning
+350 | 1h15 | jijjjooo | G.I. Joe Sigma 6 - First Strike (2006 Promotional Screener US VHS)
+349 | 1h55 | 4kidsshoutouts | 4kidstv Partial Broadcast featuring 4kids Shout Outs
+[SERIES,LONG] 347 | 8h22 | sonic-x-ep.-33-tvrip-sonic-fan-1-724433-c-1 | Sonic X - Alguns episódios pt-pt [SIC TVRip + DVDRip, ATEDOB]
+338 | 1h20 | PKM2000TCFUN | Pokémon 2000 O Filme - Telecine Fun 2026 (TV-Rip)
 [LONG] 315 | 3h05 | sonic-x-a-super-sonic-hero-vhs | Sonic X - A Super Sonic Hero VHS
-313 | 1h20 | PKM2000TCFUN | Pokémon 2000 O Filme - Telecine Fun 2026 (TV-Rip)
-309 | 25m | dragon-ball-ep.-49-lattacco-pubblicita | Dragon Ball Ep. 49 L'attacco
-[LONG] 299 | 7h54 | ultraman-tiga-4kids-dub | Ultraman Tiga (4Kids Dub)
-289 | 56m | dragon-ball-a-lenda-de-shenlong | Dragon Ball: A Lenda De Shenlong - Cartoon Network Brasil 2006 (TV-Rip)
-284 | 21m | legion-of-super-heroes-2x07-unnatural-alliances-dummy | Legion of Super Heroes 2x07 Unnatural Alliances [dummy] (Kids WB 2007 TVRip)
-282 | 1h03 | dragon-ball-kai-e-90-tvrip-danno-04-06-2014-03-fc-023-e | Dragon Ball Z Kai - Alguns Episódios [TVRip, SIC Radical]
-280 | 1h03 | blue-fixer-80s-otaku-cyborg.-009.-movie.-1966.by.-meg-9.-sub-ita-eng | [ Blue Fixer 80s Otaku] Cyborg. 009. Movie. 1966.by. Meg 9.( Jap Sub Ita Eng)
-[JUNK,LONG] 276 | 9h37 | digimon-savers-data-squad-2006-serie-completa-multi-audio | Digimon Savers [Data Squad] (2006) Serie Completa [Multi Audio]
-268 | 1h41 | super-kid-1998-ita | Super Kid (1998) ITA Film Completo (Plagio Dragon Ball)
+312 | 25m | dragon-ball-ep.-49-lattacco-pubblicita | Dragon Ball Ep. 49 L'attacco
+301 | 56m | dragon-ball-a-lenda-de-shenlong | Dragon Ball: A Lenda De Shenlong - Cartoon Network Brasil 2006 (TV-Rip)
+287 | 1h44 | 90s-cartoons-00-x-men-tick-superman-hulk-atl-36-fox-kids-upn-kids-kids-wb-saturd | 90s Cartoons 00 X Men, Tick, Superman, Hulk ATL 36 Fox Kids UPN Kids Kids WB Saturday Sund
+286 | 1h03 | blue-fixer-80s-otaku-cyborg.-009.-movie.-1966.by.-meg-9.-sub-ita-eng | [ Blue Fixer 80s Otaku] Cyborg. 009. Movie. 1966.by. Meg 9.( Jap Sub Ita Eng)
+286 | 1h03 | dragon-ball-kai-e-90-tvrip-danno-04-06-2014-03-fc-023-e | Dragon Ball Z Kai - Alguns Episódios [TVRip, SIC Radical]
+282 | 21m | legion-of-super-heroes-2x07-unnatural-alliances-dummy | Legion of Super Heroes 2x07 Unnatural Alliances [dummy] (Kids WB 2007 TVRip)
+278 | 43m | dragon-ball-z-devolva-meu-gohan-1989-vhs-dublado-grupo-paris-filmes-e-america-kids | Dragon Ball Z Devolva Meu Gohan ( 1989) ( VHS Dublado) ( Grupo Paris Filmes E América Kids
+[SERIES,LONG] 274 | 6h32 | vts-01-1_20261003_1324 | MeTV Toons/Kids WB/Nickelodeon WOC VHS Recording (December 13, 1999/March 2022/February 26
+267 | 1h41 | super-kid-1998-ita | Super Kid (1998) ITA Film Completo (Plagio Dragon Ball)
+261 | 28m | one-piece-ova-defeat-the-pirate-ganzack-1998-24p | One Piece OVA Defeat The Pirate Ganzack! (1998)
+[LONG] 253 | 9h37 | digimon-frontier-2002-serie-completa-multi-audio | Digimon Frontier / デジモンフロンティア (2002) Serie Completa [Multi-Audio]
 251 | 2h04 | la-leggenda-della-supergalassia | Cyborg 009 La Leggenda della Supergalassia
-237 | 1h47 | la-leyenda-de-la-supergalaxia | Cyborg 009 La Leyenda De La Supergalaxia
-226 | 44m | dragon-ball-a-bela-adomercida-no-castelo-amaldicoado | Dragon Ball: A Bela Adormecida No Castelo Amaldiçoado - Cartoon Network Brasil 2006 (TV-Ri
-223 | 13m | dbgt-episodio-19-latino-1-red-uno-bolivia-tvrip-2023 | DBGT - Episodio 19 (Latino) (1) (Red Uno Bolivia) (TVRip 2023)
-211 | 28m | one-piece-ova-defeat-the-pirate-ganzack-1998-24p | One Piece OVA Defeat The Pirate Ganzack! (1998)
-209 | 37m | dbz-hindi-ep-tvrip | DBZ Hindi Dub TVrips
-202 | 1h03 | beyblade-vhs-pt | Beyblade (VHS) (PT-PT)
+240 | 1h03 | beyblade-vhs-pt | Beyblade (VHS) (PT-PT)
+237 | 15m | waynehead-pinky-brain | "Waynehead" and "Pinky & The Brain" on Kids WB (Incomplete) (W.O.C.)
+236 | 44m | dragon-ball-a-bela-adomercida-no-castelo-amaldicoado | Dragon Ball: A Bela Adormecida No Castelo Amaldiçoado - Cartoon Network Brasil 2006 (TV-Ri
+236 | 1h47 | la-leyenda-de-la-supergalaxia | Cyborg 009 La Leyenda De La Supergalaxia
+[LONG] 229 | 3h18 | wb_20260924 | WNYO/WUTV/WNED (Kids WB/BKN/PBS Kids) 1999
+224 | 13m | dbgt-episodio-19-latino-1-red-uno-bolivia-tvrip-2023 | DBGT - Episodio 19 (Latino) (1) (Red Uno Bolivia) (TVRip 2023)
+218 | 37m | dbz-hindi-ep-tvrip | DBZ Hindi Dub TVrips
+[LONG] 215 | 9h52 | 20260824_20260824_1914 | DRAGON BALL (Cloverway) - [TVrip]
+[LONG] 215 | 7h09 | SonicXnoAntimateriaNaCultura | Sonic X - Exibição na TV Cultura | TV-Rip Completo
 198 | 23m | one-piece-629-dressrosa-gma-tvrip | One Piece [ 629] Dressrosa [ GMA TVRip]
-[LONG] 197 | 7h09 | SonicXnoAntimateriaNaCultura | Sonic X - Exibição na TV Cultura | TV-Rip Completo
-[LONG] 194 | 9h52 | 20260824_20260824_1914 | DRAGON BALL (Cloverway) - [TVrip]
-[LONG] 185 | 9h37 | digimon-frontier-2002-serie-completa-multi-audio | Digimon Frontier / デジモンフロンティア (2002) Serie Completa [Multi-Audio]
+[LONG] 197 | 7h08 | dragon-ball-gt-episodes-vf-vhs | Dragon Ball GT Episodes VF VHS
+186 | 4m | img-8413_202010 | Gender-Neutral (2001, 17+)
+[LONG] 183 | 3h10 | digimon-ep-1_202401 | Digimon Season 3 P1
+182 | 43m | yu-gi-oh-duel-masters-guide | Yu-Gi-Oh Duel Master's Guide
+[LONG] 177 | 10h43 | ShamanKingFlowersNaCultura | Shaman King Flowers - Exibição na TV Cultura TVRIP Completo
 177 | 1h18 | tv-galicia-dragon-ball | TV Galicia Dragon Ball
-176 | 22m | one-piece-179-140-collapsing-upper-ruins-the-quintet-for-the-finale-cn-australia-uncut-broadcast | One Piece 179 ( 140) Collapsing Upper Ruins! The Quintet For The Finale! ( CN Australia Un
-175 | 4m | previews-from-dragon-ball-z-trunks-mysterious-youth-1 | Previews from Dragon Ball Z: Trunks Mysterious Youth
-165 | 1h32 | moltar-era-toonami-april-29-1999 | Moltar Era Toonami 04-29-1999 WOC VHS
-[LONG] 161 | 5h08 | blue-fixer-80s-otaku-cyborg.-009.-movie.-1966.by.-meg-9.-sub-ita-eng_202511 | Cyborg. 009 Joe Tempesta / Monster War 1966 (Jap Sub Ita Eng)
-[LONG] 154 | 10h43 | ShamanKingFlowersNaCultura | Shaman King Flowers - Exibição na TV Cultura TVRIP Completo
-[LONG] 154 | 11h09 | collection-ak-video-dragon-ball | Collection AK Video Dragon Ball VF
-153 | 2h09 | cyborg-009-la-legende-des-supers-galactiques | Cyborg 009 La Légende Des Super-Galactiques
-153 | 48m | d2442392cdd64121fc89caece7a1633dd40216883366fbb24c2617079a381d02 | Dragon Ball GT - E001 [SIC K] PT-PT
-151 | 19m | MagicalDoremi-E2-Remastered | Magical Doremi E2 (Being Dorie, Being Reanne) Restored Audio
+[LONG] 175 | 12h37 | dragon-ball-gt-vhs | Dragon Ball GT - Deutsche RTL 2 Ausstrahlung
+169 | 4m | previews-from-dragon-ball-z-trunks-mysterious-youth-1 | Previews from Dragon Ball Z: Trunks Mysterious Youth
+168 | 22m | one-piece-179-140-collapsing-upper-ruins-the-quintet-for-the-finale-cn-australia-uncut-broadcast | One Piece 179 ( 140) Collapsing Upper Ruins! The Quintet For The Finale! ( CN Australia Un
+[LONG] 167 | 5h08 | blue-fixer-80s-otaku-cyborg.-009.-movie.-1966.by.-meg-9.-sub-ita-eng_202511 | Cyborg. 009 Joe Tempesta / Monster War 1966 (Jap Sub Ita Eng)
+[LONG] 165 | 11h09 | collection-ak-video-dragon-ball | Collection AK Video Dragon Ball VF
+157 | 48m | d2442392cdd64121fc89caece7a1633dd40216883366fbb24c2617079a381d02 | Dragon Ball GT - E001 [SIC K] PT-PT
+154 | 2h09 | cyborg-009-la-legende-des-supers-galactiques | Cyborg 009 La Légende Des Super-Galactiques
+153 | 19m | MagicalDoremi-E2-Remastered | Magical Doremi E2 (Being Dorie, Being Reanne) Restored Audio
+150 | 25m | 0621-2 | Dragon Ball Z Episode 192 Toonami Broadcast (Hindi Dub) | Bruce Faulconer Soundtrack Versi
+150 | 56m | dragon-ball-z-movie-02-najsilniejszy-wojownik-na-ziemi-1990 | Dragon Ball Z Movie 02 Najsilniejszy Wojownik Na Ziemi (1990)
 [LONG] 150 | 9h18 | yu-gi-oh-dubbing-pl | Yu-Gi-Oh! (Dubbing PL)
-[LONG] 147 | 12h37 | dragon-ball-gt-vhs | Dragon Ball GT - Deutsche RTL 2 Ausstrahlung
 146 | 8m | previews-from-dragon-ball-z-captain-ginyu-assault | Previews from Dragon Ball Z: Captain Ginyu Assault
 145 | 2h25 | bit-me-dragon-ball-2024.09.21 | Bit Me Dragon Ball 2024.09.21
-145 | 56m | dragon-ball-z-movie-02-najsilniejszy-wojownik-na-ziemi-1990 | Dragon Ball Z Movie 02 Najsilniejszy Wojownik Na Ziemi (1990)
-[SERIES] 139 | 15m | dvd-menus-comp | Dragon Ball Z Movies Dvd Menus Comp
-133 | 25m | 0621-2 | Dragon Ball Z Episode 192 Toonami Broadcast (Hindi Dub) | Bruce Faulconer Soundtrack Versi
-129 | 47m | dragon-ball-z-gohan-e-trunks-os-guerreiros-do-futuro-dublagem-parisi-video | Dragon Ball Z Gohan E Trunks Os Guerreiros Do Futuro ( Dublagem Parisi Vídeo)
-122 | 26m | dragon-ball-z-ep-282-no-molestes-a-satan | Dragon Ball Z - Episodio 282: No Molestes A Satan - VHS Rip
-[SERIES] 122 | 11m | img-5640_202301 | A Sneak Peek at Pokémon review
+[SERIES] 140 | 15m | dvd-menus-comp | Dragon Ball Z Movies Dvd Menus Comp
+131 | 47m | dragon-ball-z-gohan-e-trunks-os-guerreiros-do-futuro-dublagem-parisi-video | Dragon Ball Z Gohan E Trunks Os Guerreiros Do Futuro ( Dublagem Parisi Vídeo)
+128 | 26m | dragon-ball-z-ep-282-no-molestes-a-satan | Dragon Ball Z - Episodio 282: No Molestes A Satan - VHS Rip
+[LONG] 128 | 5h10 | metal-fight-beyblade-zerog-tv-rips | Metal Fight Beyblade ZeroG TV Rips
+[SERIES] 121 | 11m | img-5640_202301 | A Sneak Peek at Pokémon review
 120 | 5m | previews-from-dragon-ball-z-great-saiyaman-2001 | Previews from Dragon Ball Z - Great Saiyaman
 119 | 6m | previews-from-dragon-ball-z-frieza-clash | Previews from Dragon Ball Z: Frieza Clash
-[LONG] 116 | 5h10 | metal-fight-beyblade-zerog-tv-rips | Metal Fight Beyblade ZeroG TV Rips
-[LONG] 111 | 3h18 | wb_20260924 | WNYO/WUTV/WNED (Kids WB/BKN/PBS Kids) 1999
-109 | 1h22 | pokemon-azalea-town-slowpokes-well-2001-tv-movie | Pokémon: Azalea Town! Slowpoke's Well! (2001)
-106 | 46m | dragon-ball-super-special-1hour-109-110 | Dragon Ball Super (JPN Broadcast) Special 1hour 109-110
-106 | 6m | rvtv-Santos_Comics_Mario_Castaneda_la_voz_de_una_generacion_8_05_2018 | Santos Cómics Mario Castañeda, la voz de una generación 8 05 2018
+[SERIES] 112 | 24m | dragon-ball-s-01-e-01-secret-of-the-dragon-balls-upscale-1080p | Dragon Ball S 01 E 01 Secret Of The Dragon Balls UPSCALE 1080p
+109 | 27m | 20251027_20251027_2328 | ANIME MANGA EXPLOSION DIGIMON Special (2025)
+108 | 46m | dragon-ball-super-special-1hour-109-110 | Dragon Ball Super (JPN Broadcast) Special 1hour 109-110
 105 | 58m | digimon_202409 | Digim0n Fita VHS - Som Livre Brasil
-103 | 27m | 20251027_20251027_2328 | ANIME MANGA EXPLOSION DIGIMON Special (2025)
-[SERIES] 97 | 24m | dragon-ball-s-01-e-01-secret-of-the-dragon-balls-upscale-1080p | Dragon Ball S 01 E 01 Secret Of The Dragon Balls UPSCALE 1080p
+105 | 6m | rvtv-Santos_Comics_Mario_Castaneda_la_voz_de_una_generacion_8_05_2018 | Santos Cómics Mario Castañeda, la voz de una generación 8 05 2018
+104 | 1h22 | pokemon-azalea-town-slowpokes-well-2001-tv-movie | Pokémon: Azalea Town! Slowpoke's Well! (2001)
+[LONG] 101 | 3h47 | dragon-ball-37-the-ninja-murasaki-is-coming | Red Ribbon Army Saga
 97 | 13m | mx1-digimon-adventure-240809-cm | TOKYO MX1 【放送25周年記念】デジモンアドベンチャー #23「友よ!ワーガルルモン」 240809 CM
-[LONG] 94 | 3h47 | dragon-ball-37-the-ninja-murasaki-is-coming | Red Ribbon Army Saga
-92 | 54m | gt-special | Dragon Ball GT TV Special
 91 | 23m | dragon-ball-super-ep-104-panda-kids | Dragon Ball Super Universe Survival Saga - EP104 (Panda Kids) [PT-PT]
+88 | 54m | gt-special | Dragon Ball GT TV Special
 84 | 1h03 | z-warriors-prepare-h.-264-flac-senin-fox-sylent-echo | Z Warriors Prepare [ H. 264] FLAC [Re-work - Dragon Ball Z VHS Exclusive]
 [SERIES] 77 | 12m | opening-closing-to-yu-gi-oh-ties-of-friendship-2003-vhs | Opening & Closing To Yu Gi Oh! Ties Of Friendship 2003 VHS
+76 | 5m | dragon-ball-super-super-heroi-encerramento-do-filme-no-axn-movies | Dragon Ball Super: Super-Herói - Encerramento Do Filme [AXN Movies, 2026 PT-PT]
 76 | 38m | youtube-j7usGwSYKO0 | Dragon Ball Z: Top 15 Funniest Alterations & Censoring - Phelous
-74 | 5m | dragon-ball-super-super-heroi-encerramento-do-filme-no-axn-movies | Dragon Ball Super: Super-Herói - Encerramento Do Filme [AXN Movies, 2026 PT-PT]
-[SERIES,LONG] 73 | 9h08 | TheBalishChannel-DBZ-Sparking-Zero-2024-10-07 | TheBalishChannel - DRAGON BALL: SPARKING! ZERO｜THE DRAGON BALL GAME WE ALL WISHED FOR! 🟠�
-[LONG] 72 | 5h49 | AntimateriaEnergiaGeekPrimeiraSemana | Antimatéria Energia Geek - 2° Temporada: Primeira semana do programa TVRIP Completo
-[SERIES] 70 | 21m | dragon-ball-gt-pt-br-026-gohan-e-goten-uma-luta-entre-irmaos-720p | Dragon Ball GT Pt Br 026 Gohan E Goten! Uma Luta Entre Irmãos 720p
+[LONG] 75 | 5h49 | AntimateriaEnergiaGeekPrimeiraSemana | Antimatéria Energia Geek - 2° Temporada: Primeira semana do programa TVRIP Completo
+[SERIES,LONG] 74 | 9h08 | TheBalishChannel-DBZ-Sparking-Zero-2024-10-07 | TheBalishChannel - DRAGON BALL: SPARKING! ZERO｜THE DRAGON BALL GAME WE ALL WISHED FOR! 🟠�
+[SERIES] 73 | 21m | dragon-ball-gt-pt-br-026-gohan-e-goten-uma-luta-entre-irmaos-720p | Dragon Ball GT Pt Br 026 Gohan E Goten! Uma Luta Entre Irmãos 720p
+72 | 24m | DigimonTVGlobinho2026 | Digimon Adventure - TV Globinho 2026 (TV-Rip)
 [LONG] 69 | 7h13 | eri-drops-sick-beats-crash-bandicoot-deathstream | KZXcellent Livestream: Eri Drops Sick Beats | Crash Bandicoot Deathstream
-65 | 7m | dragon-ball-tv-galicia-excerto | Dragon Ball TV Galicia Excerto
-64 | 2h22 | bit-me-dragon-ball-2024.09.22 | Bit Me Dragon Ball 2024.09.22
-63 | 42m | dragon-ball-z-filme-11-o-ataque-do-super-guerreiro | Dragon Ball Z - Filme 11 - O Ataque do Super Guerreiro.avi
+67 | 7m | dragon-ball-tv-galicia-excerto | Dragon Ball TV Galicia Excerto
+[SERIES] 66 | 1h49 | ancient-kings-dinosaur-battle-2008 | Ancient Kings Dinosaur Battle 2008 DVD Image
+65 | 2h22 | bit-me-dragon-ball-2024.09.22 | Bit Me Dragon Ball 2024.09.22
+65 | 42m | dragon-ball-z-filme-11-o-ataque-do-super-guerreiro | Dragon Ball Z - Filme 11 - O Ataque do Super Guerreiro.avi
 63 | 5m | youtube-ytcxXg4PlcU | 「ソニックX　スペシャル・プレビュー」 広告宣伝用非売品ビデオ 2003 SONIC X Special Preview Not For Sale Video cassette
-[SERIES] 62 | 1h49 | ancient-kings-dinosaur-battle-2008 | Ancient Kings Dinosaur Battle 2008 DVD Image
+[SERIES] 62 | 51m | digimon-tamers-la-batalla-de-los-aventureros-2001-720p-mkv | Digimon Tamers – La Batalla de los Aventureros (デジモンテイマーズ 冒険者たちの戦い) (2001) Doblaje Latino 
+61 | 5m | dragon-ball-super-universe-survival-saga-anuncio-de-novos-episodio-pandak | Dragon Ball Super Universe Survival Saga - Anúncio de Novos Episódios [Panda Kids]
 61 | 24m | yu-gi-oh-battle-city-tv-special | Yu Gi Oh Battle City TV Special
-60 | 5m | dragon-ball-super-universe-survival-saga-anuncio-de-novos-episodio-pandak | Dragon Ball Super Universe Survival Saga - Anúncio de Novos Episódios [Panda Kids]
-[LONG] 56 | 3h27 | dragon-ball-26-the-grand-finals | 21st Martial Arts Tournament Saga
-[LONG] 56 | 4h00 | kids-wb-kooky-karolfest-1999-2002 | Rinse Repeat - Kids' WB! Kooky Karolfest ¦ 1999 – 2002
+[SERIES] 58 | 31m | digimon-tamers-el-expreso-digimon-fugitivo-2002-720p-mkv | Digimon Tamers – El Expreso Digimon Fugitivo (デジモンテイマーズ 暴走デジモン特急) (2002) Doblaje Latino [M
+[LONG] 57 | 3h27 | dragon-ball-26-the-grand-finals | 21st Martial Arts Tournament Saga
 56 | 42m | rvtv-Violencia_vicaria_en_Juchitan_-_ultimo_adios_a_nina_Noelia_La_marcha_de_la_Generacion_Z | Violencia vicaria en Juchitán: último adiós a niña Noelia - La marcha de la “Generación Z”
 54 | 1h07 | better-one-piece-head-molds-from-life-mark-prent-1992-vhs | Better One-Piece Head Molds From Life (Mark Prent, 1992, VHS)
-51 | 24m | DigimonTVGlobinho2026 | Digimon Adventure - TV Globinho 2026 (TV-Rip)
-51 | 47m | dragon-ball-z-filme-10-rivais-perigosos | Dragon Ball Z - Filme 10 - Rivais Perigosos.avi
-50 | 43m | dragon-ball-z-devolva-meu-gohan-1989-vhs-dublado-grupo-paris-filmes-e-america-kids | Dragon Ball Z Devolva Meu Gohan ( 1989) ( VHS Dublado) ( Grupo Paris Filmes E América Kids
+54 | 47m | dragon-ball-z-filme-10-rivais-perigosos | Dragon Ball Z - Filme 10 - Rivais Perigosos.avi
+[LONG] 53 | 4h00 | kids-wb-kooky-karolfest-1999-2002 | Rinse Repeat - Kids' WB! Kooky Karolfest ¦ 1999 – 2002
 50 | 11m | youtube-VSktg-5LjcI | We Need Some Celebrity Guest Stars - Funhaus Comments #144 (Open Haus Edition)
+[SERIES] 49 | 41m | digimon-frontier-el-despestar-ancestral-2002-latino-mkv-1080p | Digimon Frontier – El Despetar Ancestral (デジモンフロンティア　古代デジモン（オニスモン）復活!!) (2002) Doblaje Lat
 48 | 2h17 | you-cut-20260621-191006388 | Medabots temporada 1 EP 21 a 25 (FOX KIDS COM COMERCIAIS)
 [LONG] 45 | 9h56 | DragonBallZCNBR | Dragon Ball Z - Cartoon Network Brasil 2006 (TV-Rip)
-[SERIES] 38 | 51m | digimon-tamers-la-batalla-de-los-aventureros-2001-720p-mkv | Digimon Tamers – La Batalla de los Aventureros (デジモンテイマーズ 冒険者たちの戦い) (2001) Doblaje Latino 
-[LONG] 38 | 171h41 | summer-weekend-splash-2025-english-dub | SUMMER WEEKEND SPLASH 2025 ENGLISH DUB weeks 1-13
+40 | 9m | chrome_KC1NJSsoXt | Kids Split Screen Credits (Less Kids WB, More FOX Kids)
+[SERIES] 35 | 1h12 | 2026-10-21-13-04-15 | Dragon Ball - Tournament - Roshi's Request (Uncut) (VHS RIP) (DUBBED)
+[SERIES] 35 | 43m | dragon-ball-a-aventura-mistica-biggs-media-xl-s-2zl-lp-zc-001-480p | Dragon Ball A Aventura Mistica [Biggs]
 31 | 20m | digimon-1x-17-the-crest-of-sincerity | Dejimon 1x17 The_Crest_Of_Sincerity
-[SERIES] 31 | 43m | dragon-ball-a-aventura-mistica-biggs-media-xl-s-2zl-lp-zc-001-480p | Dragon Ball A Aventura Mistica [Biggs]
 31 | 23m | g2tz-dbz-s1e01-guide.mp4_202605 | g2tz-dbz-s1e01-guide.mp4
-[SERIES] 29 | 31m | digimon-tamers-el-expreso-digimon-fugitivo-2002-720p-mkv | Digimon Tamers – El Expreso Digimon Fugitivo (デジモンテイマーズ 暴走デジモン特急) (2002) Doblaje Latino [M
-[SERIES] 28 | 1h12 | 2026-10-21-13-04-15 | Dragon Ball - Tournament - Roshi's Request (Uncut) (VHS RIP) (DUBBED)
+27 | 42m | dragon-ball-o-castelo-fantastico-biggs-tvrip | Dragon Ball O Castelo Fantastico [Biggs]
+27 | 39m | dragon-ball-z-a-zona-morta-tvrip-pt-pt-gc-tv_20260918_2244 | Dragon Ball Z - A Zona Morta [TV-Rip PT-PT] [GC TV]
 25 | 42m | 2025-05-31-digimon-tcg-regional-by-play-tcg-round-07 | [ 2025 05 31] Digimon TCG Regional (by Play TCG!) Round 07
-24 | 42m | dragon-ball-o-castelo-fantastico-biggs-tvrip | Dragon Ball O Castelo Fantastico [Biggs]
-24 | 39m | dragon-ball-z-a-zona-morta-tvrip-pt-pt-gc-tv_20260918_2244 | Dragon Ball Z - A Zona Morta [TV-Rip PT-PT] [GC TV]
-[SERIES] 22 | 41m | digimon-frontier-el-despestar-ancestral-2002-latino-mkv-1080p | Digimon Frontier – El Despetar Ancestral (デジモンフロンティア　古代デジモン（オニスモン）復活!!) (2002) Doblaje Lat
-22 | 48m | dragon-ball-a-lenda-de-shenron-biggs-tvrip | Dragon Ball A Lenda De Shenron [Biggs]
+24 | 48m | dragon-ball-a-lenda-de-shenron-biggs-tvrip | Dragon Ball A Lenda De Shenron [Biggs]
+21 | 6m | ab-studio-tour-dragon-ball-1990s.-brigitte-nozawa-collaboration | AB studio tour Dragon Ball 1990s. Brigitte/Nozawa collaboration

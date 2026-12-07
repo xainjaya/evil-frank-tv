@@ -1,289 +1,284 @@
-# Ch 14 Treehouse TV (treehouse): 287 tapes
+# Ch 14 Treehouse TV (treehouse): 282 tapes
 # [flags] views | length | archive id | title
-[LONG] 462376 | 22h35 | SherlockHolmesGranada | Sherlock Holmes ~ Granada
+[LONG] 463292 | 22h35 | SherlockHolmesGranada | Sherlock Holmes ~ Granada
 202494 | 2h15 | till_the_clouds_roll_by | Till The Clouds Roll By
+73527 | 1h18 | Back-RoomBoy | Back-Room Boy
 [LONG] 71605 | 4h01 | Arthur_Season8 | Arthur - Season 8
 [LONG] 70941 | 23h20 | granada-holmes | Granada Series Sherlock Holmes
-69940 | 1h18 | Back-RoomBoy | Back-Room Boy
-[LONG] 54199 | 10h45 | the-big-comfy-couch_202108 | The Big Comfy Couch
+[LONG] 58630 | 10h45 | the-big-comfy-couch_202108 | The Big Comfy Couch
+[LONG] 43971 | 9h03 | the-golden-palace | The Golden Palace
 [LONG] 43232 | 6h09 | tape6 | WETA Kids Arthur + Caillou + Clifford + Etc
-[SERIES,LONG] 38472 | 21h07 | hotel_202312 | Hotel (1983-1988) complete series
-33338 | 41m | CaillouTheExplorerVHS | Caillou: Caillou The Explorer VHS
-[LONG] 32420 | 9h03 | the-golden-palace | The Golden Palace
+[SERIES,LONG] 38746 | 21h07 | hotel_202312 | Hotel (1983-1988) complete series
+33381 | 41m | CaillouTheExplorerVHS | Caillou: Caillou The Explorer VHS
 [LONG] 30635 | 3h49 | arthur_delano_Keeping_Up_Appearances | Keeping Up Appearances
-29899 | 1h05 | CondemnedtoLive | Condemned to Live
-[SERIES,LONG] 27748 | 5h53 | super-rare-used-blank-vhs-to-dvd-tape-1-copy-2007-pbs-kids-go-lpb-kids-go-read_20220621 | (SUPER RARE) Used Blank VHS To DVD Tape 1 Copy 2007 PBS Kids GO! LPB Kids GO! (Read)
-[LONG] 27263 | 3h48 | the-jacksons-an-american-dream-1992 | The Jacksons: An American Dream (1992)
-21992 | 1h55 | caillou-103-im-all-better-weta-kids-airing | Caillou WETA Kids Airings
+30028 | 1h05 | CondemnedtoLive | Condemned to Live
+[SERIES,LONG] 28582 | 5h53 | super-rare-used-blank-vhs-to-dvd-tape-1-copy-2007-pbs-kids-go-lpb-kids-go-read_20220621 | (SUPER RARE) Used Blank VHS To DVD Tape 1 Copy 2007 PBS Kids GO! LPB Kids GO! (Read)
+[LONG] 27427 | 3h48 | the-jacksons-an-american-dream-1992 | The Jacksons: An American Dream (1992)
+22168 | 1h55 | caillou-103-im-all-better-weta-kids-airing | Caillou WETA Kids Airings
 21990 | 2h31 | treehouse-tv-2008-part-5 | Treehouse TV (October 26th, 2008)
-[LONG] 20294 | 11h11 | the-adventures-of-sherlock-holmes-1984_202303 | The Adventures of Sherlock Holmes (1984)
-[LONG] 17863 | 3h07 | king-arthur-and-the-knights-of-the-round-table | King Arthur and the Knights of the Round Table Anime 1981 English DUB of Japanese Cartoon
-[SERIES] 16676 | 1h30 | revenge.of.the.-ninja.-1983.1080p.-blu-ray.-h-264.-aac-rarbg | Revenge Of The Ninja(1983) BD Rip
-[SERIES] 15690 | 13m | 8469AS | Bedknobs and Broomsticks: 25th Anniversary Special Edition (Laserdisc Supplemental Materia
-15080 | 1h56 | ppt_pbs_discovery_2000s | The Big Comfy Couch (first few minutes gone), Adventures of Kangaroddy, Arthur (incomplete
-14412 | 2h03 | dragon-tales-labelled-blank-tdk | [VHS Recording] Dragon Tales, Arthur, and Zoboomafoo on GBH2
-14357 | 23m | img2123_202003 | PBS Kids Program Breaks TPT (May 2009)
-[SERIES] 13639 | 45m | 9871AS | Mary Poppins: Limited Edition (Laserdisc Supplemental Material)
-[SERIES] 12463 | 40m | caillouhellospringtime2002vhs | Caillou: Goodbye Winter, Hello Springtime! (2002 VHS)
-11415 | 1h40 | beneath-the-planet-of-the-apes-1970_202206 | Beneath The Planet Of The Apes (Full 1990 CBS/FOX Video VHS)
-8152 | 1h03 | international_crime_1938 | International Crime
-7588 | 31m | arthur-gets-lost-1999-vhs | Arthur Gets Lost 1999 VHS
-7471 | 1h00 | arthurs-perfect-christmas | Arthur's Perfect Christmas
-[LONG] 7439 | 4h50 | EM-S1-TDCA | Elliot Moose - Season 1
-[LONG] 6573 | 11h17 | arthur-pbs-atsc-broadcast-rips | Arthur PBS ATSC Broadcast Rips
-6492 | 32m | arthur-arthurs-pet-business-1997 | Arthur: Arthur's Pet Business (1997) VHS
-[SERIES,LONG] 6475 | 9h16 | bless-me-father-1978-81 | BLESS ME FATHER (1978-81) (Full Series)
-[SERIES,LONG] 6453 | 4h17 | tape17001 | Peeebs Tape 17
-6326 | 31m | vintage-vhs-arthur-arthur-writes-a-story-locked-in-the-library | [Vintage VHS] Arthur: Arthur Writes a Story, Locked in the Library
-[SERIES,LONG] 6198 | 10h06 | arthur-of-the-britons-complete-series-1972 | Arthur of the Britons - Complete Series 1972
+[LONG] 20390 | 11h11 | the-adventures-of-sherlock-holmes-1984_202303 | The Adventures of Sherlock Holmes (1984)
+[LONG] 18313 | 3h07 | king-arthur-and-the-knights-of-the-round-table | King Arthur and the Knights of the Round Table Anime 1981 English DUB of Japanese Cartoon
+[SERIES] 17320 | 1h30 | revenge.of.the.-ninja.-1983.1080p.-blu-ray.-h-264.-aac-rarbg | Revenge Of The Ninja(1983) BD Rip
+[SERIES] 15840 | 13m | 8469AS | Bedknobs and Broomsticks: 25th Anniversary Special Edition (Laserdisc Supplemental Materia
+15017 | 1h56 | ppt_pbs_discovery_2000s | The Big Comfy Couch (first few minutes gone), Adventures of Kangaroddy, Arthur (incomplete
+14637 | 2h03 | dragon-tales-labelled-blank-tdk | [VHS Recording] Dragon Tales, Arthur, and Zoboomafoo on GBH2
+14303 | 23m | img2123_202003 | PBS Kids Program Breaks TPT (May 2009)
+[SERIES] 13712 | 45m | 9871AS | Mary Poppins: Limited Edition (Laserdisc Supplemental Material)
+[SERIES] 12510 | 40m | caillouhellospringtime2002vhs | Caillou: Goodbye Winter, Hello Springtime! (2002 VHS)
+11995 | 1h40 | beneath-the-planet-of-the-apes-1970_202206 | Beneath The Planet Of The Apes (Full 1990 CBS/FOX Video VHS)
+8106 | 1h03 | international_crime_1938 | International Crime
+7758 | 29m | 2025-03-22-04-30-33 | 1983 Reading Rainbow Arthur's Eyes VHS Bill Cosby LeVar Burton PBS
+7739 | 31m | arthur-gets-lost-1999-vhs | Arthur Gets Lost 1999 VHS
+[LONG] 7581 | 4h50 | EM-S1-TDCA | Elliot Moose - Season 1
+7523 | 1h00 | arthurs-perfect-christmas | Arthur's Perfect Christmas
+6658 | 31m | vintage-vhs-arthur-arthur-writes-a-story-locked-in-the-library | [Vintage VHS] Arthur: Arthur Writes a Story, Locked in the Library
+6619 | 32m | arthur-arthurs-pet-business-1997 | Arthur: Arthur's Pet Business (1997) VHS
+[SERIES,LONG] 6592 | 9h16 | bless-me-father-1978-81 | BLESS ME FATHER (1978-81) (Full Series)
+[SERIES,LONG] 6569 | 4h17 | tape17001 | Peeebs Tape 17
+[SERIES,LONG] 6512 | 10h06 | arthur-of-the-britons-complete-series-1972 | Arthur of the Britons - Complete Series 1972
+[LONG] 6504 | 11h17 | arthur-pbs-atsc-broadcast-rips | Arthur PBS ATSC Broadcast Rips
 6007 | 2h56 | videoplayback-2021-10-24-t-111232.350_202110 | GoAnimate Community Archive
-5577 | 32m | arthur-d.-w.-rides-again-1998 | Arthur: D.W. Rides Again (1998) VHS
-5337 | 32m | arthur-arthurs-first-sleepover-1998 | Arthur: Arthur's First Sleepover (1998) VHS
+5677 | 32m | arthur-d.-w.-rides-again-1998 | Arthur: D.W. Rides Again (1998) VHS
+5453 | 32m | arthur-arthurs-first-sleepover-1998 | Arthur: Arthur's First Sleepover (1998) VHS
 [LONG] 5308 | 6h13 | video-rm | Various Television Recordings (July-August 1996)
-5048 | 32m | arthur-arthurs-lost-library-book-1997 | Arthur: Arthur's Lost Library Book (1997) VHS
-4716 | 31m | ArthurEpisode110VHS | Arthur Episode 110: Arthur's Birthday/Francine Frensky, Superstar (VHS)
-[LONG] 4626 | 17h28 | treehouse-nyd_202307 | Treehouse TV [January 1, 2007] broadcasts (RECREATION)
-4535 | 2h09 | mr.-smith-goes-to-washington | Mr. Smith Goes to Washington
-[LONG] 4228 | 4h12 | arthur-its-only-rock-n-roll | Arthur - Its Only Rock N Roll
-4224 | 32m | arthur-arthurs-eyes-1997 | Arthur: Arthur's Eyes (1997) VHS
+5127 | 32m | arthur-arthurs-lost-library-book-1997 | Arthur: Arthur's Lost Library Book (1997) VHS
+[LONG] 4745 | 17h28 | treehouse-nyd_202307 | Treehouse TV [January 1, 2007] broadcasts (RECREATION)
+4739 | 31m | ArthurEpisode110VHS | Arthur Episode 110: Arthur's Birthday/Francine Frensky, Superstar (VHS)
+4721 | 2h09 | mr.-smith-goes-to-washington | Mr. Smith Goes to Washington
+4318 | 32m | arthur-arthurs-eyes-1997 | Arthur: Arthur's Eyes (1997) VHS
+4254 | 29m | arthur-d.-w.-the-picky-eater-1998 | Arthur: D.W. the Picky Eater (1998) VHS
+[LONG] 4234 | 4h12 | arthur-its-only-rock-n-roll | Arthur - Its Only Rock N Roll
 [SERIES,LONG] 4149 | 6h36 | vts-01-1_20240228_2212 | The Monster at the End of This Story, Arthur, and America's Heartland (August 20 and 21, 2
-[SERIES] 4063 | 8m | 14-arthurs-famous-friends-dvd-january-14-2003 | Arthur's Famous Friends DVD (January 14, 2003) Opening, Title Cards, & Closing
-4057 | 29m | arthur-d.-w.-the-picky-eater-1998 | Arthur: D.W. the Picky Eater (1998) VHS
-4033 | 17m | arthur_202011 | Arthur's New Friend, Starring Kaitlyn
-3829 | 49m | december1991cbsbroadcastofrudolphtherednosedreindeerrecordedoffwtkrtv3 | December 1991 CBS Broadcast Of Rudolph The Red Nosed Reindeer (recorded off WTKR-TV 3)
-[LONG] 3657 | 5h40 | arthur.-c.-clarke.-mysterious.-world | Arthur. C. Clarke. Mysterious. World
-[LONG] 3646 | 4h20 | AIDS91DEC | AIDS 91 DEC
-3551 | 1h52 | top-of-the-heap-1991-sitcom | Top of the Heap (1991) sitcom 7 eps, Matt Leblanc
-3524 | 2h03 | AngelDustedNBCMondayNightMovieFeb.161981 | Angel Dusted NBC Monday Night Movie Feb. 16, 1981
-3214 | 1h34 | francis-joins-the-wacs-1954-classic-comedy-talking-mule | Francis Joins The WACS (1954 Classic Comedy, Talking Mule)
-[SERIES,LONG] 3192 | 9h17 | KingArthurandtheKnightsofJusticeCompleteSeriesUpscale | King Arthur and the Knights of Justice Complete Series (Upscale)
-[LONG] 2760 | 9h07 | WFSU_11-1_WFSU-HD_20240205_075416 | WFSU-DT : February 5, 2024 2:54am-12:00pm EST
-2758 | 31m | 16mm-vhs-relic-rem-surrealist-film-1976 | "REM" - Vintage surrealist film 1976, 16mm VHS relic (Stephen Bowlsby)
-[LONG] 2754 | 3h32 | pbs-december-2000-part-2 | PBS WMFE Orlando ~ December 2000
-[SERIES] 2707 | 53m | all-eyes-on-arthur-uk-dvd-2005 | All Eyes On Arthur (UK DVD 2005)
+4075 | 17m | arthur_202011 | Arthur's New Friend, Starring Kaitlyn
+[SERIES] 4074 | 8m | 14-arthurs-famous-friends-dvd-january-14-2003 | Arthur's Famous Friends DVD (January 14, 2003) Opening, Title Cards, & Closing
+3855 | 49m | december1991cbsbroadcastofrudolphtherednosedreindeerrecordedoffwtkrtv3 | December 1991 CBS Broadcast Of Rudolph The Red Nosed Reindeer (recorded off WTKR-TV 3)
+[LONG] 3685 | 5h40 | arthur.-c.-clarke.-mysterious.-world | Arthur. C. Clarke. Mysterious. World
+[LONG] 3669 | 4h20 | AIDS91DEC | AIDS 91 DEC
+3551 | 2h03 | AngelDustedNBCMondayNightMovieFeb.161981 | Angel Dusted NBC Monday Night Movie Feb. 16, 1981
+3510 | 1h52 | top-of-the-heap-1991-sitcom | Top of the Heap (1991) sitcom 7 eps, Matt Leblanc
+[SERIES,LONG] 3272 | 9h17 | KingArthurandtheKnightsofJusticeCompleteSeriesUpscale | King Arthur and the Knights of Justice Complete Series (Upscale)
+3204 | 1h34 | francis-joins-the-wacs-1954-classic-comedy-talking-mule | Francis Joins The WACS (1954 Classic Comedy, Talking Mule)
+[LONG] 2884 | 9h07 | WFSU_11-1_WFSU-HD_20240205_075416 | WFSU-DT : February 5, 2024 2:54am-12:00pm EST
+2778 | 31m | 16mm-vhs-relic-rem-surrealist-film-1976 | "REM" - Vintage surrealist film 1976, 16mm VHS relic (Stephen Bowlsby)
+[SERIES] 2747 | 53m | all-eyes-on-arthur-uk-dvd-2005 | All Eyes On Arthur (UK DVD 2005)
+[LONG] 2693 | 3h32 | pbs-december-2000-part-2 | PBS WMFE Orlando ~ December 2000
 2645 | 5m | transfigured-experimental-animation-stephen-arthur | Transfigured (Jack Shadbolt's paintings animated) - 35mm to VHS
-2537 | 11m | arthur-conquers-a-cut | Arthur Conquers A Cut VHS
-2490 | 1h22 | ArthursSchoolOfHardKnocksActiMates | Arthur's School Of Hard Knocks (featuring ActiMates Arthur and D.W.)
-[SERIES,LONG] 2473 | 10h40 | bigcomfycouchs5 | The Big Comfy Couch: Complete Season 5 (DVD-ISO)
-2383 | 1h35 | bump-in-the-night-1991 | Bump in the Night (1991)
+2562 | 11m | arthur-conquers-a-cut | Arthur Conquers A Cut VHS
+2517 | 1h22 | ArthursSchoolOfHardKnocksActiMates | Arthur's School Of Hard Knocks (featuring ActiMates Arthur and D.W.)
+[SERIES,LONG] 2445 | 10h40 | bigcomfycouchs5 | The Big Comfy Couch: Complete Season 5 (DVD-ISO)
+2373 | 1h35 | bump-in-the-night-1991 | Bump in the Night (1991)
+2189 | 9m | 16mm-vhs-relic-splitstream-1978-bowlsby | “Splitstream” 1978: Vintage 16 mm avant-garde film on relic VHS tape (Stephen Arthur Bowls
 2183 | 36m | vintage-vhs-caillou-les-vacances-de-caillou | [Vintage VHS] Caillou: Les vacances de Caillou
-2164 | 9m | 16mm-vhs-relic-splitstream-1978-bowlsby | “Splitstream” 1978: Vintage 16 mm avant-garde film on relic VHS tape (Stephen Arthur Bowls
-[SERIES] 2123 | 7m | opening-and-closing-to-arthur-goes-to-school-2002-vhs | Opening and Closing to Arthur Goes To School 2002 VHS
-[JUNK] 2038 | 28m | livingdeadatthemanchestermorgue | The Video Nasty Project: The Living Dead at the Manchester Morgue
-1980 | 43m | caillou-caillou-s-first-video-1997-australian-vhs-ytmp-4converter.com-1 | Caillou's First Video (1997)
-1920 | 1h00 | barney-friends-and-caillou-pbs-2001-recording | Barney & Friends And Caillou (PBS 2001 Recording)
-[SERIES,LONG] 1916 | 6h22 | dvd-transfer-108 | DVD Transfer 108 (Odds and Ends - Mostly DVR Recordings)
-1865 | 29m | 2025-03-22-04-30-33 | 1983 Reading Rainbow Arthur's Eyes VHS Bill Cosby LeVar Burton PBS
-1850 | 21m | the-wiggles-tv-series-2-episode-16-movement-treehouse-tv-broadcast | The Wiggles: TV Series 2, Episode 16: Movement (Treehouse TV Broadcast)
+[SERIES] 2091 | 7m | opening-and-closing-to-arthur-goes-to-school-2002-vhs | Opening and Closing to Arthur Goes To School 2002 VHS
+1996 | 43m | caillou-caillou-s-first-video-1997-australian-vhs-ytmp-4converter.com-1 | Caillou's First Video (1997)
+[SERIES,LONG] 1940 | 6h22 | dvd-transfer-108 | DVD Transfer 108 (Odds and Ends - Mostly DVR Recordings)
+1927 | 1h00 | barney-friends-and-caillou-pbs-2001-recording | Barney & Friends And Caillou (PBS 2001 Recording)
+1842 | 21m | the-wiggles-tv-series-2-episode-16-movement-treehouse-tv-broadcast | The Wiggles: TV Series 2, Episode 16: Movement (Treehouse TV Broadcast)
 [SERIES] 1753 | 40m | vid-1639375186713 | Caillou - Caillou's Holidays (2004 VHS) Recreation
-1733 | 1h00 | ArthursFirstDay | Arthur's First Day
-1700 | 55m | big-day-out-2014 | Treehouse Big Day Out (2014)
+1736 | 1h00 | ArthursFirstDay | Arthur's First Day
+1727 | 55m | big-day-out-2014 | Treehouse Big Day Out (2014)
 1697 | 31m | vintage-vhs-arthur-dw-rides-again-arthurs-cousin-catastrophe | [Vintage VHS] Arthur: D.W. Rides Again, Arthur's Cousin Catastrophe
-[SERIES] 1669 | 42m | land-o-hands-volume-2 | Land O Hands Volume 2
-1617 | 20m | ArthurH.Smith-MemoriesOnFilm | Arthur H. Smith - Memories on Film
-1440 | 41m | arthurs-best-friends-2003-vhs | Arthur's Best Friends 2003 VHS
-[SERIES] 1391 | 48m | king-arthur-and-the-square-knights-of-the-round-table-1993-uk-vhs | King Arthur And The Square Knights Of The Round Table (1993 UK VHS)
-[JUNK] 1365 | 28m | brutes-and-savages | The Video Nasty Project: Brutes And Savages
-1322 | 7m | kno-studio-bc-1997-shadbolt-bagger-arthur-shadbolt-interviews | KNO - The Making of ‘Transfigured’ (‘Touched Alive’) 1997 Shadbolt & Arthur
+[SERIES] 1667 | 42m | land-o-hands-volume-2 | Land O Hands Volume 2
+1630 | 20m | ArthurH.Smith-MemoriesOnFilm | Arthur H. Smith - Memories on Film
+1450 | 41m | arthurs-best-friends-2003-vhs | Arthur's Best Friends 2003 VHS
+[SERIES] 1374 | 48m | king-arthur-and-the-square-knights-of-the-round-table-1993-uk-vhs | King Arthur And The Square Knights Of The Round Table (1993 UK VHS)
+[SERIES,LONG] 1341 | 5h42 | arthur-c-clarkes-world-of-strange-powers-complete-series-1985 | Arthur C Clarkes World of Strange Powers - Complete Series 1985
+[SERIES,LONG] 1318 | 10h54 | arthur-c-clarkes-mysterious-universe-complete-series-1994 | Arthur C Clarkes Mysterious Universe - Complete Series 1994
+1304 | 7m | kno-studio-bc-1997-shadbolt-bagger-arthur-shadbolt-interviews | KNO - The Making of ‘Transfigured’ (‘Touched Alive’) 1997 Shadbolt & Arthur
 [SERIES] 1300 | 40m | videoplayback-1_20240806 | Caillou: Caillou's Family Fun (2005 VHS Rip)
-[SERIES,LONG] 1291 | 5h42 | arthur-c-clarkes-world-of-strange-powers-complete-series-1985 | Arthur C Clarkes World of Strange Powers - Complete Series 1985
-[SERIES,LONG] 1274 | 10h54 | arthur-c-clarkes-mysterious-universe-complete-series-1994 | Arthur C Clarkes Mysterious Universe - Complete Series 1994
-[SERIES] 1264 | 6m | img-4671_202304 | Closing to Arthur Makes the Team 1998 VHS
-1245 | 1h37 | circus-of-the-stars-1989 | The 14th Annual Circus Of The Stars - Barbara Mandrell, Leslie Neilsen, Stacey Keach
-[SERIES,LONG] 1167 | 6h35 | arthur-c-clarkes-mysterious-world-complete-series-1980 | Arthur C Clarkes Mysterious World - Complete Series 1980
-1134 | 10m | WhyIsTheWeather | Why Is The Weather?
+1267 | 1h37 | circus-of-the-stars-1989 | The 14th Annual Circus Of The Stars - Barbara Mandrell, Leslie Neilsen, Stacey Keach
+[SERIES] 1259 | 6m | img-4671_202304 | Closing to Arthur Makes the Team 1998 VHS
+[SERIES,LONG] 1203 | 6h35 | arthur-c-clarkes-mysterious-world-complete-series-1980 | Arthur C Clarkes Mysterious World - Complete Series 1980
+1157 | 10m | WhyIsTheWeather | Why Is The Weather?
+[LONG] 1146 | 12h15 | 08.-caillou-at-play | Caillou VHS Collection (2001-2006)
 1131 | 2h58 | vinnie-bobby-1992-sitcom-matt-leblanc | Vinnie & Bobby (1992) sitcom, Matt Leblanc
-[LONG] 1096 | 12h15 | 08.-caillou-at-play | Caillou VHS Collection (2001-2006)
 1065 | 26m | peg-cat-season-1-episode-7-the-parade-problem-the-halloween-problem_202508 | Peg + Cat Season 1 Episode 7 The Parade Problem/The Halloween Problem:Treehouse Airing
-1037 | 49m | thomas-friends-experience-canada-treehouse-airing-042 | Thomas & Friends: Experience - Canada ( Treehouse Airing # 042)
+1050 | 49m | thomas-friends-experience-canada-treehouse-airing-042 | Thomas & Friends: Experience - Canada ( Treehouse Airing # 042)
 1020 | 2h43 | unleash2021 | UNLEASH IMAGINATION 2021 – Arthur C. Clarke Awards
-1014 | 2h56 | the-phantom-of-the-opera-mini-series-1990 | The Phantom Of The Opera - Mini Series 1990
-[SERIES,LONG] 972 | 4h25 | educativo-para-pequenines | Educativo para Pequeniñes (DVD ISO, 2009)
-[SERIES] 933 | 5m | img-4605 | Opening to Caillou it's a Party! 2003 VHS
-[SERIES,LONG] 886 | 11h52 | arthur-s-01-e-39-e-40-arthurs-almost-boring-day-the-half-baked-sale-sdtv | Arthur (1996) The Complete Series in broadcast order
-[LONG] 884 | 4h52 | EM-S2-TDCA | Elliot Moose - Season 2
+[SERIES,LONG] 1016 | 4h25 | educativo-para-pequenines | Educativo para Pequeniñes (DVD ISO, 2009)
+981 | 2h56 | the-phantom-of-the-opera-mini-series-1990 | The Phantom Of The Opera - Mini Series 1990
+[SERIES,LONG] 953 | 11h52 | arthur-s-01-e-39-e-40-arthurs-almost-boring-day-the-half-baked-sale-sdtv | Arthur (1996) The Complete Series in broadcast order
+[SERIES] 929 | 5m | img-4605 | Opening to Caillou it's a Party! 2003 VHS
+[LONG] 897 | 4h52 | EM-S2-TDCA | Elliot Moose - Season 2
+888 | 2h10 | Two-and-a-Half-Hours-of-PBS-Kids-on-WMVS-2001 | Two and a Half Hours of PBS Kids on WMVS 2001 (Clifford the Big Red Dog, Between the Lions
 880 | 30m | tvo-crawlspace-arthur-kratt | VHS TV - TVO KIDS CRAWLSPACE - ARTHUR - BABALOOS - KRATT’S CREATURES - 1997
-861 | 2h10 | Two-and-a-Half-Hours-of-PBS-Kids-on-WMVS-2001 | Two and a Half Hours of PBS Kids on WMVS 2001 (Clifford the Big Red Dog, Between the Lions
 [SERIES] 855 | 40m | y-2mate.com-caillou-its-a-party-2004-vhs-rip-360p | Caillou - It's a Party! (2004 VHS Rip)
-851 | 28m | microsoft-actimates-introductory-video-1999-vhs | Microsoft Actimates Introductory Video 1999 VHS
-[SERIES] 795 | 9m | 90stvintros_canada_treehouse | 90s TV Show Intro Collection: Canada, Treehouse
-792 | 23m | arther-d.-w-the-picky-eater | Arthur D. W The Picky Eater and Buster and the Daredevils (partial PBS airing)
-[SERIES] 745 | 1h50 | mick-molloy-show | The Mick Molloy Show (complete series - 1999)
-744 | 40m | arthurs-snow-day-2003-vhs | Arthur's Snow Day ( 2003 VHS)
-[JUNK] 732 | 28m | dead-kids | The Video Nasty Project: Dead Kids
-[LONG] 732 | 9h27 | granada-return-of-sherlock-holmes | Granada's "The Return of Sherlock Holmes" with Jeremy Brett & Edward Hardwicke
-[SERIES] 711 | 4m | img-4749_202304 | Closing to Arthur's First Sleepover 1998 VHS
-710 | 58m | caclmmgd_000424a | Indians of California
-696 | 1h00 | christopher-lee-ghosts-a-journey-into-the-paranormal-1991-full-paranormal-vhs-documentary-hd | Christopher Lee ' Ghosts! A Journey Into The Paranormal' ( 1991) Full Paranormal VHS Docum
-687 | 30m | arthurs-new-puppy-promotional-tape-1998 | Arthurs New Puppy (Promotional Tape, 1998)
+842 | 28m | microsoft-actimates-introductory-video-1999-vhs | Microsoft Actimates Introductory Video 1999 VHS
+[SERIES] 811 | 9m | 90stvintros_canada_treehouse | 90s TV Show Intro Collection: Canada, Treehouse
+798 | 23m | arther-d.-w-the-picky-eater | Arthur D. W The Picky Eater and Buster and the Daredevils (partial PBS airing)
+764 | 40m | arthurs-snow-day-2003-vhs | Arthur's Snow Day ( 2003 VHS)
+739 | 1h00 | christopher-lee-ghosts-a-journey-into-the-paranormal-1991-full-paranormal-vhs-documentary-hd | Christopher Lee ' Ghosts! A Journey Into The Paranormal' ( 1991) Full Paranormal VHS Docum
+[SERIES] 732 | 1h50 | mick-molloy-show | The Mick Molloy Show (complete series - 1999)
+718 | 58m | caclmmgd_000424a | Indians of California
+[LONG] 715 | 10h06 | arthur-of-the-britons | Arthur Of The Britons (1972-1973)
+[SERIES] 709 | 4m | img-4749_202304 | Closing to Arthur's First Sleepover 1998 VHS
+699 | 30m | arthurs-new-puppy-promotional-tape-1998 | Arthurs New Puppy (Promotional Tape, 1998)
+[LONG] 693 | 9h27 | granada-return-of-sherlock-holmes | Granada's "The Return of Sherlock Holmes" with Jeremy Brett & Edward Hardwicke
+[SERIES] 671 | 41m | arthurs-scary-stories-full-vhs_202605 | Arthur's Scary Stories (FULL VHS)
 664 | 22m | wiggle-and-learn-episode-9 | Wiggle and Learn Episode 9 (Treehouse TV)
 [SERIES] 664 | 40m | y-2mate.com-caillou-caillous-holidays-2002-vhs-rip-360p | Caillou - Caillou's Holidays (2002 VHS Rip)
-[SERIES] 661 | 5m | img-4760_202304 | Closing to Arthur's New Puppy 1998 VHS
-661 | 1h33 | the-guardian-1984 | The Guardian - Martin Sheen, Louis Gossett Jr.
 660 | 6m | JonHammondLionelHamptonAlJazzbeauxCollinsHammondCast | Lionel Hampton/Al Jazzbeaux Collins/HammondCast
-659 | 24m | quigleys-village-the-great-treehouse-disaster | Quigley's Village: The Great Treehouse Disaster - 1990 VHS
+[SERIES] 657 | 5m | img-4760_202304 | Closing to Arthur's New Puppy 1998 VHS
+654 | 1h33 | the-guardian-1984 | The Guardian - Martin Sheen, Louis Gossett Jr.
+[LONG] 650 | 7h32 | bbc-the-legend-of-king-arthur-1979 | BBC The Legend Of King Arthur (1979)
 [SERIES] 649 | 40m | y-2mate.com-caillou-caillous-neighborhood-2004-vhs-rip-360p | Caillou - Caillou's Neighborhood (2004 VHS Rip)
-632 | 37m | caillou-commit-lots-of-genocide-to-rob-ps-5-involvements-police-attacking-4th-punishment-day | Caillou Commit Lots Of Genocide To Rob PS5/Involvements Police Attacking/4th Punishment Da
-[LONG] 628 | 7h32 | bbc-the-legend-of-king-arthur-1979 | BBC The Legend Of King Arthur (1979)
-609 | 1h04 | arthurs-perfect-christmas-pbs | Arthur's Perfect Christmas on PBS KIDS (2022 WILL-DT1) (VHS)
-604 | 5m | ArthurRussellAnotherThought | Arthur Russell - Another Thought
-592 | 28m | the-gong-show-september-28-1988 | The Gong Show (September 28, 1988)
-584 | 1h54 | empire-1.1 | Empire - Dennis Dugan, Caren Kaye
-[SERIES,LONG] 582 | 6h11 | arthur.-s-03-e-14.-mom.-and.-dad.-have.-a.-great.-big.-fight.-.-d.-w.s.-perfect. | Arthur Season 1-7
-[SERIES] 579 | 41m | arthurs-scary-stories-full-vhs_202605 | Arthur's Scary Stories (FULL VHS)
+644 | 37m | caillou-commit-lots-of-genocide-to-rob-ps-5-involvements-police-attacking-4th-punishment-day | Caillou Commit Lots Of Genocide To Rob PS5/Involvements Police Attacking/4th Punishment Da
+631 | 24m | quigleys-village-the-great-treehouse-disaster | Quigley's Village: The Great Treehouse Disaster - 1990 VHS
+614 | 1h04 | arthurs-perfect-christmas-pbs | Arthur's Perfect Christmas on PBS KIDS (2022 WILL-DT1) (VHS)
+610 | 5m | ArthurRussellAnotherThought | Arthur Russell - Another Thought
+600 | 1h54 | empire-1.1 | Empire - Dennis Dugan, Caren Kaye
+591 | 28m | the-gong-show-september-28-1988 | The Gong Show (September 28, 1988)
+[SERIES,LONG] 579 | 6h11 | arthur.-s-03-e-14.-mom.-and.-dad.-have.-a.-great.-big.-fight.-.-d.-w.s.-perfect. | Arthur Season 1-7
 569 | 1h00 | youtube-S39ava7v19A | Is Israel Just Like Apartheid South Africa? - Arthur Kemp
-524 | 22m | 1757197833 | Wiggle and Learn Episode 12 (Treehouse TV)
-512 | 1h33 | WILLYMCBEANARTHURRANKINJUNIOR | WILLY MCBEAN (ARTHUR RANKIN JUNIOR)
-[LONG] 500 | 10h06 | arthur-of-the-britons | Arthur Of The Britons (1972-1973)
-486 | 28m | bob-the-builder-using-clues-pbs-block-211 | Bob The Builder Using Clues ( PBS Block # 211)
-480 | 29m | d.-w.-the-picky-eater-1998-vhs | D. W. The Picky Eater ( 1998 VHS)
-479 | 30m | caillou-dora-little-bill-and-satari-crash-and-racing-through-the-mall-21-9 | Caillou, Dora, Little Bill, and Satari Crash And Racing Through The Mall [21:9]
-[LONG] 479 | 9h17 | king-arthur-and-the-knights-of-justice-s-01-e-09-to-save-a-squire | King Arthur And The Knights Of Justice (1992-1993)
-[SERIES] 451 | 2h36 | camelot-eastwest | Camelot (2005 EastWest DVD of "Arthur! And the Square Knights of the Round Table")
-448 | 26m | arthur-bully-for-binky-misfortune-teller-kids-thirteen-wnet-dt-2-airing-f | Arthur Bully For Binky Misfortune Teller (Kids Thirteen WNET-DT2 Airing)
-445 | 27m | easy-street-episode-16-the-mad-gardener-13187-original-nbc-broadcast | Easy Street (Episode 16 "The Mad Gardener") 1/31/87-Original NBC Broadcast
-442 | 47m | the-tin-soldier-1992_202508 | The Tin Soldier (1992)
-434 | 1h09 | 10-sherlock-holmes-the-house-of-fear-1945 | 10 Sherlock Holmes The House Of Fear 1945
-[LONG] 423 | 9h14 | sherlock-holmes-and-doctor-watson-1979-1980-tv-series | Sherlock Holmes and Doctor Watson (1979-1980) TV Series
-417 | 30m | sherlockholmes-signoquatro | Sherlock Holmes em O Signo dos Quatro
-413 | 1h52 | les-enfants-de-la-tele-special-pub | Les Enfants De La Télé : Spécial Pub
-392 | 50m | theaspen-Love_Your_Enemies | Love Your Enemies
-[SERIES] 387 | 28m | capture-a-4689 | Home Movie: Disneyland and Christmas Fantasy Parade, December 2000 part 1/2
+531 | 22m | 1757197833 | Wiggle and Learn Episode 12 (Treehouse TV)
+514 | 1h33 | WILLYMCBEANARTHURRANKINJUNIOR | WILLY MCBEAN (ARTHUR RANKIN JUNIOR)
+505 | 28m | bob-the-builder-using-clues-pbs-block-211 | Bob The Builder Using Clues ( PBS Block # 211)
+[LONG] 502 | 9h17 | king-arthur-and-the-knights-of-justice-s-01-e-09-to-save-a-squire | King Arthur And The Knights Of Justice (1992-1993)
+490 | 30m | caillou-dora-little-bill-and-satari-crash-and-racing-through-the-mall-21-9 | Caillou, Dora, Little Bill, and Satari Crash And Racing Through The Mall [21:9]
+484 | 29m | d.-w.-the-picky-eater-1998-vhs | D. W. The Picky Eater ( 1998 VHS)
+478 | 1h58 | bbc-play-of-the-month-s-16-e-02-the-gay-lord-quex | The Gay Lord Quex (1983) BBC Play of the Month
+476 | 47m | the-tin-soldier-1992_202508 | The Tin Soldier (1992)
+[SERIES] 459 | 2h36 | camelot-eastwest | Camelot (2005 EastWest DVD of "Arthur! And the Square Knights of the Round Table")
+452 | 27m | easy-street-episode-16-the-mad-gardener-13187-original-nbc-broadcast | Easy Street (Episode 16 "The Mad Gardener") 1/31/87-Original NBC Broadcast
+443 | 1h09 | 10-sherlock-holmes-the-house-of-fear-1945 | 10 Sherlock Holmes The House Of Fear 1945
+439 | 26m | arthur-bully-for-binky-misfortune-teller-kids-thirteen-wnet-dt-2-airing-f | Arthur Bully For Binky Misfortune Teller (Kids Thirteen WNET-DT2 Airing)
+411 | 1h52 | les-enfants-de-la-tele-special-pub | Les Enfants De La Télé : Spécial Pub
+[SERIES] 391 | 28m | capture-a-4689 | Home Movie: Disneyland and Christmas Fantasy Parade, December 2000 part 1/2
 385 | 11m | vintage-vhs-a-video-visit-with-marc-brown-creator-of-arthur | [Vintage VHS] A Video Visit with Marc Brown, Creator of Arthur
-[LONG] 384 | 7h45 | the-best-of-granada-s-the-adventures-of-sherlock-holmes | The Best of Granada's "The Adventures of Sherlock Holmes"
-382 | 47m | minder-1985-se-6-ep-4-arthur-is-dead-long-live-arthur | Minder (1985) SE6 - EP4 Arthur Is Dead, Long Live Arthur
-374 | 48m | minder-1985-se-6-ep-1-give-us-this-day-arthur-daleys-bread | Minder (1985 ) SE6 - EP1 Give Us This Day Arthur Daley's Bread
-365 | 8m | 000_20260108_202601 | [FRAGMENT] Doctor Who | A Christmas Carol | Christmas Special 2010 | (BBC Three, 2025)
-364 | 7m | 78-laddie-ray-popular-melodies-on-a-piano_peggy-cochrane_ | Popular Melodies on a Piano (Parts 1 and 2) - Played by Laddie Ray
-[SERIES] 362 | 1h36 | port-arthur-mp-4-ac-3 | Port Arthur (English export cut, 576i VHS rip)
-359 | 1h58 | bbc-play-of-the-month-s-16-e-02-the-gay-lord-quex | The Gay Lord Quex (1983) BBC Play of the Month
-356 | 4m | CaillouEGGKids5 | Caillou on EGG Kids - Episode 5 - Big Brother Caillou - Full Broadcast
-[JUNK] 356 | 2h00 | uml_ep205 | UltraMediaList: Episode 205
+384 | 50m | theaspen-Love_Your_Enemies | Love Your Enemies
+376 | 30m | sherlockholmes-signoquatro | Sherlock Holmes em O Signo dos Quatro
+373 | 47m | minder-1985-se-6-ep-4-arthur-is-dead-long-live-arthur | Minder (1985) SE6 - EP4 Arthur Is Dead, Long Live Arthur
+[LONG] 371 | 9h14 | sherlock-holmes-and-doctor-watson-1979-1980-tv-series | Sherlock Holmes and Doctor Watson (1979-1980) TV Series
+[LONG] 371 | 7h45 | the-best-of-granada-s-the-adventures-of-sherlock-holmes | The Best of Granada's "The Adventures of Sherlock Holmes"
+370 | 8m | 000_20260108_202601 | [FRAGMENT] Doctor Who | A Christmas Carol | Christmas Special 2010 | (BBC Three, 2025)
+369 | 48m | minder-1985-se-6-ep-1-give-us-this-day-arthur-daleys-bread | Minder (1985 ) SE6 - EP1 Give Us This Day Arthur Daley's Bread
+[SERIES] 361 | 1h36 | port-arthur-mp-4-ac-3 | Port Arthur (English export cut, 576i VHS rip)
+358 | 4m | CaillouEGGKids5 | Caillou on EGG Kids - Episode 5 - Big Brother Caillou - Full Broadcast
 355 | 32m | usatoday-weekend-edition-198906 | USA Today: Weekend Edition (incomplete - 06/1989)
-348 | 1h54 | the-lost-world-cropped | Svengoolie presents The Lost World (1960)
-[SERIES] 344 | 4m | 2023-09-27-17-01-32 | Previews for Caillou's Holiday Movie (2003 VHS)
+[SERIES] 351 | 4m | 2023-09-27-17-01-32 | Previews for Caillou's Holiday Movie (2003 VHS)
+[LONG] 347 | 3h46 | the-legend-of-king-arthur-1979-episode-1 | The Legend Of King Arthur (1979 TV Historical Drama series)
+344 | 1h54 | the-lost-world-cropped | Svengoolie presents The Lost World (1960)
 339 | 1h19 | warning-shadows-1922 | Warning Shadows (1922 Silent, Germany)
-[LONG] 333 | 4h10 | the-best-of-granada-s-the-case-book-of-sherlock-holmes | The Best of Granada's "The Case-Book of Sherlock Holmes"
+338 | 10m | HOPALONGArthurLakeAUniversalBluebirdComedy | HOP ALONG Arthur Lake A Universal Bluebird Comedy
 332 | 50m | youtube-ww33uStZT_k | Kung Arthur Och Riddarna Av Runda Bordet (1997) VHS
-329 | 10m | HOPALONGArthurLakeAUniversalBluebirdComedy | HOP ALONG Arthur Lake A Universal Bluebird Comedy
+325 | 59m | rudolph-the-nosed-reindeer-original-broadcast-1964-possibly | Rudolph The Nosed Reindeer Original Broadcast 1964 (possibly)
 322 | 9m | sttvmi-The_Treehouse_-_Story_time_-_And_Tango_Makes_Three | The Treehouse - Story time - And Tango Makes Three
-[SERIES] 317 | 4m | opening-and-closing-to-merlin-1998-vhs | Opening and Closing to Merlin 1998 VHS
-316 | 1h45 | 000_20260108_20260108 | Doctor Who | The Doctor, the Widow and the Wardrobe | Christmas Special 2011 | (BBC Three,
-[SERIES] 312 | 1h18 | arthur-1984-vhs | Arthur and the Square Knights of the Round Table (1984 VHS)
-308 | 59m | rudolph-the-nosed-reindeer-original-broadcast-1964-possibly | Rudolph The Nosed Reindeer Original Broadcast 1964 (possibly)
+[LONG] 322 | 4h10 | the-best-of-granada-s-the-case-book-of-sherlock-holmes | The Best of Granada's "The Case-Book of Sherlock Holmes"
+[SERIES] 320 | 1h18 | arthur-1984-vhs | Arthur and the Square Knights of the Round Table (1984 VHS)
+319 | 1h45 | 000_20260108_20260108 | Doctor Who | The Doctor, the Widow and the Wardrobe | Christmas Special 2011 | (BBC Three,
+[SERIES] 309 | 4m | opening-and-closing-to-merlin-1998-vhs | Opening and Closing to Merlin 1998 VHS
 295 | 27m | youtube-TWppHkaFwag | Arthur's Family Appreciation: How One Bootleg Killed An Infamous Distribution Studio
-[LONG] 292 | 21h06 | best-of-granada-sherlock-holmes-series-altered-speed-HD | Granada's Sherlock Holmes Series (Best of, Altered, HD)
-283 | 23m | kdfm-news-start-1998 | KFDM 6 News 1992
-[LONG] 278 | 3h46 | the-legend-of-king-arthur-1979-episode-1 | The Legend Of King Arthur (1979 TV Historical Drama series)
-277 | 2h32 | the-best-of-granada-s-the-memoirs-of-sherlock-holmes | The Best of Granada's "The Memoirs of Sherlock Holmes"
-273 | 15m | 1890vloruddigore2004 | Making of Gilbert and Sullivan's "RUDDIGORE"
-[LONG] 265 | 10h29 | the-adventures-of-sir-lancelot_202507 | The Adventures Of Sir Lancelot (1956-1957)
+280 | 15m | 1890vloruddigore2004 | Making of Gilbert and Sullivan's "RUDDIGORE"
+[LONG] 280 | 21h06 | best-of-granada-sherlock-holmes-series-altered-speed-HD | Granada's Sherlock Holmes Series (Best of, Altered, HD)
+279 | 23m | kdfm-news-start-1998 | KFDM 6 News 1992
+267 | 2h32 | the-best-of-granada-s-the-memoirs-of-sherlock-holmes | The Best of Granada's "The Memoirs of Sherlock Holmes"
+[LONG] 263 | 8h42 | bless-me-father-1978-s-1-ep-1 | Bless Me Father (1978-81 sitcom)
+[LONG] 262 | 10h29 | the-adventures-of-sir-lancelot_202507 | The Adventures Of Sir Lancelot (1956-1957)
 257 | 17m | stry_upatree_199909 | KTVU Channel 2 "Mornings on 2" Mark Pitta, reporter
-255 | 22m | kfdm-6-news-1997 | KFDM 6 News 1997
+250 | 22m | kfdm-6-news-1997 | KFDM 6 News 1997
 249 | 7m | youtube-jYs7k07BVJE | Earth Day Special 1990
-[SERIES] 244 | 1h45 | radioactive-dreams-extended-cut-japanese-laserdisc | Radioactive Dreams Extended Cut Japanese Laserdisc
 244 | 1h56 | vhsaa-177 | Out Rage '69 (1995); Culture Wars (1995)
-240 | 19m | caclmmgd_000424c | Pony Express
-240 | 59m | intsq-The_Meaning_of_Your_Life_with_Arthur_C._Brooks | The Meaning of Your Life with Arthur C. Brooks
-233 | 1h07 | 000_20250930 | Doctor Who | S5 E1 | The Eleventh Hour | (BBC Three, 2025)
-233 | 5m | terrytoons-sidney-in-split-level-treehouse-1963 | Terrytoons - Sidney in Split Level Treehouse (1963)
-[JUNK] 219 | 45m | caillou-the-thug-caillous-car-day-vhs | old 1redbed caillou encodes part 1
-[SERIES] 213 | 1h10 | ellen-mac-arthur-taking-on-the-world-the-official-story-2001-uk-vhs | Ellen Mac Arthur Taking On The World The Official Story (2001 UK VHS)
+242 | 19m | caclmmgd_000424c | Pony Express
+242 | 5m | terrytoons-sidney-in-split-level-treehouse-1963 | Terrytoons - Sidney in Split Level Treehouse (1963)
+[SERIES] 240 | 1h45 | radioactive-dreams-extended-cut-japanese-laserdisc | Radioactive Dreams Extended Cut Japanese Laserdisc
+235 | 1h07 | 000_20250930 | Doctor Who | S5 E1 | The Eleventh Hour | (BBC Three, 2025)
+228 | 59m | intsq-The_Meaning_of_Your_Life_with_Arthur_C._Brooks | The Meaning of Your Life with Arthur C. Brooks
+223 | 1h51 | arthurs-perfect-christmas-screener-vhs-2000 | Arthur’s Perfect Christmas (Cinar Screener VHS, 2000)
+218 | 41m | big-brother-caillou-vhs | Caillou - Big Brother Caillou (2003) [VHSRip]
+[SERIES] 218 | 1h10 | ellen-mac-arthur-taking-on-the-world-the-official-story-2001-uk-vhs | Ellen Mac Arthur Taking On The World The Official Story (2001 UK VHS)
+213 | 1h38 | akingdoncomethas-2018 | Akingdoncomethas
 210 | 2h30 | LGCBEpisode123RollerToasterRaccoon | YNIN's Cartridge Blowers Ep.123 - Roller Toaster Raccoon
-210 | 14m | shipwreck-edmund-fitzgerald-documentary | SHIPWRECK: The Mystery Of The Edmund Fitzgerald
-209 | 46m | jay-lenos-family-comedy-hour-1987 | Jay Leno's Family Comedy Hour - Jay Leno
-209 | 1h18 | the-wacky-world-of-mother-goose-magnetic-video-corporation | The Wacky World Of Mother Goose Magnetic Video Corporation
-208 | 1h38 | akingdoncomethas-2018 | Akingdoncomethas
-207 | 48m | minder-1994-se-10-ep-9-bring-me-the-head-of-arthur-daley | Minder (1994) SE10 - EP9 Bring Me The Head Of Arthur Daley
-203 | 1h51 | arthurs-perfect-christmas-screener-vhs-2000 | Arthur’s Perfect Christmas (Cinar Screener VHS, 2000)
-[LONG] 203 | 8h42 | bless-me-father-1978-s-1-ep-1 | Bless Me Father (1978-81 sitcom)
-201 | 41m | big-brother-caillou-vhs | Caillou - Big Brother Caillou (2003) [VHSRip]
-197 | 49m | 1005AmherstVisionsTape2 | Amherst Visions 1/31/98 Tape 2 of 2
-197 | 1h46 | MakingLove1982 | Making Love (1982)
-193 | 22m | caclmmgd_000424d | Stagecoach Westward
-192 | 41m | dr-caillou-vhs | Caillou - Dr. Caillou (2002) [VHSRip]
-[LONG] 189 | 9h02 | the-ghosts-of-motley-hall-1976-s-1-ep-1 | The Ghosts Of Motley Hall (1976-78 Children's TV series)
+205 | 48m | minder-1994-se-10-ep-9-bring-me-the-head-of-arthur-daley | Minder (1994) SE10 - EP9 Bring Me The Head Of Arthur Daley
+205 | 14m | shipwreck-edmund-fitzgerald-documentary | SHIPWRECK: The Mystery Of The Edmund Fitzgerald
+204 | 41m | dr-caillou-vhs | Caillou - Dr. Caillou (2002) [VHSRip]
+204 | 46m | jay-lenos-family-comedy-hour-1987 | Jay Leno's Family Comedy Hour - Jay Leno
+[LONG] 202 | 9h02 | the-ghosts-of-motley-hall-1976-s-1-ep-1 | The Ghosts Of Motley Hall (1976-78 Children's TV series)
+202 | 1h18 | the-wacky-world-of-mother-goose-magnetic-video-corporation | The Wacky World Of Mother Goose Magnetic Video Corporation
+201 | 1h46 | MakingLove1982 | Making Love (1982)
+[SERIES,LONG] 201 | 4h26 | dvd-6892-the-steve-allen-show-the-steve-allen-show-1957-10-20 | DVD-6892 - The Steve Allen Show - The Steve Allen Show - October 20, 1957
+199 | 49m | 1005AmherstVisionsTape2 | Amherst Visions 1/31/98 Tape 2 of 2
+195 | 22m | caclmmgd_000424d | Stagecoach Westward
+191 | 15m | caillou-gets-grounded-caillous-genocide-christmas-part-1-2 | Caillou Gets Grounded | Caillou's Genocide Christmas (PART 1/2)
+189 | 30m | doctor-who-s-6-e-13-the-wedding-of-river-song-p-1 | Doctor Who | S6 E13 | The Wedding of River Song | (W, 2022) | (1/2)
 189 | 22m | wiggle-and-learn-episode-2-treehouse-tv | Wiggle And Learn Episode 2 (Treehouse TV)
-185 | 15m | caillou-gets-grounded-caillous-genocide-christmas-part-1-2 | Caillou Gets Grounded | Caillou's Genocide Christmas (PART 1/2)
-184 | 30m | doctor-who-s-6-e-13-the-wedding-of-river-song-p-1 | Doctor Who | S6 E13 | The Wedding of River Song | (W, 2022) | (1/2)
-[SERIES,LONG] 184 | 4h26 | dvd-6892-the-steve-allen-show-the-steve-allen-show-1957-10-20 | DVD-6892 - The Steve Allen Show - The Steve Allen Show - October 20, 1957
-164 | 32m | sttvmi-The_Treehouse_-_September | The Treehouse - September
-162 | 25m | kbmt-12-news-start-dec-6-1992 | KBMT 12 News Start Dec 6 1992
-157 | 58m | almanac-extra-childrens-tv-1987-part-2 | Almanac Extra: Children's Television (1987) Part 2
+162 | 45m | SPACE_PACIFIC_ARTHUR_C_CLARKE_PETER_ESCHER_BSP | SPACE PACIFIC ARTHUR C CLARKE PETER ESCHER
+162 | 32m | sttvmi-The_Treehouse_-_September | The Treehouse - September
+160 | 25m | kbmt-12-news-start-dec-6-1992 | KBMT 12 News Start Dec 6 1992
+158 | 58m | almanac-extra-childrens-tv-1987-part-2 | Almanac Extra: Children's Television (1987) Part 2
+155 | 23m | a-video-visit-with-marc-brown | A Video Visit With Marc Brown VHS RF Capture
 154 | 58m | 000_20260214_202602 | Doctor Who | S6 E4 | The Doctor's Wife | (BBC Three, 2026)
-[SERIES] 154 | 6m | screen-20250908-211724 | Opening to Caillou's Reading Adventures 2002 VHS (2003 reprint)
-153 | 24m | jaydenkallvideo-4465-delete-the-video-now-tcg-md-pf-33-u-4 | @jaydenkallvideo 4465 DELETE THE VIDEO NOW!
-148 | 29m | caillou-dora-steals-a-fighter-jet-fire-missiles-into-the-park-pd-2022-easter-special | Caillou & Dora Steal's a Fighter Jet/Fire Missiles into the Park/PD (2022 Easter Special)
-148 | 8m | doctor-who-s-6-e-13-the-wedding-of-river-song-p-2 | Doctor Who | S6 E13 | The Wedding of River Song | (W, 2022) | (2/2)
-144 | 23m | a-video-visit-with-marc-brown | A Video Visit With Marc Brown VHS RF Capture
-143 | 45m | SPACE_PACIFIC_ARTHUR_C_CLARKE_PETER_ESCHER_BSP | SPACE PACIFIC ARTHUR C CLARKE PETER ESCHER
-142 | 19m | img-6444_202406 | Arthur and the square knights of the round table episode 21 1968
-136 | 1h30 | 254-1021-treehouse-tv-march-2012-recorded-vhs_20260206 | march 2012
+152 | 8m | doctor-who-s-6-e-13-the-wedding-of-river-song-p-2 | Doctor Who | S6 E13 | The Wedding of River Song | (W, 2022) | (2/2)
+151 | 24m | jaydenkallvideo-4465-delete-the-video-now-tcg-md-pf-33-u-4 | @jaydenkallvideo 4465 DELETE THE VIDEO NOW!
+149 | 29m | caillou-dora-steals-a-fighter-jet-fire-missiles-into-the-park-pd-2022-easter-special | Caillou & Dora Steal's a Fighter Jet/Fire Missiles into the Park/PD (2022 Easter Special)
+[SERIES] 147 | 6m | screen-20250908-211724 | Opening to Caillou's Reading Adventures 2002 VHS (2003 reprint)
+140 | 1h30 | 254-1021-treehouse-tv-march-2012-recorded-vhs_20260206 | march 2012
+139 | 19m | img-6444_202406 | Arthur and the square knights of the round table episode 21 1968
+136 | 2h00 | aapb-cpb-aacip-516-3f4kk9555p | Birth and Death (1968-12-01)
+134 | 53m | Atlanta_United_FC_Selects_DeKalb_County_for_Training_Facility | Atlanta United FC Selects DeKalb County for Training Facility
 [SERIES] 133 | 2h03 | turtle-island-1 | Turtle Island (2000) VHS Tape 1
-131 | 45m | 000_20260324 | Doctor Who | S6 E10 | The Girl Who Waited | (BBC Three, 2026)
-130 | 1h18 | arthur-and-the-square-knights-of-the-round-table-1984-vhs-title-2 | Arthur And The Square Knights Of The Round Table complete 11 episodes (1966) Good quality
-129 | 53m | Atlanta_United_FC_Selects_DeKalb_County_for_Training_Facility | Atlanta United FC Selects DeKalb County for Training Facility
-129 | 29m | tommys-treehouse-little-kids-can | Tommy's Treehouse: Little Kids Can - 1997 VHS
-127 | 4m | jellabies-drum | Jellabies-Drum
-[SERIES] 126 | 44m | jewel-quest-screener-ws | Jewel Quest | Princess Gwenevere and the Jewel Riders | Pilot Episode 1 & 2 | Screener VHS
+132 | 45m | 000_20260324 | Doctor Who | S6 E10 | The Girl Who Waited | (BBC Three, 2026)
+132 | 1h18 | arthur-and-the-square-knights-of-the-round-table-1984-vhs-title-2 | Arthur And The Square Knights Of The Round Table complete 11 episodes (1966) Good quality
+128 | 29m | tommys-treehouse-little-kids-can | Tommy's Treehouse: Little Kids Can - 1997 VHS
+125 | 4m | jellabies-drum | Jellabies-Drum
 124 | 4m | Santos_Comics_-_Arthur_Adams_el_creador_de_tus_portadas_favoritas_-_23_05_2016 | Santos Comics - Arthur Adams, el creador de tus portadas favoritas - 23/05/2016
-124 | 2h00 | aapb-cpb-aacip-516-3f4kk9555p | Birth and Death (1968-12-01)
+124 | 40m | blwc_f8_2001-08-21_sze_lect | BLWC: Arthur Sze (lecture, 2001-08-21)
 124 | 22m | wiggle-and-learn-episode-17-treehouse-tv-2025 | Wiggle And Learn Episode 17 (Treehouse TV 2025)
-[SERIES] 123 | 36m | caillou-caillous-friends-1999-vhs-rip | Caillou: Caillou's Friends (1999 VHS Rip)
+[SERIES] 123 | 44m | jewel-quest-screener-ws | Jewel Quest | Princess Gwenevere and the Jewel Riders | Pilot Episode 1 & 2 | Screener VHS
 122 | 24m | youtube-PBo5gqb1_3c | To Tell the Truth - Stunt pilot; Big game hunter; PANEL: Arthur Schwartz (Jan 21, 1960)
-117 | 24m | img-5107_202405 | Arthur and the square knights of the round table episode 8 1966
-117 | 1h29 | theaspen-The_Rise_of_Populism_in_America | The Rise of Populism in America
+[SERIES] 121 | 36m | caillou-caillous-friends-1999-vhs-rip | Caillou: Caillou's Friends (1999 VHS Rip)
+[SERIES] 121 | 2h50 | true-women-full-vhs-hallmark-home-entertainment | True Women Full VHS Hallmark Home Entertainment
 117 | 21m | videoplayback-2_20240825 | Arthur and the square knights of the round table EPISODE 8 VHS 1967/1984
 116 | 29m | 1786ageistheragearthur | Age is the Rage: with Arthur Kinny and Grace Rollason
+116 | 1h29 | theaspen-The_Rise_of_Populism_in_America | The Rise of Populism in America
 115 | 26m | sttvmi-The_Treehouse_-_November_2022 | The Treehouse - November 2022
-[SERIES] 111 | 1h29 | hands-of-a-murderer-1990-edward-woodward-john-hillerman-tv-movies-720p | Hands of a Murderer (1990) Edward Woodward, John Hillerman
-[SERIES] 111 | 1h52 | married-to-it-480p-none | Married To It (1991)
-110 | 1h13 | The_Battle_-_How_the_Fight_Between_Free_Enterprise_and_Big_Government_Will_Shape_America_s_Future | The Battle: How the Fight Between Free Enterprise and Big Government Will Shape America's 
-[SERIES] 110 | 4m | screen-20251027-184523 | Closing to Arthur's Celebration 2001 VHS
+114 | 1h13 | The_Battle_-_How_the_Fight_Between_Free_Enterprise_and_Big_Government_Will_Shape_America_s_Future | The Battle: How the Fight Between Free Enterprise and Big Government Will Shape America's 
+114 | 24m | img-5107_202405 | Arthur and the square knights of the round table episode 8 1966
 110 | 16m | sttvmi-The_Treehouse_-_September_2022 | The Treehouse - September 2022
+[SERIES] 109 | 4m | screen-20251027-184523 | Closing to Arthur's Celebration 2001 VHS
 108 | 18m | caclmmgd_000424b | Placer Gold: 3rd Edition
+107 | 52m | Popcornarchive-arthurAndDannyPhantomAndTape | Arthur and Danny Phantom And Tape
 106 | 12m | 000_20260116_202601 | Doctor Who Confidential | S6 E2 | Breaking the Silence - 15 Minute Version | (BBC Three, 2
-105 | 34m | sttvmi-The_Treehouse_-_Episode_3_-_Back_to_School | The Treehouse - Episode 3 - "Back to School"
-104 | 52m | Popcornarchive-arthurAndDannyPhantomAndTape | Arthur and Danny Phantom And Tape
-[SERIES] 104 | 5m | screen-20251027-171922 | Opening to Arthur Makes the Team 1998 VHS
+105 | 18m | caillou-little-bill-prank-call-people-with-google-translate-grounded | Caillou & Little Bill Prank Call People with Google Translate/Grounded
+[SERIES] 105 | 1h52 | married-to-it-480p-none | Married To It (1991)
+104 | 34m | sttvmi-The_Treehouse_-_Episode_3_-_Back_to_School | The Treehouse - Episode 3 - "Back to School"
 [SERIES] 104 | 2h00 | turtle-island-2 | Turtle Island (2000) VHS Tape 2
-103 | 18m | caillou-little-bill-prank-call-people-with-google-translate-grounded | Caillou & Little Bill Prank Call People with Google Translate/Grounded
+103 | 1h34 | The_Financial_Crisis_-_Failure_of_Capitalism_or_Failure_of_Government_Policy | The Financial Crisis: Failure of Capitalism or Failure of Government Policy?
+[SERIES] 103 | 5m | screen-20251027-171922 | Opening to Arthur Makes the Team 1998 VHS
 102 | 1h32 | youtube-j8SoPwLofrE | Arthur Baker Lecture (Toronto 2007) | Red Bull Music Academy
 [SERIES] 101 | 23m | turtle-island-3 | Turtle Island (2000) VHS Tape 3
 98 | 5m | classic-caillou-makes-11-fake-vhs-openings-grounded | Classic Caillou Makes 11 Fake VHS Openings/Grounded
-96 | 1h34 | The_Financial_Crisis_-_Failure_of_Capitalism_or_Failure_of_Government_Policy | The Financial Crisis: Failure of Capitalism or Failure of Government Policy?
+[SERIES] 98 | 1h29 | hands-of-a-murderer-1990-edward-woodward-john-hillerman-tv-movies-720p | Hands of a Murderer (1990) Edward Woodward, John Hillerman
 94 | 10m | sttvmi-The_Treehouse_-_December_2021_-_Craft_Corner | The Treehouse - December 2021 - Craft Corner
+93 | 1h29 | aeroughcuts | Series IV--Creative--Media--Arthur and Elia - Rough Cuts (VHS)
+92 | 29m | 588AgeistheRage1142004 | Age is the Rage Phyllis Lehrer and Arthur Kinney
+92 | 18m | csmha_000406 | Art Ito FTD on the Merv GriffIn Show
 92 | 8m | doctor-who-confidential-s-6-e-13-when-time-froze-short-version | Doctor Who Confidential | S6 E13 | When Time Froze - 15 Minute Version | (BBC Three, 2026)
 91 | 5m | 000_20251123_202511 | Doctor Who Confidential | S5 E13 | Out of Time - 15 Minute Version | (BBC Three, 2025)
-91 | 1h29 | aeroughcuts | Series IV--Creative--Media--Arthur and Elia - Rough Cuts (VHS)
-91 | 18m | csmha_000406 | Art Ito FTD on the Merv GriffIn Show
+91 | 43m | caillou-caillous-first-video-1997-australian-vhs | Caillou: Caillou's First Video (1997) Australian VHS
 91 | 23m | vhvtv-Arthur_Hall_Leads_the_VetArt_Santa_Cruz_Drum_Circle | Arthur Hall Leads the VetArt Santa Cruz Drum Circle
-89 | 43m | caillou-caillous-first-video-1997-australian-vhs | Caillou: Caillou's First Video (1997) Australian VHS
-[SERIES] 89 | 2h50 | true-women-full-vhs-hallmark-home-entertainment | True Women Full VHS Hallmark Home Entertainment
-86 | 29m | 588AgeistheRage1142004 | Age is the Rage Phyllis Lehrer and Arthur Kinney
+[SERIES] 90 | 39m | caillou-its-springtime-2001-vhs-rip | Caillou: It's Springtime! (2001 VHS Rip)
+87 | 19m | criminal-element-orchestra-1987-put-the-needle-to-the-record | Criminal Element Orchestra (1987) Put The Needle To The Record
 86 | 25m | kfdm-live-at-5-halloween-2000-mp-4 | KFDM Live At 5 Halloween 2000
-85 | 19m | criminal-element-orchestra-1987-put-the-needle-to-the-record | Criminal Element Orchestra (1987) Put The Needle To The Record
 84 | 1h13 | Aspen_Institute-Pfizer_-_Worldwide_Policy_Ideas_Forum_Welcome_and_Program_Opening_Session_Part_1 | Aspen Institute-Pfizer: Worldwide Policy Ideas Forum Welcome and Program Opening Session (
 84 | 4m | Yo-Yo_Ma_MusiCorps_and_Sing_for_Hope_in_a_special_demonstration_of_America_the_Beautiful | Yo-Yo Ma, MusiCorps and Sing for Hope in a special demonstration of "America the Beautiful
-[SERIES] 82 | 39m | caillou-its-springtime-2001-vhs-rip | Caillou: It's Springtime! (2001 VHS Rip)
-[SERIES] 81 | 1h48 | The_Rich_Are_Taxed_Enough-_Debate_-Intelligence_Squared_U.S. | The Rich Are Taxed Enough- Debate -Intelligence Squared U.S.
-[SERIES] 81 | 7m | screen-20250915-155845 | Opening to Caillou's Holiday Movie 2003 VHS
-79 | 30m | 1849cambodiangrowers | Arthur Pahowski's Emust Cambodian Growers Asspc.
-[SERIES] 77 | 6m | screen-20250915-161726 | Opening to Caillou's Holidays 2004 DVD (2010 Reprint)
+[SERIES] 82 | 1h48 | The_Rich_Are_Taxed_Enough-_Debate_-Intelligence_Squared_U.S. | The Rich Are Taxed Enough- Debate -Intelligence Squared U.S.
+81 | 30m | 1849cambodiangrowers | Arthur Pahowski's Emust Cambodian Growers Asspc.
+78 | 43m | daves-gone-by-interview-video-debbie-gravitte-01-24-2026 | Dave's Gone By Interview video (1/24/2026): DEBBIE GRAVITTE & Rabbi Sol Solomon
+[SERIES] 78 | 7m | screen-20250915-155845 | Opening to Caillou's Holiday Movie 2003 VHS
 77 | 23m | sttvmi-The_Treehouse_-_Winter_Adventures | The Treehouse - Winter Adventures
-76 | 43m | daves-gone-by-interview-video-debbie-gravitte-01-24-2026 | Dave's Gone By Interview video (1/24/2026): DEBBIE GRAVITTE & Rabbi Sol Solomon
-76 | 7m | sttvmi-The_Treehouse_-_September_Sign_Of_The_Day | The Treehouse - September Sign Of The Day
+[SERIES] 76 | 6m | screen-20250915-161726 | Opening to Caillou's Holidays 2004 DVD (2010 Reprint)
+75 | 7m | sttvmi-The_Treehouse_-_September_Sign_Of_The_Day | The Treehouse - September Sign Of The Day
 74 | 12m | sttvmi-The_Treehouse_-_September_Craft_Corner | The Treehouse - September Craft Corner
-74 | 33m | the-lost-world-2001-extended-cut-remux | The Lost World (2001), extended/alternate cuts [requires re-muxing]
 73 | 45m | 000_20251030_202510 | Doctor Who | S5 E7 | Amy's Choice | (BBC Three, 2025)
-72 | 1h05 | arthur-andersen-co.-accounting-firm-st.-charles-stump-the-stars-question-answer-forum-july-29th-1983 | Arthur Andersen & Co. Accounting Firm - St. Charles Stump the Stars Question & Answer Foru
+73 | 1h05 | arthur-andersen-co.-accounting-firm-st.-charles-stump-the-stars-question-answer-forum-july-29th-1983 | Arthur Andersen & Co. Accounting Firm - St. Charles Stump the Stars Question & Answer Foru
 72 | 5m | sttvmi-The_Treehouse_-_December_Sign_of_the_Day | The Treehouse - December Sign of the Day
-71 | 4m | sttvmi-The_Treehouse_-_Fishing_Derby | The Treehouse - Fishing Derby
 68 | 16m | dora-uses-the-copier-to-print-money-dora-caillou-get-arrested | Dora Uses The Copier To Print Money/Dora & Caillou Get Arrested
-68 | 20m | sttvmi-The_Treehouse_-_Fall_Harvest_Adventures | The Treehouse - "Fall Harvest Adventures"
+68 | 4m | sttvmi-The_Treehouse_-_Fishing_Derby | The Treehouse - Fishing Derby
+67 | 1h46 | Big_Government_Is_Stifling_The_American_Spirit-_Intelligence_Squared_U.S. | Big Government Is Stifling The American Spirit- Intelligence Squared U.S.
 67 | 2h13 | youtube-zBbWL3VWVxM | King Arthur II & Prince Madoc's voyage to America in AD 562
-66 | 1h46 | Big_Government_Is_Stifling_The_American_Spirit-_Intelligence_Squared_U.S. | Big Government Is Stifling The American Spirit- Intelligence Squared U.S.
+66 | 21m | Arthur_Rich | Arthur Rich
+66 | 10m | abcmoments-arthurboyd | ABC Moments - Arthur Boyd (1993)
 66 | 5m | sttvmi-The_Treehouse_-_National_Reading_Month | The Treehouse - National Reading Month
 66 | 6m | sttvmi-The_Treehouse_-_Sign_of_the_Day_-_June | The Treehouse - Sign of the Day - June
-65 | 10m | abcmoments-arthurboyd | ABC Moments - Arthur Boyd (1993)
+66 | 33m | the-lost-world-2001-extended-cut-remux | The Lost World (2001), extended/alternate cuts [requires re-muxing]
 65 | 7m | sttvmi-The_Treehouse_-_Sign_of_the_Day_-_April | The Treehouse - Sign of the Day - April

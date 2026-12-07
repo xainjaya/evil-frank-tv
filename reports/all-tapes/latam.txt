@@ -1,178 +1,118 @@
-# Ch 154 Latin American TV (latam): 176 tapes
+# Ch 154 Latin American TV (latam): 116 tapes
 # [flags] views | length | archive id | title
-[SERIES,LONG] 121174 | 11h35 | destinos_pbs | Destinos ★ "Lost" Annenberg Language Series with Subtitles
-[SERIES,LONG] 85930 | 24h55 | cesser-16-el-santo-2017-720p | @cesser 16 El Santo ( 2017) 720p
-67683 | 1h45 | LoNegroDelNegroDurazo1983CineMexicano | Lo Negro Del Negro Durazo 1983 Cine Mexicano
-28475 | 1h47 | 2960-picardia-mexicana-tvrip-1978-lat-mx-v.mkv | Picardia Mexicana ( 1978)
-24016 | 1h19 | O.Menino.e.o.Mundo_201704 | O Menino e o Mundo
-[SERIES] 18533 | 1h59 | el.-crack.-1981.-xvid.-dvdrip | El Crack (1981)
-[LONG] 15773 | 9h13 | el-chavo-the-animated-series-english-dub | El Chavo: The Animated Series (2006-08, English dub)
-15224 | 1h39 | 2961-picardia-mexicana-2-1980-tvrip-lat-mx-v.mkv | Picardia Mexicana 2 ( 1980)
-14211 | 1h19 | Las.momias.de.guanajuato | The Mummies of Guanajuato (1972) El Santo
+[SERIES,LONG] 124538 | 11h35 | destinos_pbs | Destinos ★ "Lost" Annenberg Language Series with Subtitles
+[SERIES,LONG] 85937 | 24h55 | cesser-16-el-santo-2017-720p | @cesser 16 El Santo ( 2017) 720p
+67701 | 1h45 | LoNegroDelNegroDurazo1983CineMexicano | Lo Negro Del Negro Durazo 1983 Cine Mexicano
+28612 | 1h47 | 2960-picardia-mexicana-tvrip-1978-lat-mx-v.mkv | Picardia Mexicana ( 1978)
+24041 | 1h19 | O.Menino.e.o.Mundo_201704 | O Menino e o Mundo
+[SERIES] 18864 | 1h59 | el.-crack.-1981.-xvid.-dvdrip | El Crack (1981)
+[LONG] 15344 | 9h13 | el-chavo-the-animated-series-english-dub | El Chavo: The Animated Series (2006-08, English dub)
+15336 | 1h39 | 2961-picardia-mexicana-2-1980-tvrip-lat-mx-v.mkv | Picardia Mexicana 2 ( 1980)
+14225 | 1h19 | Las.momias.de.guanajuato | The Mummies of Guanajuato (1972) El Santo
 [SERIES] 13013 | 1h51 | gueros.2014.720p | Güeros
+[SERIES] 12804 | 1h36 | l-4s-pobres-ilegales-1982-1080p | Las Pobres Ilegales (1982)
 10350 | 1h34 | los-caifanes-1967 | Los Caifanes (1967)
+[SERIES] 10253 | 1h35 | copia-de-tierra-de-sangre-el-corrido-de-los-perez-1993-1080p | Tierra de Sangre: El Corrido De Los Pérez (1992)
+9914 | 1h38 | mujer-de-cabaret-1991 | Mujer De Cabaret ( 1991)
 [SERIES,LONG] 9701 | 3h56 | nuevos-destinos | Nuevos Destinos ★ "Lost" Annenberg Sequel to Destinos
-9029 | 1h14 | alucarda-1977 | Alucarda, la hija de las tinieblas (1977) Sub Español
-8381 | 53m | chavesdublagem | EPISODIOS DUBLAGENS PERDIDAS DO CHAVES
-[LONG] 8096 | 9h21 | chavesita | Chaves em Italiano - Un'autentica Peste (COMPLETO TV-RIP VHS)
-[LONG] 7723 | 38h25 | escapate-conmigo-1988 | Pelis Mexicanas del recuerdo
-6020 | 7m | fragmentos-de-uma-vida | Fragmentos De Uma Vida (Brasil, 2002, Petter Baiestorf)
-5901 | 1h27 | el-cuatrero | El Cuatrero(1989)
-5884 | 2h00 | el-beso-de-la-mujer-arana-1985 | El Beso De La Mujer Araña ( 1985)
-5827 | 6m | fragmentos-de-uma-vida_202603 | Fragmentos De Uma Vida (Brasil, 2002, Petter Baiestorf)
-5511 | 1h28 | los-caifanes-1967-1459849988672 | Los Caifanes (1967)
+9025 | 1h14 | alucarda-1977 | Alucarda, la hija de las tinieblas (1977) Sub Español
+8418 | 53m | chavesdublagem | EPISODIOS DUBLAGENS PERDIDAS DO CHAVES
+[LONG] 8059 | 9h21 | chavesita | Chaves em Italiano - Un'autentica Peste (COMPLETO TV-RIP VHS)
+[LONG] 7812 | 38h25 | escapate-conmigo-1988 | Pelis Mexicanas del recuerdo
+[SERIES] 7292 | 1h36 | copia-de-pistoleros-famosos-1981-1080p | Pistoleros Famosos ( 1981)
+[SERIES] 7126 | 1h28 | narco-terror-1985-hd-1080p | Narco Terror ( 1985)
+6047 | 7m | fragmentos-de-uma-vida | Fragmentos De Uma Vida (Brasil, 2002, Petter Baiestorf)
+6039 | 2h00 | el-beso-de-la-mujer-arana-1985 | El Beso De La Mujer Araña ( 1985)
+5933 | 1h27 | el-cuatrero | El Cuatrero(1989)
+5912 | 1h28 | los-caifanes-1967-1459849988672 | Los Caifanes (1967)
+5904 | 6m | fragmentos-de-uma-vida_202603 | Fragmentos De Uma Vida (Brasil, 2002, Petter Baiestorf)
 [LONG] 5430 | 8h20 | mariosupershowdubladoptbr | Super Mario Bros. Super Show! e Zelda - Episódios Dublados - Português Brasil
-[LONG] 5122 | 65h38 | TVnoES2003 | Televisão brasileira no Espírito Santo: gravações de 2003
+[LONG] 5274 | 65h38 | TVnoES2003 | Televisão brasileira no Espírito Santo: gravações de 2003
+5225 | 1h53 | the-holy-mountain-1973 | The Holy Mountain (1973)
 [SERIES] 5101 | 1h24 | y-2-mate.is-sergio-goiry-entre-hierba-polvo-y-plomo-lxrofy-07130-480p-1637736582664 | Entre Hierba, Polvo Y Plomo(1984)
-5087 | 1h53 | the-holy-mountain-1973 | The Holy Mountain (1973)
-4988 | 1h59 | ciclo-n | CICLÓN(1978)
-4669 | 2h35 | supermarioworlddubladoptbr | Super Mario World - Episódios Dublados - Português Brasil
+5026 | 1h59 | ciclo-n | CICLÓN(1978)
+4996 | 2h35 | supermarioworlddubladoptbr | Super Mario World - Episódios Dublados - Português Brasil
 4637 | 2h43 | pica-pau-perdido | Woody Woodpecker Cartoons Shorts (1959-1972)
+[SERIES] 4554 | 1h33 | 30-segundos-para-morir-1981-1080p | 30 Segundos Para Morir ( 1981)
 [SERIES] 4523 | 1h23 | y-2-mate.is-santo-vs.-la-hija-de-frankestein-1971-ex-yz-tw-4t-qru-720p-1642274373490 | Santo Vs La Hija De Frankestein ( 1972)
-[SERIES] 4518 | 1h33 | 30-segundos-para-morir-1981-1080p | 30 Segundos Para Morir ( 1981)
 4437 | 1h30 | macario-1960-colorizada | Macario 1960 Colorizada
 [SERIES] 3963 | 1h43 | y-2-mate.is-el-hijo-prodigo-1968-y-m-kvgra-ygu-720p-1642235441190 | El Hijo Pródigo ( 1969)
-3925 | 1h35 | el-estudiante-2009 | El Estudiante (2009)
+3934 | 1h35 | el-estudiante-2009 | El Estudiante (2009)
+[SERIES] 3837 | 1h30 | y-2-mate.is-santo-en-la-venganza-de-la-momia-1970-u-ru-uqp-tymh-i-720p-1642274259429 | Santo En La Venganza De La Momia ( 1971)
 [SERIES] 3650 | 1h39 | y-2-mate.is-la-muerte-cruzo-el-rio-bravo-1984-r-cp-as-4-13q-a-720p-1642223440816 | La Muerte Cruzó El Río Bravo ( 1984)
-[SERIES] 3603 | 1h30 | y-2-mate.is-santo-en-la-venganza-de-la-momia-1970-u-ru-uqp-tymh-i-720p-1642274259429 | Santo En La Venganza De La Momia ( 1971)
-3514 | 1h31 | LaCucaracha1959 | La Cucaracha 1959
+3524 | 1h31 | LaCucaracha1959 | La Cucaracha 1959
 [SERIES] 3510 | 1h28 | violaciones-caso-de-la-vida-real-1990-1080p | Violaciones, Casos De La Vida Real ( 1990)
 3483 | 22m | karenpacElSantoRosarioMisteriosDolorosos | El Santo Rosario Misterios Dolorosos
-3476 | 1h44 | LaBandida1963 | La Bandida 1963
-3382 | 14m | El_Chavo_Animado_AmericaTV_Peru_Broadcast_26-03-2023 | El Chavo Animado | Transmisión de América TV Perú | 26-03-2023 (TVRIP)
-[JUNK] 3371 | 28m | univisioncommercialbreakssummer2012 | Univision Commercial Breaks - June 28, 2012
-[LONG] 3315 | 4h46 | supermario3herbertrichers | Super Mario Bros. 3 - Episódios Dublagem Herbert Richers - Português Brasil
-[SERIES] 3309 | 1h32 | y-2-mate.is-matenme-porque-me-muero-1991-h-gp-26-twwj-20-720p-1642220384136 | ¡Mátenme Porque Me Muero! ( 1991)
-3245 | 1h20 | andrea-tonacci-bang-bang | Bang Bang (1971)
-3190 | 1h19 | LaSoldadera1967 | La Soldadera 1967
+3482 | 1h44 | LaBandida1963 | La Bandida 1963
+3420 | 1h35 | la-reina-del-tabarin-spanish-tv-broadcast-tve-1-hd-spanish-french-audio | Queen of the Tabarin Club AKA La Reina Del Tabarín
+3406 | 14m | El_Chavo_Animado_AmericaTV_Peru_Broadcast_26-03-2023 | El Chavo Animado | Transmisión de América TV Perú | 26-03-2023 (TVRIP)
+[LONG] 3350 | 4h46 | supermario3herbertrichers | Super Mario Bros. 3 - Episódios Dublagem Herbert Richers - Português Brasil
+[SERIES] 3347 | 1h32 | y-2-mate.is-matenme-porque-me-muero-1991-h-gp-26-twwj-20-720p-1642220384136 | ¡Mátenme Porque Me Muero! ( 1991)
+3296 | 1h46 | y-2-mate.is-pero-sigo-siendo-el-rey-1988-hd-la-vida-del-cantautor-mexicano-jose- | Pero Sigo Siendo El Rey(1988)
+3260 | 1h20 | andrea-tonacci-bang-bang | Bang Bang (1971)
+3193 | 1h19 | LaSoldadera1967 | La Soldadera 1967
 [SERIES] 3094 | 1h31 | y-2-mate.is-santo-en-el-museo-de-cera-1963-w-6ww-fmsdon-8-720p-1642296719251 | Santo En El Museo De Cera ( 1963)
 3056 | 1h36 | los-hermanos-del-hierro-1961 | Los Hermanos Del Hierro ( 1961) ENG SUB
-2898 | 1h29 | ElEscapulario1968 | El Escapulario ( 1968)
-2881 | 42m | formula_202006 | La Formula Secreta
+2908 | 1h29 | ElEscapulario1968 | El Escapulario ( 1968)
+2883 | 42m | formula_202006 | La Formula Secreta
 2756 | 1h31 | turma-da-monica-vhsrip | A Princesa e o Robô (VHS-Rip)
-2733 | 1h14 | ElPrisionero13 | El prisionero 13 - censurada
+2740 | 1h14 | ElPrisionero13 | El prisionero 13 - censurada
+[LONG] 2734 | 7h35 | donkeykongdubladoptbr | Donkey Kong Country - Episódios Dublados - Português Brasil
 [SERIES,LONG] 2726 | 18h24 | vulnerables-1999-1080p | Vulnerables (1999) [1080p]
-[LONG] 2705 | 7h35 | donkeykongdubladoptbr | Donkey Kong Country - Episódios Dublados - Português Brasil
 [SERIES] 2623 | 1h27 | y-2-mate.is-comando-marino-1990-p-7ph-sn-5-za-k-8-720p-1642223365215 | Comando Marino ( 1990 )
 2584 | 47m | sabado-gigante-soccer-gals-2002 | Sábado Gigante - Don Francisco
 2556 | 1h31 | matine-jaime-humberto-hermosillo-1977 | Matinée (1977)
+2544 | 1h43 | llamenme-mike | Llámenme Mike
+[SERIES] 2539 | 1h11 | y-2-mate.is-santo-contra-el-cerebro-del-mal-1958-nzxv-10-xznpw-720p-1642274471939 | Santo Contra El Cerebro Del Mal ( 1958)
 [SERIES] 2456 | 2h13 | supermariocinekids | Super Mario Bros. Vol. 2 - DVD Cine Kids (Episódios de Super Mario World e Capitão N)
-[LONG] 2439 | 9h05 | el-chapulin-colorado-1976 | El Chapulin Colorado 1976
+[LONG] 2445 | 9h05 | el-chapulin-colorado-1976 | El Chapulin Colorado 1976
+[LONG] 2443 | 57h04 | TVnoES2008 | Televisão brasileira no Espírito Santo: gravações de 2008
 2397 | 2h18 | supermario3bks | Super Mario Bros. 3 - Episódios Dublagem BKS - Português Brasil
+2349 | 55m | Tepeyac1917_220 | Tepeyac (1917)
+2344 | 1h22 | 23-santo-and-blue-demon-vs-the-monsters-1969 | Santo and Blue Demon vs the Monsters (1969) English subtitles
 2333 | 1h23 | tragedia-en-waco-texas-ano-1993-jorge-reynoso-jorge-ortin-ana-luisa-peluffo-polo-ortin. | Tragedia En Waco, Texas(1993)
-2321 | 1h22 | 23-santo-and-blue-demon-vs-the-monsters-1969 | Santo and Blue Demon vs the Monsters (1969) English subtitles
 2314 | 1h29 | lauro-punales-1966-widescreen-version | Lauro Puñales ( 1969) WIDESCREEN VERSION
-[SERIES] 2312 | 1h11 | y-2-mate.is-santo-contra-el-cerebro-del-mal-1958-nzxv-10-xznpw-720p-1642274471939 | Santo Contra El Cerebro Del Mal ( 1958)
-[LONG] 2285 | 57h04 | TVnoES2008 | Televisão brasileira no Espírito Santo: gravações de 2008
-[LONG] 2260 | 5h22 | donkeykongdvdbr | Donkey Kong Country - A Série Animada - Coleção de 8 DVDs
-2259 | 55m | Tepeyac1917_220 | Tepeyac (1917)
-2249 | 9m | Detritos | Detritos (Brasil, 1995, Petter Baiestorf)
-[LONG] 2248 | 6h43 | chaves-episodios-em-vhs | Chaves - Episódios Em VHS
-2242 | 1h24 | PanchoVillaYLaValentina1958 | Pancho Villa Y La Valentina 1958
+2269 | 9m | Detritos | Detritos (Brasil, 1995, Petter Baiestorf)
+2252 | 1h24 | PanchoVillaYLaValentina1958 | Pancho Villa Y La Valentina 1958
+[LONG] 2252 | 6h43 | chaves-episodios-em-vhs | Chaves - Episódios Em VHS
+[LONG] 2204 | 5h22 | donkeykongdvdbr | Donkey Kong Country - A Série Animada - Coleção de 8 DVDs
 2151 | 34m | o-doce-avanco-da-faca_202602 | O Doce Avanço Da Faca (Brasil, 2010, Petter Baiestorf)
 [SERIES] 2107 | 1h41 | y-2-mate.is-bromas-s.-a.-1967-bopav-ajslfw-720p-1641879199146-1 | Bromas S. A. ( 1967 )
 2091 | 1h48 | las-carinosas-1979 | Las Cariñosas (1979)
 [LONG] 2043 | 6h03 | mtv-a-to-z-part3 | Music Videos (A to Z) from MTV Brasil - part 3
-2028 | 1h24 | el-esqueleto-de-la-senora-morales-1959 | El Esqueleto De La Señora Morales 1959
-1916 | 51m | 20140719-2150-tvi-o-beijo-do-escorpiao-ep-133 | TVI O Beijo Do Escorpião Ep 133
+2033 | 1h24 | el-esqueleto-de-la-senora-morales-1959 | El Esqueleto De La Señora Morales 1959
+1919 | 51m | 20140719-2150-tvi-o-beijo-do-escorpiao-ep-133 | TVI O Beijo Do Escorpião Ep 133
 1858 | 1h28 | de.espaldas.a.la.puerta.-1959 | De espaldas a la puerta / Back to the Door (1959)
-1795 | 1h29 | 07-santo-vs-the-vampire-women-1962 | Santo vs the Vampire Women (1962) English subtitles
+1807 | 1h29 | 07-santo-vs-the-vampire-women-1962 | Santo vs the Vampire Women (1962) English subtitles
 1758 | 23m | oso-agente-especial | Special Agent Oso ep. 20 (Latin spanish, TV Rip)
-[SERIES] 1737 | 7m | 7_20200909 | Warner Bros 1951x 07 [ Bugs] Un Conejo Luchador (... AT+ ESP+ ENG][ DVDRip By Liosha Dsigu
-1728 | 45m | 1990-war-interview-on-mexican-tv-show | 1990 WAR Interview On Mexican TV Show
+[SERIES] 1739 | 7m | 7_20200909 | Warner Bros 1951x 07 [ Bugs] Un Conejo Luchador (... AT+ ESP+ ENG][ DVDRip By Liosha Dsigu
+1736 | 45m | 1990-war-interview-on-mexican-tv-show | 1990 WAR Interview On Mexican TV Show
+1732 | 1h18 | 19-santo-in-the-treasure-of-montezuma-1967 | Santo In 'The Treasure Of Montezuma' (1967) English subtitles
+1692 | 1h54 | canoa-1976 | Canoa (1976)
 1690 | 2h03 | mtv-brasil-music-videos-night-1992 | MTV Brasil - prime time music videos (1992)
-1687 | 1h54 | canoa-1976 | Canoa (1976)
-1670 | 1h18 | 19-santo-in-the-treasure-of-montezuma-1967 | Santo In 'The Treasure Of Montezuma' (1967) English subtitles
 1670 | 1h55 | perro-callejero-2 | Perro Callejero 2
 1664 | 26m | noticiero-telemundo-11-27-09 | Noticiero Telemundo (November 27, 2009)
 1656 | 1h26 | los-bravos-de-guerrero-2 | Los Bravos De Guerrero ( 2006)
 1651 | 1h28 | ninos-y-criminales-canela-tv | Niños Y Criminales(2001)
 [LONG] 1649 | 5h50 | nl-0001-v-ia-copy | Laberintos de pasión, Univision, Oct-Dec 2000
-[LONG] 1620 | 6h10 | 2006.10.10-kdtv-yo-amo-a-juan-querendon-amar-sin-limites-pasion-amor-christina-h | 2006.10.10 - KDTV - Yo amo a Juan Querendón, Amar sin límites, Pasion, Amor, Christina Hoy
-[SERIES] 1577 | 1h30 | a.-faca.e.o.-rio.-1972.-dvdrip.-avc-na-moral | A. Faca.e.o. Rio. 1972. DVDRip. AVC Na Moral
-[SERIES,LONG] 1559 | 8h12 | el-chavo-animado-temporada-4-completa-dvd | El Chavo Animado - Temporada 4 Completa (DVD 2012)
-1552 | 1h38 | Reportaje1953 | Reportaje 1953
+[LONG] 1636 | 6h10 | 2006.10.10-kdtv-yo-amo-a-juan-querendon-amar-sin-limites-pasion-amor-christina-h | 2006.10.10 - KDTV - Yo amo a Juan Querendón, Amar sin límites, Pasion, Amor, Christina Hoy
+[SERIES] 1599 | 1h30 | a.-faca.e.o.-rio.-1972.-dvdrip.-avc-na-moral | A. Faca.e.o. Rio. 1972. DVDRip. AVC Na Moral
+1566 | 1h38 | Reportaje1953 | Reportaje 1953
+[LONG] 1563 | 28h17 | mil-mascaras-collected-filmography | Mil Máscaras (Complete Filmography)
+1560 | 1h54 | espaldas-mojadas-1955-english-hard-sub | Espaldas Mojadas 1955 ENGLISH HARD SUB
 1549 | 1h43 | las-ficheras-bellas-de-noche-2_202507 | Bellas de Noche 2 "Las Ficheras" (1979) – Archivo Cultural Tigrepop
-1528 | 1h54 | espaldas-mojadas-1955-english-hard-sub | Espaldas Mojadas 1955 ENGLISH HARD SUB
-1486 | 1h20 | 03-santo-vs-the-zombies-1961 | Santo vs the Zombies (1961) English subtitles
+1500 | 1h20 | 03-santo-vs-the-zombies-1961 | Santo vs the Zombies (1961) English subtitles
+[SERIES,LONG] 1496 | 8h12 | el-chavo-animado-temporada-4-completa-dvd | El Chavo Animado - Temporada 4 Completa (DVD 2012)
 1479 | 1h35 | la-risa-sin-calzones | La Risa Sin Calzones
 1448 | 28m | mtv-brasil-disk-mtv-com-sarah-10-to-5-08-08-2001 | MTV Brasil - Disk MTV Com Sarah # 10 to # 5 (08-08-2001)
 1440 | 1h25 | paixa-oe-sombras-brasil-1977-vhs | PAIXÃO E SOMBRAS ( Brasil, 1977) VHS
 1424 | 26m | vegetais-vizinho-primeira-dub | Os Vegetais - Você É Meu Vizinho? (Primeira Dublagem Audio News)
-[LONG] 1407 | 15h21 | 5filmesnaTV-T-160 | Sessão das Dez, Concertos Internacionais, Terça Nobre, O Ônus da Prova (fita VHS, ano desc
-[LONG] 1360 | 28h17 | mil-mascaras-collected-filmography | Mil Máscaras (Complete Filmography)
-1355 | 1h17 | blue-demon-poder-satanico | Blue Demon Vs. El Poder Satánico
-[JUNK] 1353 | 15m | capture-a-4705 | Univision commercials, 12/22/2000 part 1
+[LONG] 1414 | 15h21 | 5filmesnaTV-T-160 | Sessão das Dez, Concertos Internacionais, Terça Nobre, O Ônus da Prova (fita VHS, ano desc
+1361 | 1h17 | blue-demon-poder-satanico | Blue Demon Vs. El Poder Satánico
+1346 | 1h17 | 11-blue-demon-vs-satanic-power-1964 | Blue Demon vs Satanic Power (1964) English subtitles
 [SERIES] 1325 | 1h29 | yako-cazador-de-malditos-1986-1080p | Yako, Cazador De Malditos ( 1986)
-1320 | 1h17 | 11-blue-demon-vs-satanic-power-1964 | Blue Demon vs Satanic Power (1964) English subtitles
 [LONG] 1307 | 5h14 | ursinhosvoadoresdubladocompleto | Ursinhos Voadores - Completo - Dublado em PTBR
 [LONG] 1295 | 6h07 | maximum-risk-1996-and-1998-telemundo-and-rcn | Maximum Risk (1996) and 1998 Telemundo and RCN
-1274 | 2h49 | ISTOERumoaoPenta | Vídeo-coleção ISTOÉ Rumo ao Penta: o Brasil em Todas as Copas (VHS, incompleto)
-1272 | 1h22 | 20-santo-in-the-treasure-of-dracula-1968 | Santo in 'The Treasure Of Dracula' (1968) English subtitles
-[JUNK] 1272 | 16m | capture-a-4706 | Univision commercials, 12/22/2000 part 2
-1267 | 1h28 | 28-santo-in-the-revenge-of-the-vampire-women-1970 | Santo in 'The Revenge Of The Vampire Women' (1970) English subtitles
-[SERIES] 1241 | 1h28 | 02-hilda-2014-480p | Hilda (2014)
-[SERIES] 1217 | 2h44 | acustico-MTV-titas-volume2 | Acústico MTV Titãs + Making Of e Volume 2
-1208 | 1h37 | cazador-de-tiburones-hd | Cazador De Tiburones(1979) HD
-1179 | 42m | EnigmasDeNuestraHistoriaElSantoGrial | Enigmas De Nuestra Historia El Santo Grial
-1150 | 1h19 | 24-santo-and-blue-demon-in-the-world-of-the-dead-1969 | Santo and Blue Demon in 'The World of the Dead' (1969) English subtitles
-1140 | 9m | detritos_202602 | Debris (Brasil, 1995, Petter Baiestorf)
-1137 | 1h20 | 09-santo-vs-the-strangler-1963 | Santo vs the Strangler (1963) English subtitles
-[LONG] 1124 | 19h17 | TVnoES2007 | Televisão brasileira no Espírito Santo: gravações de 2007
-1122 | 38m | TheLegendOfElSanto | The Incredibly Strange Film Show - The Legend Of El Santo
-1115 | 1h53 | VHSTEATRINHOTM-CUSPE | VHS | Um Doente, Sua Irmã e o Grande Campeonato de Cuspe à Distância (Coleção Teatrinho)
-[LONG] 1101 | 6h50 | doutorjivagosupercine15-01-1992 | Supercine: Doutor Jivago, 15/01/1992 (fita VHS)
-1100 | 1h20 | kermesse_202108 | Kermesse (1959)
-1097 | 1h28 | cured-of-fears-1991 | Curados de espantos / Cured of Fears (1991)
-[LONG] 1096 | 10h11 | el-chapulin-colorado-1973_202412 | El Chapulin Colorado 1973
-1094 | 1h21 | 18-santo-in-operation-67-1966 | Santo In 'Operation 67' (1966) English subtitles
-1091 | 1h19 | capitaondubladoptbr | Capitão N - Episódios Dublados - Português Brasil
-[LONG] 1080 | 4h59 | hitn-and-telemundo-11-2005 | HITN And Telemundo (11-2005)
-1061 | 1h08 | rolie-polie-olie-la-gran-busqueda-de-los-bebes | Rolie Polie Olie: The Baby Bot Chase (Latin spanish, TV rip)
-1058 | 2h02 | telemundo-recording-1-20-2011 | Telemundo recording 1-20-2011
-1050 | 22m | 1974x-11-o-bandido-do-hospital | Chapolin - Episódio PERDIDO e LEGENDADO: O Bandido Do Hospital (1974)
-[SERIES,LONG] 1049 | 6h41 | 01-o-natal-do-charlie-brown-1080p-maga | Peanuts Especiais de TV (Dublagem MaGa)
-1034 | 1h00 | braziltheroadtogloryworldcup1994 | Brazil: The Road to Glory (Copa do Mundo de 1994, fita VHS paralela)
-1032 | 2h04 | monica-diga-sim-a-vida | Turma da Mônica - Especial Diga Sim À Vida (2004)
-1028 | 1h32 | 08-santo-in-the-wax-museum-1963 | Santo in the Wax Museum (1963) English subtitles
-1028 | 1h33 | first-blood-1982_202507 | First Blood 1982
-1022 | 1h16 | 12-santo-in-the-witches-attack-1964 | Santo in 'The Witches Attack' (1964) English subtitles
-1011 | 1h31 | 16-santo-vs-the-martian-invasion-1966 | Santo vs the Martian Invasion (1966) English subtitles
-991 | 1h17 | 27-santo-vs-the-terror-riders-1970 | Santo vs the Terror Riders (1970) English subtitles
-988 | 1h24 | LaMalquerida1949 | La Malquerida 1949
-984 | 1h27 | o-feitico-das-gemeas-vhsrip-sbt-cinema-em-casa-semi-completo | O Feitiço das Gêmeas (1993) - VHSrip Cinema em Casa (SBT) semi-completo
-973 | 22m | el-chapulin-colorado-el-besito-de-las-buenas-noches-1979 | El Chapulín Colorado El Besito De Las Buenas Noches 1979
-[LONG] 965 | 4h07 | dinotopia-exibicao-original-sbt | Dinotopia (minisérie) | Dublagem SBT (versão completa)
-962 | 1h31 | mary-bloody-mary-1975 | Mary, Bloody Mary (1975)
-[LONG] 960 | 12h14 | TVnoES2005 | Televisão brasileira no Espírito Santo: gravações de 2005
-[LONG] 955 | 17h57 | pobre-pablo | Pobre Pablo
-[LONG] 909 | 5h17 | world-cup-finals-brazil-vs-italy-7-17-1994 | World Cup Finals Brazil Vs Italy (7-17-1994)
-908 | 1h21 | 10-santo-vs-the-ghost-of-the-strangler-1963 | Santo vs the Ghost of the Strangler (1963) English subtitles
-908 | 1h40 | bye-bye-brazil-1980-english-subtitles | Bye Bye Brazil (1980) English Subtitles
-[SERIES] 903 | 15m | 90stvshows_brazil_sbt | 90s TV Show Intro Collection: Brazil, SBT
-902 | 1h18 | 25-santo-vs-the-headhunters-1969 | Santo vs the Headhunters (1969) English subtitles
-900 | 1h28 | 17-santo-vs-the-villains-of-the-ring-1966 | Santo vs the Villains of the Ring (1966) English subtitles
-895 | 1h25 | AsiEraPanchoVilla1957 | Asi Era Pancho Villa 1957
-887 | 1h32 | CuandoVivaVillaEsLaMuerte1960 | Cuando Viva Villa Es La Muerte 1960
-878 | 1h22 | 15-santo-in-baron-brakola-1965 | Santo In 'Baron Brakola' (1965) English subtitles
-877 | 1h11 | 01-santo-vs-the-evil-brain-1958 | Santo vs the Evil Brain (1958) English subtitles
-874 | 1h11 | aoom_1970 | Aoom (1970)
-[SERIES] 867 | 49m | jacodoisdoisvolume2 | Jacó Dois-Dois - Volume 2 (VHS)
-[SERIES] 854 | 1h41 | mujeres-cabronas-480p-29fps-h-264-128kbit-aac | Mujeres Cabronas (2018)
-854 | 1h26 | super-xuxa-contra-baixo-astral_202307 | Super Xuxa Against the Down Mood (1988)
-853 | 12m | primitivismo-kanibaru-na-lama-da-tecnologia-catodica | Primitivismo Kanibaru na Lama da Tecnologia Catódica (Brasil, 2003, Petter Baiestorf)
-[LONG] 849 | 31h00 | TVnoES2004 | Televisão brasileira no Espírito Santo: gravações de 2004
-841 | 1h31 | terror-y-encajes-negros | Terror y Encajes Negros (1985)
-830 | 23m | aka-pablo-the-big-mouth-by-steven-kunes-episode-2-1984 | "a.k.a. Pablo" by Steven Kunes - Episode #2 (1984)
-827 | 1h29 | 1986-veneno-para-las-hadas | (1986) Veneno Para Las Hadas
-826 | 1h27 | gatofelixegitovhs | VHS | Gato Felix e o Tesouro do Egito (versão reproduzida da Kitty Home Video)
-812 | 22m | que-buceta-do-caralho-pobre-so-se-fode-2007 | Que Buceta do Caralho, Pobre Só Se Fode!!! (Brasil, 2007, Petter Baiestorf)
-792 | 1h24 | 05-santo-in-the-hotel-of-death-1961 | Santo in 'The Hotel Of Death' (1961) English subtitles
-792 | 25m | el-chapulin-colorado-un-chapulin-en-acapulco-1977 | El Chapulín Colorado Un Chapulín En Acapulco 1977
-[LONG] 789 | 3h59 | el-chavo-del-ocho-en-mega-chile-2004 | El Chavo Del Ocho en Mega (Chile; 2004)
-787 | 1h23 | jose-luis-borau-1975-poachers | Furtivos / Poachers (1975)
-778 | 1h31 | zombio_202603 | Zombio (Brasil, 1999, Petter Baiestorf)
-[LONG] 771 | 8h28 | TVnoES2000 | Televisão brasileira no Espírito Santo: gravações de 2000
-[SERIES] 765 | 1h32 | programado-para-morir-1989-1080p | Programado Para Morir (1989)
-762 | 1h40 | tartarugas-ninja-vhs-br | As Tartarugas Ninja (VHS) (PT-BR)
-758 | 2h22 | u2-pop-mart-tour-98 | U2 - Pop Mart Tour 98
+1293 | 1h28 | 28-santo-in-the-revenge-of-the-vampire-women-1970 | Santo in 'The Revenge Of The Vampire Women' (1970) English subtitles
+1283 | 2h49 | ISTOERumoaoPenta | Vídeo-coleção ISTOÉ Rumo ao Penta: o Brasil em Todas as Copas (VHS, incompleto)
+1281 | 1h22 | 20-santo-in-the-treasure-of-dracula-1968 | Santo in 'The Treasure Of Dracula' (1968) English subtitles

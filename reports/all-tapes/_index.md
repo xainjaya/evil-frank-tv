@@ -1,95 +1,95 @@
-# All tapes (41,441)
+# All tapes (37,743)
 
 One file per channel, most-watched first. Flags show what live TV skips.
 
-- 42 Action, Spy & Disaster Movies (action): 416 tapes, 1 flagged
-- 21 Adult & Primetime Animation (adultan): 403 tapes, 214 flagged
-- 121 Ancient & Medieval History (ancient): 457 tapes, 126 flagged
-- 50 Anime Network (anime): 458 tapes, 237 flagged
-- 59 Anime on TV: Dubs & Broadcasts (animecom): 179 tapes, 65 flagged
-- 53 Anime Movies & Ghibli (animemov): 570 tapes, 195 flagged
-- 41 Animated Features (animov): 459 tapes, 3 flagged
-- 156 Middle East & Africa TV (arab): 907 tapes, 44 flagged
-- 4 Adult Swim (as): 157 tapes, 91 flagged
-- 151 Australia, NZ, Canada & South Africa (aus): 522 tapes, 247 flagged
-- 150 BBC, ITV & Irish TV (bbc): 682 tapes, 485 flagged
-- 46 Biopics & True Stories (biopic): 195 tapes, 2 flagged
-- 12 Boomerang & Classic Cartoons (boom): 570 tapes, 232 flagged
-- 16 CBBC & CITV (cbbc): 457 tapes, 293 flagged
-- 3 Cartoon Network (cn): 570 tapes, 278 flagged
-- 65 Comedy & Variety (comedy): 640 tapes, 251 flagged
-- 39 Comedy & Teen Movies (comedymov): 294 tapes, 10 flagged
-- 48 Cult, Grindhouse & Midnight Movies (cultcin): 554 tapes, 14 flagged
-- 58 Dark & Seinen Anime (darkanime): 118 tapes, 39 flagged
-- 103 Discovery, NatGeo & Science (disc): 795 tapes, 155 flagged
-- 10 Disney Channel & Disney Classics (disney): 571 tapes, 258 flagged
-- 43 Documentary Films (docmov): 185 tapes, 2 flagged
-- 49 DVD Extras & Behind the Scenes (dvdx): 452 tapes, 17 flagged
+- 42 Action, Spy & Disaster Movies (action): 237 tapes, 0 flagged
+- 21 Adult & Primetime Animation (adultan): 399 tapes, 210 flagged
+- 121 Ancient & Medieval History (ancient): 391 tapes, 108 flagged
+- 50 Anime Network (anime): 457 tapes, 237 flagged
+- 59 Anime on TV: Dubs & Broadcasts (animecom): 180 tapes, 62 flagged
+- 53 Anime Movies & Ghibli (animemov): 572 tapes, 193 flagged
+- 41 Animated Features (animov): 348 tapes, 0 flagged
+- 156 Middle East & Africa TV (arab): 909 tapes, 27 flagged
+- 4 Adult Swim (as): 148 tapes, 81 flagged
+- 151 Australia, NZ, Canada & South Africa (aus): 341 tapes, 160 flagged
+- 150 BBC, ITV & Irish TV (bbc): 684 tapes, 485 flagged
+- 46 Biopics & True Stories (biopic): 117 tapes, 0 flagged
+- 12 Boomerang & Classic Cartoons (boom): 568 tapes, 215 flagged
+- 16 CBBC & CITV (cbbc): 457 tapes, 292 flagged
+- 3 Cartoon Network (cn): 572 tapes, 273 flagged
+- 65 Comedy & Variety (comedy): 492 tapes, 201 flagged
+- 39 Comedy & Teen Movies (comedymov): 284 tapes, 0 flagged
+- 48 Cult, Grindhouse & Midnight Movies (cultcin): 291 tapes, 0 flagged
+- 58 Dark & Seinen Anime (darkanime): 125 tapes, 40 flagged
+- 103 Discovery, NatGeo & Science (disc): 685 tapes, 114 flagged
+- 10 Disney Channel & Disney Classics (disney): 570 tapes, 258 flagged
+- 43 Documentary Films (docmov): 112 tapes, 0 flagged
+- 49 DVD Extras & Behind the Scenes (dvdx): 270 tapes, 0 flagged
 - 90 ESPN Classic & Sports (espnc): 303 tapes, 195 flagged
-- 24 European & Soviet Cartoons (eurotoon): 153 tapes, 53 flagged
-- 44 Family Movies (family): 459 tapes, 3 flagged
-- 54 Anime on VHS (fansub): 459 tapes, 299 flagged
-- 131 Food Network (food): 184 tapes, 30 flagged
-- 38 Foreign Movies (foreign): 795 tapes, 7 flagged
-- 155 European TV (fr): 390 tapes, 141 flagged
-- 140 Video Game Documentaries (gamedoc): 60 tapes, 18 flagged
-- 47 Crime, Thriller & Mystery Movies (gangster): 305 tapes, 3 flagged
-- 25 Garfield, Peanuts & Comic-Strip Toons (garf): 363 tapes, 140 flagged
-- 20 Hanna-Barbera & Scooby-Doo (hanna): 374 tapes, 134 flagged
-- 130 Home, Garden & Travel (hgtv): 429 tapes, 100 flagged
+- 24 European & Soviet Cartoons (eurotoon): 143 tapes, 45 flagged
+- 44 Family Movies (family): 458 tapes, 0 flagged
+- 54 Anime on VHS (fansub): 459 tapes, 298 flagged
+- 131 Food Network (food): 184 tapes, 29 flagged
+- 38 Foreign Movies (foreign): 613 tapes, 0 flagged
+- 155 European TV (fr): 216 tapes, 69 flagged
+- 140 Video Game Documentaries (gamedoc): 66 tapes, 19 flagged
+- 47 Crime, Thriller & Mystery Movies (gangster): 173 tapes, 0 flagged
+- 25 Garfield, Peanuts & Comic-Strip Toons (garf): 355 tapes, 132 flagged
+- 20 Hanna-Barbera & Scooby-Doo (hanna): 331 tapes, 96 flagged
+- 130 Home, Garden & Travel (hgtv): 427 tapes, 96 flagged
 - 104 History & Biography (hist): 301 tapes, 58 flagged
-- 32 Horror Movies (horror): 661 tapes, 9 flagged
-- hosts (hosts): 458 tapes, 60 flagged
-- 101 True Crime & Investigation (id): 303 tapes, 108 flagged
-- 152 Indian & Pakistani TV (india): 307 tapes, 109 flagged
-- 52 Japanese TV (jtv): 794 tapes, 219 flagged
-- 153 East & Southeast Asia TV (korea): 1134 tapes, 35 flagged
-- 34 Kung Fu Theater (kungfu): 456 tapes, 7 flagged
-- 154 Latin American TV (latam): 176 tapes, 62 flagged
-- 63 Late Night & Talk Shows (late): 790 tapes, 313 flagged
-- 19 Looney Tunes & Merrie Melodies (looney): 258 tapes, 81 flagged
-- 162 Lost Media (lost): 459 tapes, 105 flagged
-- 56 Mecha & Classic Anime (mecha): 210 tapes, 82 flagged
-- 60 Medical TV (med): 284 tapes, 59 flagged
-- 30 Modern Movies (modern): 453 tapes, 9 flagged
-- 31 Movies (mov): 907 tapes, 12 flagged
+- 32 Horror Movies (horror): 392 tapes, 0 flagged
+- hosts (hosts): 459 tapes, 61 flagged
+- 101 True Crime & Investigation (id): 222 tapes, 87 flagged
+- 152 Indian & Pakistani TV (india): 195 tapes, 71 flagged
+- 52 Japanese TV (jtv): 797 tapes, 196 flagged
+- 153 East & Southeast Asia TV (korea): 1134 tapes, 33 flagged
+- 34 Kung Fu Theater (kungfu): 456 tapes, 0 flagged
+- 154 Latin American TV (latam): 116 tapes, 45 flagged
+- 63 Late Night & Talk Shows (late): 635 tapes, 203 flagged
+- 19 Looney Tunes & Merrie Melodies (looney): 254 tapes, 78 flagged
+- 162 Lost Media (lost): 458 tapes, 98 flagged
+- 56 Mecha & Classic Anime (mecha): 205 tapes, 77 flagged
+- 60 Medical TV (med): 229 tapes, 44 flagged
+- 30 Modern Movies (modern): 452 tapes, 0 flagged
+- 31 Movies (mov): 905 tapes, 0 flagged
 - 80 MTV & Music TV (mtv): 302 tapes, 120 flagged
-- 18 The Muppets (muppet): 449 tapes, 167 flagged
-- 2 Nathan Fielder (nathan): 10 tapes, 0 flagged
-- 163 Local News & Public Access (news): 572 tapes, 85 flagged
-- 120 Newsreels, Cold War & Classroom Films (newsreel): 572 tapes, 36 flagged
-- 5 Nickelodeon (nick): 571 tapes, 298 flagged
-- 6 Nick Jr. (nickjr): 442 tapes, 311 flagged
-- 33 Film Noir (noir): 459 tapes, 5 flagged
-- 1 Nirvanna the Band the Show (ntbts): 28 tapes, 12 flagged
-- nye (nye): 120 tapes, 22 flagged
-- 15 PBS Kids & Kids VHS Vault (pbs): 684 tapes, 433 flagged
-- 17 Pokemon, Digimon & Monster Toons (pokemon): 567 tapes, 252 flagged
-- 64 Game Show Network (prize): 684 tapes, 137 flagged
-- 161 Random TV (rand): 683 tapes, 275 flagged
-- 160 Reality & Awards Shows (reality): 274 tapes, 89 flagged
-- 164 George's Retro Channel (retro): 569 tapes, 4 flagged
-- 45 Romance & Musicals (romance): 567 tapes, 15 flagged
-- 13 Saturday Morning Cartoons (sat): 797 tapes, 384 flagged
-- 100 Science TV (sci): 459 tapes, 194 flagged
-- 36 Sci-Fi, Fantasy & Creature Features (scifi): 185 tapes, 3 flagged
+- 18 The Muppets (muppet): 446 tapes, 165 flagged
+- 2 Nathan Fielder (nathan): 11 tapes, 0 flagged
+- 163 Local News & Public Access (news): 571 tapes, 81 flagged
+- 120 Newsreels, Cold War & Classroom Films (newsreel): 571 tapes, 32 flagged
+- 5 Nickelodeon (nick): 568 tapes, 288 flagged
+- 6 Nick Jr. (nickjr): 437 tapes, 304 flagged
+- 33 Film Noir (noir): 458 tapes, 0 flagged
+- 1 Nirvanna the Band the Show (ntbts): 29 tapes, 12 flagged
+- nye (nye): 116 tapes, 18 flagged
+- 15 PBS Kids & Kids VHS Vault (pbs): 684 tapes, 420 flagged
+- 17 Pokemon, Digimon & Monster Toons (pokemon): 537 tapes, 227 flagged
+- 64 Game Show Network (prize): 684 tapes, 134 flagged
+- 161 Random TV (rand): 684 tapes, 256 flagged
+- 160 Reality & Awards Shows (reality): 250 tapes, 79 flagged
+- 164 George's Retro Channel (retro): 572 tapes, 0 flagged
+- 45 Romance & Musicals (romance): 383 tapes, 0 flagged
+- 13 Saturday Morning Cartoons (sat): 618 tapes, 290 flagged
+- 100 Science TV (sci): 457 tapes, 159 flagged
+- 36 Sci-Fi, Fantasy & Creature Features (scifi): 183 tapes, 0 flagged
 - 8 Classic Sesame Street (sesame): 53 tapes, 10 flagged
-- 57 Magical Girl & Shojo (shojo): 105 tapes, 55 flagged
-- 55 Shonen Anime (shonen): 457 tapes, 121 flagged
-- 102 Paranormal & Sightings (sight): 529 tapes, 96 flagged
-- 37 Silent Film, Serials & Shorts (silent): 571 tapes, 45 flagged
-- 62 TV Land & Classic TV (sitcom): 1358 tapes, 351 flagged
-- 61 Soap Operas (soap): 456 tapes, 79 flagged
-- 105 NASA & Aviation (space): 567 tapes, 104 flagged
-- 7 SpongeBob SquarePants (sponge): 454 tapes, 266 flagged
-- 23 Stop-Motion & Claymation (stopmo): 458 tapes, 222 flagged
-- 51 Tokusatsu & Kaiju (tokusatsu): 570 tapes, 202 flagged
-- 11 Toonami (toonami): 155 tapes, 92 flagged
-- 22 80s Toy & Superhero Cartoons (toytoon): 460 tapes, 266 flagged
-- 14 Treehouse TV (treehouse): 287 tapes, 98 flagged
-- 9 Teletoon & YTV (tt): 166 tapes, 85 flagged
-- 40 War Movies (war): 459 tapes, 1 flagged
-- 110 War Footage (warfoot): 1011 tapes, 197 flagged
-- 35 Westerns (west): 682 tapes, 23 flagged
-- 70 The Christmas Channel (xmas): 681 tapes, 273 flagged
-- 71 Christmas Movies & Cartoons (xmov): 132 tapes, 57 flagged
+- 57 Magical Girl & Shojo (shojo): 104 tapes, 54 flagged
+- 55 Shonen Anime (shonen): 457 tapes, 119 flagged
+- 102 Paranormal & Sightings (sight): 522 tapes, 84 flagged
+- 37 Silent Film, Serials & Shorts (silent): 571 tapes, 0 flagged
+- 62 TV Land & Classic TV (sitcom): 1359 tapes, 362 flagged
+- 61 Soap Operas (soap): 458 tapes, 72 flagged
+- 105 NASA & Aviation (space): 565 tapes, 81 flagged
+- 7 SpongeBob SquarePants (sponge): 452 tapes, 241 flagged
+- 23 Stop-Motion & Claymation (stopmo): 456 tapes, 217 flagged
+- 51 Tokusatsu & Kaiju (tokusatsu): 570 tapes, 195 flagged
+- 11 Toonami (toonami): 136 tapes, 73 flagged
+- 22 80s Toy & Superhero Cartoons (toytoon): 455 tapes, 265 flagged
+- 14 Treehouse TV (treehouse): 282 tapes, 93 flagged
+- 9 Teletoon & YTV (tt): 168 tapes, 85 flagged
+- 40 War Movies (war): 457 tapes, 0 flagged
+- 110 War Footage (warfoot): 595 tapes, 123 flagged
+- 35 Westerns (west): 684 tapes, 0 flagged
+- 70 The Christmas Channel (xmas): 527 tapes, 204 flagged
+- 71 Christmas Movies & Cartoons (xmov): 164 tapes, 73 flagged

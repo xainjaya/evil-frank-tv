@@ -1,62 +1,68 @@
-# Ch 140 Video Game Documentaries (gamedoc): 60 tapes
+# Ch 140 Video Game Documentaries (gamedoc): 66 tapes
 # [flags] views | length | archive id | title
-[LONG] 10425 | 12h00 | StellaAt20 | Stella at 20 - An Atari 2600 Retrospective
-4425 | 41m | 20200616_20200616_0151_mamamax_aleph | "This Simulation Game is Linked to a Disturbing Cult." & "The Educational Kid's Game That 
-[LONG] 3448 | 4h00 | power-on-the-story-of-xbox | Power On: The Story Of Xbox
-1867 | 51m | Pure_Pwnage_Episode_9 | Pure Pwnage Episode 9 - The Story of Dave
+[LONG] 10498 | 12h00 | StellaAt20 | Stella at 20 - An Atari 2600 Retrospective
+4437 | 41m | 20200616_20200616_0151_mamamax_aleph | "This Simulation Game is Linked to a Disturbing Cult." & "The Educational Kid's Game That 
+[LONG] 3433 | 4h00 | power-on-the-story-of-xbox | Power On: The Story Of Xbox
+[LONG] 1910 | 7h36 | lets-a-go | The Nintendo Video Collection.
+1893 | 51m | Pure_Pwnage_Episode_9 | Pure Pwnage Episode 9 - The Story of Dave
 1786 | 29m | youtube-_UkonUttmSE | Sewerslvt: A Complete History Of Controversies
-[LONG] 1475 | 7h21 | garbage-retrospective-to-star-wars-the-original-trilogy-and-rogue-one-with-a-hint-of-rebels | Kilian Expierence Near Complete Archive
-1462 | 59m | the-history-of-pinball | The History Of Pinball
-1352 | 1h55 | io-la-conoscevo-bene-antonio-pietrangeli-1965-b-n-690p | IO LA CONOSCEVO BENE ( Antonio Pietrangeli, 1965 B N 690p)
-1256 | 54m | Pure_Pwnage_Episode_10 | Pure Pwnage Episode 10 - The Story of Dave
-[SERIES] 1254 | 47m | ME2-CE-DVD | Mass Effect 2 Collector's Edition Bonus Disc
-1241 | 31m | Consolevania-02x07-Idependants_Day | Consolevania S02 E07 "Independants Day"
-1184 | 15m | AdventuresOnLEGOIsland-BehindTheScenes | Behind The Scenes of "Adventures On LEGO Island"
+1688 | 33m | epic-mickey-bonus-disc | Epic Mickey Bonus Disc
+1526 | 21m | youtube-A3DudqwsRPw | What Happened to America Online? [LGR Tech Tales]
+1486 | 47m | the-making-of-metal-gear-solid-2-sons-of-liberty | The Making Of Metal Gear Solid 2 Sons Of Liberty
+[LONG] 1480 | 7h21 | garbage-retrospective-to-star-wars-the-original-trilogy-and-rogue-one-with-a-hint-of-rebels | Kilian Expierence Near Complete Archive
+1458 | 59m | the-history-of-pinball | The History Of Pinball
+[SERIES,LONG] 1413 | 5h52 | metal-gear-solid-4-limited-edition-bonus-bluray-disc | Metal Gear Solid 4 Limited Edition (Bonus Bluray Disc)
+1397 | 36m | youtube-1MVUfEw_SOU | Free Guy (2021) | Behind the Scenes + Deleted Scenes
+1370 | 20m | digital-pictures-epk | Digital Pictures - Behind The Scenes EPK
+1348 | 1h55 | io-la-conoscevo-bene-antonio-pietrangeli-1965-b-n-690p | IO LA CONOSCEVO BENE ( Antonio Pietrangeli, 1965 B N 690p)
+[SERIES] 1295 | 47m | ME2-CE-DVD | Mass Effect 2 Collector's Edition Bonus Disc
+1264 | 54m | Pure_Pwnage_Episode_10 | Pure Pwnage Episode 10 - The Story of Dave
+1243 | 31m | Consolevania-02x07-Idependants_Day | Consolevania S02 E07 "Independants Day"
+1186 | 15m | AdventuresOnLEGOIsland-BehindTheScenes | Behind The Scenes of "Adventures On LEGO Island"
 1111 | 21m | youtube-92nLzMC-_kc | Pieces of Lost Media That Will Be Lost Forever
-1086 | 51m | making-oni-3_202501 | MAKING OF ONIMUSHA 3
-1026 | 38m | ME1-CE-bonus-disc | Mass Effect 1: Limited Collector's Edition Bonus Disc
-1001 | 19m | bad_influence_se4ep5 | Bad Influence Season 4 Episode 5
-[SERIES] 996 | 41m | TecmoDeceptionDocumentary | History of TRAP GAME by Movie & Picture [DVD ISO + Artbook] (TECMO-4)
+1085 | 51m | making-oni-3_202501 | MAKING OF ONIMUSHA 3
+1035 | 38m | ME1-CE-bonus-disc | Mass Effect 1: Limited Collector's Edition Bonus Disc
+[SERIES] 1024 | 41m | TecmoDeceptionDocumentary | History of TRAP GAME by Movie & Picture [DVD ISO + Artbook] (TECMO-4)
+1005 | 19m | bad_influence_se4ep5 | Bad Influence Season 4 Episode 5
 966 | 59m | youtube-PLn044B7gQs | Documental: The Secret Life of Brian (2007) (Subtitulado)
-929 | 25m | bliptv-20131012-222324-5DG-TheBloodyRoarRetrospectiveBloodyRoar1486 | The Bloody Roar Retrospective: Bloody Roar 1
-860 | 41m | bliptv-20131012-014025-5DG-TheBloodyRoarRetrospectiveBloodyRoarTheFang781 | The Bloody Roar Retrospective: Bloody Roar: The Fang
-847 | 1h49 | la-provinciale-mario-soldati-1953-b-n-360p | LA PROVINCIALE ( Mario Soldati, 1953 B N 360p)
-739 | 1h09 | alien-swarm_202509 | Ben 10: Alien Swarm
-[SERIES] 738 | 1h40 | godofwarprimadvd | God of War - Prima Official Game Guide DVD
-[SERIES] 737 | 41m | oblivion-ce-bonus-disc | Elder Scrolls Oblivion Collector's Edition Bonus Materials DVD (fresh rip 06/24/2021)
+931 | 25m | bliptv-20131012-222324-5DG-TheBloodyRoarRetrospectiveBloodyRoar1486 | The Bloody Roar Retrospective: Bloody Roar 1
+861 | 41m | bliptv-20131012-014025-5DG-TheBloodyRoarRetrospectiveBloodyRoarTheFang781 | The Bloody Roar Retrospective: Bloody Roar: The Fang
+846 | 1h49 | la-provinciale-mario-soldati-1953-b-n-360p | LA PROVINCIALE ( Mario Soldati, 1953 B N 360p)
+795 | 1h09 | alien-swarm_202509 | Ben 10: Alien Swarm
+[SERIES] 741 | 1h40 | godofwarprimadvd | God of War - Prima Official Game Guide DVD
 736 | 19m | youtube-bJCo35gX7j0 | A Short History of Italian Horror
-722 | 24m | space-marine-2-art-and-making-of | Space Marine 2: Art and Making of
-718 | 1h00 | the-ultimate-five-nights-at-freddys-retrospective | The Ultimate Five Nights At Freddy's Retrospective
+[SERIES] 734 | 41m | oblivion-ce-bonus-disc | Elder Scrolls Oblivion Collector's Edition Bonus Materials DVD (fresh rip 06/24/2021)
+718 | 24m | space-marine-2-art-and-making-of | Space Marine 2: Art and Making of
+712 | 1h00 | the-ultimate-five-nights-at-freddys-retrospective | The Ultimate Five Nights At Freddy's Retrospective
 [SERIES] 633 | 1h39 | citta-dolente-mario-bonnard-1949-b-n-480p | CITTA' DOLENTE ( Mario Bonnard, 1949 B N 480p)
-582 | 58m | lego-harry-potter-1-4-bonus-disc | LEGO Harry Potter 1-4 Bonus Disc
+571 | 58m | lego-harry-potter-1-4-bonus-disc | LEGO Harry Potter 1-4 Bonus Disc
 551 | 2h16 | youtube-2sttTo5obkE | The COMPLETE History of Shin Megami Tensei: All 50+ Games!
 [SERIES] 536 | 57m | tvgamemuseumtaitold | TV Game Museum: History of Video Games Vol. 1 - Taito 1 & 2 (Laserdisc)
 [LONG] 531 | 21h11 | the-story-of-the-last-of-us-the-road-to-the-apocalypse | The Story Of The Last of Us: The Road to the Apocalypse
-529 | 22m | redump-id-51933 | PES 2008 - Pro Evolution Soccer - Behind the Scenes (Europe) (Disc 1)
-[LONG] 521 | 9h53 | RagnarRoxShow | RagnarRox
+525 | 22m | redump-id-51933 | PES 2008 - Pro Evolution Soccer - Behind the Scenes (Europe) (Disc 1)
+[LONG] 524 | 9h53 | RagnarRoxShow | RagnarRox
 506 | 16m | youtube-Pe-fs1COgr0 | Prototype USA 64DD UPDATE - The Adventure Continues!!
 482 | 1h28 | youtube-QKn9yiLVlMM | The History of Bethesda Game Studios
-[LONG] 476 | 6h00 | the-complete-history-of-the-super-mario-64-a-button-challenge | The Complete History of the Super Mario 64 A Button Challenge
-[SERIES] 463 | 16m | bonus-a-short-history-of-mirrors-in-video-games-1080p-60fps-h-264-128kbit-aac | [ BONUS] A Short History Of Mirrors In Video Games
-[SERIES,LONG] 453 | 3h40 | the-mostly-terrible-games-of-jurassic-park-a-retrospective-full-spoilers-720p-30 | The ( Mostly) Terrible Games Of Jurassic Park A Retrospective ( Full Spoilers)
+[LONG] 472 | 6h00 | the-complete-history-of-the-super-mario-64-a-button-challenge | The Complete History of the Super Mario 64 A Button Challenge
+[SERIES] 471 | 16m | bonus-a-short-history-of-mirrors-in-video-games-1080p-60fps-h-264-128kbit-aac | [ BONUS] A Short History Of Mirrors In Video Games
 453 | 16m | youtube-Sh-iWlXj91g | Why Need for Speed: Most Wanted Is Still Awesome Today
 447 | 31m | MetroidRetrospective | Metroid Retrospective
-442 | 54m | sonic-the-hedgehog-3-bts | Sonic the Hedgehog 3 (2024) | Behind the Scenes + Deleted Scenes
+[SERIES,LONG] 447 | 3h40 | the-mostly-terrible-games-of-jurassic-park-a-retrospective-full-spoilers-720p-30 | The ( Mostly) Terrible Games Of Jurassic Park A Retrospective ( Full Spoilers)
+435 | 54m | sonic-the-hedgehog-3-bts | Sonic the Hedgehog 3 (2024) | Behind the Scenes + Deleted Scenes
 420 | 16m | youtube-s2FMqsPnh5M | The Bizarre 1999 Commodore 64 Web.it Internet Computer
-412 | 27m | bliptv-20131012-103636-5DG-TheBloodyRoarRetrospectiveBloodyRoar2932 | The Bloody Roar Retrospective: Bloody Roar 2
-395 | 19m | lisa-frankenstein-bts | Lisa Frankenstein (2024) | Behind the Scenes + Deleted Scenes
+415 | 27m | bliptv-20131012-103636-5DG-TheBloodyRoarRetrospectiveBloodyRoar2932 | The Bloody Roar Retrospective: Bloody Roar 2
+388 | 19m | lisa-frankenstein-bts | Lisa Frankenstein (2024) | Behind the Scenes + Deleted Scenes
 386 | 15m | youtube-datb-dj_gKA | MORTAL KOMBAT (1995) | Behind the Scenes of Video Game based Movie
 364 | 38m | youtube-lCs8zQAdJrc | Uncharted (2022) | Behind the Scenes + Deleted Scenes
 [SERIES] 357 | 52m | zumba-fitness-2-bts-dvd | Zumba Fitness 2: Behind the Scenes Bonus DVD
-[SERIES] 351 | 52m | inside-project-8-dvd | Inside Project 8 the Video Game: Tony Hawk DVD Exclusive
 350 | 28m | youtube-UOE6528pwFc | The Story of Digital Extremes (Warframe Doc Part 1)
-349 | 43m | mario1989vhs | Mario | The Story of Mario Lemieux's Rise To Superstardom (1989)
+[SERIES] 349 | 52m | inside-project-8-dvd | Inside Project 8 the Video Game: Tony Hawk DVD Exclusive
+347 | 43m | mario1989vhs | Mario | The Story of Mario Lemieux's Rise To Superstardom (1989)
 344 | 1h09 | youtube-0Ai1bh-D3K8 | The Inside Story Of Recording Metal Gear Solid
-[LONG] 327 | 8h38 | cry-plays-obscure-indie-games | Cry Plays Obscure Indie Games
+[LONG] 334 | 8h38 | cry-plays-obscure-indie-games | Cry Plays Obscure Indie Games
 320 | 1h01 | youtube-4Ek91xtFoOU | Sega Mega Drive / Genesis Retrospective Extravaganza
-306 | 17m | history-of-games-2020-0g86gz8VUrY | John Aycock – The Other Imitation Game: Case Studies of Atari 2600 Code Reuse
-304 | 23m | the-making-of-severance-part-4 | The Making Of Severance Part 4
 304 | 1h02 | youtube-ejz5JUIjhjw | Do you remember Marble Blast? A "Series" Retrospective
+302 | 23m | the-making-of-severance-part-4 | The Making Of Severance Part 4
 300 | 34m | youtube-abmiv22Q7xA | Unreal Tournament 2004 20 Years Later: An LGR Retrospective
-[JUNK] 293 | 28m | the-crazy-story-of-the-super-mario-bros-movie-1993-failure | Secret Galaxy: The Crazy Story of the Super Mario Bros Movie (1993) Failure
-292 | 22m | s-2-e-1-the-problem-solverz-making-of-the-problem-solverz-video-game | S 2 E 1 The Problem Solverz Making Of The Problem Solverz Video Game
+299 | 17m | history-of-games-2020-0g86gz8VUrY | John Aycock – The Other Imitation Game: Case Studies of Atari 2600 Code Reuse
+290 | 22m | s-2-e-1-the-problem-solverz-making-of-the-problem-solverz-video-game | S 2 E 1 The Problem Solverz Making Of The Problem Solverz Video Game

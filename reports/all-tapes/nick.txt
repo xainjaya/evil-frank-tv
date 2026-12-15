@@ -1,570 +1,573 @@
-# Ch 5 Nickelodeon (nick): 568 tapes
+# Ch 5 Nickelodeon (nick): 571 tapes
 # [flags] views | length | archive id | title
 [LONG] 248708 | 5h19 | bluescluesvhscollection | Blue's Clues VHS Collection
 [SERIES,LONG] 138118 | 8h51 | mrmeatyallepisodesspecialspromosextra | Mr. Meaty - Full Series
-[SERIES,LONG] 133484 | 9h56 | secret-world-of-alex-mack | The Secret World Of Alex Mack full series
-[LONG] 128932 | 10h10 | SaluteYourShortsS01E01MichaelComesToCamp | Salute Your Shorts
+[LONG] 129167 | 10h10 | SaluteYourShortsS01E01MichaelComesToCamp | Salute Your Shorts
+[SERIES,LONG] 116546 | 9h56 | secret-world-of-alex-mack | The Secret World Of Alex Mack full series
 [LONG] 116498 | 9h42 | the-amanda-show | The Amanda Show
-[SERIES] 112127 | 57m | cafeblue2001vhs | Blue's Clues: Café Blue (2001 VHS)
-[SERIES] 107622 | 58m | itsjoetime2002vhs | Blue's Clues: It's Joe Time! (2002 VHS)
-[SERIES] 106978 | 55m | playtimewithperiwinkle2001vhs | Blue's Clues: Playtime With Periwinkle (2001 VHS)
+[SERIES] 112729 | 57m | cafeblue2001vhs | Blue's Clues: Café Blue (2001 VHS)
+[SERIES] 108131 | 58m | itsjoetime2002vhs | Blue's Clues: It's Joe Time! (2002 VHS)
+[SERIES] 107547 | 55m | playtimewithperiwinkle2001vhs | Blue's Clues: Playtime With Periwinkle (2001 VHS)
 [SERIES,LONG] 99062 | 10h09 | KaBlam_201709 | KaBlam! All episodes
-[SERIES,LONG] 98209 | 28h09 | 101-dalmatians-vhs-1992 | All Animated VHS and DVD Captures (For Priscilla the Struthio)
-[SERIES] 95545 | 57m | meetjoe2002vhs | Blue's Clues: Meet Joe! (2002 VHS)
+[SERIES,LONG] 98572 | 28h09 | 101-dalmatians-vhs-1992 | All Animated VHS and DVD Captures (For Priscilla the Struthio)
+[SERIES] 95612 | 57m | meetjoe2002vhs | Blue's Clues: Meet Joe! (2002 VHS)
 [LONG] 94934 | 11h24 | disc-8_20230612 | The First 100 Episodes
-[LONG] 74527 | 10h04 | hey-dude_202211 | Hey Dude
-[SERIES] 71422 | 55m | alphabetpower2005vhs | Blue's Room: Alphabet Power! (2005 VHS)
+[SERIES] 71691 | 55m | alphabetpower2005vhs | Blue's Room: Alphabet Power! (2005 VHS)
 [SERIES,LONG] 70644 | 9h42 | Unfabulous2004 | Unfabulous - Full Series/Song Videos
-[SERIES] 66724 | 55m | itshugday2005vhs | Blue's Room: It's Hug Day! (2005 VHS)
-[SERIES] 55866 | 1h15 | blues-clues-meet-joe-restoration | Blue's Clues - Meet Joe Restoration
-[SERIES] 53728 | 57m | blues-clues-all-kinds-of-signs-2001-canadian-vhs | Blue's Clues: All Kinds of Signs (2001 Canadian VHS)
-[LONG] 48686 | 13h35 | blues-clues-1 | Blue's Clues (UK Version!)
+[SERIES] 66909 | 55m | itshugday2005vhs | Blue's Room: It's Hug Day! (2005 VHS)
+[LONG] 60437 | 10h04 | hey-dude_202211 | Hey Dude
+[SERIES] 56298 | 1h15 | blues-clues-meet-joe-restoration | Blue's Clues - Meet Joe Restoration
+[SERIES] 54071 | 57m | blues-clues-all-kinds-of-signs-2001-canadian-vhs | Blue's Clues: All Kinds of Signs (2001 Canadian VHS)
+50318 | 54m | rhythm-and-blue | Blue's Clues: Rhythm And Blue (1999) VHS
+[LONG] 48476 | 13h35 | blues-clues-1 | Blue's Clues (UK Version!)
 [SERIES,LONG] 47931 | 5h57 | hnbt_invaderzim | Invader Zim complete series MKV + ISO
-[LONG] 47063 | 9h39 | season-2-episode-all-that-partial-series-proper | All That (partial series proper)
-46132 | 1h08 | sponge-bob-square-pants-sponge-bob-goes-prehistoric-2004-vhs | SpongeBob SquarePants: SpongeBob Goes Prehistoric 2004 VHS
-42996 | 55m | blues-clues-abcs-and-123s-vhs-1999 | Blue's Clues ABC's And 123's Vhs (1999)
-41057 | 2h56 | you-cut-20230722-181759195 | Nickelodeon Animals Friends (2009) VHS
-38331 | 39m | bcbirthdaydemo | Blue's Clues - Blue's Birthday RARE DEMO VHS
+[LONG] 46678 | 9h39 | season-2-episode-all-that-partial-series-proper | All That (partial series proper)
+45996 | 1h08 | sponge-bob-square-pants-sponge-bob-goes-prehistoric-2004-vhs | SpongeBob SquarePants: SpongeBob Goes Prehistoric 2004 VHS
+45533 | 55m | blues-clues-abcs-and-123s-vhs-1999 | Blue's Clues ABC's And 123's Vhs (1999)
+[LONG] 43064 | 9h02 | double-dare-1988_202011 | Nickelodeon's Double Dare - 1988 (Complete)
+43064 | 2h56 | you-cut-20230722-181759195 | Nickelodeon Animals Friends (2009) VHS
+38420 | 39m | bcbirthdaydemo | Blue's Clues - Blue's Birthday RARE DEMO VHS
 [SERIES,LONG] 37845 | 6h09 | nickelodeonsummerbeachhouse2002spongebobpremiere | Sold as Blank VHS: Nickelodeon Summer Beach House 2002 SpongeBob SquarePants
-36646 | 54m | blues-clues-arts-and-crafts-vhs-1998 | Blue's Clues Arts And Crafts vhs (1998)
-36341 | 2h44 | nogginrec-2hr-acryl | Tape #5 VHSRip
-35628 | 42m | blues-birthday | Blue's Clues: Blue's Birthday (1998) VHS
-[LONG] 34927 | 9h02 | double-dare-1988_202011 | Nickelodeon's Double Dare - 1988 (Complete)
-34903 | 54m | rhythm-and-blue | Blue's Clues: Rhythm And Blue (1999) VHS
-34379 | 54m | blues-clues-story-time-vhs-1998 | Blue's Clues Story Time vhs (1998)
-[LONG] 32126 | 13h46 | robot-wars-1998-2018 | Robot Wars - Complete UK & International Series (1998 - 2004, 16 - 18)
+37271 | 54m | blues-clues-arts-and-crafts-vhs-1998 | Blue's Clues Arts And Crafts vhs (1998)
+36540 | 2h44 | nogginrec-2hr-acryl | Tape #5 VHSRip
+35910 | 42m | blues-birthday | Blue's Clues: Blue's Birthday (1998) VHS
+34877 | 54m | blues-clues-story-time-vhs-1998 | Blue's Clues Story Time vhs (1998)
+[LONG] 31027 | 13h46 | robot-wars-1998-2018 | Robot Wars - Complete UK & International Series (1998 - 2004, 16 - 18)
+30889 | 58m | blues-clues-blues-discoveries-vhs-1999 | Blue's Clues Blue's Discoveries Vhs (1999)
+30529 | 1h00 | blues-clues-stop-look-and-listen-vhs-2000 | Blue's Clues Stop, Look And Listen! Vhs (2000)
 [SERIES,LONG] 30348 | 10h09 | kablam-complete-series-markmarek-mowillems-viacomcbs_paramountplus | KaBlam! (COMPLETE SERIES + ACTION LEAGUE NOW! THE SERIES [COMPLETE] + SPECIALS
 [SERIES] 30197 | 41m | the-classics_202205 | The Ren and Stimpy Show Volume 1: The Classics (1993 VHS)
-30034 | 1h00 | blues-clues-stop-look-and-listen-vhs-2000 | Blue's Clues Stop, Look And Listen! Vhs (2000)
-29788 | 1h07 | sponge-bob-square-pants-anchors-away-2003-vhs-full | SpongeBob SquarePants Anchors Away 2003 VHS
-[SERIES] 29774 | 58m | oswaldonthego2004vhs | Oswald: On-The-Go Oswald (2004 VHS)
-28295 | 1h06 | cat-dog-together-forever-1999-vhs-full | CatDog Together Forever 1999 VHS
+[SERIES] 30159 | 58m | oswaldonthego2004vhs | Oswald: On-The-Go Oswald (2004 VHS)
+29886 | 1h07 | sponge-bob-square-pants-anchors-away-2003-vhs-full | SpongeBob SquarePants Anchors Away 2003 VHS
+28206 | 1h06 | cat-dog-together-forever-1999-vhs-full | CatDog Together Forever 1999 VHS
 [SERIES,LONG] 28078 | 11h24 | the_adventures_of_pete_and_pete | The Adventures of Pete & Pete (1989) [Complete Series + Extras]
 [SERIES,LONG] 27974 | 10h05 | space-cases-1996-complete-series-vhs | Space Cases (1996) Complete Series [VHS]
-27956 | 58m | blues-clues-blues-discoveries-vhs-1999 | Blue's Clues Blue's Discoveries Vhs (1999)
-26455 | 2h37 | you-cut-20230803-191318905 | Nickelodeon Food With Friends VHS (2011)
-[LONG] 26375 | 6h08 | 2025-07-22-17-56-27-1 | Nick GaS WOC VHS Recording (September 14, 2006)
-26222 | 2h00 | Spongebob2003Tape | Spongebob 2003 Tape
-[SERIES] 25799 | 59m | oswaldbestbuddiesvhs | Oswald: Best Buddies (2003 VHS)
+27371 | 2h37 | you-cut-20230803-191318905 | Nickelodeon Food With Friends VHS (2011)
+26254 | 2h00 | Spongebob2003Tape | Spongebob 2003 Tape
+[SERIES] 26102 | 59m | oswaldbestbuddiesvhs | Oswald: Best Buddies (2003 VHS)
 [LONG] 25251 | 8h23 | SmokesVHSTape920 | Tape #920: WCCO-TV; Discovery Channel; Nick. Jr (Nov. 30, 2006; Oct. 2005)
-24303 | 1h51 | snick-10-02-93 | Nickelodeon SNICK FULL Block 10/02/1993 W/O/C
-[SERIES,LONG] 22888 | 4h37 | fullvhstape6-wamwninpbsnickjr.hbofamilytoondisneyanddisneychannel2004 | Full VHS Tape #6 - WAM!, WNIN (PBS), Nick Jr. HBO Family, Toon Disney, Disney Channel (200
-[SERIES] 22719 | 1h52 | you-cut-20230324-201754743 | VHS Tape: Nickelodeon Playdate: August 11, 2010 [Volume 2]
+24526 | 2h03 | renstimpy94 | Ren and Stimpy Nickelodeon 1994 (VHS Backup) (HQ ISO File Rerip Test)
+[LONG] 23091 | 6h08 | 2025-07-22-17-56-27-1 | Nick GaS WOC VHS Recording (September 14, 2006)
+[SERIES,LONG] 22857 | 4h37 | fullvhstape6-wamwninpbsnickjr.hbofamilytoondisneyanddisneychannel2004 | Full VHS Tape #6 - WAM!, WNIN (PBS), Nick Jr. HBO Family, Toon Disney, Disney Channel (200
+[SERIES] 22672 | 1h52 | you-cut-20230324-201754743 | VHS Tape: Nickelodeon Playdate: August 11, 2010 [Volume 2]
 20681 | 11m | BluesBirthdayVHSFootage | Blue's Birthday VHS Footage
 [SERIES,LONG] 20548 | 9h53 | romeoalmostcompleteseriesnickelodeon | Romeo! (Almost Complete Series, Nickelodeon)
-19614 | 56m | Tape4NICKTOONSANDBOOMERANG20102014 | Tape 4- NICKTOONS AND BOOMERANG (2010; 2014) (The Mighty B!, Chowder)
+19699 | 56m | Tape4NICKTOONSANDBOOMERANG20102014 | Tape 4- NICKTOONS AND BOOMERANG (2010; 2014) (The Mighty B!, Chowder)
 19388 | 1h06 | sponge-bob-square-pants-sponge-guard-on-duty-2004-vhs-full | SpongeBob SquarePants SpongeGuard On Duty 2004 VHS
 [LONG] 18728 | 3h29 | Tape11RENSTIMPYTAPETheSplatMTV20152016 | Tape 11- REN & STIMPY TAPE (The Splat-MTV) (2015-2016)
-18575 | 1h43 | NickNewsSpecialEdition4VHSTapesCollection | Nick News Special Edition (1992-1995) 4 VHS Tapes
-18146 | 1h00 | nickelodeon-mega-music-fest-2010 | Nickelodeon Mega Music Fest 2010
-[SERIES,LONG] 18063 | 10h07 | kablam1996 | KaBlam! - Full Series (PMTP WEB-DL)
+18055 | 1h00 | nickelodeon-mega-music-fest-2010 | Nickelodeon Mega Music Fest 2010
+[SERIES,LONG] 18003 | 10h07 | kablam1996 | KaBlam! - Full Series (PMTP WEB-DL)
+[LONG] 17972 | 9h59 | doubledare-1987 | Nickelodeon's Double Dare 1987
 [LONG] 17751 | 6h08 | 2025-06-19-19-22-27-1 | Nick Jr/Nick on CBS/Noggin VHS Recording (Fall 2003)
-[LONG] 17284 | 23h48 | blue-s-clues-vhs-collection | Blue's Clues VHS Collection (1998-2006)
 17229 | 2h09 | 7h-9-fir-1y-066pr-9n-15-2014-2018-tape | VHS Tape: 7h9 F@ir1y 066p@r9n15 (2014/2018)
-[SERIES,LONG] 16862 | 8h29 | noozles-complete | Noozles (Complete Series)
-16714 | 1h06 | rockosmodernlove1998vhs | Rocko's Modern Love ( 1998) VHS
+[LONG] 17074 | 23h48 | blue-s-clues-vhs-collection | Blue's Clues VHS Collection (1998-2006)
+[SERIES,LONG] 16816 | 8h29 | noozles-complete | Noozles (Complete Series)
+16626 | 1h06 | rockosmodernlove1998vhs | Rocko's Modern Love ( 1998) VHS
 15991 | 1h41 | part-04_202008 | Nickelodeon Shows 1993
 [LONG] 15965 | 3h05 | randomcartoons | Random! Cartoons (38/39 Episodes Complete)
 [LONG] 15888 | 6h07 | 2025-06-26-01-52-23-1 | Dora the Explorer/Blue's Clues VHS Recording (2003-2004)
-[LONG] 15557 | 6h09 | 2025-06-29-16-50-05-1 | Nickelodeon/Nick Jr/Noggin VHS Recording (Spring/Fall 2003)
-[LONG] 15383 | 3h15 | nicktoons-network-1 | Nicktoons Network (2007) (WOC)
-[LONG] 15298 | 6h07 | 2025-06-10-11-06-01-1 | 2003/2004/2005 Nick Jr. VHS (Dora the Explorer, Blue's Clues)
+[LONG] 15701 | 6h09 | 2025-06-29-16-50-05-1 | Nickelodeon/Nick Jr/Noggin VHS Recording (Spring/Fall 2003)
+[LONG] 15423 | 6h07 | 2025-06-10-11-06-01-1 | 2003/2004/2005 Nick Jr. VHS (Dora the Explorer, Blue's Clues)
 [SERIES,LONG] 15215 | 5h53 | 1993KidsTape | Blank VHS Tape: Muppet Babies & Nickelodeon (1993)
 [SERIES,LONG] 15177 | 45h24 | nautical-nonsense-and-sponge-buddies-03-12-02 | SpongeBob SquarePants DVD Collection (MP4 Files Only; UPDATED)
 15096 | 2h07 | SmokesVHSTape1139 | Tape #1139: KOMO-TV; Nickelodeon (Nov. 1, 2006 -- Dec. 2003; Nov. 12, 2006)
 14906 | 2h25 | 2024-04-18-17-54-36 | (Poor Quality) PBS Kids & Nickelodeon Tape
 14826 | 32m | KidsongsVerySillySongs1991VHS | Kidsongs: Very Silly Songs [from my 1991 VHS]
 [LONG] 14669 | 5h18 | nov2001nicktape | Nickelodeon - Nov 2001 Butt-Ugly Martians/Invader Zim mixtape
-14607 | 35m | binyahs-surprise | Gullah Gullah Island - Binyah’s Surprise VHS
-14124 | 38m | blues-clues-s-209-blues-birthday-the-george-lucas-ified-special-edition | Blue's Clues - S209 Blue's Birthday (The George Lucas-ified Special Edition)
+14651 | 35m | binyahs-surprise | Gullah Gullah Island - Binyah’s Surprise VHS
+14308 | 38m | blues-clues-s-209-blues-birthday-the-george-lucas-ified-special-edition | Blue's Clues - S209 Blue's Birthday (The George Lucas-ified Special Edition)
+14035 | 1h51 | snick-10-02-93 | Nickelodeon SNICK FULL Block 10/02/1993 W/O/C
 [LONG] 13819 | 6h07 | 2025-06-30-16-10-44-1 | Dora the Explorer/Little Bill VHS Recording (2002, Nick Jr)
+[LONG] 13573 | 6h16 | video-ts_20260526_2347 | Nickelodeon WOC VHS Recording (1987) Disc 1 of 2
 13540 | 2h00 | 20170403142618 | '90s Are All That's SNICK-iversary (Full 2 Hour Broadcast)
-[LONG] 13459 | 8h49 | dragon-ball-z-kai-01-cut-c-w_202103 | Dragon Ball Z Kai (Nicktoons Version) (Part 2)
-[LONG] 13090 | 11h50 | YCDTOTV1979-90 | You Can't Do That on Television (1979-1990)
-[LONG] 12579 | 6h10 | vhsplayhouse-disneynicknickjr | early 2000s vhs playhouse disney/nick/nickjr/etc
+[LONG] 13475 | 8h49 | dragon-ball-z-kai-01-cut-c-w_202103 | Dragon Ball Z Kai (Nicktoons Version) (Part 2)
+[LONG] 12968 | 11h50 | YCDTOTV1979-90 | You Can't Do That on Television (1979-1990)
+[LONG] 12726 | 3h15 | nicktoons-network-1 | Nicktoons Network (2007) (WOC)
+[LONG] 12534 | 6h10 | vhsplayhouse-disneynicknickjr | early 2000s vhs playhouse disney/nick/nickjr/etc
+12481 | 2h04 | spongebob-tape-october-25-2003 | Nickelodeon WOC VHS Recording (October 25, 2003)
 12427 | 1h59 | MuppetBabiesNickVHS-Aug1995 | Muppet Babies Nickelodeon VHS Tape (August 1995)
-12108 | 1h57 | snick03121994 | Nickelodeon SNICK 03/05/1994
+[SERIES,LONG] 12250 | 6h21 | vts-01-1_20260323 | Nickelodeon WOC VHS Recording (August 30, 2004)
+12052 | 1h57 | snick03121994 | Nickelodeon SNICK 03/05/1994
 [LONG] 12031 | 3h28 | youtube-QUgPrhArLvo | 3 and a half Hours of Nick Jr./Nickelodeon - December 1990
-[SERIES,LONG] 12015 | 6h21 | vts-01-1_20260323 | Nickelodeon WOC VHS Recording (August 30, 2004)
+[SERIES] 11907 | 35m | ren-and-stimpy-vol2-1993-vhs | Ren And Stimpy Vol.2 [1993 VHS]
 11874 | 51m | nickelodeon-frightfest-1994-vhs_202206 | Nickelodeon Frightfest 1994 VHS
-[SERIES] 11778 | 35m | ren-and-stimpy-vol2-1993-vhs | Ren And Stimpy Vol.2 [1993 VHS]
-[SERIES] 11676 | 53m | lazytown2006vhs | LazyTown: Robbie's Greatest Misses (2006 VHS)
-[LONG] 11606 | 9h59 | doubledare-1987 | Nickelodeon's Double Dare 1987
+[SERIES] 11835 | 53m | lazytown2006vhs | LazyTown: Robbie's Greatest Misses (2006 VHS)
 [SERIES] 11550 | 1h11 | nickstravaganza-2-2003-vhs | Nickstravaganza! 2 (2003 VHS)
-11435 | 1h41 | big-blue-and-just-for-you | Big, Blue And Just For You
+11518 | 1h51 | nickelodeon-afternoon-friday-may-26th-1995 | Nickelodeon Afternoon Friday May 26th 1995
+11464 | 1h41 | big-blue-and-just-for-you | Big, Blue And Just For You
 [LONG] 11115 | 8h17 | TVRecSeptember71990 | TV Recording: CBS + Fox + Nickelodeon September 7, 1990
-11002 | 1h04 | 10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion | [10-13-03] Premiere of Jimmy Neutron Rescue: Jet Fusion VHS rip
-[LONG] 10733 | 5h35 | cartoon-chaos-11-part-1 | Cartoons - Nicktoons, Boomerang, MTV, The Hub
-[LONG] 9868 | 6h07 | noggin-tape | Noggin Tape (early 2000s)
-[LONG] 9603 | 6h56 | goosebumps-s01 | Goosebumps - S01 - AI Enhanced (J909)
+11051 | 1h04 | 10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion | [10-13-03] Premiere of Jimmy Neutron Rescue: Jet Fusion VHS rip
+[LONG] 10900 | 5h16 | WXTX54nickelodeonPowerrangersrenandstimpy | VHS - WXTX FOX 54 & Nickelodeon - Power Rangers - Ren & Stimpy -1994 - WOC
+[LONG] 10773 | 17h51 | nick-or-treat-10-28-1995-broadcast-restored | NICK OR TREAT 10-28-95 (RESTORED AND ENHANCED VERSIONS)
+[LONG] 10699 | 5h35 | cartoon-chaos-11-part-1 | Cartoons - Nicktoons, Boomerang, MTV, The Hub
+[SERIES] 10482 | 40m | classics-ii | Ren and Stimpy: Classics II (1994 VHS)
+[LONG] 10011 | 6h07 | noggin-tape | Noggin Tape (early 2000s)
 [SERIES,LONG] 9574 | 29h33 | jimmy-neutron-season-1-disc-1 | Jimmy Neutron: The Complete Series (MP4 Files Only)
-[SERIES] 9400 | 1h05 | rocket-power-maxing-out-2001-vhs | Rocket Power: Maxing Out (2001 VHS)
+[SERIES] 9367 | 1h05 | rocket-power-maxing-out-2001-vhs | Rocket Power: Maxing Out (2001 VHS)
+9348 | 1h27 | nickelodeon-and-nick-jr-plus-survivor | [VHS Recording] Nickelodeon And Nick Jr Plus Survivor
 [SERIES] 9286 | 9m | 50-2000s-children-shows-how-many-have-you-seen-game-1080p | 50+ 2000s Children Shows! | How Many Have you Seen? *GAME*
-[SERIES] 9202 | 40m | classics-ii | Ren and Stimpy: Classics II (1994 VHS)
+[SERIES] 9270 | 52m | lazytown_newsuperhero2005 | LazyTown: New Superhero (2005 VHS)
 [SERIES,LONG] 9080 | 6h08 | nick-picks-vol-1_202604 | Nick Picks Volume 1 (2005, DVD ISO + DVD Art Scans)
 9071 | 1h03 | rockos-modern-life_202208 | Rocko's Modern Life - S1E4 & S3E1 [VHS]
-[SERIES] 9028 | 52m | lazytown_newsuperhero2005 | LazyTown: New Superhero (2005 VHS)
-8938 | 1h27 | nickelodeon-and-nick-jr-plus-survivor | [VHS Recording] Nickelodeon And Nick Jr Plus Survivor
 [LONG] 8809 | 8h07 | tape-59-ren-stimpy | Ren & Stimpy Marathon 1993 WOC
 [SERIES] 8753 | 7m | Nickelodeon2003TapeVol1 | Nickelodeon 2003 Tape (Vol. 1)
-8586 | 2h48 | cartoon-chaos-2 | Cartoons - Boomerang, Nicktoon Network, Toon Disney
-[SERIES] 8499 | 1h17 | dvd-recording-noggin-october-13-2008 | DVD Recording - Noggin (October 13, 2008)
-8399 | 50m | blues-clues-story-time-2000-au-vhs | Blue's Clues: Story Time (Australian VHS) (2000)
-8381 | 2h03 | vhs-tape-nickelodeon-all-in-the-family-week-long-marathon | VHS Tape - Nickelodeon - All in the Family Week Long Marathon
+[LONG] 8667 | 6h56 | goosebumps-s01 | Goosebumps - S01 - AI Enhanced (J909)
+8657 | 2h48 | cartoon-chaos-2 | Cartoons - Boomerang, Nicktoon Network, Toon Disney
+[SERIES] 8636 | 1h17 | dvd-recording-noggin-october-13-2008 | DVD Recording - Noggin (October 13, 2008)
+8516 | 1h11 | toonami-disney-and-nickelodeon-vhs-2000-part-2 | Toonami, Disney And Nickelodeon VHS 2000 Part 2
+8497 | 2h03 | vhs-tape-nickelodeon-all-in-the-family-week-long-marathon | VHS Tape - Nickelodeon - All in the Family Week Long Marathon
+8456 | 50m | blues-clues-story-time-2000-au-vhs | Blue's Clues: Story Time (Australian VHS) (2000)
 8376 | 2h40 | halloween-90s-sitcom-block | Halloween 90's Sitcom Block
-[SERIES] 8247 | 39m | in-disguise | Ren and Stimpy: In Disguise (1994 VHS)
-[LONG] 8218 | 9h43 | tainaallepisodes | Taina
-7895 | 2h04 | spongebob-tape-october-25-2003 | Nickelodeon WOC VHS Recording (October 25, 2003)
-[SERIES,LONG] 7882 | 9h50 | Wayside720p | Wayside (720p Webrips)
-[LONG] 7787 | 5h40 | 2025-12-15-12-09-30-1 | PBS/Playhouse Disney/Nick Jr/Noggin WOC VHS Recording (2002/2004)
-7552 | 58m | cat-dog-together-forever-1999-screener-vhs | CatDog: Together Forever (1999 Screener VHS)
-7472 | 28m | double-dare-2000-february-7-2000-hot-spots-vs.-polyester-monkeys | Double Dare 2000 (February 7, 2000) Hot Spots Vs. Polyester Monkeys
-[SERIES,LONG] 7384 | 5h58 | blank-vhs-nick | BLANK VHS Late 80s-Early 90s Nick, TBS, & Disney Channel
+[SERIES] 8175 | 39m | in-disguise | Ren and Stimpy: In Disguise (1994 VHS)
+[LONG] 8168 | 9h43 | tainaallepisodes | Taina
+7980 | 28m | double-dare-2000-february-7-2000-hot-spots-vs.-polyester-monkeys | Double Dare 2000 (February 7, 2000) Hot Spots Vs. Polyester Monkeys
+[SERIES,LONG] 7946 | 9h50 | Wayside720p | Wayside (720p Webrips)
+[LONG] 7871 | 5h40 | 2025-12-15-12-09-30-1 | PBS/Playhouse Disney/Nick Jr/Noggin WOC VHS Recording (2002/2004)
+7530 | 58m | cat-dog-together-forever-1999-screener-vhs | CatDog: Together Forever (1999 Screener VHS)
+[SERIES,LONG] 7448 | 5h58 | blank-vhs-nick | BLANK VHS Late 80s-Early 90s Nick, TBS, & Disney Channel
 [SERIES] 7347 | 41m | the-stinkiest-stories | The Ren and Stimpy Show Volume 3: The Stinkiest Stories (1993 VHS)
-[LONG] 7229 | 3h15 | nickelodeon-1993 | Nickelodeon VHS Recording from December of 1993
 [LONG] 7223 | 5h57 | 2025-07-15-15-07-47-1 | Nick Jr/PBS WOC VHS Recording (2003/2004)
 7223 | 56m | nickelodeon-mushfest-1994-vhs | Nickelodeon: Mushfest 1994 VHS
+[LONG] 7211 | 3h15 | nickelodeon-1993 | Nickelodeon VHS Recording from December of 1993
+[SERIES] 7208 | 51m | lazytown_sportscandy2006 | LazyTown: Sports Candy Festival (2006 VHS)
 7120 | 1h14 | nick-jr-2000-tape-blues-clues-maisy | Nick Jr VHS Recording (May/July 2000)
 [LONG] 7084 | 5h24 | 2025-07-18-15-50-06-1 | Nick Jr/PBS VHS WOC Recording (2002/2003)
 7072 | 2h01 | Tape15SNICKONNICKSPLATAugust52017 | Tape 15- SNICK ON NICKSPLAT (August 5, 2017)
 [LONG] 7028 | 6h03 | VHSTape6 | Full VHS Recording Tape #6 July/August 2020/February/June 2021
-[SERIES] 7027 | 51m | lazytown_sportscandy2006 | LazyTown: Sports Candy Festival (2006 VHS)
-6832 | 1h42 | nickelodeon-block-mr.-wizard-ycdtot-inspector-gadget-woc-1989 | Nickelodeon Block Mr. Wizard YCDTOT Inspector Gadget WOC 1989
-[SERIES] 6548 | 41m | incredibly-stupid-stories | Ren and Stimpy: Incredibly Stupid Stories (1995 VHS)
+6849 | 1h43 | NickNewsSpecialEdition4VHSTapesCollection | Nick News Special Edition (1992-1995) 4 VHS Tapes
+6789 | 1h42 | nickelodeon-block-mr.-wizard-ycdtot-inspector-gadget-woc-1989 | Nickelodeon Block Mr. Wizard YCDTOT Inspector Gadget WOC 1989
+[LONG] 6689 | 3h21 | doubledare-vhs | Nickelodeon's Double Dare (VHS)
+6614 | 1h10 | nickelodeon-nicktoons-2001-woc | Nickelodeon Nicktoons Wild Hair Day August 25, 2001 WOC
+[LONG] 6598 | 10h20 | eureekas-castle-s-3-wide-awake-at-eureekas-castle | Eureeka's Castle
+6597 | 2h05 | openseasonnicknite10202016 | Open Season Nick @ Nite October 20, 2016
+[SERIES] 6491 | 41m | incredibly-stupid-stories | Ren and Stimpy: Incredibly Stupid Stories (1995 VHS)
 [SERIES] 6443 | 35m | the-stupidest-stories | The Ren and Stimpy Show Volume 2: The Stupidest Stories (1993 VHS)
 [SERIES] 6412 | 1h09 | superhero_202403 | The Fairly Oddparents: Superhero Spectacle (2004 VHS Rip)
-6372 | 2h05 | openseasonnicknite10202016 | Open Season Nick @ Nite October 20, 2016
-[SERIES] 6368 | 40m | more-stinky-stories | Ren and Stimpy: More Stinky Stories (1994 VHS)
-[LONG] 6304 | 10h20 | eureekas-castle-s-3-wide-awake-at-eureekas-castle | Eureeka's Castle
-[LONG] 6190 | 6h27 | vhs-tape-b52-nickelodeon-nick-at-night-get-smart-the-green-tape | VHS Tape - B52 - Nickelodeon - Nick at Night - Get Smart - The Green Tape
-[LONG] 6184 | 4h21 | nickelodeon-super-bowl-lviii-from-bikini-bottom-san-francisco-49ers-vs.-kansas-city-chiefs | Nickelodeon Super Bowl LVIII From Bikini Bottom San Francisco 49ers Vs. Kansas City Chiefs
-6183 | 1h57 | cartoon-chaos-8-part-1 | Cartoons - Boomerang and Nicktoons Network, 2007
+6385 | 2h22 | nick-june2000 | Nickelodeon VHS Recording - SpongeBob SquarePants and CatDog (June 18, 2000)
+[SERIES] 6331 | 40m | more-stinky-stories | Ren and Stimpy: More Stinky Stories (1994 VHS)
+[LONG] 6306 | 6h27 | vhs-tape-b52-nickelodeon-nick-at-night-get-smart-the-green-tape | VHS Tape - B52 - Nickelodeon - Nick at Night - Get Smart - The Green Tape
+[LONG] 6267 | 4h21 | nickelodeon-super-bowl-lviii-from-bikini-bottom-san-francisco-49ers-vs.-kansas-city-chiefs | Nickelodeon Super Bowl LVIII From Bikini Bottom San Francisco 49ers Vs. Kansas City Chiefs
+6206 | 1h57 | cartoon-chaos-8-part-1 | Cartoons - Boomerang and Nicktoons Network, 2007
+6140 | 29m | nickarcade1992patrickanikavsjenniferchristopher | Nick Arcade (1992)- Patrick/Anika vs. Jennifer/Christopher
 [LONG] 6109 | 6h10 | 2025-07-25-15-46-18-1 | Nickelodeon/PBS Kids WOC VHS Recording (Fall 2008)
-6076 | 29m | nickarcade1992patrickanikavsjenniferchristopher | Nick Arcade (1992)- Patrick/Anika vs. Jennifer/Christopher
-[LONG] 6000 | 3h21 | doubledare-vhs | Nickelodeon's Double Dare (VHS)
-5978 | 1h00 | blues-big-pajama-party-1999-vhs_202509 | Blue's Big Pajama Party ( 1999 VHS)
+6106 | 53m | nickelodeonpinwheel1986tape | RARE NICKELODEON Pinwheel Full Episode (Tape From Early 1986)
+6103 | 1h00 | blues-big-pajama-party-1999-vhs_202509 | Blue's Big Pajama Party ( 1999 VHS)
+[LONG] 6078 | 3h22 | misc-fox-nickelodeon-etc-fall-1993-complete-tape | Misc. FOX, Nickelodeon, etc Fall 1993
+6039 | 24m | bitbbh-ep-97-rocking-rocko | BITBBH Ep 97 Rocking Rocko
+5971 | 1h14 | wild-thorrberrys-the-origin-of-donnie-the-2001original | The Wild Thornberrys: The Origin Of Donnie (2001)
+[LONG] 5876 | 5h18 | the-adventures-of-pete-pete-s-03-e-11-o-christmas-pete-facebook.-nick.-vhs.-vhsr | Adventures of Pete & Pete, Season 3 (VHSrips), denoised
 5855 | 1h25 | the-wild-thorrberrys-the-origin-of-donnie-2001-06-27-2023 | The Wild Thornberrys: The Origin Of Donnie - The Extended Nick Flick Cut (2001)
-5799 | 2h37 | zimvhs3 | VHS TAPE ZIM pt 3
-[SERIES] 5793 | 49m | nothing-but-shorts | Ren and Stimpy: Nothing But Shorts (1996 VHS)
-5785 | 2h54 | saturday-morning-cartoons-angry-beavers-nickelodeon | Saturday Morning Cartoons Angry Beavers Nickelodeon
-[LONG] 5764 | 41h12 | bigbigbigbigdump | Random VHS rip dump WOC
+[LONG] 5830 | 41h12 | bigbigbigbigdump | Random VHS rip dump WOC
+5791 | 2h37 | zimvhs3 | VHS TAPE ZIM pt 3
+[SERIES] 5749 | 49m | nothing-but-shorts | Ren and Stimpy: Nothing But Shorts (1996 VHS)
+5708 | 1h19 | nickelodeon-dtv-blues-big-musical-vhs-001 | Blue's Big Musical Movie
 5668 | 23m | 1x-03-fright-night | Binyah Binyah! Episode 3: Fright Night
-5657 | 1h19 | nickelodeon-dtv-blues-big-musical-vhs-001 | Blue's Big Musical Movie
+[LONG] 5662 | 5h54 | vhs-tape-nickelodeon-nick-at-night-get-smart | VHS Tape - B46 - Nickelodeon - Nick at Night - Get Smart - The Orange Tape
 5650 | 26m | NickelodeonMagazinesBig10BirthdaySpecial | Nickelodeon Magazine's Big 10 Birthday Special
-[LONG] 5645 | 5h18 | the-adventures-of-pete-pete-s-03-e-11-o-christmas-pete-facebook.-nick.-vhs.-vhsr | Adventures of Pete & Pete, Season 3 (VHSrips), denoised
-[LONG] 5577 | 5h54 | vhs-tape-nickelodeon-nick-at-night-get-smart | VHS Tape - B46 - Nickelodeon - Nick at Night - Get Smart - The Orange Tape
-[LONG] 5496 | 3h56 | scaredy-camp-complete-series | Scaredy Camp (2002-2003)
-[SERIES,LONG] 5446 | 29h09 | spongebob-nautical-nonsense_202603 | (OLD) SpongeBob SquarePants DVD Collection (MP4 Files Only)
-[SERIES,LONG] 5421 | 7h36 | 2025-08-16-17-43-50-2 | Spongebob DVD Recording (2013)
-[LONG] 5371 | 12h16 | cjoh-season-1 | YCDTOTV CJOH Season 1 1979
-5317 | 45m | the-disastrous-search-for-me-and-my-friends-backyardigans-pilot | LSuperSonicQ: The Disastrous Search for Me and My Friends (Backyardigans Pilot)
-[LONG] 5250 | 4h53 | upickwithstick01 | U-Pick with Stick First Broadcast (Aired 10/7/2011)
-[SERIES,LONG] 5198 | 5h29 | vts-01-1_20261027 | Nickelodeon WOC VHS Recording (May 19, 2001)
-[SERIES] 5134 | 9m | opening-and-closing-to-dora-the-explorer-wish-on-a-star-2001-vhs | Opening and Closing to Dora The Explorer: Wish On A Star 2001 VHS
-[SERIES] 5109 | 37m | on-duty | The Ren and Stimpy Show: On Duty (1994 VHS)
-5100 | 2h01 | teen-nick-2001 | Teen Nick/ Nick at Nite - 2001
-5065 | 29m | dance-along-with-binyah-and-friends | Gullah Gullah Island - Dance Along with Binyah and Friends
-5065 | 1h10 | nickelodeon-nicktoons-2001-woc | Nickelodeon Nicktoons Wild Hair Day August 25, 2001 WOC
-4997 | 24m | bitbbh-ep-97-rocking-rocko | BITBBH Ep 97 Rocking Rocko
+[SERIES,LONG] 5501 | 29h09 | spongebob-nautical-nonsense_202603 | (OLD) SpongeBob SquarePants DVD Collection (MP4 Files Only)
+[SERIES,LONG] 5467 | 7h36 | 2025-08-16-17-43-50-2 | Spongebob DVD Recording (2013)
+[LONG] 5460 | 3h56 | scaredy-camp-complete-series | Scaredy Camp (2002-2003)
+5404 | 1h40 | nick050893 | Nickelodeon (May 8, 1993)
+[LONG] 5382 | 12h16 | cjoh-season-1 | YCDTOTV CJOH Season 1 1979
+5321 | 45m | the-disastrous-search-for-me-and-my-friends-backyardigans-pilot | LSuperSonicQ: The Disastrous Search for Me and My Friends (Backyardigans Pilot)
+[SERIES,LONG] 5287 | 3h49 | vts-01-1_20260409_1605 | Nick Jr/Nickelodeon WOC VHS Recording (Winter 2000)
+[LONG] 5245 | 4h53 | upickwithstick01 | U-Pick with Stick First Broadcast (Aired 10/7/2011)
+[SERIES] 5236 | 9m | opening-and-closing-to-dora-the-explorer-wish-on-a-star-2001-vhs | Opening and Closing to Dora The Explorer: Wish On A Star 2001 VHS
+5155 | 2h01 | teen-nick-2001 | Teen Nick/ Nick at Nite - 2001
+5084 | 29m | dance-along-with-binyah-and-friends | Gullah Gullah Island - Dance Along with Binyah and Friends
+[SERIES] 5062 | 37m | on-duty | The Ren and Stimpy Show: On Duty (1994 VHS)
+5030 | 23m | finderskeepersnovember61987convertvideoonline.com | Finders Keepers ( November 6, 1987)
+4956 | 29m | rockomayo | '90s Are All That Mayo April Fools Joke Full Broadcast (VHS QUALITY)
 [SERIES] 4925 | 29m | have-yourself-a-stinky-little-christmas | The Ren and Stimpy Show: Have Yourself A Stinky Little Christmas (1993 VHS)
-4907 | 29m | rockomayo | '90s Are All That Mayo April Fools Joke Full Broadcast (VHS QUALITY)
-[SERIES] 4786 | 9m | channel-chasers-2004-vhs | Opening and Closing to The Fairly Oddparents: Channel Chasers 2004 VHS
+[SERIES] 4847 | 50m | molly-of-denali-wise-raven-and-old-2023 | All Kids Shows VHS and DVD
+[SERIES] 4812 | 9m | channel-chasers-2004-vhs | Opening and Closing to The Fairly Oddparents: Channel Chasers 2004 VHS
+[LONG] 4765 | 5h01 | disney-nick-jr-sabados-felices-1999-and-c.-early-90s | Disney Nick Jr Sabados Felices(1999 And C. Early 90s)
 4759 | 1h26 | Nickellennium | Nickellennium
-[LONG] 4751 | 5h01 | disney-nick-jr-sabados-felices-1999-and-c.-early-90s | Disney Nick Jr Sabados Felices(1999 And C. Early 90s)
+4742 | 2h57 | vhs-tape-1997-nick-at-nite-two-episodes-of-the-mary-tyler-moore-show-rhoda-wptz-the-bishops-wife | VHS Tape - 1997 - Nick at Nite - Two Episodes of The Mary Tyler Moore Show, Rhoda - WPTZ -
 4734 | 24m | Figure-it-Out-Wild-Style-Episode-16 | Figure it Out Wild Style Episode 16
-4711 | 2h57 | vhs-tape-1997-nick-at-nite-two-episodes-of-the-mary-tyler-moore-show-rhoda-wptz-the-bishops-wife | VHS Tape - 1997 - Nick at Nite - Two Episodes of The Mary Tyler Moore Show, Rhoda - WPTZ -
-4702 | 2h03 | renstimpy94 | Ren and Stimpy Nickelodeon 1994 (VHS Backup) (HQ ISO File Rerip Test)
-[LONG] 4673 | 5h22 | udybamas9293 | Nick & ABC programs, 1992-93
-[SERIES] 4655 | 50m | molly-of-denali-wise-raven-and-old-2023 | All Kids Shows VHS and DVD
-[SERIES] 4624 | 1h38 | vts-01-1_20260516_0606 | Nickelodeon Snick WOC VHS Recording (December 14, 2002)
-4619 | 13m | all-that-8x05-justin-timberlake-x-aaron-carter | ALL THAT 8x 05 Justin Timberlake & Aaron Carter
-[SERIES] 4592 | 8m | fireman-sam-the-hero-next-door-vhs-1987-part-1 | All Animated VHS and DVD Captures All Parts (For Anthony Jefferson Weilenmann)
+[LONG] 4677 | 10h07 | season-2-episode-2-the-journey-of-allen-strange-partial-series | The Journey of Allen Strange (partial series)
+[LONG] 4654 | 5h22 | udybamas9293 | Nick & ABC programs, 1992-93
+4637 | 13m | all-that-8x05-justin-timberlake-x-aaron-carter | ALL THAT 8x 05 Justin Timberlake & Aaron Carter
+[SERIES] 4616 | 8m | fireman-sam-the-hero-next-door-vhs-1987-part-1 | All Animated VHS and DVD Captures All Parts (For Anthony Jefferson Weilenmann)
 4542 | 26m | DoubleDare1986TheGoobersVs.TheRasinettes | Double Dare (1986)- The Goobers vs. The Rasinettes
 [LONG] 4528 | 6h17 | SmokesVHSTape441 | Tape #441: KDSM; USA Network; KFPX-TV; Nick at Nite; WHO-TV; Disney Channel (May 21, 2000;
-4469 | 44m | nickelodeon-mega-music-fest | Nickelodeon Mega Music Fest
-[SERIES] 4362 | 12m | opening-and-closing-to-dora-the-explorer-christmas-2002-vhs | Opening and Closing to Dora The Explorer: Christmas! 2002 VHS
-4348 | 24m | wild-and-crazy-kids-water-park | Nickelodeon Wild And Crazy Kids Water Park
-4343 | 1h51 | nickelodeon-afternoon-friday-may-26th-1995 | Nickelodeon Afternoon Friday May 26th 1995
+[SERIES] 4505 | 1h38 | vts-01-1_20260516_0606 | Nickelodeon Snick WOC VHS Recording (December 14, 2002)
+[SERIES] 4476 | 12m | opening-and-closing-to-dora-the-explorer-christmas-2002-vhs | Opening and Closing to Dora The Explorer: Christmas! 2002 VHS
+4461 | 44m | nickelodeon-mega-music-fest | Nickelodeon Mega Music Fest
+[SERIES] 4451 | 9m | opening-and-closing-to-dora-the-explorer-catch-the-stars-2005-vhs | Opening and Closing to Dora The Explorer: Catch The Stars 2005 VHS
+4309 | 2h14 | blues-clues-blues-big-marathon-oct-12-1998-episodes-oct-14-1998 | ARCHIVE - #10 (Blue's Clues - Blue's Big Marathon (Oct 12, 1998) - Episodes (Oct 14, 1998)
+4307 | 2h04 | nickelodeon-nick-at-nite-april-20th-2002-woc | Nickelodeon/Nick At Nite - April 20th, 2002 (WOC)
 4298 | 26m | episode-21-2-17-01 | Episode 21 2 17 01
-[SERIES] 4284 | 9m | opening-and-closing-to-dora-the-explorer-catch-the-stars-2005-vhs | Opening and Closing to Dora The Explorer: Catch The Stars 2005 VHS
-4236 | 2h06 | TheSplatATBGUnairedEpisodes102216 | The Splat: As Told By Ginger Unaired Episodes, October 22nd/23rd, 2016
+4232 | 2h06 | TheSplatATBGUnairedEpisodes102216 | The Splat: As Told By Ginger Unaired Episodes, October 22nd/23rd, 2016
 4232 | 1h08 | the-fairly-oddparents-season-0 | The Fairly OddParents Season 0
 4216 | 2h00 | 2025-06-03-22-21-11-1 | 2002/2004 Nickelodeon Comedy Central Disney Channel WOC VHS (tape-over)
-4175 | 2h14 | blues-clues-blues-big-marathon-oct-12-1998-episodes-oct-14-1998 | ARCHIVE - #10 (Blue's Clues - Blue's Big Marathon (Oct 12, 1998) - Episodes (Oct 14, 1998)
-[LONG] 4165 | 4h15 | nickelodeon-mad-men-woc-tape-2010-and-2012 | Nickelodeon/AMC WOC VHS Recording (2010/2012)
-[LONG] 4157 | 4h49 | nickelodeon-1991-tv-stream-woc-part-1 | Nickelodeon Jan 2nd, 1992 TV Stream WOC
-4100 | 2h04 | nickelodeon-nick-at-nite-april-20th-2002-woc | Nickelodeon/Nick At Nite - April 20th, 2002 (WOC)
-[SERIES] 4053 | 5m | opening-to-max-ruby-spring-time-for-max-and-ruby-2005-vhs-60-fps-720p | "Max and Ruby: Springtime for Max and Ruby" 2005 VHS Opening
+[SERIES] 4153 | 5m | opening-to-max-ruby-spring-time-for-max-and-ruby-2005-vhs-60-fps-720p | "Max and Ruby: Springtime for Max and Ruby" 2005 VHS Opening
+[LONG] 4121 | 4h49 | nickelodeon-1991-tv-stream-woc-part-1 | Nickelodeon Jan 2nd, 1992 TV Stream WOC
+[LONG] 4079 | 4h15 | nickelodeon-mad-men-woc-tape-2010-and-2012 | Nickelodeon/AMC WOC VHS Recording (2010/2012)
 [LONG] 4033 | 6h16 | vhs-tape-1992-nickelodeon-nick-at-night-bob-newhart-marathon-better-living-throu | VHS Tape - 1992 - Nickelodeon - Nick at Night - Bob Newhart Marathon - Better Living Throu
+[LONG] 4005 | 6h10 | tape-3-jimmy-nuetron | UPick Live January 2005 and Jimmy Neutron
 3998 | 23m | ThinkFast1990AngelaBrianVs.BelindaDoug | Think Fast (1990)- Angela/Brian vs. Belinda/Doug
-3953 | 21m | season-02-episode-09-super-sloppy-double-dare-summers-the-perfects-vs-the-hacksaws | 1989 Super Sloppy Double Dare Super-Slop-A-Mania 2 FULL
-[SERIES] 3910 | 2h00 | dvd-transfer-61 | DVD Transfer 61 (February 2016 The Splat - Roundhouse recordings)
+[SERIES] 3951 | 2h00 | dvd-transfer-61 | DVD Transfer 61 (February 2016 The Splat - Roundhouse recordings)
+3919 | 25m | looney-tunes-on-nickelodeon-episode-from-march-1995-soup-or-sonic-porkys-railroa | Looney Tunes On Nickelodeon Episodes From March, 1995
+3919 | 2h11 | vhs-recording-nick-at-nite-august-2015-1_202407 | VHS Recording - Nick at Nite (August 20, 2015)
 [LONG] 3890 | 5h59 | 7h9-f1r1y-066pr9u75-04-05-tape | VHS Tape: 7h9 F@1r1y 066p@r9u75 (2004/2005/2002)
-3874 | 25m | looney-tunes-on-nickelodeon-episode-from-march-1995-soup-or-sonic-porkys-railroa | Looney Tunes On Nickelodeon Episodes From March, 1995
-3836 | 2h11 | vhs-recording-nick-at-nite-august-2015-1_202407 | VHS Recording - Nick at Nite (August 20, 2015)
-[LONG] 3831 | 6h16 | nickelodeon-nick-jr.-dora-the-explorer-january-24th-february-1st-2007 | Nickelodeon (Nick Jr.) | Dora The Explorer (January 24th - February 1st, 2007)
-[SERIES] 3815 | 5m | opening-to-jimmy-neutron-boy-genius-2002-vhs | Opening To Jimmy Neutron: Boy Genius 2002 VHS
-[SERIES] 3743 | 1h38 | the-fairly-oddparents-nickelodeon-show-final-edit-vhs-master-tape | The Fairly OddParents: Final Edit VHS Master Tape
+[SERIES] 3887 | 5m | opening-to-jimmy-neutron-boy-genius-2002-vhs | Opening To Jimmy Neutron: Boy Genius 2002 VHS
+3875 | 1h07 | spongebob-squarepants-lost-in-time-w-adverts-ntsc-vhs | Spongebob Squarepants: Lost In Time (w/ Adverts) (NTSC VHS)
+[SERIES] 3860 | 1h38 | the-fairly-oddparents-nickelodeon-show-final-edit-vhs-master-tape | The Fairly OddParents: Final Edit VHS Master Tape
+[LONG] 3788 | 6h16 | nickelodeon-nick-jr.-dora-the-explorer-january-24th-february-1st-2007 | Nickelodeon (Nick Jr.) | Dora The Explorer (January 24th - February 1st, 2007)
+3774 | 2h21 | nickelodeon-maniac-challenge-1992 | Nickelodeon Maniac Challenge (1992)
 3741 | 31m | 20250211_20250211_1955 | Double Dare Dynamics Vs. Psychedelics (Janurary 1, 1987) WOC
-[LONG] 3629 | 10h13 | barnyard-season-1-disc-1 | Back at the Barnyard: The Complete First Season (MP4 Files Only)
-3594 | 1h07 | spongebob-squarepants-lost-in-time-w-adverts-ntsc-vhs | Spongebob Squarepants: Lost In Time (w/ Adverts) (NTSC VHS)
-[LONG] 3555 | 10h07 | season-2-episode-2-the-journey-of-allen-strange-partial-series | The Journey of Allen Strange (partial series)
-[LONG] 3550 | 6h10 | tape-3-jimmy-nuetron | UPick Live January 2005 and Jimmy Neutron
-[SERIES] 3494 | 1h31 | vts-01-4_20230410 | All That Marathon Brady Bunch Cousin Skeeter (3)
-3486 | 1h34 | CryBabyLane | Cry Baby Lane (Classic Nickelodeon Film)
-[LONG] 3443 | 6h11 | cbs-noggin-and-miscellaneous-woc-2003-tape | Nick on CBS, Noggin, and miscellaneous channels (September-November 2003)
+[SERIES] 3669 | 1h31 | vts-01-4_20230410 | All That Marathon Brady Bunch Cousin Skeeter (3)
+3622 | 24m | double-dare-the-quad-squad-vs.-the-colossal-shoes-1992 | Double Dare The Quad Squad Vs. The Colossal Shoes ( 1992)
+[SERIES] 3609 | 37m | as-stinky-as-they-wanna-be | Ren and Stimpy: As Stinky as They Wanna Be (1995 VHS)
+3565 | 1h19 | nicktoons-network-2008 | Nicktoons Network (2008) (WOC)
+3558 | 21m | season-02-episode-09-super-sloppy-double-dare-summers-the-perfects-vs-the-hacksaws | 1989 Super Sloppy Double Dare Super-Slop-A-Mania 2 FULL
+[LONG] 3513 | 10h13 | barnyard-season-1-disc-1 | Back at the Barnyard: The Complete First Season (MP4 Files Only)
+3508 | 24m | bear-in-the-big-blue-house-rockin-rocko | Bear In The Big Blue House: Rockin' Rocko (Playhouse Disney)
+3491 | 1h34 | CryBabyLane | Cry Baby Lane (Classic Nickelodeon Film)
 [SERIES] 3417 | 24m | 1990-nickelodeon-wild-and-crazy-kids-woc-720p | 1990 Nickelodeon Wild And Crazy Kids WOC 720p
 3411 | 1h05 | Spongebob_The_Best_10_Ever_2007_Rerun | SpongeBob "The Best 10 Ever" 2007 Rerun
-3409 | 1h52 | ren-and-stimpy-mtv-the-grind-alternative-nation | VHS #4: Ren & Stimpy, MTV The Grind, Alternative Nation
-[SERIES] 3394 | 37m | as-stinky-as-they-wanna-be | Ren and Stimpy: As Stinky as They Wanna Be (1995 VHS)
+3401 | 1h52 | ren-and-stimpy-mtv-the-grind-alternative-nation | VHS #4: Ren & Stimpy, MTV The Grind, Alternative Nation
+[LONG] 3388 | 3h58 | nick-jr-stop-swiperthon-tape-woc-2002 | Nick Jr WOC VHS Recording (February 18, 2002)
+3386 | 24m | wild-and-crazy-kids-water-park | Nickelodeon Wild And Crazy Kids Water Park
 [LONG] 3375 | 21h53 | nickelodeon-pinwheel-1987-1-hr-20m_202408 | Pinwheel (1979-83)
-3345 | 1h19 | nicktoons-network-2008 | Nicktoons Network (2008) (WOC)
-3328 | 1h11 | toonami-disney-and-nickelodeon-vhs-2000-part-2 | Toonami, Disney And Nickelodeon VHS 2000 Part 2
-[LONG] 3317 | 3h58 | nick-jr-stop-swiperthon-tape-woc-2002 | Nick Jr WOC VHS Recording (February 18, 2002)
-[LONG] 3305 | 6h10 | kids-tv-woc-vhs-recording-april-2000 | Kids TV WOC VHS Recording (April 2000)
+[LONG] 3289 | 6h11 | cbs-noggin-and-miscellaneous-woc-2003-tape | Nick on CBS, Noggin, and miscellaneous channels (September-November 2003)
+3283 | 25m | youtube-t6rPwIF8Mu4 | Nickelodeon's Thanksgiving Fest (ORIGINAL 1989 SPECIAL)
+[SERIES,LONG] 3277 | 3h30 | vts-01-2_202512 | Nickelodeon Playdate (December 20, 2010) Full Real & Ideal Recordings
 [SERIES] 3262 | 10m | SmokesVHSTape232 | Tape #232
-3240 | 25m | youtube-t6rPwIF8Mu4 | Nickelodeon's Thanksgiving Fest (ORIGINAL 1989 SPECIAL)
-3176 | 1h14 | wild-thorrberrys-the-origin-of-donnie-the-2001original | The Wild Thornberrys: The Origin Of Donnie (2001)
-3158 | 2h26 | wild-thornberrys_202610 | Wild Thornberrys Marathon on Nickelodeon 2000's
-[SERIES] 3100 | 6m | 90s-childhood-throwbacks-nostalgia-1080p | 90s Childhood Throwbacks *NOSTALGIA*
-3098 | 24m | figure-it-out-s04-e26 | Figure It Out Wild Style Episode 26 (High Quality)
-3081 | 1h57 | friday-night-nicktoons-april-18-2003 | Friday Night Nicktoons April 18, 2003
-3060 | 1h12 | spongebob-sponge-o-rama-2003 | Spongebob Squarepants: Sponge-A-Rama (FULL 2003 VHS)
-3058 | 24m | figure-it-out-s04-e25 | Figure It Out Wild Style Episode 25 (High Quality)
+3138 | 1h12 | spongebob-sponge-o-rama-2003 | Spongebob Squarepants: Sponge-A-Rama (FULL 2003 VHS)
+3134 | 1h57 | friday-night-nicktoons-april-18-2003 | Friday Night Nicktoons April 18, 2003
+3128 | 1h04 | vol-219-the-disney-channel-donald-duck-presents-pinwheel-nick-1 | Disney Channel and Nickelodeon Programming Block: 1988
+3124 | 24m | figure-it-out-s04-e26 | Figure It Out Wild Style Episode 26 (High Quality)
+[SERIES] 3114 | 6m | 90s-childhood-throwbacks-nostalgia-1080p | 90s Childhood Throwbacks *NOSTALGIA*
+3087 | 24m | figure-it-out-s04-e25 | Figure It Out Wild Style Episode 25 (High Quality)
+3083 | 2h54 | saturday-morning-cartoons-angry-beavers-nickelodeon | Saturday Morning Cartoons Angry Beavers Nickelodeon
+[LONG] 3070 | 3h08 | vhs-tape-nickelodeon-nick-at-night-taxi-appreciation-week-nine-episodes-of-taxi | VHS Tape - Nickelodeon - Nick at Night - Taxi Appreciation Week - Nine Episodes of Taxi
+3046 | 6m | img-5451 | Nickelodeon friends vhs
 3045 | 30m | 1989-07-04-nickelodeon-think-fast-keya-jessie-vs.-brandy-rodolfo-retro-ccn-657a | Nickelodeon] Think Fast Keya & Jessie Vs. Brandy & Rodolfo [ Retro CCN# 657a]
-[SERIES,LONG] 3042 | 3h30 | vts-01-2_202512 | Nickelodeon Playdate (December 20, 2010) Full Real & Ideal Recordings
 3027 | 54m | U2NICK | U2 Live at Red Rocks: Under a Blood Red Sky - Nickelodeon (Complete Broadcast, WOC) Summer
-[LONG] 3026 | 3h08 | vhs-tape-nickelodeon-nick-at-night-taxi-appreciation-week-nine-episodes-of-taxi | VHS Tape - Nickelodeon - Nick at Night - Taxi Appreciation Week - Nine Episodes of Taxi
-2989 | 6m | img-5451 | Nickelodeon friends vhs
-2923 | 24m | figure-it-out-s04-e23 | Figure It Out Wild Style Episode 23 (High Quality)
+2954 | 24m | figure-it-out-s04-e23 | Figure It Out Wild Style Episode 23 (High Quality)
 [SERIES] 2877 | 2h18 | making-fiends-episode-1-6 | Making Fiends Episode 1-6
-[LONG] 2814 | 5h34 | nickelodeonpinwheel | Nickelodeon Pinwheel Episodes
-2802 | 53m | nickelodeonpinwheel1986tape | RARE NICKELODEON Pinwheel Full Episode (Tape From Early 1986)
+[LONG] 2821 | 5h34 | nickelodeonpinwheel | Nickelodeon Pinwheel Episodes
+2789 | 1h28 | myvideo202003201.converted | spongebob/it's pony/the casagrandes jan premires
 2761 | 1h28 | 2025-03-07-15-50-45 | Jimmy Neutron Boy Genius 2002 VHS Rip
-2737 | 1h28 | myvideo202003201.converted | spongebob/it's pony/the casagrandes jan premires
-[SERIES,LONG] 2732 | 3h49 | vts-01-1_20260409_1605 | Nick Jr/Nickelodeon WOC VHS Recording (Winter 2000)
-2677 | 24m | figure-it-out-s03e21-family-style | Figure It Out Family Style Episode 21 (High Quality)
+2691 | 24m | figure-it-out-s03e21-family-style | Figure It Out Family Style Episode 21 (High Quality)
 2673 | 1h19 | 90s-tv-recording-of-nickelodeon | Nickelodeon Recording 1996
-2601 | 58m | zimtape1 | VHS TAPE ZIM pt.1
-[LONG] 2589 | 3h42 | vhs-tape-nickelodeon-nick-at-night-get-smart-maximum-smart-marathon | VHS Tape - Nickelodeon Nick at Night - Get Smart - Maximum Smart Marathon
-2567 | 2h14 | nickelodeon-1976-tcm-airing-march-2020 | VHS Tape: Nickelodeon (1976) TCM Airing (4/25/2020)
-[SERIES,LONG] 2559 | 9h44 | kappa-mikey-s1-s2-480p-itunes-rip | Kappa Mikey (2006) - iTunes complete series rip
-2542 | 23m | finderskeepersnovember61987convertvideoonline.com | Finders Keepers ( November 6, 1987)
-2517 | 57m | nick-news-y2k-autism | Nick News with Linda Ellerbee (1998) - Y2K/Sarah McLachlan/Autism
-2494 | 24m | bear-in-the-big-blue-house-rockin-rocko | Bear In The Big Blue House: Rockin' Rocko (Playhouse Disney)
-2471 | 2h53 | turkey-television | Turkey Television (1985-86)
-[LONG] 2461 | 6h00 | nickelodeon-woc-tape-july-30-2016 | Nickelodeon WOC VHS Recording (July 30, 2016)
-2415 | 52m | youtube-WQehYMxtc5U | Full Pinwheel Episode (BetaMax tape from ~1986)
-2413 | 2h22 | nick-june2000 | Nickelodeon VHS Recording - SpongeBob SquarePants and CatDog (June 18, 2000)
-2380 | 29m | double-dare-super-sloppiest-moments-vhs-60fps | Double Dare: Super Sloppiest Moments (VHS, 60fps)
-2356 | 5m | video-ts.-vob_202412 | VHS Tape: Misc. Recordings from December 2014
+2662 | 57m | nick-news-y2k-autism | Nick News with Linda Ellerbee (1998) - Y2K/Sarah McLachlan/Autism
+2637 | 2h53 | turkey-television | Turkey Television (1985-86)
+2636 | 2h14 | nickelodeon-1976-tcm-airing-march-2020 | VHS Tape: Nickelodeon (1976) TCM Airing (4/25/2020)
+[LONG] 2631 | 3h42 | vhs-tape-nickelodeon-nick-at-night-get-smart-maximum-smart-marathon | VHS Tape - Nickelodeon Nick at Night - Get Smart - Maximum Smart Marathon
+2590 | 58m | zimtape1 | VHS TAPE ZIM pt.1
+[LONG] 2550 | 6h00 | nickelodeon-woc-tape-july-30-2016 | Nickelodeon WOC VHS Recording (July 30, 2016)
+[SERIES,LONG] 2468 | 3h23 | tari-s-pete-and-pete-tape-full | VHS Tape - "TARI'S 'PETE AND PETE' TAPE - Full"
+[SERIES,LONG] 2464 | 9h44 | kappa-mikey-s1-s2-480p-itunes-rip | Kappa Mikey (2006) - iTunes complete series rip
+2442 | 30m | ytv-are-you-afraid-of-the-dark-45-the-tale-of-the-quiet-librarian | YTV Shift Are You Afraid Of The Dark WOC 1997
+2411 | 52m | youtube-WQehYMxtc5U | Full Pinwheel Episode (BetaMax tape from ~1986)
+2398 | 1h21 | snick-sep-19-1992 | SNICK October 24, 1992
+2370 | 29m | double-dare-super-sloppiest-moments-vhs-60fps | Double Dare: Super Sloppiest Moments (VHS, 60fps)
 2353 | 10m | Figure-it-out-more-slime-please | Figure it Out More Slime Please
-[LONG] 2343 | 6h08 | 2008-variety-tape | 2008 Variety Tape
-2285 | 1h21 | snick-sep-19-1992 | SNICK October 24, 1992
-2283 | 1h06 | then0 | The N Channel
-2276 | 24m | figure-it-out-s02e16 | Figure It Out Season 2 Episode 16 (High Quality)
-2274 | 30m | ytv-are-you-afraid-of-the-dark-45-the-tale-of-the-quiet-librarian | YTV Shift Are You Afraid Of The Dark WOC 1997
-2265 | 24m | figure-it-out-s02e37 | Figure It Out Season 2 Episode 37 (High Quality)
-2219 | 29m | nick-jr.-little-bear-a-thon-september-11th-2000-woc | Nick Jr. "Little Bear-A-Thon" - September 11th, 2000 (WOC)
-2218 | 19m | dougs-chubby-buddy-original-broadcast-1997 | "Doug's Chubby Buddy" Original Broadcast (1997)
+[LONG] 2346 | 6h08 | 2008-variety-tape | 2008 Variety Tape
+2344 | 5m | video-ts.-vob_202412 | VHS Tape: Misc. Recordings from December 2014
+[LONG] 2336 | 6h10 | kids-tv-woc-vhs-recording-april-2000 | Kids TV WOC VHS Recording (April 2000)
+2316 | 1h06 | then0 | The N Channel
+2309 | 2h34 | snick-july-2-1994_202209 | SNICK 7/2/94
+[SERIES] 2302 | 1h22 | you-cut-20250711-005540127 | Nick Jr. Favorite Stories (2002 VHS)
+2291 | 24m | figure-it-out-s02e16 | Figure It Out Season 2 Episode 16 (High Quality)
+2282 | 24m | figure-it-out-s02e37 | Figure It Out Season 2 Episode 37 (High Quality)
+2281 | 29m | nick-jr.-little-bear-a-thon-september-11th-2000-woc | Nick Jr. "Little Bear-A-Thon" - September 11th, 2000 (WOC)
+[SERIES] 2261 | 7m | img-5051_202304 | Closing to Jimmy Neutron Boy Genius 2002 VHS
+[SERIES] 2248 | 2h14 | the-fairly-oddparents-wishology-dvd-rip | The Fairly Oddparents Wishology ( DVD RIP)
+2220 | 19m | dougs-chubby-buddy-original-broadcast-1997 | "Doug's Chubby Buddy" Original Broadcast (1997)
 2216 | 1h13 | the-wild-thornberrys-the-origin-of-donnie-remastered | The Wild Thornberrys: The Origin Of Donnie (2001) (Remastered Edition)
-[SERIES] 2199 | 7m | img-5051_202304 | Closing to Jimmy Neutron Boy Genius 2002 VHS
-[SERIES] 2193 | 2h14 | the-fairly-oddparents-wishology-dvd-rip | The Fairly Oddparents Wishology ( DVD RIP)
-2181 | 24m | figure-it-out-s03e26 | Figure It Out Family Style Episode 26 (High Quality)
-[SERIES] 2168 | 1h22 | you-cut-20250711-005540127 | Nick Jr. Favorite Stories (2002 VHS)
+2184 | 11m | spike-InvaderZimBadBadRubberPiggy | Spike: Invader Zim - Bad Bad Rubber Piggy
+2174 | 24m | figure-it-out-s03e26 | Figure It Out Family Style Episode 26 (High Quality)
+2167 | 24m | figure-it-out-s02e26 | Figure It Out Season 2 Episode 26 (High Quality)
+2155 | 2h04 | old-animal-planet-episodes | Home Improvement + Animal Planet VHS Recordings
 2138 | 24m | SuperSloppyDoubleDare1989SaluteToBreakfastEpisode | Super Sloppy Double Dare (1989)- Salute to Breakfast episode
-2138 | 11m | spike-InvaderZimBadBadRubberPiggy | Spike: Invader Zim - Bad Bad Rubber Piggy
-2136 | 1h55 | snick-premiere-08-15-92 | SNICK Premiere 08-15-92
-2130 | 24m | figure-it-out-s02e26 | Figure It Out Season 2 Episode 26 (High Quality)
-2124 | 2h04 | old-animal-planet-episodes | Home Improvement + Animal Planet VHS Recordings
 [LONG] 2119 | 4h58 | 1992-nick-at-nite-top-10-rerun-countdown-woc | 1992 Nick At Nite Top 10 Rerun Countdown WOC
 2116 | 33m | How-to-Throw-a-Double-Dare-Party-VHS | How to Throw a Double Dare Party VHS
+2110 | 10m | We_Try_Wednesday_-_Drawing_Childhood_Nickelodeon_Characters_From_Memory | We Try Wednesday: Drawing Childhood Nickelodeon Characters From Memory
 2088 | 24m | RoundhouseLoveS3E10 | Roundhouse- Love (S3E10)
-2072 | 2h34 | snick-july-2-1994_202209 | SNICK 7/2/94
-[LONG] 2042 | 7h57 | tv-project-1-updated | Nickelodeon Retro TV (2006)
-2039 | 24m | figure-it-out-s02e21 | Figure It Out Season 2 Episode 21 (High Quality)
-[SERIES,LONG] 2030 | 9h57 | invader-zim-repaired | Invader Zim ★ Award Winning Animation in English and Spanish with Subtitles and MKV
-2026 | 35m | saint-patricks-day-marathon | Saint Patricks Day Marathon Nicktoons 200?
-2019 | 2h08 | teen-nick-top-10-new-years-eve-2015-special-2015-12-31-1080i-hdtv-dd-5.1-mpeg-2-troll-hd | TeenNick Top 10 – New Year’s Eve Specials (2013–2015)
-1994 | 8m | sponge-bob-s-1-e-1-extended | SpongeBob SquarePants (S1E1) - Help Wanted (Extended HD)
-[SERIES,LONG] 1972 | 3h55 | vts-01-1_20220428_2036 | 1999-07-13 / 14.-ei vegyes felvételek (MSAT, MTV1, RTL Kub, TV2, Duna TV)
+2059 | 2h00 | snick-05-01-93-nick-takes-over-your-school | SNICK 05-01-93 (Nick Takes Over Your School)
+2055 | 35m | saint-patricks-day-marathon | Saint Patricks Day Marathon Nicktoons 200?
+2053 | 24m | figure-it-out-s02e21 | Figure It Out Season 2 Episode 21 (High Quality)
+[LONG] 2052 | 7h57 | tv-project-1-updated | Nickelodeon Retro TV (2006)
+[SERIES] 2037 | 1h38 | sponge-bob-square-pants-vs.-the-big-one-dvd-rip | Sponge Bob Square Pants Vs. The Big One ( DVD RIP)
+[SERIES,LONG] 2037 | 3h55 | vts-01-1_20220428_2036 | 1999-07-13 / 14.-ei vegyes felvételek (MSAT, MTV1, RTL Kub, TV2, Duna TV)
+[SERIES] 2028 | 1h55 | the-adventures-of-jimmy-neutron-boy-genius-sea-of-trouble-dvd-rip_202507 | The Adventures Of Jimmy Neutron, Boy Genius Sea Of Trouble ( DVD RIP)
+[SERIES] 2024 | 8m | img-5050_202304 | Opening to Jimmy Neutron Boy Genius 2002 VHS
+2018 | 8m | sponge-bob-s-1-e-1-extended | SpongeBob SquarePants (S1E1) - Help Wanted (Extended HD)
+1993 | 2h08 | teen-nick-top-10-new-years-eve-2015-special-2015-12-31-1080i-hdtv-dd-5.1-mpeg-2-troll-hd | TeenNick Top 10 – New Year’s Eve Specials (2013–2015)
+1984 | 2h06 | new-photos-from-me-and-my-friends-the-first-new-discovery-in-years | NEW PHOTOS from Me and My Friends - The First New Discovery in Years!!
 [LONG] 1952 | 6h11 | nick-jr-and-nickelodeon-woc-tape-jan-6-2016 | Nick Jr/Nickelodeon WOC VHS Recording (January 6, 2016)
-[SERIES] 1951 | 8m | img-5050_202304 | Opening to Jimmy Neutron Boy Genius 2002 VHS
-1942 | 2h06 | new-photos-from-me-and-my-friends-the-first-new-discovery-in-years | NEW PHOTOS from Me and My Friends - The First New Discovery in Years!!
-[SERIES] 1929 | 1h38 | sponge-bob-square-pants-vs.-the-big-one-dvd-rip | Sponge Bob Square Pants Vs. The Big One ( DVD RIP)
-[SERIES] 1891 | 1h55 | the-adventures-of-jimmy-neutron-boy-genius-sea-of-trouble-dvd-rip_202507 | The Adventures Of Jimmy Neutron, Boy Genius Sea Of Trouble ( DVD RIP)
-1884 | 23m | nickelodeons-you-cant-do-that-on-television-final-season-lost-ep-142-learning-1990-1 | Nickelodeons You Can't Do That On Television Final Season Lost Ep 142 ' Learning' ( 1990)
+[SERIES,LONG] 1947 | 9h57 | invader-zim-repaired | Invader Zim ★ Award Winning Animation in English and Spanish with Subtitles and MKV
+1917 | 23m | nickelodeons-you-cant-do-that-on-television-final-season-lost-ep-142-learning-1990-1 | Nickelodeons You Can't Do That On Television Final Season Lost Ep 142 ' Learning' ( 1990)
+1895 | 2h12 | blues-clues-blue-skidoo-we-can-too-full-episodes | Blues Clues: blue skidoo we can too Full Episodes
+1895 | 46m | the-adventures-of-the-little-koala | The Adventures Of The Little Koala
+1893 | 6m | youtube_zbmfQ8pB0Bs | Burial of the Nickelodeon Time Capsule
+[LONG] 1891 | 6h49 | out-of-control_202407 | Out Of Control (1984)
 [LONG] 1883 | 4h08 | TVRecordingCBSFoxNickelodeonSeptember71990 | TV Recording CBS Fox Nickelodeon September 7, 1990
-1881 | 2h59 | vhs-tape-nickelodeon-nick-at-night-taxi-appreciation-week-seven-episodes-of-taxi | VHS Tape - Nickelodeon - Nick at Night - Taxi Appreciation Week - Seven Episodes of Taxi
+1880 | 2h59 | vhs-tape-nickelodeon-nick-at-night-taxi-appreciation-week-seven-episodes-of-taxi | VHS Tape - Nickelodeon - Nick at Night - Taxi Appreciation Week - Seven Episodes of Taxi
+[SERIES] 1879 | 12m | opening-and-closing-to-snow-day-2000-vhs | Opening and Closing to Snow Day 2000 VHS
+1874 | 22m | green-acres-we-are-there | Green Acres We Are There (1989)
+1872 | 24m | figure-it-out-s03e37 | Figure It Out Family Style Episode 37 (High Quality)
 1870 | 22m | RRM6K03 | Fifteen- Season 2 Premiere
-1870 | 6m | youtube_zbmfQ8pB0Bs | Burial of the Nickelodeon Time Capsule
-1857 | 24m | figure-it-out-s03e37 | Figure It Out Family Style Episode 37 (High Quality)
+1867 | 10m | stickin-around-ice-cream-you-scream | Nickelodeon Stickin Around airing from October 22, 2000 (Old TV Capture, 2nd segment)
 [LONG] 1856 | 5h00 | 1000178466 | Nick Jr/Nickelodeon (August 23, 2007) Full Ideal Recording
 1840 | 45m | NTF-noozles_11-26-1992 | Nick's Thanksgiving Fest / Noozles (incomplete) November 26, 1992 [W/O/C]
-1826 | 22m | green-acres-we-are-there | Green Acres We Are There (1989)
-[LONG] 1823 | 3h48 | the-2017-nickelodeon-kids-choice-awards-backhaul-1080i-h-264-35mbps-mpa-2.0-alani-s | Nickelodeon Kids’ Choice Awards (2017–2019) — BACKHAUL COLLECTION
-1818 | 2h12 | blues-clues-blue-skidoo-we-can-too-full-episodes | Blues Clues: blue skidoo we can too Full Episodes
-1818 | 46m | the-adventures-of-the-little-koala | The Adventures Of The Little Koala
 1816 | 24m | RoundhouseAgeS3E9 | Roundhouse- Age (S3E9)
-[SERIES] 1799 | 12m | opening-and-closing-to-snow-day-2000-vhs | Opening and Closing to Snow Day 2000 VHS
+[LONG] 1812 | 3h48 | the-2017-nickelodeon-kids-choice-awards-backhaul-1080i-h-264-35mbps-mpa-2.0-alani-s | Nickelodeon Kids’ Choice Awards (2017–2019) — BACKHAUL COLLECTION
 1792 | 1h57 | snick-may-4-1996_202209 | SNICK 5/4/96
-1756 | 24m | figure-it-out-s04e35 | Figure It Out Wild Style Episode 35 (High Quality)
-1753 | 24m | figure-it-out-s03e32 | Figure It Out Family Style Episode 32 (High Quality)
+[LONG] 1787 | 3h57 | snick-iversary-reconstruction-v-2.0 | SNICK-IVERSARY RECONSTRUCTION 08-14-93 v2.4
+[LONG] 1781 | 3h52 | nick-at-nite-january-3-1998-pt-3 | Nick At Nite January 3, 1998 Pt 3
+1780 | 24m | figure-it-out-s04e35 | Figure It Out Wild Style Episode 35 (High Quality)
+1777 | 1h04 | vhstape2012 | VHS MOVIE
+[SERIES] 1774 | 58m | you-cut-20250711-025240188 | Nick Jr. Dora the Explorer: Happy Valentine's Day (2002 VHS)
+1768 | 24m | noahknowsbestepisode2thecomputervhsrip | Noah Knows Best Episode 2 The Computer VHS Rip
+[SERIES] 1763 | 11m | img-4842_202304 | Opening to The Adventures of Jimmy Neutron, Boy Genius Jet Fusion 2004 VHS
+1761 | 24m | figure-it-out-s03e32 | Figure It Out Family Style Episode 32 (High Quality)
+1745 | 1h41 | harriet-the-spy_202502 | Harriet The Spy VHS Rip
 1743 | 15m | nick-jr.-uk-rainbow-episode | Nick Jr. UK (Nick Jr. Classics): Rainbow Episode
-1741 | 24m | noahknowsbestepisode2thecomputervhsrip | Noah Knows Best Episode 2 The Computer VHS Rip
-1710 | 24m | all.-that.-s-02-e-03.218.-da.-brat.-vhs-rip.-aac.-2.0.-h.-264-neek | All That Season 2 Episode 3
-[SERIES] 1710 | 11m | img-4842_202304 | Opening to The Adventures of Jimmy Neutron, Boy Genius Jet Fusion 2004 VHS
-1692 | 1h04 | vhstape2012 | VHS MOVIE
-1690 | 1h58 | tak-juju-the-trouble-with-magic | Tak and the Power of Juju: The Trouble with Magic (MP4 File Only)
-1676 | 10m | stickin-around-ice-cream-you-scream | Nickelodeon Stickin Around airing from October 22, 2000 (Old TV Capture, 2nd segment)
-1669 | 1h41 | harriet-the-spy_202502 | Harriet The Spy VHS Rip
-1669 | 2h22 | teletoon-ren-and-stimpy-woc | VHS TV - TELETOON - REN & STIMPY - 1998 - WOC
-[SERIES] 1664 | 58m | you-cut-20250711-025240188 | Nick Jr. Dora the Explorer: Happy Valentine's Day (2002 VHS)
-[SERIES] 1653 | 12m | opening-to-good-burger-special-edtion-vhs-2000-release | Opening To Good Burger Special Edtion VHS (2000 Release)
-1630 | 44m | nickelodeon-ho-ho-holiday-special | Nickelodeon Ho Ho Holiday Special
-1628 | 27m | youtube-K64xagTWMoE | Youtube: K64xagTWMoE - KaBlam! - Year Round Fun (VHS-Rip) (almost complete)
-[LONG] 1625 | 3h52 | nick-at-nite-january-3-1998-pt-3 | Nick At Nite January 3, 1998 Pt 3
-[LONG] 1621 | 7h57 | YCDTOTV79 | YCDTOTV Seven 1979 episodes
-1609 | 24m | all.-that.-s-02-e-16.231.-terry.-ellis.-vhs-rip.-aac.-2.0.-h.-264-bertie-at | All That Season 2 Episode 16
-[LONG] 1594 | 21h10 | uk-television-recordings-library-2 | UK Television Recordings Library #2
-[LONG] 1588 | 5h16 | WXTX54nickelodeonPowerrangersrenandstimpy | VHS - WXTX FOX 54 & Nickelodeon - Power Rangers - Ren & Stimpy -1994 - WOC
-1569 | 24m | figure-it-out-s02e09 | Figure It Out Season 2 Episode 9 (High Quality)
-1566 | 1h10 | youtube-CXHZ6vidD94 | The Electric Piper (2003) HIGH QUALITY [RARE]
-[LONG] 1565 | 6h49 | out-of-control_202407 | Out Of Control (1984)
+[SERIES] 1732 | 12m | opening-to-good-burger-special-edtion-vhs-2000-release | Opening To Good Burger Special Edtion VHS (2000 Release)
+1722 | 24m | all.-that.-s-02-e-03.218.-da.-brat.-vhs-rip.-aac.-2.0.-h.-264-neek | All That Season 2 Episode 3
+1680 | 1h58 | tak-juju-the-trouble-with-magic | Tak and the Power of Juju: The Trouble with Magic (MP4 File Only)
+[LONG] 1658 | 21h10 | uk-television-recordings-library-2 | UK Television Recordings Library #2
+1657 | 2h22 | teletoon-ren-and-stimpy-woc | VHS TV - TELETOON - REN & STIMPY - 1998 - WOC
+1657 | 27m | youtube-K64xagTWMoE | Youtube: K64xagTWMoE - KaBlam! - Year Round Fun (VHS-Rip) (almost complete)
+1649 | 2h26 | wild-thornberrys_202610 | Wild Thornberrys Marathon on Nickelodeon 2000's
+1647 | 44m | nickelodeon-ho-ho-holiday-special | Nickelodeon Ho Ho Holiday Special
+[SERIES] 1646 | 29m | super-sloppy-double-dare-valentine-special-master-tape | Super Sloppy Double Dare - Valentine Special (Master Tape)
+1637 | 1h59 | jimmy-timmy-power-hour-original-broadcast | Jimmy Timmy Power Hour Broadcast May 8, 2004
+[LONG] 1622 | 7h57 | YCDTOTV79 | YCDTOTV Seven 1979 episodes
+1622 | 24m | all.-that.-s-02-e-16.231.-terry.-ellis.-vhs-rip.-aac.-2.0.-h.-264-bertie-at | All That Season 2 Episode 16
+1604 | 5m | wlrn-pbs-kids-thomas-friends-opening-closing-2015-poor-quality_202501 | WLRN ( PBS Kids) Thomas & Friends Opening & Closing (2015, Poor Quality)
+1600 | 1h10 | youtube-CXHZ6vidD94 | The Electric Piper (2003) HIGH QUALITY [RARE]
+1597 | 1h01 | nickelodeon-october-16th-1996-commerical-breaks | Nickelodeon October 16th 1996 Commerical Breaks
+1588 | 24m | figure-it-out-s02e09 | Figure It Out Season 2 Episode 9 (High Quality)
+1583 | 25m | weinerville-loca-cola | Weinerville - Loca Cola WOC (1995)
 1563 | 24m | RoundhouseMaterialismS3E7 | Roundhouse- Materialism (S3E7)
 [SERIES,LONG] 1561 | 3h01 | ForeverBogusNickstalgia2016 | Forever Bogus - Nickstalgia (Full VHS Mixtape 2016)
 [SERIES] 1557 | 4m | 2000s-nickelodeon-nick-jr-nostalgia-you-tube-720p | 2000s Nickelodeon/Nick Jr Nostalgia
-1552 | 1h59 | jimmy-timmy-power-hour-original-broadcast | Jimmy Timmy Power Hour Broadcast May 8, 2004
-1538 | 25m | weinerville-loca-cola | Weinerville - Loca Cola WOC (1995)
-1530 | 24m | figure-it-out-s04e12 | Figure It Out Wild Style Episode 12 (High Quality)
+1540 | 24m | figure-it-out-s04e12 | Figure It Out Wild Style Episode 12 (High Quality)
 1525 | 24m | RoundhouseRightsS3E11 | Roundhouse- Rights (S3E11)
-1511 | 24m | figure-it-out-s03e11 | Figure It Out Family Style Episode 11 (High Quality)
-[SERIES] 1507 | 29m | super-sloppy-double-dare-valentine-special-master-tape | Super Sloppy Double Dare - Valentine Special (Master Tape)
+1524 | 24m | figure-it-out-s03e11 | Figure It Out Family Style Episode 11 (High Quality)
+1518 | 24m | figure-it-out-s03e40 | Figure It Out Family Style Episode 40 (High Quality)
 [LONG] 1503 | 12h20 | 1998-all-in-the-family-nick-at-nite-norman-lear-picks-marathon-5-nights-woc_202506 | 1998 All In The Family Nick At Nite Norman Lear Picks Marathon 5 Nights WOC
-1498 | 24m | figure-it-out-s03e40 | Figure It Out Family Style Episode 40 (High Quality)
-1480 | 5m | wlrn-pbs-kids-thomas-friends-opening-closing-2015-poor-quality_202501 | WLRN ( PBS Kids) Thomas & Friends Opening & Closing (2015, Poor Quality)
+1502 | 1h31 | the-willies_202111 | The Willies (VHS)
+[LONG] 1499 | 5h50 | vhs-tape-1984.12.01-wvrb-the-outer-limits-wtbs-lost-in-space-the-adventures-of-t | VHS Tape - 1984.12.01 - WVRB - The Outer Limits - WTBS - Lost in Space, The Adventures of 
+1498 | 1h30 | 1000157393 | Nickelodeon Rugrats Halloween Marathon (September 20, 2011) Full Ideal Recording
+[SERIES] 1493 | 7m | opening-to-rugrats-go-wild-2003-vhs-true-hq | Opening to Rugrats Go Wild 2003 VHS [True HQ]
+[SERIES] 1462 | 10m | img-8489 | Opening to Rugrats Christmas 2002 VHS
 [SERIES] 1457 | 8m | OpeningToSpongeBobSquarepantsFearOfAKrabbyPatty2005VHS | Opening To Sponge Bob Squarepants Fear Of A Krabby Patty 2005 VHS
-[LONG] 1455 | 5h50 | vhs-tape-1984.12.01-wvrb-the-outer-limits-wtbs-lost-in-space-the-adventures-of-t | VHS Tape - 1984.12.01 - WVRB - The Outer Limits - WTBS - Lost in Space, The Adventures of 
-1432 | 1h02 | all.-that.-9x-00-r-u-all-that.flashbacks-37 | All That - 9x00 R U All That
-1427 | 11m | youtube-5ueyh1Yma2o | Original 1990 Tour Videos from Nickelodeon Studios | The Splat
-1419 | 24m | figure-it-out-s04e38 | Figure It Out Wild Style Episode 38 (High Quality)
-1419 | 24m | nickletsjustplaygohealthychallenge | Nickelodeon - Let's Just Play Go Healthy Challenge
-[SERIES] 1397 | 6m | opening-to-snow-day-2000-vhs-true-hq | Opening to Snow Day 2000 VHS [True HQ]
-[SERIES] 1381 | 9m | opening-to-rugrats-go-wild-2003-vhs_202403 | Opening to Rugrats Go Wild 2003 VHS
-1373 | 24m | figure-it-out-s04e09 | Figure It Out Wild Style Episode 9 (High Quality)
-1370 | 24m | figure-it-out-s03e08 | Figure It Out Family Style Episode 8 (High Quality)
-1352 | 24m | figure-it-out-s01e24 | Figure It Out Season 1 Episode 24 (High Quality)
-[LONG] 1348 | 3h22 | misc-fox-nickelodeon-etc-fall-1993-complete-tape | Misc. FOX, Nickelodeon, etc Fall 1993
-1345 | 12m | universalvhstape | Universal Studios Orlando Promotional VHS Tape - Vacation Planning Video - Westgate Lakes
-[SERIES] 1332 | 5m | opening-to-spongebob-squarepants-sponge-buddies-2002-vhs-true-hq | Opening to SpongeBob SquarePants: Sponge Buddies 2002 VHS [True HQ]
-[SERIES] 1330 | 7m | closing-to-rugrats-go-wild-2003-vhs | Closing to Rugrats Go Wild 2003 VHS
-1329 | 24m | all.-that.-s-02-e-11.226.-xscape.-vhs-rip.-aac.-2.0.-h.-264-clerk-37-at | All That Season 2 Episode 11
-1326 | 25m | mr.wizardsworld1985gluingstyrofoamconvertvideoonline.com | Mr. Wizard's World (1985)- Gluing Styrofoam
-1325 | 24m | figure-it-out-s04-e16 | Figure It Out Wild Style Episode 16 (High Quality)
-[SERIES] 1320 | 10m | opening-to-rugrats-in-paris-the-movie-2001-vhs_202403 | Opening to Rugrats in Paris The Movie 2001 VHS
-1315 | 1h02 | rugrats-angelica-knows-best-full-1998-vhs | Rugrats: Angelica Knows Best (FULL 1998 VHS)
-[SERIES] 1314 | 1h32 | back-at-the-barnyard-cowman-the-uddered-avenger-dvd-rip | Back At The Barnyard Cowman The Uddered Avenger ( DVD RIP)
-1314 | 24m | figure-it-out-s01e36 | Figure It Out Season 1 Episode 36 (High Quality)
-1307 | 2h21 | nickelodeon-maniac-challenge-1992 | Nickelodeon Maniac Challenge (1992)
-[SERIES] 1306 | 11m | youtube-ckrBLk6HVuw | Youtube: ckrBLk6HVuw - The Splat - Premiere Week Bump Set (480p SD)
-1297 | 1h02 | in-shot-20240714-000447167 | Nickelodeon, 2024 Kids' Choice Awards
-1291 | 1h04 | vol-219-the-disney-channel-donald-duck-presents-pinwheel-nick-1 | Disney Channel and Nickelodeon Programming Block: 1988
+1444 | 11m | youtube-5ueyh1Yma2o | Original 1990 Tour Videos from Nickelodeon Studios | The Splat
+[SERIES] 1443 | 6m | closing-to-rugrats-in-paris-the-movie-2001-vhs | Closing to Rugrats in Paris The Movie 2001 VHS
+[SERIES] 1441 | 6m | opening-to-snow-day-2000-vhs-true-hq | Opening to Snow Day 2000 VHS [True HQ]
+[SERIES] 1437 | 6m | opening-to-rugrats-chuckie-the-brave-1996-vhs-true-hq | Opening to Rugrats: Chuckie the Brave 1996 VHS [True HQ]
+1435 | 1h02 | all.-that.-9x-00-r-u-all-that.flashbacks-37 | All That - 9x00 R U All That
+1432 | 24m | nickletsjustplaygohealthychallenge | Nickelodeon - Let's Just Play Go Healthy Challenge
+[SERIES] 1432 | 9m | opening-to-rugrats-go-wild-2003-vhs_202403 | Opening to Rugrats Go Wild 2003 VHS
+1431 | 24m | figure-it-out-s04e38 | Figure It Out Wild Style Episode 38 (High Quality)
+[SERIES] 1427 | 8m | videoplayback_20260409_2312 | Opening to Nick Jr. Celebrates Spring! 2004 DVD
+1398 | 12m | universalvhstape | Universal Studios Orlando Promotional VHS Tape - Vacation Planning Video - Westgate Lakes
+[LONG] 1387 | 6h09 | atlantis-nick-at-nite-pbs-kids-abc-espn-tape-woc-1997-to-2005 | Toon Disney, Nick@Nite, PBS Kids, ABC, and ESPN (1997-2005)
+1384 | 24m | figure-it-out-s04e09 | Figure It Out Wild Style Episode 9 (High Quality)
+1378 | 24m | figure-it-out-s03e08 | Figure It Out Family Style Episode 8 (High Quality)
+1366 | 24m | figure-it-out-s01e24 | Figure It Out Season 1 Episode 24 (High Quality)
+[SERIES] 1365 | 10m | opening-to-rugrats-in-paris-the-movie-2001-vhs_202403 | Opening to Rugrats in Paris The Movie 2001 VHS
+1356 | 1h02 | rugrats-angelica-knows-best-full-1998-vhs | Rugrats: Angelica Knows Best (FULL 1998 VHS)
+[SERIES] 1354 | 5m | opening-to-spongebob-squarepants-sponge-buddies-2002-vhs-true-hq | Opening to SpongeBob SquarePants: Sponge Buddies 2002 VHS [True HQ]
+1352 | 25m | mr.wizardsworld1985gluingstyrofoamconvertvideoonline.com | Mr. Wizard's World (1985)- Gluing Styrofoam
+[SERIES] 1344 | 7m | closing-to-rugrats-go-wild-2003-vhs | Closing to Rugrats Go Wild 2003 VHS
+1339 | 24m | all.-that.-s-02-e-11.226.-xscape.-vhs-rip.-aac.-2.0.-h.-264-clerk-37-at | All That Season 2 Episode 11
+1336 | 24m | figure-it-out-s04-e16 | Figure It Out Wild Style Episode 16 (High Quality)
+[SERIES] 1335 | 1h32 | back-at-the-barnyard-cowman-the-uddered-avenger-dvd-rip | Back At The Barnyard Cowman The Uddered Avenger ( DVD RIP)
+1335 | 2h03 | nick-at-nite-1 | Nick At Nite (WOC) (2005)
+1333 | 2h56 | nickelodeon-nicksgiving-2005 | Nickelodeon Nicksgiving 2005 - "Barney's Great Adventure", "Barbie and the Magic of Pegasu
+[SERIES] 1329 | 11m | youtube-ckrBLk6HVuw | Youtube: ckrBLk6HVuw - The Splat - Premiere Week Bump Set (480p SD)
+1326 | 24m | figure-it-out-s01e36 | Figure It Out Season 1 Episode 36 (High Quality)
+1316 | 1h02 | in-shot-20240714-000447167 | Nickelodeon, 2024 Kids' Choice Awards
+[LONG] 1312 | 4h21 | nickelodeonsnickthanksgiving1997 | Nickelodeon Snick Thanksgiving 1997
+1302 | 24m | figure-it-out-s01e13 | Figure It Out Season 1 Episode 13 (High Quality)
+1292 | 25m | yo-gabba-gabba-imagine-british-english-1 | Yo Gabba Gabba - Imagine (UK version)
 [LONG] 1290 | 3h50 | VHS-NICKLATINBR-03SHOWS | VHS | Nickelodeon Latin America - 3 programas (Português Brasileiro)
-[LONG] 1286 | 8h12 | cry-baby-lane-collection | Cry Baby Lane (Multiple Airings)
-1285 | 24m | figure-it-out-s01e13 | Figure It Out Season 1 Episode 13 (High Quality)
-1279 | 24m | all.-that.-s-02-e-06.221.-the.-twinz.-vhs-rip.-aac.-2.0.-h.-264-bertie-at | All That Season 2 Episode 6
-1271 | 1h40 | nick050893 | Nickelodeon (May 8, 1993)
-1270 | 25m | yo-gabba-gabba-imagine-british-english-1 | Yo Gabba Gabba - Imagine (UK version)
-[SERIES] 1262 | 8m | opening-to-rugrats-discover-america-2000-vhs_202403 | Opening to Rugrats Discover America 2000 VHS
-1258 | 2h03 | nick-at-nite-1 | Nick At Nite (WOC) (2005)
-[SERIES] 1258 | 10m | opening-to-rugrats-grandpas-favorite-stories-1997-demo-vhs-true-hq-0696r-ymdhk | Opening To Rugrats Grandpa's Favorite Stories 1997 Demo VHS
-[LONG] 1250 | 4h21 | nickelodeonsnickthanksgiving1997 | Nickelodeon Snick Thanksgiving 1997
-1245 | 24m | figure-it-out-s02e35 | Figure It Out Season 2 Episode 35 (High Quality)
-1244 | 24m | figure-it-out-s02e02 | Figure It Out Season 2 Episode 2 (High Quality)
-[LONG] 1239 | 5h07 | athena-p-lore-videos | Athena P's Lore Videos
-1232 | 6m | nick-toons-uk-adverts-continuity-2009 | Nick Toons UK - Adverts & Continuity (2009)
-1221 | 24m | figure-it-out-s03e16 | Figure It Out Family Style Episode 16 (High Quality)
-1210 | 28m | nickelodeon-friday-22-nd-september-2000-1 | Nickelodeon UK: (Friday 22nd September 2000)
-1202 | 2h55 | space-cases | Space Cases Recordings
-1195 | 2h01 | kirby-and-a-little-nick | Kirby and a fragment of Nickelodeon
-1182 | 4m | youtube-w-qcpexq4VU | INVADER ZIM LOST EPISODE (RARE!!!)
-1177 | 13m | figure-it-out-s02e27-part1 | Figure It Out Season 2 Episode 27 (Part 1 Only)
-[LONG] 1177 | 5h26 | nicktoons-jetix-and-comedy-central-woc-tape-summer-2007 | Cartoon Mixtape (July-September 2007)
+[LONG] 1284 | 8h12 | cry-baby-lane-collection | Cry Baby Lane (Multiple Airings)
+1282 | 24m | all.-that.-s-02-e-06.221.-the.-twinz.-vhs-rip.-aac.-2.0.-h.-264-bertie-at | All That Season 2 Episode 6
+[SERIES] 1277 | 8m | opening-to-rugrats-discover-america-2000-vhs_202403 | Opening to Rugrats Discover America 2000 VHS
+[SERIES] 1274 | 10m | opening-to-rugrats-grandpas-favorite-stories-1997-demo-vhs-true-hq-0696r-ymdhk | Opening To Rugrats Grandpa's Favorite Stories 1997 Demo VHS
+1273 | 6m | nick-toons-uk-adverts-continuity-2009 | Nick Toons UK - Adverts & Continuity (2009)
+1268 | 1h58 | nickelodeon-teenick-premiere-party-september-12-2004-nearly-complete-broadca | Nickelodeon TEENick Premiere Party - September 12, 2004 (Nearly Complete Broadcast Reconst
+[SERIES] 1258 | 13m | opening-and-closing-to-jimmy-neutron-boy-genius-2002-vhs | Opening and Closing to Jimmy Neutron: Boy Genius 2002 VHS
+1257 | 24m | figure-it-out-s02e35 | Figure It Out Season 2 Episode 35 (High Quality)
+1252 | 24m | figure-it-out-s02e02 | Figure It Out Season 2 Episode 2 (High Quality)
+1249 | 28m | nickelodeon-friday-22-nd-september-2000-1 | Nickelodeon UK: (Friday 22nd September 2000)
+[LONG] 1245 | 5h07 | athena-p-lore-videos | Athena P's Lore Videos
+[SERIES] 1240 | 1h16 | nick-jr.s-imagine-that-2001-vhs-hq | Nick Jr.'s Imagine That! (2001 VHS)
+1236 | 24m | figure-it-out-s03e16 | Figure It Out Family Style Episode 16 (High Quality)
+1222 | 2h01 | kirby-and-a-little-nick | Kirby and a fragment of Nickelodeon
+[LONG] 1218 | 5h26 | nicktoons-jetix-and-comedy-central-woc-tape-summer-2007 | Cartoon Mixtape (July-September 2007)
+1215 | 2h55 | space-cases | Space Cases Recordings
+1199 | 4m | youtube-w-qcpexq4VU | INVADER ZIM LOST EPISODE (RARE!!!)
+1198 | 13m | figure-it-out-s02e27-part1 | Figure It Out Season 2 Episode 27 (Part 1 Only)
+1195 | 54m | fb-vid-1433238805761170843 | Rugrats: Chuckie The Brave (VHS Rip 1996)
+[LONG] 1186 | 3h08 | nick-2011-tape | Nickelodeon 2011/2012 vhs Tape
+[SERIES] 1182 | 46m | vhs-tape-rock-video-monthly-november-1993-heavy-metal-releases | VHS Tape - Rock Video Monthly - November 1993 Heavy Metal Releases
+1179 | 18m | one-saturday-morning-bugs-bunny-and-tweety-show-ads-1999 | One Saturday Morning: "Bugs Bunny and Tweety Show" ads-1999
+[SERIES] 1176 | 1h38 | sponge-bob-square-pants-spongicus-full-dvd-rip | SpongeBob SquarePants Spongicus ( Full DVD RIP)
 1174 | 2h03 | 2008-vhs-blank-mixtape-february-and-april-2008 | 2008 VHS Blank Mixtape (February, April 2008)
-[SERIES] 1174 | 8m | videoplayback_20260409_2312 | Opening to Nick Jr. Celebrates Spring! 2004 DVD
-[SERIES] 1160 | 46m | vhs-tape-rock-video-monthly-november-1993-heavy-metal-releases | VHS Tape - Rock Video Monthly - November 1993 Heavy Metal Releases
-[SERIES] 1152 | 13m | opening-and-closing-to-jimmy-neutron-boy-genius-2002-vhs | Opening and Closing to Jimmy Neutron: Boy Genius 2002 VHS
-1148 | 54m | fb-vid-1433238805761170843 | Rugrats: Chuckie The Brave (VHS Rip 1996)
-1137 | 24m | figure-it-out-s02e30-hq | Figure It Out Season 2 Episode 30 (High Quality)
+[SERIES,LONG] 1172 | 9h50 | chop-suey-trio | Three Delivery AKA Chop Suey Trio S01 576p PDTV AVC MP3 1.0 x264-DJSF
+[SERIES] 1170 | 11m | opening-and-closing-to-harriet-the-spy-1996-vhs | Opening and Closing to Harriet The Spy 1997 VHS
+1168 | 1h00 | vintage-vhs-rugrats-kwanzaa-a-double-length-kwanzaa-celebration | [Vintage VHS] Rugrats: Kwanzaa, A double-length Kwanzaa celebration!
+1167 | 27m | kablam-3-d-nogglevision-tombstone-pizza-vhs | Kablam! 3D Video Nickelodeon Tombstone Pizza VHS
+[SERIES] 1154 | 9m | opening-and-closing-to-lazy-town-robbies-greatest-misses-2006-vhs | Opening and Closing to LazyTown: Robbie's Greatest Misses 2006 VHS
+1153 | 7m | the-rare-vhs-version-of-the-rugrats-movie-part-2 | The Rare VHS Version of The Rugrats Movie Part 2
+[SERIES] 1147 | 23m | master-tape-of-the-adventures-of-jimmy-neutron | Master Tape of The Adventures of Jimmy Neutron
+[LONG] 1147 | 5h00 | nickelodeon-playdate-november-10-2011-full-broadcast-recreation | Nickelodeon Playdate November 10 2011 Full Broadcast( Recreation)
+1146 | 24m | figure-it-out-s02e30-hq | Figure It Out Season 2 Episode 30 (High Quality)
+[SERIES] 1145 | 9m | img-7750_202305 | Opening to Rugrats Halloween 2002 VHS
 [SERIES,LONG] 1136 | 6h17 | vts-01-1_20260808 | Nick At Nite WOC VHS Recording (January 2000)
-[SERIES] 1135 | 1h38 | sponge-bob-square-pants-spongicus-full-dvd-rip | SpongeBob SquarePants Spongicus ( Full DVD RIP)
-1132 | 7m | the-rare-vhs-version-of-the-rugrats-movie-part-2 | The Rare VHS Version of The Rugrats Movie Part 2
-[SERIES,LONG] 1131 | 9h50 | chop-suey-trio | Three Delivery AKA Chop Suey Trio S01 576p PDTV AVC MP3 1.0 x264-DJSF
-[SERIES] 1127 | 11m | opening-and-closing-to-harriet-the-spy-1996-vhs | Opening and Closing to Harriet The Spy 1997 VHS
-1118 | 24m | all.-that.-s-02-e-10.225.-christmas.-run.-dmc.-vhs-rip.-aac.-2.0.-h.-264-sketch.the.-cow-at | All That Season 2 Episode 10
-[SERIES] 1111 | 23m | master-tape-of-the-adventures-of-jimmy-neutron | Master Tape of The Adventures of Jimmy Neutron
-[SERIES] 1109 | 9m | img-7750_202305 | Opening to Rugrats Halloween 2002 VHS
-[SERIES] 1099 | 9m | opening-and-closing-to-lazy-town-robbies-greatest-misses-2006-vhs | Opening and Closing to LazyTown: Robbie's Greatest Misses 2006 VHS
-1097 | 27m | dont-touch-that-box-2 | Eureeka's Castle - S00E03 - Don't Touch That Box
-[SERIES] 1097 | 1h16 | nick-jr.s-imagine-that-2001-vhs-hq | Nick Jr.'s Imagine That! (2001 VHS)
+1135 | 24m | all.-that.-s-02-e-10.225.-christmas.-run.-dmc.-vhs-rip.-aac.-2.0.-h.-264-sketch.the.-cow-at | All That Season 2 Episode 10
+[SERIES] 1121 | 42m | little-bear-rainy-day-tales | Maurice Sendak's Little Bear: Rainy Day Tales (2000 VHS)
+[LONG] 1120 | 3h34 | nicktoons-24-hour-scare-a-thon | Nicktoons 24 Hour Scare-A-Thon (2004)
+[SERIES] 1118 | 47m | img-4512_202409 | Rugrats: The Santa Experience 1998 VHS (Lyrick Studios Print)
+1118 | 5m | r.-i.-p.-noggin-the-history-of-noggin-and-its-shutdown | R.I.P. Noggin ｜ The History of Noggin and its Shutdown
+[LONG] 1114 | 8h53 | dragon-ball-z-kai-02-cut-c-w_20250930 | Dragon Ball Z Kai nicktoons broadcast v2
+1112 | 27m | dont-touch-that-box-2 | Eureeka's Castle - S00E03 - Don't Touch That Box
+1110 | 53m | fb-vid-4253646894663795652 | Rugrats: A Baby's Gotta Do What a Baby's Gotta Do (VHS Rip 1996)
+[SERIES] 1088 | 8m | closing-to-rugrats-discover-america-2000-vhs_202403 | Closing to Rugrats Discover America 2000 VHS
 1087 | 35m | 1998-ipanat.-joulu.-seikkailut.-vhsrip.-ln | Ipanat: Joulu Seikkailut (VHS)
-[LONG] 1087 | 6h09 | atlantis-nick-at-nite-pbs-kids-abc-espn-tape-woc-1997-to-2005 | Toon Disney, Nick@Nite, PBS Kids, ABC, and ESPN (1997-2005)
-[LONG] 1081 | 5h00 | nickelodeon-playdate-november-10-2011-full-broadcast-recreation | Nickelodeon Playdate November 10 2011 Full Broadcast( Recreation)
-[LONG] 1078 | 8h53 | dragon-ball-z-kai-02-cut-c-w_20250930 | Dragon Ball Z Kai nicktoons broadcast v2
-[SERIES] 1077 | 8m | closing-to-rugrats-discover-america-2000-vhs_202403 | Closing to Rugrats Discover America 2000 VHS
-1075 | 5m | r.-i.-p.-noggin-the-history-of-noggin-and-its-shutdown | R.I.P. Noggin ｜ The History of Noggin and its Shutdown
-[LONG] 1063 | 3h30 | spawnkillersgrinchbeavis | Spawn (HBO), Natural Born Killers, Beavis & Butthead, How The Grinch Stole Christmas, Angr
+[SERIES,LONG] 1085 | 6h21 | vts-01-1_20260307 | WVAH Fox 11/Nick at Nite/HBO/WVVA-6 WOC VHS Recording (Fall 1992)
+[LONG] 1075 | 3h30 | spawnkillersgrinchbeavis | Spawn (HBO), Natural Born Killers, Beavis & Butthead, How The Grinch Stole Christmas, Angr
+1068 | 30m | you-cant-do-that-on-tv-1993 | 1993 You Cant Do That On TV "Science"
+1062 | 24m | all.-that.-s-02-e-07.222.-monteco.-vhs-rip.-aac.-2.0.-h.-264-nashville-vhs-at | All That Season 2 Episode 7
+[SERIES] 1061 | 8m | img-8487 | Opening to Rugrats The Santa Experience 1998 VHS
 1059 | 19m | 2024-03-27-12-57-31 | Nickelodeon 1989 broadcast found on Goodwill VHS tape
-[LONG] 1059 | 3h34 | nicktoons-24-hour-scare-a-thon | Nicktoons 24 Hour Scare-A-Thon (2004)
-[SERIES] 1057 | 47m | img-4512_202409 | Rugrats: The Santa Experience 1998 VHS (Lyrick Studios Print)
-1054 | 53m | fb-vid-4253646894663795652 | Rugrats: A Baby's Gotta Do What a Baby's Gotta Do (VHS Rip 1996)
-1050 | 24m | all.-that.-s-02-e-07.222.-monteco.-vhs-rip.-aac.-2.0.-h.-264-nashville-vhs-at | All That Season 2 Episode 7
-1047 | 1h03 | rockos-modern-life-with-friends-like-these....-nickelodeon.-paramount.-viacom.-1997 | Rocko's Modern Life With Friends Like These.... Nickelodeon.Paramount.Viacom.1997
-1046 | 30m | you-cant-do-that-on-tv-1993 | 1993 You Cant Do That On TV "Science"
-1043 | 1h58 | nickelodeon-teenick-premiere-party-september-12-2004-nearly-complete-broadca | Nickelodeon TEENick Premiere Party - September 12, 2004 (Nearly Complete Broadcast Reconst
-[SERIES] 1041 | 42m | little-bear-rainy-day-tales | Maurice Sendak's Little Bear: Rainy Day Tales (2000 VHS)
-[SERIES] 1038 | 8m | img-8487 | Opening to Rugrats The Santa Experience 1998 VHS
-1037 | 2h56 | nickelodeon-nicksgiving-2005 | Nickelodeon Nicksgiving 2005 - "Barney's Great Adventure", "Barbie and the Magic of Pegasu
+[SERIES] 1054 | 47m | img-4564_202409 | Rugrats: A Rugrats Passover 1998 VHS (Lyrick Studios Print)
+[SERIES] 1047 | 8m | opening-to-rugrats-bedtime-bash-1997-vhs | Opening to Rugrats Bedtime Bash 1997 VHS
+[SERIES] 1041 | 7m | opening-to-rugrats-tommy-troubles-1996-vhs-1998-reprint | Opening to Rugrats Tommy Troubles 1996 VHS (1998 Reprint)
+1039 | 53m | abcfamilynicktoonsnetworkvhsrips | ABC Family & Nicktoons Network VHS Rips
+[LONG] 1038 | 3h03 | nickelodeon-studios-opening-day-celebration | Nickelodeon Studios Opening Day Celebration
 [SERIES] 1036 | 1h08 | 2_20250810_20250810_2127 | Rugrats: Return of Reptar 1999 VHS (Lyrick Studios Print)
-[SERIES] 1036 | 8m | opening-to-rugrats-bedtime-bash-1997-vhs | Opening to Rugrats Bedtime Bash 1997 VHS
-[LONG] 1021 | 3h08 | nick-2011-tape | Nickelodeon 2011/2012 vhs Tape
-1019 | 1h29 | adventures-of-pete-and-pete-1992 | Adventures of Pete and Pete 1992
-1018 | 53m | abcfamilynicktoonsnetworkvhsrips | ABC Family & Nicktoons Network VHS Rips
-[LONG] 1014 | 3h03 | nickelodeon-studios-opening-day-celebration | Nickelodeon Studios Opening Day Celebration
-[SERIES] 1008 | 7m | opening-to-rugrats-tommy-troubles-1996-vhs-1998-reprint | Opening to Rugrats Tommy Troubles 1996 VHS (1998 Reprint)
-[SERIES] 1005 | 47m | img-4564_202409 | Rugrats: A Rugrats Passover 1998 VHS (Lyrick Studios Print)
+1029 | 2h01 | the-best-of-home-video-openings-closings-paramount-edition-1 | The Best of Home Video Openings & Closings - Paramount Edition #1
+[SERIES] 1027 | 6m | opening-to-rugrats-the-santa-experience-1996-vhs-true-hq | Opening to Rugrats: The Santa Experience 1996 VHS [True HQ]
+1026 | 1h29 | adventures-of-pete-and-pete-1992 | Adventures of Pete and Pete 1992
+[SERIES] 1026 | 2h21 | places-nickelodeon-dvd-3-we-love-to-go-to-the-circus | Places Nickelodeon DVD 3 - We Love to Go to the Circus
+[SERIES] 1023 | 5m | opening-to-rugrats-the-santa-experience-1996-vhs-2000-reprint | Opening to Rugrats: The Santa Experience 1996 VHS (2000 Reprint)
+1022 | 22m | nick-toons-uk-monday-3rd-january-2005 | Nick Toons UK - Adverts and Continuity (Monday 3rd January 2005)
+1015 | 1h03 | rockos-modern-life-with-friends-like-these....-nickelodeon.-paramount.-viacom.-1997 | Rocko's Modern Life With Friends Like These.... Nickelodeon.Paramount.Viacom.1997
 1004 | 50m | 90-legion | Episode 90 | Legion
-[SERIES] 1002 | 6m | opening-to-rugrats-the-santa-experience-1996-vhs-true-hq | Opening to Rugrats: The Santa Experience 1996 VHS [True HQ]
-[SERIES] 994 | 2h21 | places-nickelodeon-dvd-3-we-love-to-go-to-the-circus | Places Nickelodeon DVD 3 - We Love to Go to the Circus
-991 | 22m | nick-toons-uk-monday-3rd-january-2005 | Nick Toons UK - Adverts and Continuity (Monday 3rd January 2005)
-978 | 24m | double-dare-the-quad-squad-vs.-the-colossal-shoes-1992 | Double Dare The Quad Squad Vs. The Colossal Shoes ( 1992)
-[SERIES] 974 | 6m | opening-closing-to-rugrats-phil-lil-double-trouble-1996-vhs-1997-reprint | Opening & Closing To Rugrats: Phil & Lil Double Trouble 1996 VHS (1997 Reprint)
-[SERIES] 973 | 7m | opening-a-rugrats-passover-1996-vhs-1998-reprint | Opening to A Rugrats Passover 1996 VHS (1998 Reprint)
-[SERIES] 973 | 8m | opening-to-rugrats-all-growed-up-2001-vhs-2002-reprint | Opening to Rugrats All Growed Up 2001 VHS (2002 Reprint)
-[LONG] 972 | 4h38 | tape-1-labeled-aug-05-superdog-neutron-to-end | (OUTDATED TRANSFER) Tape 1 ( Labeled Aug 05 Superdog, Neutron TO END)
-972 | 2h39 | vhstapezim2 | VHS TAPE ZIM pt.2
-[SERIES] 971 | 5m | opening-to-rugrats-the-santa-experience-1996-vhs-2000-reprint | Opening to Rugrats: The Santa Experience 1996 VHS (2000 Reprint)
-[SERIES] 965 | 7m | opening-to-rugrats-dr-tommy-pickles-1998-vhs-true-hq | Opening to Rugrats: Dr. Tommy Pickles 1998 VHS [True HQ]
-[SERIES] 964 | 8m | img-8256_202306 | Opening to A Rugrats Chanukah 1997 VHS (1998 Reprint)
-957 | 24m | figure-it-out-s01e32 | Figure It Out Season 1 Episode 32 (High Quality)
-[LONG] 957 | 5h28 | nick-11-28-99 | Nickelodeon Nov 28 1999 VHS
+[SERIES] 1003 | 6m | opening-closing-to-rugrats-phil-lil-double-trouble-1996-vhs-1997-reprint | Opening & Closing To Rugrats: Phil & Lil Double Trouble 1996 VHS (1997 Reprint)
+[SERIES] 1001 | 7m | opening-to-rugrats-dr-tommy-pickles-1998-vhs-true-hq | Opening to Rugrats: Dr. Tommy Pickles 1998 VHS [True HQ]
+[SERIES] 986 | 8m | opening-to-rugrats-all-growed-up-2001-vhs-2002-reprint | Opening to Rugrats All Growed Up 2001 VHS (2002 Reprint)
+[LONG] 984 | 4h38 | tape-1-labeled-aug-05-superdog-neutron-to-end | (OUTDATED TRANSFER) Tape 1 ( Labeled Aug 05 Superdog, Neutron TO END)
+[SERIES] 982 | 8m | img-8256_202306 | Opening to A Rugrats Chanukah 1997 VHS (1998 Reprint)
+[SERIES] 981 | 7m | opening-a-rugrats-passover-1996-vhs-1998-reprint | Opening to A Rugrats Passover 1996 VHS (1998 Reprint)
+[SERIES] 970 | 9m | img-8376_202306 | Opening to Rugrats Kwanzaa 2001 VHS
+969 | 24m | figure-it-out-s01e32 | Figure It Out Season 1 Episode 32 (High Quality)
+967 | 2h39 | vhstapezim2 | VHS TAPE ZIM pt.2
+[SERIES] 965 | 1h35 | nickstravaganza-2_202603 | Nickstravaganza! 2 (DVD Version; MP4 File Only)
 955 | 2h20 | 2016-teennick-part-2 | TeenNick/The Splat WOC VHS Recording (May 2016, Part 2)
-955 | 1h00 | vintage-vhs-rugrats-kwanzaa-a-double-length-kwanzaa-celebration | [Vintage VHS] Rugrats: Kwanzaa, A double-length Kwanzaa celebration!
-[SERIES] 947 | 9m | img-8376_202306 | Opening to Rugrats Kwanzaa 2001 VHS
-942 | 2h01 | the-best-of-home-video-openings-closings-paramount-edition-1 | The Best of Home Video Openings & Closings - Paramount Edition #1
-[SERIES] 941 | 1h28 | nostalgia-hour-1 | Nostalgia Hour, Vol. 1
-[LONG] 939 | 3h57 | snick-iversary-reconstruction-v-2.0 | SNICK-IVERSARY RECONSTRUCTION 08-14-93 v2.4
-936 | 2h13 | nickelodeon-heritage-the-90s-are-all-that | Nickelodeon Heritage - The '90s Are All That
-[LONG] 933 | 3h28 | ufo-kidnapped-good-quality-1983 | UFO Kidnapped 1983
-929 | 4m | vintage-tv-fall-1990-nickelodeon-nick-jr-bumps | [Vintage TV] Fall 1990 Nickelodeon (Nick Jr) Bumps
-927 | 54m | fb-vid-659308695726542672 | Rugrats: Angelica The Divine (VHS Rip 1996)
-[SERIES] 927 | 6m | opening-to-a-rugrats-vacation-1997-vhs | Opening to A Rugrats Vacation 1997 VHS
-[SERIES] 918 | 1h35 | nickstravaganza-2_202603 | Nickstravaganza! 2 (DVD Version; MP4 File Only)
-[SERIES,LONG] 917 | 20h23 | dvr-ts-hdtv-sdtv-432p-720p-1080p-rhinopro122-dvr-collection | DVR Broadcast Recordings Collection (TS Files)
-[SERIES,LONG] 914 | 6h21 | vts-01-1_20260307 | WVAH Fox 11/Nick at Nite/HBO/WVVA-6 WOC VHS Recording (Fall 1992)
-[SERIES] 902 | 1h34 | are-you-afraid-of-goosebumps | Are You Afraid Of Goosebumps? Volume 1
-[SERIES] 901 | 11m | catscratch-s-01-e-09-a-charge-the-first-cut-camrip-draft | [CAMRIP DRAFT] Catscratch - "Charge!" (Time-coded Workprint)
-899 | 10m | We_Try_Wednesday_-_Drawing_Childhood_Nickelodeon_Characters_From_Memory | We Try Wednesday: Drawing Childhood Nickelodeon Characters From Memory
-[SERIES] 892 | 20m | 1998-pinky-and-the-brain-s-3-e-43-pinkys-turn-2001-nick-at-nite-woc-720p | 1998 Pinky And The Brain S3E43 Pinky's Turn (2001 Nick At Nite) WOC 720p
-888 | 22m | waysidepullmypigtail | Wayside Pull My Pigtail
-879 | 21m | bobby-heenan-and-gorilla-monsoon-on-an-old-kids-favorite-you-know-the-one-hosted-by-marc-summers | Bobby Heenan And Gorilla Monsoon On Double Dare Game Show
-873 | 6m | short-films-by-short-people-the-great-switcheroo | Short Films By Short People - The Great Switcheroo
-[SERIES] 869 | 7m | opening-to-rugrats-dr-tommy-pickles-1998-vhs | Opening to Rugrats Dr Tommy Pickles 1998 VHS
-860 | 29m | ytv-the-secret-world-of-alex-mack-34-the-other-side-part-1 | YTV The Zone The Secret World Of Alex Mack WOC 1997
-[SERIES] 857 | 2h21 | places-nickelodeon-dvd-1-we-love-williamsburg-and-nannys-house | Places Nickelodeon DVD 1 - We Love Williamsburg and Nanny's House
-855 | 45m | double-dare-the-inside-scoop | Double Dare The Inside Scoop or Double Dare The Inside Slop
-[LONG] 844 | 5h01 | nick-2007 | Nickelodeon (2007) VHS Recording
-843 | 42m | nick-jr.-baby-curious-buddies-look-and-listen-at-the-park-2004-vhs | Nick Jr. Baby Curious Buddies Look And Listen At The Park ( 2004 VHS)
-833 | 12m | butt-ugly-martians-volume-zero-2001-just-entertainment-vhsrip | Butt-Ugly Martians - Volume Zero (2001, Just Entertainment - VHSrip)
-[SERIES] 833 | 4m | y-2mate.com-opening-to-blues-clues-blues-birthday-1998-vhs-360p | Opening To Blue's Clues:Blue's Birthday 1998 VHS
+951 | 54m | fb-vid-659308695726542672 | Rugrats: Angelica The Divine (VHS Rip 1996)
+951 | 4m | vintage-tv-fall-1990-nickelodeon-nick-jr-bumps | [Vintage TV] Fall 1990 Nickelodeon (Nick Jr) Bumps
+[LONG] 950 | 5h28 | nick-11-28-99 | Nickelodeon Nov 28 1999 VHS
+[SERIES] 949 | 1h28 | nostalgia-hour-1 | Nostalgia Hour, Vol. 1
+[SERIES] 949 | 6m | opening-to-a-rugrats-vacation-1997-vhs | Opening to A Rugrats Vacation 1997 VHS
+947 | 57m | nickelodeon-mush-fest-vhs | Nickelodeon Mush Fest VHS
+[LONG] 947 | 3h28 | ufo-kidnapped-good-quality-1983 | UFO Kidnapped 1983
+946 | 42m | nick-jr.-baby-curious-buddies-look-and-listen-at-the-park-2004-vhs | Nick Jr. Baby Curious Buddies Look And Listen At The Park ( 2004 VHS)
+[LONG] 940 | 5h01 | nick-2007 | Nickelodeon (2007) VHS Recording
+938 | 2h13 | nickelodeon-heritage-the-90s-are-all-that | Nickelodeon Heritage - The '90s Are All That
+[SERIES,LONG] 935 | 20h23 | dvr-ts-hdtv-sdtv-432p-720p-1080p-rhinopro122-dvr-collection | DVR Broadcast Recordings Collection (TS Files)
+[LONG] 934 | 8h24 | witf-10-04-2021-more | PBS Kids / PBS WITF-TV Harrisburg Nickelodeon (& More?) 8 Hours of VHS Recording 10/04/202
+923 | 22m | waysidepullmypigtail | Wayside Pull My Pigtail
+920 | 29m | ytv-the-secret-world-of-alex-mack-34-the-other-side-part-1 | YTV The Zone The Secret World Of Alex Mack WOC 1997
+[SERIES,LONG] 910 | 4h21 | vts-01-1_20260926_0451 | TV Land/Nick At Nite WOC VHS Recording (Fall 1999)
+[SERIES] 908 | 1h34 | are-you-afraid-of-goosebumps | Are You Afraid Of Goosebumps? Volume 1
+[SERIES] 907 | 11m | catscratch-s-01-e-09-a-charge-the-first-cut-camrip-draft | [CAMRIP DRAFT] Catscratch - "Charge!" (Time-coded Workprint)
+893 | 21m | bobby-heenan-and-gorilla-monsoon-on-an-old-kids-favorite-you-know-the-one-hosted-by-marc-summers | Bobby Heenan And Gorilla Monsoon On Double Dare Game Show
+886 | 6m | short-films-by-short-people-the-great-switcheroo | Short Films By Short People - The Great Switcheroo
+[SERIES] 886 | 4m | y-2mate.com-opening-to-blues-clues-blues-birthday-1998-vhs-360p | Opening To Blue's Clues:Blue's Birthday 1998 VHS
+885 | 1h55 | snick-premiere-08-15-92 | SNICK Premiere 08-15-92
+[SERIES] 884 | 20m | 1998-pinky-and-the-brain-s-3-e-43-pinkys-turn-2001-nick-at-nite-woc-720p | 1998 Pinky And The Brain S3E43 Pinky's Turn (2001 Nick At Nite) WOC 720p
+[LONG] 884 | 7h42 | halloween-vhs-hun | Magyar Halloween VHS
+[SERIES] 872 | 2h21 | places-nickelodeon-dvd-1-we-love-williamsburg-and-nannys-house | Places Nickelodeon DVD 1 - We Love Williamsburg and Nanny's House
+[SERIES] 871 | 7m | opening-to-rugrats-dr-tommy-pickles-1998-vhs | Opening to Rugrats Dr Tommy Pickles 1998 VHS
+868 | 45m | double-dare-the-inside-scoop | Double Dare The Inside Scoop or Double Dare The Inside Slop
+[SERIES] 864 | 4m | img-8377_202306 | Closing to Rugrats Kwanzaa 2001 VHS
+[LONG] 857 | 4h43 | disney-channel-movies-1999-and-brady-bunch-nick-at-nite-2000-tape-woc | Disney Channel (1999) and Nick@Nite (2000) WOC VHS Recording
+839 | 2h41 | nicktoons-tv-1999 | Nicktoons TV - January 2, 1999
 832 | 2h33 | part-2-compressed | SpongeBob SqaurePants Season 2 Nick Pluto TV marathon + Nick Pluto TV premiere of The Thun
-[LONG] 830 | 7h42 | halloween-vhs-hun | Magyar Halloween VHS
-[LONG] 829 | 4h43 | disney-channel-movies-1999-and-brady-bunch-nick-at-nite-2000-tape-woc | Disney Channel (1999) and Nick@Nite (2000) WOC VHS Recording
-[SERIES] 829 | 4m | img-8377_202306 | Closing to Rugrats Kwanzaa 2001 VHS
+831 | 12m | butt-ugly-martians-volume-zero-2001-just-entertainment-vhsrip | Butt-Ugly Martians - Volume Zero (2001, Just Entertainment - VHSrip)
 [LONG] 818 | 4h49 | i-love-lucy-nick-at-nite-marathon | I Love Lucy - Nick At Nite Marathon - 1990s
-815 | 18m | one-saturday-morning-bugs-bunny-and-tweety-show-ads-1999 | One Saturday Morning: "Bugs Bunny and Tweety Show" ads-1999
-802 | 24m | figure-it-out-s02e14 | Figure It Out Season 2 Episode 14 (High Quality)
+[SERIES] 814 | 55m | img-4544_202409 | Rugrats: A Rugrats Thanksgiving 1997 VHS (Lyrick Studios Print)
+812 | 6m | short-films-by-short-people-attack-of-the-hideous-pimple | Short Films By Short People - Attack of The Hideous Pimple
+811 | 33m | nickmassync | 2002/12/10 Nickelodeon Partial Invader Zim and Fairly oddparents Nickmas tv recording. WOC
+804 | 24m | figure-it-out-s02e14 | Figure It Out Season 2 Episode 14 (High Quality)
+[SERIES] 794 | 6m | opening-to-the-ren-and-stimpy-show-stinkiest-stories-1993-vhs | Opening to The Ren and Stimpy Show Stinkiest Stories 1993 VHS
 [LONG] 790 | 3h52 | 2016-teen-nick | TeenNick/The Splat WOC VHS Recording (May 2016, Part 1)
-789 | 8m | youtube-bsCN0Yx2Vbs | The most overused game graphic you never noticed | Texture Archaeology
-786 | 6m | short-films-by-short-people-attack-of-the-hideous-pimple | Short Films By Short People - Attack of The Hideous Pimple
-[LONG] 784 | 3h32 | tape-4-peep-sesame-street-blues-clues-peep | (OUTDATED TRANSFER) Tape 4 ( Peep Sesame Street Blues Clues Peep)
-[LONG] 780 | 5h18 | are-you-afraid-of-the-dark-1992-season01 | Are You Afraid Of The Dark [1992] Season 01
-780 | 2h41 | nicktoons-tv-1999 | Nicktoons TV - January 2, 1999
-779 | 57m | nickelodeon-mush-fest-vhs | Nickelodeon Mush Fest VHS
-[SERIES] 774 | 6m | opening-to-the-ren-and-stimpy-show-stinkiest-stories-1993-vhs | Opening to The Ren and Stimpy Show Stinkiest Stories 1993 VHS
-768 | 1h19 | 90s-tv-recording-of-nickelodeon_202111 | 90's TV Recording Of Nickelodeon!
-764 | 59m | blues-clues-stop-look-listen-2000-vhs-altered-version | Blue's Clues Stop Look & Listen (2000) VHS [Altered Version]
-[LONG] 763 | 6h08 | full-vhs-recording-tape-52-goodies-in-random-sauce-may-july-september-2016 | Full VHS Recording Tape # 52 Goodies In Random Sauce May July September 2016
-[SERIES] 760 | 1h01 | starting-this-fall-on-pbscover | Thomas & Friends: Starting This Fall On PBS (2004 VHS Rip)
-756 | 42m | double-dare-the-messiest-moments | Double Dare The Messiest Moments
-755 | 51m | fb-vid-4997719265732296224 | Another Rugrats: A Rugrats Vacation (VHS Rip 1997)
-754 | 27m | kablam-3-d-nogglevision-tombstone-pizza-vhs | Kablam! 3D Video Nickelodeon Tombstone Pizza VHS
+[LONG] 790 | 3h32 | tape-4-peep-sesame-street-blues-clues-peep | (OUTDATED TRANSFER) Tape 4 ( Peep Sesame Street Blues Clues Peep)
+790 | 8m | youtube-bsCN0Yx2Vbs | The most overused game graphic you never noticed | Texture Archaeology
+780 | 59m | blues-clues-stop-look-listen-2000-vhs-altered-version | Blue's Clues Stop Look & Listen (2000) VHS [Altered Version]
+778 | 51m | fb-vid-4997719265732296224 | Another Rugrats: A Rugrats Vacation (VHS Rip 1997)
+[SERIES] 776 | 1h01 | starting-this-fall-on-pbscover | Thomas & Friends: Starting This Fall On PBS (2004 VHS Rip)
+[LONG] 772 | 6h08 | full-vhs-recording-tape-52-goodies-in-random-sauce-may-july-september-2016 | Full VHS Recording Tape # 52 Goodies In Random Sauce May July September 2016
+770 | 21m | ren-and-stimpy-incomplete | ren and stimpy (incomplete airing)
+764 | 1h19 | 90s-tv-recording-of-nickelodeon_202111 | 90's TV Recording Of Nickelodeon!
+763 | 25m | youtube-pwQNotfhntQ | Youtube: pwQNotfhntQ - The Henry and June Show (1999 KaBlam! Spinoff Pilot)
+[LONG] 761 | 5h18 | are-you-afraid-of-the-dark-1992-season01 | Are You Afraid Of The Dark [1992] Season 01
+761 | 1h08 | sponge-bob-square-pants-sea-stories-vhs-2002-canadian-copy | Sponge Bob Square Pants Sea Stories (VHS 2002) (Canadian Copy)
 [SERIES] 752 | 37m | 90stvintros_united_states_nickelodeon | 90s TV Show Intro Collection: United States, Nickelodeon
-751 | 25m | youtube-pwQNotfhntQ | Youtube: pwQNotfhntQ - The Henry and June Show (1999 KaBlam! Spinoff Pilot)
-749 | 1h08 | sponge-bob-square-pants-sea-stories-vhs-2002-canadian-copy | Sponge Bob Square Pants Sea Stories (VHS 2002) (Canadian Copy)
-748 | 1h05 | fb-vid-5677921948883443528 | Rugrats: Make Room For Dil (VHS Rip 1999)
-747 | 33m | nickmassync | 2002/12/10 Nickelodeon Partial Invader Zim and Fairly oddparents Nickmas tv recording. WOC
-738 | 21m | ren-and-stimpy-incomplete | ren and stimpy (incomplete airing)
-[SERIES] 732 | 55m | img-4544_202409 | Rugrats: A Rugrats Thanksgiving 1997 VHS (Lyrick Studios Print)
-[SERIES] 725 | 9m | opening-to-rugrats-i-think-i-like-you-2000-vhs_202403 | Opening to Rugrats I Think I Like You 2000 VHS
-721 | 59m | rugrats-tales-from-the-crib.-japanese-dub.-cic.-paramount.-1996 | Rugrats Tales From The Crib.Japanese Dub.CIC.Paramount.1996
+[SERIES,LONG] 751 | 5h29 | vts-01-1_20261027 | Nickelodeon WOC VHS Recording (May 19, 2001)
+750 | 42m | double-dare-the-messiest-moments | Double Dare The Messiest Moments
+[SERIES] 749 | 16m | img-3496_20231030 | Opening and Closing to Rugrats: Chuckie the Brave 1999 VHS (Lyrick Studios Print)
+[SERIES] 738 | 2h08 | sponge-bob-square-pants-undersea-antics-volume-1-2002-vhs-blockbuster-exclusive_202512 | SpongeBob SquarePants: Undersea Antics Volume 1 2002 VHS (Blockbuster Exclusive)
+736 | 1h05 | fb-vid-5677921948883443528 | Rugrats: Make Room For Dil (VHS Rip 1999)
+[LONG] 734 | 4h31 | tape-1-superdog-jimmy-to-end-aug-05-deinterlaced | Cartoon Network- Nick- Disney Channel Tape from 2005
+[SERIES,LONG] 733 | 5h16 | s-1-the-adventures-of-pete-pete-complete-season-one-1993-1994 | The Adventures Of Pete & Pete Complete Season 1 (1993-1994)
+732 | 13m | wiretvny-The_Oval_-_Quiet_On_Set_Documentary_the_Hidden_Horrors_of_Nickelodeon | The Oval - Quiet On Set Documentary & the Hidden Horrors of Nickelodeon
+728 | 2h32 | nickelodeon-2000_202507 | Nickelodeon Summer 2000 Broadcast
+[SERIES] 728 | 9m | opening-to-rugrats-i-think-i-like-you-2000-vhs_202403 | Opening to Rugrats I Think I Like You 2000 VHS
+725 | 50m | dora-party-screener | Dora the Explorer - It's a Party! (2005) Screener [VHSRip]
+[SERIES] 721 | 8m | img-7983 | Opening to A Rugrats Thanksgiving 1997 VHS (1998 Reprint)
 [LONG] 719 | 5h32 | 2025-06-28-00-22-17 | 2015 VHS RECORDING - Nickelodeon
-718 | 1h39 | nickelodeon-april-7th-1999 | Nickelodeon April 7th, 1999 2PM-3:40PM VHS Recording
+[LONG] 718 | 6h07 | disney-nick-at-nite-woc-spring-2001-vhs | Disney Channel/Nick@Nite WOC VHS Recording (March/April 2001)
+716 | 59m | rugrats-tales-from-the-crib.-japanese-dub.-cic.-paramount.-1996 | Rugrats Tales From The Crib.Japanese Dub.CIC.Paramount.1996
 710 | 26m | youtube-J4wKaYryqUg | What RUINED...Disney Channel?
 [LONG] 709 | 6h10 | nick-at-nite-abc-disney-tape-2001-and-2002 | Nick@Nite/ABC/Disney Channel VHS Recording (2001-2002)
-704 | 50m | dora-party-screener | Dora the Explorer - It's a Party! (2005) Screener [VHSRip]
-[SERIES,LONG] 704 | 5h16 | s-1-the-adventures-of-pete-pete-complete-season-one-1993-1994 | The Adventures Of Pete & Pete Complete Season 1 (1993-1994)
-[SERIES] 703 | 8m | img-7983 | Opening to A Rugrats Thanksgiving 1997 VHS (1998 Reprint)
-700 | 13m | wiretvny-The_Oval_-_Quiet_On_Set_Documentary_the_Hidden_Horrors_of_Nickelodeon | The Oval - Quiet On Set Documentary & the Hidden Horrors of Nickelodeon
-[SERIES] 696 | 16m | img-3496_20231030 | Opening and Closing to Rugrats: Chuckie the Brave 1999 VHS (Lyrick Studios Print)
-[SERIES] 695 | 2h08 | sponge-bob-square-pants-undersea-antics-volume-1-2002-vhs-blockbuster-exclusive_202512 | SpongeBob SquarePants: Undersea Antics Volume 1 2002 VHS (Blockbuster Exclusive)
-692 | 1h11 | wmv-220552 | The Magic of Doctor Snuggles (1984)
-[LONG] 689 | 6h09 | tape-5-superdog-0-112 | (OUTDATED TRANSFER) Tape 5 ( SUPERDOG 0-112)
-[LONG] 688 | 4h31 | tape-1-superdog-jimmy-to-end-aug-05-deinterlaced | Cartoon Network- Nick- Disney Channel Tape from 2005
-[SERIES] 680 | 7m | opening-to-rugrats-decade-in-diapers-volume-1-2001-vhs-2002-reprint | Opening to Rugrats Decade in Diapers Volume 1 2001 VHS (2002 Reprint)
-[LONG] 679 | 8h24 | witf-10-04-2021-more | PBS Kids / PBS WITF-TV Harrisburg Nickelodeon (& More?) 8 Hours of VHS Recording 10/04/202
-[LONG] 677 | 6h07 | disney-nick-at-nite-woc-spring-2001-vhs | Disney Channel/Nick@Nite WOC VHS Recording (March/April 2001)
-673 | 4m | youtube-pzmbCXn0Aik | How Invader Zim Is Returning to Nickelodeon! (Nerdist News w/ Jessica Chobot)
-[SERIES] 672 | 16m | img-3499_202310 | Opening and Closing to Rugrats: Return of Reptar 1999 VHS (Lyrick Studios Print)
-[SERIES] 668 | 5m | youtube-Zu-Q538zYmY | Youtube: Zu-Q538zYmY - Opening to Nickelodeon Mushfest VHS 1993 (RARE)
-667 | 23m | salute-your-shorts-pilot-1990 | Salute Your Shorts Pilot ( 1990)
+702 | 23m | salute-your-shorts-pilot-1990 | Salute Your Shorts Pilot ( 1990)
+[LONG] 702 | 6h09 | tape-5-superdog-0-112 | (OUTDATED TRANSFER) Tape 5 ( SUPERDOG 0-112)
+699 | 56m | nickelodeon-rugrats-episodes-1998 | Nickelodeon Broadcast VHS Recordings from June 1998
+699 | 1h11 | wmv-220552 | The Magic of Doctor Snuggles (1984)
+693 | 9m | zimvhs4 | VHS TAPE ZIM pt 4
+692 | 58m | blues-clues-try-try-again-1999-vhs_202605 | Blue's Clues Try, Try Again! ( 1999 VHS)
+689 | 4m | youtube-pzmbCXn0Aik | How Invader Zim Is Returning to Nickelodeon! (Nerdist News w/ Jessica Chobot)
+[LONG] 686 | 3h38 | speed-racer-x-vh1-rallycross-nicktoons-etc | Speed Racer X, VH1, Rally Cross 2, Nicktoons, Etc (2002)
+[SERIES] 684 | 7m | opening-to-rugrats-decade-in-diapers-volume-1-2001-vhs-2002-reprint | Opening to Rugrats Decade in Diapers Volume 1 2001 VHS (2002 Reprint)
+[SERIES] 683 | 16m | img-3499_202310 | Opening and Closing to Rugrats: Return of Reptar 1999 VHS (Lyrick Studios Print)
+[LONG] 683 | 6h07 | what-acartoon-3 | What ACartoon 3
+682 | 2h02 | gullah-gullah-island-1997 | Nick Jr Recorded Broadcast VHS Tape of Gullah Gullah Island Episodes 1997
+[LONG] 673 | 3h48 | august-2007-vhs-tape-fairly-odd-parents-danny-phantom-boondock-saints-what-lies-beneath-1 | Nickelodeon - Fairly Odd Parents, Danny Phantom, Boondock Saints, What Lies Beneath (Augus
+[SERIES] 672 | 5m | youtube-Zu-Q538zYmY | Youtube: Zu-Q538zYmY - Opening to Nickelodeon Mushfest VHS 1993 (RARE)
+[SERIES,LONG] 667 | 9h18 | make-it-pop-franchise | Make It Pop - Full Series
 [SERIES,LONG] 666 | 9h50 | ThreeDeliveryInWidescreenV2 | Three Delivery: The Complete Series (in Widescreen) [English + French] (v2)
-[LONG] 660 | 3h38 | speed-racer-x-vh1-rallycross-nicktoons-etc | Speed Racer X, VH1, Rally Cross 2, Nicktoons, Etc (2002)
-[SERIES] 659 | 51m | rugrats-a-rugrats-vacation_202603 | Rugrats: A Rugrats Vacation (1997 VHS Rip)
+[SERIES] 666 | 7m | opening-to-rugrats-a-babys-gotta-do-what-a-babys-gotta-do-1996-vhs-1997-reprint | Opening to Rugrats A Baby's Gotta Do What A Baby's Gotta Do 1996 VHS (1997 Reprint)
+658 | 1h42 | nickelodeon-ren-stimpy-1991-woc | Nickelodeon Ren & Stimpy 1991 WOC
 655 | 1h39 | 1988-10-15-nickelodeon-ycdtot-dont-just-sit-there-kids-court-super-sloppy-double-dare-out-of-control | 1988 10 15 Nickelodeon YCDTOT, Don't Just Sit There, Kids Court, Super Sloppy Double Dare,
-[LONG] 655 | 3h48 | august-2007-vhs-tape-fairly-odd-parents-danny-phantom-boondock-saints-what-lies-beneath-1 | Nickelodeon - Fairly Odd Parents, Danny Phantom, Boondock Saints, What Lies Beneath (Augus
-654 | 58m | blues-clues-try-try-again-1999-vhs_202605 | Blue's Clues Try, Try Again! ( 1999 VHS)
-[SERIES] 653 | 7m | opening-to-rugrats-a-babys-gotta-do-what-a-babys-gotta-do-1996-vhs-1997-reprint | Opening to Rugrats A Baby's Gotta Do What A Baby's Gotta Do 1996 VHS (1997 Reprint)
-643 | 9m | zimvhs4 | VHS TAPE ZIM pt 4
-[LONG] 636 | 4h50 | cartoons-and-comedy-central-tape-part-1 | Cartoons And Comedy Central Tape Part 1
-635 | 11m | you-cut-20230309-180014495 | Babyfirst Bob The Builder (2/10/2023)
-[LONG] 628 | 6h07 | what-acartoon-3 | What ACartoon 3
-[LONG] 624 | 5h44 | nicktoons-movies | Nicktoons Movie Airings (2014-2018)
-621 | 26m | christmas-in-tattertown-1988 | Christmas In Tattertown (1988)
-[LONG] 620 | 3h49 | screen-capture_202506 | NickSpongebob (or NickToons) Recording (June 5, 2025)
+[LONG] 652 | 6h10 | tape-029-nickelodeon-may-2-2016-tlh-premiere-day | Nickelodeon VHS Tape May 2, 2016 (Tlh Premiere Day)
+652 | 11m | you-cut-20230309-180014495 | Babyfirst Bob The Builder (2/10/2023)
+[SERIES] 647 | 51m | rugrats-a-rugrats-vacation_202603 | Rugrats: A Rugrats Vacation (1997 VHS Rip)
+[LONG] 646 | 4h50 | cartoons-and-comedy-central-tape-part-1 | Cartoons And Comedy Central Tape Part 1
+[LONG] 646 | 5h44 | nicktoons-movies | Nicktoons Movie Airings (2014-2018)
+[SERIES] 641 | 8m | opening-to-charlottes-web-2001-vhs-how-it-shouldve-been | Opening To Charlotte's Web 2001 VHS (How It Should've Been)
+[LONG] 632 | 3h49 | screen-capture_202506 | NickSpongebob (or NickToons) Recording (June 5, 2025)
+[LONG] 629 | 6h17 | video-ts_20260625 | Tape #9 - MeTV Toons/Nicktoons WOC VHS Recording (June 13, 2026/August 2021)
+[SERIES] 624 | 14m | img-3590_202312 | Opening and Closing to Rugrats: Diapered Duo 1999 VHS (Lyrick Studios Print)
+620 | 1h02 | rockos-modern-life-machine-madness-vhs-1997 | Rocko's Modern Life Machine Madness VHS [1997]
 615 | 1h00 | 1-3-2025-90s-nickelodeon-tape-2 | 1 3 2025 90s Nickelodeon Tape # 2
-609 | 5m | nsf-show-reel-2000 | Nickelodeon Studio Florida Show Reel (2000)
-[LONG] 603 | 3h15 | animorph-a-mania | Animorph-A-Mania (W.O.C.) (Incomplete)
-[LONG] 602 | 3h11 | drake-and-josh-episodes-not-on-paramount | Drake and Josh episodes not on Paramount+
-600 | 39m | nick-toons-uk-continuity-and-adverts-wednesday-5th-january-2005 | Nick Toons UK - Continuity And Adverts (Wednesday 5th January & Thursday 6th January 2005)
-[SERIES] 595 | 1h51 | cartoon-all-toddlers-2018-uk-vhs | Cartoon All Toddlers (2018 UK VHS)
-[SERIES] 592 | 14m | img-3590_202312 | Opening and Closing to Rugrats: Diapered Duo 1999 VHS (Lyrick Studios Print)
-[SERIES,LONG] 592 | 9h18 | make-it-pop-franchise | Make It Pop - Full Series
-[SERIES,LONG] 591 | 5h16 | s-2-the-adventures-of-pete-pete-complete-season-two-1994-1995 | The Adventures Of Pete & Pete Complete Season 2 (1994-1995)
-[LONG] 590 | 3h29 | monday-13th-january-1997-citv-etc | CITV, CBBC Two and One and CBBC on Nickelodeon and Tiny TCC (1997)
-[SERIES] 589 | 8m | blues-clues-blues-big-holiday-2001-vhs-opening-1 | Opening To Barbie Princess And The Popstar 2001 VHS
-[SERIES] 589 | 8m | opening-to-charlottes-web-2001-vhs-how-it-shouldve-been | Opening To Charlotte's Web 2001 VHS (How It Should've Been)
-[LONG] 587 | 5h16 | amanda-show-the-106-episode-6.ia | The Amanda Show: Season 1 (1999-2000)
-584 | 1h03 | fb-vid-1437292643031422204 | Rugrats: Return of Reptar (VHS Rip 1997)
-579 | 56m | nickelodeon-rugrats-episodes-1998 | Nickelodeon Broadcast VHS Recordings from June 1998
-[SERIES] 573 | 9m | 9convert.com-opening-to-rugrats-halloween-2002-vhs-true-hq | Opening to Rugrats: Halloween 2002 VHS [True HQ]
-[SERIES] 572 | 14m | img-3520_202312 | Opening and Closing to Rocko's Modern Life: Rocko's Modern Christmas 1998 VHS (Lyrick Stud
-570 | 1h42 | nickelodeon-ren-stimpy-1991-woc | Nickelodeon Ren & Stimpy 1991 WOC
-[LONG] 570 | 6h40 | ocwoc-009-mighty-morphin-power-rangers-x-2-on-fox-kids-muppet-babies-on-nickelodeon-1995 | Saturday Morning Cartoons
-569 | 33m | rpreplay-final-1721071787 | Life of Crime and Other Episodes
-[SERIES] 565 | 13m | img-3493_20231029_2348 | Opening and Closing to Rugrats: Tales from the Crib 1998 VHS (Lyrick Studios Print)
-560 | 1h33 | by_20240601 | Barnyard Korean VHS Dub (2007) (Time Base Corrected)
-[LONG] 558 | 6h30 | SmokesVHSTapeCOVID19MAR23-302020 | COVID-19: Tape from 3/23-3/30
-547 | 26m | bonus-episode-kenan-kel-two-heads-are-better-than-none-2000_202407 | Bonus Episode | Kenan & Kel: Two Heads Are Better Than None (2000)
-547 | 1h13 | cbl_20001028 | Cry Baby Lane (2000)
-545 | 7m | gruffs-show-time-october-2001-excerpt | Gruff's Show Time - October 2001 (excerpt)
+[LONG] 615 | 3h11 | drake-and-josh-episodes-not-on-paramount | Drake and Josh episodes not on Paramount+
+[LONG] 614 | 3h29 | monday-13th-january-1997-citv-etc | CITV, CBBC Two and One and CBBC on Nickelodeon and Tiny TCC (1997)
+[SERIES,LONG] 614 | 5h16 | s-2-the-adventures-of-pete-pete-complete-season-two-1994-1995 | The Adventures Of Pete & Pete Complete Season 2 (1994-1995)
+[SERIES] 613 | 1h12 | tales-2-classic_202508 | Rugrats: Phil & Lil Double Trouble 1998 VHS (Lyrick Studios Print)
+612 | 5m | nsf-show-reel-2000 | Nickelodeon Studio Florida Show Reel (2000)
+611 | 26m | christmas-in-tattertown-1988 | Christmas In Tattertown (1988)
+[LONG] 610 | 3h15 | animorph-a-mania | Animorph-A-Mania (W.O.C.) (Incomplete)
+[SERIES] 610 | 14m | img-3520_202312 | Opening and Closing to Rocko's Modern Life: Rocko's Modern Christmas 1998 VHS (Lyrick Stud

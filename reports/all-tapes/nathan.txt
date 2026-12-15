@@ -1,9 +1,9 @@
 # Ch 2 Nathan Fielder (nathan): 11 tapes
 # [flags] views | length | archive id | title
 3779 | 8h56 | nathan_for_you_tv | Nathan For You
-1913 | 1h48 | nathan-for-you-special-features | Nathan For You - Special Features (All Seasons)
-495 | 10m | nathan-fielder-seth-meyers-october-2017 | "Late Night with Seth Meyers" - October 2017 - Nathan Fielder interview ("The Anecdote")
-155 | 1h09 | nathan-on-your-side | Nathan On Your Side
+1876 | 1h48 | nathan-for-you-special-features | Nathan For You - Special Features (All Seasons)
+507 | 10m | nathan-fielder-seth-meyers-october-2017 | "Late Night with Seth Meyers" - October 2017 - Nathan Fielder interview ("The Anecdote")
+203 | 1h09 | nathan-on-your-side | Nathan On Your Side
 0 | 1h41 | love-and-cameras-in-america | Love And Cameras In America (2008)
 0 | 1h41 | nathan-fielder-love-and-cameras-in-america-2008-documentary | Nathan Fielder Love And Cameras In America ( 2008 Documentary)
 0 | 1h41 | nathan-fielder-love-and-cameras-in-america-2008-full-length-docu | Nathan Fielder: Love And Cameras In America (2008) Full Length Documentary

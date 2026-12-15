@@ -1,461 +1,461 @@
 # hosts (hosts): 459 tapes
 # [flags] views | length | archive id | title
-[SERIES,LONG] 29234 | 4h53 | vts-01-1_20201024 | MTV: Elvira Halloween Special
-[LONG] 21105 | 4h59 | joe-bob-briggs-monstervision | Joe Bob Brigg's Monstervision and Drive in Theater
+[SERIES,LONG] 29021 | 4h53 | vts-01-1_20201024 | MTV: Elvira Halloween Special
+[LONG] 21037 | 4h59 | joe-bob-briggs-monstervision | Joe Bob Brigg's Monstervision and Drive in Theater
 [SERIES] 19155 | 1h38 | vts-01-1_20200817 | USA Up All Night - Friday the 13th Part VII Jason Takes Manhattan (1989) VHS WOC
-17873 | 2h46 | thesearchforthenextelvira | The Search for the Next Elvira
-15333 | 1h56 | usa-up-all-night-beach-babes-from-beyond-with-rhonda-shear | USA Up All Night Beach Babes From Beyond With Rhonda Shear
-[LONG] 13653 | 13h01 | toon-in-with-me-doughnuthole-run-ii-and-the-great-summer-campout | Footage for Pooh's Adventures Classic Halloween Remake Double Feature
-11317 | 1h36 | elvira-mistress-of-the-dark | Elvira Mistress Of The Dark
-[LONG] 10985 | 40h06 | elviras-movie-macabre | Elvira's Movie Macabre (40 PLUS MOVIES)
+17791 | 2h46 | thesearchforthenextelvira | The Search for the Next Elvira
+15548 | 1h56 | usa-up-all-night-beach-babes-from-beyond-with-rhonda-shear | USA Up All Night Beach Babes From Beyond With Rhonda Shear
+[LONG] 13317 | 13h01 | toon-in-with-me-doughnuthole-run-ii-and-the-great-summer-campout | Footage for Pooh's Adventures Classic Halloween Remake Double Feature
+11425 | 1h36 | elvira-mistress-of-the-dark | Elvira Mistress Of The Dark
+[LONG] 10920 | 40h06 | elviras-movie-macabre | Elvira's Movie Macabre (40 PLUS MOVIES)
 [SERIES] 10175 | 59m | FrightmarestheseriesOneStepBeyondVolume1 | Frightmares the series - "One Step Beyond" Volume 1
-10072 | 1h58 | tnt-monstervision-the-lost-boys | TNT Monstervision with Joe Bob Briggs The Lost Boys
 [LONG] 9549 | 4h03 | ElviraThrillerVideo03 | Elvira ThrillerVideo - Dead of Night, Growing Pains, Attack of the Swamp Creature VHS
 9457 | 2h00 | ElviraThrillerVideoTheTurnOfTheScrew1974 | Elvira's ThrillerVideo - The Turn Of The Screw
+8948 | 1h58 | tnt-monstervision-the-lost-boys | TNT Monstervision with Joe Bob Briggs The Lost Boys
 8858 | 2h46 | ElviraThrillerVideo12 | Elvira ThrillerVideo - The Wasp Woman, The Hideous Sun Demon
-[LONG] 8139 | 5h01 | 5HoursOfTheMTVElvura1984HalloweenSpecialOriginalAirdateOctober31st19840BNbwBVdiSvdZHVzaUl3S1VmVkU | MTV Elvira Halloween Special October 31 1984
+8379 | 1h56 | monstervision-funhouse | Monstervision with Joe Bob Briggs: The Funhouse
+[LONG] 8117 | 5h01 | 5HoursOfTheMTVElvura1984HalloweenSpecialOriginalAirdateOctober31st19840BNbwBVdiSvdZHVzaUl3S1VmVkU | MTV Elvira Halloween Special October 31 1984
 [SERIES] 8100 | 2h00 | CUSA19851031 | Commander USA - 1985-10-31 - The Alligator People (DVD) WOC
-7859 | 1h56 | monstervision-funhouse | Monstervision with Joe Bob Briggs: The Funhouse
 [LONG] 7764 | 3h09 | ElviraThrillerVideo06 | Elvira ThrillerVideo - Frankenstein, Children of the Full Moon VHS
-7587 | 1h25 | Weird-o-ramaWeird-cast1-Part1TheScreamingSkull | Weird-O-Rama weird-cast #1: The Screaming Skull
-7512 | 2h12 | MonsterVisionBigTroubleInLittleChinaCompletelyEngorgedFS | Monster Vision Big Trouble In Little China Completely Engorged FS
+7637 | 1h25 | Weird-o-ramaWeird-cast1-Part1TheScreamingSkull | Weird-O-Rama weird-cast #1: The Screaming Skull
+7528 | 2h12 | MonsterVisionBigTroubleInLittleChinaCompletelyEngorgedFS | Monster Vision Big Trouble In Little China Completely Engorged FS
+7206 | 1h46 | youtube-LvavwYN6pCY | Son of Svengoolie - Sven's Summer Special - “Frankenstein" - WFLD (Complete Broadcast, 6/2
 7143 | 1h23 | FrightmarestheseriesTheHouseonHauntedHill | Frightmares the series - "The House on Haunted Hill"
+[SERIES] 6559 | 2h10 | youtube-LF73gqEjMv0 | WFLD Channel 32 - Son of Svengoolie - "Supersonic Man" (Complete Final Show, 1986) 📺
+6450 | 1h54 | sammy-terry-tower-of-london | Sammy Terry Tower Of London Horror Host
 [LONG] 6357 | 3h55 | ElviraThrillerVideo05 | Elvira ThrillerVideo - Turn of the Screw, Two Faces of Evil, Silent Scream VHS
-6130 | 1h25 | creatures-from-the-abyss | Creatures From The Abyss
-6027 | 2h14 | monstervision-presents-childs-play-1997 | Monstervision Presents Child's Play - Joe Bob Briggs 1997
+6191 | 2h19 | monster-vision-christine | 1999 TNT MonsterVision- "Christine" Full Broadcast
+6149 | 1h25 | creatures-from-the-abyss | Creatures From The Abyss
+[SERIES,LONG] 6086 | 4h02 | zacherley-07 | Zacherley From the Vaults Volume 7
 [LONG] 5715 | 3h50 | ElviraThrillerVideo08 | Elvira ThrillerVideo - Cyclops, Guardian of Abyss, Alabama's Ghost
 5606 | 1h50 | JoeBobBriggsMonstervisionInMouthOfMadness | Joe Bob Briggs Monstervision In Mouth Of Madness
 5460 | 1h58 | CommanderUSATheBladeMaster1984 | Commander USA - The Blade Master
+5339 | 1h32 | CommanderUSASimonKingOfTheWitches | Commander USA - Simon King Of The Witches
+5263 | 1h54 | how-to-make-amonster | Svengoolie presents How to Make A Monster (1958)
+5238 | 1h58 | final-grave-of-the-vampire-mmh-x-264 | GRAVE OF THE VAMPIRE- Monster Madhouse
 [LONG] 5190 | 3h54 | ElviraThrillerVideo02 | Elvira ThrillerVideo - Dr Jekyll and Mr Hyde, Dracula VHS
+5038 | 1h32 | ghoulshow19831029markofthevampire | Ghoul Show 1983 10 31 Mark Of The Vampire
+5037 | 1h29 | mct-i-bury-the-living | Meet Cleaver Theatre 2004 - Season 02, Episode 02 - Death by Enya
+5015 | 2h14 | monstervision-presents-childs-play-1997 | Monstervision Presents Child's Play - Joe Bob Briggs 1997
 [LONG] 4725 | 3h02 | ElviraThrillerVideo07 | Elvira ThrillerVideo - Thirteenth Reunion, Picture of Dorian Gray
-4684 | 1h32 | CommanderUSASimonKingOfTheWitches | Commander USA - Simon King Of The Witches
-[LONG] 4654 | 5h45 | ghoulies_202403 | GHOULIES QUADRILOGY
+[LONG] 4688 | 5h45 | ghoulies_202403 | GHOULIES QUADRILOGY
 [SERIES] 4642 | 2h01 | CUSA19880827 | Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC
 4601 | 2h40 | ElviraThrillerVideo10 | Elvira ThrillerVideo - Brain That Wouldn't Die, Bucket of Blood
+4513 | 1h56 | horror-incorporated-august-18-2001-teenagers-from-outer-space-woc | Horror Incorporated - "Teenagers From Outer Space" WOC (August 18 2001)
 [LONG] 4455 | 3h43 | ElviraThrillerVideo01 | Elvira ThrillerVideo - Rude Awakening, Visitor From the Grave, Monster Club VHS
 4255 | 1h01 | 1998-off-beat-cinema-woc | 1998 Off Beat Cinema WOC
 4187 | 2h54 | ElviraThrillerVideo13 | Elvira ThrillerVideo - Missile To the Moon, The Mask 3-D
 4158 | 11m | GreenHellFootage | Leahy Jr., Tom - Green Hell From The Void, 1973
-[SERIES] 4026 | 1h58 | vts-01-1_20201116 | VH1 Top 21 Countdown With Elvira 1991 DVD-R
-[SERIES,LONG] 3879 | 10h30 | s-1-ep-11-feed-me_202301 | Sventoonie Season 1 & 2 Complete To Date
-[LONG] 3660 | 3h43 | mbc-halloween-fright-fest-1-son-of-frankenstein-1939 | MBC Halloween Fright Fest 1 - Son Of Frankenstein (1939)
-3606 | 2h00 | elvirasmoviestodieforatouchofhope | Elvira's Movies To Die For: A Touch Of Hope (1999)
-3606 | 2h21 | young-frankenstein-1974-svengoolie | Young Frankenstein 1974 Svengoolie
-3494 | 2h40 | monster-vision-national-lampoons-european-vacation | Monster Vision 1999 Summer National Lampoons European Vacation
-3475 | 1h34 | troll-2_202407 | TROLL 2 (1990)
+[SERIES] 4109 | 1h58 | vts-01-1_20201116 | VH1 Top 21 Countdown With Elvira 1991 DVD-R
+[SERIES,LONG] 4018 | 10h30 | s-1-ep-11-feed-me_202301 | Sventoonie Season 1 & 2 Complete To Date
+[LONG] 3803 | 3h43 | mbc-halloween-fright-fest-1-son-of-frankenstein-1939 | MBC Halloween Fright Fest 1 - Son Of Frankenstein (1939)
+3712 | 2h21 | young-frankenstein-1974-svengoolie | Young Frankenstein 1974 Svengoolie
+3627 | 2h00 | elvirasmoviestodieforatouchofhope | Elvira's Movies To Die For: A Touch Of Hope (1999)
+3532 | 1h34 | troll-2_202407 | TROLL 2 (1990)
+3485 | 2h40 | monster-vision-national-lampoons-european-vacation | Monster Vision 1999 Summer National Lampoons European Vacation
 [SERIES] 3448 | 1h53 | CUSA19890513 | Commander USA - 1989-05-13 - They Still Call Me Bruce (DVD) WOC
 3361 | 1h49 | ElviraThrillerVideo09 | Elvira ThrillerVideo - Charlie Boy, Guardian of the Abyss
-[SERIES,LONG] 3255 | 11h39 | the-tremors-collection-1990-2020-dvd-rips | THE TREMORS COLLECTION (1990–2020) — DVD RIPS
-3234 | 2h21 | monstervision-exorcist | Monstervision with Joe Bob Briggs: The Exorcist
-3231 | 1h24 | viking-women-and-the-sea-serpent-1957-full-movie-public-domain | The Saga of the Viking Women and Their Voyage to the Waters of the Great Sea Serpent (1957
+3230 | 1h30 | elviras-haunted-hills-2001 | Elvira's Haunted Hills 2001
 [SERIES,LONG] 3218 | 3h35 | zacherley-01 | Zacherley From the Vaults Volume 1
-3209 | 1h30 | elviras-haunted-hills-2001 | Elvira's Haunted Hills 2001
-3107 | 1h34 | frankenstein-1931-house-of-svengoolie | Frankenstein 1931 House Of Svengoolie
+3217 | 2h21 | monstervision-exorcist | Monstervision with Joe Bob Briggs: The Exorcist
+[SERIES,LONG] 3168 | 11h39 | the-tremors-collection-1990-2020-dvd-rips | THE TREMORS COLLECTION (1990–2020) — DVD RIPS
+3123 | 1h34 | frankenstein-1931-house-of-svengoolie | Frankenstein 1931 House Of Svengoolie
 3089 | 1h41 | 1990s-svengoolie-the-forbidden-planet | 1990s Svengoolie The Forbidden Planet
 3003 | 2h48 | ElviraThrillerVideo04 | Elvira ThrillerVideo - Witching Time, Carpathian Eagle, The House That Bled To Death VHS
 2966 | 1h54 | joe-bob-briggs-monster-vision-maximum-overdrive-media-hoarderz.com | Joe Bob Briggs MonsterVision: Maximum Overdrive [MediaHoarderz.com]
+[SERIES,LONG] 2906 | 3h43 | zacherley-06 | Zacherley From the Vaults Volume 6
+[LONG] 2886 | 3h06 | elvira_202207 | Elvira
 2881 | 1h37 | TheGhoulVsCountScary | The Ghoul Vs Count Scary
-[LONG] 2863 | 3h06 | elvira_202207 | Elvira
 [SERIES] 2836 | 1h52 | CUSA19870321 | Commander USA - 1987-03-21 - I Walked With A Zombie (DVD) WOC
+2717 | 2h55 | deadenddriveindoublefeature | dead end drive in double feature
+2707 | 1h56 | the-valley-of-gwangi-1969-svengoolie | The Valley Of Gwangi 1969 Svengoolie
 2680 | 1h42 | monstervision-critters | Monstervision with Joe Bob Briggs: Critters
-[LONG] 2580 | 33h59 | svengoolie-the-fly-1958-10-25-2025-whodude-33 | SVENGOOLIE THE FLY ( 1958) 10 25 2025 Whodude 33
+[LONG] 2614 | 33h59 | svengoolie-the-fly-1958-10-25-2025-whodude-33 | SVENGOOLIE THE FLY ( 1958) 10 25 2025 Whodude 33
 [LONG] 2572 | 3h29 | ShockerInternetDriveIn-Week25deadlyDoubleGialloZombies | Shocker Internet Drive In - Week 25: "Deadly Double" Giallo & Zombies
-[LONG] 2572 | 48h33 | midnite-mausoleum-collection | Midnite Mausoleum Collection
-2544 | 2h19 | monster-vision-christine | 1999 TNT MonsterVision- "Christine" Full Broadcast
-2518 | 2h12 | arachnophobia-1990-house-of-svengoolie | Arachnophobia 1990 House Of Svengoolie
-2478 | 2h56 | the-beast-remastered | Peter Benchley's The Beast - Remastered
+2544 | 2h12 | arachnophobia-1990-house-of-svengoolie | Arachnophobia 1990 House Of Svengoolie
+2508 | 2h56 | the-beast-remastered | Peter Benchley's The Beast - Remastered
+2460 | 1h53 | monster-vision-with-joe-bob-briggs-vhs-ice-cream-man-tnt | Monster Vision With Joe Bob Briggs VHS Ice Cream Man TNT
 2448 | 1h54 | CommanderUSAAlligatorPeople1959 | Commander USA - Alligator People
-2404 | 1h53 | monster-vision-with-joe-bob-briggs-vhs-ice-cream-man-tnt | Monster Vision With Joe Bob Briggs VHS Ice Cream Man TNT
-[SERIES,LONG] 2387 | 3h29 | zacherley-03 | Zacherley From the Vaults Volume 3
-2364 | 1h42 | svengoolie-tbwcw-1 | (1990s)Svengoolie The Boy Who Cried Werewolf
+2386 | 1h42 | svengoolie-tbwcw-1 | (1990s)Svengoolie The Boy Who Cried Werewolf
+[SERIES,LONG] 2380 | 3h29 | zacherley-03 | Zacherley From the Vaults Volume 3
+2366 | 56m | satvma-Salem_Horror_Festival_2018_presents_Elvira_Mistress_of_The_Dark_30th_Anniversary_at_PEM_10_ | Salem Horror Festival 2018 presents Elvira Mistress of The Dark 30th Anniversary @ PEM 10 
 [SERIES] 2336 | 1h36 | CUSA19881008 | Commander USA - 1988-10-08 - I Married A Monster From Outer Space (DVD) WOC
 2330 | 1h52 | Gwangi | Svengoolie presents The Valley Of Gwangi (1969)
-2321 | 56m | satvma-Salem_Horror_Festival_2018_presents_Elvira_Mistress_of_The_Dark_30th_Anniversary_at_PEM_10_ | Salem Horror Festival 2018 presents Elvira Mistress of The Dark 30th Anniversary @ PEM 10 
+2328 | 1h59 | svengoolie-h-3 | 1998 Svengoolie "Halloween III: Season Of The Witch"
 2275 | 58m | TheBeastFromTheBeginningOfTime | Leahy Jr., Tom - The Beast from the Beginning of Time 1965
+[SERIES,LONG] 2236 | 3h43 | zacherley-08 | Zacherley From the Vaults Volume 8
 2197 | 2h00 | CommanderUSAThreeInTheAttic1968 | Commander USA - Three In The Attic
-2133 | 1h59 | svengoolie-h-3 | 1998 Svengoolie "Halloween III: Season Of The Witch"
+2168 | 1h30 | my-video_202208 | Children Shouldn't Play With Dead Things
+2159 | 1h36 | chud-1984_202408 | C.H.U.D. 1984
+2095 | 2h13 | 1983-02-27-island-of-living-horror-1968 | Cassandra Peterson episode 1983 02 27 Island Of Living Horror (1968)
 2070 | 1h30 | MonsterMovieNightS7Ep4LadyFrankenstein | Monster Movie Night S 7 Ep 4 Lady Frankenstein
+2067 | 1h24 | the-loreleys-grasp-1973_202406 | The Loreley's Grasp 1973
+2059 | 2h03 | the-hills-have-eyes-2-usa-network-8-22-87 | Commander USA - The Hills Have Eyes 2 (08-22-1987) WOC
+2028 | 2h07 | 1984-09-01-inn-of-the-damned-1975 | Cassandra Peterson episode 1984 09 01 Inn Of The Damned (1975)
 2027 | 1h47 | JoeBobBriggsGhoulies2 | Joe Bob Briggs Bhoulies
-2005 | 2h03 | the-hills-have-eyes-2-usa-network-8-22-87 | Commander USA - The Hills Have Eyes 2 (08-22-1987) WOC
-1999 | 1h56 | the-valley-of-gwangi-1969-svengoolie | The Valley Of Gwangi 1969 Svengoolie
+1993 | 1h25 | terror-vision_202406 | Terror~Vision {1986}
+1989 | 1h03 | el-proyecto-del-pitufo-enrique-2005 | El Proyecto Del Pitufo Enrique ( 2005)
 1984 | 1h24 | 1984-07-14-kiss-daddy-goodbye-1981 | Cassandra Peterson episode 1984 07 14 Kiss Daddy Goodbye (1981)
-1979 | 1h03 | el-proyecto-del-pitufo-enrique-2005 | El Proyecto Del Pitufo Enrique ( 2005)
-1966 | 1h36 | chud-1984_202408 | C.H.U.D. 1984
-1939 | 1h25 | terror-vision_202406 | Terror~Vision {1986}
+1952 | 1h59 | tbs-super-scary-saturday-with-grampa-godzilla-king-of-the-monsters | 1988 TBS Super Scary Saturday "Godzilla"
+[SERIES,LONG] 1940 | 3h06 | zacherley-09 | Zacherley From the Vaults Volume 9
 1914 | 2h00 | 98-02-7-1-teen-wolf | 1998 TNT MonsterVision "Teen Wolf" Full Broadcast W/O/C
-1855 | 29m | hack-and-ocho-interview | TAPEWORM Z's Hack And Ocho Interview
-1841 | 1h24 | the-loreleys-grasp-1973_202406 | The Loreley's Grasp 1973
-[SERIES,LONG] 1836 | 3h06 | zacherley-09 | Zacherley From the Vaults Volume 9
-1835 | 1h33 | the-fly-film | The Fly (1958)
-1833 | 2h13 | s-2-the-legend-of-hell-house-1973 | MBC Halloween Fright Fest 2 - Legend Of Hell House (1973)
+1862 | 29m | hack-and-ocho-interview | TAPEWORM Z's Hack And Ocho Interview
+1861 | 2h13 | s-2-the-legend-of-hell-house-1973 | MBC Halloween Fright Fest 2 - Legend Of Hell House (1973)
+1831 | 1h33 | the-fly-film | The Fly (1958)
+1827 | 1h57 | midnight-shock-theater-s-2-e-02-house-on-bare-mountain | Midnight Shock Theater S2-E02 - House on Bare Mountain
 1822 | 58m | Nightmare80sCollection02 | Nightmare: The Host and Rodney, 1990s Collection 02
 1782 | 1h37 | CommanderUSAWhiteZombie1932 | Commander USA - White Zombie
-1773 | 1h57 | midnight-shock-theater-s-2-e-02-house-on-bare-mountain | Midnight Shock Theater S2-E02 - House on Bare Mountain
-1760 | 1h42 | CommanderUSATheyStillCallMeBruce1987 | Commander USA - They Still Call Me Bruce
+1782 | 1h46 | creature-feature-war-of-the-colossal-beast | CREATURE FEATURE: War Of The Colossal Beast
+1768 | 1h42 | CommanderUSATheyStillCallMeBruce1987 | Commander USA - They Still Call Me Bruce
 [LONG] 1735 | 4h15 | TheHipCryptOfDoktorGoulfinger | Doktor Goulfinger Battle Of The Worlds
 1698 | 26m | Videoplayback16_201610 | The Elvira Show
-[LONG] 1678 | 3h00 | monstervision-clash-of-the-titans-tv | Monstervision with Joe Bob Briggs: Clash Of The Titans
-1623 | 1h32 | squirm-1976_202507 | Squirm 1976
+[LONG] 1662 | 3h00 | monstervision-clash-of-the-titans-tv | Monstervision with Joe Bob Briggs: Clash Of The Titans
+1635 | 2h33 | house-of-mystery-s-1-e-01-the-drums-of-jeopardy | House Of Mystery S1-E01 - The Drums of Jeopardy
+[LONG] 1625 | 48h33 | midnite-mausoleum-collection | Midnite Mausoleum Collection
+1623 | 1h56 | morguspresents | Morgus Presents
+[LONG] 1611 | 3h00 | c-5-son-of-frankenstein-1939-p-3 | MBC Halloween Fright Fest 5 Double Feature - Son of Frankenstein & Ghost of Frankenstein
 1609 | 1h22 | CROWHAVENFARM | CROWHAVEN FARM
 1607 | 1h37 | CommanderUSATheChildren1980 | Commander USA - The Children
+1606 | 1h55 | halloween-iii-season-of-the-witch-svengoolie-clean-copy | Halloween III Season Of The Witch Svengoolie Clean Copy
+1604 | 1h32 | squirm-1976_202507 | Squirm 1976
+1595 | 2h03 | doktor-sick-program-ep-14-kiss-me-quick-v-639098566-yyzsjxw | Doktor Sick Program Ep 14 Kiss Me Quick V 639098566 YYZSJXw
 1594 | 1h47 | monstervision-children-of-the-corn-2-tv | Monstervision with Joe Bob Briggs: Children Of The Corn 2
-[LONG] 1588 | 3h00 | c-5-son-of-frankenstein-1939-p-3 | MBC Halloween Fright Fest 5 Double Feature - Son of Frankenstein & Ghost of Frankenstein
 1577 | 2h35 | monstervision-duel | Monstervision with Joe Bob Briggs: Duel
-1573 | 2h03 | doktor-sick-program-ep-14-kiss-me-quick-v-639098566-yyzsjxw | Doktor Sick Program Ep 14 Kiss Me Quick V 639098566 YYZSJXw
-1566 | 1h56 | mysterious-island-of-beautiful-women-svengoolie | Mysterious Island Of Beautiful Women Svengoolie
 1562 | 1h14 | TheCreeperT1 | The Creeper
+1557 | 1h56 | mysterious-island-of-beautiful-women-svengoolie | Mysterious Island Of Beautiful Women Svengoolie
 1552 | 1h30 | CommanderUSAMonsterDemolisher1962 | Commander USA - Monster Demolisher
-1546 | 1h55 | halloween-iii-season-of-the-witch-svengoolie-clean-copy | Halloween III Season Of The Witch Svengoolie Clean Copy
 1544 | 1h58 | CommanderUSAMausoleum1983 | Commander USA Mausoleum
 1541 | 29m | Abosormm47BigBirdcage1 | Abosormm 47 Big Birdcage 1
+1534 | 2h48 | house-of-mystery-s-1-e-03-dressed-to-kill | House Of Mystery S1-E03 - Dressed to Kill
 1519 | 1h59 | Svengoolie.ia | Ahhhhh192736263yeydyr536f63yb44b (coindeon)1836272636y3grghfy4yryrhdhe
 1515 | 2h00 | CommanderUSAMakoTheJawsOfDeath1976 | Commander USA - Mako The Jaws Of Death
 1514 | 1h50 | CommanderUSATheDeathKiss1932BelaLugosi | Commander USA - The Death Kiss
 1493 | 1h59 | CommanderUSAWomenInChains1973 | Commander USA - Women In Chains
+1483 | 2h05 | creature-feature-gigantis-the-fire-monster | CREATURE FEATURE: Gigantis, The Fire Monster
 1478 | 1h31 | MonsterMovieNightSeason5Episode12WerewolfVSVampireWoman | Monster Movie Night Season 5 Episode 12 Werewolf VS Vampire Woman
+1474 | 1h37 | svengoolie-the-medusa-against-the-son-of-hercules-1963-2017 | Svengoolie The Medusa Against The Son Of Hercules 1963-2017
+1409 | 1h33 | saturday-the-14th-1981-house-of-svengoolie | Saturday The 14th 1981 House Of Svengoolie
+1401 | 1h47 | creature-feature-fiend-without-a-face | CREATURE FEATURE: Fiend Without A Face
 1398 | 40m | Nightmare80sCollection01 | Nightmare: The Host and Rodney, 1990s Collection 01
-[SERIES] 1396 | 20m | lennys-inferno-halloween-1980-480p | Lenny's Inferno Halloween 1980
-1382 | 2h32 | f-2-frankenstein-meets-the-wolf-man-1943-p-2 | MBC Halloween Fright Fest 6 Double Feature - The Wolf Man & Frankenstein Meets The Wolf Ma
-1381 | 1h55 | abbott-and-costello-meet-dr.-jekyll-and-mr-hyde-1953-svengoolie | Abbott And Costello Meet Dr. Jekyll And Mr Hyde 1953 Svengoolie
-1352 | 1h33 | saturday-the-14th-1981-house-of-svengoolie | Saturday The 14th 1981 House Of Svengoolie
+[LONG] 1398 | 3h08 | h-8-bride-of-frankenstein-1935-p-4 | MBC Halloween Fright Fest 4 Double Feature - Frankenstein & Bride of Frankenstein
+1388 | 1h55 | abbott-and-costello-meet-dr.-jekyll-and-mr-hyde-1953-svengoolie | Abbott And Costello Meet Dr. Jekyll And Mr Hyde 1953 Svengoolie
+1388 | 1h44 | creature-feature-the-milpitas-monster | CREATURE FEATURE: The Milpitas Monster
+[SERIES] 1387 | 20m | lennys-inferno-halloween-1980-480p | Lenny's Inferno Halloween 1980
+1378 | 2h32 | f-2-frankenstein-meets-the-wolf-man-1943-p-2 | MBC Halloween Fright Fest 6 Double Feature - The Wolf Man & Frankenstein Meets The Wolf Ma
+1362 | 1h38 | the-ghost-breakers-1940-svengoolie | The Ghost Breakers 1940 Svengoolie
 [LONG] 1343 | 5h18 | CreatureFeature2 | Creature Feature 2
-1339 | 1h22 | troll-1986_202403 | TROLL(1986)
+1335 | 1h22 | troll-1986_202403 | TROLL(1986)
+1329 | 2h07 | h-1-dracula-1931-p-4 | MBC Halloween Fright Fest 3 - DRACULA (1931) in COLOR
+1321 | 1h57 | dr-jekyllvswerewolf | Dr. Jekyll vs The Wolfman
 1321 | 1h57 | godzilla-vs.-mothra-tnt-full | Godzilla vs. Mothra 1964 - TNT Monstervision - 1998
-1318 | 2h07 | h-1-dracula-1931-p-4 | MBC Halloween Fright Fest 3 - DRACULA (1931) in COLOR
 [SERIES] 1317 | 2h00 | CUSA19890114 | Commander USA - 1989-01-14 - The Blood Beast Terror (DVD) WOC
-[LONG] 1317 | 3h08 | h-8-bride-of-frankenstein-1935-p-4 | MBC Halloween Fright Fest 4 Double Feature - Frankenstein & Bride of Frankenstein
-1315 | 1h37 | the-pit-1981-embassy-home-entertainment-vhs-rip | THE PIT 1981 EMBASSY HOME ENTERTAINMENT VHS RIP
-1285 | 1h38 | the-ghost-breakers-1940-svengoolie | The Ghost Breakers 1940 Svengoolie
+1272 | 2h47 | e-7-house-of-dracula-1945-p-1 | MBC Halloween Fright Fest 7 Double Feature - House of Frankenstein & House of Dracula
 1269 | 1h23 | DEVILSNIGHTDVD | Third Man Devil's Night Hosted by Elvira
-1258 | 2h47 | e-7-house-of-dracula-1945-p-1 | MBC Halloween Fright Fest 7 Double Feature - House of Frankenstein & House of Dracula
+1264 | 1h37 | the-pit-1981-embassy-home-entertainment-vhs-rip | THE PIT 1981 EMBASSY HOME ENTERTAINMENT VHS RIP
 1257 | 2h00 | CommanderUSAPrincessOfTheNile | Commander USA - Princess Of The Nile
-1255 | 1h26 | monstervision-the-horror-at-37000-feet | Monstervision: The Horror At 37000 Feet
-1230 | 1h37 | monstervision-embrace-of-the-vampire-tv | Monstervision with Joe Bob Briggs: Embrace Of The Vampire ( TV)
+1250 | 2h16 | creature-feature-son-of-dracula | CREATURE FEATURE: Son Of Dracula
+1241 | 1h26 | monstervision-the-horror-at-37000-feet | Monstervision: The Horror At 37000 Feet
+1236 | 1h44 | dracula-boliviano | Drácula Boliviano
+1218 | 1h37 | monstervision-embrace-of-the-vampire-tv | Monstervision with Joe Bob Briggs: Embrace Of The Vampire ( TV)
+1218 | 1h27 | the-nest-1988_202601 | The Nest 1988
 1210 | 1h20 | DisappearnceOfFlight412 | Disappearnce Of Flight 412
+1210 | 1h41 | valley-of-gwangi-1969-son-of-svengoolie | Valley Of Gwangi 1969 Son Of Svengoolie
+1204 | 1h49 | phantom-of-the-opera-1943-svengoolie | Phantom Of The Opera 1943 Svengoolie
 1190 | 2h00 | CommanderUSADefCon41985 | Commander USA - Def Con 4
 1189 | 1h45 | teenage-caveman-2001-vhs-rip | TEENAGE CAVEMAN 2001 VHS RIP
-1186 | 1h44 | dracula-boliviano | Drácula Boliviano
-1177 | 1h49 | phantom-of-the-opera-1943-svengoolie | Phantom Of The Opera 1943 Svengoolie
-1177 | 1h41 | valley-of-gwangi-1969-son-of-svengoolie | Valley Of Gwangi 1969 Son Of Svengoolie
-1162 | 1h44 | a-nightmare-on-elm-street-svengoolie-clean-copy | A Nightmare On Elm Street Svengoolie Clean Copy
+[LONG] 1188 | 4h00 | big-trouble-in-little-china-fully-engorged-edition | Big Trouble In Little China Fully Engorged Edition + Joe Bob Briggs
+1183 | 1h44 | a-nightmare-on-elm-street-svengoolie-clean-copy | A Nightmare On Elm Street Svengoolie Clean Copy
+1177 | 1h40 | svengoolie-forbidden-planet-2 | Svengoolie Forbidden Planet
+1170 | 1h56 | the-brides-of-dracula-1960-svengoolie | The Brides Of Dracula 1960 Svengoolie
 1160 | 2h00 | CommanderUSABloodBeastTerror1968 | Commander USA - The Blood Beast Terror
 1156 | 10m | Videoplayback25_201610 | Elvira Mistress of the Dark - Vincent Price 1986 Tonight Show - David Brenner hosts
-1145 | 1h40 | svengoolie-forbidden-planet-2 | Svengoolie Forbidden Planet
+1156 | 1h41 | hell-comes-to-frogtown-1988-svengoolie-clean-copy_202502 | Hell Comes To Frogtown 1988 Svengoolie Clean Copy
+1152 | 1h25 | c.-h.-u.-d.-1984-media-vhs-rip | C. H. U. D. 1984 MEDIA VHS RIP
+1148 | 1h55 | abbott-and-costello-meet-frankenstein-1948-svengoolie_202511 | Abbott And Costello Meet Frankenstein 1948 Svengoolie
+1141 | 1h56 | an-american-werewolf-in-london-1981-svengoolie | An American Werewolf In London 1981 Svengoolie
+1139 | 1h26 | deadly-eyes-1982_202507 | Deadly Eyes 1982
 1136 | 1h46 | JoeBobBriggsStepfather | Joe Bob Briggs Stepfather
-1126 | 1h32 | ghoulshow19831029markofthevampire | Ghoul Show 1983 10 31 Mark Of The Vampire
+1135 | 1h38 | scooby-doo-sunday-special-house-of-svengoolie | Scooby Doo! Sunday Special House Of Svengoolie
+1126 | 1h55 | phantom-of-the-opera-1943-svengoolie_202412 | Phantom Of The Opera 1943 Svengoolie
 [LONG] 1125 | 3h55 | 92BlondeSavageWS | Weirdness Bad Movie_Blonde Savage
-1124 | 1h55 | abbott-and-costello-meet-frankenstein-1948-svengoolie_202511 | Abbott And Costello Meet Frankenstein 1948 Svengoolie
-[LONG] 1120 | 4h00 | big-trouble-in-little-china-fully-engorged-edition | Big Trouble In Little China Fully Engorged Edition + Joe Bob Briggs
+1124 | 1h55 | creature-walks-among-us-1956-svengoolie | Creature Walks Among Us 1956 Svengoolie
 [LONG] 1119 | 5h01 | 1984.10.31-mtv-halloween-special-5-hours-with-guest-vj-elvira-october-31st-1984 | MTV 10/31/84 ELVIRA GUEST VJ - HALLOWEEN SPEC. 5 HOURS
-1118 | 1h55 | creature-walks-among-us-1956-svengoolie | Creature Walks Among Us 1956 Svengoolie
-1111 | 1h41 | hell-comes-to-frogtown-1988-svengoolie-clean-copy_202502 | Hell Comes To Frogtown 1988 Svengoolie Clean Copy
-1083 | 1h26 | deadly-eyes-1982_202507 | Deadly Eyes 1982
-1076 | 1h45 | piranha-1978-svengoolie | Piranha 1978 Svengoolie
+1119 | 1h56 | king-kong-vs-godzilla-1963-svengoolie | King Kong Vs Godzilla 1963 Svengoolie
+[LONG] 1118 | 8h53 | castle-cat-tv-06-the-last-man-on-earth | Castle Cat TV 06 The Last Man On Earth
+1106 | 1h45 | piranha-1978-svengoolie | Piranha 1978 Svengoolie
+1101 | 1h32 | hammers-the-lost-continent-1968-son-of-svengoolie | Hammers The Lost Continent 1968 Son Of Svengoolie
+1094 | 2h28 | double-feature-the-most-dangerous-game-and-night-of-the-blood-beast-with-vintage-cartoons | Double Feature The Most Dangerous Game And Night Of The Blood Beast With Vintage Cartoons
+1086 | 1h34 | a-nightmare-on-elm-street-2-freddys-revenge-1985-svengoolie | A Nightmare On Elm Street 2 Freddy's Revenge 1985 Svengoolie
+1082 | 1h56 | dracula-has-risen-from-the-grave-1968-svengoolie | Dracula Has Risen From The Grave 1968 Svengoolie
+1076 | 1h56 | abbott-and-costello-meet-the-mummy-svengoolie | Abbott And Costello Meet The Mummy Svengoolie
 1075 | 33m | a-very-joe-bob-christmas-gremlins | A Very Joe Bob Christmas (Gremlins)
 1073 | 30m | 013AngryBrothersMovieNite.mpg | 013 Angry Brothers Movie Nite.mpg
-1073 | 1h56 | dracula-has-risen-from-the-grave-1968-svengoolie | Dracula Has Risen From The Grave 1968 Svengoolie
 1067 | 44m | HOSTRODNEY | Nightmare: The Host and Rodney Collection 02
-1064 | 1h56 | an-american-werewolf-in-london-1981-svengoolie | An American Werewolf In London 1981 Svengoolie
-1062 | 1h27 | the-nest-1988_202601 | The Nest 1988
-1060 | 1h34 | a-nightmare-on-elm-street-2-freddys-revenge-1985-svengoolie | A Nightmare On Elm Street 2 Freddy's Revenge 1985 Svengoolie
-1058 | 1h56 | the-brides-of-dracula-1960-svengoolie | The Brides Of Dracula 1960 Svengoolie
-1053 | 1h32 | hammers-the-lost-continent-1968-son-of-svengoolie | Hammers The Lost Continent 1968 Son Of Svengoolie
-1047 | 1h55 | phantom-of-the-opera-1943-svengoolie_202412 | Phantom Of The Opera 1943 Svengoolie
 1046 | 28m | MorgusPresentsTheBrideOfMorgus1987WGNOTVNewOrleansLa. | Morgus Presents - The Bride Of Morgus
-1042 | 1h56 | abbott-and-costello-meet-the-mummy-svengoolie | Abbott And Costello Meet The Mummy Svengoolie
-1039 | 1h25 | c.-h.-u.-d.-1984-media-vhs-rip | C. H. U. D. 1984 MEDIA VHS RIP
-1033 | 2h28 | double-feature-the-most-dangerous-game-and-night-of-the-blood-beast-with-vintage-cartoons | Double Feature The Most Dangerous Game And Night Of The Blood Beast With Vintage Cartoons
-1025 | 1h59 | tbs-super-scary-saturday-with-grampa-godzilla-king-of-the-monsters | 1988 TBS Super Scary Saturday "Godzilla"
-1013 | 1h56 | king-kong-vs-godzilla-1963-svengoolie | King Kong Vs Godzilla 1963 Svengoolie
-986 | 1h36 | abbott-and-costello-meet-dr.-jekyll-and-mr-hyde-svengoolie | Abbott And Costello Meet Dr. Jekyll And Mr Hyde Svengoolie
-975 | 1h59 | svengoolie_nightmareelmstreet | Svengoolie - A Nightmare on Elm Street (2000)
-973 | 1h38 | scooby-doo-sunday-special-house-of-svengoolie | Scooby Doo! Sunday Special House Of Svengoolie
-970 | 1h48 | night-of-the-living-dead-1968-svengoolie | Night Of The Living Dead 1968 Svengoolie
+1045 | 1h51 | halloween-side-a-ug-mp-4-version | Sicko-Psychotic's Halloween Music Marathon: Side A
+1030 | 1h48 | night-of-the-living-dead-1968-svengoolie | Night Of The Living Dead 1968 Svengoolie
+1026 | 1h59 | svengoolie_nightmareelmstreet | Svengoolie - A Nightmare on Elm Street (2000)
+999 | 52m | nightmare-1950s-02 | Nightmare: Host and Rodney, 1950s Collection 02 rework
+995 | 1h36 | abbott-and-costello-meet-dr.-jekyll-and-mr-hyde-svengoolie | Abbott And Costello Meet Dr. Jekyll And Mr Hyde Svengoolie
+979 | 1h55 | killer-klowns-from-outer-space-svengoolie | Killer Klowns From Outer Space Svengoolie
+973 | 1h56 | the-war-of-the-worlds-1953-svengoolie_202603 | The War Of The Worlds 1953 Svengoolie
 959 | 2h01 | CommanderUSASavageSisters | Commander USA - Savage Sisters
-952 | 1h45 | tnt-monstervision-the-devils-rain | TNT Monstervision with Joe Bob Briggs - The Devil's Rain
+947 | 1h51 | the-philadelphia-experiment-1984-svengoolie-clean-copy | The Philadelphia Experiment 1984 Svengoolie Clean Copy
+945 | 1h45 | tnt-monstervision-the-devils-rain | TNT Monstervision with Joe Bob Briggs - The Devil's Rain
+937 | 57m | nightmare-1950s-01 | Nightmare: Host and Rodney, 1950s Collection 01 rework
+931 | 1h55 | puppet-master-1989-house-of-svengoolie | Puppet Master 1989 House Of Svengoolie
+920 | 1h02 | castaoca_000439 | Knott's Berry Farm Elvira Halloween Haunt Show
+920 | 1h36 | elvira-mistress-of-the-dark-espanol-latino-1988 | Elvira, la Dama de la Oscuridad (Doblaje Mexicano, 1988)
 917 | 2h01 | CommanderUSATheDeathOfBruceLee1975 | Commander USA - The Death Of Bruce Lee
-914 | 1h36 | elvira-mistress-of-the-dark-espanol-latino-1988 | Elvira, la Dama de la Oscuridad (Doblaje Mexicano, 1988)
-912 | 1h02 | castaoca_000439 | Knott's Berry Farm Elvira Halloween Haunt Show
-912 | 1h51 | the-philadelphia-experiment-1984-svengoolie-clean-copy | The Philadelphia Experiment 1984 Svengoolie Clean Copy
-908 | 1h55 | munchies-1987-house-of-svengoolie | Munchies 1987 House Of Svengoolie
-904 | 1h55 | puppet-master-1989-house-of-svengoolie | Puppet Master 1989 House Of Svengoolie
+917 | 1h46 | the-ghost-and-mr-chicken-svengoolie | The Ghost And Mr Chicken Svengoolie
+912 | 1h39 | the-incredible-shrinking-man-svengoolie | The Incredible Shrinking Man Svengoolie
+908 | 1h55 | the-monster-club-1981-house-of-svengoolie | The Monster Club 1981 House Of Svengoolie
+907 | 1h34 | the-blair-witch-project-1999-house-of-svengoolie | The Blair Witch Project 1999 House Of Svengoolie
+906 | 1h55 | munchies-1987-house-of-svengoolie | Munchies 1987 House Of Svengoolie
 899 | 5m | RadioRobotsEvirasHauntedHills | RADIO ROBOTS EVIRA'S HAUNTED HILLS
-886 | 1h56 | swamp-thing-1982-house-of-svengoolie | Swamp Thing 1982 House Of Svengoolie
+897 | 1h29 | mc20191018werewolfofwashington10 | Midnight Chillers Werewolf Of Washington
+894 | 1h55 | godzilla-king-of-the-monsters-1956-svengoolie | Godzilla King Of The Monsters 1956 Svengoolie
+883 | 1h55 | the-mist-2007-house-of-svengoolie | The Mist 2007 House Of Svengoolie
 [LONG] 879 | 3h10 | JBDITEGSITCMMW | Joe Bob's Drive In Theater - E G & S I (TCMMW)
-876 | 1h39 | phantasm-ii-the-ball-is-back-1988-vhs-rip | PHANTASM II THE BALL IS BACK 1988 VHS RIP
-865 | 1h56 | the-war-of-the-worlds-1953-svengoolie_202603 | The War Of The Worlds 1953 Svengoolie
-860 | 1h55 | the-monster-club-1981-house-of-svengoolie | The Monster Club 1981 House Of Svengoolie
+865 | 1h56 | swamp-thing-1982-house-of-svengoolie | Swamp Thing 1982 House Of Svengoolie
+864 | 1h39 | phantasm-ii-the-ball-is-back-1988-vhs-rip | PHANTASM II THE BALL IS BACK 1988 VHS RIP
+860 | 1h41 | curse-of-the-black-widow-1977-svengoolie | Curse Of The Black Widow 1977 Svengoolie
 [LONG] 856 | 3h56 | 88RequiemForHeavyweightWSMpgII | Requiem For Heavyweight_Weirdness Bad Movie
-853 | 1h25 | godzilla-king-of-the-monster-tnt-partial-recording | Godzilla, King of the Monsters! - TNT Monstervision Partial Recording - 1998
-852 | 1h55 | godzilla-king-of-the-monsters-1956-svengoolie | Godzilla King Of The Monsters 1956 Svengoolie
+855 | 1h41 | abbott-and-costello-meet-the-killer-boris-karloff-svengoolie | Abbott And Costello Meet The Killer Boris Karloff Svengoolie
+855 | 5m | youtube-pd3DX48TL68 | Son Of Svengoolie - "House of Frankenstein" - "Long Mail Call" (1981)
+852 | 1h36 | godzilla-vs.-kong-svengoolie | Godzilla Vs. Kong Svengoolie
 850 | 1h00 | CountGoreDeVolCreatureFeatureChristmas2005 | Creature Feature Christmas 2005
-850 | 1h41 | curse-of-the-black-widow-1977-svengoolie | Curse Of The Black Widow 1977 Svengoolie
-847 | 1h46 | the-ghost-and-mr-chicken-svengoolie | The Ghost And Mr Chicken Svengoolie
 845 | 1h57 | the-dark-crystal-1982-svengoolie | The Dark Crystal 1982 Svengoolie
 [LONG] 842 | 3h53 | 96destinationspace | Destination Space_Weirdness Bad Movie
-842 | 1h39 | the-incredible-shrinking-man-svengoolie | The Incredible Shrinking Man Svengoolie
-839 | 1h41 | abbott-and-costello-meet-the-killer-boris-karloff-svengoolie | Abbott And Costello Meet The Killer Boris Karloff Svengoolie
-839 | 1h36 | godzilla-vs.-kong-svengoolie | Godzilla Vs. Kong Svengoolie
-839 | 1h34 | the-blair-witch-project-1999-house-of-svengoolie | The Blair Witch Project 1999 House Of Svengoolie
-832 | 5m | youtube-pd3DX48TL68 | Son Of Svengoolie - "House of Frankenstein" - "Long Mail Call" (1981)
-826 | 1h21 | curse-of-the-doll-people-1961 | Curse of the Doll People (1961)
+842 | 1h59 | svengoolie-show-150 | Svengoolie Show #150
+841 | 1h25 | godzilla-king-of-the-monster-tnt-partial-recording | Godzilla, King of the Monsters! - TNT Monstervision Partial Recording - 1998
+840 | 2h05 | creature-feature-monster-from-a-prehistoric-planet | CREATURE FEATURE: Monster From A Prehistoric Planet
+835 | 1h21 | curse-of-the-doll-people-1961 | Curse of the Doll People (1961)
+833 | 1h29 | the-loch-ness-horror-1981 | The Loch Ness Horror (1981)
+829 | 1h56 | attack-of-the-killer-tomatoes-1978-svengoolie | Attack Of The Killer Tomatoes 1978 Svengoolie
 824 | 1h47 | JoeBobBriggsCorn2 | Joe Bob Briggs Corn 2
 824 | 1h42 | prophecy-1979_202601 | Prophecy 1979
-821 | 1h59 | svengoolie-show-150 | Svengoolie Show #150
-820 | 1h29 | the-loch-ness-horror-1981 | The Loch Ness Horror (1981)
-815 | 1h56 | attack-of-the-killer-tomatoes-1978-svengoolie | Attack Of The Killer Tomatoes 1978 Svengoolie
-813 | 1h55 | the-mist-2007-house-of-svengoolie | The Mist 2007 House Of Svengoolie
-811 | 1h56 | morguspresents | Morgus Presents
-802 | 1h50 | doom-2006-late-release-universal-vhs-rip | DOOM 2006 ( LATE RELEASE) UNIVERSAL VHS RIP
+820 | 1h40 | the-thing-from-another-world-svengoolie | The Thing From Another World Svengoolie
+815 | 1h34 | horse-feathers-1932-svengoolie | Horse Feathers 1932 Svengoolie
+815 | 56m | host-and-rodney-excerts-vol-03 | Nightmare: Host and Rodney, 1950s Collection 03
+815 | 1h36 | the-return-of-dracula-1958-svengoolie | The Return Of Dracula 1958 Svengoolie
+811 | 1h55 | the-mummy-1959-hammer-svengoolie | The Mummy 1959 Hammer Svengoolie
+809 | 1h43 | halloween-1978-svengoolie | Halloween 1978 Svengoolie
+808 | 1h30 | the-toxic-avenger-svengoolie | The Toxic Avenger Svengoolie
+804 | 1h34 | man-from-planet-x-svengoolie | Man From Planet X Svengoolie
+804 | 12m | svengoolie-classic-bits | Classic Svengoolie Bits
+803 | 1h33 | plan-9-from-outer-space-svengoolie | Plan 9 From Outer Space Svengoolie
 801 | 1h34 | the-stuff-1985-svengoolie | The Stuff 1985 Svengoolie
-794 | 1h36 | the-return-of-dracula-1958-svengoolie | The Return Of Dracula 1958 Svengoolie
-789 | 1h40 | mutant-1983-vestron-video-vhs-rip | MUTANT 1983 VESTRON VIDEO VHS RIP
-789 | 12m | svengoolie-classic-bits | Classic Svengoolie Bits
-788 | 1h34 | horse-feathers-1932-svengoolie | Horse Feathers 1932 Svengoolie
+794 | 1h56 | creature-from-the-black-lagoon-1954-svengoolie | Creature From The Black Lagoon 1954 Svengoolie
+790 | 1h50 | doom-2006-late-release-universal-vhs-rip | DOOM 2006 ( LATE RELEASE) UNIVERSAL VHS RIP
+788 | 1h35 | godzilla-vs-mothra-svengoolie | Godzilla Vs Mothra Svengoolie
 [LONG] 785 | 36h04 | Busan-Midnight-Movie | Busan Midnight Movie
-784 | 1h34 | man-from-planet-x-svengoolie | Man From Planet X Svengoolie
-784 | 1h40 | the-thing-from-another-world-svengoolie | The Thing From Another World Svengoolie
-779 | 1h56 | creature-from-the-black-lagoon-1954-svengoolie | Creature From The Black Lagoon 1954 Svengoolie
-772 | 1h16 | bigfoot-vs.-d.b.-cooper-360p | Bigfoot Vs. D.B. Cooper (2014) 360p
-769 | 1h57 | amityville-3-d-1983-house-of-svengoolie | Amityville 3 D 1983 House Of Svengoolie
-769 | 1h43 | halloween-1978-svengoolie | Halloween 1978 Svengoolie
-767 | 1h31 | ghost-of-frankenstein-svengoolie | Ghost Of Frankenstein Svengoolie
-767 | 1h35 | godzilla-vs-mothra-svengoolie | Godzilla Vs Mothra Svengoolie
-767 | 1h55 | the-mummy-1959-hammer-svengoolie | The Mummy 1959 Hammer Svengoolie
-764 | 1h55 | day-of-the-dead-1985-house-of-svengoolie | Day Of The Dead 1985 House Of Svengoolie
-762 | 1h27 | ginseng-king-1988 | Ginseng King (1988)
-761 | 1h58 | monstervision-future-hunters | Monstervision with Joe Bob Briggs: Future Hunters
-[SERIES,LONG] 756 | 3h43 | zacherley-06 | Zacherley From the Vaults Volume 6
-[LONG] 755 | 6h07 | elviras-40th-anniversary | Elviras 40th Anniversary
-752 | 46m | really-wild-animals-dinosaurs-and-other-creature-feature | Really Wild Animals: Dinosaurs and other Creature Features
-[SERIES] 751 | 2h18 | immortal-combat-monstervision-bootleg | Immortal Combat Monstervision Bootleg DVD
-750 | 1h30 | the-toxic-avenger-svengoolie | The Toxic Avenger Svengoolie
+784 | 1h57 | amityville-3-d-1983-house-of-svengoolie | Amityville 3 D 1983 House Of Svengoolie
+783 | 1h46 | house-1985-svengoolie | House 1985 Svengoolie
+782 | 1h40 | mutant-1983-vestron-video-vhs-rip | MUTANT 1983 VESTRON VIDEO VHS RIP
+781 | 1h31 | ghost-of-frankenstein-svengoolie | Ghost Of Frankenstein Svengoolie
+780 | 1h55 | day-of-the-dead-1985-house-of-svengoolie | Day Of The Dead 1985 House Of Svengoolie
+778 | 1h16 | bigfoot-vs.-d.b.-cooper-360p | Bigfoot Vs. D.B. Cooper (2014) 360p
+777 | 1h40 | leprechaun-1992-house-of-svengoolie | Leprechaun 1992 House Of Svengoolie
+764 | 1h27 | ginseng-king-1988 | Ginseng King (1988)
+763 | 1h40 | abbott-and-costello-meet-the-invisible-man-svengoolie | Abbott And Costello Meet The Invisible Man Svengoolie
+[LONG] 760 | 6h07 | elviras-40th-anniversary | Elviras 40th Anniversary
+758 | 46m | really-wild-animals-dinosaurs-and-other-creature-feature | Really Wild Animals: Dinosaurs and other Creature Features
+757 | 1h33 | the-quartermass-xperiment-svengoolie | The Quartermass Xperiment Svengoolie
+756 | 1h59 | godzilla-king-of-the-monsters-svengoolie | Godzilla King Of The Monsters Svengoolie
+752 | 1h56 | mysterious-island-1961-svengoolie | Mysterious Island 1961 Svengoolie
+752 | 1h48 | night-of-the-lepus-svengoolie | Night Of The Lepus Svengoolie
+751 | 1h36 | horror-of-dracula-svengoolie_202508 | Horror Of Dracula Svengoolie
+751 | 1h33 | the-mummys-tomb-1942-svengoolie | The Mummy’s Tomb 1942 Svengoolie
+750 | 1h58 | monstervision-future-hunters | Monstervision with Joe Bob Briggs: Future Hunters
+750 | 2h00 | svengoolie-presents-offerings | Svengoolie Presents Offerings
 748 | 2h12 | 99-10-30-2-childs-play-2-sandman | Childs Play 2 TNT Monstervision Airing 1999 WOC
-747 | 1h46 | house-1985-svengoolie | House 1985 Svengoolie
-744 | 1h40 | abbott-and-costello-meet-the-invisible-man-svengoolie | Abbott And Costello Meet The Invisible Man Svengoolie
-741 | 1h40 | leprechaun-1992-house-of-svengoolie | Leprechaun 1992 House Of Svengoolie
-738 | 1h33 | plan-9-from-outer-space-svengoolie | Plan 9 From Outer Space Svengoolie
-735 | 1h33 | the-quartermass-xperiment-svengoolie | The Quartermass Xperiment Svengoolie
-732 | 1h48 | night-of-the-lepus-svengoolie | Night Of The Lepus Svengoolie
-731 | 1h59 | godzilla-king-of-the-monsters-svengoolie | Godzilla King Of The Monsters Svengoolie
-729 | 1h57 | sssssss-1973-svengoolie | Sssssss 1973 Svengoolie
-729 | 2h00 | svengoolie-presents-offerings | Svengoolie Presents Offerings
-728 | 1h37 | the-raven-1935-svengoolie | The Raven 1935 Svengoolie
-725 | 1h56 | mysterious-island-1961-svengoolie | Mysterious Island 1961 Svengoolie
-724 | 1h33 | the-mummys-tomb-1942-svengoolie | The Mummy’s Tomb 1942 Svengoolie
-720 | 1h36 | ghidorah-the-three-headed-monster-1964-svengoolie_20250416 | Ghidorah, The Three Headed Monster 1964 Svengoolie
-717 | 1h35 | abbott-and-costello-go-to-mars-svengoolie | Abbott And Costello Go To Mars Svengoolie
-712 | 1h43 | creature-from-the-black-lagoon-svengoolie | Creature From The Black Lagoon Svengoolie
-706 | 1h35 | godzilla-vs-megalon-1973-svengoolie | Godzilla Vs Megalon 1973 Svengoolie
-706 | 1h36 | horror-of-dracula-svengoolie_202508 | Horror Of Dracula Svengoolie
-704 | 1h35 | star-trek-the-cage-svengoolie | Star Trek The Cage Svengoolie
-699 | 1h35 | the-giant-claw-1957-svengoolie | The Giant Claw 1957 Svengoolie
-[LONG] 696 | 3h06 | elvira-mistress-of-the-dark-1988_60 | Elvira: Mistress Of The Dark 1988
-684 | 1h55 | frankenstein-and-the-monster-from-hell-1974-svengoolie | Frankenstein And The Monster From Hell 1974 Svengoolie
-680 | 2h41 | the-bad-seed-1956-svengoolie | The Bad Seed 1956 Svengoolie
+747 | 1h55 | rosemarys-baby-1968-house-of-svengoolie | Rosemary’s Baby 1968 House Of Svengoolie
+747 | 1h57 | sssssss-1973-svengoolie | Sssssss 1973 Svengoolie
+746 | 1h37 | the-raven-1935-svengoolie | The Raven 1935 Svengoolie
+742 | 1h36 | ghidorah-the-three-headed-monster-1964-svengoolie_20250416 | Ghidorah, The Three Headed Monster 1964 Svengoolie
+[SERIES] 739 | 2h18 | immortal-combat-monstervision-bootleg | Immortal Combat Monstervision Bootleg DVD
+737 | 1h56 | son-of-frankenstein-1939-svengoolie | Son Of Frankenstein 1939 Svengoolie
+736 | 1h35 | star-trek-the-cage-svengoolie | Star Trek The Cage Svengoolie
+726 | 1h43 | creature-from-the-black-lagoon-svengoolie | Creature From The Black Lagoon Svengoolie
+[LONG] 724 | 3h06 | elvira-mistress-of-the-dark-1988_60 | Elvira: Mistress Of The Dark 1988
+720 | 2h41 | the-bad-seed-1956-svengoolie | The Bad Seed 1956 Svengoolie
+720 | 1h41 | the-forbidden-planet-svengoolie | The Forbidden Planet Svengoolie
+717 | 1h40 | the-blob-svengoolie | The Blob Svengoolie
+715 | 1h35 | the-giant-claw-1957-svengoolie | The Giant Claw 1957 Svengoolie
+714 | 1h35 | abbott-and-costello-go-to-mars-svengoolie | Abbott And Costello Go To Mars Svengoolie
+713 | 1h35 | godzilla-vs-megalon-1973-svengoolie | Godzilla Vs Megalon 1973 Svengoolie
+702 | 1h55 | frankenstein-and-the-monster-from-hell-1974-svengoolie | Frankenstein And The Monster From Hell 1974 Svengoolie
+702 | 26m | the-laurel-hardy-murder-case-1930 | The Laurel-Hardy Murder Case (1930) REDUX
+695 | 1h28 | slithis-1985-vhs-rip | SLITHIS 1985 VHS RIP
+684 | 2h04 | svengoolie-25th-anniversary-show-the-screaming-skull | Svengoolie 25th Anniversary Show - The Screaming Skull
+683 | 1h58 | house-of-wax-1953-svengoolie | House Of Wax 1953 Svengoolie
+683 | 1h57 | munster-go-home-svengoolie | Munster Go Home Svengoolie
+[SERIES] 680 | 2h28 | zacherley-10 | Zacherley From the Vaults Volume 10
 679 | 2h01 | 13-ghosts-svengoolie | 13 Ghosts Svengoolie
-678 | 1h41 | the-forbidden-planet-svengoolie | The Forbidden Planet Svengoolie
-677 | 1h57 | dr-jekyllvswerewolf | Dr. Jekyll vs The Wolfman
+678 | 1h58 | labyrinth-1986-svengoolie | Labyrinth 1986 Svengoolie
+677 | 1h41 | attack-of-the-50-foot-woman-svengoolie | Attack Of The 50 Foot Woman Svengoolie
+676 | 1h35 | humanoids-from-the-deep-1980-svengoolie | Humanoids From The Deep 1980 Svengoolie
 675 | 1h38 | 30th-anniversary-killer-klowns-from-outer-space-1988-svengoolie_202504 | 30th Anniversary Killer Klowns From Outer Space 1988 Svengoolie
-671 | 1h34 | drive-in-theater-tougher-than-leather | Joe Bob's Drive In Theater - Tougher Than Leather
-671 | 26m | the-laurel-hardy-murder-case-1930 | The Laurel-Hardy Murder Case (1930) REDUX
-669 | 1h56 | son-of-frankenstein-1939-svengoolie | Son Of Frankenstein 1939 Svengoolie
-667 | 1h41 | attack-of-the-50-foot-woman-svengoolie | Attack Of The 50 Foot Woman Svengoolie
-666 | 1h46 | dracula-svengoolie | Dracula 1931 Svengoolie
-666 | 2h00 | e-true-hollywood-story-scream-queens | Scream Queens (E True Hollywood Story, TV Airing, 2004)
-666 | 8m | g-vs-megalon-sos-1 | Son of Svengoolie
-[SERIES] 665 | 2h28 | zacherley-10 | Zacherley From the Vaults Volume 10
-663 | 1h28 | castaoca_000406 | Knott's Berry Farm 1984 Halloween Haunt Press Party featuring Elvira
-663 | 2h04 | svengoolie-25th-anniversary-show-the-screaming-skull | Svengoolie 25th Anniversary Show - The Screaming Skull
-[LONG] 658 | 7h34 | the-last-drive-in-with-joe-bob-briggs-halloween-hootenanny-2019 | The Last Drive In With Joe Bob Briggs Halloween Hootenanny ( 2019)
-657 | 1h40 | the-blob-svengoolie | The Blob Svengoolie
-656 | 1h44 | frankenstein-must-be-destroyed-1964-son-of-svengoole | Frankenstein Must Be Destroyed 1964 Son Of Svengoolie
-650 | 1h58 | labyrinth-1986-svengoolie | Labyrinth 1986 Svengoolie
-648 | 1h48 | abbott-and-costello-meet-frankenstein-svengoolie | Abbott And Costello Meet Frankenstein Svengoolie
-648 | 1h35 | dracula-prince-of-darkness-1966-son-of-svengoolie | Dracula Prince Of Darkness 1966 Son Of Svengoolie
+675 | 1h46 | dracula-svengoolie | Dracula 1931 Svengoolie
+672 | 1h36 | piranha-ii-the-spawning-1982-svengoolie | Piranha II The Spawning 1982 Svengoolie
+671 | 8m | g-vs-megalon-sos-1 | Son of Svengoolie
+668 | 1h28 | castaoca_000406 | Knott's Berry Farm 1984 Halloween Haunt Press Party featuring Elvira
+667 | 2h00 | e-true-hollywood-story-scream-queens | Scream Queens (E True Hollywood Story, TV Airing, 2004)
+665 | 1h44 | frankenstein-must-be-destroyed-1964-son-of-svengoole | Frankenstein Must Be Destroyed 1964 Son Of Svengoolie
+[LONG] 665 | 14h04 | svengoolie-vhs-5 | Svengoolie VHS Recordings 5
+663 | 1h35 | dracula-prince-of-darkness-1966-son-of-svengoolie | Dracula Prince Of Darkness 1966 Son Of Svengoolie
+663 | 1h34 | drive-in-theater-tougher-than-leather | Joe Bob's Drive In Theater - Tougher Than Leather
+663 | 1h49 | vampire-biker-babes | VAMPIRE BIKER BABES
+662 | 1h49 | the-abominable-dr-phibes-svengoolie | The Abominable Dr Phibes Svengoolie
+661 | 2h07 | house-of-frankenstein-svengoolie | House Of Frankenstein Svengoolie
+660 | 1h33 | devil-fish-1984 | Devil Fish 1984
+[SERIES] 659 | 1h31 | svengoolie-a-nightmare-on-elm-street-original-broadcast-version-double-feature-intro-repair | Svengoolie-A Nightmare On Elm Street [Original Full VHS Broadcast Version] 'Double Feature
+658 | 1h48 | abbott-and-costello-meet-frankenstein-svengoolie | Abbott And Costello Meet Frankenstein Svengoolie
+658 | 1h57 | invaders-from-mars-1953-svengoolie | Invaders From Mars 1953 Svengoolie
+656 | 1h58 | dead-of-night-1977-svengoolie | Dead Of Night 1977 Svengoolie
+656 | 1h39 | slugs-1988-svengoolie | Slugs 1988 Svengoolie
+655 | 2h03 | the-beastmaster-1982-svengoolie | The Beastmaster 1982 Svengoolie
+651 | 1h55 | the-mummy-1932-svengoolie | The Mummy 1932 Svengoolie
 648 | 1h57 | the-fly-1958-svengoolie | The Fly 1958 Svengoolie
-647 | 1h58 | dead-of-night-1977-svengoolie | Dead Of Night 1977 Svengoolie
-647 | 1h33 | devil-fish-1984 | Devil Fish 1984
-646 | 1h35 | humanoids-from-the-deep-1980-svengoolie | Humanoids From The Deep 1980 Svengoolie
-641 | 1h36 | piranha-ii-the-spawning-1982-svengoolie | Piranha II The Spawning 1982 Svengoolie
-[SERIES,LONG] 641 | 3h43 | zacherley-08 | Zacherley From the Vaults Volume 8
-640 | 1h49 | vampire-biker-babes | VAMPIRE BIKER BABES
-639 | 2h07 | house-of-frankenstein-svengoolie | House Of Frankenstein Svengoolie
-637 | 1h58 | house-of-wax-1953-svengoolie | House Of Wax 1953 Svengoolie
+647 | 1h59 | island-of-lost-souls-svengoolie | Island Of Lost Souls Svengoolie
+646 | 1h34 | return-of-the-fly-1959-the-house-of-svengoolie | Return Of The Fly 1959 House Of Svengoolie
+[LONG] 646 | 7h34 | the-last-drive-in-with-joe-bob-briggs-halloween-hootenanny-2019 | The Last Drive In With Joe Bob Briggs Halloween Hootenanny ( 2019)
+642 | 2h19 | bram-stokers-dracula-1992-svengoolie_202601 | Bram Stoker’s Dracula 1992 Svengoolie
+641 | 1h58 | son-of-frankenstein-svengoolie | Son Of Frankenstein Svengoolie
+640 | 1h40 | it-came-from-outer-space-svengoolie | It Came From Outer Space Svengoolie
+639 | 1h56 | earth-girls-are-easy-1988-house-of-svengoolie | Earth Girls Are Easy 1988 House Of Svengoolie
 636 | 59m | SpookShow18ThisOnesForEddiePart2 | SPOOK SHOW 18 This One's For Eddie Part 2
-[LONG] 636 | 14h04 | svengoolie-vhs-5 | Svengoolie VHS Recordings 5
-635 | 1h49 | the-abominable-dr-phibes-svengoolie | The Abominable Dr Phibes Svengoolie
-633 | 1h56 | earth-girls-are-easy-1988-house-of-svengoolie | Earth Girls Are Easy 1988 House Of Svengoolie
-633 | 1h57 | invaders-from-mars-1953-svengoolie | Invaders From Mars 1953 Svengoolie
-631 | 1h57 | munster-go-home-svengoolie | Munster Go Home Svengoolie
-624 | 1h35 | gargoyles-svengoolie | Gargoyles Svengoolie
-624 | 1h39 | slugs-1988-svengoolie | Slugs 1988 Svengoolie
-623 | 2h19 | bram-stokers-dracula-1992-svengoolie_202601 | Bram Stoker’s Dracula 1992 Svengoolie
+636 | 1h35 | gargoyles-svengoolie | Gargoyles Svengoolie
+636 | 15m | youtube-w9SzloMljZk | WE FOUND AN ARAB BATH IN GRANADA FOR NATURISTS
+635 | 1h24 | monster-in-the-closet-1986-svengoolie | Monster In The Closet 1986 Svengoolie
+634 | 1h55 | the-lost-world-1960-svengoolie | The Lost World 1960 Svengoolie
+626 | 1h42 | bride-of-frankenstein-svengoolie_202408 | Bride Of Frankenstein Svengoolie
+626 | 1h56 | the-time-travelers-svengoolie | The Time Travelers Svengoolie
+624 | 1h56 | curse-of-the-werewolf-1961-hammer-svengoolie | Curse Of The Werewolf 1961 Hammer Svengoolie
+623 | 1h56 | idle-hands-1999-house-of-svengoolie | Idle Hands 1999 House Of Svengoolie
 622 | 17m | TomLeahyTheHost | Leahy Jr., Tom - TV Horror Host Pioneer 1986
-622 | 1h35 | biohazard-the-alien-force-1994-vidmark-vhs-rip | BIOHAZARD THE ALIEN FORCE 1994 VIDMARK VHS RIP
-620 | 15m | youtube-w9SzloMljZk | WE FOUND AN ARAB BATH IN GRANADA FOR NATURISTS
-618 | 6m | g4tv.com-video6038 | g4tv.com-video6038: Elvira
-616 | 2h03 | the-beastmaster-1982-svengoolie | The Beastmaster 1982 Svengoolie
-613 | 1h42 | bride-of-frankenstein-svengoolie_202408 | Bride Of Frankenstein Svengoolie
-613 | 1h56 | curse-of-the-werewolf-1961-hammer-svengoolie | Curse Of The Werewolf 1961 Hammer Svengoolie
-613 | 1h50 | joe-bob-briggs-people-under-the-stairs | Joe Bob Briggs presents The People Under The Stairs
-613 | 1h55 | killer-klowns-from-outer-space-svengoolie | Killer Klowns From Outer Space Svengoolie
-612 | 1h58 | son-of-frankenstein-svengoolie | Son Of Frankenstein Svengoolie
-611 | 1h55 | the-lost-world-1960-svengoolie | The Lost World 1960 Svengoolie
-609 | 1h56 | the-time-travelers-svengoolie | The Time Travelers Svengoolie
-608 | 1h37 | frankenstein-meets-the-wolfman-svengoolie | Frankenstein Meets The Wolfman Svengoolie
-607 | 1h24 | monster-in-the-closet-1986-svengoolie | Monster In The Closet 1986 Svengoolie
-605 | 1h40 | it-came-from-outer-space-svengoolie | It Came From Outer Space Svengoolie
-605 | 1h38 | silent-night-deadly-night-5-the-toy-maker-1991-svengoolie | Silent Night Deadly Night 5 The Toy Maker 1991 Svengoolie
-605 | 2h14 | what-ever-happened-to-baby-jane-house-of-svengoolie | What Ever Happened To Baby Jane House Of Svengoolie
-602 | 1h39 | death-race-2000-1975-svengoolie | Death Race 2000 1975 Svengoolie
-602 | 2h02 | duel-svengoolie | Duel Svengoolie
-602 | 1h34 | return-of-the-fly-1959-the-house-of-svengoolie | Return Of The Fly 1959 House Of Svengoolie
-599 | 1h33 | you-cut-20240623-114110894 | A123456789
+620 | 6m | g4tv.com-video6038 | g4tv.com-video6038: Elvira
+616 | 1h39 | death-race-2000-1975-svengoolie | Death Race 2000 1975 Svengoolie
+616 | 1h56 | the-old-dark-house-1932-svengoolie | The Old Dark House 1932 Svengoolie
+615 | 2h02 | duel-svengoolie | Duel Svengoolie
+615 | 1h37 | frankenstein-meets-the-wolfman-svengoolie | Frankenstein Meets The Wolfman Svengoolie
+615 | 1h33 | you-cut-20240623-114110894 | A123456789
+613 | 1h37 | the-mummy-svengoolie | The Mummy Svengoolie
+609 | 1h50 | night-of-the-living-dead-svengoolie | Night Of The Living Dead Svengoolie
+607 | 1h35 | biohazard-the-alien-force-1994-vidmark-vhs-rip | BIOHAZARD THE ALIEN FORCE 1994 VIDMARK VHS RIP
+[LONG] 607 | 5h50 | booreefermadness1936 | BOO! with Dr. Head
+606 | 2h16 | the-birds-svengoolie | The Birds Svengoolie
+602 | 1h50 | joe-bob-briggs-people-under-the-stairs | Joe Bob Briggs presents The People Under The Stairs
+602 | 1h38 | transylvania-6-5000-1985-svengoolie-clean-copy | Transylvania 6 5000 1985 Svengoolie Clean Copy
+601 | 2h14 | what-ever-happened-to-baby-jane-house-of-svengoolie | What Ever Happened To Baby Jane House Of Svengoolie
+600 | 1h50 | dr-phibes-rises-again-svengoolie | Dr Phibes Rises Again Svengoolie
+600 | 1h57 | kolchak-the-night-stalker-svengoolie | Kolchak The Night Stalker Svengoolie
+600 | 1h57 | kolchak-the-night-strangler-svengoolie | Kolchak The Night Strangler Svengoolie
+600 | 1h09 | nalvara-2022-10-27_elvira-mistress-of-the-dark-1990 | Elvira: Mistress of the Dark (1990)
+600 | 1h56 | the-ghost-of-frankenstein-1942-svengoolie | The Ghost Of Frankenstein 1942 Svengoolie
+598 | 1h38 | silent-night-deadly-night-5-the-toy-maker-1991-svengoolie | Silent Night Deadly Night 5 The Toy Maker 1991 Svengoolie
+598 | 1h42 | the-old-dark-house-1963-svengoolie | The Old Dark House 1963 Svengoolie
 597 | 57m | CountGoreDeVolCreatureFeatureNewYears2005 | Creature Feature New Years 2005
-597 | 1h55 | the-mummy-1932-svengoolie | The Mummy 1932 Svengoolie
-595 | 1h59 | island-of-lost-souls-svengoolie | Island Of Lost Souls Svengoolie
-594 | 1h37 | the-mummy-svengoolie | The Mummy Svengoolie
-593 | 1h50 | dr-phibes-rises-again-svengoolie | Dr Phibes Rises Again Svengoolie
-588 | 1h41 | dark-waters-1944-jerry-bishop-svengoolie | Dark Waters 1944 Jerry Bishop Svengoolie
-588 | 1h42 | drive-in-theater-htth-121788 | Joe Bob's Drive In Theater - HTTH
-588 | 2h16 | the-birds-svengoolie | The Birds Svengoolie
-586 | 1h36 | svengoolie-presents-monster-from-green-hell-rerun-1999 | Svengoolie Presents "Monster From Green Hell" (Re-Run on New Year's Eve 1999)
-584 | 1h56 | the-old-dark-house-1932-svengoolie | The Old Dark House 1932 Svengoolie
-581 | 1h28 | slithis-1985-vhs-rip | SLITHIS 1985 VHS RIP
-580 | 1h21 | ghoulies-1984_202408 | Ghoulies 1984
-579 | 1h09 | nalvara-2022-10-27_elvira-mistress-of-the-dark-1990 | Elvira: Mistress of the Dark (1990)
+596 | 1h41 | dark-waters-1944-jerry-bishop-svengoolie | Dark Waters 1944 Jerry Bishop Svengoolie
+596 | 1h36 | svengoolie-presents-monster-from-green-hell-rerun-1999 | Svengoolie Presents "Monster From Green Hell" (Re-Run on New Year's Eve 1999)
+594 | 1h45 | mothra-1961-svengoolie | Mothra 1961 Svengoolie
+594 | 1h36 | the-phantom-of-the-opera-1962-svengoolie | The Phantom Of The Opera 1962 Svengoolie
+594 | 1h56 | the-thing-that-couldnt-die-1958-svengoolie | The Thing That Couldn't Die 1958 Svengoolie
+593 | 1h46 | mighty-joe-young-svengoolie_202408 | Mighty Joe Young Svengoolie
+592 | 1h36 | the-black-sleep-1956-svengoolie | The Black Sleep 1956 Svengoolie
+590 | 1h37 | rodan-svengoolie | Rodan Svengoolie
+589 | 1h21 | ghoulies-1984_202408 | Ghoulies 1984
+589 | 2h05 | sventennial-show-100-wciu-tv-26 | Svengoolie - Sventennial: 100 Shows, 1995-1997
+588 | 1h39 | mystery-of-the-wax-museum-svengoolie | Mystery Of The Wax Museum Svengoolie
+587 | 1h45 | amazing-stories-the-movie-ii-1985-aired-1997-svengoolie | Amazing Stories The Movie II 1985 Aired 1997 Svengoolie
+587 | 1h46 | ghoulScratchNdent | The Ghoul's Scratch and Dent Department
+583 | 1h55 | the-crawling-eye-1958-svengoolie | The Crawling Eye 1958 Svengoolie
+581 | 1h42 | drive-in-theater-htth-121788 | Joe Bob's Drive In Theater - HTTH
+579 | 1h56 | willard-1971-svengoolie | Willard 1971 Svengoolie
 578 | 36m | MorgusPresentsUnitedWayFundraiser1987WGNOTVNewOrleansLa. | Morgus Presents - United Way Fundraiser
-578 | 1h45 | amazing-stories-the-movie-ii-1985-aired-1997-svengoolie | Amazing Stories The Movie II 1985 Aired 1997 Svengoolie
-577 | 1h57 | kolchak-the-night-stalker-svengoolie | Kolchak The Night Stalker Svengoolie
-577 | 1h56 | the-thing-that-couldnt-die-1958-svengoolie | The Thing That Couldn't Die 1958 Svengoolie
-[SERIES] 577 | 2h10 | youtube-LF73gqEjMv0 | WFLD Channel 32 - Son of Svengoolie - "Supersonic Man" (Complete Final Show, 1986) 📺
+578 | 2h02 | bram-stokers-dracula-1974-svengoolie | Bram Stoker's Dracula 1974 Svengoolie
+578 | 1h58 | gamera-vs-gyaos-2022-x-264 | GAMERA VS GYAOS 2022 X 264
+577 | 1h32 | the-fall-guy-halloween | The Fall Guy - Halloween
 576 | 1h33 | 20-million-miles-to-earth-1957-svengoolie | 20 Million Miles To Earth 1957 Svengoolie
-575 | 1h57 | kolchak-the-night-strangler-svengoolie | Kolchak The Night Strangler Svengoolie
-575 | 1h56 | the-ghost-of-frankenstein-1942-svengoolie | The Ghost Of Frankenstein 1942 Svengoolie
-574 | 1h38 | transylvania-6-5000-1985-svengoolie-clean-copy | Transylvania 6 5000 1985 Svengoolie Clean Copy
-573 | 1h39 | mystery-of-the-wax-museum-svengoolie | Mystery Of The Wax Museum Svengoolie
-[SERIES] 570 | 1h31 | svengoolie-a-nightmare-on-elm-street-original-broadcast-version-double-feature-intro-repair | Svengoolie-A Nightmare On Elm Street [Original Full VHS Broadcast Version] 'Double Feature
-568 | 1h36 | alien-intruder-1993-svengoolie | Alien Intruder 1993 Svengoolie
-568 | 1h40 | billy-the-kid-vs-dracula-svengoolie | Billy The Kid Vs Dracula Svengoolie
-568 | 2h02 | bram-stokers-dracula-1974-svengoolie | Bram Stoker's Dracula 1974 Svengoolie
-568 | 1h55 | the-crawling-eye-1958-svengoolie | The Crawling Eye 1958 Svengoolie
-566 | 1h36 | the-black-sleep-1956-svengoolie | The Black Sleep 1956 Svengoolie
-565 | 1h37 | rodan-svengoolie | Rodan Svengoolie
-564 | 1h42 | the-old-dark-house-1963-svengoolie | The Old Dark House 1963 Svengoolie
-561 | 1h50 | night-of-the-living-dead-svengoolie | Night Of The Living Dead Svengoolie
-561 | 2h05 | sventennial-show-100-wciu-tv-26 | Svengoolie - Sventennial: 100 Shows, 1995-1997
+576 | 1h55 | a-very-brady-christmas-1988-house-of-svengoolie | A Very Brady Christmas 1988 House Of Svengoolie
+576 | 1h42 | this-island-earth-svengoolie | This Island Earth Svengoolie
+575 | 1h36 | alien-intruder-1993-svengoolie | Alien Intruder 1993 Svengoolie
+574 | 1h40 | billy-the-kid-vs-dracula-svengoolie | Billy The Kid Vs Dracula Svengoolie
+574 | 1h57 | first-men-in-the-moon-1964-svengoolie | First Men In The Moon 1964 Svengoolie
+572 | 1h55 | it-came-from-outer-space-1953-svengoolie | It Came From Outer Space 1953 Svengoolie
+572 | 1h55 | the-return-of-the-vampire-1943-svengoolie | The Return Of The Vampire 1943 Svengoolie
+571 | 1h29 | night-of-the-ghouls-1959-svengoolie | Night Of The Ghouls 1959 Svengoolie
+568 | 1h56 | duel-1971-svengoolie | Duel 1971 Svengoolie
+568 | 1h38 | trog-svengoolie | Trog Svengoolie
+567 | 1h34 | svengoolie-presents-curucu-beast-of-the-amazon | Svengoolie Presents Curucu Beast Of The Amazon
+[LONG] 566 | 8h07 | svengoolie-vhs-6 | Svengoolie VHS Recordings 6
+565 | 1h35 | murders-in-the-zoo-1933-svengoolie | Murders In The Zoo 1933 Svengoolie
+565 | 1h56 | the-car-1977-svengoolie | The Car 1977 Svengoolie
+563 | 1h17 | cellar-dweller-1988 | Cellar Dweller 1988
+561 | 1h39 | x-the-man-with-the-x-ray-eyes-svengoolie | X The Man With The X Ray Eyes Svengoolie
 559 | 1h45 | 7th-voyage-of-sinbad-svengoolie | 7th Voyage Of Sinbad Svengoolie
-558 | 1h57 | first-men-in-the-moon-1964-svengoolie | First Men In The Moon 1964 Svengoolie
-557 | 1h46 | mighty-joe-young-svengoolie_202408 | Mighty Joe Young Svengoolie
-556 | 1h58 | final-grave-of-the-vampire-mmh-x-264 | GRAVE OF THE VAMPIRE- Monster Madhouse
+558 | 1h53 | bride-of-re-animator-svengoolie | Bride Of Re Animator Svengoolie
+556 | 1h56 | the-monster-that-challenged-the-world-svengoolie | The Monster That Challenged The World Svengoolie
+555 | 1h36 | frankenstein-svengoolie | Frankenstein Svengoolie
 555 | 1h40 | house-on-haunted-hill-1959-svengoolie_202409 | House On Haunted Hill 1959 Svengoolie
-555 | 1h29 | night-of-the-ghouls-1959-svengoolie | Night Of The Ghouls 1959 Svengoolie
-555 | 1h55 | the-return-of-the-vampire-1943-svengoolie | The Return Of The Vampire 1943 Svengoolie
-554 | 1h55 | a-very-brady-christmas-1988-house-of-svengoolie | A Very Brady Christmas 1988 House Of Svengoolie
-553 | 1h17 | cellar-dweller-1988 | Cellar Dweller 1988
-553 | 1h56 | duel-1971-svengoolie | Duel 1971 Svengoolie
-553 | 1h34 | svengoolie-presents-curucu-beast-of-the-amazon | Svengoolie Presents Curucu Beast Of The Amazon
-550 | 1h38 | trog-svengoolie | Trog Svengoolie
-549 | 1h36 | frankenstein-svengoolie | Frankenstein Svengoolie
-547 | 1h53 | bride-of-re-animator-svengoolie | Bride Of Re Animator Svengoolie
-546 | 1h36 | the-phantom-of-the-opera-1962-svengoolie | The Phantom Of The Opera 1962 Svengoolie
-544 | 1h45 | mothra-1961-svengoolie | Mothra 1961 Svengoolie
-544 | 1h35 | murders-in-the-zoo-1933-svengoolie | Murders In The Zoo 1933 Svengoolie
-[LONG] 543 | 4h30 | a_20231029 | Svengoolie's Halloween Boo-Nanza Double Feature
-543 | 54m | the-magical-world-of-disney-nbc-fall-preview-special-1988 | The Magical World of Disney by Steven Kunes (1988)
-541 | 1h32 | the-fall-guy-halloween | The Fall Guy - Halloween
-540 | 1h56 | willard-1971-svengoolie | Willard 1971 Svengoolie
-539 | 1h58 | the-golden-voyage-of-sinbad-svengoolie | The Golden Voyage Of Sinbad Svengoolie
+554 | 47m | svengoolie-uncrypted | Svengoolie Uncrypted
+554 | 1h58 | the-golden-voyage-of-sinbad-svengoolie | The Golden Voyage Of Sinbad Svengoolie
+553 | 54m | the-magical-world-of-disney-nbc-fall-preview-special-1988 | The Magical World of Disney by Steven Kunes (1988)
+552 | 4m | hilarious-house-of-frightenstein-1971-joy-to-the-world | Hilarious House Of Frightenstein (1971) Joy To The World
+552 | 1h55 | sharktopus-2010-house-of-svengoolie | Sharktopus 2010 House Of Svengoolie
+[LONG] 549 | 4h30 | a_20231029 | Svengoolie's Halloween Boo-Nanza Double Feature
+547 | 1h42 | hammers-the-mummy-svengollie | Hammer's The Mummy Svengollie
+545 | 49m | cartoon-boo-nanza-house-of-svengoolie | Cartoon Boo Nanza House Of Svengoolie
+543 | 1h46 | invaders-from-mars-svengoolie | Invaders From Mars Svengoolie
+543 | 1h40 | the-beast-with-five-fingers-svengoolie | The Beast With Five Fingers Svengoolie
+542 | 1h42 | chillers-1987-svengoolie_202505 | Chillers 1987 Svengoolie
+542 | 1h44 | superbeast-1972-svengoolie-clean-copy | Superbeast 1972 Svengoolie Clean Copy
+540 | 1h34 | house-of-wax-svengoolie | House Of Wax 1953 Svengoolie
+540 | 1h21 | munchie-1992-vhs-rip | MUNCHIE 1992 VHS RIP
+539 | 1h37 | bride-of-the-monster-1955-svengoolie_202505 | Bride Of The Monster 1955 Svengoolie
+538 | 2h03 | monstervision-the-fear | Monstervision The Fear Special Edition
 538 | 1h37 | the-invisible-man-svengoolie | The Invisible Man Svengoolie
 537 | 1h38 | devil-doll-1936 | Devil Doll 1936 Svengoolie
-537 | 1h42 | hammers-the-mummy-svengollie | Hammer's The Mummy Svengollie
-537 | 1h56 | the-monster-that-challenged-the-world-svengoolie | The Monster That Challenged The World Svengoolie
-537 | 1h42 | this-island-earth-svengoolie | This Island Earth Svengoolie
-536 | 1h39 | x-the-man-with-the-x-ray-eyes-svengoolie | X The Man With The X Ray Eyes Svengoolie
-534 | 1h42 | chillers-1987-svengoolie_202505 | Chillers 1987 Svengoolie
-533 | 49m | cartoon-boo-nanza-house-of-svengoolie | Cartoon Boo Nanza House Of Svengoolie
-533 | 1h55 | it-came-from-outer-space-1953-svengoolie | It Came From Outer Space 1953 Svengoolie
-533 | 1h55 | sharktopus-2010-house-of-svengoolie | Sharktopus 2010 House Of Svengoolie
-531 | 1h44 | superbeast-1972-svengoolie-clean-copy | Superbeast 1972 Svengoolie Clean Copy
-[LONG] 528 | 8h07 | svengoolie-vhs-6 | Svengoolie VHS Recordings 6
-527 | 1h55 | attack-of-the-50ft-woman-1958-svengoolie | Attack Of The 50ft Woman 1958 Svengoolie
-527 | 1h37 | bride-of-the-monster-1955-svengoolie_202505 | Bride Of The Monster 1955 Svengoolie
-527 | 4m | hilarious-house-of-frightenstein-1971-joy-to-the-world | Hilarious House Of Frightenstein (1971) Joy To The World
-526 | 1h41 | godzilla-raids-again-svengoolie | Godzilla Raids Again Svengoolie
-526 | 47m | svengoolie-uncrypted | Svengoolie Uncrypted
+536 | 1h36 | the-man-with-nine-lives-svengoolie | The Man With Nine Lives Svengoolie
+536 | 1h52 | the-mummy-sven | Svengoolie presents The Mummy (1932)
+536 | 1h59 | the-uninvited-svengoolie | The Uninvited Svengoolie
+534 | 1h41 | godzilla-raids-again-svengoolie | Godzilla Raids Again Svengoolie
+533 | 1h37 | war-of-the-colossal-beast-svengoolie | War Of The Colossal Beast Svengoolie
+532 | 1h39 | it-the-terror-from-beyond-space-svengoolie | IT The Terror From Beyond Space Svengoolie
+[LONG] 532 | 6h03 | sven-boot-3-village-of-the-damned-yhe-bat-night-of-the-ghouls | Svengoolie Village Of The Damned, The Bat, Night Of The Ghouls
+532 | 1h48 | toxictalescarryonscreaming | Toxic Tales Carry On Screaming
+532 | 1h34 | wavelength-1983-svengoolie | Wavelength 1983 Svengoolie
+531 | 1h55 | attack-of-the-50ft-woman-1958-svengoolie | Attack Of The 50ft Woman 1958 Svengoolie
+531 | 1h57 | village-of-the-damned-1960-svengoolie | Village Of The Damned 1960 Svengoolie
+530 | 2h49 | final-hhhscbtv | Horror Host Halloween Special
+529 | 1h37 | sgt-kabukiman-nypd-1990-svengoolie_202504 | SGT Kabukiman NYPD 1990 Svengoolie
+528 | 1h56 | destroy-all-monsters-svengoolie | Destroy All Monsters Svengoolie
+528 | 1h47 | godzilla-vs-monster-zero-1965-svengoolie | Godzilla Vs Monster Zero 1965 Svengoolie
+526 | 1h29 | house-of-frankenstein-1944-son-of-svengoolie | House Of Frankenstein 1944 Son Of Svengoolie
+526 | 1h32 | the-evil-of-frankenstein-1964-son-of-svengoolie-hosted-solely-by-doug-graves | The Evil Of Frankenstein 1964 Son Of Svengoolie (Hosted Solely By Doug Graves)
 525 | 41m | Bad_Movie_Bros_-_Grunt_-_The_Wrestling_Movie | Bad Movie Bros - Grunt!: The Wrestling Movie
-525 | 1h56 | idle-hands-1999-house-of-svengoolie | Idle Hands 1999 House Of Svengoolie
-522 | 1h47 | godzilla-vs-monster-zero-1965-svengoolie | Godzilla Vs Monster Zero 1965 Svengoolie
-521 | 1h56 | destroy-all-monsters-svengoolie | Destroy All Monsters Svengoolie
-519 | 1h41 | c.-h.-u.-d.-1984-aired-1995-svengoolie-clean-copy | C. H. U. D. 1984 1995 Svengoolie Clean Copy
-519 | 1h34 | house-of-wax-svengoolie | House Of Wax 1953 Svengoolie
-[SERIES,LONG] 519 | 4h02 | zacherley-07 | Zacherley From the Vaults Volume 7
-515 | 1h35 | abbott-and-costello-the-time-of-their-lives-svengoolie | Abbott And Costello The Time Of Their Lives Svengoolie
-515 | 1h35 | barracuda-the-lucifer-project-1978-svengoolie | Barracuda ( The Lucifer Project) 1978 Svengoolie
-515 | 1h46 | invaders-from-mars-svengoolie | Invaders From Mars Svengoolie
-515 | 1h40 | the-beast-with-five-fingers-svengoolie | The Beast With Five Fingers Svengoolie
-513 | 1h37 | sgt-kabukiman-nypd-1990-svengoolie_202504 | SGT Kabukiman NYPD 1990 Svengoolie
+525 | 1h35 | barracuda-the-lucifer-project-1978-svengoolie | Barracuda ( The Lucifer Project) 1978 Svengoolie
+523 | 1h41 | c.-h.-u.-d.-1984-aired-1995-svengoolie-clean-copy | C. H. U. D. 1984 1995 Svengoolie Clean Copy
+523 | 1h39 | pumpkinhead-ii-blood-wings-1994-screener-vhs-rip | PUMPKINHEAD II BLOOD WINGS 1994 SCREENER VHS RIP
+[LONG] 523 | 6h09 | sven-boot-1-1st-anniversary-son-of-svengoolie-disorder-in-the-court-3-stooges-ni | 1st Anniversary Son Of Svengoolie (Pillow of Death), Disorder In The Court - 3 Stooges, Ni
+522 | 1h55 | it-came-from-beneath-the-sea-svengoolie | IT Came From Beneath The Sea Svengoolie
+519 | 1h35 | abbott-and-costello-the-time-of-their-lives-svengoolie | Abbott And Costello The Time Of Their Lives Svengoolie
+519 | 1h56 | svengoolie-the-gorgon-1964-svengoolie | Svengoolie The Gorgon 1964 Svengoolie
+519 | 2h01 | trilogy-of-terror-svengoolie | Trilogy Of Terror Svengoolie
+518 | 1h38 | village-of-the-damned-svengoolie | Village Of The Damned Svengoolie
+517 | 1h36 | monster-from-green-hell-svengoolie | Monster From Green Hell Svengoolie
+516 | 1h31 | assignment-terror-svengoolie | Assignment Terror Svengoolie
+516 | 1h35 | mandrake-1979-svengoolie | Mandrake 1979 Svengoolie
+516 | 1h41 | the-deadly-mantis-svengoolie | The Deadly Mantis Svengoolie
+514 | 1h37 | fiend-without-a-face-svengoolie | Fiend Without A Face Svengoolie
+513 | 1h42 | american-gothic-1988-aired-1998-svengoolie-clean-copy | American Gothic 1988 Aired 1998 Svengoolie Clean Copy
 512 | 1h34 | 4-d-man-svengoolie_202408 | 4D Man Svengoolie
-512 | 1h34 | wavelength-1983-svengoolie | Wavelength 1983 Svengoolie
-511 | 1h31 | assignment-terror-svengoolie | Assignment Terror Svengoolie
-511 | 1h37 | war-of-the-colossal-beast-svengoolie | War Of The Colossal Beast Svengoolie
-508 | 1h37 | fiend-without-a-face-svengoolie | Fiend Without A Face Svengoolie
-507 | 1h42 | american-gothic-1988-aired-1998-svengoolie-clean-copy | American Gothic 1988 Aired 1998 Svengoolie Clean Copy
-507 | 1h59 | the-uninvited-svengoolie | The Uninvited Svengoolie
-506 | 1h55 | it-came-from-beneath-the-sea-svengoolie | IT Came From Beneath The Sea Svengoolie
-506 | 1h39 | it-the-terror-from-beyond-space-svengoolie | IT The Terror From Beyond Space Svengoolie
-506 | 1h57 | village-of-the-damned-1960-svengoolie | Village Of The Damned 1960 Svengoolie
-[LONG] 505 | 6h03 | sven-boot-3-village-of-the-damned-yhe-bat-night-of-the-ghouls | Svengoolie Village Of The Damned, The Bat, Night Of The Ghouls
-504 | 1h35 | mandrake-1979-svengoolie | Mandrake 1979 Svengoolie
-504 | 2h01 | trilogy-of-terror-svengoolie | Trilogy Of Terror Svengoolie
-503 | 1h36 | monster-from-green-hell-svengoolie | Monster From Green Hell Svengoolie
-501 | 57m | nightmare-1950s-01 | Nightmare: Host and Rodney, 1950s Collection 01 rework
-500 | 1h37 | curse-of-the-undead-svengoolie | Curse Of The Undead Svengoolie
-500 | 1h41 | the-deadly-mantis-svengoolie | The Deadly Mantis Svengoolie
-499 | 1h34 | ducksoup-1933-svengoolie | Ducksoup 1933 Svengoolie
-499 | 1h39 | red-planet-mars-svengoolie_202410 | Red Planet Mars Svengoolie
-498 | 1h52 | the-mummy-sven | Svengoolie presents The Mummy (1932)
-497 | 1h42 | devil-dog-the-hound-of-hell-1978-svengoolie-clean-copy | Devil Dog The Hound Of Hell 1978 Svengoolie Clean Copy
-497 | 1h36 | the-man-with-nine-lives-svengoolie | The Man With Nine Lives Svengoolie
-496 | 1h46 | creature-feature-war-of-the-colossal-beast | CREATURE FEATURE: War Of The Colossal Beast
-496 | 1h36 | the-medusa-against-the-son-of-hercules-1963-svengoolie | The Medusa Against The Son Of Hercules 1963 Svengoolie
-495 | 1h35 | godzillas-revenge-svengoolie | Godzilla's Revenge Svengoolie
-495 | 1h34 | teenagers-from-outer-space-1959-house-of-svengoolie | Teenagers From Outer Space 1959 House Of Svengoolie
-494 | 1h05 | godzilla-vs-the-smog-monster-1971-son-of-svengoolie | Godzilla Vs The Smog Monster 1971 Son Of Svengoolie
-494 | 2h01 | youtube-LrEFpjxJBEA | Son of Svengoolie - "The Eye Creatures" - WFLD Channel 32 (Complete Broadcast, 4/28/1984) 
-492 | 1h42 | godzilla-1985-svengoolie-clean-copy | Godzilla 1985 Svengoolie Clean Copy
-492 | 1h32 | the-evil-of-frankenstein-1964-son-of-svengoolie-hosted-solely-by-doug-graves | The Evil Of Frankenstein 1964 Son Of Svengoolie (Hosted Solely By Doug Graves)
-491 | 1h18 | the-woman-who-came-back-svengoolie | The Woman Who Came Back Svengoolie
-[LONG] 490 | 6h09 | sven-boot-1-1st-anniversary-son-of-svengoolie-disorder-in-the-court-3-stooges-ni | 1st Anniversary Son Of Svengoolie (Pillow of Death), Disorder In The Court - 3 Stooges, Ni
-489 | 1h34 | attack-of-the-puppet-people-svengoolie | Attack Of The Puppet People Svengoolie
-489 | 1h46 | ghoulScratchNdent | The Ghoul's Scratch and Dent Department
-485 | 1h45 | nightwing-1979_202601 | Nightwing 1979
-485 | 1h38 | village-of-the-damned-svengoolie | Village Of The Damned Svengoolie
-484 | 13m | NightmareXRayEyes | Nightmare: The Host and Rodney, Hosting segments 03
-484 | 1h29 | house-of-frankenstein-1944-son-of-svengoolie | House Of Frankenstein 1944 Son Of Svengoolie
-482 | 2h02 | dan-curtiss-dracula-svengoolie | Dan Curtis's Dracula Svengoolie
-482 | 1h54 | its-alive_202406 | Joe Bob Briggs presents It's Alive
-481 | 1h56 | draculas-daughter-1936-svengoolie | Draculas Daughter 1936 Svengoolie
-480 | 1h36 | dr.-bloods-coffin-1961-svengoolie | Dr. Bloods Coffin 1961 Svengoolie
-480 | 1h57 | the-raven-1963-svengoolie | The Raven 1963 Svengoolie
-479 | 1h38 | cult-of-the-cobra-svengoolie | Cult Of The Cobra Svengoolie
-478 | 2h03 | monstervision-the-fear | Monstervision The Fear Special Edition
-477 | 1h55 | dr.-phibes-rises-again-1972-svengoolie | Dr. Phibes Rises Again 1972 Svengoolie
-477 | 1h33 | humongous-1981-embassy-home-entertainment-vhs-rip | HUMONGOUS 1981 EMBASSY HOME ENTERTAINMENT VHS RIP
-476 | 1h34 | frankenstein-1931-son-of-svengoolie | Frankenstein 1931 Son Of Svengoolie
-475 | 1h39 | dinosaurus-svengoolie | Dinosaurus! Svengoolie
-474 | 1h57 | curse-of-the-demon-svengoolie | Curse Of The Demon Svengoolie
-474 | 1h56 | svengoolie-the-gorgon-1964-svengoolie | Svengoolie The Gorgon 1964 Svengoolie
-[LONG] 473 | 42h18 | sengoolitv-s-09-e-15- | Svengoolie On Me TV S 09 E 15 Forbidden Planet
-472 | 1h30 | blood-donuts-1995-svengoolie-clean-copy | Blood & Donuts 1995 Svengoolie Clean Copy
-471 | 1h21 | munchie-1992-vhs-rip | MUNCHIE 1992 VHS RIP
-471 | 1h36 | murders-in-the-rue-morgue-svengoolie | Murders In The Rue Morgue Svengoolie
-471 | 1h55 | war-of-the-colossal-beast-1958-svengoolie | War Of The Colossal Beast 1958 Svengoolie
-470 | 1h38 | corridors-of-blood-1958-son-of-svengoolie | Corridors Of Blood 1958 Son Of Svengoolie
-470 | 1h34 | the-four-skulls-of-johnathan-drake-1959-svengoolie | The Four Skulls Of Johnathan Drake 1959 Svengoolie
-469 | 1h19 | macabre-svengoolie | Macabre Svengoolie
-468 | 1h17 | MonsterMovieNightSeason6VortexSpecial | Monster Movie Night Season 6 Vortex Special
-468 | 1h56 | dracula-1931-french-score-svengoolie | Dracula 1931 (French Score) Svengoolie
-468 | 1h55 | the-black-scorpion-1957-svengoolie | The Black Scorpion 1957 Svengoolie
-467 | 1h11 | the-walking-dead-1936-son-of-svengoolie | The Walking Dead 1936 Son Of Svengoolie
+511 | 1h45 | nightwing-1979_202601 | Nightwing 1979
+511 | 1h39 | red-planet-mars-svengoolie_202410 | Red Planet Mars Svengoolie
+511 | 2h01 | youtube-LrEFpjxJBEA | Son of Svengoolie - "The Eye Creatures" - WFLD Channel 32 (Complete Broadcast, 4/28/1984) 
+509 | 1h34 | teenagers-from-outer-space-1959-house-of-svengoolie | Teenagers From Outer Space 1959 House Of Svengoolie
+508 | 1h36 | the-medusa-against-the-son-of-hercules-1963-svengoolie | The Medusa Against The Son Of Hercules 1963 Svengoolie
+507 | 1h37 | curse-of-the-undead-svengoolie | Curse Of The Undead Svengoolie
+507 | 1h42 | devil-dog-the-hound-of-hell-1978-svengoolie-clean-copy | Devil Dog The Hound Of Hell 1978 Svengoolie Clean Copy
+507 | 1h57 | the-raven-1963-svengoolie | The Raven 1963 Svengoolie

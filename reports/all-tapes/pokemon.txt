@@ -1,503 +1,505 @@
-# Ch 17 Pokemon, Digimon & Monster Toons (pokemon): 501 tapes
+# Ch 17 Pokemon, Digimon & Monster Toons (pokemon): 503 tapes
 # [flags] views | length | archive id | title
-[SERIES,LONG] 262164 | 8h56 | pokemon-advanced-the-complete-collection-4kids-entertainment-english-dub | Pokémon: Advanced - The Complete Collection (4Kids Entertainment - English dub)
-[SERIES,LONG] 251927 | 9h19 | pokemon-indigo-league-season-1-1998 | Pokémon: Indigo League - The Complete Collection (1997-99, English dub)
-[SERIES,LONG] 230364 | 8h45 | digimon-tamers-the-complete-collection-saban-entertainment-edited-version | Digimon Tamers - The Complete Collection (Saban Entertainment - English dub)
-[SERIES,LONG] 195251 | 9h11 | digimon-data-squad-the-complete-series | Digimon Data Squad - The Complete Series
-[LONG] 184077 | 8h54 | dbz-kai-nick | DBZ Kai - The Nicktoons Broadcast
+[SERIES,LONG] 269111 | 9h19 | pokemon-indigo-league-season-1-1998 | Pokémon: Indigo League - The Complete Collection (1997-99, English dub)
+[SERIES,LONG] 262599 | 8h56 | pokemon-advanced-the-complete-collection-4kids-entertainment-english-dub | Pokémon: Advanced - The Complete Collection (4Kids Entertainment - English dub)
+[SERIES,LONG] 243214 | 8h45 | digimon-tamers-the-complete-collection-saban-entertainment-edited-version | Digimon Tamers - The Complete Collection (Saban Entertainment - English dub)
+[SERIES,LONG] 196119 | 9h11 | digimon-data-squad-the-complete-series | Digimon Data Squad - The Complete Series
+[LONG] 184786 | 8h54 | dbz-kai-nick | DBZ Kai - The Nicktoons Broadcast
 [LONG] 178632 | 9h25 | pokemon-la-series | Pokemon La Series
-138806 | 1h24 | DigimonTheMovie_201805 | Digimon The Movie Foxkids
-[SERIES,LONG] 107257 | 9h33 | JapanesePokemonOBV | Pokemon Anime (Episodes 1-38) - Japanese
+139008 | 1h24 | DigimonTheMovie_201805 | Digimon The Movie Foxkids
+[SERIES,LONG] 107778 | 9h33 | JapanesePokemonOBV | Pokemon Anime (Episodes 1-38) - Japanese
 [LONG] 100429 | 13h07 | nyaa-199859 | [stitchix] Pokemon / Pocket Monsters: Diamond & Pearl (DP 001-136 of 191) RAW
-[SERIES,LONG] 80926 | 8h20 | cardcaptors-07-the-mysterious-painting | Cardcaptors - The Complete Collection (Nelvana - English Dub)
-66254 | 1h07 | electricsoldierporygon | Banned Pokémon Episode - EP38 Electric Soldier Porygon
-[SERIES,LONG] 63740 | 14h45 | dragon-ball-movies-funimation-dvd-singles | Dragon Ball & Dragon Ball Z Movies - Funimation DVD Singles
-[SERIES,LONG] 59857 | 8h10 | DB-RTL7-Lektor | Dragon Ball (RTL7 Polish Lektor) - All Episodes (COMPLETE, TV + VHS rips)
-[LONG] 51834 | 15h27 | haidarPKM3_201905 | PKM3
-[LONG] 50716 | 9h39 | os-038-k-38-cyber-soldier-polygon | Pocket Monsters Original Series (Kanto Saga) Japanese W/Subs
+[SERIES,LONG] 81536 | 8h20 | cardcaptors-07-the-mysterious-painting | Cardcaptors - The Complete Collection (Nelvana - English Dub)
+66530 | 1h07 | electricsoldierporygon | Banned Pokémon Episode - EP38 Electric Soldier Porygon
+[SERIES,LONG] 63991 | 14h45 | dragon-ball-movies-funimation-dvd-singles | Dragon Ball & Dragon Ball Z Movies - Funimation DVD Singles
+[SERIES,LONG] 61168 | 8h10 | DB-RTL7-Lektor | Dragon Ball (RTL7 Polish Lektor) - All Episodes (COMPLETE, TV + VHS rips)
+[LONG] 51901 | 9h39 | os-038-k-38-cyber-soldier-polygon | Pocket Monsters Original Series (Kanto Saga) Japanese W/Subs
+[LONG] 51898 | 15h27 | haidarPKM3_201905 | PKM3
+[LONG] 40015 | 3h22 | dragon-ball-z-movies-4-7-edited-vhs-rip | Dragon Ball Z Movies 4-7 Edited Vhs-Rip
 [SERIES,LONG] 39225 | 10h19 | pocket-monsters-diamond-pearl-516-dp-047-eng-fansub-480p_20250806 | Pocket Monsters Diamond & Pearl Series Part 1 Japanese W/Subs
-39153 | 1h28 | pokemon-origins-episode-01 | Pokémon Origins
-[LONG] 38292 | 8h20 | cardcaptors-10-an-unexpected-reunion | Cardcaptors (American Dub of Card Captor Sakura)
-[SERIES,LONG] 37282 | 9h55 | dragon-ball-gt-remastered-1080p-hd-tri-audio-with-subs-2023 | Dragon Ball GT Remastered 1080p HD Tri Audio With Subs 2023
-[LONG] 36503 | 3h22 | dragon-ball-z-movies-4-7-edited-vhs-rip | Dragon Ball Z Movies 4-7 Edited Vhs-Rip
-[SERIES] 35886 | 1h28 | digimon2_202309 | Digimon: the Movie North American DVD
-[LONG] 30953 | 11h22 | CardCaptorSakuraAnimaxEnglishDubArchive | CardCaptor Sakura (Animax English Dub) Archive
-26846 | 1h53 | dbtvenghgold | Dragon Ball (Harmony Gold English Dub) - The Complete TV Series [VHSRip]
-[LONG] 26277 | 8h59 | DragonBall1986 | Dragon Ball (1986)
-[SERIES,LONG] 26166 | 8h53 | dragon-ball-z-kai-nicktoons-collection-episode-1-97 | Dragon Ball Z Kai - Nicktoons Collection (Episode 1-97)
-24523 | 46m | digimonmovie5battleofadventurersenglishdub | Battle Of Adventures English dub
-23123 | 28m | digimonmovie6runawaylocomonenglishdub | Run Away Locomon English Dub
-22216 | 2h05 | dvd_Dragon_Ball_-_Harmony_Gold_Dub_1989_woc | Dragon Ball - Harmony Gold Dub 1989 woc
-[LONG] 22098 | 8h07 | DBNGN | Dragon Ball (Nippon Golden Network)
-[LONG] 21870 | 9h41 | yu-gi-oh-season-zero-0 | Yu-Gi-Oh! (1998) Season Zero 0 VHS Enhanced
-[LONG] 20316 | 15h54 | digimon-adventure-01-and-02-filipino-english-dub | Digimon Adventure 01 and Zero Two - The Filipino-English dub (OUTDATED)
-20119 | 1h10 | MoreBannedPokemonEpisodes | More Banned Pokemon Episodes
-19403 | 17m | sd-safari-so-good | Pokemon - Episode 35 - The Legend Of Dratini/Safari, So Good! [English Fandub]
-[SERIES,LONG] 19051 | 8h32 | pokemon-chronicles-the-complete-collection-2002-04-english-dub | Pokémon Chronicles: The Complete Collection (2002-04, English dub)
-18215 | 17m | pokemon-chronicles-s-01-e-22 | Pikachu's Winter Vacation (Christmas Night and Kanga Games)
+39138 | 1h28 | pokemon-origins-episode-01 | Pokémon Origins
+[LONG] 38730 | 8h20 | cardcaptors-10-an-unexpected-reunion | Cardcaptors (American Dub of Card Captor Sakura)
+[SERIES,LONG] 37502 | 9h55 | dragon-ball-gt-remastered-1080p-hd-tri-audio-with-subs-2023 | Dragon Ball GT Remastered 1080p HD Tri Audio With Subs 2023
+[SERIES] 36139 | 1h28 | digimon2_202309 | Digimon: the Movie North American DVD
+[LONG] 31238 | 11h22 | CardCaptorSakuraAnimaxEnglishDubArchive | CardCaptor Sakura (Animax English Dub) Archive
+27018 | 1h53 | dbtvenghgold | Dragon Ball (Harmony Gold English Dub) - The Complete TV Series [VHSRip]
+[SERIES,LONG] 26364 | 8h53 | dragon-ball-z-kai-nicktoons-collection-episode-1-97 | Dragon Ball Z Kai - Nicktoons Collection (Episode 1-97)
+[LONG] 26349 | 8h59 | DragonBall1986 | Dragon Ball (1986)
+24654 | 46m | digimonmovie5battleofadventurersenglishdub | Battle Of Adventures English dub
+[LONG] 23382 | 9h41 | yu-gi-oh-season-zero-0 | Yu-Gi-Oh! (1998) Season Zero 0 VHS Enhanced
+23246 | 28m | digimonmovie6runawaylocomonenglishdub | Run Away Locomon English Dub
+[LONG] 22437 | 8h07 | DBNGN | Dragon Ball (Nippon Golden Network)
+22267 | 2h05 | dvd_Dragon_Ball_-_Harmony_Gold_Dub_1989_woc | Dragon Ball - Harmony Gold Dub 1989 woc
+[LONG] 20401 | 15h54 | digimon-adventure-01-and-02-filipino-english-dub | Digimon Adventure 01 and Zero Two - The Filipino-English dub (OUTDATED)
+20174 | 1h10 | MoreBannedPokemonEpisodes | More Banned Pokemon Episodes
+19406 | 17m | sd-safari-so-good | Pokemon - Episode 35 - The Legend Of Dratini/Safari, So Good! [English Fandub]
+[SERIES,LONG] 19286 | 8h32 | pokemon-chronicles-the-complete-collection-2002-04-english-dub | Pokémon Chronicles: The Complete Collection (2002-04, English dub)
+18134 | 17m | pokemon-chronicles-s-01-e-22 | Pikachu's Winter Vacation (Christmas Night and Kanga Games)
+18008 | 1h35 | dbzsolarentertainmentdub | Dragon Ball Z: The Movie (LOST "Solar Entertainment" Dub)
 17930 | 22m | pokemon-episode-1-hd-remaster | Pokémon - Episode 1 (HD Remaster)
-17917 | 1h35 | dbzsolarentertainmentdub | Dragon Ball Z: The Movie (LOST "Solar Entertainment" Dub)
-[LONG] 16270 | 8h37 | pokemon-diamond-and-pearl-battle-dimension-1101-tears-for-fears_202311 | Pokemon Diamond And Pearl Battle Dimension Complete {C_P}
-[SERIES,LONG] 16242 | 33h13 | fansubs-122-199 | Dragon Ball Z Episodes 122-199 (VHS Fansubs)
-[LONG] 13822 | 4h31 | dbz-creative-products-zebenko | Dragon Ball Z - Creative Products Corporation Dub (SoM / R2J Dragon Box Sync)
-13730 | 1h30 | dbzgreatestrivalsremastered | Dragon Ball Z The Greatest Rivals Remastered
+[LONG] 16566 | 8h37 | pokemon-diamond-and-pearl-battle-dimension-1101-tears-for-fears_202311 | Pokemon Diamond And Pearl Battle Dimension Complete {C_P}
+[SERIES,LONG] 16381 | 33h13 | fansubs-122-199 | Dragon Ball Z Episodes 122-199 (VHS Fansubs)
+[LONG] 13947 | 4h31 | dbz-creative-products-zebenko | Dragon Ball Z - Creative Products Corporation Dub (SoM / R2J Dragon Box Sync)
+13806 | 1h30 | dbzgreatestrivalsremastered | Dragon Ball Z The Greatest Rivals Remastered
 13261 | 21m | pokemon-002-pokemon-emergency | Pokémon S1 Episode 002 - Pokemon Emergancy
-12517 | 1h52 | WhatTheTech318 | What The Tech Ep. 318 - Microsoft Windows 10 Free Upgrade Ending
+12518 | 1h52 | WhatTheTech318 | What The Tech Ep. 318 - Microsoft Windows 10 Free Upgrade Ending
 12218 | 6m | PtasEpisode2TerrorAlertJackBlack | PTAS Episode 2: Terror Alert Jack Black
 12129 | 20m | pokemon-i-choose-you-remastered-eng | Pokémon S01E01 - I Choose You! (Remastered)
 11600 | 21m | pokemon-001-pokemon-i-choose-you | Pokémon S1 Episode 001 - Pokemon I Choose You
-[LONG] 11015 | 8h38 | digimon-tamers-the-singapore-english-dub | Digimon Tamers - The Singapore-English dub
-10732 | 40m | dragonballhgtvep01 | Dragon Ball (Harmony Gold English Dub) - 01
-[LONG] 10566 | 8h20 | cardcaptors | Cardcaptors - American Broadcast Version
-[LONG] 10419 | 8h56 | pokemon-se-8-ep-378-vanity-affair-salman-sk-silver-rg | Pokémon Season 8 TV Rips
-[LONG] 10310 | 9h34 | digimon-adventure-episode-00 | Digimon Adventure
-[LONG] 10133 | 9h10 | digimon-adventure-tri. | Digimon Adventure tri.
-[LONG] 9957 | 10h16 | dragon-ball-movie-4-the-path-to-power_202508 | Dragon Ball/Z/GT/KAI/SUPER Complete
-[LONG] 9910 | 8h34 | 72_20231104 | 4Kids Dragon Ball Z Kai Toonzai/CW Vortexx Broadcast
-[LONG] 9430 | 3h16 | dbz-captain-ginyu-saga-original-funimation-dub-remastered | DBZ Captain Ginyu Saga - Original Funimation Dub Remastered
-9259 | 46m | dbph-1 | [DBPH] [DBDubs] Dragon Ball Z Movie 5: The Strongest Rivals Austronesian Dubs
-9033 | 7m | PtasEpisode1Pilot_567 | PTAS Episode 1: Pilot
-[LONG] 8726 | 5h46 | beyblademetalfusionepisode49fiercebattlelionvsdragonenglishdubbedhqfull_201912 | Beyblade Metal Fusion Episode 49 Fierce Battle! Lion VS Dragon English Dubbed HQ ( Full)
-8682 | 1h30 | dragon-ball-z-ocean-dub-tree-of-might-syndication-version-hifi-vhs-cap.mkv | Dragon Ball Z Movie 3 (Saban Syndicated Version)
-[SERIES] 8450 | 1h22 | dragon-ball-z-pioneersabanocean-dub-vol-1-arrival | Dragon Ball Z (Pioneer/Saban/Ocean Dub) Vol 1 - Arrival ISO
-[LONG] 8389 | 9h17 | beyblademetalfuryepisode37flashsagittarioenglishdubbedhd | Beyblade Metal Fury Episode 37 Flash Sagittario English Dubbed HD
-[SERIES,LONG] 8358 | 3h30 | PokemonTheAbridgedSeries | Pokémon - The Abridged Series - Box of Danger
-8151 | 44m | dragon-ball-z-bardock-father-of-goku-nicktoons-broadcast | Dragon Ball Z: Bardock – Father of Goku (Nicktoons Broadcast)
-[SERIES] 8129 | 1h33 | dbzgreatestrivals | Dragon Ball Z: The Greatest Rivals (Full VHS Rip)
+[LONG] 11046 | 8h38 | digimon-tamers-the-singapore-english-dub | Digimon Tamers - The Singapore-English dub
+10789 | 40m | dragonballhgtvep01 | Dragon Ball (Harmony Gold English Dub) - 01
+[LONG] 10657 | 8h20 | cardcaptors | Cardcaptors - American Broadcast Version
+[LONG] 10556 | 8h56 | pokemon-se-8-ep-378-vanity-affair-salman-sk-silver-rg | Pokémon Season 8 TV Rips
+[LONG] 10416 | 9h34 | digimon-adventure-episode-00 | Digimon Adventure
+[LONG] 10340 | 9h10 | digimon-adventure-tri. | Digimon Adventure tri.
+[LONG] 10215 | 10h16 | dragon-ball-movie-4-the-path-to-power_202508 | Dragon Ball/Z/GT/KAI/SUPER Complete
+[LONG] 9970 | 8h34 | 72_20231104 | 4Kids Dragon Ball Z Kai Toonzai/CW Vortexx Broadcast
+[LONG] 9451 | 3h16 | dbz-captain-ginyu-saga-original-funimation-dub-remastered | DBZ Captain Ginyu Saga - Original Funimation Dub Remastered
+9334 | 46m | dbph-1 | [DBPH] [DBDubs] Dragon Ball Z Movie 5: The Strongest Rivals Austronesian Dubs
+9037 | 7m | PtasEpisode1Pilot_567 | PTAS Episode 1: Pilot
+[LONG] 8843 | 5h46 | beyblademetalfusionepisode49fiercebattlelionvsdragonenglishdubbedhqfull_201912 | Beyblade Metal Fusion Episode 49 Fierce Battle! Lion VS Dragon English Dubbed HQ ( Full)
+8832 | 1h30 | dragon-ball-z-ocean-dub-tree-of-might-syndication-version-hifi-vhs-cap.mkv | Dragon Ball Z Movie 3 (Saban Syndicated Version)
+[SERIES] 8592 | 1h22 | dragon-ball-z-pioneersabanocean-dub-vol-1-arrival | Dragon Ball Z (Pioneer/Saban/Ocean Dub) Vol 1 - Arrival ISO
+[LONG] 8439 | 9h17 | beyblademetalfuryepisode37flashsagittarioenglishdubbedhd | Beyblade Metal Fury Episode 37 Flash Sagittario English Dubbed HD
+[SERIES,LONG] 8425 | 3h30 | PokemonTheAbridgedSeries | Pokémon - The Abridged Series - Box of Danger
+8181 | 44m | dragon-ball-z-bardock-father-of-goku-nicktoons-broadcast | Dragon Ball Z: Bardock – Father of Goku (Nicktoons Broadcast)
+[SERIES] 8170 | 1h33 | dbzgreatestrivals | Dragon Ball Z: The Greatest Rivals (Full VHS Rip)
+[SERIES,LONG] 7521 | 10h16 | ikaos-som-dragon-ball-z-complete-001-291-dragon-box-broadcast-jpn-audio-eng-subs-hevc | [iKaos] [SoM] Dragon Ball Z - COMPLETE (001-291) v3 - [Dragon Box] [Broadcast JPN audio / 
 [LONG] 7365 | 9h08 | sakura-cardcaptors-globo | Sakura Cardcaptors (Cardcaptor Sakura) - Versão BKS/Globo [VHSRip]
-[SERIES] 7350 | 7m | PokemonAbridgedEpisode1 | pokemon abridged episode 1
-[SERIES,LONG] 7330 | 10h16 | ikaos-som-dragon-ball-z-complete-001-291-dragon-box-broadcast-jpn-audio-eng-subs-hevc | [iKaos] [SoM] Dragon Ball Z - COMPLETE (001-291) v3 - [Dragon Box] [Broadcast JPN audio / 
+[SERIES] 7351 | 7m | PokemonAbridgedEpisode1 | pokemon abridged episode 1
 [SERIES,LONG] 6981 | 5h32 | pokemon-horizons-the-series-episode-02-english-dubbed | Pokémon Horizons The Series English Dub (Episodes 1-16)
-6899 | 1h40 | dbcompletehgdub | Dragon Ball - The Complete Harmony Gold Dub (1990)
-[LONG] 6881 | 9h33 | dragon-ball-gt-1996 | Dragon Ball GT (1996) North American Localized
-6747 | 1h41 | digimon-movie-vhs | [OOP VHS] Digimon the Movie
+[LONG] 6959 | 9h33 | dragon-ball-gt-1996 | Dragon Ball GT (1996) North American Localized
+6936 | 1h40 | dbcompletehgdub | Dragon Ball - The Complete Harmony Gold Dub (1990)
+6779 | 1h41 | digimon-movie-vhs | [OOP VHS] Digimon the Movie
 6611 | 21m | pokemon-sun-moon-ultra-adventures-episode-01-english-dub-malay-caption-9-uo-jb-7-yh-0yo | Pokémon Sun & Moon Ultra Adventures Episode 01 ( English DUB Malay Caption) [ 9 Uo JB 7 YH
-6358 | 1h45 | dragonballharmonygoldenglishdubmovies13wocvhsrip | Dragon Ball (Harmony Gold English Dub) - Movies 1+ 3 - WOC [VHSRip]
-6221 | 22m | PokemonAdvancedEP113KoreanDub | Pokemon Advanced Episode 113 (Korean Dub)
-[LONG] 6049 | 9h37 | digimon-frontier-full-season | Digimon Frontier
+6393 | 1h45 | dragonballharmonygoldenglishdubmovies13wocvhsrip | Dragon Ball (Harmony Gold English Dub) - Movies 1+ 3 - WOC [VHSRip]
+6226 | 22m | PokemonAdvancedEP113KoreanDub | Pokemon Advanced Episode 113 (Korean Dub)
+[LONG] 6154 | 9h37 | digimon-frontier-full-season | Digimon Frontier
 5824 | 39m | pokemon-pichu-bros.-in-party-panic-2003 | Pokémon: Pichu Bros. in Party Panic (2003)
 5648 | 1h31 | monstruos-digitales-digimon-la-pelicula-vhs-rip | Monstruos Digitales Digimon, La Película [VHS RIP]
-5312 | 1h24 | dragon-ball-creative-products-corporation | Dragon Ball Movies 2 & 3 Creative Products Corporation Dub Remastered with 4:3 Ratio & VHS
-[LONG] 5309 | 8h02 | hdepisodesofcardcaptors | HD Episodes Of Cardcaptors (Nelvana Dub)
-5232 | 22m | PokemonAGEP5KoreanDub | Pokemon AG Episode 5 (Korean Dub)
-[SERIES] 5073 | 2h19 | digimon-volume-06-full-uk-vhs-tape-2001 | Digimon Volume 06 (2001 UK VHS)
-[LONG] 5038 | 5h23 | beyblademetalmastersepisode2thepersistentchallenger | Beyblade Metal Masters Episode 2 The Persistent Challenger
-[LONG] 4749 | 10h07 | digimon-universe-appli-monsters-episode-02 | Digimon Universe Appli Monsters
+[LONG] 5371 | 8h02 | hdepisodesofcardcaptors | HD Episodes Of Cardcaptors (Nelvana Dub)
+5349 | 1h24 | dragon-ball-creative-products-corporation | Dragon Ball Movies 2 & 3 Creative Products Corporation Dub Remastered with 4:3 Ratio & VHS
+5236 | 22m | PokemonAGEP5KoreanDub | Pokemon AG Episode 5 (Korean Dub)
+[LONG] 5123 | 5h23 | beyblademetalmastersepisode2thepersistentchallenger | Beyblade Metal Masters Episode 2 The Persistent Challenger
+[SERIES] 5087 | 2h19 | digimon-volume-06-full-uk-vhs-tape-2001 | Digimon Volume 06 (2001 UK VHS)
+[LONG] 4805 | 10h07 | digimon-universe-appli-monsters-episode-02 | Digimon Universe Appli Monsters
 [SERIES,LONG] 4559 | 10h16 | som-dragon-ball-complete-001-153-color-corrected-dragon-box | (WIP) [SoM] Dragon Ball - COMPLETE (001-153) - Color Corrected Dragon Box [480p][x264]
-4505 | 1h34 | arceusandthejeweloflife | Arceus And The Jewel Of Life
-[LONG] 4484 | 7h53 | dragonballgt_ita_vhs | Dragon Ball GT (ITA) [VHS RIP]
-4459 | 52m | dragon-ball-z-movie-6-fan-sub-b-kare-fan | Dragon Ball Z Movie 6 FanSub Tape [B Kare Fan]
+[LONG] 4532 | 7h53 | dragonballgt_ita_vhs | Dragon Ball GT (ITA) [VHS RIP]
+4512 | 1h34 | arceusandthejeweloflife | Arceus And The Jewel Of Life
+4493 | 52m | dragon-ball-z-movie-6-fan-sub-b-kare-fan | Dragon Ball Z Movie 6 FanSub Tape [B Kare Fan]
 [LONG] 4393 | 7h59 | kids-wb-goes-aquatic | Kids WB Goes Aquatic
-[SERIES] 4294 | 47m | DBZ-Movie-13-vf | Dragon Ball Z: L'Attaque du Dragon (French dub, DVD Rip)
+[SERIES] 4338 | 47m | DBZ-Movie-13-vf | Dragon Ball Z: L'Attaque du Dragon (French dub, DVD Rip)
+[SERIES,LONG] 4292 | 10h16 | dragon-ball-z-complete-001-291-color-corrected-dragon-box-merge | (WIP) [SoM] Dragon Ball Z - COMPLETE (001-291) - Color Corrected Dragon Box Merge [480p][x
+4227 | 1h19 | dragon-ball-creative-products-corp-dub | Dragon Ball (Creative Products Corp. English Dub) Remaster
 4207 | 29m | pokemonepisode0battleaboardthestanne | Pokemon Episode 0 Battle Aboard The St Anne
-[SERIES,LONG] 4205 | 10h16 | dragon-ball-z-complete-001-291-color-corrected-dragon-box-merge | (WIP) [SoM] Dragon Ball Z - COMPLETE (001-291) - Color Corrected Dragon Box Merge [480p][x
-4192 | 1h19 | dragon-ball-creative-products-corp-dub | Dragon Ball (Creative Products Corp. English Dub) Remaster
-4120 | 24m | DBZ-EP-1-dub-Indo | Dragon Ball Z (Indosiar, Indonesian dub) - Episode 1 (VHS or VCD? rip)
-[LONG] 4104 | 5h42 | vhs17_2005-08-27...2005-09-10 | [VHS #17] One Piece, Shaman King, Pokémon, Yu-Gi-Oh!, Magical DoReMi, Mew Mew Power, Bratz
-4075 | 51m | Rival-Fusion | Dragon Ball Z Movie - Rival Fusion [Speedy Video]
-[LONG] 3983 | 10h08 | episode-01_202112 | 1998 Toei Yu-Gi-Oh! - Cantonese Dub
-3944 | 23m | ppl-pokemon-series-2-16-the-mandarin-island-miss-match-en-pl-uncut-r-1x-r-4-yauncle-ato-man | Pokemon: The Mandarin Island Miss Match VERY RARE UNCUT ENGLISH DUB!
-[SERIES] 3934 | 50m | DBZAnimeLabs269-270 | Dragon Ball Z (Anime Labs Subs) - Episodes 269 & 270 (Full tape)
-3883 | 1h24 | DragonBallHarmonyGold1989 | Dragon Ball ( Harmony Gold, 1989)- Watchable version
-[SERIES,LONG] 3856 | 3h16 | beyblade-movie-dvd | [DVD ISO] Beyblade: Fierce Battle (2005)
+[LONG] 4188 | 5h42 | vhs17_2005-08-27...2005-09-10 | [VHS #17] One Piece, Shaman King, Pokémon, Yu-Gi-Oh!, Magical DoReMi, Mew Mew Power, Bratz
+[SERIES,LONG] 4175 | 9h15 | dbz-vol-20-the-summoning | Dragon Ball Z DVD ISO singles
+4169 | 24m | DBZ-EP-1-dub-Indo | Dragon Ball Z (Indosiar, Indonesian dub) - Episode 1 (VHS or VCD? rip)
+4085 | 51m | Rival-Fusion | Dragon Ball Z Movie - Rival Fusion [Speedy Video]
+[LONG] 4028 | 10h08 | episode-01_202112 | 1998 Toei Yu-Gi-Oh! - Cantonese Dub
+3970 | 23m | ppl-pokemon-series-2-16-the-mandarin-island-miss-match-en-pl-uncut-r-1x-r-4-yauncle-ato-man | Pokemon: The Mandarin Island Miss Match VERY RARE UNCUT ENGLISH DUB!
+[SERIES] 3965 | 50m | DBZAnimeLabs269-270 | Dragon Ball Z (Anime Labs Subs) - Episodes 269 & 270 (Full tape)
+[SERIES,LONG] 3937 | 3h16 | beyblade-movie-dvd | [DVD ISO] Beyblade: Fierce Battle (2005)
+3934 | 46m | dragon-ball-z-coolers-revenge-nicktoons-broadcast | Dragon Ball Z: Cooler's Revenge (Nicktoons Broadcast)
+3905 | 1h24 | DragonBallHarmonyGold1989 | Dragon Ball ( Harmony Gold, 1989)- Watchable version
+[LONG] 3868 | 4h16 | sesong-5-master-quest | Sesong 5: Master Quest
 [LONG] 3853 | 6h11 | vhs8_2010-05...2010-06 | [VHS #8] Yu-Gi-Oh! 5D’s, Monster, Pokémon, Fullmetal Alchemist: Brotherhood, Kekkaishi, In
-[LONG] 3848 | 4h16 | sesong-5-master-quest | Sesong 5: Master Quest
-3838 | 46m | dragon-ball-z-coolers-revenge-nicktoons-broadcast | Dragon Ball Z: Cooler's Revenge (Nicktoons Broadcast)
-[SERIES,LONG] 3766 | 9h15 | dbz-vol-20-the-summoning | Dragon Ball Z DVD ISO singles
-[SERIES,LONG] 3754 | 6h28 | 20240907_20240907_1011 | TheSchmuckSquad Abridged Anime Parodys
-[LONG] 3691 | 8h49 | dragonball-z-kai-dub | Dragonball Z Kai Complete Dub
-3682 | 26m | DragonBallZAtsumareGokuWorldForTerebikkoJapanese | Dragon Ball Z Atsumare! Goku World' For Terebikko ( Japanese)
+[LONG] 3783 | 8h49 | dragonball-z-kai-dub | Dragonball Z Kai Complete Dub
+[SERIES,LONG] 3759 | 6h28 | 20240907_20240907_1011 | TheSchmuckSquad Abridged Anime Parodys
+3696 | 26m | DragonBallZAtsumareGokuWorldForTerebikkoJapanese | Dragon Ball Z Atsumare! Goku World' For Terebikko ( Japanese)
+[LONG] 3628 | 4h19 | SPJ-Season1-Suede | SPJ - Season 1 - Suede
 3628 | 23m | pokemon-sword-and-shield-episode-107 | Pokemon Sword and Shield Episode 107
-[LONG] 3606 | 4h19 | SPJ-Season1-Suede | SPJ - Season 1 - Suede
-[SERIES] 3591 | 1h05 | digimon-volume-01-full-uk-vhs-tape-2000 | Digimon Volume 01 (2000 UK VHS)
-[LONG] 3382 | 5h19 | dragon-ball-z-movies-nicktoons-broadcast_20230726 | Dragon Ball Z Movies (Nicktoons Broadcast)
+[SERIES] 3607 | 1h05 | digimon-volume-01-full-uk-vhs-tape-2000 | Digimon Volume 01 (2000 UK VHS)
+[LONG] 3397 | 5h19 | dragon-ball-z-movies-nicktoons-broadcast_20230726 | Dragon Ball Z Movies (Nicktoons Broadcast)
+[LONG] 3346 | 9h42 | digimon-ghost-game-series | Digimon Ghost Game
 3330 | 1h24 | pocketmonstersfallspecial1997107 | Pocket Monsters Fall Special! ( 1997 10 7)
-[LONG] 3315 | 9h42 | digimon-ghost-game-series | Digimon Ghost Game
-[LONG] 3171 | 3h22 | digimon-greek-dubbed-vcd | Digimon (Greek-dubbed VCD)
+[LONG] 3181 | 3h22 | digimon-greek-dubbed-vcd | Digimon (Greek-dubbed VCD)
+[SERIES] 3154 | 36m | digimon-s1fe01 | Digimon S01FE01 | "And So It Begins" (1080p)
 [LONG] 3132 | 5h45 | vhs7_2007-07-00 | [VHS #7] Fullmetal Alchemist, Yu-Gi-Oh! GX, Xiaolin Showdown, Code Lyoko, Naruto (2007-07-
 [SERIES] 3130 | 1h54 | pokemon-subtitles-with-srt | Pokémon Subtitles All Seasons
+[LONG] 3094 | 7h31 | episode-1-pokemon-i-choose-you | Pokemon Adventures in the orange Island
 [LONG] 3072 | 23h37 | pokemon-tape-3 | Pokemon Tapes
-[SERIES] 3055 | 36m | digimon-s1fe01 | Digimon S01FE01 | "And So It Begins" (1080p)
-[LONG] 3054 | 7h31 | episode-1-pokemon-i-choose-you | Pokemon Adventures in the orange Island
-2996 | 1h00 | LinkinParkAndDragonBallGTVHS2004 | Linkin Park And Dragon Ball GT VHS 2004
-2996 | 1h31 | digimonfilmensmall | Digimon Filmen (Fuld Dansk VHS)
-2985 | 21m | 2004-abc-family-digimon-frontier-broadcast | 2004 ABC Family Digimon Frontier Broadcast
-2887 | 24m | PokemonKimiNiKimetaPorygonEffect | Pokémon! Kimi Ni Kimeta! ( Porygon Effect 1997) Two Parts
-2861 | 1h25 | dbph-dragon-ball-z-battle-of-gods-theatrical-cut-tagalog-japanese | [DBPH] Dragon Ball Z Battle Of Gods Theatrical Cut [TAGALOG] [JAPANESE]
+3015 | 1h00 | LinkinParkAndDragonBallGTVHS2004 | Linkin Park And Dragon Ball GT VHS 2004
+3012 | 1h31 | digimonfilmensmall | Digimon Filmen (Fuld Dansk VHS)
+2991 | 21m | 2004-abc-family-digimon-frontier-broadcast | 2004 ABC Family Digimon Frontier Broadcast
+2903 | 1h25 | dbph-dragon-ball-z-battle-of-gods-theatrical-cut-tagalog-japanese | [DBPH] Dragon Ball Z Battle Of Gods Theatrical Cut [TAGALOG] [JAPANESE]
+2900 | 24m | PokemonKimiNiKimetaPorygonEffect | Pokémon! Kimi Ni Kimeta! ( Porygon Effect 1997) Two Parts
+[LONG] 2848 | 3h19 | DBHarmonyGoldRemastered | Dragon Ball - The Remastered Harmony Gold Dub
 [LONG] 2837 | 10h10 | yu-gi-oh-zexal-episode | Yu Gi Oh Zexal
-[LONG] 2791 | 3h19 | DBHarmonyGoldRemastered | Dragon Ball - The Remastered Harmony Gold Dub
-2757 | 26m | dragon-ball-z-038-cn-uue-c-amr | Dragon Ball Z ultimate uncut ep 38
-[LONG] 2748 | 4h19 | dragon-ball-z-186-ocean | Lolman's Dragon ball YTV (WOC)
-[LONG] 2718 | 6h34 | in-shot-20221024-004836050 | DBZ Color Corrected
-2695 | 1h48 | cyber-soldier-porygon | Cyber Soldier Porygon (SAFE EDIT)
+2775 | 26m | dragon-ball-z-038-cn-uue-c-amr | Dragon Ball Z ultimate uncut ep 38
+[LONG] 2754 | 4h19 | dragon-ball-z-186-ocean | Lolman's Dragon ball YTV (WOC)
+[LONG] 2729 | 6h34 | in-shot-20221024-004836050 | DBZ Color Corrected
+2728 | 1h48 | cyber-soldier-porygon | Cyber Soldier Porygon (SAFE EDIT)
+[LONG] 2695 | 13h57 | dbz-movies-home-vid-release | Dragon Ball Z Movies (Original Home Video Release)
+2661 | 21m | beauty-and-the-beach-us | Pokémon - S01E18 Beauty and The Beach (More Authentic US Dub Edit)
 [LONG] 2618 | 6h42 | polygonunraveled | Brian David Gilbert - Unraveled (Complete Polygon Series + Extras)
 2613 | 25m | murphy-mitzi-full-episode | Murphy & Mitzi // Full Episode
-[LONG] 2594 | 13h57 | dbz-movies-home-vid-release | Dragon Ball Z Movies (Original Home Video Release)
+[SERIES,LONG] 2582 | 3h32 | dragon-ball-gt-1-7-nicktoons-broadcast | Dragon Ball GT Episodes 1-7 (Nicktoons Broadcast)
+2576 | 29m | dragon-ball-z-001-fuji-tv | Dragon Ball Z, episode 1 (Fuji TV broadcast)
 2575 | 36m | youtube--HuEtZH6WDw | Youtube: -HuEtZH6WDw - Top 40 Lost or Banned Episodes of Kid Shows
 [LONG] 2571 | 9h37 | lq067294e87c0f2b1fcc6edc8f0a6836a494ac842d12297dab60d98853a111b32a | Sezon 2 Orange Islands pl
-2564 | 21m | beauty-and-the-beach-us | Pokémon - S01E18 Beauty and The Beach (More Authentic US Dub Edit)
-2559 | 29m | dragon-ball-z-001-fuji-tv | Dragon Ball Z, episode 1 (Fuji TV broadcast)
-[SERIES,LONG] 2545 | 3h32 | dragon-ball-gt-1-7-nicktoons-broadcast | Dragon Ball GT Episodes 1-7 (Nicktoons Broadcast)
-2533 | 21m | SafariSoGoodPKMNDub | Safari, So Good! (Pokémon Anime Dub)
-[LONG] 2523 | 3h08 | DBZ-Old-Serbian-Episodes-VHS | Dragon Ball Z (MAT Produkcija Serbian dub) - Various Episodes (Different TV Broadcasts, VH
-2437 | 21m | pokemon-season-25-ultimate-journeys-the-series-episode-53-english-dubbed | Pokémon Ultimate Journeys: The Series - The Rainbow and the Pokémon Master (English Dub)
-[SERIES,LONG] 2421 | 7h19 | duel-masters-volume-2 | [DVD ISO] Duel Masters Volume 2: Go Ahead, Make My Duel (Region 4)
-2417 | 22m | ep-11-remastered | Dragon Ball Z Episode 11 Creative Productions Dub Remaster
-2411 | 59m | dragon-ball-z-super-battle-in-the-world-finnish-vhs | Dragon Ball Z: Super Battle In The World (AB Groupe Dub, Finnish VHS)
-2368 | 45m | dragon-ball-z-broly-second-coming-nicktoons-broadcast | Dragon Ball Z: Broly – Second Coming (Nicktoons Broadcast)
-[SERIES] 2352 | 58m | dbz-movie-3-polish-lektor | Dragon Ball Z: The Tree of Might (RTL7 Polish Lektor, VHS rip)
-2335 | 1h25 | fox-31-dbz-015-a-black-day-for-planet-earth | Fox 31 Rochester - Dragon Ball Z Ocean Dub WOC 1997
-[SERIES,LONG] 2314 | 4h42 | duel-masters-volume-1 | [DVD ISO] Duel Masters Volume 1: Rule the Duel (Region 4)
-[LONG] 2265 | 10h17 | 161-miltank-revenge-battle | Pocket Monsters Original Series (Johto League arc) Japanese Audio w/ English Subtitles
-[SERIES] 2218 | 1h22 | cardcaptors-the-movie | Cardcaptors: The Movie (UK VHS)
-2212 | 42m | 2-special-pokemon-movie-2-the-mastermind-of-mirage-pokemon | 2 Special Pokemon Movie 2 The Mastermind Of Mirage Pokemon
-2186 | 57m | dragon-ball-fuji-tv-dougo-13-bii-bnr-030 | Dragon Ball [ Fuji TV][ Dougo 13][ BII BNR]
+[LONG] 2551 | 3h08 | DBZ-Old-Serbian-Episodes-VHS | Dragon Ball Z (MAT Produkcija Serbian dub) - Various Episodes (Different TV Broadcasts, VH
+2539 | 21m | SafariSoGoodPKMNDub | Safari, So Good! (Pokémon Anime Dub)
+2446 | 21m | pokemon-season-25-ultimate-journeys-the-series-episode-53-english-dubbed | Pokémon Ultimate Journeys: The Series - The Rainbow and the Pokémon Master (English Dub)
+2435 | 22m | ep-11-remastered | Dragon Ball Z Episode 11 Creative Productions Dub Remaster
+[SERIES,LONG] 2433 | 7h19 | duel-masters-volume-2 | [DVD ISO] Duel Masters Volume 2: Go Ahead, Make My Duel (Region 4)
+2427 | 59m | dragon-ball-z-super-battle-in-the-world-finnish-vhs | Dragon Ball Z: Super Battle In The World (AB Groupe Dub, Finnish VHS)
+2390 | 45m | dragon-ball-z-broly-second-coming-nicktoons-broadcast | Dragon Ball Z: Broly – Second Coming (Nicktoons Broadcast)
+[SERIES] 2367 | 58m | dbz-movie-3-polish-lektor | Dragon Ball Z: The Tree of Might (RTL7 Polish Lektor, VHS rip)
+2359 | 1h25 | fox-31-dbz-015-a-black-day-for-planet-earth | Fox 31 Rochester - Dragon Ball Z Ocean Dub WOC 1997
+[LONG] 2355 | 10h17 | 161-miltank-revenge-battle | Pocket Monsters Original Series (Johto League arc) Japanese Audio w/ English Subtitles
+[SERIES,LONG] 2352 | 4h42 | duel-masters-volume-1 | [DVD ISO] Duel Masters Volume 1: Rule the Duel (Region 4)
+[SERIES] 2233 | 1h22 | cardcaptors-the-movie | Cardcaptors: The Movie (UK VHS)
+2226 | 42m | 2-special-pokemon-movie-2-the-mastermind-of-mirage-pokemon | 2 Special Pokemon Movie 2 The Mastermind Of Mirage Pokemon
+2192 | 57m | dragon-ball-fuji-tv-dougo-13-bii-bnr-030 | Dragon Ball [ Fuji TV][ Dougo 13][ BII BNR]
 2163 | 6m | meet-the-digimon | Digimon: Meet the Digimon VHS Rip
+[LONG] 2160 | 9h27 | lq8757669397656fd4891b095e90164230006b95c0cdf3b028e532100ccc70d8be | Sezon 3 Johto Journeys pl
 [LONG] 2144 | 4h19 | yugi-uncut | Yu-Gi-Oh (Original Uncut Edition)
-[LONG] 2135 | 9h27 | lq8757669397656fd4891b095e90164230006b95c0cdf3b028e532100ccc70d8be | Sezon 3 Johto Journeys pl
+[SERIES] 2130 | 41m | DBZ-Movie-1-Dynamic-Italia-VHS | Dragon Ball Z: La Vendetta Divina (Dynamic Italia, VHS Rip)
 2127 | 9m | the-color-of-corruption-how-purple-is-used-in-video-games | The Color of Corruption - How Purple Is Used in Video Games
-[SERIES] 2088 | 41m | DBZ-Movie-1-Dynamic-Italia-VHS | Dragon Ball Z: La Vendetta Divina (Dynamic Italia, VHS Rip)
-[SERIES] 2065 | 1h20 | digimon-vol.-1-modern-times-s.-a.-greek-dubbed-dvd | Digimon - Vol. 1 (Modern Times S.A. - Greek-dubbed DVD)
+[SERIES] 2071 | 1h20 | digimon-vol.-1-modern-times-s.-a.-greek-dubbed-dvd | Digimon - Vol. 1 (Modern Times S.A. - Greek-dubbed DVD)
 2058 | 1h56 | rtl2-pokito-24.09.2004 | RTL2/Pokito (24.09.2004)
-1945 | 44m | dragon-ball-movie-3-mystical-adventure-portugal-dub | Dragon Ball Movie 3: Mystical Adventure (Portugal Dub)
-1904 | 29m | dragon-ball-z-286-bsfuji-hd | Dragon Ball Z, episode 286 (BS Fuji HD broadcast)
-[LONG] 1877 | 3h11 | dragon-ball-the-live-action-film-collection-1990-91 | Dragon Ball: The Live-Action Film Collection (1990-91)
+1969 | 44m | dragon-ball-movie-3-mystical-adventure-portugal-dub | Dragon Ball Movie 3: Mystical Adventure (Portugal Dub)
+1907 | 29m | dragon-ball-z-286-bsfuji-hd | Dragon Ball Z, episode 286 (BS Fuji HD broadcast)
+[LONG] 1901 | 3h11 | dragon-ball-the-live-action-film-collection-1990-91 | Dragon Ball: The Live-Action Film Collection (1990-91)
+[SERIES] 1830 | 1h14 | evil-council-5 | Yu-Gi-Oh! Abridged Marik's Evil Council Complete Series
 1828 | 1h41 | vhsrip-harmony-gold-dragon-ball-1-5 | [VHSRip] Harmony Gold Dragon Ball 1 5
 [LONG] 1812 | 9h22 | pokemon-german | Pokémon German
-[SERIES] 1810 | 1h14 | evil-council-5 | Yu-Gi-Oh! Abridged Marik's Evil Council Complete Series
-1796 | 23m | pocketmonsters012herecomesthesquirtlesquad | Pokemon 012 Here Comes The Squirtle Squad
+1807 | 23m | pocketmonsters012herecomesthesquirtlesquad | Pokemon 012 Here Comes The Squirtle Squad
 [LONG] 1772 | 6h15 | vhs5_2005-03-00 | [VHS #5] Smallville, Inuyasha, Megaman, Pokémon, Yu-Gi-Oh, Celebrity Justice (2005-03-00)
-1757 | 20m | gotta-catch-ya-later-edited | Gotta Catch Ya Later! (except it's actually the S5 finale instead of "Hoenn Alone")
-[SERIES] 1735 | 2h01 | vts-01-1_20220709 | Kids WB (February 5th, 2000)
+1767 | 20m | gotta-catch-ya-later-edited | Gotta Catch Ya Later! (except it's actually the S5 finale instead of "Hoenn Alone")
+[SERIES] 1721 | 2h01 | vts-01-1_20220709 | Kids WB (February 5th, 2000)
 [SERIES] 1712 | 2h02 | vegeta-94s-recordings-tape-25 | Vegeta 94's Recordings Tape 25
-1694 | 27m | dragon-ball-fuji-tv-dougo-13-bii-bnr-012 | Dragon Ball [ Fuji TV][ Dougo 13][ original Broadcast]
+1709 | 27m | dragon-ball-fuji-tv-dougo-13-bii-bnr-012 | Dragon Ball [ Fuji TV][ Dougo 13][ original Broadcast]
 [SERIES] 1688 | 2h03 | pokemon-horizons-the-series-episode-2-the-pendant-that-starts-it-all-part-two | Pokemon Horizons english dub episodes 1-6
-[SERIES] 1671 | 52m | dbz-special-1-korean-vhs | Dragon Ball Z: Bardock - The Father of Goku - (Daewon Korean dub, VHS rip)
-1625 | 22m | 1998-international-channel-broadcast-dbz-ep-55 | 1998 International Channel Broadcast Dbz Ep 55
-1597 | 1h40 | digimon-the-movie_202409 | Digimon The Movie VHS
-1585 | 1h55 | dexters-lab-movie-plus-more | Dexter's Lab Movie Plus More
-[LONG] 1565 | 5h46 | 1434x-1080-gogoanimedigimon-tamers-episode-4 | Digimon tamers Japanesse subbed in English
-1537 | 2h08 | digimon-2-on-1-meet-the-digital-monsters-2026_202605 | Digimon: 2 on 1 - Meet the Digital Monsters! (2026)
+[SERIES] 1686 | 52m | dbz-special-1-korean-vhs | Dragon Ball Z: Bardock - The Father of Goku - (Daewon Korean dub, VHS rip)
+1627 | 22m | 1998-international-channel-broadcast-dbz-ep-55 | 1998 International Channel Broadcast Dbz Ep 55
+1613 | 1h55 | dexters-lab-movie-plus-more | Dexter's Lab Movie Plus More
+1612 | 1h40 | digimon-the-movie_202409 | Digimon The Movie VHS
+[LONG] 1577 | 5h46 | 1434x-1080-gogoanimedigimon-tamers-episode-4 | Digimon tamers Japanesse subbed in English
+1545 | 2h08 | digimon-2-on-1-meet-the-digital-monsters-2026_202605 | Digimon: 2 on 1 - Meet the Digital Monsters! (2026)
 [SERIES,LONG] 1522 | 3h47 | pokemon-horizons-the-series-episode-53-english-dubbed | Pokémon Horizons – The Search for Laqua (English Dub) (Episodes 46-56)
+[LONG] 1512 | 9h08 | etc-db-2015-001 | Dragon Ball (Cloverway) - Emisiones ETC Chile (2015)
 [SERIES,LONG] 1491 | 3h47 | pokemon-horizons-the-series-episode-67-english-dubbed | Pokémon Horizons – The Search for Laqua (English Dub) (Episodes 57-67)
-[LONG] 1475 | 9h08 | etc-db-2015-001 | Dragon Ball (Cloverway) - Emisiones ETC Chile (2015)
-1462 | 5m | YearEndShowVHS | [Kinto-Un Productions] "Looking Back at it all! The Dragon Ball Z Year-End Show!" (VHS RIP
-1438 | 1h00 | color-corrected-cc | Cardcaptor Sakura English Dub - Cardcaptors Tests of Courage
+1490 | 5m | YearEndShowVHS | [Kinto-Un Productions] "Looking Back at it all! The Dragon Ball Z Year-End Show!" (VHS RIP
+1453 | 1h00 | color-corrected-cc | Cardcaptor Sakura English Dub - Cardcaptors Tests of Courage
 [SERIES] 1408 | 16m | vhs-dvd-video-game-update-9-14-2020 | VHS/DVD/Video Game Update (9/14/2020)
 [LONG] 1405 | 4h56 | zelda-a-link-to-the-past-groomps-return-part-8-game-grumps | Removed Game Grumps Episodes 20200605
+1372 | 21m | 2026-03-25-11-22-09 | Pokemon Indigo League: Charmander The Stray Pokemon (Cartoon Network Airing, 12/29/2013)
 1365 | 22m | kofy-20-dbz-get-vegata | KOFY 20 Dragon Ball Z : Get Vegeta
 1358 | 1h25 | vegeta-94s-recordings-tape-26-part-2 | Vegeta 94's Recordings Tape 26 Part 2
+1355 | 21m | dragon-ball-z-ep-120-sic | Dragon Ball Z EP 120 SIC
 1347 | 16m | pokemon-the-hallowed-god-arceus-01 | Pokémon ~ The Hallowed God, Arceus - 01
-1344 | 21m | dragon-ball-z-ep-120-sic | Dragon Ball Z EP 120 SIC
+[LONG] 1331 | 18h42 | digimon-data-squad-s-5-ep-39-43 | Digimon Data Squad KIX! uk episode tv recordings collection
 1328 | 1h25 | pokemon-the-banned-episode-collection-1997-2002 | Pokémon: The BANNED Episode Collection (1997-2002)
-1326 | 21m | 2026-03-25-11-22-09 | Pokemon Indigo League: Charmander The Stray Pokemon (Cartoon Network Airing, 12/29/2013)
-[LONG] 1316 | 18h42 | digimon-data-squad-s-5-ep-39-43 | Digimon Data Squad KIX! uk episode tv recordings collection
+[SERIES] 1311 | 1h28 | digimon-analayzer-season-1_202406 | Digimon Analyzer - Season 1-6
+[SERIES] 1302 | 1h33 | dragon-ball-z-a-fusao-l-attaque-du-dragon-vhs-rip-portugues | Dragon Ball Z - A Fusão + L' Attaque Du Dragon (VHS RIP) (Portugués)
 [LONG] 1301 | 5h00 | rodent-rebelion | Pokemon The Movie White, The Garfield Show, Adventure Time, Peanuts, Shaun The Sheep
-[SERIES] 1295 | 1h33 | dragon-ball-z-a-fusao-l-attaque-du-dragon-vhs-rip-portugues | Dragon Ball Z - A Fusão + L' Attaque Du Dragon (VHS RIP) (Portugués)
-[SERIES] 1292 | 1h28 | digimon-analayzer-season-1_202406 | Digimon Analyzer - Season 1-6
+[LONG] 1275 | 16h52 | digimon-adventure-2020-episode-1-67-dub-indo | Digimon Adventure (2020) Epsode 1 ~ 67 DUB INDO
 1260 | 1h05 | pokemon-evolution-episode-01 | Pokémon Evolution
-1237 | 24m | 1998-international-channel-broadcast-dbz-ep-56 | 1998 International Channel Broadcast Dbz Ep 56
-[LONG] 1234 | 16h52 | digimon-adventure-2020-episode-1-67-dub-indo | Digimon Adventure (2020) Epsode 1 ~ 67 DUB INDO
-1229 | 2h57 | episode150-secretsof | Episode 150 - Secrets of Eternity Cont.
-1222 | 40m | dragon-ball-z-las-peliculas-vhs | Dragon Ball Z: Garlick Junior Inmortal (VHS) (ES-ES)
+1244 | 24m | 1998-international-channel-broadcast-dbz-ep-56 | 1998 International Channel Broadcast Dbz Ep 56
+1239 | 40m | dragon-ball-z-las-peliculas-vhs | Dragon Ball Z: Garlick Junior Inmortal (VHS) (ES-ES)
+1231 | 2h57 | episode150-secretsof | Episode 150 - Secrets of Eternity Cont.
 [SERIES] 1175 | 27m | yu-gi-oh-reanimate-720p-24fps-h-264-128kbit-aac | YU-GI-OH! REANIMATE
+[SERIES,LONG] 1166 | 6h21 | dragon-ball-z-tape-4 | Dragon Ball Z Tape 4
 1146 | 23m | pkmns1e3 | Pokémon: S01E03: Ash Ne Ek Pokémon Pakad Liya (Cartoon Network India Dub)
-[SERIES,LONG] 1144 | 6h21 | dragon-ball-z-tape-4 | Dragon Ball Z Tape 4
-[LONG] 1130 | 4h13 | SPJ-Season4-Suede | SPJ - Season 4 - Suede
-1124 | 49m | PokemonEP82CreamOfTheCroagunkCropOriginalJapanAiring | Pokémon EP 82: Cream of the Croagunk Crop (Original Japan Airing)
-[SERIES] 1123 | 19m | anime-rg-pokemon-0018-beauty-and-the-beach-kids-wb-480p-x-265-pseudo | [ Anime RG] Pokémon 0018 Beauty And The Beach [ Kids WB] [ 480p] [x 265] [pseudo]
-1121 | 22m | dragon-ball-gt-episode-26-edited-french-version | Dragon Ball GT - Episode 26 (edited French Version, Mangas Broadcast, REMADE)
-[LONG] 1112 | 9h19 | dbgt-blue-water-remaster | Dragon Ball GT [Blue Water Dub Remaster] (W.I.P Dragon Box, Colour Corrected)
-[LONG] 1098 | 8h16 | Digimon-Norsk-Dub | Digimon Adventure Norsk dub seson 1
+1139 | 22m | dragon-ball-gt-episode-26-edited-french-version | Dragon Ball GT - Episode 26 (edited French Version, Mangas Broadcast, REMADE)
+[LONG] 1138 | 9h19 | dbgt-blue-water-remaster | Dragon Ball GT [Blue Water Dub Remaster] (W.I.P Dragon Box, Colour Corrected)
+[LONG] 1133 | 8h16 | Digimon-Norsk-Dub | Digimon Adventure Norsk dub seson 1
+[LONG] 1133 | 4h13 | SPJ-Season4-Suede | SPJ - Season 4 - Suede
+[SERIES] 1127 | 19m | anime-rg-pokemon-0018-beauty-and-the-beach-kids-wb-480p-x-265-pseudo | [ Anime RG] Pokémon 0018 Beauty And The Beach [ Kids WB] [ 480p] [x 265] [pseudo]
+1126 | 49m | PokemonEP82CreamOfTheCroagunkCropOriginalJapanAiring | Pokémon EP 82: Cream of the Croagunk Crop (Original Japan Airing)
+1087 | 2h09 | foxkids2001 | Fox Kids February 22,2001 WOC Uncut Recording (February 22,2001)
 [SERIES,LONG] 1084 | 4h01 | pokemon-horizons-the-series-episode-82-english-dubbed | Pokémon Horizons – The Search for Laqua (English Dub) (Episodes 79-89)
 [SERIES] 1080 | 1h41 | archiveorg-kindsoundwaves006 | Closet Abridger (PurpleEyesWTF) - Kind Soundwaves
 1065 | 29m | ani-mayhem-the-zone-special | Ani-Mayhem: The Zone Special
 1065 | 22m | pokemon-i-choose-you-remastered-no-audio | Pokemon I Choose You (Restored Version; Japanese/Spanish)
 1065 | 17m | pokemon-the-hallowed-god-arceus-03 | Pokémon ~ The Hallowed God, Arceus - 03
 [SERIES] 1064 | 2h48 | pokemon-horizons-the-series-episode-69-english-dubbed | Pokémon Horizons – The Search for Laqua (English Dub) (Episodes 68-75)
-1052 | 2h09 | foxkids2001 | Fox Kids February 22,2001 WOC Uncut Recording (February 22,2001)
 [SERIES,LONG] 1049 | 3h15 | pocket-monsters-episode-orange-islands-e-20-amazon-jp-web-dl-640x-480-abyss | PKMNOI
 1043 | 24m | pokemon-horizons-episode-one-subbed | Pokémon Horizons - S01E01
 1043 | 22m | pokemon-se-2-ep-083-pallet-party-panic | Pokémon EP 81 Pallet Party Panic
-1038 | 21m | DigimonS4ep11166AHunkaHunkaBurningGreymon | Digimon S 4ep 11 166 A Hunka Hunka Burning Greymon
-1035 | 48m | dragonball-z-la-storia-di-trunks | Dragon Ball Z - La Storia di Trunks
-998 | 23m | digimon-adventure-the-legend-of-the-digidestined-1999-uncut-english-dub | Digimon Adventure: The Legend of the Digidestined (1999, Uncut English dub)
-[LONG] 989 | 10h19 | pokemon-digibetas | Pokémon Digital Betacam Broadcast Masters
-962 | 17m | PokemonBANNEDEPISODE | Pokemon BANNED EPISODE
+1042 | 21m | DigimonS4ep11166AHunkaHunkaBurningGreymon | Digimon S 4ep 11 166 A Hunka Hunka Burning Greymon
+1037 | 48m | dragonball-z-la-storia-di-trunks | Dragon Ball Z - La Storia di Trunks
+[LONG] 1029 | 10h19 | pokemon-digibetas | Pokémon Digital Betacam Broadcast Masters
+1012 | 23m | digimon-adventure-the-legend-of-the-digidestined-1999-uncut-english-dub | Digimon Adventure: The Legend of the Digidestined (1999, Uncut English dub)
+963 | 17m | PokemonBANNEDEPISODE | Pokemon BANNED EPISODE
 [LONG] 950 | 14h09 | yu-gi-oh-duel-monsters-episode | Yu Gi Oh! Duel Monsters
+[SERIES] 948 | 58m | cov-4162-dragon-ball-z-special-1-bardock-the-father-of-goku-integra-ingles | Dragon Ball Z Bardock The Father of Goku DVD Image
+[SERIES,LONG] 934 | 8h53 | digimon.fusion.s02e23.720p.hdtv.x264-w4f | Digimon Fusion {C_P}
 934 | 38m | stephanie-sent-all-digimon-leaders-and-trap-them-to-the-screenplay-building-busted-big-time | Stephanie sent all digimon leaders and trap them to the screenplay building/Busted BIG TIM
 [LONG] 932 | 9h33 | yu-gi-oh-duel-monsters-revamped | Yu-Gi-Oh! Duel Monsters Revamped
-[SERIES,LONG] 923 | 8h53 | digimon.fusion.s02e23.720p.hdtv.x264-w4f | Digimon Fusion {C_P}
-[SERIES] 912 | 58m | cov-4162-dragon-ball-z-special-1-bardock-the-father-of-goku-integra-ingles | Dragon Ball Z Bardock The Father of Goku DVD Image
-[SERIES] 899 | 1h05 | digimon-volume-01-2000-uk-vhs_202403 | Digimon Digital Monsters - Volume 01 (2000 UK VHS)
-[LONG] 897 | 10h21 | 083-masara-town-setting-off-on-a-new-journey | Pocket Monsters Original Series (Orange League arc) Japanese Audio w/ English Subtitles
-881 | 26m | dogmons-o-portal-completo | Dogmons! - O Portal
-[SERIES] 876 | 1h28 | digimon-analayzer-season-1_202311 | Digimon Analyzer Videos - Seasons 1 - 6
+[LONG] 912 | 10h21 | 083-masara-town-setting-off-on-a-new-journey | Pocket Monsters Original Series (Orange League arc) Japanese Audio w/ English Subtitles
+[SERIES] 911 | 1h05 | digimon-volume-01-2000-uk-vhs_202403 | Digimon Digital Monsters - Volume 01 (2000 UK VHS)
+886 | 26m | dogmons-o-portal-completo | Dogmons! - O Portal
+[SERIES] 880 | 1h28 | digimon-analayzer-season-1_202311 | Digimon Analyzer Videos - Seasons 1 - 6
+877 | 2h55 | dbz-film-03 | DBZ Android Saga Film
 870 | 21m | pokemon-chronicles-01-the-legend-of-thunder | Pokemon Chronicles 01 The Legend Of Thunder
-868 | 2h55 | dbz-film-03 | DBZ Android Saga Film
 [SERIES] 867 | 1h56 | pokemon-x-y-the-abridged-series | Pokemon X&Y The Abridged Series
 865 | 23m | pokemon-sword-shield-125 | Pokémon Sword & Shield - 125 ~ Satoshi Vs Shirona (3)
 [SERIES] 864 | 9m | opening-to-toy-story-2-2000-vhs-true-hq-gap-bjsi-fobw | Opening to Toy Story 2 2000 VHS [True HQ]
 856 | 4m | youtube-EuZbM2sfJi8 | Dragon Ball Z "The Greatest Rivals" Ending Credits
+[LONG] 846 | 5h01 | SPJ-Season3-Suede | SPJ - Season 3 - Suede
 845 | 17m | pokemon-the-hallowed-god-arceus-02 | Pokémon ~ The Hallowed God, Arceus - 02
-[LONG] 839 | 5h01 | SPJ-Season3-Suede | SPJ - Season 3 - Suede
-836 | 48m | dragonball-z-le-origini-del-mito | Dragon Ball Z - Le origini del mito
-827 | 1h31 | dragonball_1989WGBS | Dragon Ball Harmony Gold (1989 WGBS Broadcast)
+838 | 48m | dragonball-z-le-origini-del-mito | Dragon Ball Z - Le origini del mito
+835 | 1h31 | dragonball_1989WGBS | Dragon Ball Harmony Gold (1989 WGBS Broadcast)
 826 | 17m | pokemon-the-hallowed-god-arceus-04 | Pokémon ~ The Hallowed God, Arceus - 04
-[LONG] 819 | 5h50 | dragon-ball-z-original-japanese-recordings-woc-1989 | Dragon Ball Z Original Japanese Recordings WOC (1989)
+[LONG] 825 | 5h50 | dragon-ball-z-original-japanese-recordings-woc-1989 | Dragon Ball Z Original Japanese Recordings WOC (1989)
+823 | 24m | DBGT-Tooniverse-EP-1 | Dragon Ball GT (Tooniverse Korean dub) - Episode 1 (TV Rip)
 811 | 50m | videoplayback_20231228 | Dragon Ball Movie 2: Sleeping Princess in Devil's Castle(Portugal dub)
-800 | 24m | DBGT-Tooniverse-EP-1 | Dragon Ball GT (Tooniverse Korean dub) - Episode 1 (TV Rip)
 [SERIES] 798 | 1h02 | pokemon-horizons-the-series-episode-77-english-dubbed | Pokémon Horizons – The Search for Laqua (English Dub) (Episodes 76-78)
 793 | 1h09 | masaaki-iwane-reel-1 | Pokemon Animator Reels
-785 | 29m | ytv-pokemon-the-johto-journeys-16-for-crying-out-loud | YTV Snit Station Pokemon Johto Journeys WOC 2001
-776 | 22m | dragon-ball-z-el-sueno-de-goku-magic-kids | Dragon Ball Z - El Sueño De Goku - Magic Kids - Argentina VHS Rip
-[SERIES] 776 | 1h18 | dragon-ball-z-the-history-of-trunks-cdcovers-cc-front | Dragon Ball Z The History Of Trunks DVD Image
-[SERIES] 775 | 4m | closing-to-digimon-the-movie-theater-recorded-bootleg-vhs | Closing To Digimon The Movie Theater Recorded Bootleg VHS
+791 | 2h20 | devinurdog-youtube-archive | DEVINURDOG YouTube Archive
+[SERIES] 790 | 1h18 | dragon-ball-z-the-history-of-trunks-cdcovers-cc-front | Dragon Ball Z The History Of Trunks DVD Image
+788 | 22m | dragon-ball-z-el-sueno-de-goku-magic-kids | Dragon Ball Z - El Sueño De Goku - Magic Kids - Argentina VHS Rip
+[SERIES,LONG] 787 | 10h04 | GameBoyAdvanceLongplay275PokemonMysteryDungeonRedRescueTeam | Game Boy Advance Longplay [275] Pokemon Mystery Dungeon: Red Rescue Team
+[SERIES] 784 | 4m | closing-to-digimon-the-movie-theater-recorded-bootleg-vhs | Closing To Digimon The Movie Theater Recorded Bootleg VHS
+781 | 29m | ytv-pokemon-the-johto-journeys-16-for-crying-out-loud | YTV Snit Station Pokemon Johto Journeys WOC 2001
 774 | 1h23 | pokemon-the-lost-episodes-2025 | Pokémon: The Lost Episodes (2025)
-[SERIES,LONG] 773 | 10h04 | GameBoyAdvanceLongplay275PokemonMysteryDungeonRedRescueTeam | Game Boy Advance Longplay [275] Pokemon Mystery Dungeon: Red Rescue Team
 763 | 23m | pokemon-sword-shield-114 | Pokémon Sword & Shield 114 ~ Satoshi Vs Shinji
 758 | 22m | pkmns1e2 | Pokémon: S01E02: Pokémon Emergency (Cartoon Network India Dub)
 [LONG] 750 | 8h49 | pokemon-advanced_202311 | Pokémon Advanced
-[LONG] 736 | 3h34 | Episode41_201509 | Episode 41
+[LONG] 741 | 3h34 | Episode41_201509 | Episode 41
+[LONG] 740 | 9h45 | dbz-saga-de-cell-retro | Dragon Ball Z - Saga de Cell
+[LONG] 727 | 17h22 | 2.1-captain-ginyu-assault | [DragoonClawNZ] Dragon Ball Z Edited VHS Singles
 723 | 9m | pokemon-evolutions-08 | Pokémon Evolutions - 08
 719 | 16m | youtube-s0H5EG-eAsA | Pokémon Beta Secrets: Gen 2 Alpha - Tamashii Hiroka
 [SERIES] 711 | 4m | opening-to-digimon-the-movie-theater-recorded-bootleg-vhs | Opening To Digimon The Movie Theater Recorded Bootleg VHS
-[LONG] 709 | 17h22 | 2.1-captain-ginyu-assault | [DragoonClawNZ] Dragon Ball Z Edited VHS Singles
-[LONG] 701 | 9h45 | dbz-saga-de-cell-retro | Dragon Ball Z - Saga de Cell
-699 | 2h34 | dbzovas1-3 | Dragonball Z OVAs Fansub (VCD)
+709 | 2h34 | dbzovas1-3 | Dragonball Z OVAs Fansub (VCD)
+690 | 25m | cn-11-10-07 | Cartoon Network: Fried Dynamite (11-10-07)
+688 | 22m | Dragon-Ball-GT-Une-Mysterieuse-Moustache-Mangas-1997-Broadcast-Remade | Dragon Ball GT - Une Mysterieuse Moustache (Mangas 1997 Broadcast, REMADE)
+[SERIES] 687 | 1h01 | digimon-digital-monsters-volume-5-2001-full-vhs | Digimon: Digital Monsters: Volume 5 (2001, Full VHS)
 687 | 23m | pkmns1e4 | Pokémon: S01E0r: Aur Ab Samurai Ki Chunauti! (Cartoon Network India Dub)
-686 | 22m | Dragon-Ball-GT-Une-Mysterieuse-Moustache-Mangas-1997-Broadcast-Remade | Dragon Ball GT - Une Mysterieuse Moustache (Mangas 1997 Broadcast, REMADE)
 682 | 23m | pokemon-sword-shield-118 | Pokémon Sword & Shield - 118 ~ Satoshi Vs Daigo
 [SERIES] 679 | 39m | pokemon-ranger-deoxys-crisis-40-min-restoration | Pokémon Ranger! Deoxys' Crisis!! - Restored Edition (2006)
-[SERIES] 673 | 1h01 | digimon-digital-monsters-volume-5-2001-full-vhs | Digimon: Digital Monsters: Volume 5 (2001, Full VHS)
+[SERIES] 658 | 1h01 | digimon-digital-monsters-volume-4-2001-full-vhs | Digimon: Digital Monsters: Volume 4 (2001, Full VHS)
 658 | 6m | pokemon-twilight-wings-01 | Pokémon ~ Twilight Wings - 01
+[SERIES] 654 | 1h24 | digimon-the-movie-remastered | Digimon: The Movie (Remastered) (HEVC)
+653 | 41m | dragon-ball-z-5-la-revanche-de-cooler-vhsrip | Dragon Ball Z - 5 - La Revanche De Cooler VHSRip
 [SERIES,LONG] 653 | 21h41 | nintendodslongplaypokemonblack2eu | Nintendo DS Longplay Pokemon Black 2
-[SERIES] 651 | 1h24 | digimon-the-movie-remastered | Digimon: The Movie (Remastered) (HEVC)
-648 | 41m | dragon-ball-z-5-la-revanche-de-cooler-vhsrip | Dragon Ball Z - 5 - La Revanche De Cooler VHSRip
-[SERIES] 643 | 1h21 | dbcreativeproductscorpVHS | Dragon Ball: Movies 2 & 3 - Creative Products Corp. (LOW QUALITY VHS RIP)
-[LONG] 642 | 3h46 | digimon-winter-storm-marathon | Digimon Winter Storm Week Marathon
-642 | 39m | pokemon-ranger-deoxys-crisis-10-28-2006 | Pokémon Ranger! Deoxys' Crisis!! (2006) (Original Cartoon Network Broadcast)
-639 | 25m | cn-11-10-07 | Cartoon Network: Fried Dynamite (11-10-07)
+[SERIES] 651 | 1h21 | dbcreativeproductscorpVHS | Dragon Ball: Movies 2 & 3 - Creative Products Corp. (LOW QUALITY VHS RIP)
+[LONG] 651 | 3h46 | digimon-winter-storm-marathon | Digimon Winter Storm Week Marathon
+[SERIES] 646 | 1h47 | digimon-s01fe03-the-touch-of-evil | Digimon S01FE03 | "The Touch Of Evil" (1080p)
+641 | 39m | pokemon-ranger-deoxys-crisis-10-28-2006 | Pokémon Ranger! Deoxys' Crisis!! (2006) (Original Cartoon Network Broadcast)
 [LONG] 639 | 5h54 | pokemon-season-1-episode-39-and-pokemon-xy-kalos-quest-season-18-episode-29 | Pokemon & Pokemon XY Saturday at 11am & 11:30am Vortexx on The CW
-[SERIES] 636 | 1h47 | digimon-s01fe03-the-touch-of-evil | Digimon S01FE03 | "The Touch Of Evil" (1080p)
-[SERIES] 634 | 2h19 | digimon-volume-06-2001-uk-vhs_202403 | Digimon Digital Monsters - Volume 06 (2001 UK VHS)
-[SERIES] 633 | 1h01 | digimon-digital-monsters-volume-4-2001-full-vhs | Digimon: Digital Monsters: Volume 4 (2001, Full VHS)
-[SERIES,LONG] 626 | 4h36 | LGCBEpisode100PokemonEvolutionIsJustATheoryX264 | YNIN's Cartridge Blowers Ep. 100 - Pokemon Evolution is Just a Theory
+[SERIES] 638 | 2h19 | digimon-volume-06-2001-uk-vhs_202403 | Digimon Digital Monsters - Volume 06 (2001 UK VHS)
+[SERIES,LONG] 632 | 4h36 | LGCBEpisode100PokemonEvolutionIsJustATheoryX264 | YNIN's Cartridge Blowers Ep. 100 - Pokemon Evolution is Just a Theory
 623 | 7m | pokemon-evolutions-01 | Pokémon Evolutions - 01
 622 | 7m | pokemon-evolutions-07 | Pokémon Evolutions - 07
 [SERIES,LONG] 621 | 3h34 | Episode11_20150722 | Episode 11-20
+621 | 45m | episode-02-the-double-trouble-header | Pokémon Johto Journeys
+[SERIES] 620 | 1h01 | digimon-digital-monsters-volume-3-2000-full-vhs | Digimon: Digital Monsters: Volume 3 (2000, Full VHS)
 619 | 23m | pokemon-sword-shield-115 | Pokémon Sword & Shield - 115 ~ Dande Vs Alan
 [LONG] 619 | 10h00 | yu-gi-oh-vrains-episode_202604 | Yu Gi Oh Vrains
 616 | 39m | pokemon-turkiye-01x-18.bolum-izlesene.com | Pokémon: Indigo League - Episode 18 - Beauty and the Beach (Kids WB Airing)
 [LONG] 616 | 9h38 | yugioh98 | Yu-Gi-Oh MEGA Archive (All Japenese '98 Subbed Episodes In One)
 612 | 32m | youtube-hrcP6Gxzyb4 | Pink Water Bandit Rain Bandit [Film - Akira Toriyama - qualité VHS]
-611 | 45m | episode-02-the-double-trouble-header | Pokémon Johto Journeys
 608 | 39m | nick-toons-uk-continuity-and-adverts-wednesday-5th-january-2005 | Nick Toons UK - Continuity And Adverts (Wednesday 5th January & Thursday 6th January 2005)
 607 | 41m | pokemon-horizons-episode-18-0818-at-1155-am-cest | Pokémon Horizons Épisode 18 0818 At 1155 AM ( CEST)
 604 | 43m | pokemon-shock | Pokemon Panic (Dec. 1997)
-[SERIES] 603 | 1h01 | digimon-digital-monsters-volume-3-2000-full-vhs | Digimon: Digital Monsters: Volume 3 (2000, Full VHS)
 594 | 1h34 | yugioh_202502 | Yu-Gi-Oh! The Movie: Pyramid of Light (Bootleg theater rip VHS)
 589 | 6m | pokemon-evolutions-03 | Pokémon Evolutions - 03
-578 | 18m | dbz-vhs-c9-rtvv-bola-de-drac-z-valencian-capitol-184 | DBZ VHS Canal Nou RTVV Arxiu Bola De Drac Z Valencian Capitol 184
-[SERIES] 565 | 40m | digimon-adventure-our-war-game-remastered | Digimon Adventure: Movie 2 - "Our War Game!" (Remastered) (HEVC)
+585 | 18m | dbz-vhs-c9-rtvv-bola-de-drac-z-valencian-capitol-184 | DBZ VHS Canal Nou RTVV Arxiu Bola De Drac Z Valencian Capitol 184
+[SERIES] 580 | 40m | digimon-adventure-our-war-game-remastered | Digimon Adventure: Movie 2 - "Our War Game!" (Remastered) (HEVC)
 565 | 22m | pokemon-s-01-e-01-pokemon-i-choose-you | Pokemon S 01 E 01 Pokemon, I Choose You
 [SERIES] 563 | 2h03 | vegeta-94s-recordings-tape-07 | Vegeta 94's Recordings Tape 07
 [SERIES] 561 | 2h45 | vegeta-94s-recordings-tape-01 | Vegeta 94's Recordings Tape 01
 549 | 1h06 | pokemon2_202401 | **EPILEPSY WARNING** Pokemon - Around the World Month (Incomplete), Pokemon - Evolution We
-534 | 21m | PokemonSE3EP138ChikoritasBigUpset | Pokémon SE 3 EP 138 Chikorita`s Big Upset
+535 | 21m | PokemonSE3EP138ChikoritasBigUpset | Pokémon SE 3 EP 138 Chikorita`s Big Upset
+532 | 47m | dragon-ball-z-gohan-y-trunks-un-futuro-diferente | Dragon Ball Z - Colección de Oro N°7 - Gohan Y Trunks Un Futuro Diferente - VHS Rip
 532 | 5m | dragonzdocumentary | Dragon Ball Z Broadcast Documentary (tvG2 edited Broadcast)
 529 | 6m | pokemon-twilight-wings-04 | Pokémon ~ Twilight Wings - 04
+[SERIES] 528 | 2h07 | digimon-s-01-fe-04-crest-quest | Digimon S01FE04 | "Crest Quest" (1080p)
+[LONG] 527 | 8h35 | dp-anime-bg-audio | Pokemon Diamon and Pearl anime BG audio
 [LONG] 525 | 10h04 | yu-gi-oh-arc-v-episode_202605 | Yu Gi Oh Arc V
-523 | 47m | dragon-ball-z-gohan-y-trunks-un-futuro-diferente | Dragon Ball Z - Colección de Oro N°7 - Gohan Y Trunks Un Futuro Diferente - VHS Rip
-[SERIES] 520 | 2h07 | digimon-s-01-fe-04-crest-quest | Digimon S01FE04 | "Crest Quest" (1080p)
 519 | 40m | pokemon-horizons-episode-20-09-01-at-1155-am-cest | Pokémon Horizons Épisode 20 09 01 At 1155 AM ( CEST)
-[LONG] 515 | 8h35 | dp-anime-bg-audio | Pokemon Diamon and Pearl anime BG audio
+[SERIES] 513 | 1h01 | digimon-digital-monsters-volume-2-2000-full-vhs | Digimon: Digital Monsters: Volume 2 (2000, Full VHS)
+511 | 2h25 | dragon-ball-z-uncut-2005-2006-hd-reconstruction-episode-1-a-new-threat | Dragon Ball Z Uncut (2005-2006) HD Reconstruction
+507 | 25m | dubu-pocket-monsters-115-117-back-in-masara-town-kids-station-dual-audio-aac-ac-3 | [dubu] Pocket Monsters - 115 (117) - Back in Masara Town! [KIDS-Station] [Dual Audio AAC A
+505 | 8m | pokemon-evolutions-02 | Pokémon Evolutions - 02
 505 | 23m | pokemon-sword-shield-113 | Pokémon Sword & Shield - 113 ~ The Last Trial Mission
 504 | 41m | pokemon-pichu-bros-in-party-panic | Pokemon Pichu Bros In Party Panic sub and dub
-501 | 25m | dubu-pocket-monsters-115-117-back-in-masara-town-kids-station-dual-audio-aac-ac-3 | [dubu] Pocket Monsters - 115 (117) - Back in Masara Town! [KIDS-Station] [Dual Audio AAC A
-501 | 8m | pokemon-evolutions-02 | Pokémon Evolutions - 02
 [LONG] 499 | 8h29 | dragon-ball-z-peliculas-azteca-7-homenaje-a-akira-toriyama | Dragon Ball Z Películas - Azteca 7 [Homenaje a Akira Toriyama]
-[SERIES] 497 | 1h01 | digimon-digital-monsters-volume-2-2000-full-vhs | Digimon: Digital Monsters: Volume 2 (2000, Full VHS)
-488 | 27m | dragon-ball-fuji-tv-dougo-13-bii-bnr-012_202006 | Dragon Ball [ Fuji TV][ Dougo 13][ BII BNR]
-[LONG] 486 | 8h53 | cardcaptor-sakura-arquivos-do-site-planet-animes-em-.rm | CardCaptor Sakura - Arquivos do site Planet Animes (em .rm)
+[LONG] 491 | 8h53 | cardcaptor-sakura-arquivos-do-site-planet-animes-em-.rm | CardCaptor Sakura - Arquivos do site Planet Animes (em .rm)
+490 | 27m | dragon-ball-fuji-tv-dougo-13-bii-bnr-012_202006 | Dragon Ball [ Fuji TV][ Dougo 13][ BII BNR]
 [SERIES,LONG] 486 | 3h12 | welcome-to-the-nhk-abridged-episode-23-24-finale-cw | Zachawry Videos
 482 | 23m | digimon-ghost-game-episode-23 | Digimon Ghost Game Episode 23
-482 | 2h25 | dragon-ball-z-uncut-2005-2006-hd-reconstruction-episode-1-a-new-threat | Dragon Ball Z Uncut (2005-2006) HD Reconstruction
 [SERIES] 480 | 4m | youtube-SA93Uh-ecMA | Friede Just PROVED He’s the NEW ASH KETCHUM. | Pokemon Horizons Review
-477 | 53m | baldric-productions-dragon-ball-z-the-dangerous-partners-super-warriors-never-rest-vhs | [Baldric Productions] Dragon Ball Z The Dangerous Partners, Super Warriors Never Rest [VHS
+479 | 53m | baldric-productions-dragon-ball-z-the-dangerous-partners-super-warriors-never-rest-vhs | [Baldric Productions] Dragon Ball Z The Dangerous Partners, Super Warriors Never Rest [VHS
+476 | 20m | cardcaptors-the-lost-episode | Cardcaptors The Lost Episode
+[SERIES,LONG] 475 | 7h52 | at_yu-gi-oh_duel_monsters_-_122 | YTV Yu-Gi-Oh Episodes 122-144
 473 | 23m | pokemon-sword-shield-122 | Pokémon Sword & Shield - 122 ~ Dande Vs Carne
-471 | 20m | cardcaptors-the-lost-episode | Cardcaptors The Lost Episode
+472 | 19m | DigimonAdventure02EP5KoreanDub | Digimon Adventure 02 Episode 5 (Korean Dub)
 468 | 7m | pokemon-evolutions-05 | Pokémon Evolutions - 05
-464 | 19m | DigimonAdventure02EP5KoreanDub | Digimon Adventure 02 Episode 5 (Korean Dub)
+[LONG] 465 | 6h10 | dragon-ball-z-gt-cartoon-network | Dragon Ball Z, Gt & Cartoon Network
 457 | 8m | my-vhs-saga-part-56-promotional | (My VHS Saga #56) Yu-Gi-Oh King Of Games Promotional Tape Toys R' Us Exclusive
+[SERIES] 456 | 45m | dbz-eps-55-56 | Dragon Ball Z Episode 55-56 (Indosiar master audio)
 [LONG] 456 | 3h49 | kids-wb-time-to-say-goodbye | Kids WB Time To Say Goodbye
-[SERIES,LONG] 454 | 7h52 | at_yu-gi-oh_duel_monsters_-_122 | YTV Yu-Gi-Oh Episodes 122-144
-[SERIES] 453 | 45m | dbz-eps-55-56 | Dragon Ball Z Episode 55-56 (Indosiar master audio)
+[SERIES] 449 | 20m | digimon-adventure-movie-remastered | Digimon Adventure: Movie 1 - "Born of Koromon" (Remastered) (HEVC)
 449 | 8m | videoplayback_20200204 | Dragon Ball Z kai Android 16 VS Imperfect Cell CW Vortexx Broadcast
 447 | 1h23 | pocket-monsters-for-ever | Pokemon 4Ever (2007 Broadcast)
-[SERIES] 446 | 20m | digimon-adventure-movie-remastered | Digimon Adventure: Movie 1 - "Born of Koromon" (Remastered) (HEVC)
 [SERIES,LONG] 446 | 3h09 | vegeta-94s-recordings-tape-04 | Vegeta 94's Recordings Tape 04
-[SERIES] 445 | 6m | toys-from-the-2000s-everyone-wanted-for-christmas-1080p | Toys From the 2000s Everyone Wanted For Christmas
+[LONG] 443 | 5h01 | dragon-ball-z-original-japanese-broadcasts-nagano-broadcasting-system | Dragon Ball Z Original Japanese Broadcasts (Nagano Broadcasting System)
 443 | 30m | pokemon-horizons-episode-12-06-23-at-1155-am-cest | Pokémon Horizons Épisode 12 06 23 At 1155 AM ( CEST)
+[LONG] 442 | 9h18 | beyblade-metal-fusion-episode-4 | Beyblade Metal Fight TVRips
 [SERIES] 441 | 21m | vts-01-1_20250830 | Pokemon Nintendo Power DVD
-[LONG] 437 | 5h01 | dragon-ball-z-original-japanese-broadcasts-nagano-broadcasting-system | Dragon Ball Z Original Japanese Broadcasts (Nagano Broadcasting System)
+[SERIES] 439 | 6m | toys-from-the-2000s-everyone-wanted-for-christmas-1080p | Toys From the 2000s Everyone Wanted For Christmas
+437 | 23m | beyblade-metal-masters-episode-40-the-furious-dj-battle-part-1-2-english-dubbed | Beyblade Metal Masters Episode 40 The Furious DJ Battle! Part 1 2 ( ENGLISH DUBBED)
+437 | 31m | dora-boots-causes-digimons-to-destroy-and-trash-the-house | Dora & Boots Causes Digimons To Destroy And Trash The House
+[LONG] 436 | 8h19 | dragon-ball-z-vf-vhs | Dragon Ball Z VF VHS
 [SERIES] 433 | 21m | anime-rg-pokemon-the-legend-of-x-y-and-z-480p-x-265-pseudo | [ Anime RG] Pokémon The Legend Of X, Y, And Z! [ 480p] [x 265] [pseudo]
 433 | 1h59 | pokemon-rise-of-darkrai | Pokemon Rise Of Darkrai Cartoon Network 2007 Broadcast
 432 | 41m | pokemon-horizons-episode-12-23-16-at-1155-am-cest | Pokémon Horizons Épisode 12 23 16 At 1155 AM ( CEST)
 432 | 17m | safarisogood | Safari, So Good! (Legend of Dratini fandub)
-430 | 31m | dora-boots-causes-digimons-to-destroy-and-trash-the-house | Dora & Boots Causes Digimons To Destroy And Trash The House
 430 | 41m | pokemon-horizons-episode-24-10-13-at-1155-am-cest | Pokémon Horizons Épisode 24 10 13 At 1155 AM ( CEST)
 430 | 24m | pokemon-horizons-episode-two-subbed | Pokémon Horizons - S01E02
-[LONG] 426 | 9h18 | beyblade-metal-fusion-episode-4 | Beyblade Metal Fight TVRips
-[LONG] 426 | 8h19 | dragon-ball-z-vf-vhs | Dragon Ball Z VF VHS
 425 | 10m | pokemon-evolutions-06 | Pokémon Evolutions - 06
 425 | 40m | pokemon-horizons-episode-22-09-15-at-1155-am-cest | Pokémon Horizons Épisode 22 09 15 At 1155 AM ( CEST)
-424 | 23m | beyblade-metal-masters-episode-40-the-furious-dj-battle-part-1-2-english-dubbed | Beyblade Metal Masters Episode 40 The Furious DJ Battle! Part 1 2 ( ENGLISH DUBBED)
 424 | 41m | pokemon-horizons-episode-19-08-25-at-1155-am-cest | Pokémon Horizons Épisode 19 08 25 At 1155 AM ( CEST)
 423 | 41m | pokemon-horizons-episode-15-07-28-at-1155-am-cest | Pokémon Horizons Épisode 15 07 28 At 1155 AM ( CEST)
 423 | 41m | pokemon-horizons-episode-23-09-22-at-1155-am-cest | Pokémon Horizons Épisode 23 09 22 At 1155 AM ( CEST)
-[LONG] 422 | 6h10 | dragon-ball-z-gt-cartoon-network | Dragon Ball Z, Gt & Cartoon Network
 421 | 40m | youtube-FxQIJgMSVSI | Apple Pop [Film - Akira Toriyama Character Designer - Qualité VHS]
+418 | 53m | dbdemotape | Dragon Ball: Curse of the Blood Rubies Demo Tape
 [SERIES] 418 | 2h32 | vegeta-94s-recordings-tape-02 | Vegeta 94's Recordings Tape 02
 417 | 23m | yu-gi-oh-episode-178-recut | Yu Gi Oh! Duel Monsters English Dub Recut
+413 | 20m | gx-1-1 | Yu-Gi-Oh GX Episode 1 Korean Dub
 413 | 40m | pokemon-horizons-episode-14-07-21-at-1155-am-cest | Pokémon Horizons Épisode 14 07 21 At 1155 AM ( CEST)
-412 | 53m | dbdemotape | Dragon Ball: Curse of the Blood Rubies Demo Tape
-409 | 20m | gx-1-1 | Yu-Gi-Oh GX Episode 1 Korean Dub
 409 | 9m | pokemon-evolutions-04 | Pokémon Evolutions - 04
 [LONG] 405 | 10h06 | yu-gi-oh-shadow-game | [AniLibria.TV] Yu-Gi-Oh! Shadow Game
+404 | 41m | dragon-ball-z-6-cent-mille-guerriers-de-metal-vhsrip | Dragon Ball Z - 6 - Cent Mille Guerriers De Métal VHSRip
+404 | 42m | dragon-ball-z-7-l-offensive-cyborgs-vhsrip | Dragon Ball Z - 7 - L'Offensive Cyborgs VHSRip
 [LONG] 402 | 13h17 | Warner-channel-goku-day-mexico | Warner Channel - Goku Day 2024.05.09
-401 | 41m | dragon-ball-z-6-cent-mille-guerriers-de-metal-vhsrip | Dragon Ball Z - 6 - Cent Mille Guerriers De Métal VHSRip
-401 | 42m | dragon-ball-z-7-l-offensive-cyborgs-vhsrip | Dragon Ball Z - 7 - L'Offensive Cyborgs VHSRip
-[SERIES] 398 | 12m | img-4851_202304 | Opening to Dragon Ball Z Androids Invincible 2000 VHS
+[SERIES] 400 | 12m | img-4851_202304 | Opening to Dragon Ball Z Androids Invincible 2000 VHS
 393 | 6m | pokemon-twilight-wings-03 | Pokémon ~ Twilight Wings - 03
 [SERIES] 393 | 2h03 | vegeta-94s-recordings-tape-06 | Vegeta 94's Recordings Tape 06
 392 | 1h03 | 20240411-r-pr-20180229-1-1 | Pokemon Ranch for Feb. 29, 2018: Going Buoy! - Season 21, Episode 5
-[SERIES] 384 | 1h35 | VML003YuGiOh | Yu-Gi-Oh Abridged - Voodoo Moose Live
+[SERIES] 385 | 1h35 | VML003YuGiOh | Yu-Gi-Oh Abridged - Voodoo Moose Live
 [SERIES] 382 | 2h03 | vegeta-94s-recordings-tape-09 | Vegeta 94's Recordings Tape 09
-380 | 21m | pokemon-season-25-ultimate-journeys-the-series-episode-22-english-dubbed | Pokemon Ultimate Journeys The Series Episode 22 Helping the Hometown Hero! (English Dub)
+381 | 21m | pokemon-season-25-ultimate-journeys-the-series-episode-22-english-dubbed | Pokemon Ultimate Journeys The Series Episode 22 Helping the Hometown Hero! (English Dub)
+379 | 2h35 | digimon-bootleg-s-01-t-02 | Digimon Bootlegs parts 1 & 2
 [SERIES,LONG] 378 | 4h56 | vegeta-94s-recordings-tape-13 | Vegeta 94's Recordings Tape 13
-377 | 2h35 | digimon-bootleg-s-01-t-02 | Digimon Bootlegs parts 1 & 2
 376 | 24m | pokemon-sword-shield-128 | Pokémon Sword & Shield - 128 ~ PWCS News
 373 | 24m | uncut-pokemon-horizons-047-put-your-heart-into-it | [Uncut] Pokemon Horizons 047 Put Your Heart Into It!
 372 | 30m | pokemon-379-wheres-armaldo | Pokemon Episode 379 Kids' WB Airing "Where's Armaldo?"
 370 | 1h01 | 20240414-y-pr-20180530-1-1 | Pokemon Ranch for May 30, 2018: Going Buoy! - Season 21, Episode 7
 369 | 6m | pokemon-twilight-wings-08 | Pokémon ~ Twilight Wings - 08 ~ Hoshi no Matsuri
-[SERIES] 362 | 1h01 | digimon-digital-monsters-a-new-digitude-2001-full-vhs | Digimon: Digital Monsters: A New Digitude (2001, Full VHS)
-361 | 18m | clicksonlineinfoAustralia | The Games Corner Series 1 Episode 1
+[SERIES] 367 | 1h01 | digimon-digital-monsters-a-new-digitude-2001-full-vhs | Digimon: Digital Monsters: A New Digitude (2001, Full VHS)
+362 | 18m | clicksonlineinfoAustralia | The Games Corner Series 1 Episode 1
+361 | 22m | holiday-hi-jynx-edit | Holiday Hi Jynx Edit
 359 | 21m | s013ep10 | s013ep10
-[LONG] 354 | 7h11 | 2011-dragonball-z-kai-ep-47-52-yu-gi-oh-season-4-ep-145-162-original-vhs-tape | 2011 Dragonball Z Kai Ep 47 52 Yu Gi Oh Season 4 Ep 145 162 Original Vhs Tape
+[LONG] 356 | 10h16 | dragon-ball-z-dbox-vol1 | Dragon Ball Z DBox vol 1 with broadcast audio
+[SERIES] 356 | 57m | game-center-cx-403-hey-you-pikachu-daily-motion-720p | GameCenter-CX #403 - Hey You, Pikachu! ( Daily Motion, 720p)
+[LONG] 355 | 7h11 | 2011-dragonball-z-kai-ep-47-52-yu-gi-oh-season-4-ep-145-162-original-vhs-tape | 2011 Dragonball Z Kai Ep 47 52 Yu Gi Oh Season 4 Ep 145 162 Original Vhs Tape
 354 | 9m | pokemon-twilight-wings-07 | Pokémon ~ Twilight Wings - 07
 353 | 6m | pokemon-twilight-wings-02 | Pokémon ~ Twilight Wings - 02
 352 | 24m | uncut-pokemon-horizons-046-welcome-to-naranja-academy | [Uncut] Pokemon Horizons 046 Welcome To Naranja Academy!
 [LONG] 351 | 6h34 | new-mkv-rip-2022-dbz-episodes-part-3 | ( NEW MKV RIP 2022) DBZ EPISODES PART 3
-[LONG] 350 | 10h16 | dragon-ball-z-dbox-vol1 | Dragon Ball Z DBox vol 1 with broadcast audio
-[SERIES] 350 | 57m | game-center-cx-403-hey-you-pikachu-daily-motion-720p | GameCenter-CX #403 - Hey You, Pikachu! ( Daily Motion, 720p)
-349 | 22m | holiday-hi-jynx-edit | Holiday Hi Jynx Edit
+[SERIES,LONG] 346 | 7h49 | at_yu-gi-oh_duel_monsters_-_075 | YTY Yu-Gi-Oh Episodes 75-97
 346 | 24m | pokemon-sword-shield-121 | Pokémon Sword & Shield - 121 ~ Satoshi Summary
 346 | 39m | youtube-aUshmNn11lQ | Apple Pop 2 [Film - Akira Toriyama Character Designer - Qualité VHS]
+[SERIES] 343 | 23m | christaras-digimon-adventure-greek-blu-ray-box-episode-47-1 | [ Christaras] Digimon Adventure GREEK Blu Ray Box Episode 47 1
 [SERIES] 343 | 23m | christaras-digimon-adventure-greek-blu-ray-box-episode-48 | [ Christaras] Digimon Adventure GREEK Blu Ray Box Episode 48
+[LONG] 343 | 8h52 | digimon-xros-wars-pl | Digimon Fusion (Digimon Xros Wars) (Polish Voice-over) (Lektor PL)
 342 | 1h03 | pokemon-xy-season-17-episode-26 | Pokemon Vortexx on The CW
-[SERIES] 341 | 23m | christaras-digimon-adventure-greek-blu-ray-box-episode-47-1 | [ Christaras] Digimon Adventure GREEK Blu Ray Box Episode 47 1
-[LONG] 336 | 8h52 | digimon-xros-wars-pl | Digimon Fusion (Digimon Xros Wars) (Polish Voice-over) (Lektor PL)
-[SERIES] 333 | 28m | WB_Store_Pokemon_Weekend_LASERDISC | Pokemon Weekend Promotional Laserdisc
-[SERIES,LONG] 330 | 7h49 | at_yu-gi-oh_duel_monsters_-_075 | YTY Yu-Gi-Oh Episodes 75-97
-329 | 10m | PokemonBestWishesFanDubEpisode1 | Pokèmon Best Wishes Fan Dub Episode 1 HD
+[SERIES] 336 | 28m | WB_Store_Pokemon_Weekend_LASERDISC | Pokemon Weekend Promotional Laserdisc
+334 | 10m | PokemonBestWishesFanDubEpisode1 | Pokèmon Best Wishes Fan Dub Episode 1 HD
+[LONG] 334 | 9h02 | dragon-ball-z-oavs-vf | Dragon Ball Z OAVS vf
 329 | 1h53 | pokemon-anime-remaster-pre-porygon-nssb | Pokemon Anime ( REMASTER) Pre-Porygon ( NSSB)
+[SERIES,LONG] 328 | 5h57 | dragon-ball-z-original-japanese-recordings-woc-1989-tape-2 | Dragon Ball Z Original Japanese Recordings WOC (1989) Tape 2
 328 | 2h43 | kjncnkjsvjsknvdnvksdjvkjdd | Mv-Tv.Mobie.IN
+327 | 21m | cardcaptors-4k-ep1-one-fateful-day | Cardcaptors 4K - Ep. 1 One Fateful Day
 327 | 29m | youtube-9uOBeB6hecw | The Beauty of Cheating | Iridescent Ocelot
-[LONG] 326 | 9h02 | dragon-ball-z-oavs-vf | Dragon Ball Z OAVS vf
-[SERIES,LONG] 326 | 5h57 | dragon-ball-z-original-japanese-recordings-woc-1989-tape-2 | Dragon Ball Z Original Japanese Recordings WOC (1989) Tape 2
 325 | 20m | 2021-11-12-UCsHaCORAuXxrMDzC0hr8GPw-C09DfZab620 | the illegal pokemon episode (ft. SweetAnita)
-320 | 21m | cardcaptors-4k-ep1-one-fateful-day | Cardcaptors 4K - Ep. 1 One Fateful Day
-[SERIES] 317 | 1h22 | digimon-digital-monsters-the-emperors-last-stand-2001-full-vhs | Digimon: Digital Monsters: The Emperor's Last Stand (2001, Full VHS)
+[SERIES] 323 | 1h22 | digimon-digital-monsters-the-emperors-last-stand-2001-full-vhs | Digimon: Digital Monsters: The Emperor's Last Stand (2001, Full VHS)
+318 | 21m | img-3454_202311 | Yu-Gi-Oh! | S1 EP1 | Vortexx CW
+[SERIES] 317 | 1h01 | digimon-digital-monsters-battle-with-piedmon-2001-full-vhs | Digimon: Digital Monsters: Battle with Piedmon (2001, Full VHS)
+[LONG] 317 | 9h31 | pocket-monsters-season-1-dual-audio-and-uncensored | Pocket Monsters - Season 1 [Dual Audio and Uncensored]
 315 | 24m | pokemon-sword-shield-119 | Pokémon Sword & Shield - 119 ~ Koharu Summary
-[SERIES] 313 | 1h01 | digimon-digital-monsters-battle-with-piedmon-2001-full-vhs | Digimon: Digital Monsters: Battle with Piedmon (2001, Full VHS)
+310 | 17m | digimons01fe04.5 | Digimon S01FE04.5 | "Home Away From Home" (4K)
+308 | 1h24 | digimon-the-movie_202512 | Digimon The Movie
 308 | 22m | pokemon-episode-038-porygon-episode-cyber-soldier-porygon-dub-nssb | Pokemon Episode 038 ( Porygon Episode) Cyber Soldier Porygon! Dub ( NSSB)
-307 | 17m | digimons01fe04.5 | Digimon S01FE04.5 | "Home Away From Home" (4K)
-307 | 21m | img-3454_202311 | Yu-Gi-Oh! | S1 EP1 | Vortexx CW
 307 | 28m | yugioh-gx-episode-uk-kix-tv-recording | Yugioh Gx Episode KIX! UK TV Recording including adverts/continuity
-[LONG] 303 | 9h31 | pocket-monsters-season-1-dual-audio-and-uncensored | Pocket Monsters - Season 1 [Dual Audio and Uncensored]
+[LONG] 306 | 91h27 | dragon-ball-z-vhs | Dragon Ball Z - Deutsche Tele 5 Ausstrahlung
 [SERIES,LONG] 303 | 5h28 | vegeta-94s-recordings-tape-35_202609 | Vegeta 94's Recordings Tape 35
-302 | 1h24 | digimon-the-movie_202501 | Digimon The Movie
-301 | 2h20 | devinurdog-youtube-archive | DEVINURDOG YouTube Archive
-300 | 19m | DigimonAdventure02EP21KoreanDub | Digimon Adventure 02 Episode 21 (Korean Dub)
+302 | 19m | DigimonAdventure02EP21KoreanDub | Digimon Adventure 02 Episode 21 (Korean Dub)
+300 | 19m | DigimonAdventure02EP04KoreanDub | Digimon Adventure 02 Episode 4 (Korean Dub)
+[SERIES] 300 | 4m | every-episode-of-pokemon-journeys-season-23-reviewed-introduction | Every Episode Of Pokemon Journeys Season 23 Reviewed (Introduction)
 300 | 24m | pokemondp082originalairing | Pokemon DP 082 Original Airing
-298 | 19m | DigimonAdventure02EP04KoreanDub | Digimon Adventure 02 Episode 4 (Korean Dub)
-[SERIES] 298 | 4m | every-episode-of-pokemon-journeys-season-23-reviewed-introduction | Every Episode Of Pokemon Journeys Season 23 Reviewed (Introduction)
 [SERIES] 297 | 2h03 | vegeta-94s-recordings-tape-08 | Vegeta 94's Recordings Tape 08
 [LONG] 295 | 4h33 | dragon-ball-01-quest-saga | Dragon Ball 01-Quest Saga
 294 | 1h09 | pokemon-voyage-a-johto-02 | Pokémon Voyage À Johto: Le Gardien de Minuit
 [SERIES] 292 | 1h56 | LGCBEpisode107ICanLoveMarioPartyAndStillAdmitItSABadGameX264 | ( LG) CB Episode 107 I Can Love Mario Party And Still Admit It S A Bad Game X 264
 [LONG] 292 | 5h21 | pokemon-all-vhs | Pokemon All VHS
 285 | 1h01 | 20240421-y-pr-20180619-1-1 | Pokemon Ranch for June 19, 2018: Going Buoy! - Season 21, Episode 13
-[LONG] 284 | 91h27 | dragon-ball-z-vhs | Dragon Ball Z - Deutsche Tele 5 Ausstrahlung
+[SERIES] 285 | 1h00 | digimon-digital-monsters-the-digidestined-child-2000-full-vhs | Digimon: Digital Monsters: The Digidestined Child (2000, Full VHS)
 [LONG] 284 | 9h05 | yu-gi-oh-arc-v-episode-007-vf | Yu Gi Oh! Arc V - French dub
 282 | 1h10 | vhs-tape-pocket-monsters-raikou-legend-of-thunder | VHS Raikou Legend Of Thunder (Shogakukan Video)
-[SERIES] 280 | 1h00 | digimon-digital-monsters-the-digidestined-child-2000-full-vhs | Digimon: Digital Monsters: The Digidestined Child (2000, Full VHS)
 279 | 24m | pokemon-jurassic-world-camp-cretaceous-episode-1-2020-2025-10-20-17-1-0 | Pokemon Jurassic World Camp Cretaceous Episode 1 2020
 279 | 24m | yu-gi-oh-go-rush-episode-4 | Yu Gi Oh Go Rush!! Episode 4
+276 | 21m | beyblade-metal-fury-episode-9-the-greatest-tag-team-tournament-english-dubbed-full | Beyblade Metal Fury Episode 9 The Greatest Tag Team Tournament English Dubbed ( Full)
 [SERIES] 276 | 9m | start-of-pokemon-fighting-tournament-volume-10-uk-vhs | Start Of Pokemon Fighting Tournament Volume 10 UK VHS
-274 | 21m | beyblade-metal-fury-episode-9-the-greatest-tag-team-tournament-english-dubbed-full | Beyblade Metal Fury Episode 9 The Greatest Tag Team Tournament English Dubbed ( Full)
 274 | 21m | dragon-ball-ep-1-broadcast-audio | Dragon Ball Ep 1 (broadcast Audio)
 [LONG] 272 | 3h34 | Episode21_201507 | Episode 21
 272 | 7m | pokemon-twilight-wings-06 | Pokémon ~ Twilight Wings - 06
+270 | 1h35 | dragon-ball-z-film-3_202602 | Dragon Ball Z - Fusions + L' Attaque Du Dragon (VHS-RIP) (TF1 Vidéo) (Cassette "Le Film")
+270 | 1h33 | dragon-ball-z-le-film-2 | Dragon Ball Z - Le Film 2 (VHS-RIP) (TF1 Vidéo)
 268 | 1h00 | 20240512-y-pr-10-1-1 | Pokemon Ranch "10" Rerun: Going Buoy! - Season 21, Episode 1
-267 | 1h33 | dragon-ball-z-le-film-2 | Dragon Ball Z - Le Film 2 (VHS-RIP) (TF1 Vidéo)
 265 | 6m | sky-mix-january-2005 | Sky Mix - Adverts and Continuity (January 2005)
-262 | 1h35 | dragon-ball-z-film-3_202602 | Dragon Ball Z - Fusions + L' Attaque Du Dragon (VHS-RIP) (TF1 Vidéo) (Cassette "Le Film")
+261 | 47m | dragon-ball-gt-tv-special-xodanox | Dragon Ball GT Movie
 261 | 1h14 | my-vhs-saga-part-55-promotional | (My VHS Saga #55) Becoming A Master: The Ultimate Pokemon Experience - Unauthorized Docume
-259 | 47m | dragon-ball-gt-tv-special-xodanox | Dragon Ball GT Movie
 259 | 5m | pokemon-twilight-wings-05 | Pokémon ~ Twilight Wings - 05
 256 | 22m | tracking-control-screen-warning-screen-bbc-video-1998-merged | Pokemon Pikachu Party VHS Prototype BBC Video 1998
+255 | 2h08 | cartoon-network-bakugan-with-bumps-2008 | Cartoon Network Bakugan With Bumps (2008)
 [SERIES,LONG] 253 | 8h20 | metadata.-7z | VHS Master Tapes for Nelvana Cardcaptors
 253 | 1h52 | pokemon-special-retour-a-lecole-5-aventures-abracadabrantes-french-canadian-pokemon-dub | Pokémon Spécial retour à l'école 5 aventures abracadabrantes [French Canadian Pokémon Dub]
 [SERIES] 253 | 1h21 | yu-gi-oh-duel-monsters-volume-15-english-dub | Yu-Gi-Oh Duel Monsters Volume 15 (English Dub)
-252 | 2h08 | cartoon-network-bakugan-with-bumps-2008 | Cartoon Network Bakugan With Bumps (2008)
 [SERIES] 249 | 4m | pocket-monsters-2-gold-and-silver-1996 | Pocket Monsters 2 Gold Version Nintendo SpaceWorld 1997 B-Roll Footage
 249 | 1h23 | the-advanced-pokemon-masters-guide-vhs | The Advanced Pokemon Master's Guide 2 Tape Set (VHS)
 [LONG] 249 | 9h49 | yu-gi-oh-5-ds-episode | Yu Gi Oh Five D's
+248 | 38m | dragon-ball-z-movie-01-martwa-strefa-1989 | Dragon Ball Z Movie 01 Martwa Strefa ( 1989)
 247 | 37m | the-new-sonic-the-hedgehog-show-episodes | The New Sonic The Hedgehog Show (Complete Episodes)
-243 | 1h07 | digimon-3 | Digimon 3 VHS
-242 | 38m | dragon-ball-z-movie-01-martwa-strefa-1989 | Dragon Ball Z Movie 01 Martwa Strefa ( 1989)
+244 | 1h07 | digimon-3 | Digimon 3 VHS
 242 | 12m | youtube-pcUSRT7CFPs | Pokémon Battle Royale | DEATH BATTLE!
 241 | 9m | youtube-EjZsn2TIKq8 | Ash's Water Types RANKED From WORST to BEST
-[SERIES,LONG] 237 | 6h02 | beyblade-x-new-episode-ep.-8-the-mask-and-the-king-beyblade-english-official-channel-720p-h-264 | BEYBLADE X NEW EPISODE! Ep. 1 to 16
-236 | 39m | copy_314406B2-7B49-4513-ACB4-6F6B15AE7CB1 | Thomas & Friends: The Gallant Old Engine & Other Thomas Stories 2000 VHS (Warner Home Vide
-[SERIES] 235 | 1h31 | animax-digimon-tamers-episode-48-singapore-english-7825975-d-tube-ripper.com | Digimon Tamers - The Singapore-English dub Episodes 47-50
+[SERIES,LONG] 240 | 6h02 | beyblade-x-new-episode-ep.-8-the-mask-and-the-king-beyblade-english-official-channel-720p-h-264 | BEYBLADE X NEW EPISODE! Ep. 1 to 16
+238 | 39m | copy_314406B2-7B49-4513-ACB4-6F6B15AE7CB1 | Thomas & Friends: The Gallant Old Engine & Other Thomas Stories 2000 VHS (Warner Home Vide
+[SERIES] 236 | 1h31 | animax-digimon-tamers-episode-48-singapore-english-7825975-d-tube-ripper.com | Digimon Tamers - The Singapore-English dub Episodes 47-50
 235 | 21m | pokemon-xyz-ep-43-rescore-test-not-for-public-viewing | (VERY VERY OLD) Pocket Monsters: XYZ "Uncut" Ep 43 - Forming A More Perfect Union!
 [SERIES] 235 | 1h21 | yu-gi-oh-duel-monsters-volume-18-english-dub | Yu-Gi-Oh Duel Monsters Volume 18 (English Dub)
-[SERIES] 233 | 1h09 | dragon-ball-gt-baby-saga-vol-2-fansub | Dragon Ball GT Baby Saga Vol 2 Fansub VHS (Project X)
+[SERIES] 234 | 1h09 | dragon-ball-gt-baby-saga-vol-2-fansub | Dragon Ball GT Baby Saga Vol 2 Fansub VHS (Project X)
 232 | 27m | bliptv-20131011-084920-Americananimotk-AmericanAnimeOtakuEpisode50Pokemon718 | American Anime Otaku Episode 50- Pokemon
 231 | 46m | dragon-ball-kai-01-1280x-720-h-264 | Dragon Ball Kai Original Broadcast version FANSUBS
+[SERIES] 230 | 6m | img-7792_202301 | End of Pokemon Totally Togepi UK VHS
 230 | 2h03 | sky-1-pokemon-aug-2000 | Pokemon on Sky One - August 2000 (VHS Recording)
-[SERIES] 228 | 6m | img-7792_202301 | End of Pokemon Totally Togepi UK VHS
-227 | 1h01 | 20240428-y-pr-20180627-1-1 | I'm Burned Out - 5 of 5 (Pokemon Ranch for June 27, 2018): Going Buoy! - Season 21, Episod
+228 | 1h01 | 20240428-y-pr-20180627-1-1 | I'm Burned Out - 5 of 5 (Pokemon Ranch for June 27, 2018): Going Buoy! - Season 21, Episod
+227 | 21m | cardcaptors-animax-english-dub-episode-1-part-2 | Cardcaptor Sakura Animax English Dub Episode 1
 227 | 21m | pokemon-xy-series-19-xyz-12.-party-dancecapades-p-0glv-6pt-original | Pokemon XY Series 19 XYZ 12. Party Dancecapades (English Dub) (BBC iPlayer)
+226 | 25m | banned-episode-the-ice-cave-edit-subbed | Pokemon Banned Episode - The Ice Cave - Official Edited Version [Fan Subbed]
+[LONG] 222 | 8h03 | episode-97_202606 | Yu-gi-oh arc v season 2
 222 | 4m | kinomoto-sakura-falls-down-to-take-a-chance-on-me-by-abba | Kinomoto Sakura Falls Down To "Tänk, det känns som vi" By ABBA
 222 | 21m | pokemon-diamond-and-pearl-series-13-sinnoh-league-victors-14.-dawn-of-a-royal-day-p-0b-3fmmb-iplayer | Pokemon Diamond And Pearl Series 13 Sinnoh League Victors 14. Dawn Of A Royal Day (English
 222 | 6m | youtube-AETA1PwQSxQ | BE COOL ABOUT FIRE SAFETY
 222 | 1h14 | yu-gi-oh-season-1-episode-49 | Vortexx on The CW and NickToons
-219 | 25m | banned-episode-the-ice-cave-edit-subbed | Pokemon Banned Episode - The Ice Cave - Official Edited Version [Fan Subbed]
-218 | 21m | cardcaptors-animax-english-dub-episode-1-part-2 | Cardcaptor Sakura Animax English Dub Episode 1
 216 | 1h25 | vegeta-94s-recordings-tape-26-part-1 | Vegeta 94's Recordings Tape 26 Part 1
 215 | 5m | FinalEpisode | Final Episode
 215 | 1h30 | pokemon-3_202506 | Pokemon On UPN 33
-213 | 5m | ads-vhs-pokemon | Ads Vhs Poke'mon
+214 | 5m | ads-vhs-pokemon | Ads Vhs Poke'mon
 213 | 43m | yu-gi-oh-duel-masters-guide | Yu-Gi-Oh Duel Master's Guide
 212 | 20m | clyde-throw-shoutmon-to-the-pond-to-drown-him-to-death-drowned | Clyde throw Shoutmon to the pond to drown him to death/Drowned
-210 | 4m | dragon-ball-mystical-great-adventure-speedy-dub | Dragon Ball - Mystical Great Adventure Speedy Dub (Dual Audio)
+212 | 4m | dragon-ball-mystical-great-adventure-speedy-dub | Dragon Ball - Mystical Great Adventure Speedy Dub (Dual Audio)
+209 | 2h03 | at_yu-gi-oh_duel_monsters_-_100 | YTV Yu-Gi-Oh Episodes 100,101,103,104,120,121
 209 | 49m | heatah25 | heatah25
 208 | 22m | pokemon-005-confrontation-a-argenta | Pokemon 005 Confrontation À Argenta
 208 | 9m | youtube-yQJwP68yoGk | Pikachu VS Blanka (Pokémon VS Street Fighter) | DEATH BATTLE!
 [SERIES] 208 | 41m | youtube_On2ET9JenbM_320x240_h264 | Pokémon Mystery Dungeon: Noutajaryhmä uunista ulos (Team Go-Getters Out of the Gate! Finni
+[LONG] 204 | 7h08 | dragon-ball-gt-episodes-vf-vhs | Dragon Ball GT Episodes VF VHS
 203 | 22m | pocket-monsters-001-pokemon-kimi-ni-kimeta-first-ed-raw-vhs-winx-bloom-1980-cf-1-a-8-d-6-b | Pocket Monsters 001 Pokemon! Kimi Ni Kimeta! ( First Ed) [ RAW VHS Winx Bloom 1980][ CF 1 
+201 | 22m | digimon-zero-two-jakso-44 | Digimon Zero Two Jakso 44
 [SERIES,LONG] 201 | 7h05 | frieren-beyond-abridge-end-episode-1-the-hero-dies-in-the-end | YaroShien Anime and Video Game Parodys
+199 | 22m | img-3252_202310 | Yu-Gi-Oh! | S2 EP7 | Kids’ WB!
 [LONG] 199 | 4h00 | kids-wb-saturday-morning-size-matters | Kids WB Saturday Morning Size Matters
 199 | 22m | lv_0_20250821230331 | Pokemon Flower Power Boomerang airing recreation
 199 | 21m | pokemon-origins-episode-01_202506 | Pokémon Origins Episode 01
-[LONG] 199 | 6h09 | yu-gi-oh-1_202604 | Yu-Gi-Oh! on NickToons GO!
-[LONG] 198 | 7h08 | dragon-ball-gt-episodes-vf-vhs | Dragon Ball GT Episodes VF VHS
-197 | 22m | digimon-zero-two-jakso-44 | Digimon Zero Two Jakso 44
 196 | 40m | pokemon-s-01-e-18-beauty-and-the-beach | Pokemon S01 E18 Beauty And The Beach RO SUB
-195 | 2h03 | at_yu-gi-oh_duel_monsters_-_100 | YTV Yu-Gi-Oh Episodes 100,101,103,104,120,121
-194 | 1h43 | DragonBall-02-Turtle-School-Training-Saga | Dragon Ball 02 Turtle School Training Saga
+[LONG] 196 | 6h09 | yu-gi-oh-1_202604 | Yu-Gi-Oh! on NickToons GO!
+195 | 1h43 | DragonBall-02-Turtle-School-Training-Saga | Dragon Ball 02 Turtle School Training Saga

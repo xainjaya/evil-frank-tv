@@ -1,174 +1,177 @@
-# Ch 20 Hanna-Barbera & Scooby-Doo (hanna): 355 tapes
+# Ch 20 Hanna-Barbera & Scooby-Doo (hanna): 356 tapes
 # [flags] views | length | archive id | title
-[SERIES] 85542 | 2h43 | LoneRangerCartoon1966CrackOfDoom | Lone Ranger Cartoon Collection1966
-[LONG] 81500 | 29h57 | marvel-super-heroes | Marvel Super Heroes 1960s Cartoon Series Preservation
-[SERIES,LONG] 63263 | 10h17 | fosters-home-for-imaginary-friends-the-complete-series_202507 | Foster's Home For Imaginary Friends The Complete Series
-[LONG] 57927 | 4h51 | beavis-and-butthead-king-turd-collection | Beavis and Butthead - King Turd Collection
-[LONG] 51035 | 6h13 | cartoon-network-tape | C@rt00n n3tw0rk Tape
-[LONG] 45248 | 5h15 | 20240727_20240727_0523 | The Scooby Doo Show Season One (1976)
-[SERIES,LONG] 34979 | 9h18 | be-cool-scooby-doo-full-series | Be Cool, Scooby-Doo! - Full Series
-[LONG] 32463 | 9h36 | random-tv-shows-and-movies | Random TV Shows, Movies, and Pilots
-29476 | 1h32 | scooby-doo-meets-the-boo-brothers-4K-Upscale | Scooby Doo Meets The Boo Brothers 4k Upscale
-[LONG] 27076 | 29h37 | scooby-doo-animated-movies-and-specials-part-i | Scooby-Doo Movies TV movies and specials/ Tom and Jerry movies
-[LONG] 26322 | 11h17 | the-new-scooby-doo-movies-1972-season-1_202604 | The New Scooby Doo Movies (1972) Season 1
+[LONG] 109532 | 5h07 | CN000611WOC | Cartoon Network November 6 2000 WOC
+[SERIES] 96783 | 2h43 | LoneRangerCartoon1966CrackOfDoom | Lone Ranger Cartoon Collection1966
+[LONG] 81945 | 29h57 | marvel-super-heroes | Marvel Super Heroes 1960s Cartoon Series Preservation
+[SERIES,LONG] 63947 | 10h17 | fosters-home-for-imaginary-friends-the-complete-series_202507 | Foster's Home For Imaginary Friends The Complete Series
+[LONG] 58737 | 4h51 | beavis-and-butthead-king-turd-collection | Beavis and Butthead - King Turd Collection
+[LONG] 54433 | 6h13 | cartoon-network-tape | C@rt00n n3tw0rk Tape
+[LONG] 49312 | 5h15 | 20240727_20240727_0523 | The Scooby Doo Show Season One (1976)
+[SERIES,LONG] 35299 | 9h18 | be-cool-scooby-doo-full-series | Be Cool, Scooby-Doo! - Full Series
+[LONG] 32693 | 9h36 | random-tv-shows-and-movies | Random TV Shows, Movies, and Pilots
+[LONG] 30316 | 11h17 | the-new-scooby-doo-movies-1972-season-1_202604 | The New Scooby Doo Movies (1972) Season 1
+29593 | 1h32 | scooby-doo-meets-the-boo-brothers-4K-Upscale | Scooby Doo Meets The Boo Brothers 4k Upscale
+[LONG] 27542 | 29h37 | scooby-doo-animated-movies-and-specials-part-i | Scooby-Doo Movies TV movies and specials/ Tom and Jerry movies
 [SERIES,LONG] 23973 | 4h35 | whatsnewscoobydooseason1hd | What's New Scooby-Doo (2002) Season 1 1080p HD
-21702 | 1h33 | 2007_03_28_cn_tjsmw | Cartoon Network - March 28, 2007 - Tom & Jerry: Shiver Me Whiskers
-[SERIES,LONG] 19844 | 8h58 | MaxiesWorldTheCompleteSeries | Maxie's World: The Complete Series
-[LONG] 19605 | 10h04 | mega-man-1994 | Mega Man (1994)
-[LONG] 18398 | 5h07 | CN000611WOC | Cartoon Network November 6 2000 WOC
-18284 | 56m | dvd_CBS_Primetime_Cartoons_3-10-84_WOC | CBS Primetime Cartoons 3-10-84 WOC
-14425 | 1h05 | KelloggsScoobyDooToonTourMysteries3 | Kellogg's Scooby Doo and the Toon Tour of Mysteries: Disc 3
+21909 | 1h33 | 2007_03_28_cn_tjsmw | Cartoon Network - March 28, 2007 - Tom & Jerry: Shiver Me Whiskers
+[SERIES,LONG] 20123 | 8h58 | MaxiesWorldTheCompleteSeries | Maxie's World: The Complete Series
+[LONG] 19744 | 10h04 | mega-man-1994 | Mega Man (1994)
+18344 | 56m | dvd_CBS_Primetime_Cartoons_3-10-84_WOC | CBS Primetime Cartoons 3-10-84 WOC
+14489 | 1h05 | KelloggsScoobyDooToonTourMysteries3 | Kellogg's Scooby Doo and the Toon Tour of Mysteries: Disc 3
+[LONG] 13254 | 4h08 | tmnt-wpix-1988-1_20211026 | TMNT Season 2 Episodes - WPIX-TV 11 (10-23-1988 to 12-18-1988)
 [LONG] 13084 | 5h27 | toonami9162002 | toonami 9-16-2002
-11502 | 22m | scooby-doo-where-are-you-season-3-disc-2-b-t-03 | SCOOBY DOO WHERE ARE YOU SEASON 3 DISC 2 B T 03
-[LONG] 10320 | 26h21 | bbkingturdfixed | Beavis & Butthead - Complete King Turd Collection w/ Fixed Torrent!
-[SERIES,LONG] 9419 | 9h40 | archies-weird-mysteries-complete-series-1999 | Archie's Weird Mysteries - Complete Series 1999
-8350 | 1h20 | fancartoon123-video-archive | FanCartoon123 Video Archive
-[LONG] 7887 | 5h47 | the-new-scooby-doo-movies-1972-season-2 | The New Scooby Doo Movies (1972) Season 2
-[LONG] 7681 | 4h19 | cartoon-network-december-18-2006-woc | Cartoon Network December 18, 2006 WOC
-[LONG] 7244 | 5h49 | cartoon-network-september-10-2000-woc-part-1 | Cartoon Network September 10, 2000 WOC
-[LONG] 7220 | 3h04 | a-pup-named-scooby-doo-1988-season-2 | A Pup Named Scooby Doo (1988) Season 2
-[LONG] 7057 | 5h56 | 2001-10-31-cartoon-network | 2001-10-31 Cartoon Network 5PM-10PM
-[SERIES,LONG] 7019 | 9h25 | d-n-ace-full-series | D.N. Ace - Full Series
+11670 | 22m | scooby-doo-where-are-you-season-3-disc-2-b-t-03 | SCOOBY DOO WHERE ARE YOU SEASON 3 DISC 2 B T 03
+[LONG] 10544 | 26h21 | bbkingturdfixed | Beavis & Butthead - Complete King Turd Collection w/ Fixed Torrent!
+[LONG] 9850 | 4h19 | cartoon-network-december-18-2006-woc | Cartoon Network December 18, 2006 WOC
+[SERIES,LONG] 9567 | 9h40 | archies-weird-mysteries-complete-series-1999 | Archie's Weird Mysteries - Complete Series 1999
+8442 | 1h20 | fancartoon123-video-archive | FanCartoon123 Video Archive
+[LONG] 7988 | 5h47 | the-new-scooby-doo-movies-1972-season-2 | The New Scooby Doo Movies (1972) Season 2
+[LONG] 7266 | 3h04 | a-pup-named-scooby-doo-1988-season-2 | A Pup Named Scooby Doo (1988) Season 2
+[LONG] 7265 | 5h49 | cartoon-network-september-10-2000-woc-part-1 | Cartoon Network September 10, 2000 WOC
+[LONG] 7087 | 5h56 | 2001-10-31-cartoon-network | 2001-10-31 Cartoon Network 5PM-10PM
+[SERIES,LONG] 7060 | 9h25 | d-n-ace-full-series | D.N. Ace - Full Series
+[SERIES,LONG] 6821 | 6h11 | dvd-transfer-120 | DVD Transfer 120 (Odds and Ends - Miscellaneous eBay Tape Transfers including 1987 USA Car
 6785 | 37m | scooby-doo-night-of-the-living-doo | Scooby-Doo - Night Of The Living Doo
-[SERIES,LONG] 6773 | 6h11 | dvd-transfer-120 | DVD Transfer 120 (Odds and Ends - Miscellaneous eBay Tape Transfers including 1987 USA Car
-[LONG] 6461 | 4h18 | cartoon-network-july-8-1998-woc | Cartoon Network July 8, 1998 WOC
-[SERIES,LONG] 6357 | 9h33 | the-secret-saturdays-the-complete-series-2008 | The Secret Saturdays - The Complete Series 2008
+[LONG] 6558 | 4h18 | cartoon-network-july-8-1998-woc | Cartoon Network July 8, 1998 WOC
+[SERIES,LONG] 6544 | 9h33 | the-secret-saturdays-the-complete-series-2008 | The Secret Saturdays - The Complete Series 2008
+6361 | 2h31 | cartoon-network-june-20-2000-woc | Cartoon Network June 20, 2000 WOC
 [LONG] 6288 | 7h53 | survivor-s-15-e-01-china | Assorted TV Broadcasts (ABC, Cartoon Network, VH1)
-6255 | 2h31 | cartoon-network-june-20-2000-woc | Cartoon Network June 20, 2000 WOC
-6038 | 1h05 | Cartoon_Network_Classic_Scooby-doo_A_Gaggle_of_Galloping_Ghosts_2000_Tape | Cartoon Network Classic Scooby-doo A Gaggle of Galloping Ghosts 2000 Tape
-5643 | 55m | cartoon_201908 | CARTOON NETWORK SCOOBY DOO AND THE FLINTSTONES
+6109 | 1h05 | Cartoon_Network_Classic_Scooby-doo_A_Gaggle_of_Galloping_Ghosts_2000_Tape | Cartoon Network Classic Scooby-doo A Gaggle of Galloping Ghosts 2000 Tape
+5654 | 55m | cartoon_201908 | CARTOON NETWORK SCOOBY DOO AND THE FLINTSTONES
 5535 | 7m | uncommon-ephemera-filmstrip-55801-the-scoobydoo-gang-in-lets-go-to-press-part-1 | Filmstrip: "Part 1: A Background"
-[LONG] 5182 | 3h57 | cartoon-network-october-18-1999-woc | Cartoon Network October 18, 1999 WOC
+[LONG] 5224 | 3h57 | cartoon-network-october-18-1999-woc | Cartoon Network October 18, 1999 WOC
 4301 | 20m | tomjerrywgntbroadcastpartial | Tom & Jerry (WGNT Broadcast - Partial)
-[LONG] 4298 | 4h39 | the-new-shmoo | The New Shmoo
-4151 | 59m | SpookShowEpisode7-stickingItToTheMan | SPOOK SHOW Episode 7-Sticking It To The Man
+[LONG] 4267 | 4h39 | the-new-shmoo | The New Shmoo
+4197 | 59m | SpookShowEpisode7-stickingItToTheMan | SPOOK SHOW Episode 7-Sticking It To The Man
 4078 | 9m | to-spring-1936 | To Spring (1936)
-[SERIES,LONG] 3959 | 8h22 | pac-man-complete-series-1982 | Pac-Man - Complete Series 1982
-3789 | 1h06 | Cartoon_Network_Classic_Scooby-doo_Wedding_Bell_Boos_2000_Tape | Cartoon Network Classic Scooby-doo Wedding Bell Boos 2000 Tape
-[LONG] 3675 | 4h05 | batman-1968-adventures-of-batman | Batman 1968 The Adventures of Batman 4K UHD
+[SERIES,LONG] 4007 | 8h22 | pac-man-complete-series-1982 | Pac-Man - Complete Series 1982
+3855 | 1h06 | Cartoon_Network_Classic_Scooby-doo_Wedding_Bell_Boos_2000_Tape | Cartoon Network Classic Scooby-doo Wedding Bell Boos 2000 Tape
+[LONG] 3808 | 4h05 | batman-1968-adventures-of-batman | Batman 1968 The Adventures of Batman 4K UHD
 3557 | 2h02 | vhs-29-dexters-lab-ego-trip-coleman-globetrotters | VHS #29: Dexter's Lab: Ego Trip, Gary Coleman Show, Super Globetrotters
-[LONG] 3485 | 3h01 | he-man-she-ra-christmas-special-tape-part-2 | December 1989 - Cartoons and Christmas Specials
-[SERIES] 3357 | 2h54 | 01.-scooby-doo-where-are-you-intro | Cartoon Network Scoobtober
-[SERIES,LONG] 3333 | 5h46 | drak-pack-complete-series-1980 | Drak Pack - Complete series 1980
-3179 | 29m | huckleberry-hound-full-1986-kids-klassics-vhs | Huckleberry Hound (Full 1986 Kids Klassics VHS)
-3083 | 21m | ScoobyDooProject | The Scooby Doo Project: Movie Edit
-2843 | 25m | the-scooby-doo-project-complete-full | The Scooby-Doo Project
-2830 | 45m | cartoonnetworksummerfridays2003funniestbloopersotherembarrassingmoments_201907 | Cartoon Network Summer Fridays 2003 Cartoon Network's Funniest Bloopers & Other Embarrassi
-[LONG] 2826 | 96h29 | april-may-2006-mixtape-cn-jetix-the-wb-various-comedy | Tapes I Snatched From The Archives: The Absolute Peak
+[LONG] 3532 | 3h01 | he-man-she-ra-christmas-special-tape-part-2 | December 1989 - Cartoons and Christmas Specials
+[SERIES,LONG] 3433 | 5h46 | drak-pack-complete-series-1980 | Drak Pack - Complete series 1980
+[SERIES] 3377 | 2h54 | 01.-scooby-doo-where-are-you-intro | Cartoon Network Scoobtober
+3245 | 29m | huckleberry-hound-full-1986-kids-klassics-vhs | Huckleberry Hound (Full 1986 Kids Klassics VHS)
+3112 | 21m | ScoobyDooProject | The Scooby Doo Project: Movie Edit
+[LONG] 2881 | 96h29 | april-may-2006-mixtape-cn-jetix-the-wb-various-comedy | Tapes I Snatched From The Archives: The Absolute Peak
+2851 | 25m | the-scooby-doo-project-complete-full | The Scooby-Doo Project
+2834 | 45m | cartoonnetworksummerfridays2003funniestbloopersotherembarrassingmoments_201907 | Cartoon Network Summer Fridays 2003 Cartoon Network's Funniest Bloopers & Other Embarrassi
+2816 | 2h48 | cartoons-and-sitcoms-2000 | Cartoons And Sitcoms - Circa 2000
 2783 | 18m | the-scooby-doo-project-original-version-4k | The Scooby-Doo Project (Original Version) - 4K
-2779 | 2h48 | cartoons-and-sitcoms-2000 | Cartoons And Sitcoms - Circa 2000
+[LONG] 2686 | 9h04 | a-bob-clampett-cartoooooooooooooooon | Beany and Cecil
+[SERIES,LONG] 2675 | 4h35 | monchhichis-complete-series-1983 | Monchhichis - Complete Series 1983
 2643 | 22m | scooby-doo-mystery-incorporated-come-undone | Scooby-Doo! Mystery Incorporated - Come Undone
-[SERIES,LONG] 2619 | 4h35 | monchhichis-complete-series-1983 | Monchhichis - Complete Series 1983
-[LONG] 2549 | 9h04 | a-bob-clampett-cartoooooooooooooooon | Beany and Cecil
 [SERIES] 2436 | 52m | top-cat-the-missing-heir-1994-uk-vhs | Top Cat The Missing Heir (1994 UK VHS)
 2374 | 59m | whats-new-s-1-e-1-snow-creature | What's New Scooby Doo? 3 Episodes
-2296 | 39m | cambio-de-programacion-de-toocambio-de-programacion-de-tooncast-1-de-junio-2021ncast-1-de-junio-2021 | Cambio de Programación de Tooncast (1 de Junio 2021)
+2306 | 39m | cambio-de-programacion-de-toocambio-de-programacion-de-tooncast-1-de-junio-2021ncast-1-de-junio-2021 | Cambio de Programación de Tooncast (1 de Junio 2021)
+[SERIES,LONG] 2258 | 10h11 | the-fonz-and-the-happy-days-gang-complete-series-1980 | The Fonz and the Happy Days Gang - Complete Series 1980
 2235 | 16m | scooby-doo-wrestlemania-mystery-wrestling-with-wregret | Scooby Doo Wrestlemania Mystery Wrestling With Wregret
-[SERIES,LONG] 2196 | 10h11 | the-fonz-and-the-happy-days-gang-complete-series-1980 | The Fonz and the Happy Days Gang - Complete Series 1980
-2071 | 48m | 01-high-rise-hair-raiser | The Scooby Doo Show Season One (1976) eps. 1-2
+2104 | 48m | 01-high-rise-hair-raiser | The Scooby Doo Show Season One (1976) eps. 1-2
+[LONG] 2064 | 4h01 | 03-01-2026-MeTV-Toons-Sunday-Block-WOC | MeTV Toons Sunday Block (March 1st, 2026) W/O/C
 [SERIES] 2030 | 56m | top-cat-hawaii-here-we-come-1994-uk-vhs | Top Cat Hawaii Here We Come (1994 UK VHS)
+[LONG] 2025 | 5h25 | cartoon-network-october-november-1994-woc | Cartoon Network October-November 1994 WOC
 [SERIES] 2025 | 31m | youtube-Z8U1CcWTkVk | ABC Network - Pound Puppies - "The Fairy Dogmother" (Complete Broadcast, 10/18/1986) 📺
-[LONG] 2002 | 5h25 | cartoon-network-october-november-1994-woc | Cartoon Network October-November 1994 WOC
-[LONG] 1980 | 4h01 | 03-01-2026-MeTV-Toons-Sunday-Block-WOC | MeTV Toons Sunday Block (March 1st, 2026) W/O/C
 1931 | 58m | st025-alien-josie | Alien Starring Josie and the Pussycats in Outer Space (1991)
-1841 | 20m | 60-years-of-smurfiness-the-smurfs | 60 Years of Smurfiness | The Smurfs Film and TV Tribute | Kids Cartoon
-1840 | 1h51 | 00.-opening | Cartoon Network's Baseball World Series 2005
-1833 | 15m | bliptv-20131031-125435-BAC-LaidBackComicsWatchesScoobyDooMeetsBatman978 | Laid Back Comics Watches: Scooby-Doo Meets Batman
+1869 | 1h51 | 00.-opening | Cartoon Network's Baseball World Series 2005
+1850 | 20m | 60-years-of-smurfiness-the-smurfs | 60 Years of Smurfiness | The Smurfs Film and TV Tribute | Kids Cartoon
+1842 | 15m | bliptv-20131031-125435-BAC-LaidBackComicsWatchesScoobyDooMeetsBatman978 | Laid Back Comics Watches: Scooby-Doo Meets Batman
+[LONG] 1685 | 8h34 | josie_and_the_pussycats_in_outer_space | Josie And The Pussycats In Outer Space (complete)
+[LONG] 1606 | 6h25 | 001.-what-a-night-for-a-knight | Cartoon Network Scoobtober (New and Improved)
 [SERIES] 1603 | 43m | scooby-doo-on-zombie-island-vhs-opening | Scooby Doo on Zombie Island (1998 VHS)
-[LONG] 1577 | 8h34 | josie_and_the_pussycats_in_outer_space | Josie And The Pussycats In Outer Space (complete)
-[LONG] 1516 | 6h25 | 001.-what-a-night-for-a-knight | Cartoon Network Scoobtober (New and Improved)
-1440 | 18m | cnbranding | 1998 Cartoon Network "Power Cell" Tape (INTERNAL STUDIO USE)
+1446 | 18m | cnbranding | 1998 Cartoon Network "Power Cell" Tape (INTERNAL STUDIO USE)
 1431 | 43m | the-best-of-the-worst-cartoons-ever-unaired-episode | ToonHeads - The Best Of The Worst Cartoons Ever ( Unaired Episode)
 1411 | 4m | scooby-doo-mystery-incorporated-final-episode-part-1 | Scooby-Doo: Mystery Incorporated Final Episode Ending Part 1
 1373 | 41m | the-new-scooby-doo-movies-scooby-doo-meets-the-addams-family_202503 | The New Scooby Doo Movies Scooby Doo Meets The Addams Family
-1362 | 1h32 | deception-of-a-generation | Deception Of A Generation
+1367 | 1h32 | deception-of-a-generation | Deception Of A Generation
+1334 | 21m | cartoon-network-airing | Scooby-Doo Where Are You? A Night of Fright Is No Delight (partially Cartoon Network Airin
 [LONG] 1331 | 5h33 | my-movie_202602 | Cartoon Network (2003)
+1328 | 24m | faeries-1981 | Faeries (1981) TV Cartoon Animation - June Foray - Linda Gary - Frank Welker
 [SERIES] 1327 | 1h27 | video-ts_202411 | Scooby-Doo! and the Pirates (DVD)
-1322 | 24m | faeries-1981 | Faeries (1981) TV Cartoon Animation - June Foray - Linda Gary - Frank Welker
-1317 | 21m | cartoon-network-airing | Scooby-Doo Where Are You? A Night of Fright Is No Delight (partially Cartoon Network Airin
-[LONG] 1287 | 6h14 | cartoon-network-november-18-1995 | (rare) Cartoon Network November 18, 1995
-[LONG] 1279 | 6h06 | cartoon-network-2002-tape-6-hr-complete | Cartoon Network 2002 FULL 6 HOUR TAPE
-1229 | 2h04 | 20220607-170014 | Scooby Doo and the Alien Invaders, TV-Airing Tape (Aug. 2001)
-1215 | 23m | cartoon-lost-found-adam-west-october-1989-pilot-complete-show | Cartoon Lost & Found, Adam West October 1989 Pilot, Complete Show
+[LONG] 1307 | 6h06 | cartoon-network-2002-tape-6-hr-complete | Cartoon Network 2002 FULL 6 HOUR TAPE
+[LONG] 1303 | 6h14 | cartoon-network-november-18-1995 | (rare) Cartoon Network November 18, 1995
+1240 | 23m | cartoon-lost-found-adam-west-october-1989-pilot-complete-show | Cartoon Lost & Found, Adam West October 1989 Pilot, Complete Show
+1237 | 2h04 | 20220607-170014 | Scooby Doo and the Alien Invaders, TV-Airing Tape (Aug. 2001)
+[LONG] 1208 | 4h36 | jvc-blank-cable-1998 | JVC Blank - cable 1998 (VHS) FM RF Archive
 [SERIES,LONG] 1194 | 4h31 | tom-and-jerry-dvd | Tom and Jerry Aventuras Vol.1 DVD
-[LONG] 1175 | 4h36 | jvc-blank-cable-1998 | JVC Blank - cable 1998 (VHS) FM RF Archive
 1168 | 20m | whats-new-scooby-doo-its-mean-its-green-its-the-mystery-machine | What's New Scooby-Doo? - It's Mean, It's Green, It's the Mystery Machine
 1092 | 29m | the-scooby-doo-project-complete | Scooby-Doo - The Scooby-Doo Project
 1008 | 9m | the-scooby-doo-project | The Scooby Doo Project
-[LONG] 981 | 6h08 | early2008recordings | Various Television Recordings (January 2008)
+[LONG] 991 | 6h08 | early2008recordings | Various Television Recordings (January 2008)
 981 | 1h08 | mystery.-inc.-s-01-e-05 | Mystery. Inc. S 01 E 05
 947 | 1h19 | scooby-doo-on-zombie-island_20250727 | Scooby Doo On Zombie Island
 925 | 14m | youtube-oMmFDkd94_s | Big, Round, Red Apple! | Tom & Jerry Time | Boomerang UK
 914 | 7m | youtube-ZrMvYHFeH60 | The Cartoon Medley (FreddeGredde)
 906 | 2h16 | scooby-doo-ghoul-school-2001 | Scooby Doo & The Ghoul School | Cartoon Network's Cartoon Theatre | 2001
+899 | 17m | scooby-doo-night-of-the-living-doo_202212 | Scooby Doo Night Of The Living Doo
 [SERIES] 889 | 2h00 | vts-01-1_20250726_0359 | USA Cartoon Express (1990)
-880 | 17m | scooby-doo-night-of-the-living-doo_202212 | Scooby Doo Night Of The Living Doo
 850 | 24m | scooby-doo-where-are-you-6-25-24-6-pm-est | MeTV Toons: Scooby Doo, Where Are You? (6/25/24, 6PM EST)
-841 | 15m | cartoon-network-moments-but-they-get-increasingly-more-adult-2 | Cartoon Network Moments But They Get Increasingly More ADULT
+849 | 15m | cartoon-network-moments-but-they-get-increasingly-more-adult-2 | Cartoon Network Moments But They Get Increasingly More ADULT
 839 | 22m | the-new-scooby-doo-movies-the-ghostly-creep-from-the-deep | The New Scooby-Doo Movies and The Powerpuff Girls Cartoon Network Airings
+820 | 15m | 1998-cn-adz-2 | 15 Min Of 1998 Cartoon Network Adz
 814 | 47m | scooby-doo-goes-hollywood-in-hindi-english-1979 | Scooby Doo Goes Hollywood
-807 | 15m | 1998-cn-adz-2 | 15 Min Of 1998 Cartoon Network Adz
 802 | 10m | youtube-9mx61A1CVcc | Animaniacs - The Birth of Smart Cartoons - Video Essay
 800 | 24m | the-scooby-doo-show-s-01-e-01-high-rise-hair-raiser | The Scooby Doo Show S 01 E 01 High Rise Hair Raiser (1976)
 767 | 45m | the-scooby-doo-project-vimeo | The Scooby Doo Project
+745 | 21m | whats-new-scooby-doo-series-1-episode-10-a-scooby-doo-christmas | What's New Scooby Doo - Series 1 Episode 10 (A Scooby Doo Christmas)
+[SERIES] 741 | 9m | scooby-doo-blair-witch-project-cartoon-network-fy-hvmpabxrs-1080p-1654608837300 | The Scooby Doo Project (Cartoon Network Special Collection)
 740 | 1h56 | scooby-doo-meets-the-boo-brothers_202507 | Scooby Doo Meets The Boo Brothers
-[SERIES] 735 | 9m | scooby-doo-blair-witch-project-cartoon-network-fy-hvmpabxrs-1080p-1654608837300 | The Scooby Doo Project (Cartoon Network Special Collection)
-723 | 21m | whats-new-scooby-doo-series-1-episode-10-a-scooby-doo-christmas | What's New Scooby Doo - Series 1 Episode 10 (A Scooby Doo Christmas)
-703 | 5m | BrucesnowGhostRussellAndMauroDepasqualeOnspaceGhostCoastToCoast | Bruce "Snow Ghost" Russell and Mauro DePasquale on "Space Ghost Coast to Coast"
+721 | 5m | BrucesnowGhostRussellAndMauroDepasqualeOnspaceGhostCoastToCoast | Bruce "Snow Ghost" Russell and Mauro DePasquale on "Space Ghost Coast to Coast"
+707 | 50m | alvin-the-chipmunks-cartoon-network-airing | Alvin & The Chipmunks & The New Scooby-Doo Movies Cartoon Network Airing
 701 | 21m | whats-new-scooby-doo-series-2-episode-6-a-scooby-doo-halloween | What's New Scooby Doo - Series 2 Episode 6 (A Scooby Doo Halloween)
 [SERIES] 690 | 52m | the-smurfs-papas-worrywarts-lazys-slumber-party-1990-uk-vhs | The Smurfs Papa's Worrywarts/Lazy's Slumber Party (1990 UK VHS)
-689 | 50m | alvin-the-chipmunks-cartoon-network-airing | Alvin & The Chipmunks & The New Scooby-Doo Movies Cartoon Network Airing
+[LONG] 654 | 3h37 | cartoon-network-scooby-doo-and-the-witches-ghost-premiere | Scooby Doo! And The Witches Ghost Premiere
 645 | 20m | whats-new-scooby-doo-series-1-episode-4-big-scare-in-the-big-easy | What's New Scooby Doo - Series 1 Episode 4 (Big Scare In The Big Easy)
-[LONG] 643 | 3h37 | cartoon-network-scooby-doo-and-the-witches-ghost-premiere | Scooby Doo! And The Witches Ghost Premiere
 643 | 1h06 | scooby-doo-a-halloween-hassle-at-draculas-castle | Scooby Doo A Halloween Hassle At Dracula's Castle
 [LONG] 643 | 5h33 | video-ts_20260620_2140 | Tape #166 MeTV Toons/Dabl WOC VHS Recording (Feb-Mar 2025/June 2026)
-619 | 51m | cartoon-lost-found-adam-west-october-1989-pilot-complete-show_202502 | Cartoon Lost & Found (1989)
+635 | 23m | boomerang-april-17-2005-the-scooby-doo-show-s-1-ep-13-scooby-doo-wheres-the-crew | Boomerang April 17, 2005 The Scooby Doo Show S 1 Ep 13 Scooby Doo, Where's The Crew
+635 | 51m | cartoon-lost-found-adam-west-october-1989-pilot-complete-show_202502 | Cartoon Lost & Found (1989)
 618 | 9m | youtube-fyHVMPAbxrs | Scooby-Doo: Blair Witch Project | Cartoon Network
-612 | 23m | boomerang-april-17-2005-the-scooby-doo-show-s-1-ep-13-scooby-doo-wheres-the-crew | Boomerang April 17, 2005 The Scooby Doo Show S 1 Ep 13 Scooby Doo, Where's The Crew
 585 | 22m | scooby-doo-and-the-spooky-scarecrow-2013 | Scooby-Doo And The Spooky Scarecrow
-577 | 21m | cartoon-planet-march-30-2012 | Cartoon Planet (2012)
+584 | 21m | cartoon-planet-march-30-2012 | Cartoon Planet (2012)
 577 | 4m | scooby-doo-mystery-incorporated-final-episode-ending-part-2 | Scooby-Doo: Mystery Incorporated - Final Episode Part 2
 527 | 1h25 | regi-agyar-televizios-tv-focimdalok | Régi magyar televíziós főcímdalok
 511 | 19m | whats-new-scooby-doo-series-3-episode-3-a-scooby-doo-valentine | What's New Scooby Doo - Series 3 Episode 3 (A Scooby Doo Valentine)
-507 | 1h27 | jbvo-weekend-night-2-partial-recording-1h-27m | JBVO Weekend Night 2 Partial Recording ( 1h 27m)
+509 | 1h27 | jbvo-weekend-night-2-partial-recording-1h-27m | JBVO Weekend Night 2 Partial Recording ( 1h 27m)
 495 | 20m | whats-new-scooby-doo-series-2-episode-3-the-fast-and-the-wormious | What's New Scooby Doo - Series 2 Episode 3 (The Fast And The Wormious)
 494 | 32m | bliptv-20131012-164347-AandEReviews-AandEReviewsScoobyDooAllStarLaffALympics301 | AandE Reviews: Scooby Doo All-Star Laff-A-Lympics
 494 | 1h58 | scooby-doo-and-the-reluctant-werewolf_202507 | Scooby Doo And The Reluctant Werewolf
 477 | 19m | whats-new-scooby-doo-series-2-episode-2-mummy-scares-best | What's New Scooby Doo - Series 2 Episode 2 (Mummy Scares Best)
+[LONG] 470 | 4h47 | sbooby-doo-cartoon-network-marathon | Scooby Doo Cartoon Network Marathon
 470 | 20m | whats-new-scooby-doo-series-2-episode-9-the-simple-man-and-the-invisible-madman | What's New Scooby Doo - Series 2 Episode 9 (The Simple Man And The Invisible Madman)
 467 | 20m | whats-new-scooby-doo-series-1-episode-1-theres-no-creature-like-snow-creature | What's New Scooby Doo - Series 1 Episode 1 (There's No Creature Like Snow Creature)
 459 | 21m | kevinlsaccount-video-archive | KevinLsAccount Video Archive
-457 | 1h37 | 01-high-rise-hair-raiser_202503 | Old School Scooby Doo (1976)
+458 | 1h37 | 01-high-rise-hair-raiser_202503 | Old School Scooby Doo (1976)
 450 | 20m | whats-new-scooby-doo-series-3-episode-14-e-scream | What's New Scooby Doo - Series 3 Episode 14 (E Scream)
-[LONG] 437 | 4h47 | sbooby-doo-cartoon-network-marathon | Scooby Doo Cartoon Network Marathon
 [SERIES] 419 | 6m | opening-and-closing-to-josie-and-the-pussycats-2001-vhs | Opening and Closing to Josie And The Pussycats 2001 VHS
-[SERIES] 409 | 12m | circlevision-360-1989-cinema-concepts-480p-30fps-h-264-128kbit-aac | C. Martin Croker
+[SERIES] 412 | 12m | circlevision-360-1989-cinema-concepts-480p-30fps-h-264-128kbit-aac | C. Martin Croker
 405 | 20m | whats-new-scooby-doo-series-1-episode-14-the-unnatural | What's New Scooby Doo - Series 1 Episode 14 (The Unnatural)
+393 | 14m | cbbc-channel-friday-13th-february-2004 | CBBC on BBC ONE - Continuity (Friday 13th February 2004)
 [LONG] 388 | 4h17 | the-ghost-of-bigfoot | Laurel and Hardy Cartoon Appearances
-387 | 14m | cbbc-channel-friday-13th-february-2004 | CBBC on BBC ONE - Continuity (Friday 13th February 2004)
 385 | 22m | scooby-doo-mecha-mutt-menace-2013 | Scooby-Doo! Mecha Mutt Menace
 379 | 30m | scooby-doo-christmas-cartoon-wb | Scooby-Doo Christmas Cartoon [WB]
-360 | 22m | scooby-doo-haunted-holidays-2012 | Scooby-Doo! Haunted Holidays
+370 | 22m | scooby-doo-haunted-holidays-2012 | Scooby-Doo! Haunted Holidays
+[LONG] 365 | 8h00 | joanne-collins-vhs-batch-01-late-march-1994-afternoon-cartoons | Joanne Collins VHS Batch 01 Late March 1994 Afternoon Cartoons
+[LONG] 358 | 18h15 | cartoon-network-31-august-2002_202610 | Cartoon Network 31 August 2002
 357 | 20m | whats-new-scooby-doo-series-3-episode-9-camp-comeoniwannascareya | What's New Scooby Doo - Series 3 Episode 9 (Camp Comeoniwannascareya)
-[LONG] 356 | 8h00 | joanne-collins-vhs-batch-01-late-march-1994-afternoon-cartoons | Joanne Collins VHS Batch 01 Late March 1994 Afternoon Cartoons
-355 | 20m | whats-new-scooby-doo-series-2-episode-5-the-vampire-strikes-back | What's New Scooby Doo Series 2 Episode 5 (The Vampire Strikes Back)
 354 | 21m | the-scooby-doo-mystery-machine-saga | The Scooby Doo Mystery Machine Saga
+350 | 20m | whats-new-scooby-doo-series-2-episode-5-the-vampire-strikes-back | What's New Scooby Doo Series 2 Episode 5 (The Vampire Strikes Back)
 347 | 20m | whats-new-scooby-doo-series-2-episode-1-big-appetite-in-little-tokyo | What's New Scooby Doo - Series 2 Episode 1 (Big Appetite In Little Tokyo)
 343 | 2h10 | scooby-doo-and-the-witches-ghost-premiere | Scooby Doo! And The Witches Ghost Premiere
 341 | 20m | whats-new-scooby-doo-series-3-episode-7-diamonds-are-a-ghouls-best-friend | What's New Scooby Doo - Series 3 Episode 7 (Diamonds Are A Ghoul's Best Friend)
 335 | 20m | whats-new-scooby-doo-series-1-episode-3-space-ape-at-the-cape | What's New Scooby Doo - Series 1 Episode 3 (Space Ape At The Cape)
+334 | 20m | whats-new-scooby-doo-series-2-episode-13-new-mexico-old-monster | What's New Scooby Doo - Series 2 Episode 13 (New Mexico, Old Monster)
 332 | 20m | whats-new-scooby-doo-series-2-episode-12-uncle-scooby-and-antarctica | What's New Scooby Doo - Series 2 Episode 12 (Uncle Scooby And Antarctica)
-331 | 20m | whats-new-scooby-doo-series-2-episode-13-new-mexico-old-monster | What's New Scooby Doo - Series 2 Episode 13 (New Mexico, Old Monster)
 326 | 22m | scooby-doo-spooky-games-2012 | Scooby-Doo! Spooky Games
 325 | 20m | whats-new-scooby-doo-series-3-episode-2-go-west-young-scoob | What's New Scooby Doo - Series 3 Episode 2 (Go West, Young Scoob)
+[SERIES] 321 | 1h09 | halloween-tree-the-1993-tv-movie-480p | Halloween Tree, The (1993) TV Movie 480p
 320 | 20m | whats-new-scooby-doo-series-2-episode-8-the-san-fran-psycho_202509 | What's New Scooby Doo - Series 2 Episode 8 (The San Fran Psycho)
 [SERIES] 319 | 5m | youtube-TOY9NarxnEs | Game Tapes Raw: THQ E3 2001 B-roll (05/16/2001)
 318 | 20m | whats-new-scooby-doo-series-2-episode-7-homeward-hound | What's New Scooby Doo - Series 2 Episode 7 (Homeward Hound)
 311 | 20m | whats-new-scooby-doo-series-1-episode-13-pompeii-and-circumstance | What's New Scooby Doo - Series 1 Episode 13 (Pompeii And Circumstance)
-[SERIES] 308 | 1h09 | halloween-tree-the-1993-tv-movie-480p | Halloween Tree, The (1993) TV Movie 480p
 305 | 22m | scooby-doo-and-the-beach-beastie_202511 | Scooby-Doo And The Beach Beastie
 305 | 30m | shaggy-scooby-doo-get-a-clue-boomerang-airings | Shaggy & Scooby Doo Get A Clue More Fondue for Scooby-Doo Boomerang Airing
 305 | 20m | whats-new-scooby-doo-series-1-episode-2-3-d-struction | What's New Scooby Doo - Series 1 Episode 2 (3D Struction)
+302 | 38m | the-wish-kid-haunted-house-for-sale-2025-hd-9 | The Wish Kid (90's Dic Cartoon) Episode 3 - Haunted House for Sale (Remastered and Uncut)
 301 | 20m | whats-new-scooby-doo-series-2-episode-4-high-tech-house-of-the-future | What's New Scooby Doo - Series 2 Episode 4 (The High Tech House Of The Future)
 297 | 20m | whats-new-scooby-doo-series-1-episode-7-roller-ghoster-ride | What's New Scooby Doo - Series 1 Episode 7 (Roller Ghoster Ride)
 297 | 20m | whats-new-scooby-doo-series-3-episode-10-block-long-hong-kong-terror | What's New Scooby Doo - Series 3 Episode 10 (Block Long Hong Kong Terror)
@@ -177,10 +180,8 @@
 291 | 20m | whats-new-scooby-doo-series-1-episode-12-lights-camera-mayhem | What's New Scooby Doo - Series 1 Episode 12 (Lights, Camera, Mayhem)
 290 | 7m | the-huckleberry-hound-show-4x-25-two-for-tee-vee-1961 | The Huckleberry Hound Show 4x 25 Two For Tee Vee 1961
 289 | 20m | whats-new-scooby-doo-series-2-episode-10-recipe-for-disaster | What's New Scooby Doo - Series 2 Episode 10 (A Recipe For Disaster)
-287 | 38m | the-wish-kid-haunted-house-for-sale-2025-hd-9 | The Wish Kid (90's Dic Cartoon) Episode 3 - Haunted House for Sale (Remastered and Uncut)
 287 | 19m | whats-new-scooby-doo-series-3-episode-11-gentlemen-start-your-monsters | What's New Scooby Doo - Series 3 Episode 11 (Gentlemen, Start Your Monsters!)
 286 | 20m | whats-new-scooby-doo-series-1-episode-5-its-mean-its-green-its-the-mystery-machine | What's New Scooby Doo - Series 1 Episode 5 (It's Mean, It's Green, It's The Mystery Machin
-[LONG] 283 | 18h15 | cartoon-network-31-august-2002_202610 | Cartoon Network 31 August 2002
 281 | 20m | whats-new-scooby-doo-series-1-episode-8-safari-so-goodi | What's New Scooby Doo - Series 1 Episode 8 (Safari So Goodi)
 274 | 20m | whats-new-scooby-doo-series-3-episode-1-frighthouse-of-a-lighthouse | What's New Scooby Doo - Series 3 Episode 1 (Frighthouse Of A Lighthouse)
 273 | 20m | whats-new-scooby-doo-series-1-episode-6-riva-ras-regas | What's New Scooby Doo - Series 1 Episode 6 (Riva Ras Regas)
@@ -191,8 +192,8 @@
 263 | 20m | whats-new-scooby-doo-series-1-episode-9-she-sees-sea-monsters-by-the-sea-shore | What's New Scooby Doo - Series 1 Episode 9 (She Sees Sea Monsters By The Sea Shore)
 [LONG] 260 | 5h13 | the-last-living-cartoon | The Last Living Cartoon
 258 | 20m | whats-new-scooby-doo-series-2-episode-14-its-all-greek-to-scooby | What's New Scooby Doo - Series 2 Episode 14 (It's All Greek To Scooby)
+[LONG] 256 | 8h00 | joanne-collins-vhs-tape-batch-01-march-24-1994-afternoon | Joanne Collins VHS Tape Batch 01 March 24 1994 Afternoon
 255 | 20m | whats-new-scooby-doo-series-3-episode-6-farmed-and-dangerous | What's New Scooby Doo - Series 3 Episode 6 (Farmed And Dangerous)
-[LONG] 254 | 8h00 | joanne-collins-vhs-tape-batch-01-march-24-1994-afternoon | Joanne Collins VHS Tape Batch 01 March 24 1994 Afternoon
 254 | 30m | toons-12242025-0330-pm | Scooby-Doo Where Are You! S1 episode 17 That's Snow Ghost MeTV Toons airing
 251 | 27m | whctvct-Carolyn_Talks_Television_-_Cartoons | Carolyn Talks Television: "Cartoons"
 250 | 20m | whats-new-scooby-doo-series-3-episode-5-ready-to-scare | What's New Scooby Doo - Series 3 Episode 5 (Ready To Scare)
@@ -201,39 +202,39 @@
 245 | 20m | whats-new-scooby-doo-series-3-episode-8-a-terrifying-round-with-a-menacing-metallic-clown | What's New Scooby Doo - Series 3 Episode 8 (A Terrifying Round With A Menacing Metallic Cl
 243 | 20m | whats-new-scooby-doo-series-1-episode-11-toy-scary-boo | What's New Scooby Doo - Series 1 Episode 11 (Toy Scary Boo)
 242 | 5m | scooby-doo-horror-of-the-high-seas-episode-1-the-ghost-pirate-attack-and-all-fails | Scooby Doo Horror Of The High Seas Episode 1 The Ghost Pirate Attack And All Fails
+241 | 22m | 078.-terror-tales-of-the-park_202609 | Cartoon Network Scoobtober (New and Improved) #2
 237 | 1h23 | scooby-doo-and-the-monster-of-mexico_202608 | Scooby Doo, And The Monster Of Mexico
 [LONG] 233 | 8h42 | uncommon-ephemera-livestream-filmstrip-soundtrack-preservation-4-hanna-barbera-2019-09-14 | Uncommon Ephemera Filmstrip Soundtrack Preservation Live Stream #4: Hanna Barbera (Septemb
-231 | 22m | the-town-santa-forgot_12031993 | The Town Santa Forgot (1993)
 228 | 6m | scooby-doo-horror-of-the-high-seas-episode-3-reef-relief-and-all-fails | Scooby Doo Horror Of The High Seas Episode 3 Reef Relief And All Fails
-226 | 22m | 078.-terror-tales-of-the-park_202609 | Cartoon Network Scoobtober (New and Improved) #2
 226 | 28m | vw-from-the-vault-115-tv-influences | Vast Wasteland From The Vault 115 - TV Influences
+[SERIES] 223 | 34m | a-cartoon-characters-life-part-01-opening-title-harvest-time | A Cartoon Character's Life (1999 VHS)
 [SERIES] 222 | 4m | opening-to-the-mask-1995-vhs-true-hq | Opening to The Mask 1995 VHS [True HQ]
-216 | 4m | 607-act-dsong-old | SCOOBY-DOO!: "In Fear of the Phantom" animatics
+219 | 4m | 607-act-dsong-old | SCOOBY-DOO!: "In Fear of the Phantom" animatics
 [SERIES] 213 | 8m | screen-20250827-085812 | Opening to Scooby-Doo! Winter Wonderdog 2002 VHS
 209 | 59m | part-one_20251224 | Top Five Hanna-Barbera Christmas Specials: Part One
 204 | 14m | reach-for-a-rainbow-the-flintstones-special-sas-7-16-06-96 | Reach For A Rainbow (Partial,SAS 7, 16/06/96)
 203 | 21m | whats-new-scooby-doo-big-appetite-in-little-tokyo | What's New, Scooby-Doo? Big Appetite in Little Tokyo
 202 | 6m | the-huckleberry-hound-show-1x-62-mouse-nappers-1959 | The Huckleberry Hound Show 1x 62 Mouse Nappers 1959
-[SERIES] 201 | 34m | a-cartoon-characters-life-part-01-opening-title-harvest-time | A Cartoon Character's Life (1999 VHS)
 200 | 21m | youtube-VQHxJUiwquQ | KXLY Spokane ads , May 1994
 [SERIES] 198 | 6m | videoplayback_20260921_0253 | Opening to Scooby-Doo and the Cyber Chase 2001 VHS
 190 | 7m | the-yogi-bear-show-2x-29-legal-eagle-lion | The Yogi Bear Show 2x 29 Legal Eagle Lion
 184 | 6m | the-huckleberry-hound-show-1x-10-big-bad-bully | The Huckleberry Hound Show 1x 10 Big Bad Bully
+183 | 1h00 | 1_20250827_20250827_0609 | Ο ΣΚΟΜΠΥ ΚΑΙ ΣΚΡΑΠΠΥ ΝΤΟΥ 1
 183 | 29m | scooby-doo-mystery-incorporated-2x-25-through-the-curtain | Scooby Doo Mystery Incorporated 2x 25 Through The Curtain
 [LONG] 182 | 6h07 | visual-orange | Visual Orange
 [SERIES,LONG] 181 | 3h35 | vts-01-1_20261003 | Preston's Hokey Wolf VHS Recording Tape (MeTV Toons Spring-Summer 2025)
-180 | 1h00 | 1_20250827_20250827_0609 | Ο ΣΚΟΜΠΥ ΚΑΙ ΣΚΡΑΠΠΥ ΝΤΟΥ 1
+178 | 7m | 2026-01-21-18-30-47 | The Huckleberry Hound Show 1x56 King-Size Surprise 1959
+[SERIES,LONG] 178 | 3h28 | dvd-6620-the-armstrong-circle-theatre-robert-montgomery-presents-the-flints | DVD-6620 - The Armstrong Circle Theatre - Robert Montgomery Presents - The Flintstones - J
 175 | 6m | tutvma-High_Spirits_Episode_5 | High Spirits Episode 5
 [SERIES] 175 | 2h38 | vts-01-1_20261002 | MeTV Toons: Quickdraw McGraw Show WOC VHS Tape #1 Part 1/2
 175 | 11m | youtube-94LiOo5U8KU | that new Scooby Doo teen drama is the weirdest thing...
 175 | 35m | youtube-U6sJxlDinAo | LARRY KING INTERVIEWS JOSEPH BARBERA of HANNA-BARBERA PRODUCTIONS. ORIGINALLY BROADCAST 7/
-174 | 7m | 2026-01-21-18-30-47 | The Huckleberry Hound Show 1x56 King-Size Surprise 1959
-[SERIES,LONG] 174 | 3h28 | dvd-6620-the-armstrong-circle-theatre-robert-montgomery-presents-the-flints | DVD-6620 - The Armstrong Circle Theatre - Robert Montgomery Presents - The Flintstones - J
+172 | 1h00 | cartoon-network-2026-09-06 | Cartoon Network (2026-09-06)
 171 | 30m | scooby-doo-mystery-inc.-2x-26-come-undone-2013 | Scooby Doo Mystery Inc. 2x 26 Come Undone 2013
+168 | 1h42 | GOBOTRONSAGA | GOBOTRONSAGA
+[LONG] 167 | 21h25 | best-of-new-scooby-doo | The Best of The New Scooby-Doo Movies
 167 | 28m | vw-from-the-vault-092-must-see-tv | Vast Wasteland From The Vault 092 - Must See TV
 [SERIES] 166 | 52m | top-cat_202608 | Top Cat - Volume 1 (1985 UK VHS)
-164 | 1h42 | GOBOTRONSAGA | GOBOTRONSAGA
-162 | 1h00 | cartoon-network-2026-09-06 | Cartoon Network (2026-09-06)
 162 | 17m | night-of-the-living-doo | Night Of The Living Doo [Complete Special]
 [SERIES] 160 | 1h21 | scooby-doo-meets-batman-uk-dvd-2008 | Scooby-Doo Meets Batman (UK DVD 2008)
 160 | 6m | youtube-7imxuEGyQns | Scooby-Doo Smokes A Crook - Real-Time Fandub
@@ -241,43 +242,45 @@
 158 | 4m | youtube-XylcE9WR8Ig | Boing France - Final moments (Shutdown) + first Cartoonito continuity (April 3rd, 2023)
 154 | 1h19 | les-pierrafeu-vf-premier-doublage-1963-1x-01-2 | Les Pierrafeu - premier doublage - VF RTF 1963
 149 | 6m | the-yogi-bear-show-2x-30-hasty-tasty | The Yogi Bear Show 2x 30 Hasty Tasty
+147 | 1h34 | scooby-doo-zombie-island-woc | Scooby Doo on Zombie Island CN Broadcast WOC
 147 | 19m | top-10-worst-cartoon-remakes-original-cut | Top 10 Worst Cartoon Remakes (Original Cut)
 147 | 4m | youtube-SdyhnHx_FwA | Youtube: SdyhnHx_FwA - For Scrappy Doo Fans
 144 | 22m | scooby-doo-ghastly-goals-2014 | Scooby-Doo! Ghastly Goals
+[LONG] 142 | 3h06 | hbd-full | THE FUNTASTIC LEGACY OF HANNA BARBERA DOCUMENTARY FULL UNCUT
 [SERIES] 139 | 1h34 | top-cat-and-the-beverly-hills-cats_202608 | Top Cat and the Beverly Hills Cats (1989 UK VHS)
-[LONG] 136 | 3h06 | hbd-full | THE FUNTASTIC LEGACY OF HANNA BARBERA DOCUMENTARY FULL UNCUT
+[SERIES] 134 | 33m | huey-dewey-louie-and-webby-on-zombie-island-part-09-disastrous-picnic | Huey, Dewey, Louie and Webby on Zombie Island (1998 VHS)
 [LONG] 134 | 4h44 | saturdaymorningcartoons-s-2-p-1-ep-057-speed-spectacle | SATURDAYMORNINGCARTOONS (80s Edition)
 [SERIES] 133 | 9m | videoplayback-1_20261014_2334 | Opening to The Powerpuff Girls - Birthday Bash 2000 VHS
-[LONG] 131 | 21h25 | best-of-new-scooby-doo | The Best of The New Scooby-Doo Movies
 [LONG] 130 | 8h13 | roger_corman_the_fantastic_four | Roger Corman's The Fantastic Four (1994) (unofficial) plus
-[SERIES] 129 | 33m | huey-dewey-louie-and-webby-on-zombie-island-part-09-disastrous-picnic | Huey, Dewey, Louie and Webby on Zombie Island (1998 VHS)
 129 | 1h23 | scooby-doo-and-the-witches-ghost-cn-broadcast-woc | Scooby Doo and the Witches Ghost CN Broadcast WOC
 129 | 6m | scooby-doo-horror-of-the-high-seas-episode-2-neptunes-nest-and-all-fails | Scooby Doo Horror Of The High Seas Episode 2 Neptune's Nest And All Fails
+128 | 1h32 | il-buono-il-cattivo-e-braccobaldo-1988-vhs-1990-panarecord_20260813 | Il buono, il cattivo e Braccobaldo (1988) - VHS 1990 Panarecord
 128 | 28m | vw-from-the-vault-116-tv-influences-ii | Vast Wasteland From The Vault 116 - TV Influences II
 125 | 9m | scooby-doo-mayan-monster-mayhem-episode-2-creepy-cave-cave-in-and-all-fails | Scooby Doo Mayan Monster Mayhem Episode 2 Creepy Cave Cave In And All Fails
 125 | 27m | vw-from-the-vault-123-fairs-and-theme-parks-ii | Vast Wasteland From The Vault 123 - Fairs And Theme Parks II
-124 | 1h32 | il-buono-il-cattivo-e-braccobaldo-1988-vhs-1990-panarecord_20260813 | Il buono, il cattivo e Braccobaldo (1988) - VHS 1990 Panarecord
+124 | 16m | 1994-adverts-scooby-doo-movies-5-in-all | 1994 Adverts Scooby Doo Movies ( 5 In All)
 123 | 25m | cokin-GeekStorm_Episode_33_-_The_Return_of_April | GeekStorm Episode 33: The Return of April
-121 | 16m | 1994-adverts-scooby-doo-movies-5-in-all | 1994 Adverts Scooby Doo Movies ( 5 In All)
 121 | 9m | scooby-doo-horror-of-the-high-seas-episode-4-pirate-ship-of-fools-and-all-fails | Scooby Doo Horror Of The High Seas Episode 4 Pirate Ship Of Fools And All Fails
 117 | 30m | vw-from-the-vault-082-stupid-tv-characters | Vast Wasteland From The Vault 082 - Stupid TV Characters
-115 | 1h34 | scooby-doo-zombie-island-woc | Scooby Doo on Zombie Island CN Broadcast WOC
 113 | 10m | youtube-IKNtA2VE8Nw | New Scooby-Doo Adult Cartoon WITHOUT Scooby-Doo
-111 | 1h07 | smurfquest-the-movie | Smurfquest The Movie
 110 | 4m | ssstwittercom-1746792766019_PJe6aChK | The voice acting roles of Vincent Price
+109 | 1h07 | smurfquest-the-movie | Smurfquest The Movie
+[SERIES] 105 | 32m | 1.-opening-to-scooby-doo-on-zombie-island-1998-vhs-version-2 | Huey, Dewey, Louie and Webby on Zombie Island (1998 VHS) (Version 2)
 [SERIES] 103 | 4m | videoplayback_20261027_2104 | Opening to Scooby-Doo & the Monster of Mexico 2003 VHS
-[SERIES] 101 | 32m | huey-dewey-louie-and-webby-on-zombie-island-part-07-just-ariving | Huey, Dewey, Louie and Webby on Zombie Island (1998 VHS) (Version 2)
+101 | 1h34 | i-pronipoti-incontrano-gli-antenati-1987-vhs-1989-panarecord | I pronipoti incontrano gli antenati (1987) - VHS 1989 Panarecord
 101 | 8m | youtube-DlWov2gjMRA | Velma Keeps Getting Worse
 100 | 30m | scooby-vindictive-vampire-videonow | The Vindictive Vampire (VideoNow XP)
+[LONG] 99 | 6h18 | WNUV_Nightwatch_Summer-1992 | Jerry's Tape: Kung Fu, Classic Films, Hanna Barbera on WNUV Nightwatch
 99 | 6m | scooby-doo-mayan-monster-mayhem-episode-1-river-rapids-rampage-and-all-fails | Scooby Doo Mayan Monster Mayhem Episode 1 River Rapids Rampage And All Fails
 [SERIES,LONG] 97 | 3h27 | vts-01-1_20261001_0823 | MeTV Toons: House of Hanna-Barbera Tape #2 (Lippy, Touche and Magilla cartoons)
-93 | 1h34 | i-pronipoti-incontrano-gli-antenati-1987-vhs-1989-panarecord | I pronipoti incontrano gli antenati (1987) - VHS 1989 Panarecord
+96 | 1h07 | aloha-scooby-doo-cartoon-network-broadcast | Aloha Scooby Doo CN Broadcast
+95 | 23m | josie-0007 | Josie & The Pussycats - Episode 7 - MeTV Toons Airing, 6/27/26 (W/O/C)
 93 | 20m | youtube-71_wKR73rWA | What the HELL are WWE Cartoons?
-92 | 23m | josie-0007 | Josie & The Pussycats - Episode 7 - MeTV Toons Airing, 6/27/26 (W/O/C)
 [SERIES,LONG] 92 | 8h11 | vts-02-1_20261106 | Dayton Ohio Cartoons WOC VHS Recording Tape (November 3, 2026) Tape 2
 91 | 52m | youtube-zYtR5xRm4NM | Doug's Favorite Cartoon List
-[LONG] 88 | 6h18 | WNUV_Nightwatch_Summer-1992 | Jerry's Tape: Kung Fu, Classic Films, Hanna Barbera on WNUV Nightwatch
+[SERIES,LONG] 90 | 9h02 | smc1980sdr | Saturday Morning Cartoons 1980s (Discs 1 & 2) [DVD RIP]
 88 | 9m | scooby-doo-mayan-monster-mayhem-episode-3-terror-in-tikal-and-all-fails | Scooby Doo Mayan Monster Mayhem Episode 3 Terror In Tikal And All Fails
+[SERIES] 87 | 44m | potsworth-christmas-vhs-rip | Potsworth and Co. - Santanapped / I Was a Teenage Babysitter (UK VHS Capture)
 86 | 36m | smb-1985-reacts-to-scooby-doo-vs-courage-the-cowardly-dog-death-battle-screw-attack | SMB1985 Reacts to Scooby-Doo VS Courage the Cowardly Dog | DEATH BATTLE! (ScrewAttack)
 86 | 7m | the-yogi-bear-show-1x-51-prize-fight-fright-1959 | The Yogi Bear Show 1x 51 Prize Fight Fright 1959
 85 | 25m | patma-Hex_in_the_City_-_Episode_1_Scooby_Dooby_DON_T | Hex in the City: Episode 1, "Scooby Dooby DON'T!"
@@ -290,22 +293,20 @@
 78 | 21m | whats-new-scooby-doo-episode-20-a-scooby-doo-halloween | What's New, Scooby-Doo? Episode 20 - A Scooby Doo Halloween
 76 | 59m | roosterteeth-48673 | Scooby Doo VS Courage - #286
 76 | 1h23 | scooby-doo-meets-batman | Scooby Doo Meets Batman VHS Screener
-75 | 1h07 | aloha-scooby-doo-cartoon-network-broadcast | Aloha Scooby Doo CN Broadcast
 75 | 5m | scooby-doo-mayan-monster-mayhem-episode-4-the-temple-of-lost-souls-and-all-fails | Scooby Doo Mayan Monster Mayhem Episode 4 The Temple Of Lost Souls And All Fails
+74 | 2h12 | 2002-03-23-anvil-awards-reconstructed | Cartoon Network's Anvil Awards - Reconstructed Version
 74 | 29m | youtube-qbkSe4pq_C8 | Joueur du grenier - SCOOBY-DOO
-72 | 2h12 | 2002-03-23-anvil-awards-reconstructed | Cartoon Network's Anvil Awards - Reconstructed Version
-[SERIES] 70 | 15m | 20200528-634139603 | Scooby Doo! First Frights Episode 1 in 13:49 [WR]
+[SERIES] 73 | 15m | 20200528-634139603 | Scooby Doo! First Frights Episode 1 in 13:49 [WR]
 70 | 2h51 | scooby-doo-and-the-ghoul-school-1988-crossover | Scooby-doo and the Ghoul School (1988) crossover
 70 | 22m | scooby-doo-mystery-incorporated-season-2-episode-1-the-night-the-clown-cried | Scooby Doo! Mystery Incorporated Season 2 Episode 1 The Night The Clown Cried
 69 | 21m | youtube-eJj8m3i2kUo | Can you beat Gus in a Fight?
 68 | 31m | the-scooby-gang-s-1-e-3 | The Scooby Gang Season 1 Episode 3: HELL'S KITCHEN FRED EDITION
 67 | 1h29 | historie-biblijne-historia-wielkanocna-jozef-i-jego-bracia | Hanna Barbera - Najwspanialsze historie biblijne
-[SERIES,LONG] 66 | 9h02 | smc1980sdr | Saturday Morning Cartoons 1980s (Discs 1 & 2) [DVD RIP]
 65 | 16m | tvp2_19941211-1104 | TVP 2 - 1994-12-11 11:04 [16m22s VHS SP]
 64 | 48m | 2020040919041700.19.59.33101.08.35.456 | Scooby-Doo! First Frights Episode 2 in 48:12
-62 | 17m | daphne-buys-a-intex-pool-with-freds-money-goes-wrong | Daphne Buys a Intex Pool With Fred's Money/Goes Wrong
+64 | 17m | daphne-buys-a-intex-pool-with-freds-money-goes-wrong | Daphne Buys a Intex Pool With Fred's Money/Goes Wrong
+[SERIES,LONG] 63 | 6h37 | dvd-transfer-245 | DVD Transfer 245 (Miscellaneous June-July 1996 Recordings)
 62 | 4m | xavier-ep-01-xaviar-renegade-angel-space-ghost-coast-to-coast-beavis-and-butthea | XAVIOR -EP01- The Code Mage
-[SERIES,LONG] 60 | 6h37 | dvd-transfer-245 | DVD Transfer 245 (Miscellaneous June-July 1996 Recordings)
 [SERIES] 60 | 1h05 | scooby-doo-where-are-you-season-2-episode-5-review | Paul's Summer Special Scooby Doo Where Are You Season 2 Episode 5 Review
 60 | 18m | youtube-7pco0Hh5Yqo | The Cartoon Cartoon Collab ~ A Mario Paint Hangout Collaboration
 60 | 14m | yp8ZRf5cRCU | Scooby-Doo! First Frights Episode 1 In 14:32
@@ -323,7 +324,7 @@
 43 | 25m | the-scooby-gang-goes-to-universal-studios-fred-arrested | The Scooby Gang Goes To Universal Studios
 42 | 22m | scooby-doo-mystery-incorporated-season-2-episode-8-multi | Scooby-Doo: Mystery Incorporated - Season 2 Episode 8 (Multi)
 42 | 30m | the-scooby-gang-s-1-e-1 | The Scooby Gang Season 1 Episode 1: The Scooby Gang Goes To Black Pool (Premiere Episode)
-[SERIES] 41 | 44m | potsworth-christmas-vhs-rip | Potsworth and Co. - Santanapped / I Was a Teenage Babysitter (UK VHS Capture)
+40 | 31m | bevcamma-On_Air_-_Episode_56_-_Scooby-Doo | On Air: Episode 56: Scooby-Doo
 39 | 8m | sc-1065-lively-holidays | SC 1065: Lively Holidays
 37 | 38m | km_20260618_360p_30f_20260618_210342 | The Scooby Gang Season 1 Episode 5: Fred-sident
 37 | 9m | les-pierrafeu-1972 | Les Pierrafeu (The Flinstone Comedy Show) (1972) - French dub
@@ -331,18 +332,18 @@
 36 | 15m | 1Nb4fhiFET8 | [ WR] Scooby-Doo! First Frights Episode 1 In 14:51
 36 | 8m | sc-1054-the-false-sorcerer | SC 1054: The False Sorcerer
 36 | 15m | tcnjlnj-KENDALLARIOUS_EPISODE_5_-_CLOWN-TV | KENDALLARIOUS EPISODE 5: CLOWN-TV
-34 | 31m | bevcamma-On_Air_-_Episode_56_-_Scooby-Doo | On Air: Episode 56: Scooby-Doo
 34 | 8m | sc-1056-an-odd-genius | SC 1056: An Odd Genius
 31 | 41m | 2020041114390200.00.00.00000.41.03.216 | Episode 3 in 40:10
 31 | 8m | sc-1058-the-counterfeiter | SC 1058: The Counterfeiter
 30 | 43m | 2020041016393000.20.03.16601.03.31.348 | Episode 2 in 42:59
+29 | 1h14 | 08-53-11 | 08 53 11
 29 | 30m | the-scooby-gang-s-1-e-2 | The Scooby Gang Season 1 Episode 2: Shaggy & Scooby For Hire
 29 | 31m | wiretvny-Movie_Show_Does_Christmas | Movie Show Does Christmas!
 [SERIES] 29 | 13m | youtube-dIUOXUZo4G0 | VELMA Episode 7 & 8 REVIEW | This Series Is Hate-Fueled TRASH | PUSHES INSANE Anti-Male PR
 28 | 45m | 2020041114390200.41.04.36601.26.33.386 | Episode 4 in 44:49
+28 | 41m | 2020041418542700.17.06.13000.58.05.793 | Episode 2 in 40:35
 28 | 2h39 | pierce-joe-leo-is-laughing-at-scooby-doo-vhs-capture | Pierce Joe Leo Is Laughing At Scooby Doo VHS Capture
 [SERIES] 28 | 8m | youtube-gK9qDZqKbp0 | VELMA Episode 1 & 2 REVIEW | Showrunner RUINS Scooby Doo with SELF-INSERT GARBAGE | DOA DI
-27 | 41m | 2020041418542700.17.06.13000.58.05.793 | Episode 2 in 40:35
 27 | 8m | sc-1059-terror-at-the-circus | SC 1059: Terror at the Circus
 26 | 45m | 20200409213807 | Scooby-Doo! First Frights Episode 3 WR in 44:36
 25 | 44m | 2020041418542701.39.03.39902.23.29.066 | Episode 4 in 44:00

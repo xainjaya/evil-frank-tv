@@ -1,136 +1,136 @@
-# Ch 4 Adult Swim (as): 150 tapes
+# Ch 4 Adult Swim (as): 155 tapes
 # [flags] views | length | archive id | title
-54283 | 6m | boondockspilot | "The Boondocks" Unaired TV Pilot (2004)
-[SERIES,LONG] 51967 | 6h15 | athfextras | ATHF Vol, 1 - 5 + Movie DVD Bonuses + Boston
-[SERIES,LONG] 41965 | 16h11 | dvd-vhs-backup | DVD Backup of VHS Recording of Various Shows
+54593 | 6m | boondockspilot | "The Boondocks" Unaired TV Pilot (2004)
+[SERIES,LONG] 52110 | 6h15 | athfextras | ATHF Vol, 1 - 5 + Movie DVD Bonuses + Boston
+[SERIES,LONG] 42381 | 16h11 | dvd-vhs-backup | DVD Backup of VHS Recording of Various Shows
 35736 | 2h54 | oct22-2005 | adult swim oct22 2005
-[LONG] 34423 | 9h16 | evangelion_adult_swim | Neon Genesis Evangelion (Adult Swim airings, 2005-06)
-[LONG] 26316 | 5h59 | aquateen-hungerforce | Aquateen Hungerforce Marathon
-[SERIES] 22695 | 2h03 | inuyasha-on-adult-swim | Blank VHS Tape #2: Inuyasha on Adult Swim Episodes 127-132 (WOC) (January 4, 2006 - Februa
+[LONG] 34694 | 9h16 | evangelion_adult_swim | Neon Genesis Evangelion (Adult Swim airings, 2005-06)
+[LONG] 26522 | 5h59 | aquateen-hungerforce | Aquateen Hungerforce Marathon
+[LONG] 25308 | 4h45 | adult-swim-futurama-family-guy | Adult Swim Futurama & Family Guy (2/2007)
+[SERIES] 24570 | 2h03 | inuyasha-on-adult-swim | Blank VHS Tape #2: Inuyasha on Adult Swim Episodes 127-132 (WOC) (January 4, 2006 - Februa
+24378 | 2h43 | Tape12ADULTSWIMTAPE1 | Tape 12- ADULT SWIM TAPE # 1 (2013-2015)
 21898 | 2h17 | vhs-2005-jan-actn-adult-swim | VHS 2005 Jan ACTN Adult Swim
-20610 | 2h43 | Tape12ADULTSWIMTAPE1 | Tape 12- ADULT SWIM TAPE # 1 (2013-2015)
-[LONG] 19193 | 4h45 | adult-swim-futurama-family-guy | Adult Swim Futurama & Family Guy (2/2007)
-[LONG] 19133 | 8h38 | 2004-adult-swim-april-fools-prank-roughly-2-hours-of-origional-block_202610 | 8 Hours 2004 TV WOC Tape, Family Guy, Birdman, Sealab, Oblongs, Futurama, Cowboy Bebop, Ti
-[LONG] 19084 | 6h13 | 6-hours-of-adult-swim-jan-feb-2003 | 6 Hours of Adult Swim (Late January/Early February 2003)
-[LONG] 18869 | 3h26 | adult-swim-2002_202110 | Adult Swim 2002
+[LONG] 20292 | 3h26 | adult-swim-2002_202110 | Adult Swim 2002
+[LONG] 19898 | 6h12 | adult-swim-october-21-2007 | Adult Swim October 21 2007
+[LONG] 19452 | 8h38 | 2004-adult-swim-april-fools-prank-roughly-2-hours-of-origional-block_202610 | 8 Hours 2004 TV WOC Tape, Family Guy, Birdman, Sealab, Oblongs, Futurama, Cowboy Bebop, Ti
+[LONG] 19395 | 6h13 | 6-hours-of-adult-swim-jan-feb-2003 | 6 Hours of Adult Swim (Late January/Early February 2003)
 [LONG] 16401 | 25h31 | zzAdultSwimBroadcasts | Old [AS] Broadcasts
-[LONG] 15609 | 6h12 | adult-swim-october-21-2007 | Adult Swim October 21 2007
-14362 | 2h05 | Tape14ADULTSWIMTAPE32016 | Tape 14- ADULT SWIM TAPE #3 (2016)
-13427 | 2h44 | Tape13ADULTSWIMTAPE2 | Tape 13- ADULT SWIM TAPE # 2 (2014-2016)
-[SERIES,LONG] 13020 | 4h50 | underrated-show-69420 | Mission Hill - The Complete Series (720p Restoration)
-[SERIES] 12854 | 2h03 | ATHFRenStimpy04 | Ren & Stimpy, ATHF Tape 2004
-[SERIES] 12591 | 1h53 | 2007-vhs-adult-swim-actn-tape-01 | VHS- 2007 Adult Swim ACTN tape 01
-11941 | 30m | RareAdultSwimVhs | Rare adult swim futurama vhs 2007
-11799 | 2h37 | 2021-06-04-18-41-20 | VHS-2007 Adult Swim ACTN tape02
-[LONG] 9898 | 3h23 | adult-swim-complete-broadcast-woc-11-30-2002 | Adult Swim/Toonami Complete Broadcast WOC 11-30-2002 VHS
-9737 | 23m | 2004-adult-swim-witch-hunter-robin | 2004 Adult Swim Witch Hunter Robin
-[LONG] 9671 | 3h42 | fox-adult-swim-wb-stuff-20031998 | FOX, Adult Swim, WB Stuff (2003/1998)
-[LONG] 9340 | 5h52 | august-11-2013-c | Toonami/Adult Swim Broadcast August 10 2013 WOC
-[LONG] 8233 | 5h29 | super-milk-chan-americanized | Super Milk Chan Americanized - Skitless
+15912 | 2h05 | Tape14ADULTSWIMTAPE32016 | Tape 14- ADULT SWIM TAPE #3 (2016)
+15456 | 2h44 | Tape13ADULTSWIMTAPE2 | Tape 13- ADULT SWIM TAPE # 2 (2014-2016)
+[LONG] 14121 | 5h52 | august-11-2013-c | Toonami/Adult Swim Broadcast August 10 2013 WOC
+13417 | 2h37 | 2021-06-04-18-41-20 | VHS-2007 Adult Swim ACTN tape02
+[SERIES,LONG] 13156 | 4h50 | underrated-show-69420 | Mission Hill - The Complete Series (720p Restoration)
+[SERIES] 12925 | 2h03 | ATHFRenStimpy04 | Ren & Stimpy, ATHF Tape 2004
+[SERIES] 12751 | 1h53 | 2007-vhs-adult-swim-actn-tape-01 | VHS- 2007 Adult Swim ACTN tape 01
+12236 | 30m | RareAdultSwimVhs | Rare adult swim futurama vhs 2007
+[LONG] 10057 | 3h23 | adult-swim-complete-broadcast-woc-11-30-2002 | Adult Swim/Toonami Complete Broadcast WOC 11-30-2002 VHS
+[LONG] 9827 | 3h42 | fox-adult-swim-wb-stuff-20031998 | FOX, Adult Swim, WB Stuff (2003/1998)
+9775 | 23m | 2004-adult-swim-witch-hunter-robin | 2004 Adult Swim Witch Hunter Robin
+[LONG] 8276 | 5h29 | super-milk-chan-americanized | Super Milk Chan Americanized - Skitless
 [LONG] 8223 | 3h36 | vhs-tape-1 | (December 2002) Adult Swim / WB Channel VHS Home Recording
-[LONG] 7550 | 6h10 | adult-swim-disney-channel-january-02-2009-vhs-tape | Adult Swim, Disney Channel January 02, 2009 VHS Tape
-[SERIES,LONG] 5552 | 6h00 | adult-swim-with-mf-doom-christmas-special-6-hours-480p | [as] starring MF Doom Christmas Special 6 Hour Special
-[LONG] 5536 | 4h06 | king-of-the-hill-fx-family-guy-and-futurama-adult-swim-jan-6-2005 | FX/Adult Swim WOC VHS Recording (January 6, 2005)
+[LONG] 7622 | 6h10 | adult-swim-disney-channel-january-02-2009-vhs-tape | Adult Swim, Disney Channel January 02, 2009 VHS Tape
+7389 | 1h06 | adult-siwm-unknow-date-2005-2006 | Adult Siwm Unknow Date ( November 18,2027)
+[SERIES,LONG] 5725 | 6h00 | adult-swim-with-mf-doom-christmas-special-6-hours-480p | [as] starring MF Doom Christmas Special 6 Hour Special
+[LONG] 5441 | 4h06 | king-of-the-hill-fx-family-guy-and-futurama-adult-swim-jan-6-2005 | FX/Adult Swim WOC VHS Recording (January 6, 2005)
 4643 | 24m | sailor-moon-viz-dub-s-01-e-01-the-crybaby-usagis-beautiful-transformation-toonami-rewind-kobe-b. | Sailor Moon ( Viz Dub) S 01 E 01 The Crybaby Usagi's Beautiful Transformation (Adult Swim 
-[LONG] 4579 | 6h24 | VHSTape9 | Full VHS Recording Tape #9 October/November 2020/February/August 2021
-[LONG] 4276 | 31h29 | aquateen-hungerforce-marathon | Adult Swim Raw Broadcasts
-3813 | 55m | ACTNEurekaSevenSamuraiChamploo_201905 | Adult Swim ACTN 1
-[LONG] 3800 | 6h47 | gundam-0083-adult-swim-complete_202607 | Mobile Suit Gundam 0083 Adult Swim 2002 Complete
-[LONG] 3667 | 3h28 | 12-oz-mouse-the-movie-hd-1.0 | 12 Oz Mouse The Movie HD 1.0
-[LONG] 3582 | 4h17 | adult-swim-recording-november-3rd-2002 | Adult Swim Recording ( November 3rd 2002)
-[SERIES] 3427 | 2h38 | blue-gender-ep-1-6.ia | Blue Gender episode 1-6 adult swim broadcast
-3132 | 1h06 | adult-siwm-unknow-date-2005-2006 | Adult Siwm Unknow Date ( November 18,2027)
-2827 | 25m | 20241109-215649 | Adult Swim Inuyasha EP 2000's 1st gen tape
-2479 | 24m | ghost-in-the-shell-farts-restored | Ghost in the Shell - Farts Restored
-[LONG] 1957 | 22h58 | inuyasha-tape-4 | Tapes I Snatched From The Archives: Inuyasha Edition (+ extras)
+[LONG] 4601 | 6h24 | VHSTape9 | Full VHS Recording Tape #9 October/November 2020/February/August 2021
+[LONG] 4313 | 31h29 | aquateen-hungerforce-marathon | Adult Swim Raw Broadcasts
+[LONG] 4105 | 6h47 | gundam-0083-adult-swim-complete_202607 | Mobile Suit Gundam 0083 Adult Swim 2002 Complete
+3828 | 55m | ACTNEurekaSevenSamuraiChamploo_201905 | Adult Swim ACTN 1
+[LONG] 3741 | 3h28 | 12-oz-mouse-the-movie-hd-1.0 | 12 Oz Mouse The Movie HD 1.0
+[LONG] 3625 | 4h17 | adult-swim-recording-november-3rd-2002 | Adult Swim Recording ( November 3rd 2002)
+[SERIES] 3494 | 2h38 | blue-gender-ep-1-6.ia | Blue Gender episode 1-6 adult swim broadcast
+[LONG] 2901 | 22h58 | inuyasha-tape-4 | Tapes I Snatched From The Archives: Inuyasha Edition (+ extras)
+2849 | 25m | 20241109-215649 | Adult Swim Inuyasha EP 2000's 1st gen tape
+2498 | 24m | ghost-in-the-shell-farts-restored | Ghost in the Shell - Farts Restored
 1929 | 11m | this-house-has-people-in-it_202309 | This House Has People in It
-[LONG] 1810 | 19h21 | adult-swim-dreams-and-nightmares-9-hrs | Adult Swim Dreams And Nightmares [9-HRS] [Extended-Cut]
-1804 | 1h38 | MilkShake_201811 | The Super Milk Chan Show: Milk Shake
-[LONG] 1716 | 9h08 | eureka-seven-episode-26-adult-swim-broadcast | Eureka Seven Adult Swim Broadcasts
-[LONG] 1639 | 9h03 | june-14-2011-c | Adult Swim June 14 2011
-1556 | 1h33 | CryingOverSpilledMilk | The Super Milk Chan Show: Crying Over Spilled Milk
-1484 | 2h01 | Checkered-Past-8-28-2023 | Checkered Past - 8/28/2023 (Complete Broadcast)
-[SERIES] 1461 | 22m | 20230725_20230725_0704 | Home Movies 3-5 "Fours Company"
-1451 | 1h56 | 2024-07-27-22-21-48 | Adult Swim Smiling Friends Marathon VHS Recording (7-26-2024)
+[LONG] 1825 | 19h21 | adult-swim-dreams-and-nightmares-9-hrs | Adult Swim Dreams And Nightmares [9-HRS] [Extended-Cut]
+1815 | 1h38 | MilkShake_201811 | The Super Milk Chan Show: Milk Shake
+[LONG] 1743 | 9h08 | eureka-seven-episode-26-adult-swim-broadcast | Eureka Seven Adult Swim Broadcasts
+[LONG] 1700 | 9h03 | june-14-2011-c | Adult Swim June 14 2011
+1565 | 1h33 | CryingOverSpilledMilk | The Super Milk Chan Show: Crying Over Spilled Milk
+1488 | 2h01 | Checkered-Past-8-28-2023 | Checkered Past - 8/28/2023 (Complete Broadcast)
+[SERIES] 1478 | 22m | 20230725_20230725_0704 | Home Movies 3-5 "Fours Company"
+1465 | 1h56 | 2024-07-27-22-21-48 | Adult Swim Smiling Friends Marathon VHS Recording (7-26-2024)
 1416 | 25m | pee-wees-playhouse-rainy-day-1986-adult-swim-airing_20230105 | Pee-Wee's Playhouse - Rainy Day (1986) (Adult Swim airing!)
-[LONG] 1375 | 8h04 | jun-14-2009 | [Adult Swim] Broadcast June 14, 2009.
+[LONG] 1385 | 8h04 | jun-14-2009 | [Adult Swim] Broadcast June 14, 2009.
 1261 | 22m | rg-ep-3-1-adult-swim-version_202103 | RG EP 3 ( Adult Swim Version)
-[LONG] 1231 | 10h40 | adult-swim-mexico-01-02-2024 | Adult Swim México - 2024.02.01
-1098 | 13m | 20220914_20220914_0401 | About 15 mins of [adult swim] from 2002
+[LONG] 1234 | 10h40 | adult-swim-mexico-01-02-2024 | Adult Swim México - 2024.02.01
+1106 | 13m | 20220914_20220914_0401 | About 15 mins of [adult swim] from 2002
+[SERIES,LONG] 1005 | 3h53 | vts-01-1_20260812_1048 | SyFy/Adult Swim WOC VHS Recording (September/October 2010)
 [LONG] 987 | 9h43 | novemeber-6-2014-c | Adult Swim November 6 2014
-[SERIES,LONG] 959 | 3h53 | vts-01-1_20260812_1048 | SyFy/Adult Swim WOC VHS Recording (September/October 2010)
 [LONG] 947 | 4h58 | paranoia-agent-2020-toonami-version | Paranoia Agent (2020 Toonami Version)
 841 | 1h12 | yu-gi-oh-vhs | Adult Swim/Cartoon Network VHS
-835 | 57m | 01GeorgeLoweKentuckyNightmareRecord | Space Ghost Kentucky Nightmare Recording Sessions
+839 | 57m | 01GeorgeLoweKentuckyNightmareRecord | Space Ghost Kentucky Nightmare Recording Sessions
 803 | 26m | pee-wees-playhouse-stolen-apples-1986-adult-swim-airing | Pee-Wee's Playhouse - Stolen Apples (1986) (Adult Swim Airing!)
-775 | 1h39 | MilkAndCookies_201811 | The Super Milk Chan Show: Milk And Cookies
-[LONG] 766 | 4h34 | episode-7-truck-stop-of-the-dead | ZOM 100 Bucket List Of The Dead The Whole Toonami Broadcast
+781 | 1h39 | MilkAndCookies_201811 | The Super Milk Chan Show: Milk And Cookies
+[LONG] 781 | 4h34 | episode-7-truck-stop-of-the-dead | ZOM 100 Bucket List Of The Dead The Whole Toonami Broadcast
 [LONG] 745 | 40h06 | zoo-day-archives | Zoo Day Archives
-672 | 57m | 2024-07-29-20-18-53 | Adult Swim Checkered Past: What A Cartoon Marathon 7-29-2024 (VHS Recording)
+682 | 57m | 2024-07-29-20-18-53 | Adult Swim Checkered Past: What A Cartoon Marathon 7-29-2024 (VHS Recording)
+[LONG] 664 | 52h39 | adult-swim-toonami-cartoon-network-vhs-collection | Adult Swim, Toonami & Cartoon Network VHS Collection
+[LONG] 663 | 5h06 | adult-swim-broadcast-32 | Adult Swim Broadcast 32
 660 | 25m | pee-wees-playhouse-luau-for-two-1986-adult-swim-airing_20230104_1918 | Pee-Wee's Playhouse - Luau For Two (1986) (Adult Swim Airing!)
-[LONG] 629 | 52h39 | adult-swim-toonami-cartoon-network-vhs-collection | Adult Swim, Toonami & Cartoon Network VHS Collection
 [LONG] 612 | 3h31 | toon-11112023-2359 | Adult Swim Toonami Broadcast November 12, 2023
 [SERIES] 608 | 24m | videoplayback-5_20230522_1447 | Review: Moving from SoCal to Washington State
-571 | 24m | 01-how-to-kill-a-computer | Dirty Pair (1985 TV Series) Episode 1 - We'll Teach You How to Kill a Computer (English Du
-[LONG] 549 | 5h06 | adult-swim-broadcast-32 | Adult Swim Broadcast 32
-[LONG] 534 | 18h48 | adult-swim-dreams-and-nightmares-night-two_202407 | Adult Swim Dreams And Nightmares: Night Two [9-HRS]
-516 | 1h31 | adult-swim-special-broadcast-2023 | Adult Swim: Special Broadcast 2023
-[LONG] 498 | 4h27 | Tooncast-02-26-2024 | Tooncast 2024.02.26
+579 | 24m | 01-how-to-kill-a-computer | Dirty Pair (1985 TV Series) Episode 1 - We'll Teach You How to Kill a Computer (English Du
+[LONG] 539 | 18h48 | adult-swim-dreams-and-nightmares-night-two_202407 | Adult Swim Dreams And Nightmares: Night Two [9-HRS]
+519 | 1h31 | adult-swim-special-broadcast-2023 | Adult Swim: Special Broadcast 2023
+[LONG] 499 | 4h27 | Tooncast-02-26-2024 | Tooncast 2024.02.26
 [LONG] 477 | 3h23 | all-kids-outta-the-pool-3 | All Kids Outta The Pool!! 8/17/23
-[LONG] 466 | 10h59 | 57-ed-edd-y-eddy-s-2-e-11-imitaciones-las-clases-de-jimmy | Adult Swim México - 2024/03/01
+[LONG] 468 | 10h59 | 57-ed-edd-y-eddy-s-2-e-11-imitaciones-las-clases-de-jimmy | Adult Swim México - 2024/03/01
 464 | 4m | the-jetsons-the-best-son_202406 | The Jetsons The Best Son
 [LONG] 443 | 3h17 | toonami-broadcast-5 | Toonami Broadcast # 5
 429 | 5m | tvtropes-nightmare-fuel-vanity-plate-collection | TVTropes Nightmare Fuel Vanity Plate Collection
-418 | 11m | 20251228_20251228_0909 | Smiling Friends Season 03 Episode 03 Original Broadcast
+427 | 11m | 20251228_20251228_0909 | Smiling Friends Season 03 Episode 03 Original Broadcast
 [LONG] 370 | 11h04 | myopic-vhs-no-03 | VHS #3 - Big O First Run on Adult Swim
-362 | 2h54 | asoctober222005 | [adult swim] October 22, 2005 Broadcast Day
+367 | 2h54 | asoctober222005 | [adult swim] October 22, 2005 Broadcast Day
+358 | 1h25 | cn-august-1-2023 | Cartoon Network/Adult Swim Broadcast August 1 2023
 352 | 33m | pay-per-view-music-and-film-opening-late-90s-early-2000s | KBC 37 WDLK-TV Video Archive
 352 | 1h10 | sm_20240401 | Adult Swim Special Broadcast 2024 (TV Version)
-349 | 1h25 | cn-august-1-2023 | Cartoon Network/Adult Swim Broadcast August 1 2023
 340 | 11m | totally_for_teens | Totally For Teens (2009)
-[LONG] 330 | 6h53 | toonami-adultswim-broadcast-29 | Toonami& Adultswim Broadcast 29
+[LONG] 332 | 6h53 | toonami-adultswim-broadcast-29 | Toonami& Adultswim Broadcast 29
 [SERIES] 329 | 6m | toonami-a-history-of-broadcast-anime-1080p-24fps-h-264-128kbit-aac | Toonami - A History of Broadcast Anime
 [SERIES] 316 | 10m | youtube-Akne-Y-Owhc | Top 10 2000s Cartoon Intros
-302 | 24m | 03-go-ahead-fall-in-love-love-is-russian-roulette | Dirty Pair (1985 TV Series) Episode 3 - Fall in Love Involuntarily! Love Is Russian Roulet
-294 | 7m | boo-boo-and-the-man_20240601 | Boo Boo And The Man
-285 | 2h09 | clerks-the-animated-series_202607 | Clerks: The Animated Series
+307 | 24m | 03-go-ahead-fall-in-love-love-is-russian-roulette | Dirty Pair (1985 TV Series) Episode 3 - Fall in Love Involuntarily! Love Is Russian Roulet
+303 | 2h09 | clerks-the-animated-series_202607 | Clerks: The Animated Series
+300 | 7m | boo-boo-and-the-man_20240601 | Boo Boo And The Man
 276 | 2h21 | midnight-rewind-adult-swim-actnsaturday-9.7.2002-recreat | Midnight Rewind Adult Swim ACTNSaturday 9.7.2002 Recreat
 [SERIES] 274 | 1h30 | toonamirewind_20241227_172847 | Aircheck (December 27, 2024) - The Final Broadcast of Toonami Rewind on Adult Swim
 [LONG] 260 | 3h22 | all-kids-outta-the-pool-week1 | All Kids Outta The Pool!! 8/14/23
-[LONG] 254 | 5h23 | classic-adult-swim-actn-2002 | Classic Adult Swim Actn 2002
+[LONG] 257 | 5h23 | classic-adult-swim-actn-2002 | Classic Adult Swim Actn 2002
+[LONG] 249 | 4h20 | classic-adult-swim-action-2002-2005 | Classic Adult Swim Action 2002 2005
 [LONG] 248 | 10h51 | toonami-adultswim-special-1k-broadcast | Toonami& Adultswim Special#1
-[LONG] 241 | 4h20 | classic-adult-swim-action-2002-2005 | Classic Adult Swim Action 2002 2005
-240 | 24m | 07-love-is-everything-risk-your-life-to-elope | Dirty Pair (1985 TV Series) Episode 7 - Love Is Everything, Betting Their Lives on Elopeme
-[LONG] 235 | 6h15 | adult-swim-actn-broadcast-35 | Adult Swim Actn Broadcast 35
+[LONG] 247 | 6h15 | adult-swim-actn-broadcast-35 | Adult Swim Actn Broadcast 35
+242 | 24m | 07-love-is-everything-risk-your-life-to-elope | Dirty Pair (1985 TV Series) Episode 7 - Love Is Everything, Betting Their Lives on Elopeme
 [LONG] 232 | 8h54 | myopic-vhs-no-06 | VHS #6 - Big O on Adult Swim (The First Episode)
+[LONG] 229 | 3h10 | classic-saturday-adult-swim-2003 | Classic Saturday Adult Swim 2003
 223 | 22m | rg-ep-6-part-1-adult-swim-version_20211112 | RG EP 6 (adult Swim Version)
 222 | 23m | rg-ep-5-part-1-adult-swim-version | RG EP 5 (adult Swim Version)
-213 | 24m | 11-hah-hah-hah-dresses-and-men-should-always-be-brand-new | Dirty Pair (1985 TV Series) Episode 11 - Ho Ho Ho, Dresses and Men Are Better New (English
+215 | 24m | 11-hah-hah-hah-dresses-and-men-should-always-be-brand-new | Dirty Pair (1985 TV Series) Episode 11 - Ho Ho Ho, Dresses and Men Are Better New (English
 209 | 29m | kv-kqt.haa | One Piece Episode 219 (Toonami Broadcast/RECREATION)
 [LONG] 207 | 3h36 | toonami-adultswim-broadcast-3 | Toonami& Adultswim Broadcast 3
+198 | 10m | bbwvhs | CosmicToons' Experimental VHS: Building Block World (v2)
 [LONG] 198 | 8h39 | toonami-adultswim-broadcast-30 | Toonami& Adultswim Broadcast 30
-196 | 10m | bbwvhs | CosmicToons' Experimental VHS: Building Block World (v2)
-[LONG] 196 | 3h10 | classic-saturday-adult-swim-2003 | Classic Saturday Adult Swim 2003
 191 | 27m | yu-yu-hakusho-the-three-eyes-of-hiei-recreation-sort-of | Yu Yu Hakusho The Three Eyes Of Hiei ( RECREATION Sort Of)
 [LONG] 190 | 11h59 | toonami-adultswim-special-2k-broadcast | Toonami& Adultswim Special 2k Broadcast
-183 | 10m | buildingblockworldvhs | CosmicToons' Experimental VHS: Building Block World
-[LONG] 181 | 4h46 | adult-swim-actn-broadcast-38 | Adult Swim Actn Broadcast 38
+[LONG] 187 | 4h46 | adult-swim-actn-broadcast-38 | Adult Swim Actn Broadcast 38
+185 | 10m | buildingblockworldvhs | CosmicToons' Experimental VHS: Building Block World
 [LONG] 177 | 5h04 | trinity-blood-episode-02-adult-swim-broadcast-remastered | Trinity Blood Adult Swim Broadcasts (Remastered)
 167 | 53m | toonami-pre-flight-friday-february-27th-2015 | Toonami Pre-Flight - Friday, February 27th, 2015
+[LONG] 164 | 5h52 | adult-swim-actn-broadcast-36 | Adult Swim Actn Broadcast 36
+162 | 2h15 | bleach-episode-01-adult-swim-broadcast-remake | Bleach Season 1 Adult Swim Broadcasts (Remake)
 [LONG] 162 | 7h12 | toonami-adultswim-broadcast-27 | Toonami& Adultswim Broadcast 27
-[LONG] 161 | 5h52 | adult-swim-actn-broadcast-36 | Adult Swim Actn Broadcast 36
-151 | 2h15 | bleach-episode-01-adult-swim-broadcast-remake | Bleach Season 1 Adult Swim Broadcasts (Remake)
 150 | 22m | rg-ep-4-2-adult-swim-version_202111 | RG EP 4 ( Adult Swim Version)
-141 | 7m | imp-inc_202505 | IMP INC (2001) HD
+143 | 59m | family-guy-blue-harvest-woc | Family Guy Blue Harvest Fox WOC
+142 | 7m | imp-inc_202505 | IMP INC (2001) HD
 [LONG] 141 | 4h33 | toonami-adultswim-broadcast-8 | Toonami& Adultswim Broadcast 8
+133 | 21m | project-30-06-2026-2 | 2006 Adult Swim Trinity Blood Broadcast Ep. 7
+128 | 2h32 | death-note-adult-swim-broadcast-episode-1-remastered | Death Note Adult Swim Broadcasts (Remastered)
 125 | 44m | shinbangumi-a-music-movie | Ginger Root's SHINBANGUMI: A Music Movie
-[SERIES] 122 | 14m | aqua-teen-hunger-force-cinemassacre-review | Aqua Teen Hunger Force Cinemassacre Review
-122 | 21m | project-30-06-2026-2 | 2006 Adult Swim Trinity Blood Broadcast Ep. 7
-121 | 2h32 | death-note-adult-swim-broadcast-episode-1-remastered | Death Note Adult Swim Broadcasts (Remastered)
+[SERIES] 123 | 14m | aqua-teen-hunger-force-cinemassacre-review | Aqua Teen Hunger Force Cinemassacre Review
 [LONG] 113 | 4h33 | toonami-adultswim-broadcast-15 | Toonami& Adultswim Broadcast 15
 110 | 1h00 | youtube-Ip2ajcVdmuI | ＢＵＭＰ | EPISODE 5
 108 | 30m | cartoon-planet-20250328-173000 | Cartoon Network - Adult Swim: Checkered Past - Cartoon Planet ("Ratingspalooza") [March 28
-97 | 59m | family-guy-blue-harvest-woc | Family Guy Blue Harvest Fox WOC
 85 | 1h12 | youtube-GOjr3p10wXo | ＢＵＭＰ ＴＶ | EPISODE 6
 80 | 14m | the_lewis_lectures | The Lewis Lectures (2000)
 [LONG] 79 | 7h24 | chud-sport-prototape-full | Chud Sport/Chud Swim Prototape Full
@@ -150,3 +150,8 @@
 [SERIES] 37 | 22m | s-01-e-13-i-married-a-gay-man-from-outer-space-720p-you-tube-rip | Mission Hill: I Married A Gay Man From Outer Space
 [SERIES] 32 | 22m | s-01-e-06-how-to-get-head-in-business-without-really-trying-720p-you-tube-rip | Mission Hill: How To Get Head In Business Without Really Trying
 32 | 4m | youtube-Ri-CdTAVBvg | ANGRY BLACK MEN AND JAPANESE LESSONS (FILTHY UPDATE)
+26 | 1h15 | banned-anime-ep.-6-2.0-2021 | [BANNED ANIME] EPISODE 6
+24 | 1h31 | banned-anime-episode-8-final-cut-1080-p | [BANNED ANIME] - EPISODE 8
+22 | 1h28 | banned-anime-ep-4 | [BANNED ANIME] EPISODE 4
+22 | 1h08 | banned-anime-ep-5 | [BANNED ANIME] EPISODE 5
+22 | 1h10 | banned-anime-ep.-7-season-2-2021 | [BANNED ANIME] EPISODE 7

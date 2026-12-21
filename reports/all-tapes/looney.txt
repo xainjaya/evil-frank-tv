@@ -1,260 +1,258 @@
-# Ch 19 Looney Tunes & Merrie Melodies (looney): 258 tapes
+# Ch 19 Looney Tunes & Merrie Melodies (looney): 256 tapes
 # [flags] views | length | archive id | title
-183926 | 7m | HaveYouGotAnyCastles | Have You Got Any Castles?
-[SERIES,LONG] 33435 | 5h50 | dvd-transfer-46 | DVD Transfer 47 (Miscellaneous - Mostly Christmas Specials from 1987/1988)
-[LONG] 17626 | 6h13 | vhs-tape-1988-christmas-cartoons-stop-animation | VHS Tape - 1988 Christmas Cartoons & Stop Animation
-15767 | 2h47 | a-pizz-a-tweety-pie | Warner Bros. Cartoons
-13690 | 1h21 | spacejam-trb-vhs-aud-tgyhujhygtfrtgyhyy | Space Jam (1996) Theatrical Recording [VHS RIP]
-11572 | 29m | Smokesfoghornleghornandfriends1991uavVHSTape | Foghorn Leghorn and Friends (1991)
-9962 | 6m | RoadRunnerWileECoyoteRoadrunnerAGoGo1965 | Road Runner & Wile E Coyote 1965
-[SERIES,LONG] 9927 | 6h01 | dvd-transfer-21 | DVD Transfer 21 (Miscellaneous from December 1995-January 1996)
-9373 | 30m | SmokeVHSTape2099 | Tape #2099: Daffy Duck: The Impatient Patient (1991)
-[SERIES,LONG] 8909 | 6h21 | dvd-transfer-10 | DVD Transfer 10 (Miscellaneous - Mostly from May and September 1991)
-8459 | 27m | Smokesbugsbunnyharetimestroygold1988VHSTape | Bugs Bunny: Hare Times (1988)
-[LONG] 7767 | 5h59 | 50-classic-cartoons-silver-screen-video | 50 Classic Cartoons (Silver Screen Video)
-[LONG] 7700 | 5h55 | 50-of-the-greatest-cartoons-starmaker | 50 Of The Greatest Cartoons
-7462 | 27m | september291990bugsbunnyandtweetyshows6e4 | September 29, 1990 Bugs Bunny And Tweety Show (S6E4 - Partial)
+184109 | 7m | HaveYouGotAnyCastles | Have You Got Any Castles?
+[SERIES,LONG] 33750 | 5h50 | dvd-transfer-46 | DVD Transfer 47 (Miscellaneous - Mostly Christmas Specials from 1987/1988)
+[LONG] 17700 | 6h13 | vhs-tape-1988-christmas-cartoons-stop-animation | VHS Tape - 1988 Christmas Cartoons & Stop Animation
+15798 | 2h47 | a-pizz-a-tweety-pie | Warner Bros. Cartoons
+13772 | 1h21 | spacejam-trb-vhs-aud-tgyhujhygtfrtgyhyy | Space Jam (1996) Theatrical Recording [VHS RIP]
+11616 | 29m | Smokesfoghornleghornandfriends1991uavVHSTape | Foghorn Leghorn and Friends (1991)
+10039 | 6m | RoadRunnerWileECoyoteRoadrunnerAGoGo1965 | Road Runner & Wile E Coyote 1965
+[SERIES,LONG] 9972 | 6h01 | dvd-transfer-21 | DVD Transfer 21 (Miscellaneous from December 1995-January 1996)
+9395 | 30m | SmokeVHSTape2099 | Tape #2099: Daffy Duck: The Impatient Patient (1991)
+[SERIES,LONG] 8947 | 6h21 | dvd-transfer-10 | DVD Transfer 10 (Miscellaneous - Mostly from May and September 1991)
+8489 | 27m | Smokesbugsbunnyharetimestroygold1988VHSTape | Bugs Bunny: Hare Times (1988)
+[LONG] 7864 | 5h59 | 50-classic-cartoons-silver-screen-video | 50 Classic Cartoons (Silver Screen Video)
+[LONG] 7756 | 5h55 | 50-of-the-greatest-cartoons-starmaker | 50 Of The Greatest Cartoons
+7494 | 27m | september291990bugsbunnyandtweetyshows6e4 | September 29, 1990 Bugs Bunny And Tweety Show (S6E4 - Partial)
 7128 | 58m | sylvester-and-tweetys-crazy-capers-1985-warner-home-video-vhs | Sylvester And Tweety's Crazy Capers 1985 WARNER HOME VIDEO VHS
-[SERIES,LONG] 4881 | 6h01 | dvd-transfer-14 | DVD Transfer 14 (Mostly late April 1995 - includes Making of Jurassic Park)
-[SERIES,LONG] 4498 | 6h01 | 6-hours-cartoons-vol-2-1991-vhs | 1991 VHS: 6 Hours of Cartoons Vol. 2
-4366 | 1h00 | daffy-duck-the-nuttiness-continues...-1985-warner-home-video-vhs | Daffy Duck The Nuttiness Continues... 1985 WARNER HOME VIDEO VHS
-4208 | 55m | daffy-duck-the-nuttiness-continues...-uk | Daffy Duck: The Nuttiness Continues... (UK)
-3959 | 1h04 | VHSNLbugsbunnyWW | Bugs Bunny (Worldwide Video, VHS, Dutch)
-3699 | 30m | bugs-bunny-1990-new-age-video-vhs | Bugs Bunny (1990) New Age Video VHS
-3632 | 31m | SmokesVHSPorkyPigCasperLittleLuluBugsBunnyTape | Porky Pig: Casper • Little Lulu • Bugs Bunny
-[SERIES] 3452 | 28m | bugs-bunny-metavideo-volume-9 | ALL STAR CARTOONS: BUGS BUNNY (Volume 9)
+5259 | 31m | kids-kartoons-1204-gtk | 4 Fully Animated Kids' Kartoons (No. 1204)
+[SERIES,LONG] 4917 | 6h01 | dvd-transfer-14 | DVD Transfer 14 (Mostly late April 1995 - includes Making of Jurassic Park)
+[SERIES,LONG] 4534 | 6h01 | 6-hours-cartoons-vol-2-1991-vhs | 1991 VHS: 6 Hours of Cartoons Vol. 2
+4402 | 1h00 | daffy-duck-the-nuttiness-continues...-1985-warner-home-video-vhs | Daffy Duck The Nuttiness Continues... 1985 WARNER HOME VIDEO VHS
+4232 | 55m | daffy-duck-the-nuttiness-continues...-uk | Daffy Duck: The Nuttiness Continues... (UK)
+3964 | 1h04 | VHSNLbugsbunnyWW | Bugs Bunny (Worldwide Video, VHS, Dutch)
+3707 | 30m | bugs-bunny-1990-new-age-video-vhs | Bugs Bunny (1990) New Age Video VHS
+3635 | 31m | SmokesVHSPorkyPigCasperLittleLuluBugsBunnyTape | Porky Pig: Casper • Little Lulu • Bugs Bunny
+[SERIES] 3490 | 28m | bugs-bunny-metavideo-volume-9 | ALL STAR CARTOONS: BUGS BUNNY (Volume 9)
 [LONG] 3275 | 3h30 | mary-1978-sitcom | Mary (1978) Sitcom - Mary Tyler Moore, Katey Sagal, Michael Keaton
-[SERIES] 3069 | 1h02 | bugs-bunny-1990-uk-vhs | Bugs Bunny (1990 UK VHS)
-[SERIES] 3062 | 59m | foghorn-leghorns-fractured-funnies-1986-vhs | Foghorn Leghorn's Fractured Funnies (1986 VHS)
+[SERIES] 3091 | 1h02 | bugs-bunny-1990-uk-vhs | Bugs Bunny (1990 UK VHS)
+[SERIES] 3087 | 59m | foghorn-leghorns-fractured-funnies-1986-vhs | Foghorn Leghorn's Fractured Funnies (1986 VHS)
 3053 | 1h43 | merrie-melodies-black-and-white | Black and White Merrie Melodies HQ/HD Collection (1933-1934)
-[SERIES] 3032 | 24m | Bugsvhsvol1 | Bugs Bunny Volume 1 VHS
-[SERIES] 3027 | 59m | daffy-duck-1990-uk-vhs | Daffy Duck (1990 UK VHS)
-[SERIES,LONG] 2753 | 5h22 | dvd-transfer-143 | DVD Transfer 143 (Miscellaneous Recordings - Mostly from May 1996 and December 1998)
-2741 | 31m | kids-kartoons-1204-gtk | 4 Fully Animated Kids' Kartoons (No. 1204)
+[SERIES] 3045 | 24m | Bugsvhsvol1 | Bugs Bunny Volume 1 VHS
+[SERIES] 3044 | 59m | daffy-duck-1990-uk-vhs | Daffy Duck (1990 UK VHS)
+[SERIES,LONG] 2785 | 5h22 | dvd-transfer-143 | DVD Transfer 143 (Miscellaneous Recordings - Mostly from May 1996 and December 1998)
 2698 | 46m | william-steig-video-library-the-1996 | The William Steig Video Library (1996) VHS
 2656 | 31m | vhsdaffy102 | Daffy Duck (VHS, Dutch, Hollywood Classics 102)
+2626 | 1h15 | VHSNLUnk1 | Unknown cartoon VHS (VHS, Dutch)
 [LONG] 2626 | 4h26 | vhs-tape-atari-800-8-bit-demos-late-night-with-david-letterman-njn-art-of-the-we | VHS Tape - Atari 800 8-Bit Demos, Late Night with David Letterman, NJN Art of the Western 
-2616 | 1h15 | VHSNLUnk1 | Unknown cartoon VHS (VHS, Dutch)
-2549 | 28m | bugsbunny_publicdomain_95 | Bugs Bunny And Friends United Kids VHS
-2484 | 22m | funhouse-video-porky-friends | Funhouse Video - Porky & Friends
-2442 | 54m | vintage-vhs-warner-bros-golden-jubilee-24-karat-collection-road-runner-vs-wile-e-coyote | [Vintage VHS] Warner Bros. Golden Jubilee 24 Karat Collection: Road Runner vs. Wile E. Coy
+2556 | 28m | bugsbunny_publicdomain_95 | Bugs Bunny And Friends United Kids VHS
+2495 | 22m | funhouse-video-porky-friends | Funhouse Video - Porky & Friends
+2486 | 54m | vintage-vhs-warner-bros-golden-jubilee-24-karat-collection-road-runner-vs-wile-e-coyote | [Vintage VHS] Warner Bros. Golden Jubilee 24 Karat Collection: Road Runner vs. Wile E. Coy
 2399 | 7m | september271990merriemelodiesepisode9partial | September 27, 1990 Merrie Melodies (Episode 9 - Partial)
-2338 | 29m | VHS-DWT007 | Bugs Bunny (VHS, Dutch, WonderToons DWT007)
-2238 | 30m | VHSNLUnk2 | Unknown cartoon VHS tape 2 (Star Cartoon Festival, VHS, Dutch)
-[SERIES,LONG] 2139 | 6h49 | dvd-transfer-26 | DVD Transfer 26 (Misc. - Mostly June 1995)
-2096 | 30m | daffy-friends-3-g-video | Daffy Duck & Friends, Volume One
+2353 | 29m | VHS-DWT007 | Bugs Bunny (VHS, Dutch, WonderToons DWT007)
+2245 | 30m | VHSNLUnk2 | Unknown cartoon VHS tape 2 (Star Cartoon Festival, VHS, Dutch)
+[SERIES,LONG] 2146 | 6h49 | dvd-transfer-26 | DVD Transfer 26 (Misc. - Mostly June 1995)
+2116 | 30m | daffy-friends-3-g-video | Daffy Duck & Friends, Volume One
 [SERIES] 2049 | 24m | porky-pig-alpha-video-1991-volume-2 | CARTOON CLASSICS: PORKY PIG (Volume 2)
-[SERIES,LONG] 1991 | 6h01 | dvd-transfer-38 | DVD Transfer 39 (Miscellaneous - Range from 1989-91)
-1980 | 28m | BillSpragueCollectionTweetyBirdCartoons | Bill Sprague Collection: Tweety Bird Cartoons
+[SERIES,LONG] 2011 | 6h01 | dvd-transfer-38 | DVD Transfer 39 (Miscellaneous - Range from 1989-91)
+1990 | 28m | BillSpragueCollectionTweetyBirdCartoons | Bill Sprague Collection: Tweety Bird Cartoons
 1900 | 37m | vhsbugskerst | Bugs Bunny's Kerstfeest (VHS, Dutch)
 1869 | 7m | spp_fv_looneytunes | The Eggcited Rooster (Showbiz Pizza's Family Vision)
+1851 | 1h00 | VHSNLUnk3 | Unknown cartoon VHS tape (Worldwide Video, VHS, Dutch)
 1847 | 30m | vhsbugs103 | Bugs Bunny (VHS, Dutch, Hollywood Classics 103)
-1844 | 1h00 | VHSNLUnk3 | Unknown cartoon VHS tape (Worldwide Video, VHS, Dutch)
-1835 | 30m | bugs-bunny-star-classics | Bugs Bunny (Star Classics, 1987)
-[SERIES] 1823 | 1h01 | daffy-duck-and-friends-1993-uk-vhs | Daffy Duck And Friends (1993 UK VHS)
-[LONG] 1758 | 4h04 | Dope150 | DOPE 150
+1843 | 30m | bugs-bunny-star-classics | Bugs Bunny (Star Classics, 1987)
+[SERIES] 1832 | 1h01 | daffy-duck-and-friends-1993-uk-vhs | Daffy Duck And Friends (1993 UK VHS)
+[LONG] 1759 | 4h04 | Dope150 | DOPE 150
 1750 | 31m | three-little-pigs-1993-goodtimes-vhs | Three Little Pigs (1993 Goodtimes Home Video/Kids Klassics VHS)
 1735 | 30m | vhsnlbugs157 | Bugs Bunny en zijn vrienden (VHS, Dutch, 157)
 1698 | 31m | porky-pig-dec-1993 | CARTOON FAVORITES: PORKY PIG
-[SERIES] 1618 | 36m | yosemite-sams-yeller-fever-1993-vhs | Yosemite Sam's Yeller Fever (1993 VHS)
-1572 | 28m | 2021-12-25-07-14-12 | DAFFY DUCK 1986 KIDS PICS VHS
+[SERIES] 1626 | 36m | yosemite-sams-yeller-fever-1993-vhs | Yosemite Sam's Yeller Fever (1993 VHS)
+1584 | 28m | 2021-12-25-07-14-12 | DAFFY DUCK 1986 KIDS PICS VHS
 1535 | 1h10 | mary-1.13 | Mary - Mary Tyler Moore
-1432 | 31m | bugs-bunny-trans-atlantic | CARTOON FAVORITES: BUGS BUNNY (Trans-Atlantic Video, 1990)
-1417 | 29m | bugsbunny2vhs0158 | Bugs Bunny 2 (VHS, Dutch, best nr 0158)
+1439 | 31m | bugs-bunny-trans-atlantic | CARTOON FAVORITES: BUGS BUNNY (Trans-Atlantic Video, 1990)
+1421 | 29m | bugsbunny2vhs0158 | Bugs Bunny 2 (VHS, Dutch, best nr 0158)
 1417 | 31m | zwijntjedickvhs | Zwijntje Dick (VHS, Dutch, ITV Happy Kids 0108)
 1413 | 29m | marys-little-lamb-uav-1996 | Mary's Little Lamb (Sterling Re-issue)
-[SERIES] 1366 | 31m | daffy-duck-metavideo-volume-1 | ALL STAR CARTOONS: DAFFY DUCK (Volume 1)
-[SERIES,LONG] 1330 | 6h43 | dvd-transfer-101 | DVD Transfer 101 (Miscellaneous - Mostly Religious Broadcasts from May 1990)
+[SERIES] 1376 | 31m | daffy-duck-metavideo-volume-1 | ALL STAR CARTOONS: DAFFY DUCK (Volume 1)
+[SERIES,LONG] 1367 | 6h43 | dvd-transfer-101 | DVD Transfer 101 (Miscellaneous - Mostly Religious Broadcasts from May 1990)
+1294 | 32m | elmer-and-bugs-uav-1991 | Elmer And Bugs (VHSRip)
 1294 | 29m | merrie-melodies-a-peck-o-trouble-shishkabugs-a-street-cat-named-sylvester-kcpq-dec-1992-woc | Merrie Melodies A Peck O' Trouble, Shishkabugs, A Street Cat Named Sylvester ( KCPQ Dec 19
-1283 | 32m | elmer-and-bugs-uav-1991 | Elmer And Bugs (VHSRip)
-1212 | 2h08 | elisabth-1998-vienna-proshot-deutsch | Elisabeth das Musical 1998 Vienna Proshot
-1208 | 1h03 | the-shoemaker-elves-show-1987-video-gems-vhsrip_202306 | The Shoemaker Elves Show (1987, Video Gems - VHSrip)
-[LONG] 1194 | 4h11 | 20240501-063244-1.mp-4-cartoon-network-wb-kids-2000s-vhs | Cartoon Network Early 2000s? WB Kids Yugioh
-1157 | 1h15 | cbs-thanksgiving-day-nov-22nd-1989-garfield-thanksgiving-bugs-bunny-thanksgiving | CBS Nov 22nd 1989 Garfield Thanksgiving Bugs Bunny Thanksgiving Diet & Pres. Thanksgiving 
+[LONG] 1228 | 4h11 | 20240501-063244-1.mp-4-cartoon-network-wb-kids-2000s-vhs | Cartoon Network Early 2000s? WB Kids Yugioh
+1218 | 2h08 | elisabth-1998-vienna-proshot-deutsch | Elisabeth das Musical 1998 Vienna Proshot
+1202 | 1h03 | the-shoemaker-elves-show-1987-video-gems-vhsrip_202306 | The Shoemaker Elves Show (1987, Video Gems - VHSrip)
+1187 | 1h15 | cbs-thanksgiving-day-nov-22nd-1989-garfield-thanksgiving-bugs-bunny-thanksgiving | CBS Nov 22nd 1989 Garfield Thanksgiving Bugs Bunny Thanksgiving Diet & Pres. Thanksgiving 
+1158 | 30m | vintage-vhs-cartoon-favorites-bugs-bunny | [Vintage VHS] Cartoon Favorites: Bugs Bunny
 1144 | 57m | porky-pigs-screwball-comedies-1985-vhs-russian | Porky Pig's Screwball Comedies (1985 VHS/Russian)
-1105 | 1h01 | the-shoemaker-elves-show-1987-video-gems-vhsrip | The Shoemaker Elves Show (1987, Video Gems - VHSrip)
-1099 | 1h38 | dr.-who-the-7th-doctor-paradise-towers | Doctor Who - Paradise Towers
+1109 | 1h38 | dr.-who-the-7th-doctor-paradise-towers | Doctor Who - Paradise Towers
+1103 | 1h01 | the-shoemaker-elves-show-1987-video-gems-vhsrip | The Shoemaker Elves Show (1987, Video Gems - VHSrip)
 1058 | 34m | the-good-the-bad-the-ornery-uk | The Good, The Bad, & The Ornery (UK)
-[SERIES,LONG] 1057 | 9h54 | title_t02_202601 | Mr Magoo Show Complete (23 Episodes) 480p
-1040 | 30m | vintage-vhs-cartoon-favorites-bugs-bunny | [Vintage VHS] Cartoon Favorites: Bugs Bunny
-1035 | 28m | daffy-duck_202302 | Daffy Duck VHS Bootleg
-[SERIES,LONG] 1028 | 5h49 | dvd-transfer-125 | DVD Transfer 125 (Miscellaneous 1998 Recordings - Including American Muscle Car and David 
-1025 | 24m | SmokeVHSTapes-Porky-Pig-13093-1993 | PORKY PIG #13093
+1045 | 28m | daffy-duck_202302 | Daffy Duck VHS Bootleg
+[SERIES,LONG] 1036 | 5h49 | dvd-transfer-125 | DVD Transfer 125 (Miscellaneous 1998 Recordings - Including American Muscle Car and David 
+1029 | 24m | SmokeVHSTapes-Porky-Pig-13093-1993 | PORKY PIG #13093
 1024 | 6m | warner-bros-1953x-22-silvestre-piolin-un-gato-callejero-llamado-silvestre-a-stre | Warner Bros 1953x 22 [ Silvestre Piolin] Un Gato Callejero Llamado Silvestre ( A Street Ca
 1001 | 30m | tweety-and-friends-kids-klassics | Tweety and Friends - Kids Klassics
-976 | 21m | TheNewlywedGame1997TracyJeffVs.MyraJuleVs.LisaSylvesterVs.MicaBill | The Newlywed Game (1997)- Tracy & Jeff vs. Myra & Jule vs. Lisa & Sylvester vs. Mica & Bil
+[SERIES,LONG] 992 | 9h54 | title_t02_202601 | Mr Magoo Show Complete (23 Episodes) 480p
+979 | 21m | TheNewlywedGame1997TracyJeffVs.MyraJuleVs.LisaSylvesterVs.MicaBill | The Newlywed Game (1997)- Tracy & Jeff vs. Myra & Jule vs. Lisa & Sylvester vs. Mica & Bil
 976 | 6m | porkysbaseballbroadcastredrawn | Porky's Baseball Broadcast (1940; Redrawn Colorized)
+909 | 28m | daffy-duck-star-classics-3220 | DAFFY DUCK (No. 3220)
 [SERIES,LONG] 902 | 6h21 | vts-01-1_20260212 | Bugs Bunny Movie/UPN Channel 50 WOC VHS Recording (Late 1997 to Early 1998)
-899 | 28m | daffy-duck-star-classics-3220 | DAFFY DUCK (No. 3220)
-855 | 1h15 | bugs-bunny-s-1001-rabbit-tales-1994-vhs | BUGS BUNNY' S 1001 RABBIT TALES 1994 VHS
+873 | 1h15 | bugs-bunny-s-1001-rabbit-tales-1994-vhs | BUGS BUNNY' S 1001 RABBIT TALES 1994 VHS
+861 | 28m | vintage-vhs-cartoon-favorites-porky-pig | [Vintage VHS] Cartoon Favorites: Porky Pig
+[SERIES,LONG] 854 | 6h21 | dvd-transfer-47 | DVD Transfer 48 (Mostly 1997 Week 11 Lions-Redskins Game)
 854 | 29m | new-video_20211220 | BUGS BUNNY 1986 KID PICS VHS
-[SERIES,LONG] 851 | 6h21 | dvd-transfer-47 | DVD Transfer 48 (Mostly 1997 Week 11 Lions-Redskins Game)
-826 | 28m | vintage-vhs-cartoon-favorites-porky-pig | [Vintage VHS] Cartoon Favorites: Porky Pig
 826 | 59m | vintage-vhs-warner-bros-golden-jubilee-24-karat-collection-daffy-duck-the-nuttiness-continues | [Vintage VHS] Warner Bros. Golden Jubilee 24 Karat Collection: Daffy Duck, The Nuttiness C
 816 | 52m | sylvester-tweetys-crazy-capers-uk | Sylvester & Tweety's Crazy Capers (UK)
 806 | 57m | vintage-vhs-tweety-bird-and-friends | [Vintage VHS] Tweety Bird and Friends
 736 | 25m | vintage-vhs-bugs-bunny-in-king-arthurs-court | [Vintage VHS] Bugs Bunny in King Arthur's Court
-718 | 6m | duck-amuck-cartoon-network-recreation | Duck Amuck ( Cartoon Network Recreation)
-715 | 50m | casacsh_000572 | Captain Sacto Show - 1995
-713 | 59m | foghorn-leghorns-fractured-funnies-1986-warner-home-video-vhs | Foghorn Leghorn's Fractured Funnies 1986 WARNER HOME VIDEO VHS
-[LONG] 697 | 6h04 | vhs-tape-7 | VHS Tape # 7
-[SERIES] 666 | 29m | cartoons-r-fun-hvs-101-bugs-bunny-the-wacky-wabbit | Cartoons R Fun: Bugs Bunny - The Wacky Wabbit (1989, Full VHS)
+726 | 59m | foghorn-leghorns-fractured-funnies-1986-warner-home-video-vhs | Foghorn Leghorn's Fractured Funnies 1986 WARNER HOME VIDEO VHS
+720 | 6m | duck-amuck-cartoon-network-recreation | Duck Amuck ( Cartoon Network Recreation)
+719 | 50m | casacsh_000572 | Captain Sacto Show - 1995
+[LONG] 704 | 6h04 | vhs-tape-7 | VHS Tape # 7
+[SERIES] 690 | 29m | cartoons-r-fun-hvs-101-bugs-bunny-the-wacky-wabbit | Cartoons R Fun: Bugs Bunny - The Wacky Wabbit (1989, Full VHS)
 634 | 32m | popeye-aladdin-rsvp | POPEYE IN "ALADDIN AND HIS WONDERFUL LAMP"
 609 | 26m | the-bugs-bunny-show-bad-time-story-1961 | The Bugs Bunny Show - Bad-Time Story (1961)
 605 | 1h01 | secret-of-the-hunchback-the-1996 | The Secret of the Hunchback (1996) VHS
 597 | 23m | the-bugs-bunny-show-a-star-is-bored-1962 | The Bugs Bunny Show - A Star Is Bored (1962)
 585 | 1h02 | porky-pigs-screwball-comedies-1985-warner-home-video-vhs | Porky Pig's Screwball Comedies 1985 WARNER HOME VIDEO VHS
-574 | 30m | daffy-and-the-dinosaur-vhs-1991 | Daffy And The Dinosaur VHS 1991
-[SERIES,LONG] 572 | 6h24 | dvd-transfer-174 | DVD Transfer 174 (Odds and Ends from Approximately March-April 1995)
-544 | 1h42 | amerika-3000-1986-vhs-turkce-dublaj-film | Amerika 3000 ( 1986) Vhs Türkce Dublaj Film
-535 | 2h17 | vhs-tape-6 | VHS Tape # 6
+[SERIES,LONG] 580 | 6h24 | dvd-transfer-174 | DVD Transfer 174 (Odds and Ends from Approximately March-April 1995)
+578 | 30m | daffy-and-the-dinosaur-vhs-1991 | Daffy And The Dinosaur VHS 1991
+550 | 1h42 | amerika-3000-1986-vhs-turkce-dublaj-film | Amerika 3000 ( 1986) Vhs Türkce Dublaj Film
+537 | 2h17 | vhs-tape-6 | VHS Tape # 6
 531 | 21m | vintage-vhs-tweety-bird-and-friends-air-raid-warden | [Vintage VHS] Tweety Bird and Friends: Air Raid Warden
 [SERIES] 515 | 7m | september221990abccollegefootballintromichiganvs.ucla | September 22, 1990 ABC College Football Intro (Michigan vs. UCLA)
 512 | 13m | youtube-IN7CZZryUNU | Youtube: IN7CZZryUNU - Your Studio and You (Full Video)
-500 | 2h55 | bbandfnds | Bugs Bunny and Friends
-[SERIES] 474 | 33m | castle-cartoons-bugs-bunny | Castle Cartoons: Bugs Bunny, Vol. 1
+505 | 2h55 | bbandfnds | Bugs Bunny and Friends
+[SERIES] 479 | 33m | castle-cartoons-bugs-bunny | Castle Cartoons: Bugs Bunny, Vol. 1
+[SERIES] 469 | 1h14 | funny-toons-bugs-bunny-friends-2003-full-dvd | Funny Toons: Bugs Bunny & Friends (2003, Full DVD)
 [SERIES] 463 | 29m | vintage-vhs-bugs-bunny-and-friends-volume-1 | [Vintage VHS] Bugs Bunny And Friends (Volume 1)
 [SERIES,LONG] 459 | 5h42 | six-hour-cartoon-classics-vol.-ii | Six Hour Cartoon Classics Vol. II (1990 VHS)
-[SERIES] 457 | 1h14 | funny-toons-bugs-bunny-friends-2003-full-dvd | Funny Toons: Bugs Bunny & Friends (2003, Full DVD)
+[SERIES] 443 | 54m | 1989-bugs-tweety-show-wkbw-buffalo-woc-720p | 1989 Bugs & Tweety Show (WKBW Buffalo) WOC 720p
 443 | 7m | merrie-melodies-hollywood-steps-out-1941-philip-loro-print | Merrie Melodies: Hollywood Steps Out (1941, Philip L'Oro print)
-[SERIES] 439 | 54m | 1989-bugs-tweety-show-wkbw-buffalo-woc-720p | 1989 Bugs & Tweety Show (WKBW Buffalo) WOC 720p
-423 | 22m | bugs-bunny-silver-screen-video-vhs-1990 | Bugs Bunny Silver Screen Video VHS 1990
+425 | 22m | bugs-bunny-silver-screen-video-vhs-1990 | Bugs Bunny Silver Screen Video VHS 1990
 [SERIES] 414 | 1h15 | the-bugs-bunny-show-1983-rtv-vhsrip_202507 | The Bugs Bunny Show (1983, Full VHS)
 412 | 32m | kid-pics-bugs-bunny-vhs-1987 | Kid Pics Bugs Bunny VHS 1987
-400 | 21m | childrens-favorites-porky-pig-1986-trans-atlantic-video | Children's Favorites: Porky Pig
+403 | 21m | childrens-favorites-porky-pig-1986-trans-atlantic-video | Children's Favorites: Porky Pig
 400 | 31m | sing-along-with-bugs-bunny-1991 | Sing Along with Bugs Bunny (1991)
-394 | 7m | page-miss-glory-us-turner-print | "Page Miss Glory" (1936) but it's actually the US Dubbed Version
+396 | 7m | page-miss-glory-us-turner-print | "Page Miss Glory" (1936) but it's actually the US Dubbed Version
+395 | 32m | great-american-cartoons-daffy-duck-and-friends-vhs-uav-corporation | Great American Cartoons Daffy Duck And Friends VHS UAV Corporation
 393 | 21m | tweety-bird-friends-vhs-uav-corporation | Tweety Bird & Friends VHS UAV Corporation
-383 | 32m | great-american-cartoons-daffy-duck-and-friends-vhs-uav-corporation | Great American Cartoons Daffy Duck And Friends VHS UAV Corporation
-[SERIES] 377 | 29m | cartoons-r-fun-hvs-110-bugs-bunny-all-this-and-rabbit-stew | Cartoons R Fun: Bugs Bunny - All This and Rabbit Stew (1989, Full VHS)
-[SERIES] 365 | 46m | bugs-bunny-friends-wackiki-wabbit-1989-palace-video-vhsrip | Bugs Bunny & Friends: Wackiki Wabbit (1989, Full VHS)
-360 | 1h35 | 2025-08-06-16-53-27 | Bugs Bunny Easter Funnies/Bugs Bunny's Looney Christmas Tales/Twas The Night Before Christ
-345 | 29m | VWFromTheVault012WarnerBrosCartoons | Vast Wasteland From The Vault 012 Warner Bros Cartoons
-345 | 26m | bugs-bunny-hare-times-vhs-troy-gold | Bugs Bunny Hare Times VHS Troy Gold
-337 | 30m | great-american-cartoons-bugs-bunny-and-friends-vhs-uav-corporation | Great American Cartoons Bugs Bunny And Friends VHS UAV Corporation
-336 | 4m | first-blood-1990-vhs-closing | First Blood ( 1990 VHS Closing)
-334 | 2h56 | der-fluch-des-schwertes-daffy-ducks-movie-die-fantastische-insel | Der Fluch Des Schwertes/Daffy Ducks Movie Die Fantastische Insel
-321 | 5m | tweety-sylvester-snow-business-dansk-tale | Tweety & Sylvester Snow Business(Dansk Tale)
-319 | 30m | daffy-duck-and-the-dinosaur-vhs-troy-gold | Daffy Duck And The Dinosaur VHS Troy Gold
+[SERIES] 387 | 29m | cartoons-r-fun-hvs-110-bugs-bunny-all-this-and-rabbit-stew | Cartoons R Fun: Bugs Bunny - All This and Rabbit Stew (1989, Full VHS)
+[SERIES] 372 | 46m | bugs-bunny-friends-wackiki-wabbit-1989-palace-video-vhsrip | Bugs Bunny & Friends: Wackiki Wabbit (1989, Full VHS)
+366 | 1h35 | 2025-08-06-16-53-27 | Bugs Bunny Easter Funnies/Bugs Bunny's Looney Christmas Tales/Twas The Night Before Christ
+352 | 29m | VWFromTheVault012WarnerBrosCartoons | Vast Wasteland From The Vault 012 Warner Bros Cartoons
+349 | 26m | bugs-bunny-hare-times-vhs-troy-gold | Bugs Bunny Hare Times VHS Troy Gold
+347 | 30m | great-american-cartoons-bugs-bunny-and-friends-vhs-uav-corporation | Great American Cartoons Bugs Bunny And Friends VHS UAV Corporation
+343 | 2h56 | der-fluch-des-schwertes-daffy-ducks-movie-die-fantastische-insel | Der Fluch Des Schwertes/Daffy Ducks Movie Die Fantastische Insel
+339 | 4m | first-blood-1990-vhs-closing | First Blood ( 1990 VHS Closing)
+326 | 5m | tweety-sylvester-snow-business-dansk-tale | Tweety & Sylvester Snow Business(Dansk Tale)
+324 | 30m | daffy-duck-and-the-dinosaur-vhs-troy-gold | Daffy Duck And The Dinosaur VHS Troy Gold
+[SERIES] 310 | 30m | cartoons-r-fun-hvs-116-porky-pig-porkys-railroad | Cartoons R Fun: Porky Pig - Porky’s Railroad (1989, Full VHS)
+303 | 55m | daffy-duck-011891130110 | Daffy Duck - Cartoon Favorites VHS [011891130110]
 300 | 1h18 | der-letzte-ausweg-1973-sylvester-stllone-vhs-film | Der Letzte Ausweg ( 1973) Sylvester Stllone Vhs Film
-[SERIES] 299 | 30m | cartoons-r-fun-hvs-116-porky-pig-porkys-railroad | Cartoons R Fun: Porky Pig - Porky’s Railroad (1989, Full VHS)
-299 | 55m | daffy-duck-011891130110 | Daffy Duck - Cartoon Favorites VHS [011891130110]
+[SERIES] 289 | 49m | alvin-oh-and-sylvester-the-three-musketeers-part-01-introduction-all-for-one-and-one-for-all | Alvin, Oh and Sylvester: The Three Musketeers (2004 VHS)
 287 | 30m | sing-along-with-porky-pig-1991 | Sing Along with Porky Pig (1991)
-[SERIES] 282 | 49m | alvin-oh-and-sylvester-the-three-musketeers-part-01-introduction-all-for-one-and-one-for-all | Alvin, Oh and Sylvester: The Three Musketeers (2004 VHS)
-[SERIES] 282 | 30m | cartoons-r-fun-hvs-112-porky-pig-midnight-matinee | Cartoons R Fun: Porky Pig - Midnight Matinee (1989, Full VHS)
+[SERIES] 286 | 30m | cartoons-r-fun-hvs-105-bugs-bunny-fresh-hare | Cartoons R Fun: Bugs Bunny - Fresh Hare (1989, Full VHS)
+[SERIES] 284 | 30m | cartoons-r-fun-hvs-112-porky-pig-midnight-matinee | Cartoons R Fun: Porky Pig - Midnight Matinee (1989, Full VHS)
 280 | 7m | often-an-orphan-tadinho-do-carlao-1949 | Often An Orphan (Tadinho Do Carlão)
-[SERIES] 277 | 30m | hollywood-cartoon-superstars-vol.-1-bugs-bunny-elmer-fudd-2026 | Hollywood Cartoon Superstars: Vol. 1 - Bugs Bunny & Elmer Fudd (2026)
-[SERIES] 272 | 30m | cartoons-r-fun-hvs-105-bugs-bunny-fresh-hare | Cartoons R Fun: Bugs Bunny - Fresh Hare (1989, Full VHS)
+[SERIES] 279 | 30m | hollywood-cartoon-superstars-vol.-1-bugs-bunny-elmer-fudd-2026 | Hollywood Cartoon Superstars: Vol. 1 - Bugs Bunny & Elmer Fudd (2026)
 267 | 6m | merrie-melodies-a-day-at-the-zoo-1939-philip-loro-print | Merrie Melodies: A Day at the Zoo (1939, Philip L'Oro print)
 263 | 5m | merrie-melodies-have-you-got-any-castles-1938-philip-loro-print | Merrie Melodies: Have You Got Any Castles? (1938, Philip L'Oro print)
+256 | 25m | daffy-ducks-easter-egg-citement-1992-vhs | Daffy Duck's Easter Egg Citement ( 1992 VHS)
 255 | 6m | merrie-melodies-pigs-in-a-polka-1943-wb | Merrie Melodies: Pigs in a Polka (1943, WB)
-248 | 25m | daffy-ducks-easter-egg-citement-1992-vhs | Daffy Duck's Easter Egg Citement ( 1992 VHS)
-244 | 44m | cartoon-all-stars-06-jul-2024 | Cartoon All Stars 05 Jul 2024
+[SERIES] 246 | 29m | cartoons-r-fun-hvs-111-bugs-bunny-came-to-supper | Cartoons R Fun: Bugs Bunny - Came To Supper (1989, Full VHS)
+245 | 44m | cartoon-all-stars-06-jul-2024 | Cartoon All Stars 05 Jul 2024
+[SERIES] 242 | 27m | hollywood-cartoon-superstars-vol.-8-baby-huey-tweety-bird | Hollywood Cartoon Superstars: Vol. 8 - Baby Huey & Tweety Bird (2026)
 239 | 30m | sing-along-with-daffy-duck-1991 | Sing Along with Daffy Duck (1991)
-[SERIES] 236 | 27m | hollywood-cartoon-superstars-vol.-8-baby-huey-tweety-bird | Hollywood Cartoon Superstars: Vol. 8 - Baby Huey & Tweety Bird (2026)
+[SERIES] 237 | 59m | bugs-bunny-friends-case-of-the-missing-hare-1989-palace-video-vhsrip | Bugs Bunny & Friends: Case of the Missing Hare (1989, Full VHS)
 [SERIES] 234 | 1h00 | porky-pig-1993-full-vhs-dutch-dub | Porky Pig (1993, Full VHS) (Dutch dub)
-[SERIES] 232 | 59m | bugs-bunny-friends-case-of-the-missing-hare-1989-palace-video-vhsrip | Bugs Bunny & Friends: Case of the Missing Hare (1989, Full VHS)
-[SERIES] 232 | 29m | cartoons-r-fun-hvs-111-bugs-bunny-came-to-supper | Cartoons R Fun: Bugs Bunny - Came To Supper (1989, Full VHS)
-229 | 41m | sylvesteri-ja-tipi-dekkarit | Sylvesteri ja Tipi Dekkarit VHS
 228 | 6m | youtube-Im27FD077zk | Jungle Jitters
-224 | 6m | cheiro-do-passado-sincrovideo-vhs | Cheiro Do Passado (Sincrovídeo)
+226 | 6m | cheiro-do-passado-sincrovideo-vhs | Cheiro Do Passado (Sincrovídeo)
 221 | 6m | porkys-last-stand-1940-computer-colorized_202502 | Porky’s Last Stand (1940) Computer Colorized
+219 | 26m | c.v.n.-prasentiert-bugs-bunny-und-siene-freunde | C.V.N. Präsentiert - Bugs Bunny und Siene Freunde
 [SERIES] 216 | 27m | screen-original-presents-cartoon-show-no.-5-daffy-duck-1986-full-vhs | Screen Original Presents - Cartoon Show No. 5 - Daffy Duck (1986, Full VHS)
-214 | 26m | c.v.n.-prasentiert-bugs-bunny-und-siene-freunde | C.V.N. Präsentiert - Bugs Bunny und Siene Freunde
+[SERIES,LONG] 215 | 21h59 | DoctorWhoClassicRestored | Doctor Who - Classic (1963-1996) 1080p Restored
 213 | 32m | rewind-sacramento-rsvp-cartoon-greats-superman-c0042 | RSVP Cartoon Greats! — The Magnetic Telescope & Others (c. late 1980s–early 1990s) — Comme
 212 | 1h17 | looney-tunes-weekender-hong-kong-fou-fou-2-eps-cartoon-network-vhs | Cartoon Network UK - Looney Toons Weekender + Hong Kong Phoey
-[SERIES] 206 | 30m | cartoons-r-fun-hvs-106-daffy-duck-scrap-happy | Cartoons R Fun: Daffy Duck - Scrap Happy (1989, Full VHS)
+[SERIES] 210 | 30m | cartoons-r-fun-hvs-106-daffy-duck-scrap-happy | Cartoons R Fun: Daffy Duck - Scrap Happy (1989, Full VHS)
+206 | 29m | Kisumirrimurheita | Kisumirrimurheita (Finnish dub)
 [SERIES] 206 | 22m | volume-4_20230928 | Cartoon Story : Volume 4 (France)
-204 | 29m | Kisumirrimurheita | Kisumirrimurheita (Finnish dub)
-203 | 32m | elmer-fudd-and-great-adventures-carrousel-usa | Elmer Fudd and Great Adventures (Carrousel USA, 1986)
+[LONG] 205 | 6h25 | 816-reality-tv-normal-life-music-tbs-looney-tunes-won-news-33-nbc-pantera-ozzy-f | 816 Reality TV Normal Life Music TBS Looney Tunes Won News 33 NBC Pantera Ozzy FOX Rugrats
+[SERIES] 205 | 1h08 | funny-toons-daffy-duck-friends-2003-full-dvd | Funny Toons: Daffy Duck & Friends (2003, Full DVD)
+205 | 21m | joe-pytka-charlie-rose-1997 | Joe Pytka on Charlie Rose (March 26, 1997)
+204 | 32m | elmer-fudd-and-great-adventures-carrousel-usa | Elmer Fudd and Great Adventures (Carrousel USA, 1986)
+203 | 2h49 | silver-era-one-shots | Every Silver Era Looney Tunes One Shots
 [SERIES] 202 | 27m | volume-3_202309 | Cartoon Story : Volume 3 (France)
-201 | 2h49 | silver-era-one-shots | Every Silver Era Looney Tunes One Shots
-[LONG] 199 | 6h25 | 816-reality-tv-normal-life-music-tbs-looney-tunes-won-news-33-nbc-pantera-ozzy-f | 816 Reality TV Normal Life Music TBS Looney Tunes Won News 33 NBC Pantera Ozzy FOX Rugrats
-[SERIES] 199 | 1h08 | funny-toons-daffy-duck-friends-2003-full-dvd | Funny Toons: Daffy Duck & Friends (2003, Full DVD)
-[SERIES] 197 | 30m | cartoons-r-fun-hvs-119-daffy-duck-southern-exposure | Cartoons R Fun: Daffy Duck - Southern Exposure (1989, Full VHS)
-[SERIES] 195 | 29m | cartoon-favorites-tweety-bird | Cartoon Favorites Tweety Bird (1990 VHS)
-194 | 29m | c.-v.-n.-daffy-duck-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Daffy Duck und Andere Cartoon Klassiker
+[SERIES] 201 | 30m | cartoons-r-fun-hvs-119-daffy-duck-southern-exposure | Cartoons R Fun: Daffy Duck - Southern Exposure (1989, Full VHS)
+[SERIES] 198 | 29m | cartoon-favorites-tweety-bird | Cartoon Favorites Tweety Bird (1990 VHS)
+196 | 29m | c.-v.-n.-daffy-duck-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Daffy Duck und Andere Cartoon Klassiker
+[SERIES] 193 | 30m | cartoons-r-fun-hvs-122-daffy-duck-daffy-duckaroo | Cartoons R Fun: Daffy Duck - Daffy Duckaroo (1989, Full VHS)
 190 | 1h07 | survival_202602 | Doctor Who: Survival WHA Airing
-[SERIES] 186 | 29m | cartoons-r-fun-hvs-121-daffy-duck-henpecked-duck | Cartoons R Fun: Daffy Duck - Henpecked Duck (1989, Full VHS)
-[SERIES] 186 | 30m | cartoons-r-fun-hvs-122-daffy-duck-daffy-duckaroo | Cartoons R Fun: Daffy Duck - Daffy Duckaroo (1989, Full VHS)
-[SERIES] 185 | 29m | hollywood-cartoon-superstars-vol.-3-the-best-of-porky-pig-2026 | Hollywood Cartoon Superstars: Vol. 3 - The Best of Porky Pig (2026)
+[SERIES] 189 | 29m | cartoons-r-fun-hvs-121-daffy-duck-henpecked-duck | Cartoons R Fun: Daffy Duck - Henpecked Duck (1989, Full VHS)
+[SERIES] 186 | 29m | hollywood-cartoon-superstars-vol.-3-the-best-of-porky-pig-2026 | Hollywood Cartoon Superstars: Vol. 3 - The Best of Porky Pig (2026)
 185 | 1h14 | the-making-of-doctor-who_202602 | The Making Of Doctor Who WHA Airing
-182 | 21m | joe-pytka-charlie-rose-1997 | Joe Pytka on Charlie Rose (March 26, 1997)
-180 | 30m | c.v.n.-prasentiert-kater-felix-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Kater Felix und Andere Cartoon-Klassiker
-179 | 28m | daffy-duck-unicorn-communications | Daffy Duck (Unicorn Communications, 1989)
+183 | 30m | c.v.n.-prasentiert-kater-felix-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Kater Felix und Andere Cartoon-Klassiker
+181 | 28m | daffy-duck-unicorn-communications | Daffy Duck (Unicorn Communications, 1989)
 [SERIES] 179 | 6m | videoplayback-1_20260919_1215 | Opening to The Bugs Bunny/Road Runner Movie 1998 VHS
-[SERIES] 178 | 8m | videoplayback_20260923_1240 | Opening to Tweety's High Flying Adventure 2000 VHS
-173 | 30m | cartoon-favorites-daffy-duck-1987 | Cartoon Favorites: Daffy Duck (Trans-Atlantic Video, 1987)
-173 | 1h08 | ghost-light_202602 | Doctor Who: Ghost Light WHA Airing
-172 | 34m | VaultingEpisode16 | Vaulting - The Earth Day Special
-[SERIES] 171 | 29m | cartoons-r-fun-hvs-113-porky-pig-porkys-garden | Cartoons R Fun: Porky Pig - Porky’s Garden (1989, Full VHS)
+178 | 1h08 | ghost-light_202602 | Doctor Who: Ghost Light WHA Airing
+177 | 30m | cartoon-favorites-daffy-duck-1987 | Cartoon Favorites: Daffy Duck (Trans-Atlantic Video, 1987)
+176 | 34m | VaultingEpisode16 | Vaulting - The Earth Day Special
+[SERIES] 173 | 29m | cartoons-r-fun-hvs-113-porky-pig-porkys-garden | Cartoons R Fun: Porky Pig - Porky’s Garden (1989, Full VHS)
+[SERIES] 173 | 8m | videoplayback_20260923_1240 | Opening to Tweety's High Flying Adventure 2000 VHS
+[SERIES] 171 | 6m | daffys-in-trouble-vhs-fan-mux | Daffy's Inn Trouble (1961) - 4:3 Full-Frame [English Audio Mux / Fan Restoration]
 171 | 1h30 | remembrance-of-the-daleks_202602 | Doctor Who: Remembrance Of The Daleks WHA Airing
 171 | 1h30 | the-curse-of-fenric_202602 | Doctor Who: The Curse Of Fenric WHA Airing
-[SERIES] 169 | 6m | daffys-in-trouble-vhs-fan-mux | Daffy's Inn Trouble (1961) - 4:3 Full-Frame [English Audio Mux / Fan Restoration]
+[SERIES] 170 | 29m | cartoons-r-fun-hvs-104-porky-pig-pastry-pirates | Cartoons R Fun: Porky Pig - Pastry Pirates (1989, Full VHS)
+169 | 25m | cartoon-favorites-porky-pig-2 | Cartoon Favorites: Porky Pig (Trans-Atlantic Video, 1990)
 168 | 1h29 | time-and-the-rani_202602 | Doctor Who: Time And The Rani WHA Airing
-167 | 25m | cartoon-favorites-porky-pig-2 | Cartoon Favorites: Porky Pig (Trans-Atlantic Video, 1990)
-[SERIES] 166 | 29m | cartoons-r-fun-hvs-104-porky-pig-pastry-pirates | Cartoons R Fun: Porky Pig - Pastry Pirates (1989, Full VHS)
-162 | 29m | c.v.n.-prasentiert-mutt-jeff-in-westwarts-huah-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Mutt & Jeff in Westwarts Huah und Andere Cartoon-Klassiker
+167 | 29m | c.v.n.-prasentiert-mutt-jeff-in-westwarts-huah-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Mutt & Jeff in Westwarts Huah und Andere Cartoon-Klassiker
+164 | 1h29 | battlefield_202602 | Doctor Who: Battlefield WHA Airing
 162 | 40m | tape-6-ghostbusters-lupusville | Tape 6 - Ghostbusters Lupusville
-160 | 1h29 | battlefield_202602 | Doctor Who: Battlefield WHA Airing
-[SERIES] 157 | 43m | videoplayback-1_20261022 | Happy Birthday, Bugs - 50 Looney Years (1990 VHS)
-[LONG] 156 | 4h41 | 12-2-90-wha-pledge-drive | 12/2/90 WHA Doctor Who Pledge Drive
+[LONG] 160 | 4h41 | 12-2-90-wha-pledge-drive | 12/2/90 WHA Doctor Who Pledge Drive
+[SERIES] 159 | 1h20 | daffy-duck-the-movie-1990-vhs_202304 | Daffy Duck: The Movie (1990 VHS)
+156 | 28m | c.v.n.-prasentiert-der-kleine-junge-blue-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Der Kleine Junge Blue und Andere Cartoon-Klassiker
 156 | 7m | young-and-healthy-1933-qtv | Young and Healthy (1933)
-[SERIES] 155 | 1h20 | daffy-duck-the-movie-1990-vhs_202304 | Daffy Duck: The Movie (1990 VHS)
-154 | 28m | c.v.n.-prasentiert-der-kleine-junge-blue-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Der Kleine Junge Blue und Andere Cartoon-Klassiker
 [SERIES] 152 | 4m | videoplayback_20260919_1303 | Opening to Space Jam 1997 VHS
 149 | 1h08 | silver-nemesis_202602 | Doctor Who: SIlver Nemesis WHA Airing
 149 | 2h19 | the-happiness-patrol_202602 | Doctor Who: The Happiness Patrol WHA Airings
+[SERIES] 149 | 43m | videoplayback-1_20261022 | Happy Birthday, Bugs - 50 Looney Years (1990 VHS)
 147 | 1h29 | paradise-towers_202602 | Doctor Who: Paradise Towers WHA Airing
-143 | 28m | cartoon-favorites-porky-pig-1 | Cartoon Favorites: Porky Pig (Trans-Atlantic Video, 1988)
+144 | 28m | cartoon-favorites-porky-pig-1 | Cartoon Favorites: Porky Pig (Trans-Atlantic Video, 1988)
 [SERIES,LONG] 142 | 4h37 | woody-and-friends-vol-1 | Children's Cartoon Favorites: Woody Woodpecker and Friends (2003 DVD)
 140 | 7m | looney-toons-1952x-23-rabbit-seasoning | Looney Toons 1952x 23 Rabbit Seasoning
 140 | 20m | superstars-of-action-sylvester-stallone | Superstars of Action - Sylvester Stallone (1993)
+138 | 28m | c.v.n.-prasentiert-der-gestiefelte-kater-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Der Gestiefelte Kater und Andere Cartoon-Klassiker
 138 | 1h29 | the-greatest-show-in-the-galaxy_202602 | Doctor Who: The Greatest Show In The Galaxy WHA Airing
-136 | 28m | c.v.n.-prasentiert-der-gestiefelte-kater-und-andere-cartoon-klassiker | C.V.N. Präsentiert - Der Gestiefelte Kater und Andere Cartoon-Klassiker
-[SERIES] 133 | 9m | full-vhs-warner-bros.-cartoons-golden-jubilee-24-karat-collection-dealer-preview | Full VHS Warner Bros. Cartoons Golden Jubilee 24 Karat Collection Dealer Preview Tape (198
+[SERIES] 137 | 9m | full-vhs-warner-bros.-cartoons-golden-jubilee-24-karat-collection-dealer-preview | Full VHS Warner Bros. Cartoons Golden Jubilee 24 Karat Collection Dealer Preview Tape (198
 132 | 33m | porky-pig-et-ses-amis-1990-vhs | Porky Pig Et Ses Amis (Porky Pig and Friends) (1990 French Canadian VHS)
 132 | 30m | tweety-and-friends-1993-vhs | Tweety And Friends (1993 Goodtimes/Kids Klassics VHS)
 131 | 56m | stardust-fantastimondo-daffy-duck-1988 | Daffy Duck [Stardust Fantastimondo] (1988)
-[SERIES] 130 | 5m | videoplayback_20260921_1124 | Opening to Bugs Bunny's 1001 Rabbit Tales 2001 VHS
-128 | 1h01 | cvtmha_000100 | Tura Time: Public Education GATE Program
+129 | 1h03 | bugs-bunny-french-public-domain-vhs | Bugs Bunny French Public Domain VHS (SECAM)
+129 | 1h01 | cvtmha_000100 | Tura Time: Public Education GATE Program
+[SERIES] 127 | 5m | videoplayback_20260921_1124 | Opening to Bugs Bunny's 1001 Rabbit Tales 2001 VHS
 126 | 14m | nick-ali-baba-bunny_202502 | looney tunes on nickeodeon
-125 | 1h03 | bugs-bunny-french-public-domain-vhs | Bugs Bunny French Public Domain VHS (SECAM)
 125 | 6m | looney-tunes-the-witchs-cat-1948 | Looney Tunes The Witch's Cat ( 1948)
+121 | 2h13 | espectaculo_bugs_bunny | Espéctaculo Bugs Bunny
+119 | 1h07 | dragonfire_202602 | Doctor Who: Dragonfire WHA Airing
 119 | 1h23 | ricky-1-heart-to-win-1986-vhs-film-deutsch | Ricky 1 Heart To Win 1986 VHS Film Deutsch
 119 | 1h27 | tweetys-high-flying-adventure-boomerang-broadcast-from-2026 | Tweety's High Flying Adventure Boomerang Broadcast From 2026
 118 | 18m | templo-dos-jogos-031 | Templo dos Jogos - 031
-116 | 1h07 | dragonfire_202602 | Doctor Who: Dragonfire WHA Airing
-115 | 2h13 | espectaculo_bugs_bunny | Espéctaculo Bugs Bunny
-110 | 30m | cartoon-favorites-bugs-bunny | Cartoon Favorites: Bugs Bunny (Trans-Atlantic Video, 1991)
+113 | 30m | cartoon-favorites-bugs-bunny | Cartoon Favorites: Bugs Bunny (Trans-Atlantic Video, 1991)
 109 | 7m | looney-toons-1944x-25-the-old-grey-hare | Looney Toons 1944x 25 The Old Grey Hare
 109 | 6m | youtube-c4WCP8zk3Ko | Cartoon All Stars VS Drugs | Desk of DEATH BATTLE
-103 | 1h07 | delta-and-the-bannermen_202602 | Doctor Who: Delta And The Bannermen WHA Airing
+105 | 1h07 | delta-and-the-bannermen_202602 | Doctor Who: Delta And The Bannermen WHA Airing
 101 | 1h04 | rsa-The_changing_face_of_21st_century_education_and_learning_I_RSA_REPLAY | The changing face of 21st century education and learning I RSA REPLAY
 101 | 10m | youtube-q1CiU4ewivI | WFLD Channel 32 - Scared Straight! Chicago Reacts (Part 3, 1979)
 99 | 7m | troca-de-bebes-dublavideo-vhs-1946 | Troca De Bebês (Dublavídeo)
 [SERIES] 94 | 47m | dvd-bugs-bunny-barrel-of-fun-vhs-1991 | (DVD) Bugs Bunny - Barrel of Fun VHS (1991)
-[SERIES,LONG] 91 | 21h59 | DoctorWhoClassicRestored | Doctor Who - Classic (1963-1996) 1080p Restored
-86 | 29m | chalak-khargosh | Chalak Khargosh – Pakistani Punjabi Dub of Bugs Bunny Cartoon
-[LONG] 80 | 3h00 | lt-sunset-productions-complete-collection_20261111 | Looney Tunes and Merrie Melodies - Sunset Productions and Guild Films - Shorts (1930-1943)
-[SERIES] 78 | 6m | videoplayback-4_20261019 | Opening to The Looney, Looney, Looney Bugs Bunny Movie 1999 VHS
+90 | 29m | chalak-khargosh | Chalak Khargosh – Pakistani Punjabi Dub of Bugs Bunny Cartoon
+81 | 1h30 | doctor-who-the-movie_202611 | Doctor Who: The Movie
+75 | 1h15 | daffy-duckin-hayali-adasi | Daffy Duck'ın Hayali Adası Filmi - Türkçe Dublaj
 75 | 30m | mmivhs103 | Bugs Bunny VHS tape (MMI VHS 103, Hollywood Classics, Dutch)
-74 | 1h15 | daffy-duckin-hayali-adasi | Daffy Duck'ın Hayali Adası Filmi - Türkçe Dublaj
+72 | 36m | 1939-puppies | The Two Curious Puppies Saga
 70 | 8m | looney-toons-1946x-10-hair-raising-hare | Looney Toons 1946x 10 Hair Raising Hare
-68 | 36m | 1939-puppies | The Two Curious Puppies Saga
+[SERIES] 69 | 6m | videoplayback-4_20261019 | Opening to The Looney, Looney, Looney Bugs Bunny Movie 1999 VHS
 65 | 8m | merrie-melodies-the-cat-came-bac-watermarked-ntsc | Merrie Melodies - The Cat Came Back (VHS)
 64 | 29m | svdaffyenvrienden | Daffy Duck en vrienden (Slam Video 1008) VHS
-60 | 1h30 | doctor-who-the-movie_202611 | Doctor Who: The Movie
 55 | 6m | looney-toons-1965x-10-corn-on-the-cop | Looney Toons 1965x 10 Corn On The Cop
 54 | 6m | looney-toons-1964x-13-road-to-andalay. | Looney Toons 1964x 13 Road To Andalay.
 [SERIES] 51 | 4m | youtube-26IXxAUjRW4 | Opening to A Pizza Tweety Pie EXTREMLEY RARE 2018 DVD
 49 | 7m | 2026-01-22-20-41-07 | Sylvester - 1951x03 Canned Feud
-44 | 32m | 4-kids-kartoons-vhs-copy | 4 Kids Kartoons Cartoons VHS Copy
+[SERIES,LONG] 47 | 6h49 | dvd-transfer-246 | DVD Transfer 246 (Miscellaneous September-October 1990 Recordings)
+45 | 26m | 08-21-1987-KCBS-How-Bugs-Bunny-Won-the-West-dub-SOC | 08.21.1987 KCBS How Bugs Bunny Won The West (dub) SOC
+45 | 32m | 4-kids-kartoons-vhs-copy | 4 Kids Kartoons Cartoons VHS Copy
 44 | 5m | kids-wb-battle-for-the-badge | Kids Wb Battle For The Badge
-[SERIES,LONG] 41 | 6h49 | dvd-transfer-246 | DVD Transfer 246 (Miscellaneous September-October 1990 Recordings)
-40 | 11m | beddybyes-baby-tweety-on-cbeebies | Beddybyes - Baby Tweety: CBeebies Bedtime Broadcast
-37 | 21m | bugs-bunny-waikiki-wabbit-case-of-the-missing-hare-presto-chango-trans-atlantic-video-inc.-1986 | Bugs Bunny [VHS]
+41 | 11m | beddybyes-baby-tweety-on-cbeebies | Beddybyes - Baby Tweety: CBeebies Bedtime Broadcast
+40 | 21m | bugs-bunny-waikiki-wabbit-case-of-the-missing-hare-presto-chango-trans-atlantic-video-inc.-1986 | Bugs Bunny [VHS]
 33 | 47m | el-mundo-de-los-osos-con-bugs-bunny | El Mundo De Los Osos Con Bugs Bunny
-27 | 26m | 08-21-1987-KCBS-How-Bugs-Bunny-Won-the-West-dub-SOC | 08.21.1987 KCBS How Bugs Bunny Won The West (dub) SOC
-27 | 11m | beddybyes-baby-tweety-cbeebies-bedtime | Beddybyes - Baby Tweety: CBeebies Bedtime Weekend Broadcast
+28 | 11m | beddybyes-baby-tweety-cbeebies-bedtime | Beddybyes - Baby Tweety: CBeebies Bedtime Weekend Broadcast
 27 | 47m | el-mundo-de-los-elefantes-con-bugs-bunny | El Mundo De Los Elefantes Con Bugs Bunny

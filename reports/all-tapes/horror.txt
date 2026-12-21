@@ -1,391 +1,390 @@
-# Ch 32 Horror Movies (horror): 389 tapes
+# Ch 32 Horror Movies (horror): 388 tapes
 # [flags] views | length | archive id | title
-171884 | 1h45 | young.-frankenstein.-1974.1080p.-brrip.x-264.-yify-62553139-alq-13 | Young. Frankenstein 1974
-167732 | 3h03 | Nosferatu1922 | Nosferatu (1922)
-163268 | 1h42 | american.-psycho.-2000 | American. Psycho. 2000
-162397 | 1h53 | b-1-t-00_202404 | 28 Days Later (2002)
-146793 | 1h11 | Dracula1931 | Dracula 1931
-125476 | 1h41 | vampire-hunter-d-bloodlust_202106 | Vampire Hunter D: Bloodlust 2000 R 1h 43min
-123958 | 1h31 | Nosferatu1922_58 | Nosferatu (1922)
-100109 | 22h10 | anime-stuff-three_202111 | Anime Stuff Three
-99427 | 1h29 | the.-fog.-1980.720p.-blu-ray.x-264.-yify | The. Fog 1980-John Carpenter
-90118 | 1h38 | ROCKY-HORROR | ROCKY HORROR PICTURE SHOW 1975
-82126 | 2h07 | dracula-1992 | Dracula 1992
-81091 | 1h45 | frankenstein-yunior-young-frankenstein-1974 | Frankenstein Yunior - Young Frankenstein (1974)
-81065 | 2h02 | full-spectrum-horror-salo-120-days-of-sodom-480p | Full Spectrum Horror: Salo: 120 Days of Sodom
-78766 | 30h18 | anime-stuff-two_20210613 | Anime Stuff Two
-71082 | 50m | Maniac1934 | Maniac
-70704 | 1h21 | Monstroid | Monstroid
-70509 | 7h30 | TheHandsOfOrlac1924 | The Hands of Orlac (1924)
-70469 | 1h29 | angelOnMyShoulder | Angel on My Shoulder
-70317 | 1h35 | TheDrillerKiller | The Driller Killer - 96 Minute Uncut Version
-69912 | 1h26 | Vengence_of_the_Zombies | Vengence of the Zombies
-69283 | 1h33 | the.-wicker.-man.-1973 | The Wicker Man (1973)
-68825 | 1h07 | the_woman_in_green_1945 | The Woman in Green
-68417 | 1h04 | ManwithTwoLives | Man with Two Lives
-67832 | 1h24 | SatansHarvest | Satan's Harvest
-67503 | 1h22 | ManInTheAtticwithSpanishSubtitles | Man In The Attic (with spanish subtitles)
-67334 | 1h10 | frankenstein-1931-english | Frankenstein ( 1931) English FULL HD
-67139 | 2h48 | ShockerInternetDriveIn-Week14cormanCreatureFeature | Shocker Internet Drive In - Week 14: "Corman Creature Feature"
-66778 | 1h18 | SlashedDreams_658 | Slashed Dreams
-66609 | 1h21 | Dracula19581080pUSABluRayAVCDTSHDMA2.0 | Dracula 1958 1080p USA Blu Ray AVC DTS HD MA 2.0
-65851 | 1h08 | ManosTheHandsofFate | Manos: The Hands of Fate
-65721 | 1h11 | bride-of-frankenstein-1935-restored-movie-720p-hd | Bride of Frankenstein (restored) (1935, expressionist cinema, imdb score: 7.8)
-64091 | 1h22 | AbbottCostelloMeetFrankenstein | ABBOTT & COSTELLO MEET FRANKENSTEIN
-63143 | 1h02 | monster_maker_ipod | Monster Maker, The
-62500 | 1h09 | the-wolf-man-1941_202106 | The Wolf Man - 1941
+172564 | 1h45 | young.-frankenstein.-1974.1080p.-brrip.x-264.-yify-62553139-alq-13 | Young. Frankenstein 1974
+168754 | 3h03 | Nosferatu1922 | Nosferatu (1922)
+163604 | 1h42 | american.-psycho.-2000 | American. Psycho. 2000
+162472 | 1h53 | b-1-t-00_202404 | 28 Days Later (2002)
+146920 | 1h11 | Dracula1931 | Dracula 1931
+125948 | 1h41 | vampire-hunter-d-bloodlust_202106 | Vampire Hunter D: Bloodlust 2000 R 1h 43min
+124175 | 1h31 | Nosferatu1922_58 | Nosferatu (1922)
+100577 | 22h10 | anime-stuff-three_202111 | Anime Stuff Three
+99840 | 1h29 | the.-fog.-1980.720p.-blu-ray.x-264.-yify | The. Fog 1980-John Carpenter
+91092 | 1h38 | ROCKY-HORROR | ROCKY HORROR PICTURE SHOW 1975
+82390 | 2h02 | full-spectrum-horror-salo-120-days-of-sodom-480p | Full Spectrum Horror: Salo: 120 Days of Sodom
+82185 | 2h07 | dracula-1992 | Dracula 1992
+81171 | 1h45 | frankenstein-yunior-young-frankenstein-1974 | Frankenstein Yunior - Young Frankenstein (1974)
+79090 | 30h18 | anime-stuff-two_20210613 | Anime Stuff Two
+72248 | 1h21 | Monstroid | Monstroid
+71187 | 50m | Maniac1934 | Maniac
+70537 | 1h26 | Vengence_of_the_Zombies | Vengence of the Zombies
+70535 | 1h29 | angelOnMyShoulder | Angel on My Shoulder
+70523 | 1h07 | the_woman_in_green_1945 | The Woman in Green
+70466 | 1h35 | TheDrillerKiller | The Driller Killer - 96 Minute Uncut Version
+70227 | 1h33 | the.-wicker.-man.-1973 | The Wicker Man (1973)
+68567 | 1h04 | ManwithTwoLives | Man with Two Lives
+67931 | 1h24 | SatansHarvest | Satan's Harvest
+67865 | 1h10 | frankenstein-1931-english | Frankenstein ( 1931) English FULL HD
+67598 | 1h22 | ManInTheAtticwithSpanishSubtitles | Man In The Attic (with spanish subtitles)
+67272 | 2h48 | ShockerInternetDriveIn-Week14cormanCreatureFeature | Shocker Internet Drive In - Week 14: "Corman Creature Feature"
+67208 | 1h11 | bride-of-frankenstein-1935-restored-movie-720p-hd | Bride of Frankenstein (restored) (1935, expressionist cinema, imdb score: 7.8)
+66910 | 1h18 | SlashedDreams_658 | Slashed Dreams
+66727 | 1h21 | Dracula19581080pUSABluRayAVCDTSHDMA2.0 | Dracula 1958 1080p USA Blu Ray AVC DTS HD MA 2.0
+66145 | 1h08 | ManosTheHandsofFate | Manos: The Hands of Fate
+64935 | 1h02 | monster_maker_ipod | Monster Maker, The
+64108 | 1h22 | AbbottCostelloMeetFrankenstein | ABBOTT & COSTELLO MEET FRANKENSTEIN
+62789 | 1h09 | the-wolf-man-1941_202106 | The Wolf Man - 1941
+62649 | 3h24 | Devil_Bat_movie | The Devil Bat
 62446 | 1h15 | one_body_too_many_ipod | One Body Too Many
-62277 | 3h24 | Devil_Bat_movie | The Devil Bat
-60284 | 2h33 | ova-1986-1990 | Violence Jack ALL OVA'S 1986-1990
-60216 | 1h33 | my.-bloody.-valentine.-1981.-dc.-remastered.-1080p.-blu-ray.x-265-rarbg | My Bloody Valentine(1981)DC REMASTERED
-59924 | 1h11 | BeastFromHauntedCave | Beast from Haunted Cave
-59858 | 1h35 | one-cut-of-the-dead | One Cut Of The Dead (english subs)
-59439 | 1h14 | dra-cula.-eng.-mp-4. | DRÁCULA. 1931. HD.
-59401 | 1h05 | InvisibleGhost1941 | Invisible Ghost (1941)
+60695 | 2h33 | ova-1986-1990 | Violence Jack ALL OVA'S 1986-1990
+60479 | 1h14 | dra-cula.-eng.-mp-4. | DRÁCULA. 1931. HD.
+60455 | 1h11 | BeastFromHauntedCave | Beast from Haunted Cave
+60441 | 1h33 | my.-bloody.-valentine.-1981.-dc.-remastered.-1080p.-blu-ray.x-265-rarbg | My Bloody Valentine(1981)DC REMASTERED
+59980 | 1h35 | one-cut-of-the-dead | One Cut Of The Dead (english subs)
+59540 | 1h05 | InvisibleGhost1941 | Invisible Ghost (1941)
 58289 | 1h02 | the_ape | Ape, The
 58052 | 1h35 | night_of_the_living_dead_ipod | Night of the Living Dead iPod and Flash video versions
-57117 | 1h09 | TheDevilsHand1962 | The Devil's Hand (1962)
-56924 | 3h10 | ShockerInternetDriveIn-Week50moonMenMarathon | Shocker Internet Drive In - Week 50: "Moon Men" Marathon
-56569 | 1h09 | frankenstein-1931-colorized | Frankenstein 1931 colorized (Colin Clive, Boris Karloff)
-56493 | 1h59 | halloween.ii.2009.1080p.brrip.x264.yify | Halloween II (2009)
-56297 | 1h27 | PurpleDeathFromOuterSpace | Purple Death From Outer Space
+57207 | 1h09 | TheDevilsHand1962 | The Devil's Hand (1962)
+57058 | 3h10 | ShockerInternetDriveIn-Week50moonMenMarathon | Shocker Internet Drive In - Week 50: "Moon Men" Marathon
+56836 | 1h09 | frankenstein-1931-colorized | Frankenstein 1931 colorized (Colin Clive, Boris Karloff)
+56557 | 1h59 | halloween.ii.2009.1080p.brrip.x264.yify | Halloween II (2009)
+56381 | 1h27 | PurpleDeathFromOuterSpace | Purple Death From Outer Space
 56129 | 59m | monster_walks | Monster Walks, The
-55962 | 1h36 | NightOfTheLivingDeadwithSpanishSubtitles_595 | Night Of The Living Dead (with spanish subtitles)
-55403 | 1h32 | TheDrillerKillerwithSpanishSubtitles | The Driller Killer (with spanish subtitles)
-55337 | 1h05 | TheDrumsofJeopardy | The Drums of Jeopardy
-55025 | 2h34 | Stalker_20161028 | Andrei Tarkovsky: "Stalker"
-54262 | 3h02 | The_Vampire_Bat_1933 | The Vampire Bat
-54216 | 1h25 | GhostsOfHanleyHouse | Ghosts of Hanley House
-54156 | 52m | TheHypnoticEyeEpisode4 | The Hypnotic Eye Episode 4
-53810 | 53m | CountrockulasTheaterForTheInsaneHalloweenEpisode9 | Countrockula's Theater for the Insane! Halloween Episode 9
-53704 | 1h30 | SnakePeople | Snake People
-53111 | 53m | Beast_of_Yucca_Flats_movie | Beast of Yucca Flats
-53006 | 1h30 | thehowling1981_202002 | The Howling ( 1981)
-52683 | 1h27 | DevilTimesFive_977 | Devil Times Five
-52566 | 2h44 | bloody_pit_of_horror_ipod | Bloody Pit of Horror
-52488 | 1h29 | VampirosLesbosKrs947XaZoo | Vampiros Lesbos Krs 947 Xa Zoo
-51844 | 59m | TheHypnoticEyeEpisode9 | The Hypnotic Eye episode 9
-51259 | 1h28 | CurseOfBigfoot_MPEG | Curse Of Bigfoot
-50848 | 1h30 | EncounterWithTheUnknown | Encounter With The Unknown
-50780 | 1h03 | RingofTerror | Ring of Terror
-50754 | 5h56 | VampireStories | Vampire Stories
-50713 | 2h35 | stalker-tarkovksy-1979 | Stalker Tarkovksy 1979
+56081 | 3h02 | The_Vampire_Bat_1933 | The Vampire Bat
+56055 | 1h25 | GhostsOfHanleyHouse | Ghosts of Hanley House
+55980 | 1h36 | NightOfTheLivingDeadwithSpanishSubtitles_595 | Night Of The Living Dead (with spanish subtitles)
+55491 | 1h05 | TheDrumsofJeopardy | The Drums of Jeopardy
+55411 | 1h32 | TheDrillerKillerwithSpanishSubtitles | The Driller Killer (with spanish subtitles)
+55280 | 53m | Beast_of_Yucca_Flats_movie | Beast of Yucca Flats
+55044 | 2h34 | Stalker_20161028 | Andrei Tarkovsky: "Stalker"
+54891 | 1h27 | DevilTimesFive_977 | Devil Times Five
+54202 | 52m | TheHypnoticEyeEpisode4 | The Hypnotic Eye Episode 4
+53831 | 53m | CountrockulasTheaterForTheInsaneHalloweenEpisode9 | Countrockula's Theater for the Insane! Halloween Episode 9
+53779 | 1h30 | SnakePeople | Snake People
+53409 | 59m | TheHypnoticEyeEpisode9 | The Hypnotic Eye episode 9
+53037 | 1h30 | thehowling1981_202002 | The Howling ( 1981)
+52654 | 2h44 | bloody_pit_of_horror_ipod | Bloody Pit of Horror
+52562 | 1h29 | VampirosLesbosKrs947XaZoo | Vampiros Lesbos Krs 947 Xa Zoo
+51918 | 5h56 | VampireStories | Vampire Stories
+51382 | 1h28 | CurseOfBigfoot_MPEG | Curse Of Bigfoot
+51381 | 1h03 | CurseOfTheAztecMummylaMaldicionDeLaMomiaAzteca1957-English | Curse of the Aztec Mummy (La Maldicion De La Momia Azteca) 1957 - English
+50985 | 2h35 | stalker-tarkovksy-1979 | Stalker Tarkovksy 1979
+50980 | 1h30 | EncounterWithTheUnknown | Encounter With The Unknown
+50843 | 1h03 | RingofTerror | Ring of Terror
 50669 | 57m | new-video_20230625 | Episode 79 | Lolita (1962 & 1997) [video version]
-50025 | 54m | DementiaDaughterOfHorror1955 | Dementia / Daughter of Horror (1955)
-49897 | 2h45 | violence-jack-all-ovas | VIOLENCE JACK ALL OVAs(1986-1990) WIDESCREEN
-49767 | 1h33 | dom-6669newnosferatu | Silent Horror Film: Nosferatu
-49630 | 1h02 | TheInvisibleGhost | Invisible Ghost
-49258 | 1h33 | TheRevengeOfDr.X | The Revenge Of Dr. X
-49238 | 58m | TheHypnoticEyeEpisode5 | The Hypnotic Eye episode 5
-49088 | 50m | CountrockulasTheaterForTheInsaneEpisode5 | Countrockula's Theater for the Insane episode 5
+50237 | 2h45 | violence-jack-all-ovas | VIOLENCE JACK ALL OVAs(1986-1990) WIDESCREEN
+50188 | 54m | DementiaDaughterOfHorror1955 | Dementia / Daughter of Horror (1955)
+49995 | 58m | TheHypnoticEyeEpisode5 | The Hypnotic Eye episode 5
+49810 | 1h02 | TheInvisibleGhost | Invisible Ghost
+49801 | 1h33 | dom-6669newnosferatu | Silent Horror Film: Nosferatu
+49792 | 50m | CountrockulasTheaterForTheInsaneEpisode5 | Countrockula's Theater for the Insane episode 5
+49330 | 1h33 | TheRevengeOfDr.X | The Revenge Of Dr. X
+48729 | 54m | JohnParkersDaughterOfHorror1955 | John Parker's DAUGHTER OF HORROR (1955)
+48502 | 2h58 | ShockerInternetDriveIn-Week17maniacMayhem_175 | Shocker Internet Drive In - Week 17: "Maniac Mayhem"
 48490 | 50m | mysterious_mr_wong | Mysterious Mr. Wong, The
-48414 | 2h58 | ShockerInternetDriveIn-Week17maniacMayhem_175 | Shocker Internet Drive In - Week 17: "Maniac Mayhem"
-48072 | 59m | VODO268ZombiePix | Zombie Pix / VODO / 268
-47758 | 52m | CountrockulasTheaterForTheInsaneShow8 | Countrockula's Theater for the Insane! show #8
-47734 | 1h32 | sisters.-1972.720p.-blu-ray.x-264-838479055489 | Sisters (1972)
-47558 | 54m | JohnParkersDaughterOfHorror1955 | John Parker's DAUGHTER OF HORROR (1955)
-47503 | 1h03 | CurseOfTheAztecMummylaMaldicionDeLaMomiaAzteca1957-English | Curse of the Aztec Mummy (La Maldicion De La Momia Azteca) 1957 - English
-46977 | 1h30 | DestroyAllMonstersRedMenace | Destroy All Monsters (AIP version - HD reconstruction)
-46950 | 1h31 | the-house-on-the-edge-of-the-park-1980 | The House On The Edge Of The Park( 1980)
-45640 | 1h18 | KeepMyGraveOpen_1976 | Keep My Grave Open
-45148 | 3h32 | ferb-i-know-what-were-gonna-do-today. | The Phineas and Ferb Collection.
+48076 | 59m | VODO268ZombiePix | Zombie Pix / VODO / 268
+47781 | 52m | CountrockulasTheaterForTheInsaneShow8 | Countrockula's Theater for the Insane! show #8
+47426 | 1h30 | DestroyAllMonstersRedMenace | Destroy All Monsters (AIP version - HD reconstruction)
+47300 | 1h31 | the-house-on-the-edge-of-the-park-1980 | The House On The Edge Of The Park( 1980)
+45838 | 3h32 | ferb-i-know-what-were-gonna-do-today. | The Phineas and Ferb Collection.
+45782 | 1h18 | KeepMyGraveOpen_1976 | Keep My Grave Open
+45175 | 1h32 | sisters.-1972.720p.-blu-ray.x-264-838479055489 | Sisters (1972)
 45031 | 1h42 | videoplayback_20180203_1534 | The Mountain of the Cannibal God
-44147 | 1h11 | WhitePongo | White Pongo
-43917 | 1h27 | SistersofDeath | Sisters of Death
-43033 | 56m | curious-george-a-halloween-boo-fest-2013-universal-dvd-video | Curious George: A Halloween Boo Fest (DVD)
-42773 | 1h15 | TheHumanMonster720p1939 | The Human Monster
-42689 | 1h23 | The_Cat_and_the_Canary | The Cat and the Canary
-42543 | 1h20 | jess-franco-5557 | Jess Franco 5557
-41616 | 52m | TheCastleOfDoom1934 | THE CASTLE OF DOOM (1934)
-41576 | 1h10 | The_Devils_Messenger | The Devil´s Messenger
-41222 | 1h01 | HouseOfMystery1934 | House Of Mystery 1934
-40736 | 1h44 | NIGHTMARECASTLEUNCUT | "NIGHTMARE CASTLE" uncut
-40305 | 1h33 | nosferatu_201508 | Nosferatu
-40133 | 1h01 | LeptiricatheShe-butterflyyugoslaviaHorrorFilmEnglishSubtitles1973 | Leptirica (The She-Butterfly) (Yugoslavia Horror Film English Subtitles)
-39911 | 3h03 | salems-lot-1979_202411 | Salems Lot 1979
-39906 | 1h08 | DraculasDaughter1936 | Dracula's Daughter (1936)
-39676 | 1h25 | SilentNightBloodyNight_753 | Silent Night, Bloody Night
-38909 | 1h27 | the-return-of-the-living-dead-vhs-rip.-original-theatrical-audio | The Return Of The Living Dead (VHS Original Theatrical Audio)
-38615 | 1h32 | LE_ORME | LE ORME
-38236 | 1h31 | tender-flesh-carne-fresca-1997-monique-parent-amber-newman-lina-romay-aldo-sambr | Tender Flesh, Carne Fresca 1997 Monique Parent, Amber Newman, Lina Romay, Aldo Sambrell, A
-37952 | 1h30 | halloween-1978-full-movie | Halloween (1978) Full Movie
-37809 | 1h23 | AssignmentTerrorakaDraculaVs.Frankenstein-PaulNaschy | Dracula vs. Frankenstein (aka Assignment: Terror ) - Widescreen
-37766 | 37h30 | filmography-alfred-hitchcock | Filmography: Alfred Hitchcock
-37726 | 1h20 | SantaClausConquerstheMartians1964 | Santa Claus Conquers the Martians
-37710 | 1h09 | wolf-man-1941 | The Wolf Man 1941 colorized (Lon Chaney Jr)
-37609 | 1h35 | TheGhost720p | The Ghost
-36938 | 1h44 | pagkasuklam | Repulsion
-36795 | 1h13 | ATOMAGESPIDERISLAND | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: ATOM AGE VAMPIRE & HORRORS OF SPIDER ISLAND
-36673 | 5h01 | 1984.10.31_MTV_Halloween_Special_5_Hours_with_Guest_VJ_Elvira_October_31st_1984 | MTV: Halloween Special: 5 Hours with Guest VJ Elvira (October 31st, 1984)
-36572 | 16h22 | 6.-nostalghia | Andrei Tarkovsky: The Complete Filmography
-36203 | 1h33 | TheDemon_201609 | The Demon
-36202 | 1h10 | house-of-frankenstein-1944_202106 | House Of Frankenstein 1944
-36086 | 1h26 | AdultVintage-VenusInFurs-1969 | Adult Vintage - Venus In Furs - 1969 - Full Movie
-36043 | 1h13 | BloodThirst1971 | BLOOD THIRST
-35626 | 2h21 | TheDeathKiss | The Death Kiss
-35135 | 1h13 | frankenstein-meets-the-wolf-man-1943_202106 | Frankenstein Meets the Wolf Man - 1943
-34855 | 1h34 | flesh.for.-frankenstein.-1973.720p.-blu-ray.x-264.-yify | Flesh.for. Frankenstein. 1973.MOVIE
-34442 | 1h24 | EternalEvil | Eternal Evil
-34412 | 1h10 | frankenstein.1931.1080p.bluray.h264.aacrarbg | Frankenstein. 1931.1080p. Blu Ray. H 264. AAC RARBG
-34111 | 1h33 | PschotronicCinema1-FrankensteinsCastleOfFreaks | Psychotronic Cinema # 1 - Frankenstein's Castle of Freaks
-33859 | 1h19 | 20231119-105824 | 20231119 105824
-33533 | 1h38 | carrie-1976_202409 | Carrie 1976
-33405 | 1h35 | night-of-the-living-dead-1968-english | Night Of The Living Dead ( 1968) English FULL HD
-33292 | 1h18 | the-deadly-mantis | The Deadly Mantis
-33227 | 1h02 | TheScreamingSkull_105 | The Screaming Skull
-32113 | 1h13 | AnatomyofaPsycho | Anatomy of a Psycho
-32107 | 1h25 | Hand_Of_A_Stranger.avi | Hands Of A Stranger
-31781 | 1h26 | ChildrenShouldntPlayWithDeadThings_201501 | Children Shouldn't Play With Dead Things
-31677 | 1h23 | werewolf_in_a_girls_dormitory_ipod | Werewolf in a Girls' Dormitory iPod version
+44701 | 1h44 | NIGHTMARECASTLEUNCUT | "NIGHTMARE CASTLE" uncut
+44583 | 3h03 | salems-lot-1979_202411 | Salems Lot 1979
+44277 | 1h11 | WhitePongo | White Pongo
+43977 | 1h27 | SistersofDeath | Sisters of Death
+43959 | 1h10 | The_Devils_Messenger | The Devil´s Messenger
+43327 | 56m | curious-george-a-halloween-boo-fest-2013-universal-dvd-video | Curious George: A Halloween Boo Fest (DVD)
+43000 | 1h23 | The_Cat_and_the_Canary | The Cat and the Canary
+42831 | 1h15 | TheHumanMonster720p1939 | The Human Monster
+42640 | 1h20 | jess-franco-5557 | Jess Franco 5557
+41697 | 52m | TheCastleOfDoom1934 | THE CASTLE OF DOOM (1934)
+41304 | 1h01 | HouseOfMystery1934 | House Of Mystery 1934
+40187 | 1h01 | LeptiricatheShe-butterflyyugoslaviaHorrorFilmEnglishSubtitles1973 | Leptirica (The She-Butterfly) (Yugoslavia Horror Film English Subtitles)
+40132 | 1h33 | nosferatu_201508 | Nosferatu
+39913 | 1h08 | DraculasDaughter1936 | Dracula's Daughter (1936)
+39728 | 1h25 | SilentNightBloodyNight_753 | Silent Night, Bloody Night
+38809 | 1h31 | tender-flesh-carne-fresca-1997-monique-parent-amber-newman-lina-romay-aldo-sambr | Tender Flesh, Carne Fresca 1997 Monique Parent, Amber Newman, Lina Romay, Aldo Sambrell, A
+38783 | 1h27 | the-return-of-the-living-dead-vhs-rip.-original-theatrical-audio | The Return Of The Living Dead (VHS Original Theatrical Audio)
+38761 | 1h32 | LE_ORME | LE ORME
+38209 | 37h30 | filmography-alfred-hitchcock | Filmography: Alfred Hitchcock
+38205 | 1h20 | SantaClausConquerstheMartians1964 | Santa Claus Conquers the Martians
+38042 | 1h30 | halloween-1978-full-movie | Halloween (1978) Full Movie
+37966 | 1h23 | AssignmentTerrorakaDraculaVs.Frankenstein-PaulNaschy | Dracula vs. Frankenstein (aka Assignment: Terror ) - Widescreen
+37804 | 1h09 | wolf-man-1941 | The Wolf Man 1941 colorized (Lon Chaney Jr)
+37667 | 1h35 | TheGhost720p | The Ghost
+37232 | 1h23 | werewolf_in_a_girls_dormitory_ipod | Werewolf in a Girls' Dormitory iPod version
+37130 | 1h02 | TheScreamingSkull_105 | The Screaming Skull
+37100 | 1h44 | pagkasuklam | Repulsion
+36991 | 5h01 | 1984.10.31_MTV_Halloween_Special_5_Hours_with_Guest_VJ_Elvira_October_31st_1984 | MTV: Halloween Special: 5 Hours with Guest VJ Elvira (October 31st, 1984)
+36870 | 1h13 | ATOMAGESPIDERISLAND | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: ATOM AGE VAMPIRE & HORRORS OF SPIDER ISLAND
+36785 | 16h22 | 6.-nostalghia | Andrei Tarkovsky: The Complete Filmography
+36434 | 1h10 | house-of-frankenstein-1944_202106 | House Of Frankenstein 1944
+36317 | 1h33 | TheDemon_201609 | The Demon
+36189 | 1h26 | AdultVintage-VenusInFurs-1969 | Adult Vintage - Venus In Furs - 1969 - Full Movie
+36105 | 1h13 | BloodThirst1971 | BLOOD THIRST
+35708 | 2h21 | TheDeathKiss | The Death Kiss
+35347 | 1h13 | frankenstein-meets-the-wolf-man-1943_202106 | Frankenstein Meets the Wolf Man - 1943
+35133 | 1h34 | flesh.for.-frankenstein.-1973.720p.-blu-ray.x-264.-yify | Flesh.for. Frankenstein. 1973.MOVIE
+34846 | 1h38 | carrie-1976_202409 | Carrie 1976
+34530 | 1h24 | EternalEvil | Eternal Evil
+34451 | 1h10 | frankenstein.1931.1080p.bluray.h264.aacrarbg | Frankenstein. 1931.1080p. Blu Ray. H 264. AAC RARBG
+34167 | 1h33 | PschotronicCinema1-FrankensteinsCastleOfFreaks | Psychotronic Cinema # 1 - Frankenstein's Castle of Freaks
+33864 | 1h19 | 20231119-105824 | 20231119 105824
+33668 | 1h35 | night-of-the-living-dead-1968-english | Night Of The Living Dead ( 1968) English FULL HD
+33186 | 1h18 | the-deadly-mantis | The Deadly Mantis
+32200 | 1h13 | AnatomyofaPsycho | Anatomy of a Psycho
+32147 | 1h25 | Hand_Of_A_Stranger.avi | Hands Of A Stranger
+31958 | 1h20 | TheGhoul-BetterCopy | The Ghoul - better copy
+31924 | 1h26 | ChildrenShouldntPlayWithDeadThings_201501 | Children Shouldn't Play With Dead Things
+31595 | 1h28 | LetsScareJessicaToDeath1971 | Let's Scare Jessica to Death (1971)
 31467 | 5h08 | lostinspaceseason1episode1incolor_202004 | Lost In Space Episodes 1 - 5 In Color
-31384 | 1h28 | LetsScareJessicaToDeath1971 | Let's Scare Jessica to Death (1971)
-30885 | 1h46 | videoplayback-5_202203 | Nosferatu - 1979
-30853 | 1h09 | the-worst-witch-1986_202304 | The Worst Witch (1986)
-30464 | 1h06 | PhantasmagoriaTheater-TheMummysHand1940200 | The Mummy's Hand (1940)
+31072 | 1h09 | the-worst-witch-1986_202304 | The Worst Witch (1986)
+31012 | 1h46 | videoplayback-5_202203 | Nosferatu - 1979
+30664 | 1h26 | click-the-calendar-girl-killer-1990-dona-speir-tracy-dali-diana-karanikas-hoke-h | Click, The Calendar Girl Killer 1990 Dona Speir, Tracy Dali, Diana Karanikas, Hoke Howell,
+30519 | 1h06 | PhantasmagoriaTheater-TheMummysHand1940200 | The Mummy's Hand (1940)
+30487 | 1h31 | scars-of-dracula_202107 | Scars of Dracula
+30467 | 1h45 | eljovencitofrankenstein1974hdripelitetorrent.net | El Jovencito Frankenstein 1974
 30425 | 2h11 | mcjuggernuggetscollection | McJuggerNuggets Psycho Series Collection
-30411 | 1h29 | nurse.-sherri.-1978.720p.-blu-ray.x-264-x-0r | Nurse.Sherri.1978.720p.Blu Ray.x264-X0r
-30397 | 3h11 | ShockerInternetDriveIn-Week12MassacreDoubleFeature | Shocker Internet Drive In - Week 12: Massacre Double Feature
-30360 | 1h31 | scars-of-dracula_202107 | Scars of Dracula
-30351 | 1h45 | eljovencitofrankenstein1974hdripelitetorrent.net | El Jovencito Frankenstein 1974
-30059 | 1h35 | LadyFrankensteinUltimix | Lady Frankenstein Ultimix
-29882 | 1h32 | the-curse-of-the-werewolf | The Curse of the Werewolf
-29750 | 1h20 | TheGhoul-BetterCopy | The Ghoul - better copy
-29490 | 1h26 | click-the-calendar-girl-killer-1990-dona-speir-tracy-dali-diana-karanikas-hoke-h | Click, The Calendar Girl Killer 1990 Dona Speir, Tracy Dali, Diana Karanikas, Hoke Howell,
-29475 | 56m | The_Night_of_Counting_the_Years_DVD | The Night of Counting the Years (DVD)
-29351 | 1h04 | TheFaceAtTheWindow | The Face at the Window
-29195 | 1h28 | eyes-without-a-face-1960-restored-720p-hd | Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb s
-29149 | 1h26 | ChamberOfHorrors | Chamber of Horrors
-29085 | 1h22 | the-fall-of-the-house-of-usher | The Fall of the House of Usher
-28873 | 1h04 | TheRobotVs.TheAztecMummylaMomiaAztecaControElRobotHumano1958- | The Robot vs. The Aztec Mummy (La Momia Azteca Contro El Robot Humano) 1958 - English
-28762 | 1h14 | lp-473-pl_202403 | The Bride of Frankenstein. HD
-28703 | 48h30 | roman-polanski-filmography | Filmography: Roman Polanski
-28686 | 1h07 | house-of-dracula | House of Dracula - 1945
-28600 | 1h25 | TheBat1926 | The Bat (1926)
-28593 | 1h46 | MSAvideos4 | Short-Films
-28303 | 1h30 | GiantOfMetropolis | Giant Of Metropolis
-27649 | 59m | CPZ-0041 | Grand Prix F1 - The Killer years
+30412 | 3h11 | ShockerInternetDriveIn-Week12MassacreDoubleFeature | Shocker Internet Drive In - Week 12: Massacre Double Feature
+30275 | 1h29 | nurse.-sherri.-1978.720p.-blu-ray.x-264-x-0r | Nurse.Sherri.1978.720p.Blu Ray.x264-X0r
+30176 | 1h35 | LadyFrankensteinUltimix | Lady Frankenstein Ultimix
+30065 | 1h32 | the-curse-of-the-werewolf | The Curse of the Werewolf
+29694 | 1h20 | SavageWeekend | Savage Weekend
+29589 | 56m | The_Night_of_Counting_the_Years_DVD | The Night of Counting the Years (DVD)
+29464 | 1h28 | eyes-without-a-face-1960-restored-720p-hd | Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb s
+29433 | 1h04 | TheFaceAtTheWindow | The Face at the Window
+29209 | 1h22 | the-fall-of-the-house-of-usher | The Fall of the House of Usher
+29204 | 1h26 | ChamberOfHorrors | Chamber of Horrors
+29145 | 1h14 | lp-473-pl_202403 | The Bride of Frankenstein. HD
+28931 | 1h04 | TheRobotVs.TheAztecMummylaMomiaAztecaControElRobotHumano1958- | The Robot vs. The Aztec Mummy (La Momia Azteca Contro El Robot Humano) 1958 - English
+28930 | 48h30 | roman-polanski-filmography | Filmography: Roman Polanski
+28790 | 1h07 | house-of-dracula | House of Dracula - 1945
+28732 | 1h25 | TheBat1926 | The Bat (1926)
+28678 | 1h46 | MSAvideos4 | Short-Films
+28317 | 1h30 | GiantOfMetropolis | Giant Of Metropolis
+27698 | 59m | CPZ-0041 | Grand Prix F1 - The Killer years
 27622 | 2h41 | stalker-movie | Stalker | FULL MOVIE | Directed by Andrey Tarkovsky
-27194 | 5h19 | emj-archive-025 | Dr. E. Michael Jones Archive - 025
-27188 | 1h13 | VampireOverLondon1952 | Vampire Over London (1952)
-27127 | 3h25 | ShockerInternetDriveInWeek4-NightOfTheLivingDeadDoubleFeature | Shocker Internet Drive In Week 4 - Night of the Living Dead Double Feature
-26117 | 1h26 | DungeonOfHarrow | Dungeon Of Harrow
-25947 | 1h20 | SavageWeekend | Savage Weekend
-25853 | 1h22 | youtube-BHcCO_YT8pg | Youtube: BHcCO_YT8pg - Henry: Portrait of a Serial Killer
-25827 | 1h38 | dead-of-night_20210519 | Dead of Night
-25738 | 1h42 | american.-psycho.-2000.-uncut.-2160p.-4-k.-blu-ray.x-265.10bit.-aac-5.1-yts.-mx | American. Psycho. 2000. UNCUT. 2160p. 4 K. Blu Ray.x 265.10bit. AAC 5.1 [ YTS. MX]
-25713 | 1h40 | PyasaShaitan | Pyasa Shaitan (Thirsty Devil)
-25696 | 1h16 | bride-of-frankenstein-1935-colorized-movie-720p-hd_202303 | Bride of Frankenstein (restored, colorized) (1935, horror, imdb score: 7.8)
-25631 | 1h23 | MarioBavasKillBabyKill1966 | Mario Bava's KILL BABY, KILL (1966)
-25579 | 1h18 | the-creature-walks-among-us | The Creature Walks Among Us
-25513 | 1h31 | flowers-in-the-attic-1987_202510 | Flowers In The Attic (1987)
-25442 | 1h27 | FridayThe13th.TheSeries3x0102TheProphecies | Friday The 13th. The Series 3
-25190 | 1h22 | BrainThatWouldntDieUpgrade | Brain That Wouldn't Die Upgrade
-25100 | 1h25 | PhantasmagoriaTheater-CryptOfTheLivingDead1973103 | Crypt of The Living dead (1973)
-24983 | 22h32 | kolchak-the-night-stalker-complete-series-1972 | Kolchak - The Night Stalker - Complete Series 1972
-24769 | 1h30 | Eegah.1962 | Eegah
-24399 | 1h39 | suspiria_1977 | Suspiria (1977)
-24299 | 1h13 | TERRORDEMENTIA13 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE TERROR & DEMENTIA 13
-24283 | 1h32 | 860-werewolf-of-washington | 860 Werewolf Of Washington
-24163 | 1h13 | TheDevilsPartner1958 | The Devil's Partner (1958)
-24148 | 2h34 | dawn-of-the-dead-1978_202512 | Dawn Of The Dead 1978
-24081 | 1h22 | ManInTheAttic | Man in the Attic
-23795 | 1h14 | dracula.-1931 | Dracula (1931)
-23716 | 1h51 | ShockerInternetDriveInWeek5-DrillerKiller70sDriveInFun | Shocker Internet Drive In Week 5 - Driller Killer (70's Drive In Fun)
-23586 | 1h45 | young-frankenstein-colorized-1974-720p | Young Frankenstein ( Colorized, 1974)
+27576 | 1h14 | Tormented_861 | Tormented
+27274 | 1h13 | VampireOverLondon1952 | Vampire Over London (1952)
+27212 | 5h19 | emj-archive-025 | Dr. E. Michael Jones Archive - 025
+27157 | 3h25 | ShockerInternetDriveInWeek4-NightOfTheLivingDeadDoubleFeature | Shocker Internet Drive In Week 4 - Night of the Living Dead Double Feature
+26416 | 1h31 | flowers-in-the-attic-1987_202510 | Flowers In The Attic (1987)
+26339 | 1h22 | BrainThatWouldntDieUpgrade | Brain That Wouldn't Die Upgrade
+26191 | 1h26 | DungeonOfHarrow | Dungeon Of Harrow
+25992 | 1h38 | dead-of-night_20210519 | Dead of Night
+25950 | 1h16 | bride-of-frankenstein-1935-colorized-movie-720p-hd_202303 | Bride of Frankenstein (restored, colorized) (1935, horror, imdb score: 7.8)
+25900 | 1h22 | youtube-BHcCO_YT8pg | Youtube: BHcCO_YT8pg - Henry: Portrait of a Serial Killer
+25798 | 1h42 | american.-psycho.-2000.-uncut.-2160p.-4-k.-blu-ray.x-265.10bit.-aac-5.1-yts.-mx | American. Psycho. 2000. UNCUT. 2160p. 4 K. Blu Ray.x 265.10bit. AAC 5.1 [ YTS. MX]
+25731 | 1h40 | PyasaShaitan | Pyasa Shaitan (Thirsty Devil)
+25719 | 1h18 | the-creature-walks-among-us | The Creature Walks Among Us
+25668 | 1h23 | MarioBavasKillBabyKill1966 | Mario Bava's KILL BABY, KILL (1966)
+25508 | 1h27 | FridayThe13th.TheSeries3x0102TheProphecies | Friday The 13th. The Series 3
+25379 | 22h32 | kolchak-the-night-stalker-complete-series-1972 | Kolchak - The Night Stalker - Complete Series 1972
+25121 | 1h25 | PhantasmagoriaTheater-CryptOfTheLivingDead1973103 | Crypt of The Living dead (1973)
+24880 | 1h30 | Eegah.1962 | Eegah
+24661 | 2h34 | dawn-of-the-dead-1978_202512 | Dawn Of The Dead 1978
+24435 | 1h39 | suspiria_1977 | Suspiria (1977)
+24395 | 1h13 | TERRORDEMENTIA13 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE TERROR & DEMENTIA 13
+24302 | 1h14 | dracula.-1931 | Dracula (1931)
+24302 | 1h45 | young-frankenstein-colorized-1974-720p | Young Frankenstein ( Colorized, 1974)
+24284 | 1h32 | 860-werewolf-of-washington | 860 Werewolf Of Washington
+24223 | 1h13 | TheDevilsPartner1958 | The Devil's Partner (1958)
+24140 | 1h22 | ManInTheAttic | Man in the Attic
+23741 | 1h51 | ShockerInternetDriveInWeek5-DrillerKiller70sDriveInFun | Shocker Internet Drive In Week 5 - Driller Killer (70's Drive In Fun)
 23584 | 1h21 | y-2-mate.is-i-eat-your-skin-full-movie-b-w-horror-suspense-voodoo-zombies-1964-7 | I Eat Your Skin(1971) WIDESCREEN VERSION
-23417 | 1h30 | THEHEAD | THE HEAD
-22642 | 1h14 | Tormented_861 | Tormented
+23464 | 1h30 | THEHEAD | THE HEAD
 22531 | 1h34 | timemeddler_yahoo_They | They, aka, Invasion From Inner Earth aka Hell Fire
-22380 | 1h00 | the-mummys-tomb-1942_202105 | The Mummy's Tomb ( 1942)
-22320 | 39h42 | vampire-movies | Vampire Movies
-22315 | 1h31 | a-nightmare-on-elm-street-1984-bluray-720p | A Nightmare On Elm Street 1984 Bluray 720p
-22311 | 1h27 | slumber.-party.-massacre.-iii.-1990.-unrated.-720p.-blu-ray.x-264-sadpanda | Slumber.Party.Massacre.III.1990.UNRATED.720p.BluRay.x264-SADPANDA
-22043 | 1h01 | TheWhiteGorilla1945 | The White Gorilla (1945)
+22529 | 1h30 | dracula-prince-of-darkness-1966_20240606 | Dracula Prince Of Darkness 1966
+22512 | 39h42 | vampire-movies | Vampire Movies
+22482 | 1h27 | slumber.-party.-massacre.-iii.-1990.-unrated.-720p.-blu-ray.x-264-sadpanda | Slumber.Party.Massacre.III.1990.UNRATED.720p.BluRay.x264-SADPANDA
+22448 | 1h00 | the-mummys-tomb-1942_202105 | The Mummy's Tomb ( 1942)
+22377 | 1h31 | a-nightmare-on-elm-street-1984-bluray-720p | A Nightmare On Elm Street 1984 Bluray 720p
+22127 | 1h01 | TheWhiteGorilla1945 | The White Gorilla (1945)
 21978 | 1h15 | youtube-oVevxHoEkuU | Youtube: oVevxHoEkuU - The Video Diaries of Ricardo Lopez (Full Documentary/Danske underte
-21822 | 1h39 | halloween-the-curse-of-michael-myers-1996-screener-vhsrip-medi-hoarderz.com | Halloween: The Curse Of Michael Myers [1996] [Screener] [VHSRIP] [MediaHoarderz.com]
-21749 | 1h27 | adisneyhalloween1983 | A Disney Halloween ( 1983)
-21507 | 1h29 | MonsterOfFrankenstein1981TVSpecialEnglishDubbed_201704 | Monster Of Frankenstein ( 1981 TV Special) [ English Dubbed]
-21306 | 1h27 | Vampire_Hunter_D | Vampire Hunter D
-21287 | 50m | Maniac_201510 | Maniac
-21264 | 1h18 | masque-of-the-red-death | The Masque of the Red Death
-21260 | 1h34 | KingdomOfSpiders | Kingdom of the Spiders
-21212 | 1h22 | carnival_of_souls | Carnival of Souls ( iPod Video Version )
-21202 | 1h53 | ganja.and.-hess.-1973.1080p.-blu-ray.-h-264.-aac-rarbg | Ganja and Hess (1973)1080p
-21140 | 1h26 | touch-of-satan-1971 | Touch Of Satan ( 1971) WIDESCREEN VERSION
+21957 | 1h39 | halloween-the-curse-of-michael-myers-1996-screener-vhsrip-medi-hoarderz.com | Halloween: The Curse Of Michael Myers [1996] [Screener] [VHSRIP] [MediaHoarderz.com]
+21767 | 1h27 | adisneyhalloween1983 | A Disney Halloween ( 1983)
+21530 | 1h29 | MonsterOfFrankenstein1981TVSpecialEnglishDubbed_201704 | Monster Of Frankenstein ( 1981 TV Special) [ English Dubbed]
+21471 | 1h22 | carnival_of_souls | Carnival of Souls ( iPod Video Version )
+21398 | 1h27 | Vampire_Hunter_D | Vampire Hunter D
+21372 | 50m | Maniac_201510 | Maniac
+21339 | 1h34 | KingdomOfSpiders | Kingdom of the Spiders
+21329 | 1h26 | touch-of-satan-1971 | Touch Of Satan ( 1971) WIDESCREEN VERSION
+21281 | 1h53 | ganja.and.-hess.-1973.1080p.-blu-ray.-h-264.-aac-rarbg | Ganja and Hess (1973)1080p
+21203 | 1h18 | masque-of-the-red-death | The Masque of the Red Death
 21126 | 1h25 | sinistercinema_phantom10kleagues | Phantom from 10,000 leagues [videorecording]
-21022 | 1h07 | blood.-feast.-1963.1080p.-blu-ray.x-264-sadpanda | Blood Feast(1963) HD VERSION
-20995 | 1h40 | Queen_20181122 | Queen
-20826 | 1h34 | TheDrillerKillerMPEG2 | The Driller Killer (MPEG2)
-20607 | 1h39 | y-2-mate.is-zaat-1971-hollywood-movie-k-8o-6-smgu-1-xu-720p-1629089739223 | Zaat(1971) HD VERSION 720P
-20439 | 1h30 | dracula-prince-of-darkness-1966_20240606 | Dracula Prince Of Darkness 1966
+21081 | 1h50 | InthePathofaKillerVolcano | In the Path of a Killer Volcano
+21071 | 1h07 | blood.-feast.-1963.1080p.-blu-ray.x-264-sadpanda | Blood Feast(1963) HD VERSION
+20998 | 1h40 | Queen_20181122 | Queen
+20868 | 1h34 | TheDrillerKillerMPEG2 | The Driller Killer (MPEG2)
+20724 | 1h39 | y-2-mate.is-zaat-1971-hollywood-movie-k-8o-6-smgu-1-xu-720p-1629089739223 | Zaat(1971) HD VERSION 720P
+20459 | 1h30 | a-nightmare-on-elm-street-5-the-dream-child-uncut | A Nightmare On Elm Street 5 The Dream Child ( Uncut) + Music Video
 20429 | 1h34 | 862-driller-killer | 862 Driller Killer
-20353 | 1h15 | HorrorHotel720p-1960 | The City of the Dead
-20314 | 1h30 | a-nightmare-on-elm-street-5-the-dream-child-uncut | A Nightmare On Elm Street 5 The Dream Child ( Uncut) + Music Video
+20428 | 1h15 | HorrorHotel720p-1960 | The City of the Dead
+20201 | 3h49 | interview.with.the.-vampire.-s-1.-e-1 | Interview.with.the. Vampire. S 1. E 1
 20201 | 2h38 | melancholie_der_engel | Melancholie der Engel (2009)
-20149 | 3h49 | interview.with.the.-vampire.-s-1.-e-1 | Interview.with.the. Vampire. S 1. E 1
-20015 | 1h21 | the-invisible-man-returns-1940_202105 | The Invisible Man Returns (1940)
-19809 | 1h17 | HorrorHotel1960FullMovie | The City of the Dead (1960) HD Quality
-19793 | 1h39 | son-of-frankenstein-1939-colorized-movie-720p-hd | Son of Frankenstein (restored, colorized) (1939, horror, imdb score: 7.1)
-19764 | 1h32 | y-2-mate.is-butcher-baker-nightmare-maker-1981-full-movie.-ot-1-xle-dzv-8-720p-1629307862194 | Butcher, Baker, Nightmare Maker (1981)
-19689 | 1h32 | LaTierraDeLosMuertosVivientes | La Tierra De Los Muertos Vivientes
-19478 | 1h31 | a-bell-from-hell-1973-hd-full-movie | A Bell From Hell (1973) HD Movie
-19466 | 1h23 | YongaryMonsterFromTheDeep | Yongary Monster From the Deep
-19376 | 1h15 | werewolf-of-london | Werewolf of London - 1935
-19367 | 1h27 | captain-kronos-vampire-hunter | Captain Kronos Vampire Hunter
-19312 | 1h24 | Nosferatu1922VHS | Nosferatu - A Symphony of Terror (1922)
-19072 | 1h29 | return-of-the-living-dead-2-1988 | Return Of The Living Dead 2 ( 1988)
-19003 | 1h22 | TheBrainThatWouldntDie-ExtendedVersion1962 | The Brain That Wouldn't Die - extended version (1962)
-18997 | 1h34 | what-a-honeymoon-vaya-luna-de-miel-1980-lina-romay-emilio-alvarez-max-boulois-an | What A Honeymoon, Vaya Luna De Miel 1980 Lina Romay, Emilio Alvarez, Max Boulois, Antonio 
+20078 | 1h21 | the-invisible-man-returns-1940_202105 | The Invisible Man Returns (1940)
+19919 | 1h17 | HorrorHotel1960FullMovie | The City of the Dead (1960) HD Quality
+19817 | 1h32 | y-2-mate.is-butcher-baker-nightmare-maker-1981-full-movie.-ot-1-xle-dzv-8-720p-1629307862194 | Butcher, Baker, Nightmare Maker (1981)
+19691 | 1h32 | LaTierraDeLosMuertosVivientes | La Tierra De Los Muertos Vivientes
+19688 | 1h39 | son-of-frankenstein-1939-colorized-movie-720p-hd | Son of Frankenstein (restored, colorized) (1939, horror, imdb score: 7.1)
+19582 | 1h23 | YongaryMonsterFromTheDeep | Yongary Monster From the Deep
+19572 | 1h31 | a-bell-from-hell-1973-hd-full-movie | A Bell From Hell (1973) HD Movie
+19470 | 1h24 | Nosferatu1922VHS | Nosferatu - A Symphony of Terror (1922)
+19468 | 1h27 | captain-kronos-vampire-hunter | Captain Kronos Vampire Hunter
+19465 | 1h15 | werewolf-of-london | Werewolf of London - 1935
+19081 | 1h29 | return-of-the-living-dead-2-1988 | Return Of The Living Dead 2 ( 1988)
+19072 | 1h22 | TheBrainThatWouldntDie-ExtendedVersion1962 | The Brain That Wouldn't Die - extended version (1962)
 18949 | 1h30 | y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457 | Primitif ( 1980) Indonesian Dub
-18733 | 3h54 | Tormented-WeirdnessBadMovie | Tormented - Weirdness Bad Movie
-18655 | 1h40 | KungFuKillerWww.DesiPirates.tk480p | Kung Fu Killer Www. Desi Pirates.tk 480p
+18871 | 1h34 | what-a-honeymoon-vaya-luna-de-miel-1980-lina-romay-emilio-alvarez-max-boulois-an | What A Honeymoon, Vaya Luna De Miel 1980 Lina Romay, Emilio Alvarez, Max Boulois, Antonio 
+18829 | 3h54 | Tormented-WeirdnessBadMovie | Tormented - Weirdness Bad Movie
+18767 | 2h01 | goosebumps-marathon-cn | Goosebumps Halloween '08 Marathon | Cartoon Network (October 31st, 2008)
+18732 | 1h28 | y-2-mate.is-madman-1981-full-movie.-ythtsed-y-8-uy-720p-1629086770196 | Madman (1981)
+18668 | 35h34 | filmography-werner-herzog | Filmography: Werner Herzog
+18665 | 1h40 | KungFuKillerWww.DesiPirates.tk480p | Kung Fu Killer Www. Desi Pirates.tk 480p
 18634 | 58m | killer-whales-wolves-of-the-sea | National Geographic—Killer Whales: Wolves of the Sea (1993)
 18599 | 1h27 | the-haunted-palace | The Haunted Palace
-18567 | 1h28 | y-2-mate.is-madman-1981-full-movie.-ythtsed-y-8-uy-720p-1629086770196 | Madman (1981)
-18522 | 1h20 | pit-and-the-pendulum | Pit and the Pendulum
-18386 | 35h34 | filmography-werner-herzog | Filmography: Werner Herzog
+18468 | 1h20 | pit-and-the-pendulum | Pit and the Pendulum
+18431 | 1h20 | SPIDERBABYBEACHGIRLSMONSTER | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE BEACH GIRLS AND THE MONSTER & SPIDER BABY
+18390 | 1h54 | flatliners-1990 | Flatliners (1990)
 18380 | 1h00 | the-mummys-ghost | The Mummy's Ghost (1944)
-18367 | 2h01 | goosebumps-marathon-cn | Goosebumps Halloween '08 Marathon | Cartoon Network (October 31st, 2008)
-18318 | 1h20 | SPIDERBABYBEACHGIRLSMONSTER | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE BEACH GIRLS AND THE MONSTER & SPIDER BABY
-18316 | 1h34 | all.-the.-colours.-of.-the.-dark.-1972.-italian.-1080p.-blu-ray-english | All The Colours Of The Dark 1972 ITALIAN 1080p Blu Ray English
-17982 | 1h54 | flatliners-1990 | Flatliners (1990)
+18337 | 1h34 | all.-the.-colours.-of.-the.-dark.-1972.-italian.-1080p.-blu-ray-english | All The Colours Of The Dark 1972 ITALIAN 1080p Blu Ray English
+18076 | 1h10 | frankenstein-1931-colorized-movie-720p-hd | Frankenstein (restored, colorized) (1931, pre-code horror, expressionist cinema, imdb scor
+17960 | 1h27 | frankenstein-created-woman | Frankenstein Created Woman
+17895 | 1h33 | the.-fly.-1958 | The Fly (1958)
+17884 | 1h28 | childs-play-1988-vhs-rip | CHILDS PLAY 1988 VHS RIP
 17794 | 1h26 | the-evil-of-frankenstein | The Evil of Frankenstein
-17788 | 1h27 | frankenstein-created-woman | Frankenstein Created Woman
 17784 | 1h25 | mil-gritos-tiene-la-noche-19820 | Mil Gritos Tiene La Noche ( 1982)
-17663 | 59m | TheInvisibleKiller | The Invisible Killer
-17619 | 1h58 | Revised-shockerInternetDriveInWeek7Redo-Vampires | REVISED-Shocker Internet Drive In Week 7 REDO - Vampires
-17513 | 1h33 | the.-fly.-1958 | The Fly (1958)
-17429 | 1h13 | Killers_from_Space_1954 | Killers from Space
-17298 | 1h13 | PhantasmagoriaTheater-TheMummysHand1940544 | The Mummy's Hand (1940)
-17253 | 1h11 | the-last-slumber-party-riff | The Last Slumber Party (1988)
+17718 | 59m | TheInvisibleKiller | The Invisible Killer
+17661 | 1h58 | Revised-shockerInternetDriveInWeek7Redo-Vampires | REVISED-Shocker Internet Drive In Week 7 REDO - Vampires
+17565 | 1h13 | Killers_from_Space_1954 | Killers from Space
+17414 | 1h32 | tales.-from.-the.-crypt.-1972 | Tales from the Crypt (1972)
+17402 | 1h11 | the-last-slumber-party-riff | The Last Slumber Party (1988)
+17313 | 1h13 | PhantasmagoriaTheater-TheMummysHand1940544 | The Mummy's Hand (1940)
 17205 | 1h32 | y-2-mate.is-the-majorettes-1987-full-movie.-r-an-xifrhy-wu-720p-1628491555737 | The Majorettes(1986)
-17166 | 1h32 | tales.-from.-the.-crypt.-1972 | Tales from the Crypt (1972)
-17114 | 1h09 | 933-white-zombie | 933 White Zombie
-16957 | 2h13 | CBSLATEMOVIE810425DraculaAD1972 | CBS LATE MOVIE 81 04 25 Dracula AD 1972
+17190 | 7h40 | all-3-re-animator-films | ALL 3 Re-Animator Films
+17118 | 1h09 | 933-white-zombie | 933 White Zombie
+17099 | 1h23 | the-curse-of-frankenstein-1957_202406 | The Curse Of Frankenstein 1957
+17033 | 1h28 | simpsons-halloween-specials-fox-no-woc-1993-10 | simpsons halloween specials fox no woc 1993 10
+17024 | 2h13 | CBSLATEMOVIE810425DraculaAD1972 | CBS LATE MOVIE 81 04 25 Dracula AD 1972
+16898 | 1h20 | invasion-of-the-body-snatchers-1956_202511 | Invasion of the Body Snatchers (1956)
+16812 | 39h57 | filmography-takashi-miike | Filmography: Takashi Miike
 16727 | 1h26 | tsobmc5534511475 | The Strangler of Blackmoor Castle
-16591 | 39h57 | filmography-takashi-miike | Filmography: Takashi Miike
 16575 | 1h39 | son-of-frankenstein-1939-resored-movie-720p-hd | Son of Frankenstein (restored) (1939, horror, imdb score: 7.1)
-16510 | 1h23 | sangreenlanoche | Sangre En La Noche
-16415 | 1h03 | 2035-mark-of-the-vampire | 2035 Mark Of The Vampire
-16325 | 1h28 | simpsons-halloween-specials-fox-no-woc-1993-10 | simpsons halloween specials fox no woc 1993 10
-16186 | 1h35 | creatures-the-world-forgot | Creatures The World Forgot
-16176 | 1h14 | y-2-mate.is-the-night-stalker-1972-3g-fy-2-ugby-xu-720p-1628475318113 | The Night Stalker ( 1972)
-16035 | 1h09 | HowItConqueredTheWorld | It Conquered the World
-15988 | 1h13 | WEREWOLFWASHINGTONGRAVEVAMPIRE | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: WEREWOLF OF WASHINGTON & GRAVE OF THE VAMPIRE
-15820 | 5h20 | rosario-vampire-1-13-ep-english-dubbed-1080p-full-screen | Rosario + Vampire 1 13 Ep English DUBBED 1080p Full Screen
+16560 | 1h23 | the.angry.red.planet.1959 | Th Angry Red Planet (1959)
+16465 | 1h23 | sangreenlanoche | Sangre En La Noche
+16420 | 1h03 | 2035-mark-of-the-vampire | 2035 Mark Of The Vampire
+16349 | 1h09 | HowItConqueredTheWorld | It Conquered the World
+16289 | 1h35 | creatures-the-world-forgot | Creatures The World Forgot
+16225 | 1h14 | y-2-mate.is-the-night-stalker-1972-3g-fy-2-ugby-xu-720p-1628475318113 | The Night Stalker ( 1972)
+16042 | 1h13 | WEREWOLFWASHINGTONGRAVEVAMPIRE | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: WEREWOLF OF WASHINGTON & GRAVE OF THE VAMPIRE
+15922 | 5h20 | rosario-vampire-1-13-ep-english-dubbed-1080p-full-screen | Rosario + Vampire 1 13 Ep English DUBBED 1080p Full Screen
 15766 | 1h20 | tarantula_202106 | Tarantula
-15642 | 1h08 | MANOSBLOODYPITHORROR | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR
-15549 | 59m | Vance_Capley_Spook_Show_ep14 | Spook Show ep 14
-15426 | 1h11 | TheDevilsHand1962_154 | The Devil's Hand (1962)
+15723 | 1h08 | MANOSBLOODYPITHORROR | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR
+15584 | 59m | Vance_Capley_Spook_Show_ep14 | Spook Show ep 14
+15546 | 1h28 | i-never-left-the-white-room | I Never Left The White Room (2000)
+15452 | 1h11 | TheDevilsHand1962_154 | The Devil's Hand (1962)
+15417 | 1h12 | Vampyr_201612 | Vampyr (1932)
 15409 | 1h23 | the.-batman.-vs..-dracula.-2005.1080p.-webrip.x-264.-aac-yts.-lt | The. Batman. Vs.. Dracula. 2005.1080p. WEBRip.x 264. AAC [ YTS. LT]
-15397 | 1h12 | Vampyr_201612 | Vampyr (1932)
-15271 | 1h46 | PhantomCarraige | Phantom Carraige
-15252 | 2h21 | ScaryNightAtTheBijudoubleFeature | SCARY NIGHT AT THE BIJOU (double feature)
-15226 | 1h26 | the-reptile | The Reptile
-15188 | 1h13 | vampyr-alternate-english-intertiles | Vampyr (English intertiles and subtitles)
-15168 | 1h11 | JerryWarrensTerrorOfTheBloodhunters1962 | Jerry Warren's TERROR OF THE BLOODHUNTERS (1962)
-15165 | 1h28 | i-never-left-the-white-room | I Never Left The White Room (2000)
+15359 | 1h46 | PhantomCarraige | Phantom Carraige
+15312 | 1h13 | vampyr-alternate-english-intertiles | Vampyr (English intertiles and subtitles)
+15311 | 2h21 | ScaryNightAtTheBijudoubleFeature | SCARY NIGHT AT THE BIJOU (double feature)
+15215 | 1h11 | JerryWarrensTerrorOfTheBloodhunters1962 | Jerry Warren's TERROR OF THE BLOODHUNTERS (1962)
+15193 | 1h11 | invisible-man-1933-english | Invisible Man ( 1933) English FULL HD
+15184 | 1h26 | the-reptile | The Reptile
 15089 | 1h30 | y-2-mate.is-stagefright-1987-full-movie.-cw-jff-wtx-u-8-m-720p-1628488874807 | Stage Fright(1987)
-15042 | 1h23 | the-curse-of-frankenstein-1957_202406 | The Curse Of Frankenstein 1957
-14971 | 1h11 | invisible-man-1933-english | Invisible Man ( 1933) English FULL HD
+14989 | 1h19 | 05516Tbtx | The Terror Beneath the Sea
 14944 | 1h28 | y-2-mate.is-maniac-1980-blab-pc-0i-oz-a-720p-1629087076705 | Maniac (1980) Italian dub
 14939 | 13h50 | marmars-halloween | MarMar's Halloween
-14873 | 1h19 | 05516Tbtx | The Terror Beneath the Sea
-14688 | 3h36 | ShockerInternetDriveInWeek8-TerrorTripleFeature | Shocker Internet Drive In Week 8 - Terror Triple Feature
-14654 | 1h03 | NosferatuSilent | Nosferatu ( Silent)
-14595 | 1h23 | the.angry.red.planet.1959 | Th Angry Red Planet (1959)
-14591 | 2h30 | countdracula | Count Dracula (BBC - 1977)
-14560 | 2h51 | ShockerInternetDriveIn-Week56whichWitchDoubleFeature | Shocker Internet Drive In - Week 56: "Which Witch" Double Feature
-14444 | 1h42 | sweet-home-the-mamiya-house-1988 | Sweet Home ( The Mamiya House) [1988]
-14441 | 2h14 | halloween-iii-season-of-the-witch-tv | Monstervision with Joe Bob Briggs: Halloween III Season Of The Witch
-14407 | 1h20 | IEatYourSkinMpeg | I Eat Your Skin MPEG
+14929 | 1h14 | thelostboysact1 | flying vampire twinks act 1
+14758 | 3h36 | ShockerInternetDriveInWeek8-TerrorTripleFeature | Shocker Internet Drive In Week 8 - Terror Triple Feature
+14716 | 1h03 | NosferatuSilent | Nosferatu ( Silent)
+14673 | 2h30 | countdracula | Count Dracula (BBC - 1977)
+14634 | 2h51 | ShockerInternetDriveIn-Week56whichWitchDoubleFeature | Shocker Internet Drive In - Week 56: "Which Witch" Double Feature
+14589 | 2h14 | halloween-iii-season-of-the-witch-tv | Monstervision with Joe Bob Briggs: Halloween III Season Of The Witch
+14575 | 33h00 | filmography-herschell-gordon-lewis | Filmography: Herschell Gordon Lewis
+14480 | 1h20 | IEatYourSkinMpeg | I Eat Your Skin MPEG
+14381 | 54m | shocking-menu-3 | Shocking Menu 3
 14363 | 1h37 | mr-vampire-1985 | Mr Vampire 1985
-14289 | 33h00 | filmography-herschell-gordon-lewis | Filmography: Herschell Gordon Lewis
-14275 | 1h31 | The.Sadist.1961 | The Sadist
-14230 | 54m | shocking-menu-3 | Shocking Menu 3
-14227 | 1h14 | thelostboysact1 | flying vampire twinks act 1
-14216 | 1h21 | vampire-hunter-d-english-dubbed-version | Vampire Hunter D English Dubbed Version
-14177 | 9h39 | 02killerjoe_201908 | 02 Killer Joe
-14113 | 5h24 | ShockerInternetDriveInWeek1 | Shocker Internet Drive In Week 1
-14036 | 3h00 | 1TheFemaleVampireEnglishSubs | The Female Vampire (Zan-e Khoon-asham)
-14002 | 1h22 | the.-blob.-1958 | The Blob (1958)
+14360 | 9h39 | 02killerjoe_201908 | 02 Killer Joe
+14341 | 1h31 | The.Sadist.1961 | The Sadist
+14324 | 1h42 | sweet-home-the-mamiya-house-1988 | Sweet Home ( The Mamiya House) [1988]
+14274 | 1h21 | vampire-hunter-d-english-dubbed-version | Vampire Hunter D English Dubbed Version
+14209 | 1h22 | the.-blob.-1958 | The Blob (1958)
+14149 | 5h24 | ShockerInternetDriveInWeek1 | Shocker Internet Drive In Week 1
+14048 | 3h00 | 1TheFemaleVampireEnglishSubs | The Female Vampire (Zan-e Khoon-asham)
+14010 | 1h29 | the-revenge-of-frankenstein | The Revenge of Frankenstein
+13949 | 57m | TheApe1940_461 | The Ape (1940)
 13948 | 2h02 | namnlos-1_202407 | Interview with the Vampire. The Vampire Chroncle 1994 Anne Rise
-13917 | 1h29 | the-revenge-of-frankenstein | The Revenge of Frankenstein
-13867 | 1h12 | BeginningoftheEnd_201509 | Beginning of the End
-13833 | 57m | TheApe1940_461 | The Ape (1940)
-13775 | 1h00 | la-venere-d-ille-1981 | Venus of Ille (1981)
-13689 | 1h41 | halloween-1978-extended-version | HALLOWEEN (1978) EXTENDED EDITION
-13644 | 1h26 | witchfinder-general | Witchfinder General
-13590 | 1h44 | Dracula_Untold_20200624_0140 | Dracula Untold 20200624 0140
-13557 | 1h49 | another_202112 | Another [2012]
+13922 | 1h12 | BeginningoftheEnd_201509 | Beginning of the End
+13898 | 1h00 | la-venere-d-ille-1981 | Venus of Ille (1981)
+13732 | 1h41 | halloween-1978-extended-version | HALLOWEEN (1978) EXTENDED EDITION
+13721 | 1h49 | another_202112 | Another [2012]
+13719 | 1h26 | witchfinder-general | Witchfinder General
+13647 | 1h44 | Dracula_Untold_20200624_0140 | Dracula Untold 20200624 0140
+13565 | 1h58 | halloween-tv-premier-1 | Halloween 1981 Network Television Premiere
 13541 | 1h25 | silent-night-deadly-night-1984-international-video-entertainment-1988 | Full VHS Tape: Silent Night, Deadly Night (1984) - INTERNATIONAL VIDEO ENTERTAINMENT (1988
-13522 | 1h38 | the.-uninvited.-1944_202512 | The Uninvited (1944)
-13503 | 1h58 | halloween-tv-premier-1 | Halloween 1981 Network Television Premiere
-13329 | 4h43 | the-evil-dead-ultimate-edition-DVD | The Evil Dead Ultimate Edition NTSC DVD
+13471 | 2h44 | chiller-theater-finale-the-wolf-man-full-and-partial-it-came-from-outer-space | Chiller Theater Finale: The Wolf Man Full Broadcast and Partial Broadcast of It Came From 
+13469 | 4h43 | the-evil-dead-ultimate-edition-DVD | The Evil Dead Ultimate Edition NTSC DVD
+13434 | 53m | 1984.10.00_Halloween_Thriller_Special_with_Vincent_Price_October_1984 | Halloween Thriller Special with Vincent Price
+13416 | 1h32 | children.-of.-the.-corn.-1984 | Children of the Corn (1984)
+13330 | 1h17 | the-invisible-mans-revenge | The Invisible Man's Revenge
+13321 | 1h27 | the-thirsty-dead-1974 | The Thirsty Dead 1974
 13317 | 58h27 | toon-in-with-me-doughnuthole-run-ii-and-the-great-summer-campout | Footage for Pooh's Adventures Classic Halloween Remake Double Feature
-13285 | 1h17 | the-invisible-mans-revenge | The Invisible Man's Revenge
-13278 | 53m | 1984.10.00_Halloween_Thriller_Special_with_Vincent_Price_October_1984 | Halloween Thriller Special with Vincent Price
-13133 | 4h09 | kill-bill-the-whole-bloody-grindhouse-affair | KILL BILL The Whole Bloody Grindhouse Affair
-13101 | 1h32 | children.-of.-the.-corn.-1984 | Children of the Corn (1984)
+13188 | 4h09 | kill-bill-the-whole-bloody-grindhouse-affair | KILL BILL The Whole Bloody Grindhouse Affair
+13137 | 1h38 | the.-uninvited.-1944_202512 | The Uninvited (1944)
 13099 | 1h43 | tanz.der.-vampire | Tanz.der. Vampire
-13076 | 1h21 | hush_20231106 | Hush (2016)
-12988 | 1h10 | frankenstein__1931 | Frankenstein
-12899 | 1h27 | the-thirsty-dead-1974 | The Thirsty Dead 1974
-12832 | 1h10 | frankenstein-1931-colorized-movie-720p-hd | Frankenstein (restored, colorized) (1931, pre-code horror, expressionist cinema, imdb scor
-12826 | 1h25 | what.-we.-do.in.the.-shadows.mp-4 | What we do in the shadows (2014 film)
+13093 | 1h21 | hush_20231106 | Hush (2016)
+13057 | 1h15 | famous.ghost.stories.1961 | Famous Ghost Stories (1961)
+13052 | 1h10 | frankenstein__1931 | Frankenstein
+12981 | 37h22 | filmography-george-a-romero | Filmography: George A. Romero
+12847 | 1h25 | what.-we.-do.in.the.-shadows.mp-4 | What we do in the shadows (2014 film)
 12790 | 1h27 | night-of-the-living-dead-1990-workprint | Night Of The Living Dead 1990 WORKPRINT
-12778 | 37h22 | filmography-george-a-romero | Filmography: George A. Romero
-12649 | 1h15 | famous.ghost.stories.1961 | Famous Ghost Stories (1961)
-12591 | 1h19 | PaoloHeuschsTheDaySkyExploded1958Hq | Paolo Heusch's THE DAY THE SKY EXPLODED (1958) HQ
-12465 | 1h45 | dead-girls-1990_202408 | Dead Girls (1990)
+12769 | 1h21 | horror-of-dracula-1958_202406 | Horror Of Dracula 1958
+12684 | 1h40 | the-lost-boys-1987-vhs-rip | THE LOST BOYS 1987 VHS RIP
+12621 | 1h19 | PaoloHeuschsTheDaySkyExploded1958Hq | Paolo Heusch's THE DAY THE SKY EXPLODED (1958) HQ
+12522 | 1h45 | dead-girls-1990_202408 | Dead Girls (1990)
+12452 | 1h10 | SpacemasterX7_201602 | Space Master X-7
 12412 | 1h31 | TheAsylumWhenAKillerCalls | When A Killer Calls
 12398 | 1h43 | the-fearless-vampire-killers | The Fearless Vampire Killers
-12390 | 1h10 | SpacemasterX7_201602 | Space Master X-7
-12351 | 1h24 | TheKissOfTheVampire1963 | The Kiss Of The Vampire 1963
+12394 | 1h24 | TheKissOfTheVampire1963 | The Kiss Of The Vampire 1963
+12322 | 1h20 | the-curse-of-the-mummys-tomb | The Curse of the Mummy's Tomb
 12304 | 1h28 | the-x-from-outer-space | The X From Outer Space
-12290 | 1h20 | the-curse-of-the-mummys-tomb | The Curse of the Mummy's Tomb
+12303 | 1h07 | WhiteZombieHQ | White Zombie HQ
 12288 | 1h41 | the-vampire-happening | The Vampire Happening
-12258 | 1h40 | the-lost-boys-1987-vhs-rip | THE LOST BOYS 1987 VHS RIP
-12254 | 1h07 | WhiteZombieHQ | White Zombie HQ
-12099 | 1h36 | cruel-jaws-a-bruno-mattei-film | Cruel Jaws (1995) SYNDER CUT BD RIP
-12085 | 1h34 | TheFleshandtheFiends1960 | The Flesh and the Fiends
-12085 | 1h32 | embrace.of.the.-vampire.-1995.1080p.-blu-ray.x-264.-yify_202204 | Embrace.of.the. Vampire. 1995.1080p. Blu Ray.x 264. YIFY
-11953 | 1h21 | horror-of-dracula-1958_202406 | Horror Of Dracula 1958
-11935 | 2h45 | elviras-halloween-special-1986 | Elvira's (2nd MTV) Halloween Special
-11849 | 1h36 | loveatfirstbite1979 | Love At First Bite (FULL MOVIE) (1979)
+12225 | 1h32 | embrace.of.the.-vampire.-1995.1080p.-blu-ray.x-264.-yify_202204 | Embrace.of.the. Vampire. 1995.1080p. Blu Ray.x 264. YIFY
+12136 | 1h36 | cruel-jaws-a-bruno-mattei-film | Cruel Jaws (1995) SYNDER CUT BD RIP
+12130 | 1h34 | TheFleshandtheFiends1960 | The Flesh and the Fiends
+12023 | 2h45 | elviras-halloween-special-1986 | Elvira's (2nd MTV) Halloween Special
+11936 | 37h17 | 1987.-dark-tower | Filmography: Freddie Francis
+11898 | 1h36 | loveatfirstbite1979 | Love At First Bite (FULL MOVIE) (1979)
+11883 | 38h41 | frankenstein-movies | Frankenstein Movies
+11853 | 1h36 | NightOfTheLivingDead1968ColorizedGeorgeA.Romero | Night Of The Living Dead ( 1968 Colorized George A. Romero)
 11843 | 1h41 | lifeforce_201902 | Lifeforce
-11833 | 38h41 | frankenstein-movies | Frankenstein Movies
-11804 | 1h36 | NightOfTheLivingDead1968ColorizedGeorgeA.Romero | Night Of The Living Dead ( 1968 Colorized George A. Romero)
-11788 | 37h17 | 1987.-dark-tower | Filmography: Freddie Francis
+11790 | 1h29 | dracula.-dead.-and.-loving.-it.-1995.1080p.-blu-ray.x-264.-aac-yts.-mx | Dracula. Dead. And. Loving. It. 1995.1080p
 11777 | 1h01 | shocking-menu-2 | Shocking Menu 2
-11741 | 1h28 | childs-play-1988-vhs-rip | CHILDS PLAY 1988 VHS RIP
-11735 | 1h37 | VampireHunterDBloodlust_201612 | Vampire Hunter D Bloodlust
-11693 | 1h29 | dracula.-dead.-and.-loving.-it.-1995.1080p.-blu-ray.x-264.-aac-yts.-mx | Dracula. Dead. And. Loving. It. 1995.1080p
-11652 | 1h28 | NosferatuLeVampire | Nosferatu Le Vampire (1922)
-11605 | 1h20 | invasion-of-the-body-snatchers-1956_202511 | Invasion of the Body Snatchers (1956)
-11570 | 3h20 | 1FangsEnglishSubs | Anyab (Fangs) (Egyptian Rocky Horror)
-11565 | 1h37 | Mister_Vampire_English_Subtitled_Chinese_Horror | Mister Vampire English Subtitled Chinese Horror
-11461 | 2h21 | BLOODLUSCARNIVALSOULS | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: BLOODLUST & CARNIVAL OF SOULS
-11333 | 1h55 | dhm.mkv-only.-lovers.-left.-alive.-2013 | DHV.MKV.0nly.Lovers.Left.Alive. 2013
+11756 | 1h37 | VampireHunterDBloodlust_201612 | Vampire Hunter D Bloodlust
+11730 | 1h28 | NosferatuLeVampire | Nosferatu Le Vampire (1922)
+11642 | 1h37 | Mister_Vampire_English_Subtitled_Chinese_Horror | Mister Vampire English Subtitled Chinese Horror
+11588 | 3h20 | 1FangsEnglishSubs | Anyab (Fangs) (Egyptian Rocky Horror)
+11551 | 2h21 | BLOODLUSCARNIVALSOULS | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: BLOODLUST & CARNIVAL OF SOULS
+11509 | 1h18 | plan.-9.-from.-outer.-space.-1957 | Plan 9 from Outer Space (1957)
+11471 | 1h29 | big-scare-the-tender-dracula-1974 | Big Scare, The, Tender Dracula 1974
+11366 | 1h55 | dhm.mkv-only.-lovers.-left.-alive.-2013 | DHV.MKV.0nly.Lovers.Left.Alive. 2013
+11340 | 1h32 | dark-tales-of-japan | Dark Tales Of Japan [2004]
+11327 | 1h05 | the.-black.-cat.-1934 | The Black Cat (1934)
+11306 | 1h25 | SilentNightBloodyNightUPGRADE | Silent Night, Bloody Night UPGRADE
+11279 | 2h17 | dawn-of-the-dead-1978-director-s-cut | DAWN OF THE DEAD (1978) DIRECTOR' S CUT
 11274 | 1h36 | zombie-1979-001 | ZOMBIE (1979)
-11258 | 2h17 | dawn-of-the-dead-1978-director-s-cut | DAWN OF THE DEAD (1978) DIRECTOR' S CUT
-11257 | 1h25 | SilentNightBloodyNightUPGRADE | Silent Night, Bloody Night UPGRADE
-11255 | 1h32 | dark-tales-of-japan | Dark Tales Of Japan [2004]
-11205 | 1h29 | big-scare-the-tender-dracula-1974 | Big Scare, The, Tender Dracula 1974
-11124 | 1h18 | plan.-9.-from.-outer.-space.-1957 | Plan 9 from Outer Space (1957)
-11106 | 57m | TheApe1940 | The Ape (1940)
-11083 | 3h02 | the-best-of-guinea-pig-vhs | The Best Of Guinea Pig VHS
-10958 | 1h30 | the-profane-exhibit | The Profane Exhibit (2013)
-10955 | 3h36 | SpooksRunWild_weirdnessBadMovie | Spooks Run Wild_Weirdness bad Movie
-10945 | 1h52 | 2ElAmanecerDeLosMuertosVivientesZombie1978 | 2 El Amanecer De Los Muertos Vivientes Zombie ( 1978)
-10880 | 1h31 | the-vampire-lovers-1970_202406 | The Vampire Lovers (1970)
-10858 | 1h05 | the.-black.-cat.-1934 | The Black Cat (1934)
-10850 | 1h30 | MultipleManiacsVz | Multiple Maniacs Vz
-10845 | 2h26 | DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: NIGHTMARE CASTLE and CEMETARY OF THE LIVING DEAD
-10834 | 1h01 | she-wolf-of-london-1946_202106 | She-Wolf of London - 1946
-10824 | 1h40 | DeepRed256K | Deep Red 256 K Stream
-10802 | 18h31 | saga-viernes-13-microhd-1080-px | Saga Viernes 13
-10801 | 1h09 | the-halloween-tree_202210 | The Halloween Tree
-10736 | 1h25 | AssignmentTerror1970 | Assignment: Terror (AKA Dracula vs. Frankenstein) 1970
-10733 | 1h38 | infection-2004 | Infection [2004]
-10730 | 1h19 | scatv-114_AdultHalloweenLoop_1994 | Halloween Loop Tape
+11184 | 1h30 | the-profane-exhibit | The Profane Exhibit (2013)
+11174 | 57m | TheApe1940 | The Ape (1940)
+11089 | 1h31 | the-vampire-lovers-1970_202406 | The Vampire Lovers (1970)
+11029 | 3h02 | the-best-of-guinea-pig-vhs | The Best Of Guinea Pig VHS
+11026 | 18h31 | saga-viernes-13-microhd-1080-px | Saga Viernes 13
+11017 | 3h36 | SpooksRunWild_weirdnessBadMovie | Spooks Run Wild_Weirdness bad Movie
+10996 | 2h26 | DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: NIGHTMARE CASTLE and CEMETARY OF THE LIVING DEAD
+10964 | 7h40 | nickelodeon-halloween | Nickelodeon: Halloween
+10946 | 1h52 | 2ElAmanecerDeLosMuertosVivientesZombie1978 | 2 El Amanecer De Los Muertos Vivientes Zombie ( 1978)
+10893 | 59m | FrightmarestheseriesOneStepBeyondVolume1 | Frightmares the series - "One Step Beyond" Volume 1
+10853 | 1h30 | MultipleManiacsVz | Multiple Maniacs Vz
+10852 | 1h40 | DeepRed256K | Deep Red 256 K Stream

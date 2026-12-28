@@ -1,20 +1,20 @@
-# Ch 155 European TV (fr): 215 tapes
+# Ch 155 European TV (fr): 218 tapes
 # [flags] views | length | archive id | title
-[SERIES,LONG] 109688 | 15h58 | ley-y-orden-unidad-de-victimas-especiales-01x-18-canal-de-chat | Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p
+[SERIES,LONG] 109749 | 15h58 | ley-y-orden-unidad-de-victimas-especiales-01x-18-canal-de-chat | Ley Y Orden Unidad De Víctimas Especiales Temporada 1 Latino 720p
 97367 | 1h37 | la-haine-1995_202211 | La Haine (1995)
 [LONG] 65517 | 19h41 | integrale_des_emissions_de_META_TV_TEPA_telechargement_metatv | intégrale des émissions de Méta TV (Tépa, Patrick D'Hondt, résistance, France, Français)
 [SERIES,LONG] 64870 | 10h18 | 01.dvdripsvat.en | The Nine Lives of Nestor Makhno (2006 tv series) (EN subtitles)
-[LONG] 61499 | 16h04 | nana-tour-with-svt | Nana Tour With Svt
+[LONG] 61555 | 16h04 | nana-tour-with-svt | Nana Tour With Svt
 58107 | 1h31 | Zwenigora | Zwenigora (Звенигора)
 [SERIES] 48693 | 2h22 | IdiISmotriAKAComeAndSee.1985.720p.BluRay.AVCMfcorrea | Idi I Smotri (Come And See, Ven y mira). 1985.720p.
 [LONG] 48205 | 13h56 | algeria_memory | documentaries about algeria modern memory
 [LONG] 44886 | 3h31 | nu-pogodi-complete | Nu Pogodi- Complete Era
-39190 | 52m | nuit_nue_canal_plus | Canal+ - La Nudité toute nue - 2007
+39542 | 52m | nuit_nue_canal_plus | Canal+ - La Nudité toute nue - 2007
 39122 | 1h49 | dead-mans-bluff-zhmurki | Dead Man's Bluff (Zhmurki/Жмурки)
 [LONG] 38345 | 3h47 | ENDCIV_Resist_or_Die | END:CIV Resist or Die
 37433 | 26m | SmartTV95 | Smart TV
 37178 | 27m | 20221002-Madicken-1.-Du-ar-inte-klok-Madicken | 20221002-Madicken-1.-Du-ar-inte-klok-Madicken
-[LONG] 32378 | 10h07 | trio_nrk | Trio (Sesong 1-3)
+[LONG] 32806 | 10h07 | trio_nrk | Trio (Sesong 1-3)
 [LONG] 31736 | 3h08 | LeRomanDeRenard_1930 | Le Roman De Renard / The Tale of the Fox (1930)
 31213 | 2h03 | possession-zulawski | Possession (1981)
 29861 | 1h36 | calmos-1976-audio-track-2 | Calmos / Calm Down (1976)
@@ -23,9 +23,9 @@
 27561 | 1h18 | TemptationOfB.russianScienceFictionFilmEnglishSubtitles | Temptation of B. aka Iskushenie B. [Russian Science Fiction Film English Subtitles]
 26302 | 25m | 20220530-Emil-i-Lonneberga-Avsnitt-1 | 20220530-Emil-i-Lonneberga-Avsnitt-1
 26191 | 1h23 | CordkillersEp203 | Cordkillers Ep 203
-25930 | 2h07 | operation-klotty-hela-serien | Operation Klotty - Hela Serien
+25945 | 2h07 | operation-klotty-hela-serien | Operation Klotty - Hela Serien
 [SERIES] 25242 | 1h57 | szamanka.-1996.-rerip.-dvdrip-athei-st | Szamanka (1996)
-24078 | 20m | punkcast865-02 | Acid Mothers Temple & The Cosmic Inferno - Canal Room NYC - Oct 21 2005
+24089 | 20m | punkcast865-02 | Acid Mothers Temple & The Cosmic Inferno - Canal Room NYC - Oct 21 2005
 [LONG] 23654 | 3h37 | only-fools-2001 | Only Fools & Horses Specials 2001-2003 (Uncut)
 [LONG] 22688 | 12h41 | TPMP201906201500k | TPMP 20190620 1500k
 [LONG] 22629 | 15h33 | 3ommarol_Ard_2 | 3ommarol_Ard_2
@@ -35,27 +35,27 @@
 21196 | 4m | 20230215-Lokala-Nyheter-Stockholm-15-feb-19-55 | 20230215-Lokala-Nyheter-Stockholm-15-feb-19-55
 [LONG] 21189 | 37h31 | cacada-no-canal-da-morte-1988 | Filmes de terror e terror trash
 [LONG] 21004 | 3h33 | Algeria | Algeria : La Guerre d'Algerie parts 2,3,4,5
-20467 | 1h25 | les-fugitifs-1986 | Les Fugitifs (1986)
+20505 | 1h25 | les-fugitifs-1986 | Les Fugitifs (1986)
 20337 | 25m | Panamaby1914 | Panama by Air (Reel 4)
 19996 | 1h21 | IdaPolishFilm_201407 | Ida = Polish Film
-19132 | 1h49 | la-folie-des-grandeurs_20230628 | La Folie Des Grandeurs
-18860 | 2h47 | nuovo-cinema-paradiso-1988 | Cinema Paradiso (1988)
-[LONG] 18837 | 3h52 | rai-naruto-shippuden-s-1-e-01-in-hindi | [ RAI] Naruto Shippuden S 1 E 01 In Hindi
+19185 | 1h49 | la-folie-des-grandeurs_20230628 | La Folie Des Grandeurs
+18906 | 2h47 | nuovo-cinema-paradiso-1988 | Cinema Paradiso (1988)
+[LONG] 18857 | 3h52 | rai-naruto-shippuden-s-1-e-01-in-hindi | [ RAI] Naruto Shippuden S 1 E 01 In Hindi
 18619 | 57m | 20210117-Tunna-bla-linjen-Avsnitt-1 | 20210117-Tunna-bla-linjen-Avsnitt-1
-18368 | 1h30 | le-tatoue-1968 | Le Tatoué (1968)
+18395 | 1h30 | le-tatoue-1968 | Le Tatoué (1968)
+[LONG] 18378 | 6h18 | nordic-whisper | Nordic Whisper
 18298 | 48m | 24h-a-montalivet-01 | Canal Plus - 24 heures à montalivet - 1993
-[LONG] 18225 | 6h18 | nordic-whisper | Nordic Whisper
-17890 | 23m | palestro_lakhdaria | scenes de l'ex-Palestro, Lakhdaria
+17898 | 23m | palestro_lakhdaria | scenes de l'ex-Palestro, Lakhdaria
 [SERIES] 17864 | 1h44 | lilya.-4-ever.-2002.1080p.-webrip.x-264.-aac-5.1-yts.-mx-copy | Lilya 4-Ever (2002) ENG subtitles
 [LONG] 17317 | 5h01 | gjengen-pa-taket | Gjengen På Taket
 [LONG] 17277 | 8h32 | algeriafr | Crisis of Algeria
 16978 | 50m | brutal-storm-vahset-kasirgasi-1985 | Brutal Storm [Vahset Kasirgasi] (1985)
-16675 | 1h15 | uso_battleship_potemkin | Battleship Potemkin
+16690 | 1h15 | uso_battleship_potemkin | Battleship Potemkin
 [LONG] 16514 | 16h47 | 1-x-01_202502 | t1
 [SERIES] 16437 | 6m | UniversalNewsreelVolume35Release6007-23-1962 | Universal Newsreel Volume 35, Release 60, 07/23/1962
-16269 | 6m | thecosmonaut-s070 | S070
+16283 | 6m | thecosmonaut-s070 | S070
 15778 | 1h45 | laile-ou-la-cuisse-1976 | L'aile Ou La Cuisse (1976)
-15613 | 1h56 | lallee-du-roi-part-1 | Françoise Chandernagor - L'allée Du Roi Partie 1 - French TV 1995
+15617 | 1h56 | lallee-du-roi-part-1 | Françoise Chandernagor - L'allée Du Roi Partie 1 - French TV 1995
 15145 | 2h04 | UlisseIlPiacereDellaScopertaAlessandroMagnoQuandoUnUomoDiventaLeggenda | Ulisse Il Piacere Della Scoperta Alessandro Magno Quando Un Uomo Diventa Leggenda
 15126 | 6m | france_2_bel_et_bien_viviane_tiar_naturisme | France 2 - Bel et bien - Viviane Tiar naturisme - 2024
 15086 | 24m | 20220602-Emil-i-Lonneberga-Avsnitt-2 | 20220602-Emil-i-Lonneberga-Avsnitt-2
@@ -64,14 +64,14 @@
 [SERIES,LONG] 14853 | 9h43 | south-park-la-serie-vf | South Park ☆ La Série ☆ VF ☆ 1997-2024
 14850 | 1h13 | 1967_20211029 | Viy (Вий), 1967 (rus. with eng. subtitles)
 [LONG] 14823 | 5h06 | michel-aus-loenneberga-1974-tv | Michel aus Lönneberga (1974)
-14752 | 2h04 | lallee-du-roi-part-2 | Françoise Chandernagor - L'allée Du Roi Partie 2 - French TV 1995
+14757 | 2h04 | lallee-du-roi-part-2 | Françoise Chandernagor - L'allée Du Roi Partie 2 - French TV 1995
 14675 | 26m | 20221009-Madicken-2.-Den-stora-avlusningen | 20221009-Madicken-2.-Den-stora-avlusningen
 [SERIES,LONG] 14617 | 4h42 | hk-super-style | HK: Super Style! WEB-DL
-14413 | 1h23 | la-traversee-de-paris-1956 | La Traversee De Paris (1956)
+14481 | 1h23 | la-traversee-de-paris-1956 | La Traversee De Paris (1956)
 14406 | 25m | 20220613-Emil-i-Lonneberga-Avsnitt-5 | 20220613-Emil-i-Lonneberga-Avsnitt-5
 14305 | 2h53 | Edgar-Wallace_Der-Hexer_Neues-vom-Hexer_Krimi-Klassiker | Edgar Wallace • Der Hexer/ Neues vom Hexer • Krimi-Klassiker
 [SERIES] 14101 | 2h15 | pingu-the-complete-series-3 | Pingu - The Complete Series 3
-14053 | 1h25 | mais-ou-est-donc-passee-la-7eme-compagnie | Mais Où Est Donc Passée La 7ème Compagnie
+14079 | 1h25 | mais-ou-est-donc-passee-la-7eme-compagnie | Mais Où Est Donc Passée La 7ème Compagnie
 [LONG] 13907 | 5h40 | guds-tre-flickor-avsnitt-2 | Guds Tre Flickor - Alla avsnitt
 [SERIES,LONG] 13855 | 9h40 | code-lyoko-s-05-e-123-the-trap | Code Lyoko & Code Lyoko Evolution - Full Series
 13797 | 56m | CordkillersEp40 | Cordkillers Ep 40
@@ -83,11 +83,11 @@
 [SERIES] 13155 | 1h12 | bear-nella-grande-casa-blu-volume-6 | Bear Nella Grande Casa Blu - Volume 6 "Siamo Tutti Speciali"
 [LONG] 12986 | 4h24 | bauhaus_un-temps-nouveau_zdf_arte_2019 | Bauhaus • Un temps nouveau • arte ZDF 2019
 [SERIES,LONG] 12977 | 17h17 | iron-chef-s01-vostfr-1080p-hdlight-x265_ | Iron Chef S01 VOSTFR 1080p HDLight x265
-12948 | 1h36 | la-cage-aux-folles-1978 | La Cage Aux Folles ( 1978)
+12974 | 1h36 | la-cage-aux-folles-1978 | La Cage Aux Folles ( 1978)
+[SERIES,LONG] 12871 | 4h58 | rvbcomplete-bdrip-av1 | Red vs. Blue Complete BDRip+Web Extras SVT-AV1 10-Bit OPUS Audio
 12845 | 1h00 | CordkillersEp72 | Cordkillers Ep 72
-[SERIES,LONG] 12825 | 4h58 | rvbcomplete-bdrip-av1 | Red vs. Blue Complete BDRip+Web Extras SVT-AV1 10-Bit OPUS Audio
-12566 | 8m | mariage-naturiste-a-agde-ya-pas-photo-tf-1 | TF1 - Ya Pas Photo - Tout nus et tout mariés
-12449 | 1h29 | les-vieux-de-la-vieille-1960 | Les Vieux De La Vieille (1960)
+12664 | 8m | mariage-naturiste-a-agde-ya-pas-photo-tf-1 | TF1 - Ya Pas Photo - Tout nus et tout mariés
+12570 | 1h29 | les-vieux-de-la-vieille-1960 | Les Vieux De La Vieille (1960)
 12228 | 44m | Der_glaeserne_Deutsche | Der gläserne Deutsche - Wie Bürger ausgespäht werden
 12221 | 26m | 20220821-Madicken-1.-Sommardag-pa-Junibacken | 20220821-Madicken-1.-Sommardag-pa-Junibacken
 12182 | 1h56 | animales-nocturnos | ANIMALES NOCTURNOS
@@ -96,14 +96,14 @@
 [LONG] 11984 | 37h03 | classical-2-l-the-nordic-sound-audiophile-reference-recordings | SACD 5.1 Classical Music Albums
 11859 | 41m | STEp72 | STEp 72
 [LONG] 11808 | 13h46 | zdfinfo-dokus | ZDFinfo Dokus & Reportagen Videos
-11687 | 58m | lovethosetrains | Love those Trains
+11754 | 58m | lovethosetrains | Love those Trains
 11609 | 58m | 20210203-Uppdrag-granskning-Stockholms-ensammaste-man- | 20210203-Uppdrag-granskning-Stockholms-ensammaste-man-
-11439 | 1h16 | y-2-mate.is-hazal-1979-tu-rk-fi-lmi-full-hd-tu-rkan-s-oray-talat-bulut-hl-4-ioeo | Hazal(1979)
+11462 | 1h16 | y-2-mate.is-hazal-1979-tu-rk-fi-lmi-full-hd-tu-rkan-s-oray-talat-bulut-hl-4-ioeo | Hazal(1979)
 11418 | 19m | XboxDazecomPerfectDarkXbox360GermanTVShowRareGames | Perfect Dark - Xbox 360 - German TV Show - Rare Games
 11369 | 1h16 | FilibusMarioRoncoroni1915 | Filibus, o misterioso pirata aéreo (Mario Roncoroni, 1915)
 11361 | 24m | 20220620-Emil-i-Lonneberga-Avsnitt-7 | 20220620-Emil-i-Lonneberga-Avsnitt-7
 11247 | 25m | 20220609-Emil-i-Lonneberga-Avsnitt-4 | 20220609-Emil-i-Lonneberga-Avsnitt-4
-[SERIES] 10956 | 2h46 | solaris.-1971.720p.-blu-ray.x-264-yts.-am | Solaris [Солярис] 1972 Subbed EN
+[SERIES] 10998 | 2h46 | solaris.-1971.720p.-blu-ray.x-264-yts.-am | Solaris [Солярис] 1972 Subbed EN
 [SERIES] 10880 | 2h14 | pingu-the-complete-series-4 | Pingu - The Complete Series 4
 10834 | 10m | Throught1912 | [Through the Canal Bottom]
 [SERIES] 10813 | 30m | SnowdenInterviewInEnglishARD480p | Snowden Interview In English ARD 480p
@@ -111,107 +111,110 @@
 10764 | 2h46 | hyper-normalisation-2016-subs-by-adam-curtis-a-different-experience-of-realit | HyperNormalisation Documentary By Adam Curtis - A Different Experience Of Reality
 10732 | 27m | paradis-latin-rtp-1 | Paradis Latin - Canal 1 1989 - +18
 10649 | 1h31 | claudine-en-menage | Claudine en ménage
+10646 | 1h43 | les-barbouzes-1964 | Les Barbouzes (1964)
 10599 | 10m | 20240116-Lokala-Nyheter-Norrbotten-16-jan-21-50 | 20240116-Lokala-Nyheter-Norrbotten-16-jan-21-50
 10590 | 24m | 20220623-Emil-i-Lonneberga-Avsnitt-8 | 20220623-Emil-i-Lonneberga-Avsnitt-8
-10516 | 1h43 | les-barbouzes-1964 | Les Barbouzes (1964)
+10410 | 1h42 | le-petit-monde-de-don-camillo-1-1952 | Le Petit Monde De Don Camillo (1952)
 10338 | 24m | 20220627-Emil-i-Lonneberga-Avsnitt-9 | 20220627-Emil-i-Lonneberga-Avsnitt-9
 10325 | 1h54 | Malevil | Malevil (1981)
 10292 | 24m | 20220707-Emil-i-Lonneberga-Avsnitt-12 | 20220707-Emil-i-Lonneberga-Avsnitt-12
-10288 | 1h42 | le-petit-monde-de-don-camillo-1-1952 | Le Petit Monde De Don Camillo (1952)
 [LONG] 10270 | 12h04 | die-sendung-mit-der-maus-various-episodes-from-1995-2000 | Die Sendung mit der Maus - Various Episodes from 1995-1999
 10230 | 27m | ARDMediathek-Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNTVjN2ZhZWYtMDg0OS00Mzk3LWJmYjYtMjVlM2E0OWY0NzJl | Der Tatortreiniger: Folge 1: Ganz normale Jobs (S01/E01)
 10132 | 1h34 | projection-privee_202309 | Projection privée
 10117 | 1h34 | eaux-profondes | Eaux profondes
-10092 | 33m | youtube-IHwRicTIMxw | Youtube: IHwRicTIMxw - Winnie the Pooh 123s Full
-10019 | 2h41 | shin-chan-ita-mediaset | Shin-Chan primo ciclo italiano mediaset sat-rip (ITA)
+10117 | 33m | youtube-IHwRicTIMxw | Youtube: IHwRicTIMxw - Winnie the Pooh 123s Full
+10092 | 2h41 | shin-chan-ita-mediaset | Shin-Chan primo ciclo italiano mediaset sat-rip (ITA)
 [LONG] 9771 | 3h28 | DocteurLaPelucheS01 | Docteur-La-Peluche-S01
 9757 | 1h29 | Tatort_Im-Schmerz-geboren_hr_2014 | Im Schmerz geboren • Reihe Tatort • ARD 2014
 [LONG] 9701 | 33h24 | REUP_TPMP_S02 | TPMP_S02
 9686 | 56m | algerian | Algeria : La Guerre d'Algerie part 1
+9622 | 1h39 | un-singe-en-hiver-1961 | Un Singe En Hiver (1962)
 9600 | 27m | 20220711-Emil-i-Lonneberga-Avsnitt-13 | 20220711-Emil-i-Lonneberga-Avsnitt-13
 [LONG] 9499 | 3h22 | Contested-Spaces-Video-Project | Contested Spaces Video Project
-9469 | 1h39 | un-singe-en-hiver-1961 | Un Singe En Hiver (1962)
 9461 | 1h25 | MarcelinoChlebIWinoMarcelinoPanYVino-1955napisyPl.flv | Marcelino Chleb i Wino Marcelino pan y vino - (1955) [Napisy PL].flv
-9274 | 13m | thecosmonaut-s159 | S159
+9448 | 13m | thecosmonaut-s159 | S159
+[LONG] 9223 | 8h54 | mai-dire-tv | Mai dire TV
 9220 | 4m | videosdelagranja | Momia Es (Canal Oficial Juguemos En El Campo)
 [LONG] 9217 | 8h59 | eagles-2019_2022 | Eagles (2019–2022)
-[LONG] 9163 | 8h54 | mai-dire-tv | Mai dire TV
+[LONG] 9142 | 8h56 | the-borgias-08_202211 | The Borgias (1981) BBC/RAI TV Series
 9136 | 1h30 | Chapaev | Chapaev
-[LONG] 9111 | 8h56 | the-borgias-08_202211 | The Borgias (1981) BBC/RAI TV Series
-9095 | 1h23 | on-a-retrouve-la-7eme-compagnie | On A Retrouvé La 7ème Compagnie !
-9033 | 1h23 | le-gentleman-d-epsom | Le Gentleman D'Epsom (1962)
-9021 | 1h12 | video-rai.-tv-rai-cinema-inferno-di-sogno | 叛女・夢幻地獄 / Inferno di sogno
+9131 | 1h23 | on-a-retrouve-la-7eme-compagnie | On A Retrouvé La 7ème Compagnie !
+9062 | 1h23 | le-gentleman-d-epsom | Le Gentleman D'Epsom (1962)
+9027 | 1h12 | video-rai.-tv-rai-cinema-inferno-di-sogno | 叛女・夢幻地獄 / Inferno di sogno
+9018 | 1h25 | zubuk_restore | Zübük (Restore Edilmiş)
 9011 | 26m | 20220821-Madicken-Sommardag-pa-Junibacken | 20220821-Madicken-Sommardag-pa-Junibacken
 9007 | 10m | MUSHROOMHOUSE.CARTOONWithEnglishSubtitles | The Mushroom House (Грибной дом) Soviet cartoon with English subtitles
-8989 | 1h25 | zubuk_restore | Zübük (Restore Edilmiş)
 8932 | 43m | Unter-Gangstern_Bei-der-Cosa-Nostra-in-Sizilien_ZDF_2020 | Bei der Cosa Nostra in Sizilien • Unter Gangstern • ZDF 2020
 [SERIES,LONG] 8895 | 9h23 | skyland-s-01-e-06-the-eye-of-the-storm | Skyland - Full Series
-8858 | 30m | rtl-news-2022-09-07 | RTL Nieuws 2022-09-07
-8736 | 1h46 | le-retour-de-don-camillo-2-1953 | Le Retour De Don Camillo (1953)
+8891 | 30m | rtl-news-2022-09-07 | RTL Nieuws 2022-09-07
+8846 | 1h46 | le-retour-de-don-camillo-2-1953 | Le Retour De Don Camillo (1953)
+[SERIES,LONG] 8664 | 6h31 | yo-kai-watch-s01-multi-1080p.web-h264-egen | Yo-kai Watch - Season 1 HBO Max Nordic Multi-Audio Web-DL (Episodes 1-19)
 8643 | 10m | ITE_S1_E17 | It's the end of the world as we know it and I feel fine Episode 17
 8601 | 8m | ITE_S1_E15A | It's the End of The World As We Know it and I Feel Fine Episode 15
-[SERIES,LONG] 8574 | 6h31 | yo-kai-watch-s01-multi-1080p.web-h264-egen | Yo-kai Watch - Season 1 HBO Max Nordic Multi-Audio Web-DL (Episodes 1-19)
 8558 | 1h25 | Turk.Sinemasi.Nostalji.Kusagi.Ali.Baba.ve.Kirk.Haramiler.1971.DVB.XviD.by.ramses77.TORA | Ali Baba Ve Kırk Haramiler (1971) DVBRip
 [LONG] 8550 | 11h17 | DeMolS9 | De Mol Seizoen 9
-8483 | 1h31 | le-solitaire.-belmondo.-fr | Le Solitaire / The Loner (1987)
-8438 | 2h12 | philosophy-of-a-knife-part-2 | Philosophy Of A Knife Part 2
+8506 | 1h31 | le-solitaire.-belmondo.-fr | Le Solitaire / The Loner (1987)
+8498 | 2h12 | philosophy-of-a-knife-part-2 | Philosophy Of A Knife Part 2
+8446 | 35m | nos-news-2024-01-19 | NOS Achtuurjournaal 2024-01-19
 8416 | 58m | 20210117-Tunna-bla-linjen-Avsnitt-2 | 20210117-Tunna-bla-linjen-Avsnitt-2
+8398 | 1h40 | on-a-vole-la-cuisse-de-jupiter-1979 | On A Vole La Cuisse De Jupiter (1979)
 8390 | 5m | m_A_043 | A
-8387 | 35m | nos-news-2024-01-19 | NOS Achtuurjournaal 2024-01-19
 8378 | 43m | 08-weak-hero-i | 08 WEAK HERO I
 8340 | 1h18 | absences-repetees | Absences Répétées / Repeated Absences (1972)
 [LONG] 8312 | 3h00 | 0848-antiguitats | Doraemon (Valencian Dub, 1994)
 [SERIES] 8306 | 1h23 | tri-orisky-pro-popelku-1973-remast.-2014-fhd-1080p-hb-4000-aac-224-lr-240-orig.o | Tři Oříšky Pro Popelku 1973
-8290 | 1h40 | on-a-vole-la-cuisse-de-jupiter-1979 | On A Vole La Cuisse De Jupiter (1979)
 [LONG] 8289 | 28h37 | REUP_TPMP_201211 | TPMP_201211
 8277 | 1h25 | Edgar-Wallace_Der-Zinker_Krimi-Klassiker_1963 | Edgar Wallace • Der Zinker • Krimi-Klassiker 1963
+8205 | 1h16 | le-retour-du-grand-blond-1974 | Le Retour Du Grand Blond ( 1974)
 [LONG] 8185 | 9h52 | Ard_AlAnbia2 | Ard_AlAnbia2
-8181 | 1h16 | le-retour-du-grand-blond-1974 | Le Retour Du Grand Blond ( 1974)
 [LONG] 8168 | 21h38 | REUP_TPMP_201210 | TPMP_201210
 [LONG] 8163 | 40h29 | REUP_TPMP_S03_2 | TPMP_S03_2
 [SERIES] 8073 | 1h18 | asterix-erobert-rom-dvd | Asterix erobert Rom
 8001 | 36m | TPMP201906201500kP2 | TPMP 20190620 800k P 2
 7996 | 1h43 | mademoiselle-66 | Mademoiselle (1966)
 7950 | 7m | ITE_S1_E18 | It's the end of the world as we know it and I feel fine Episode 18
-7923 | 1h45 | the-beast-of-war-1988 | Nanawatai (1988) Afghan War Film
-7896 | 2h25 | parasolka | Parasolka In Circus
+7934 | 2h25 | parasolka | Parasolka In Circus
+7929 | 1h45 | the-beast-of-war-1988 | Nanawatai (1988) Afghan War Film
 7800 | 27m | 20220828-Madicken-Madicken-flyger-med-paraply | 20220828-Madicken-Madicken-flyger-med-paraply
 7800 | 2h32 | NuPogody | Nu Pogody! (Ну, погоди!)
-7736 | 1h32 | roadside-romeo | Roadside Romeo
+7747 | 1h32 | roadside-romeo | Roadside Romeo
 7698 | 6m | Panama_Canal_24hr_timelapse | Panama Canal 24 hr Time lapse
 7587 | 24m | 20220704-Emil-i-Lonneberga-Avsnitt-11 | 20220704-Emil-i-Lonneberga-Avsnitt-11
 [LONG] 7568 | 8h58 | chris-colorado | Chris Colorado Complete English Sub Season 1 (2000)
+7483 | 18m | thecosmonaut-s001 | The Cosmonaut - S001
 [LONG] 7463 | 3h32 | eagles-10.-departures | Eagles S02
 7449 | 1h28 | Tatort_DerOideDepp | Tatort - Der oide Depp
 7391 | 2h13 | YouthOfPiterTheGreatThe | Youth of Peter the Great, The
-7358 | 18m | thecosmonaut-s001 | The Cosmonaut - S001
 7336 | 1h52 | don-camillo-monseigneur-4-1961 | Don Camillo Monseigneur (1961)
-7334 | 4m | m_Mdsn_201505 | Mdsn
-7211 | 1h36 | la-chienne-1931 | La chienne (1931)
-[LONG] 7114 | 10h37 | mai-dire-gol-1994-95 | Mai dire gol 1994-95 (incompleta)
+7335 | 4m | m_Mdsn_201505 | Mdsn
+7257 | 1h36 | la-chienne-1931 | La chienne (1931)
+[LONG] 7184 | 10h37 | mai-dire-gol-1994-95 | Mai dire gol 1994-95 (incompleta)
+7164 | 1h28 | thecosmonaut-s000 | The Cosmonaut - S000
 7099 | 27m | 20220828-Madicken-2.-Madicken-flyger-med-paraply | 20220828-Madicken-2.-Madicken-flyger-med-paraply
-7066 | 1h28 | thecosmonaut-s000 | The Cosmonaut - S000
 [LONG] 7017 | 24h03 | die_anstalt | Die Anstalt
 6897 | 2h38 | ZDF-Kultnacht_Noch_mehr_Hits_der_80er | ZDF Kultnacht Noch mehr Hits der 80er
 6895 | 1h53 | IlCorsaroNero1976 | Il Corsaro Nero
+6882 | 2h41 | zdf-die-kinder-von-bullerbue-1986 | Die Kinder von Bullerbü (1986)
 6877 | 7m | Md69sn | Md 69sn
-6854 | 2h41 | zdf-die-kinder-von-bullerbue-1986 | Die Kinder von Bullerbü (1986)
 6814 | 1h23 | Edgar-Wallace_Das-indische-Tuch_Krimi-Klassiker_1963 | Edgar Wallace • Das Indische Tuch • Krimi-Klassiker 1963
 6771 | 1h00 | Polskie_Radio_Chicago | Polskie_Radio_w_Chicago ----->Polskie_Radio_Chicago -----> wiaraiwolnosc.pl
-[LONG] 6736 | 41h23 | two-hundred-years-together_202108 | Two Hundred Years Together - Aleksandr Solzhenitsyn - Audio book with text
+[LONG] 6740 | 41h23 | two-hundred-years-together_202108 | Two Hundred Years Together - Aleksandr Solzhenitsyn - Audio book with text
+6721 | 1h53 | una-vita-difficile-dino-risi-1961-b-n-576p | UNA VITA DIFFICILE ( Dino Risi, 1961 B N 576p)
 [LONG] 6718 | 5h22 | blauvogel-serie-1994-german | Blauvogel (1994) 12-teilige Serie (German)
-6709 | 1h53 | una-vita-difficile-dino-risi-1961-b-n-576p | UNA VITA DIFFICILE ( Dino Risi, 1961 B N 576p)
-[LONG] 6649 | 36h39 | tatorte_2007 | Tatorte 2007
+6716 | 1h50 | le-cerveau-1968 | Le Cerveau
+[LONG] 6694 | 36h39 | tatorte_2007 | Tatorte 2007
+6663 | 2h01 | z_20230909 | Z
 6648 | 1h14 | DzigaVertovASixthPartOfTheWorld1926 | A Sixth Part Of The World
-6647 | 2h01 | z_20230909 | Z
-6610 | 1h28 | operation-zucker-jagdgesellschaft-2016 | Operation Zucker: Jagdgesellschaft (ARD 2016)
-6597 | 1h50 | le-cerveau-1968 | Le Cerveau
+6617 | 1h28 | operation-zucker-jagdgesellschaft-2016 | Operation Zucker: Jagdgesellschaft (ARD 2016)
+6596 | 1h39 | le-poulpe | Le Poulpe - 1998
 [LONG] 6595 | 9h21 | 001aktenzeichenxyvom20.oktober1967 | Aktenzeichen XY ungelöst, Folge 1 bis 10
-6588 | 1h39 | le-poulpe | Le Poulpe - 1998
 6583 | 11m | ITE_S1_E19 | It's the end of the world as we know it and I feel fine Episode 19
+[LONG] 6578 | 3h22 | shinchan2019germandub | Shin Chan (2019 German Dub)
+6552 | 1h18 | planeta.bur.-1961 | Planeta Bur (1961)
 6551 | 26m | 20221016-Madicken-3.-Ibland-upp--ibland-ner | 20221016-Madicken-3.-Ibland-upp--ibland-ner
 [SERIES,LONG] 6536 | 3h02 | bluey_s01-pl_dubbing | Bluey (Blue) Sezony 1, 2 i 3 - Polski Dubbing (WebRip)
 6513 | 1h43 | 1966DioComeTiAmoLegInternetArchive | Dio, Come Ti Amo (1966) - LEGENDADO PT-BR
 6496 | 4m | 20231226-Lokala-Nyheter-Helsingborg-26-dec-18-10 | 20231226-Lokala-Nyheter-Helsingborg-26-dec-18-10
 [SERIES] 6488 | 1h42 | MarvinZuckerman17Jan2013YiddishBookCenter | Marvin Zuckerman 17Jan2013 Yiddish Book Center
+6487 | 1h25 | la.meilleure.facon.de.marcher.1976 | The Best Way to Walk (1976)
 6473 | 42m | 20221016-Landet-runt-16-okt-02-00 | 20221016-Landet-runt-16-okt-02-00

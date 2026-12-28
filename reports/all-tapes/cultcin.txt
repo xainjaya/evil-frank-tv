@@ -1,15 +1,15 @@
-# Ch 48 Cult, Grindhouse & Midnight Movies (cultcin): 295 tapes
+# Ch 48 Cult, Grindhouse & Midnight Movies (cultcin): 290 tapes
 # [flags] views | length | archive id | title
 103509 | 2h00 | tomb-of-trash-volume-06 | Tomb Of Trash Volume 06
 74433 | 1h40 | 1971.Shaft.720p | ( 1971). Shaft. 720p
-69937 | 2h37 | the_first_spaceship_on_venus | First Spaceship on Venus, The (Schweigende Stern, Der)
+70042 | 2h37 | the_first_spaceship_on_venus | First Spaceship on Venus, The (Schweigende Stern, Der)
 65877 | 1h12 | TheEmpererJones | The Emperor Jones
 65673 | 38h53 | a-clockwork-orange-1971_202401 | Grindhouse and Exploitation Movies
 64842 | 1h15 | the-love-statue-lsd-experience-1965 | The Love Statue LSD Experience( 1965)
 61663 | 1h03 | TheApeMan | The Ape Man
-60036 | 1h17 | murder_on_lenox_ave | Murder on Lenox Avenue
+60072 | 1h17 | murder_on_lenox_ave | Murder on Lenox Avenue
 58918 | 1h03 | MadYouth | Mad Youth
-58413 | 1h08 | loudspeaker | Loudspeaker
+58507 | 1h08 | loudspeaker | Loudspeaker
 53788 | 1h40 | TheRealBruceLee1973 | The Real Bruce Lee (1973)
 50705 | 1h38 | ShockerInternetDriveIn-Week2 | Shocker Internet Drive In - Week 2
 49111 | 1h20 | SisterStreetfighter1974 | Sister Streetfighter (1974)
@@ -17,7 +17,7 @@
 47435 | 55m | CountrockulasTheaterForTheInsaneShow7 | Countrockula's Theater for the Insane show # 7
 41858 | 2h00 | tomb-of-trash-volume-02_20220327 | Tomb Of Trash Volume 02
 39223 | 1h28 | bronson.-2009.-li-mi-ted.-dvdrip.-xvi-d-amiable.osloskop.net | Bronson [Movie] [2009]
-38518 | 1h21 | y-2-mate.is-psyched-out-by-the-4-d-witch-1972-full-movie-lsd-pychic-freakout-fro | Psyched By The 4-D Witch (1973)
+38701 | 1h21 | y-2-mate.is-psyched-out-by-the-4-d-witch-1972-full-movie-lsd-pychic-freakout-fro | Psyched By The 4-D Witch (1973)
 35831 | 1h18 | deadly-mantis-1957-colorized | The Deadly Mantis 1957 colorized (Craig Stevens)
 34787 | 1h14 | HouseOnHauntedHillWidescreenVideoUpgrade | HOUSE ON HAUNTED HILL widescreen & video quality upgrade
 34629 | 1h18 | kronos-1957-colorized | Kronos 1957 colorized (Jeff Morrow)
@@ -28,47 +28,49 @@
 28713 | 1h10 | TheLostMissile | The Lost Missile
 27597 | 1h20 | 774-plan-9-from-outer-space | 774 Plan 9 From Outer Space
 27298 | 1h11 | Nekromantik | Nekromantik (w/ English subtitles)
-26371 | 1h09 | olgas-house-of-shame-1964 | Olga's House Of Shame (1964)
+26647 | 1h09 | olgas-house-of-shame-1964 | Olga's House Of Shame (1964)
 25605 | 2h43 | freaked_1993_DVD | Freaked (1993) 2005 DVD
 25182 | 1h18 | Fleshpot.on.42nd.Street.197372Worldmkv.m.k_201803 | THE GIRLS ON 42ND STREET (1973)
 24022 | 2h47 | DoubleFeatureHell4jungleJills | DOUBLE FEATURE HELL 4 (jungle jills)
 23829 | 3h10 | ShockerInternetDriveIn-Week16AkarloffKristmas | Shocker Internet Drive In - Week 16: A "Karloff Kristmas"
 23436 | 18h36 | filmography-alejandro-jodorowsky | Filmography: Alejandro Jodorowsky
-22534 | 4h49 | the-man-who-stole-the-sun-full | The Man Who Stole The Sun (1979)
-22297 | 1h28 | wind-up-midget | The Sinful Dwarf (1973) Unrated Uncut Dubbed
+22894 | 1h28 | wind-up-midget | The Sinful Dwarf (1973) Unrated Uncut Dubbed
+22615 | 4h49 | the-man-who-stole-the-sun-full | The Man Who Stole The Sun (1979)
 22072 | 1h10 | glenorglenda_201305 | Glen Or Glenda (1953) Directed by Edward D. Wood Jr.
 21940 | 1h04 | FalsePretenses | False Pretenses
 21609 | 1h26 | elsubmarinoamarillo | Yellow Submarine VOSE 1968
-21027 | 1h12 | payoff | Payoff, The
+21060 | 1h12 | payoff | Payoff, The
 20794 | 2h47 | ALIENSATTACKATTHEBIJOUdoubleFeature | ALIENS ATTACK AT THE BIJOU (double feature)
-20251 | 1h32 | violent-streets-1974-hideo-gosha | Violent Streets (1974)
-18479 | 1h48 | the-conversation-1974-gene-hackman | The Conversation [1974] [Gene Hackman]
+20462 | 1h32 | violent-streets-1974-hideo-gosha | Violent Streets (1974)
+18540 | 1h48 | the-conversation-1974-gene-hackman | The Conversation [1974] [Gene Hackman]
 18365 | 1h39 | fudoh-the-new-generation | Fudoh: The New Generation (1996)
 18313 | 49h38 | lars-von-trier-filmography | Filmography: Lars von Trier
-18151 | 1h30 | la-banda-del-carro-rojo-1978-fullscreen | La Banda Del Carro Rojo (1978)
+18246 | 1h30 | la-banda-del-carro-rojo-1978-fullscreen | La Banda Del Carro Rojo (1978)
 18040 | 1h26 | island-women-1985-vhs-rip | ISLAND WOMEN 1985 VHS RIP
 18034 | 30h24 | filmography-nathan-juran | Filmography: Nathan Juran
 17767 | 1h06 | TheKingMurder1932 | The King Murder 1932
 17564 | 3h11 | ShockerInternetDriveInWeek9-horrorHeadDoubleFeature | Shocker Internet Drive In Week 9 - "Horror Head" Double Feature
 17324 | 1h08 | desirable_lady | Desirable Lady
-16724 | 1h19 | vghpcybpcybtcgluywwgvgfwicgxotg0ksb2b3nl_201912 | This is Spinal Tap VOSE 1984
+16741 | 1h19 | vghpcybpcybtcgluywwgvgfwicgxotg0ksb2b3nl_201912 | This is Spinal Tap VOSE 1984
+16669 | 1h25 | teenagers-from-outer-space-1959 | Teenagers From Outer Space (1959) High Quality
+16486 | 18h53 | rog56_mail_105 | THE BLACK CAT, Storm over the Nile, MAN MADE MONSTER, HORROR ISLAND
 16478 | 57m | ShadowsOnTheStairsupgraded | Shadows on the Stairs (upgraded)
-16477 | 18h53 | rog56_mail_105 | THE BLACK CAT, Storm over the Nile, MAN MADE MONSTER, HORROR ISLAND
 15983 | 1h04 | WASPWOMANLASTWOMANEARTH | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE WASP WOMAN & THE LAST WOMAN ON EARTH
 15885 | 1h22 | Mania_1974 | Mania (1974)
 15216 | 1h32 | eaten-alive-1980_film | Eaten Alive! 1980
 15176 | 2h18 | DoubleFeatureHell13jungleJills3TheApocalypse | DOUBLE FEATURE HELL 13 (Jungle Jills 3: The Apocalypse)
 15041 | 1h33 | cult-of-the-damned-1969 | Cult Of The Damned( 1969)
 14943 | 57m | Narcotic_201902 | Narcotic
+14941 | 1h19 | plan-9-from-outer-space_202009 | Plan 9 From Outer Space Full Movie
 14893 | 1h14 | TheGiantGilaMonsterWidescreenQualityUpgrade | THE GIANT GILA MONSTER widescreen & quality upgrade
-14680 | 1h19 | plan-9-from-outer-space_202009 | Plan 9 From Outer Space Full Movie
 14666 | 1h05 | saldirganlar | Saldirganlar (1979)
 14312 | 1h05 | Tonight_for_Sure_1962 | Tonight for Sure (1962)
-14180 | 1h53 | strategic.-air.-command.-1955. | Strategic Air Command (1955)
+14289 | 1h53 | strategic.-air.-command.-1955. | Strategic Air Command (1955)
 13880 | 57m | EstusW.PirklesTheBurningHell | THE BURNING HELL (1974)
 13760 | 1h09 | IKilledThatMan1945 | I Killed That Man (1945)
 13448 | 1h31 | acapulco.-gold.-1976.1080p.-blu-ray.-h-264.-aac-rarbg | Acapulco Gold(1976)
 13440 | 1h10 | It_Couldnt_Have_Happened | It Couldn't Have Happened, But It Did
+13246 | 1h10 | tender-loving-care-1973-donna-young-marilyn-joi-michael-asher-lauren-simon-josh- | Tender Loving Care 1973 Donna Young, Marilyn Joi, Michael Asher, Lauren Simon, Josh Taylor
 13212 | 1h08 | Living_Ghost_movie | The Living Ghost
 13161 | 1h13 | TheBlondeCaptive | The Blonde Captive
 12748 | 1h43 | the-blair-witch-project-1999-vhs-rip | THE BLAIR WITCH PROJECT 1999 VHS RIP
@@ -76,8 +78,8 @@
 12547 | 1h11 | Wrecking_Crew_1942 | Wrecking Crew
 12334 | 1h05 | I_Live_on_Danger_1942 | I Live on Danger
 12321 | 1h11 | TheDevilsSleep1949 | The Devils Sleep 1949
+12197 | 1h34 | the.-hooked.-generation.-1968.1080p.-blu-ray.x-265-rarbg | The Hooked Generation (1968) BD RIP
 12156 | 1h09 | GOOGLEBABY | GOOGLE BABY
-12132 | 1h34 | the.-hooked.-generation.-1968.1080p.-blu-ray.x-265-rarbg | The Hooked Generation (1968) BD RIP
 12107 | 3h46 | MIT6.270IAP05 | MIT6.270IAP05
 11834 | 2h00 | Midnight1Pt1 | Midnight Movie: Harrad Experiment
 11507 | 1h12 | 1313-cougar-cult-2012-dvdrip-x-264 | 1313 Cougar Cult 2012
@@ -86,44 +88,43 @@
 11368 | 2h59 | WHODUNITNIGHTATTHEBIJOU2MysteryDoubleFeature2 | WHODUNIT NIGHT AT THE BIJOU 2 (mystery double feature 2)
 11355 | 1h39 | hollywood-hot-tubs-2 | Hollywood Hot Tubs 2
 11299 | 1h37 | mitchell-1975_202208 | Mitchell ( 1975)
-11038 | 1h26 | the-last-kungfu-monk-full-hd-movie-films-kungfu-fights-ufc-mma | " The Last Kungfu Monk" Full HD Movie #films #kungfu #fights # UFC # MMA
-10898 | 1h22 | y-2-mate.is-laserblast-1978-0-pymrt-u-7t-po-1080p-1636574507031 | Laserblast ( 1978)
+11065 | 1h26 | the-last-kungfu-monk-full-hd-movie-films-kungfu-fights-ufc-mma | " The Last Kungfu Monk" Full HD Movie #films #kungfu #fights # UFC # MMA
+11000 | 1h22 | y-2-mate.is-laserblast-1978-0-pymrt-u-7t-po-1080p-1636574507031 | Laserblast ( 1978)
 10820 | 2h33 | JailBait1954 | Jail Bait (1954)
 10773 | 1h07 | SCAREDTODEATHVideoQualityUpgrade | SCARED TO DEATH video quality upgrade
 10535 | 1h49 | misery-1990-vhs-transfer | MISERY 1990 VHS TRANSFER
 10528 | 1h42 | crimes-of-passion-1984 | Crimes Of Passion [1984]
 10510 | 3h15 | ShockerInternetDriveIn-Week23lowBudgetDriveInSpecialsDungeons | Shocker Internet Drive In - Week 23: "Low Budget Drive In Specials" Dungeons & Ghosts
-10419 | 1h56 | lifeforce.-1985.1080p.-blu-ray.x-264-yts.-am | Lifeforce (1985)
-10338 | 1h50 | the-working-class-goes-to-heaven | The Working Class Goes to Heaven (1971)
-10277 | 1h17 | the-takers-1971 | The Takers 1971
-10177 | 1h11 | missrobinhood | Miss Robin Hood
+10472 | 1h56 | lifeforce.-1985.1080p.-blu-ray.x-264-yts.-am | Lifeforce (1985)
+10377 | 1h50 | the-working-class-goes-to-heaven | The Working Class Goes to Heaven (1971)
+10326 | 1h17 | the-takers-1971 | The Takers 1971
+10225 | 1h11 | missrobinhood | Miss Robin Hood
 10022 | 1h33 | halloween-ii-1987-mca-vhs-rip | HALLOWEEN II 1987 MCA VHS RIP
+9837 | 1h35 | lord.-shango.-1975.720p.-blu-ray.x-264.-aac-yts.-mx | Lord Shango(1975)
 9823 | 1h02 | BillSpragueCollectionGLENORGLENDAEDWOOD | Bill Sprague Collection : GLEN OR GLENDA ED WOOD
 9780 | 1h33 | fox-RHPS | Fox Night at the Movies: Rocky Horror Picture Show
 9769 | 1h34 | Tribute_To_The_Fruit_Of_Paradise | The Allowed Fruit Of The Paradise
 9753 | 57m | ShakeHandsWithMurder | Shake Hands with Murder
-9743 | 1h35 | lord.-shango.-1975.720p.-blu-ray.x-264.-aac-yts.-mx | Lord Shango(1975)
 9725 | 1h09 | RebelliousDaughters1938EXPLOITATION | Rebellious Daughters ( 1938) EXPLOITATION
 9708 | 57m | SpookShowEpisode13UnluckyForSome | SPOOK SHOW EPISODE 13 Unlucky For Some
-9683 | 1h39 | videoplayback_20210516 | Zaat 1971
-9637 | 2h06 | my-four-years-in-germany-1918 | My Four Years In Germany (1918)
+9651 | 2h06 | my-four-years-in-germany-1918 | My Four Years In Germany (1918)
 9258 | 1h04 | bywhosehand | By Whose Hand?
-9199 | 1h32 | return-of-the-man-from-uncle | Return Of The Man From UNCLE
-9102 | 3h10 | murder-in-harlem-1935 | Murder in Harlem
+9257 | 1h32 | return-of-the-man-from-uncle | Return Of The Man From UNCLE
+9126 | 3h10 | murder-in-harlem-1935 | Murder in Harlem
 8965 | 1h00 | chainedgirls1965 | Chained Girls (1965)
 8926 | 45h11 | filmography-nobuhiko-obayashi | Filmography: Nobuhiko Obayashi
 8922 | 1h20 | Galaxy_Invader_1985 | Galaxy Invader (1985)
 8889 | 1h21 | ingagi-1930 | Ingagi (1930)
 8832 | 2h35 | fantastic_planet_1973 | La Planète sauvage (English Version) • Gandahar
+8809 | 2h57 | three.-girls.-s-01-e-01 | Three. Girls. S 01 E 01
 8778 | 1h18 | good.-morning.and.-goodbye.-1967 | Good Morning... and Goodbye! (1967)
-8772 | 2h57 | three.-girls.-s-01-e-01 | Three. Girls. S 01 E 01
 8765 | 1h23 | Blast_Off_Girls | Blast Off Girls (1967)
 8738 | 1h22 | army-of-darkness-1992-vhs-rip-1 | ARMY OF DARKNESS 1992 VHS RIP
-8637 | 1h36 | mary-jane-1968 | Mary Jane( 1968)
+8659 | 1h36 | mary-jane-1968 | Mary Jane( 1968)
 8606 | 1h17 | gas-or-.-it.-became.-necessary.to.-destroy.the.-world.in.-order.to.-save.-it.-19 | Gas! -Or -It Became Necessary to Destroy the World in Order to Save It(1970)
 8514 | 1h12 | DRIVEINSHOWCREATUREHAUNTEDSEALITTLESHOP | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: CREATURE FROM THE HAUNTED SEA & LITTLE SHOP OF HORRO
+8416 | 4h42 | ptp_the-ten-commandments_cecil-b-demille_m2ts_bd50_1080p_221534 | The Ten Commandments / Cecil B. DeMille / Blu-ray / BD50 / m2ts
 8397 | 1h23 | faster-pussycat-kill-kill-1965 | Faster, Pussycat! Kill! Kill! (1965)
-8371 | 4h42 | ptp_the-ten-commandments_cecil-b-demille_m2ts_bd50_1080p_221534 | The Ten Commandments / Cecil B. DeMille / Blu-ray / BD50 / m2ts
 8331 | 27h14 | filmography-tigon-british | Filmography: Tigon British Film Productions
 8031 | 1h19 | itcamefromhollywood_202003 | It Came From Hollywood (1982) John Candy
 7980 | 1h39 | society_20240229 | SOCIETY
@@ -135,11 +136,11 @@
 7665 | 52m | Desperate-Dans-Show-Me-Cam | Desperate Dan's Show-Me Cam
 7650 | 57m | Jacktown_movie_1962 | Jacktown
 7452 | 3h27 | ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial | Shocker Internet Drive In - Week 22: "Woof Woof" A Father's Day Special
+7441 | 2h22 | ye-dil-aashiqana-2002-dvdrip-xvi-d-e-su-b-x-rg | Ye Dil Aashiqana 2002 DVDRip Xvi D E Su B X RG
 7431 | 1h15 | iwasateenagewerewolf1957 | I WAS A TEENAGE WEREWOLF 1957
-7358 | 2h22 | ye-dil-aashiqana-2002-dvdrip-xvi-d-e-su-b-x-rg | Ye Dil Aashiqana 2002 DVDRip Xvi D E Su B X RG
+7402 | 54m | terroristskillersmiddleeastwackos | Terrorists, Killers & Middle-East Wackos (2005)
 7305 | 18h26 | filmography-ralph-bakshi | Filmography: Ralph Bakshi
 7242 | 3h26 | ShockerInternetDriveIn-Week51hotHerculesDoubleFeature | Shocker Internet Drive In - Week 51: "Hot Hercules" Double Feature
-7223 | 54m | terroristskillersmiddleeastwackos | Terrorists, Killers & Middle-East Wackos (2005)
 7166 | 58m | Bad_Girls_Do_Cry_1965 | Bad Girls Do Cry (1965)
 7087 | 2h00 | tomb-of-trash-volume-01_202208 | Tomb Of Trash Volume 01
 7080 | 22h54 | friday-foster-1975-1hr-29min | Pam Grier
@@ -152,137 +153,136 @@
 6757 | 1h57 | RapCityFoxyBrown | Rap City: Foxy Brown (1997)
 6731 | 2h15 | special-edition-shaft-vhs-2000 | Shaft - Special Edition (2000) VHS
 6717 | 1h55 | cinema_insomnia_starcrash | Cinema Insomnia : Starcrash
-6613 | 1h25 | the-hard-road-1970 | The Hard Road( 1970)
-6565 | 1h28 | tarzana-sesso-selvaggio-1969-360p | Tarzana Sesso Selvaggio (1969)
-6539 | 2h00 | tomb-of-trash-volume-05 | Tomb Of Trash Volume 05
+6681 | 1h25 | the-hard-road-1970 | The Hard Road( 1970)
+6635 | 1h28 | tarzana-sesso-selvaggio-1969-360p | Tarzana Sesso Selvaggio (1969)
+6591 | 2h00 | tomb-of-trash-volume-05 | Tomb Of Trash Volume 05
 6505 | 3h42 | ShockerInternetDriveIn-Week55belaClausTripleFeature | Shocker Internet Drive In - Week 55: "Bela Claus" Triple Feature
 6393 | 13h48 | filmography-harmony-korine | Filmography: Harmony Korine
-6305 | 56m | reptilicuspt.1 | Reptilicus
+6331 | 56m | reptilicuspt.1 | Reptilicus
 6252 | 2h01 | tomb-of-trash-volume-03_202007 | Tomb Of Trash Volume 03
 6229 | 1h22 | black-snake-1973 | Black Snake (1973)
-6181 | 1h07 | thesnakewoman | The Snake Woman
+6224 | 1h07 | thesnakewoman | The Snake Woman
+6188 | 1h32 | la-muerte-del-soplon-1978-1080p | La Muerte Del Soplón ( 1978) REMASTERED VERSION
 6179 | 1h24 | childs-play-2-1991-vhs-rip | CHILDS PLAY 2 1991 VHS RIP
 6125 | 1h30 | Liliom | Liliom
 6120 | 1h42 | Praying_with_Anger_1992 | Praying with Anger (1992)
-6119 | 1h32 | la-muerte-del-soplon-1978-1080p | La Muerte Del Soplón ( 1978) REMASTERED VERSION
 6118 | 3h04 | ShockerInternetDriveIn-Week58springtimeForStarman-Part1 | Shocker Internet Drive In - Week 58: "Springtime For Starman - Part 1"
 6088 | 2h49 | ShockerInternetDriveIn-Week57wickedWinterWomenDoubleFeature | Shocker Internet Drive In - Week 57: "Wicked Winter Women" Double Feature
-6027 | 6h22 | poultrygeistnightofthechickendead | Poultrygeist: Night of the Chicken Dead
-6012 | 3h06 | the-tree-of-wooden-clogs-1978 | The Tree of Wooden Clogs (1978)
+6065 | 6h22 | poultrygeistnightofthechickendead | Poultrygeist: Night of the Chicken Dead
+6030 | 3h06 | the-tree-of-wooden-clogs-1978 | The Tree of Wooden Clogs (1978)
 5914 | 57m | LonChaneyJrInScreamInTheNight1935 | Lon Chaney Jr in SCREAM IN THE NIGHT (1935)
 5877 | 1h00 | Police_Court | Police_Court
+5839 | 1h25 | restless-natives-1985-dvdrip-kinsey | Restless Natives [1985] [Scottish Comedy]
 5829 | 2h03 | bad-boys-sean-penn-1983-bdrip-oldies | Bad Boys [Sean Penn] (1983)
 5825 | 58m | ConfessionsOfAViceBaron1943 | CONFESSIONS OF A VICE BARON (1943)
-5789 | 1h25 | restless-natives-1985-dvdrip-kinsey | Restless Natives [1985] [Scottish Comedy]
 5782 | 2h49 | dingo-pictures-english-dubs | Dingo Pictures - English dubbed movies
+5691 | 2h00 | tomb-of-trash-volume-12_20210313 | Tomb Of Trash Volume 12
 5688 | 1h30 | Ninja_Thunderbolt_1984 | Ninja Thunderbolt (1984)
+5686 | 1h47 | mondo-cane-1962 | Mondo Cane (1962)
 5680 | 1h25 | class-of-nuke-em-high-1986 | Class Of Nuke Em High (1986)
-5669 | 2h00 | tomb-of-trash-volume-12_20210313 | Tomb Of Trash Volume 12
 5663 | 1h05 | PinDownGirl | Pin-Down Girl
-5662 | 1h47 | mondo-cane-1962 | Mondo Cane (1962)
 5650 | 14h18 | filmography-bill-rebane | Filmography: Bill Rebane
-5599 | 1h30 | la-muerte-del-soplon | La Muerte Del Soplon(1978)
-5597 | 2h00 | tomb-of-trash-volume-04 | Tomb Of Trash Volume 04
+5632 | 2h00 | tomb-of-trash-volume-04 | Tomb Of Trash Volume 04
+5623 | 1h30 | la-muerte-del-soplon | La Muerte Del Soplon(1978)
 5578 | 2h00 | tomb-of-trash-vol-11_202009 | Tomb Of Trash Volume 11
 5571 | 1h10 | the-fast-and-the-furious-1954-colorized-movie-576p-sd_202509 | The Fast and the Furious (colorized) (1954, crime, imdb score: 5.3)
 5461 | 1h01 | BroadwayJungle | Broadway Jungle
 5418 | 1h13 | ChristieLoveUncut | Christie Love Uncut
 5418 | 1h47 | swingers-massacre-1987-vhs-transfer | SWINGERS MASSACRE 1987 VHS TRANSFER
 5385 | 1h17 | Day1Part1Exploits2IntroductionToSoftwareExploitationInTheWindows | Day 1 Part 1: Exploits 2: Exploitation in the Windows Environment
-5345 | 1h25 | teenagers-from-outer-space-1959 | Teenagers From Outer Space (1959) High Quality
 5338 | 1h53 | 4m3wa2d | 4 Months, 3 Weeks and 2 Days (2007)
 5328 | 1h05 | OutOfTheFogUK | Out of the Fog (UK)
 5321 | 3h07 | ShockerInternetDriveIn-Week49aWild-WilderDoubleFeature | Shocker Internet Drive In - Week 49: "A Wild - Wilder" Double Feature
-5309 | 56m | theviolentyearsedwood | The Violent Years (1956) Written by Edward D. Wood Jr.
-5185 | 1h30 | moonlight-moovies-1 | MOONLIGHT MOOVIES # 1
+5321 | 56m | theviolentyearsedwood | The Violent Years (1956) Written by Edward D. Wood Jr.
+5204 | 1h30 | moonlight-moovies-1 | MOONLIGHT MOOVIES # 1
 5123 | 29h52 | filmography-ken-russell-no-features | Filmography: Ken Russell (non-features)
-5081 | 1h48 | u-1999 | See You in Hell, My Darling (1999)
+5109 | 1h48 | u-1999 | See You in Hell, My Darling (1999)
 5024 | 1h24 | Scorpion_Thunderbolt_1988 | Scorpion Thunderbolt (1988)
 4962 | 1h36 | the-cable-guy-1996-vhs-rip | THE CABLE GUY 1996 VHS RIP
 4952 | 1h42 | ElCondonAsesinoTroma | El Condon Asesino ( Troma)
 4936 | 1h25 | orgasmic-birth-the-best-kept-secret-2008 | Orgasmic Birth The Best Kept Secret
 4927 | 1h30 | dolemite-496328 | Dolemite
 4927 | 28h48 | filmography-bill-zebub | Filmography: Bill Zebub
-4902 | 2h00 | tomb-of-trash-volume-22_202105 | Tomb Of Trash Volume 22
+4924 | 1h33 | y-2-mate.is-panic-beats-1983-8ma-gp-2i-1v-7o-720p-1628721813479 | Latidos de pánico(1983)
+4913 | 2h00 | tomb-of-trash-volume-22_202105 | Tomb Of Trash Volume 22
 4890 | 1h27 | evil-dead-1981-vhs-rip | EVIL DEAD 1981 VHS RIP
-4884 | 1h33 | y-2-mate.is-panic-beats-1983-8ma-gp-2i-1v-7o-720p-1628721813479 | Latidos de pánico(1983)
 4861 | 1h16 | baise-moi_2000 | Baise-moi (2000)
 4859 | 3h03 | ShockerInternetDriveIn-Week59springtimeForStarman-Part2 | Shocker Internet Drive In - Week 59: "Springtime For Starman - Part 2"
+4844 | 1h00 | psycho_2009 | Psycho= (2009)
 4824 | 2h15 | star-wars-the-empire-strikes-back-1995-vhs-rip | STAR WARS THE EMPIRE STRIKES BACK 1995 VHS RIP
 4767 | 57m | candid-candid-camera-volume-6-1987 | Candid Candid Camera Volume 6
 4762 | 1h20 | aggro-dr1ft_202412 | Aggro Dr1ft
-4725 | 1h00 | psycho_2009 | Psycho= (2009)
+4719 | 1h36 | samurai-cop | Samurai Cop (1991)
 4707 | 2h26 | jjfrankbtkdrac | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - JESSE JAMES MEETS FRANKENSTEIN'S DAUGHTER & BILLY T
-4686 | 59m | virgin_201712 | virgin
+4703 | 1h13 | metal-noir | Metal Noir (1990)
+4702 | 59m | virgin_201712 | virgin
 4680 | 2h16 | RINGTERRORTRAUMAMAIN | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - RING OF TERROR & TRAUMA
-4662 | 1h36 | samurai-cop | Samurai Cop (1991)
 4644 | 1h20 | a-mort-larbitre-jean-pierre-mocky-1983 | À mort l'arbitre! / Kill the Referee! (1984)
 4630 | 1h03 | SoulsOfSin | Souls of Sin
 4587 | 7h04 | island-of-death-1976 | Island Of Death 1976
 4581 | 55m | Murder_Is_News_1937 | Murder Is News
-4580 | 1h13 | metal-noir | Metal Noir (1990)
-4575 | 1h18 | storyofajunkie | Story of a Junkie
-4554 | 3h27 | moonlight-moovies-7 | MOONLIGHT MOOVIES # 7
+4577 | 1h18 | storyofajunkie | Story of a Junkie
+4568 | 3h27 | moonlight-moovies-7 | MOONLIGHT MOOVIES # 7
 4531 | 1h33 | halloween-1978-orange-media-vhs-rip | HALLOWEEN 1978 ORANGE MEDIA VHS RIP
 4518 | 1h28 | overdose_of_degradation | Overdose of Degradation (1970)
 4516 | 23h35 | filmography-nicolas-roeg | Filmography: Nicolas Roeg
-4485 | 1h35 | vlc-record-2022-12-18-04h56m55s-dvd___- | River's Edge [1986]
-4409 | 2h00 | tomb-of-trash-volume-23 | Tomb Of Trash Volume 23
+4511 | 1h35 | vlc-record-2022-12-18-04h56m55s-dvd___- | River's Edge [1986]
+4488 | 2h29 | nighttidehorrorhotel_201904 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - NIGHT TIDE & HORROR HOTEL
+4434 | 2h00 | tomb-of-trash-volume-23 | Tomb Of Trash Volume 23
 4390 | 39h52 | mst3k-originals-unriffed | Mystery Science Theater 3000: Originals
 4371 | 1h54 | cocoh-The_Lincoln_Theatre_s_Community_Conversations_Presents_-_Art_or_Propaganda | The Lincoln Theatre’s Community Conversations Presents: Art or Propaganda?
-4368 | 2h29 | nighttidehorrorhotel_201904 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - NIGHT TIDE & HORROR HOTEL
 4366 | 1h37 | 2x1_2019 | 2x1 (2019)
 4344 | 3h42 | ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature | Shocker Internet Drive In - Week 45: "Slice and Dice" Double Feature
 4310 | 1h29 | RedneckZombies | Redneck Zombies
-4293 | 2h00 | tomb-of-trash-volume-19 | Tomb Of Trash Volume 19
-4289 | 4h07 | week113 | Shocker Internet Drive In Week 113: "Summer Sci-Fi" Triple Feature
+4303 | 2h00 | tomb-of-trash-volume-19 | Tomb Of Trash Volume 19
+4294 | 2h00 | tomb-of-trash-volume-18 | Tomb Of Trash Volume 18
+4293 | 4h07 | week113 | Shocker Internet Drive In Week 113: "Summer Sci-Fi" Triple Feature
 4282 | 3h24 | MST3KK01InvadersFromTheDeep | Mystery Science Theater 3000 - K01 & K02 (plus a few rarites)
-4270 | 2h00 | tomb-of-trash-volume-18 | Tomb Of Trash Volume 18
 4258 | 1h34 | creeper_2012 | Creeper (2012)
 4253 | 1h31 | sugar.-hill.-1974.1080p.-blu-ray.-h-264.-aac-rarbg | Sugar Hill (1974)
 4226 | 1h24 | it-happened-tomorrow-1944 | It Happened Tomorrow 1944 colorized (Dick Powell)
+4194 | 3h38 | moonlight-moovies-9-loused-up-in-space_202009 | MOONLIGHT MOOVIES # 9 LOUSED UP IN SPACE
 4193 | 1h11 | TheAcidKaleidoscopeExperience | The Acid Kaleidoscope Experience
+4193 | 1h40 | the-phantom-planet-full-movie-public-domain-1 | The Phantom Planet (1961) | Public Domain Sci-Fi Feature + Vintage Superman Cartoon
 4186 | 54m | HERCTYRANTSBABYLONHAUNTEDWORLD | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - HERCULES AGAINST THE TYRANTS OF BABYLON & HERCULES 
 4185 | 1h45 | man-on-a-tightrope-1953 | Man on a Tightrope [1953] Dir. Elia Kazan, Starring Fredric March, Terry Moore, Gloria Gra
 4181 | 13h17 | filmography-shuji-terayama | Filmography: Shūji Terayama
-4159 | 3h38 | moonlight-moovies-9-loused-up-in-space_202009 | MOONLIGHT MOOVIES # 9 LOUSED UP IN SPACE
 4136 | 3h27 | Week101 | Shocker Internet Drive In - Week 101: "The Halls" Double Feature
 4120 | 1h26 | Iced_1989 | Iced (1989)
-4075 | 1h29 | periodpiece2006 | Period Piece
-4072 | 18h36 | science-fiction-double-feature | Science Fiction/Double Feature
-4066 | 1h40 | the-phantom-planet-full-movie-public-domain-1 | The Phantom Planet (1961) | Public Domain Sci-Fi Feature + Vintage Superman Cartoon
-4064 | 2h00 | tomb-of-trash-volume-17_202011 | Tomb Of Trash Volume 17
+4093 | 18h36 | science-fiction-double-feature | Science Fiction/Double Feature
+4088 | 1h29 | periodpiece2006 | Period Piece
+4079 | 2h00 | tomb-of-trash-volume-17_202011 | Tomb Of Trash Volume 17
 4056 | 1h50 | DuskToDawnDriveInTrashORamaVolume4 | VHS Tape: Dusk-To-Dawn Drive-In Trash-O-Rama Show Volume 4 | Something Weird Video (1997)
-4033 | 4h23 | week-120 | Shocker Internet Drive In Week 120: "More Mantan" Multi-Feature
+4045 | 4h23 | week-120 | Shocker Internet Drive In Week 120: "More Mantan" Multi-Feature
 3999 | 1h25 | ape_1976 | A*P*E (1976)
 3989 | 1h20 | ShaitaniDraculaMP4 | Shaitani Dracula
 3971 | 1h23 | Bigfoot_1970 | Bigfoot (1970)
+3967 | 2h07 | prince-2010-pre-dvdrip-xvi-d-e-su-b-x-rg | Prince 2010 Pre DVDRip Xvi D E Su B X RG
 3957 | 1h12 | fire-maidens-of-outer-space-1956_202512 | Fire Maidens of Outer Space (1956)
 3947 | 1h26 | bloody.-pit.-of.-horror.-1965 | Bloody Pit of Horror (1965)
 3933 | 1h35 | killer-klown-from-outer-space-1988-media-home-entertainment-vhs-rip | KILLER KLOWN FROM OUTER SPACE 1988 MEDIA HOME ENTERTAINMENT VHS RIP
 3906 | 1h49 | The_Brother_from_Another_Planet_1984 | The Brother from Another Planet (1984)
 3872 | 1h41 | HERCULES_20190510 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - HERCULES & HERCULES UNCHAINED
 3849 | 1h09 | grampas-sci-fi-hits | Grampa's Sci-Fi Hits (1988)
-3835 | 2h00 | tomb-of-trash-volume-13_20200829 | Tomb Of Trash Volume 13
+3847 | 2h00 | tomb-of-trash-volume-13_20200829 | Tomb Of Trash Volume 13
+3818 | 1h11 | the_ultimate_degenerate | The Ultimate Degenerate (1969)
+3798 | 1h52 | the-toxic-avenger-1986-pal-vhs | The Toxic Avenger (1986) (PAL VHS)
+3778 | 1h16 | the_nightmare_before | The Nightmare Before Christmas • in 2 languages … with bonus features and MKV
 3777 | 1h25 | black-belt-jones-1974_202309 | Black Belt Jones (1974)
 3777 | 1h34 | the.neverending.story.1984.hd | The NeverEnding Story (1984) [HD]
-3768 | 1h52 | the-toxic-avenger-1986-pal-vhs | The Toxic Avenger (1986) (PAL VHS)
 3767 | 57m | HoodlumGirls1944 | Hoodlum Girls ( 1944)
-3761 | 2h07 | prince-2010-pre-dvdrip-xvi-d-e-su-b-x-rg | Prince 2010 Pre DVDRip Xvi D E Su B X RG
+3761 | 1h10 | theflamebarrier | The Flame Barrier
 3751 | 1h49 | Hundra | Hundra
-3747 | 1h10 | theflamebarrier | The Flame Barrier
-3737 | 1h11 | the_ultimate_degenerate | The Ultimate Degenerate (1969)
 3718 | 1h13 | motor-psycho-1965 | Motor Psycho (1965)
+3699 | 1h31 | y-2-mate.is-trapped-alive-1988-full-movie.-b-bvf-6c-4-zx-ay-720p-1628718770132 | Trapped Alive(1988)
 3673 | 59m | MotiveForRevenge | Motive For Revenge
 3672 | 1h13 | HERCBARBARIANSMOONMEN | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - HERCULES AGAINST THE BARBARIAN & HERCULES AGAINST T
-3659 | 1h31 | y-2-mate.is-trapped-alive-1988-full-movie.-b-bvf-6c-4-zx-ay-720p-1628718770132 | Trapped Alive(1988)
-3649 | 1h16 | the_nightmare_before | The Nightmare Before Christmas • in 2 languages … with bonus features and MKV
 3647 | 1h24 | viking-women-and-the-sea-serpent-1957-full-movie-public-domain | The Saga of the Viking Women and Their Voyage to the Waters of the Great Sea Serpent (1957
 3645 | 1h34 | cards-of-death-1986 | Cards Of Death (1986) (VHS)
 3642 | 1h49 | beyond-the-valley-of-the-dolls-1970 | Beyond the Valley of the Dolls (1970)
 3630 | 2h13 | close-encounters-of-the-third-kind-special-edition-1985-rca-vhs-rip | CLOSE ENCOUNTERS OF THE THIRD KIND SPECIAL EDITION 1985 RCA VHS RIP
+3626 | 1h25 | zyzzyx-road | Zyzzyx Road (2006)
 3619 | 1h00 | SkitroopSwampwomen_201904 | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - SKI TROOP ATTACK & SWAMP WOMEN
-3615 | 1h25 | zyzzyx-road | Zyzzyx Road (2006)
 3601 | 1h35 | cry-of-the-city-1948 | Cry Of The City [1948] Dir. Robert Siodmak, Starring Richard Conte, Shelley Winters, Victo
 3587 | 1h08 | TwinHusbands1933Pre-codeFilm | Twin Husbands
 3567 | 1h32 | count-yorga-vampire-1970 | Count Yorga, Vampire 1970
@@ -290,8 +290,3 @@
 3547 | 1h10 | VULCANATLAS | BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - VULCAN, SON OF JUPITER / ATLAS IN THE LAND OF THE C
 3535 | 2h28 | basil_202505 | The Great Mouse Detective (1987 Italian 35mm Open Matte Film Scan)
 3534 | 1h00 | CopyOf1942NeathBrooklynBridgeEastSideKidsAnnGillisDaveOBrien.3gp | 1942 ' Neath Brooklyn Bridge ( East Side Kids, Ann Gillis)
-3533 | 1h04 | LaMaldicinUbanguiCurseOfTheUbangi1946 | CURSE OF THE UBANGI (1946)
-3527 | 1h40 | the-mystery-of-rampo-1 | The Mystery Of Rampo
-3508 | 3h53 | episode-9_202609 | Puella Magi Madoka Magica: VHS Edition
-3500 | 23h51 | filmography-alan-clarke | Filmography: Alan Clarke
-3490 | 1h26 | bloody.-pit.of.-horror | Bloody. Pit.of. Horror/Il Boia Scarlatto

@@ -1,4 +1,4 @@
-# Ch 120 Newsreels, Cold War & Classroom Films (newsreel): 572 tapes
+# Ch 120 Newsreels, Cold War & Classroom Films (newsreel): 571 tapes
 # [flags] views | length | archive id | title
 27209355 | 22m | AboutBan1935 | About Bananas
 10642337 | 21m | HealthYo1953 | Health: Your Posture
@@ -8,7 +8,7 @@
 5437905 | 20m | EatforHe1954 | Eat for Health
 4849127 | 16m | breath_takers_2 | Breath-Takers, 2
 3591921 | 19m | babies_and_breadwinners_2 | Babies and Breadwinners (Part II)
-3419485 | 31m | right_to_health_1 | Right to Health, A (Part I)
+3424825 | 31m | right_to_health_1 | Right to Health, A (Part I)
 3187931 | 20m | Automoti1940 | Automotive Service
 2908727 | 21m | Careofth1949 | Care of the Skin
 2669642 | 19m | Sniffles1955 | Sniffles and Sneezes
@@ -42,6 +42,7 @@
 327816 | 21m | HowtoBeW1949 | How to Be Well Groomed
 324217 | 18m | ForHealt1941 | For Health and Happiness
 313051 | 21m | RideforC1937 | Ride for Cinderella, A
+310009 | 19m | AreYouPo1947 | Are You Popular?
 283782 | 26m | naturally_a_girl | Naturally - a Girl
 277156 | 6m | Eve_of_Destruction | Eve of Destruction
 269557 | 24m | DatingDo1949 | Dating: Do's and Don'ts
@@ -52,10 +53,12 @@
 249635 | 15m | What_To_Do_In_A_Zombie_Attack | What To Do In A Zombie Attack
 248715 | 21m | Communis1952 | Communism
 [SERIES] 247982 | 22m | TexasFar1952 | [Amateur film: Texas Farm Family]
+246881 | 27m | Destinat1956 | Destination Earth
 227883 | 19m | WhyPlayL1949 | Why Play Leap Frog?
 222637 | 24m | DayofTha1951 | Day of Thanksgiving, A
 219207 | 20m | DateWith1950 | Date With Your Family, A
 216742 | 35m | Physical1953 | Physical Aspects of Puberty
+209874 | 38m | IntheSub1957 | In the Suburbs
 208364 | 19m | Despotis1946 | Despotism
 [SERIES] 206593 | 18m | NewOrlea1941 | [Amateur film: New Orleans Carnival Week, February 22, 1941]
 205362 | 17m | Survival1951 | Survival Under Atomic Attack
@@ -105,13 +108,13 @@
 124882 | 24m | OnGuard1956 | On Guard! The Story of SAGE
 122512 | 8m | world_trade_center | World Trade Center
 121488 | 13m | match_your_mood | Match Your Mood
+121020 | 40m | victory_garden | Victory Gardens
 120748 | 9m | 0995_One_World_or_None_01_35_20_16 | One World or None
 120625 | 18m | ConeyIsl1940 | Coney Island
 120216 | 24m | TaleofTw1946 | Tale of Two Cities, A
 119461 | 21m | AtomicAl1951 | Atomic Alert (Elementary version)
 118040 | 32m | CityTheP1939 | City, The (Part I)
 118028 | 37m | CommandP1942 | Command Performance
-117541 | 40m | victory_garden | Victory Gardens
 117181 | 25m | 0159_Home_Economics_Story_The_E00036_01_16_28_00 | Home Economics Story, The
 116682 | 26m | Signal301959 | Signal 30 (Part I)
 116150 | 9m | skateboard_sense | Skateboard Sense
@@ -127,10 +130,11 @@
 110291 | 14m | AFP-67AG_NET356_R-6 | Hiroshima Bombing and Crossroads Nuclear Weapons Test
 109978 | 44m | AskMeDon1961 | Ask Me, Don't Tell Me
 109794 | 32m | AreYouRe1950 | Are You Ready for Marriage?
-109147 | 1h09 | tmp_BoulderD_2 | Boulder Dam
+109479 | 1h09 | tmp_BoulderD_2 | Boulder Dam
 107236 | 43m | communications_primer | Communications Primer, A
 107120 | 29m | YoungMan1952 | Young Man's Fancy (Part I)
 106476 | 25m | 612Magic1958 | 6 1/2 Magic Hours
+104733 | 23m | VisittoS1963 | Visit to Santa, A
 104578 | 30m | OperationTEAPOT_MilitaryEffectsStudies1955 | Operation TEAPOT Military Effects Studies
 104180 | 39m | mental_hospital | Mental Hospital
 103735 | 34m | Chickeno1948 | Chicken of Tomorrow, The
@@ -141,13 +145,14 @@
 99210 | 15m | LivingSt1958 | Living Stereo
 98806 | 11m | Televisi1961 | Television Remote Control (Tuner)
 [SERIES] 97546 | 34m | Medicusc1939_13 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 5) (Part II)
+96385 | 24m | Houseint1954 | House in the Middle, The
 95470 | 21m | WhattoDo1950 | What to Do on a Date
+93829 | 9m | more_dangerous_then_dynamite | More Dangerous Than Dynamite
 93019 | 17m | American1958_2 | American Look (Part II)
 92939 | 28m | time_pulls_the_trigger_2 | Time Pulls the Trigger (Part II)
 92470 | 28m | HabitPat1954 | Habit Patterns
 92348 | 1h32 | Them.theatrical | Them
 92338 | 36m | DrugAbus1969 | Drug Abuse: The Chemical Tomb
-92291 | 9m | more_dangerous_then_dynamite | More Dangerous Than Dynamite
 91412 | 26m | Wordtoth1955 | Word to the Wives, A
 90114 | 30m | OriginalFilm | Original Films Of Frank B Gilbreth (Part I)
 89457 | 11m | atom_and_biological_science | Atom and Biological Science, The
@@ -183,12 +188,13 @@
 71810 | 45m | DeathtoW1947 | Death to Weeds
 71423 | 34m | PromItsA1961 | Prom: It's A Pleasure!, The
 71348 | 20m | girls_beware | Girls Beware
+71313 | 31m | Narcotic1967 | Narcotics: Pit of Despair (Part I)
 [SERIES] 71299 | 15m | HMHandBall98627 | Home Movie: 98627: Hand Ball
 70572 | 27m | BeefRing1960 | Beef Rings the Bell (Part I)
 70548 | 23m | HowtheEa1940 | How the Ear Functions
 [SERIES] 69722 | 43m | NewsMaga00_7 | News Magazine of the Screen, The (Vol. 7, Issue 3)
 69711 | 38m | Bookedfo1960 | Booked for Safekeeping (Part I)
-69617 | 14m | subject_armageddon | Armageddon
+69648 | 14m | subject_armageddon | Armageddon
 69510 | 26m | ControlY1950 | Control Your Emotions
 69250 | 22m | WhatAbou1959 | What About Prejudice?
 68922 | 21m | Woodwork1940 | Woodworker, The
@@ -230,9 +236,9 @@
 [SERIES] 59909 | 26m | Summersc1941 | [Amateur film: Summers collection: San Francisco, California, 1941] (Part I)
 59853 | 25m | RoadRunn1952 | Road Runners
 59513 | 26m | Narcotic1967_2 | Narcotics: Pit of Despair (Part II)
+[SERIES] 59484 | 8m | supervisors_picnic | Amateur Film - Supervisor's Picnic
 59162 | 40m | MedicalA1950 | Medical Aspects of Nuclear Radiation
 59095 | 39m | ChildWen1942 | Child Went Forth, A
-[SERIES] 59047 | 8m | supervisors_picnic | Amateur Film - Supervisor's Picnic
 58752 | 34m | BodyCare1948 | Body Care and Grooming
 58211 | 32m | Laborand1950 | Labor and Childbirth
 58195 | 16m | volcanoes | Volcanoes
@@ -260,9 +266,9 @@
 54718 | 31m | gov.doe.0800017 | Nuclear Test Film - Operation Teapot
 54576 | 21m | Nationat1951 | Nation at Your Fingertips, The
 54344 | 18m | Arteries1941 | Arteries of New York City
+54258 | 24m | tomorrow_television | Television Tomorrow
 54207 | 26m | Aroundth1940 | Around the World in New York
 53968 | 55m | WhiteWon1958 | White Wonder
-53903 | 24m | tomorrow_television | Television Tomorrow
 53747 | 21m | Radioand1940 | Radio and Television
 53734 | 35m | ThisIsMy1940 | This Is My Railroad (Part I)
 53485 | 26m | American1955 | American Harvest (Part I)
@@ -296,7 +302,9 @@
 48805 | 17m | AlcoholT1979 | Alcohol Trigger Films for Junior High: The Party, The Mother, The Bride
 [LONG] 48657 | 5h27 | War_Aesthetics_Archive | War Aesthetics Archive
 48643 | 25m | Children1940 | Children Must Learn, The
+48555 | 27m | new_girl_in_the_office_2 | New Girl in the Office (Part II)
 48551 | 39m | CombatFa1945 | Combat Fatigue: Insomnia
+48482 | 17m | preserve | Self Preservation In An Atomic Attack
 48415 | 7m | 1946-07-08_First_Pictures_Atomic_Blast | First Pictures Atomic Blast!, 1946/07/08
 48351 | 21m | Helicopt1953 | Helicopter, The
 [SERIES] 48335 | 25m | gov.doe.0800000 | Nuclear Test Film - Nuclear Testing Review
@@ -323,12 +331,10 @@
 46145 | 10m | 6037_Atomic_Alert_Elementary_version_00_38_27_15 | Atomic Alert (Elementary version)
 46008 | 20m | Liberty_2 | Liberty
 45957 | 18m | gov.doe.0800014 | Nuclear Test Film - Damage and Destruction
-45932 | 17m | preserve | Self Preservation In An Atomic Attack
 45888 | 24m | MentalHe1952 | Mental Health: Keeping Mentally Fit
-45786 | 27m | new_girl_in_the_office_2 | New Girl in the Office (Part II)
 45745 | 19m | Aristocr1940 | Aristocrats of Fashion
+45743 | 10m | why_not_live | Why Not Live?
 45632 | 26m | DontTalk1950 | Don't Talk to Strangers
-45557 | 10m | why_not_live | Why Not Live?
 45545 | 7m | TravelTimeFreedomland | Traveltime: Freedomland
 45513 | 10m | 0840_Girls_Beware_12_42_58_00 | Girls Beware
 45497 | 38m | Boywitha1956 | Boy with a Knife
@@ -336,13 +342,13 @@
 45102 | 21m | HowtoSay1951 | How to Say No: Moral Maturity
 45084 | 20m | DoortoHe1941 | Door to Heaven, The
 [SERIES] 45029 | 29m | 010069_202005 | Home movie: 010069: 1960s teenagers at a dance with Florida and home
-44935 | 27m | newsreel-style-of-filming | 'newsreel' Style Of Filming
+44936 | 27m | newsreel-style-of-filming | 'newsreel' Style Of Filming
 44917 | 27m | FreedomH1956_2 | Freedom Highway (Part II)
 44912 | 35m | Typesett1960 | Typesetting: Linotype (Part I)
+44871 | 24m | they_grow_up_so_fast | They Grow Up So Fast
 44843 | 26m | 0221_Big_Train_The_00_25_39_00 | Big Train, The
 44736 | 26m | ManofAct1955 | Man of Action
 44682 | 45m | WeLearnA1965 | We Learn About the Telephone I
-44678 | 24m | they_grow_up_so_fast | They Grow Up So Fast
 44586 | 8m | Storyofa1956 | Story of a Star, The
 44507 | 11m | all_the_kings_horses | All The King's Horses
 44489 | 11m | RCA16mmS1958 | RCA 16mm Sound Projector, The
@@ -352,15 +358,15 @@
 44160 | 42m | SubjectN1951 | Subject: Narcotics
 43909 | 21m | Telephon1946 | Telephone and Telegraph
 43747 | 15m | 20YearsAfterStonewallpart2 | 20 Years After Stonewall ( part 2 )
+[SERIES] 43588 | 38m | sIvanBes1938_2 | [Amateur films: Ivan Besse collection: Britton, South Dakota 1938-39] (Part I)
 43459 | 24m | American1962_2 | American Thrift (Part II)
-[SERIES] 43374 | 38m | sIvanBes1938_2 | [Amateur films: Ivan Besse collection: Britton, South Dakota 1938-39] (Part I)
+[SERIES] 43359 | 12m | tmp_AmateurF | Amateur Film Amusement Park
 43328 | 33m | American1955_2 | American Harvest (Part II)
+43295 | 14m | long_distance | Long Distance
 43283 | 14m | blasting_cap_danger | Blasting Cap Danger
 43252 | 20m | 0724_Summer_of_63_20_01_01_22 | Summer of '63
 43232 | 41m | PowertoS1957 | Power to Serve, The
 43183 | 26m | CoffeeHo1969 | Coffee House Rendezvous (Part I)
-[SERIES] 43157 | 12m | tmp_AmateurF | Amateur Film Amusement Park
-43074 | 14m | long_distance | Long Distance
 43034 | 34m | Tuesdayi1945 | Tuesday in November
 42988 | 17m | HenryFor1962 | Henry Ford's Mirror of America (Part I)
 [SERIES] 42931 | 20m | GoldenGa1939_2 | [Amateur film: Golden Gate International Exposition]
@@ -380,9 +386,9 @@
 41841 | 25m | BigTrain1950 | Big Train, The (Part I)
 41783 | 15m | Magicint1941 | Magic in the Air (1941)
 41694 | 10m | 0168_Passenger_Train_The_Second_Edition_00_29_29_00 | Passenger Train, The (Second Edition)
+41613 | 24m | that_junior_miss_spirit_1 | That Junior Miss Spirit (Part I)
+41553 | 40m | principles_of_electricity | Principles of Electricity
 41417 | 55m | Radiolog1961 | Radiological Defense
-41342 | 24m | that_junior_miss_spirit_1 | That Junior Miss Spirit (Part I)
-41298 | 40m | principles_of_electricity | Principles of Electricity
 41270 | 28m | GoingPlaces | Going Places
 41112 | 40m | DaysofOu1955 | Days of Our Years
 [SERIES] 41039 | 42m | Medicusc1939 | [Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 1) (Part I)
@@ -402,10 +408,10 @@
 40201 | 21m | WhatIsMo1947 | What Is Money?
 39963 | 20m | Gossip1953 | Gossip
 39883 | 21m | ToughFri1938 | Tough Friends
+39847 | 19m | safety_in_offices | Safety in Offices
 39795 | 28m | ulcer_at_work | Ulcer at Work
 [SERIES] 39740 | 14m | HMWisconsinVacation98367 | Home Movie: 98367: Wisconsin Vacation
 39573 | 22m | PlowThatBrokethePlains1 | The Plow That Broke The Plains (Part I)
-39413 | 19m | safety_in_offices | Safety in Offices
 39370 | 15m | 20YearsAfterStonewallPart3 | 20 Years After Stonewall ( Part 3 )
 39323 | 18m | TestTube1941 | Test Tube Tale
 39305 | 23m | your_chance_to_live_tech | Your Chance to Live: Technological Failures
@@ -460,16 +466,16 @@
 [SERIES] 36077 | 24m | 202217_Home_Movie_004761 | Home Movie: 004761
 36033 | 16m | Behindth1940 | Behind the Lens
 [SERIES] 35976 | 8m | HMUnidentified97396 | Home Movie: 97396: Unidentified
-35886 | 22m | ror_rocket_on_rotor | ROR - Rocket on Rotor
+35912 | 22m | ror_rocket_on_rotor | ROR - Rocket on Rotor
 35863 | 22m | ThisIsMy1940_2 | This Is My Railroad (Part II)
 35825 | 12m | joy_ride | Joy Ride - an Auto Theft
 35667 | 32m | Teddy1971 | Teddy
 35656 | 20m | 2094_Journey_To_Bananaland | Journey to Banana Land
 35559 | 20m | HairDres1950 | Hair Dress Through the Ages
+35386 | 16m | machine-master_or_slave | Machine : Master or Slave?
 35346 | 9m | New_Spirit_for_76 | New Spirit for '76, A
 35284 | 50m | HowTexti1948 | How Textile Mills Are Modernizing
 35220 | 20m | abcs_of_walking_wisely | ABCs of Walking Wisely
-35204 | 16m | machine-master_or_slave | Machine : Master or Slave?
 35185 | 21m | MindYour1953 | Mind Your Manners
 35130 | 14m | DateWith1950_2 | Date With Your Family, A (outtakes)
 35034 | 17m | Girlonth1940 | Girl on the Magazine Cover, The
@@ -480,11 +486,11 @@
 34448 | 26m | AtThisMo1954 | At This Moment (Part I)
 34274 | 8m | 6109_Growing_Things_A_Film_Lesson_in_Nature_Study_01_00_43_01 | Growing Things: A Film Lesson in "Nature Study"
 34200 | 19m | Brazilat1943 | Brazil at War
+34135 | 28m | tornado | Tornado
 34114 | 14m | Samson_and_Delilah | Samson and Delilah
 34102 | 8m | 1945-04-26_Nazi_Murder_Mills | Nazi Murder Mills, 1945/04/26
 34077 | 25m | AttheEnd1946_2 | At the End of the Rainbow (Part II)
 34058 | 17m | CaughtMa1940 | Caught Mapping
-33874 | 28m | tornado | Tornado
 33791 | 15m | 6218_Adam_and_Eve_01_00_53_18 | Adam and Eve
 33773 | 6m | 1962-10-25_The_Cuban_Crisis | The Cuban Crisis, 1962/10/25
 33759 | 12m | Operator1949_2 | Operator Toll Dialing: Dialing
@@ -492,8 +498,9 @@
 33673 | 22m | FarSpeak1935 | Far Speaking
 33588 | 32m | 0545_City_The | City, The
 33583 | 26m | 0808_Building_the_Golden_Gate_Bridge_05_01_00_00 | Building the Golden Gate Bridge
-33428 | 9m | make_mine_freedom_ipod | Make Mine Freedom
+33468 | 9m | make_mine_freedom_ipod | Make Mine Freedom
 33383 | 23m | WhyStudy1955_2 | Why Study Science?
+33370 | 26m | American1962 | American Thrift (Part I)
 33307 | 16m | gov.doe.0800004 | Nuclear Test Film - Operation Sandstone - EC and G
 33250 | 14m | Lindberg1927 | [Lindbergh's Flight and Return]
 33189 | 44m | DistantD1972 | Distant Drummer: Flowers of Darkness
@@ -507,14 +514,15 @@
 32794 | 14m | IsThisLove | Is This Love?
 32780 | 27m | Fishfrom1945 | Fish from Hell (Part I)
 32711 | 9m | PatheNew1950 | Pathe News Christmas with Their Cameramen and Crews 'Round the World
+32708 | 50m | Polaroid1964 | Polaroid Dealer Announcement (1964)
+32699 | 21m | your_body_during_adolescence | Your Body During Adolescence
 32665 | 20m | AlaskaAM1948 | Alaska: A Modern Frontier (Revised edition)
 [SERIES] 32580 | 18m | Chevrole1936_3 | Chevrolet Leader News (Vol. 2, No. 3)
-32574 | 21m | your_body_during_adolescence | Your Body During Adolescence
+32532 | 20m | strange_ones | Strange Ones, The
 32528 | 21m | UpInSmok1960 | Up In Smoke
 32524 | 46m | WarWeAre1962 | War We Are In, Part Two: Communism vs. Capitalism, The
 32513 | 29m | AtomicPo1958 | Atomic Power at Shippingport (Part I)
 32475 | 20m | FunofBei1950 | Fun of Being Thoughtful, The
-32437 | 20m | strange_ones | Strange Ones, The
 32404 | 20m | WaystoSe1950 | Ways to Settle Disputes
 32392 | 27m | ThreetoG1967 | Three to Get Ready: A Progress Report from BART
 32391 | 17m | 0022_Dont_Be_a_Sucker_22_33_53_00 | Don't Be a Sucker
@@ -545,9 +553,9 @@
 30946 | 48m | MantoMan1947 | Man to Man
 30870 | 21m | 0477_Seabiscuit_01_25_04_00 | Seabiscuit
 30807 | 18m | OvertheW1938 | Over the Waves
+30787 | 32m | safety_harm_hides | Safety: Harm Hides at Home
 30734 | 34m | Typesett1960_2 | Typesetting: Linotype (Part II)
 30609 | 20m | BirdsofP1938 | Birds of Prey
-30595 | 32m | safety_harm_hides | Safety: Harm Hides at Home
 30508 | 37m | StoryWit1950 | Story Without End
 30482 | 22m | OfficeCo1952 | Office Courtesy: Meeting the Public
 30435 | 19m | MotherGooseS | Mother Goose Stories
@@ -563,12 +571,3 @@
 30023 | 16m | basic_typing_1 | Basic Typing, Part I: Methods (Part I)
 29983 | 13m | MasterHa1936_2 | Master Hands (Part II)
 29973 | 20m | HelpingJ1956 | Helping Johnny Remember
-29967 | 7m | 1944-11-22_RAF_Sinks_Tirpitz | RAF Sinks Tirpitz, 1944/11/22
-29896 | 42m | Pearloft1955 | Pearl of the Orient
-29875 | 10m | FromDawn1937_2 | From Dawn to Sunset (Part II)
-29870 | 19m | LawandSo1949 | Law and Social Controls
-29862 | 10m | 0831_Wild_at_the_Wheel_00_21_05_00 | Wild at the Wheel
-29848 | 19m | WhenYouA1948 | When You Are a Pedestrian
-29845 | 28m | 0223PovertyInRuralAmerica | Poverty in Rural America
-29837 | 19m | gov.doe.0800016 | Nuclear Test Film - Operation Upshot-Knothole, 5.2
-29836 | 19m | 0189_Mainline_U_S_A_08_35_38_00 | Mainline U.S.A.

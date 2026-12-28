@@ -1,14 +1,14 @@
-# Ch 101 True Crime & Investigation (id): 222 tapes
+# Ch 101 True Crime & Investigation (id): 224 tapes
 # [flags] views | length | archive id | title
 [SERIES,LONG] 316510 | 20h07 | 001-nypd-blue | NYPD Blue(The Complete Series)
 [LONG] 34520 | 12h19 | CopsVHSTapes | COPS VHS Collection
 [SERIES] 33024 | 2h25 | SmokesVHSTape420 | Tape #420
 [LONG] 22542 | 5h01 | um.11.vhs | Unsolved mysteries; Season 11; CBS broadcasts
+[LONG] 21694 | 3h59 | vhs-tape-1999.08.22-wofl-three-episodes-of-magnum-p.i.-1999.08.24-wofl-remington-steele | VHS Tape - 1999.08.22 - WOFL - Three Episodes of Magnum P.I., 1999.08.24 - WOFL - Remingto
 [LONG] 20433 | 3h59 | SmokesVHSTape1054 | Tape #1054: KTMA; KARE (Nov. 19, 1986, Dec. 7, 1987; Jan. 3, Nov. 23 - 29, 1986)
-[LONG] 18521 | 3h59 | vhs-tape-1999.08.22-wofl-three-episodes-of-magnum-p.i.-1999.08.24-wofl-remington-steele | VHS Tape - 1999.08.22 - WOFL - Three Episodes of Magnum P.I., 1999.08.24 - WOFL - Remingto
+[LONG] 13171 | 4h04 | unsolved-mysteries-lost-segment-archive-new | Unsolved Mysteries Lost Segment Archive
 12637 | 58m | capture-a-2981 | Unsolved Mysteries (2/3/1993)
 12541 | 45m | DatelineNBCSeptember61998 | Dateline NBC (September 6, 1998)
-[LONG] 12404 | 4h04 | unsolved-mysteries-lost-segment-archive-new | Unsolved Mysteries Lost Segment Archive
 10410 | 47m | DatelineNBCFebruary31995 | Dateline NBC (February 3, 1995)
 [SERIES] 9758 | 2h00 | SmokesVHSTape79 | Tape #79
 [LONG] 8200 | 4h00 | Dope122 | DOPE 122
@@ -17,9 +17,9 @@
 [LONG] 4429 | 7h53 | aktenzeichen-xy-ungelost-213-221 | Aktenzeichen XY ungelöst, Folgen 213 bis 221
 [SERIES,LONG] 4242 | 6h22 | dvd-transfer-82 | DVD Transfer 82 (Miscellaneous - Mostly September 1994)
 4047 | 1h00 | capture-a-6 | Dateline NBC (2/1/1999)
-3975 | 1h58 | serial-killer-cold-blooded | Mamoru Watanabe's Renzoku satsujinki: Reiketsu
-[LONG] 3920 | 4h52 | vhs-28-columbo-news-titanic-ren-stimpy-unsolved-mysteries | VHS #28: Columbo, news, Titanic, Ren & Stimpy, Unsolved Mysteries
-[SERIES] 3386 | 1h59 | vts-01-1_20230609 | Complete Broadcast: COLUMBO ("Any Old Port in a Storm")—WNYW-TV5 New York—February 7, 1993
+4015 | 1h58 | serial-killer-cold-blooded | Mamoru Watanabe's Renzoku satsujinki: Reiketsu
+[LONG] 3993 | 4h52 | vhs-28-columbo-news-titanic-ren-stimpy-unsolved-mysteries | VHS #28: Columbo, news, Titanic, Ren & Stimpy, Unsolved Mysteries
+[SERIES] 3446 | 1h59 | vts-01-1_20230609 | Complete Broadcast: COLUMBO ("Any Old Port in a Storm")—WNYW-TV5 New York—February 7, 1993
 3278 | 56m | capture-a-8 | Dateline NBC (8/7/1998)
 3160 | 5m | Capture10_201903 | Dateline NBC opening, 11/23/2001
 [LONG] 3148 | 6h00 | DOPE005 | DOPE 005
@@ -30,11 +30,11 @@
 2634 | 46m | Real_Stories_of_the_Highway_Patrol_-_Drug_Busts_1996_VHSRip | Real Stories of the Highway Patrol - Drug Busts
 2609 | 1h46 | 101122-0331 | Cop (1988)
 2441 | 55m | MindofaSerialKiller | Mind of a Serial Killer
+[SERIES,LONG] 2257 | 8h10 | tape20-vhs | Blank VHS #20- Turner Classic Movies
 [LONG] 2252 | 6h14 | 02_20231229 | 02
-[SERIES,LONG] 2248 | 8h10 | tape20-vhs | Blank VHS #20- Turner Classic Movies
 [SERIES,LONG] 2232 | 6h33 | dvd-transfer-126 | DVD Transfer 126 (Miscellaneous Recordings - Mostly from May 1996)
 [LONG] 2105 | 4h20 | AIDS_90_12_Scarlet_Harlot | AIDS 90 12
-[LONG] 2009 | 4h05 | miami-vice-1986-television-airings-woc | Miami Vice 1986 Television Airings WOC
+[LONG] 2039 | 4h05 | miami-vice-1986-television-airings-woc | Miami Vice 1986 Television Airings WOC
 1939 | 46m | Real_Stories_of_the_Highway_Patrol_-_Car_Crashes_Crisis_on_the_Interstate_1996_VHSRip | Real Stories of the Highway Patrol - Car Crashes Crisis on the Interstate
 1879 | 46m | TheVistaGroup-RealStoriesOfTheHighwayPatrolCarCrashes | 1996 VHS • Real Stories of the Highway Patrol: Car Crashes 60 FPS
 [LONG] 1830 | 6h02 | 15_20240105_202401 | 15
@@ -44,48 +44,48 @@
 1756 | 24m | judge-judy-southern-cross-29-08-2002 | Judge Judy (Southern Cross, 29-08-2002)
 1727 | 25m | I_Was_a_Teenage_Serial_Killer_1993 | I Was A Teenage Serial Killer (1993)
 1716 | 23m | jan.-7-1990 | America's Most Wanted - Jan. 7, 1990
-[LONG] 1672 | 3h43 | rescue-911-4hr-vhs | Rescue 911 4 Hour Pre-Rec VHS
+[LONG] 1699 | 3h43 | rescue-911-4hr-vhs | Rescue 911 4 Hour Pre-Rec VHS
 [LONG] 1666 | 6h13 | 03_20231229_20231229 | 03
 [LONG] 1666 | 6h02 | 14_20240102 | 14
+1623 | 23m | murphy-brown-s06E19-crime-story | Murphy Brown - S06E19 - Crime Story
 1612 | 58m | crime-story-with-ads | Crime Story (with Ads)
-1609 | 23m | murphy-brown-s06E19-crime-story | Murphy Brown - S06E19 - Crime Story
 [LONG] 1606 | 6h04 | 07_20231229_20231229_2049 | 07
+1600 | 1h09 | new-video_20230614 | Episode 78 | Lolita [video version]
 1592 | 18m | capture-a-3811 | Judge Joe Brown episode (partial), September 2000
-1579 | 1h09 | new-video_20230614 | Episode 78 | Lolita [video version]
 1569 | 57m | WhenCopsGoBad | When Cops Go Bad
 1540 | 29m | capture-a-8016 | Judge Joe Brown (8/10/2004-A)
 [LONG] 1485 | 6h16 | 09_20231229_202312 | 09
 [LONG] 1476 | 5h25 | 19_20240105_202401 | 19
 1472 | 15m | dateline-study-in-evil | Dateline Study In Evil
 1466 | 22m | capture-a-4_202101 | Dateline NBC (partial), 4/29/2006
+1454 | 1h47 | my-vhs-saga-part-16-woc | (My VHS Saga #16) Columbo, Mysterious Ways (WOC)
 1453 | 28m | dateline-britain-look-at-london | Dateline Britain - Look At London
-1443 | 1h47 | my-vhs-saga-part-16-woc | (My VHS Saga #16) Columbo, Mysterious Ways (WOC)
-[LONG] 1357 | 7h57 | my-vhs-saga-part-40-woc | (My VHS Saga #40) Court TV: Perry Mason Marathon (WOC)
+[LONG] 1367 | 7h57 | my-vhs-saga-part-40-woc | (My VHS Saga #40) Court TV: Perry Mason Marathon (WOC)
 1341 | 29m | capture-a-8017 | Judge Joe Brown (8/10/2004-B)
 [LONG] 1246 | 5h58 | video-rm_202306 | WNYW-TV5 New York Recordings (July-August 1993)
 1219 | 5m | magnum-pi-death-and-taxes-genesis-song-mama-1986-s-7-e-5-1 | Magnum P.I. Death And Taxes with Genesis Song "Mama" in Episode 1986 S7E5
 1123 | 48m | cbs-48-hours-going-for-broke-1991 | CBS 48 Hours - Going for Broke (VHS)
-1102 | 1h32 | paul-mccartney-48-hours-january-25-1990-with-all-conttent | Paul Mccartney 48 Hours (January 25, 1990) With All Conttent
+1112 | 1h32 | paul-mccartney-48-hours-january-25-1990-with-all-conttent | Paul Mccartney 48 Hours (January 25, 1990) With All Conttent
 [LONG] 1085 | 18h33 | WWPVTheCompleteOriginalSeries | World's Wildest Police Videos: The Complete Original Series
 [LONG] 1077 | 4h04 | Dope121 | DOPE 121
 1077 | 1h30 | split-second_202406 | SPLIT SECOND
 1068 | 43m | 48-hours-may-21-1998-sinatra-his-way-convert-video-online.com | 48 Hours- May 21, 1998 (Sinatra His Way)
 1055 | 6m | Capture5_201903 | Dateline NBC opening, 9/20/1994
-1024 | 58m | nbcdatelinewbztvboston19930110 | NBC Dateline - WBZ-TV, Boston 1993-01-10
+1036 | 58m | nbcdatelinewbztvboston19930110 | NBC Dateline - WBZ-TV, Boston 1993-01-10
 1018 | 43m | SMA_8753 | 48 Hours - Seattle's Cold Case Detectives
 1007 | 57m | TheSearchfortheDisappeared | The Search for the Disappeared
-[SERIES] 981 | 2h05 | pwvids-02 | Music Videos volume 02
-[SERIES] 979 | 1h56 | murder-by-number-1993 | CNN Special Reports: Murder By Number (1994 VHS)
-[LONG] 970 | 5h41 | wsvn-oj-trial-coverage-3-14-95-bad-damage | VHS Recordings: WSVN OJ Trial Coverage 3/14/95, Hawaii Five-O S5 E1, News Coverage, With C
+[SERIES] 999 | 1h56 | murder-by-number-1993 | CNN Special Reports: Murder By Number (1994 VHS)
+[SERIES] 996 | 2h05 | pwvids-02 | Music Videos volume 02
+[LONG] 978 | 5h41 | wsvn-oj-trial-coverage-3-14-95-bad-damage | VHS Recordings: WSVN OJ Trial Coverage 3/14/95, Hawaii Five-O S5 E1, News Coverage, With C
 964 | 31m | capture-a-7145 | Dateline NBC (partial), 6/14/1996
 955 | 54m | dateline-nbc-wcsh-tv-6-11-9-1993-incomplete | VHS Tape - Dateline NBC WCSH TV 6 11/9/1993 (incomplete)
 952 | 58m | ExtraOJSimpsonTrial | Extra - OJ Simpson Trial (Day of and Day After)
 [LONG] 950 | 11h44 | paradise-lost-the-child-murders-at-robin-hood-hills-1996 | Paradise Lost - The Child Murders At Robin Hood Hills 1996
 [SERIES] 920 | 1h13 | dateline-disneyland | Dateline Disneyland - Opening Day Broadcast (1080p)
+883 | 1h52 | vhs-rip-wnbc-2-23-05-west-wing-l-o | VHS Rip WNBC 2 23 05 West Wing L&O WOC
 [SERIES] 882 | 2h33 | c4s1-full-vhs-1 | Full VHS Tape including BBC Snooker & Hannah's Story (2001)
-880 | 1h52 | vhs-rip-wnbc-2-23-05-west-wing-l-o | VHS Rip WNBC 2 23 05 West Wing L&O WOC
+[LONG] 878 | 9h51 | vhs-recording-oj-trial-on-court-tv-cnn-1995 | VHS Recordings: Court TV Judge Ruling on OJ Simpson Case, WLVI screening of Star Trek Next
 877 | 50m | 19980918JudgeJudyChrisTuckerTheRoseanneShow | The Roseanne Show - Judge Judy, Chris Tucker (1998)
-[LONG] 858 | 9h51 | vhs-recording-oj-trial-on-court-tv-cnn-1995 | VHS Recordings: Court TV Judge Ruling on OJ Simpson Case, WLVI screening of Star Trek Next
 [LONG] 856 | 11h43 | 20260103_20260103_0108 | Unsolved Mysteries with Robert Stack
 [SERIES] 812 | 1h35 | the-killing-of-america-1982-pal-dvd | The Killing Of America (1982) (PAL DVD)
 [LONG] 806 | 4h20 | 1986-showtime-henry-osgood-hbo-the-belz-comic-relief-history-of | 1986 - Showtime - Henry Osgood - HBO - The Belz, Comic Relief - History of White People in
@@ -93,132 +93,134 @@
 781 | 44m | dateline-nbc-november-23-1999 | Dateline NBC (November 23, 1999)
 775 | 2h32 | sos-summer-of-sam-1999-touchtone-home-video-vhs-rip | SOS SUMMER OF SAM 1999 TOUCHTONE HOME VIDEO VHS RIP
 [LONG] 764 | 8h03 | my-vhs-saga-part-65-woc | (My VHS Saga #65) Oxygen, USA, The WB, CBS, Syfy, CourtTV, ESPN2 (WOC)
-728 | 38m | real-police-raids-and-busts-1996 | Real Police Raids And Busts (1996)
+736 | 38m | real-police-raids-and-busts-1996 | Real Police Raids And Busts (1996)
 720 | 43m | 2025-06-26-18-28-12 | 1994 COPS 2 Full Episodes VHS FOX 64 Rhode Island ( COPS TV SHOW )
 709 | 2h04 | 1986.01.10-kron-miami-vice-s02e12-kicu-i-spy-1986.01.12-kron-amazi | 1986.01.10 - KRON - Miami Vice S02E12 - KICU - I Spy - 1986.01.12 - KRON - Amazing Stories
+688 | 2h09 | nbc-dateline-tales-of-the-tape-run | VHS NBC Dateline Tales Of The Tape (2003)
 682 | 57m | 1986.01.31-miami-vice-s02e15-little-miss-dangerous | 1986.01.31 - Miami Vice - S02E15 - Little Miss Dangerous
-682 | 2h09 | nbc-dateline-tales-of-the-tape-run | VHS NBC Dateline Tales Of The Tape (2003)
+[LONG] 677 | 4h54 | to_catch_a_predator_misc_files_archive | To Catch a Predator Misc Files Archive
 [SERIES] 670 | 50m | vintage-vhs-unsolved-mysteries-of-world-war-ii-tape-1 | [Vintage VHS] Unsolved Mysteries of World War II: Tape 1
+[LONG] 664 | 5h57 | nbc-fresh-prince-of-bel-aire-only-the-lonely-blossom-nbc-monday-night-movie-awak | NBC Fresh Prince Of Bel Aire ~ Only The Lonely ~ Blossom ~ NBC Monday Night Movie Awaken T
 663 | 47m | dateline-nbc-september-5-1995 | Dateline NBC (September 5, 1995)
-651 | 58m | new-video_202211 | Episode 48 | The Bone Farm [video version]
-[LONG] 648 | 5h57 | nbc-fresh-prince-of-bel-aire-only-the-lonely-blossom-nbc-monday-night-movie-awak | NBC Fresh Prince Of Bel Aire ~ Only The Lonely ~ Blossom ~ NBC Monday Night Movie Awaken T
+654 | 8m | miami-vice-tv-2-excerto | Miami Vice TV 2 Excerto
+653 | 58m | new-video_202211 | Episode 48 | The Bone Farm [video version]
+[LONG] 649 | 6h00 | nbc-wings-news-radio-fraiser-pride-and-joy-dateline-nbc-may-2-1995-sally-jessey- | NBC Wings ~ News Radio ! Fraiser ~ Pride And Joy ~ Dateline NBC (May 2, 1995) ~ Sally Jess
 [LONG] 647 | 3h26 | dandelion-dead-1994-episode-1 | Dandelion Dead (1994) (2 part Period mystery)
 646 | 31m | CTV2K1 | Court TV (VHS Recording circa 2001)
-[LONG] 645 | 6h00 | nbc-wings-news-radio-fraiser-pride-and-joy-dateline-nbc-may-2-1995-sally-jessey- | NBC Wings ~ News Radio ! Fraiser ~ Pride And Joy ~ Dateline NBC (May 2, 1995) ~ Sally Jess
-644 | 8m | miami-vice-tv-2-excerto | Miami Vice TV 2 Excerto
-[LONG] 640 | 4h54 | to_catch_a_predator_misc_files_archive | To Catch a Predator Misc Files Archive
+638 | 1h57 | watch-alpha-dog-hd-free | Alpha Dog (2006)
 636 | 44m | dateline-a-lose-for-words-august-8-2003 | Dateline NBC: A Loss For Words (August 8, 2003)
-613 | 1h57 | watch-alpha-dog-hd-free | Alpha Dog (2006)
 605 | 50m | dateline-nbc-10-06-1997 | Dateline NBC 10/06/1997
 597 | 58m | cbs-48-hours-usskennedy-26-6-90 | CBS 48 Hours: USS Kennedy (26/06/90)
-580 | 7m | youtube-Yr2P05fFIAs | Serial Killer Training Tape
+581 | 7m | youtube-Yr2P05fFIAs | Serial Killer Training Tape
+570 | 58m | red-account-2-1988edition-1080 | Red Account 2: Dirty Play in a Closed Room (Hotel Lady Murder Case) (1988)
 [LONG] 568 | 6h03 | scifi-nbc-tape-april-2009 | Sci-Fi, KMCI-TV, and NBC WOC VHS Recording (April 2009)
 567 | 13m | capture-a-0_202012 | Dateline NBC segment on amnesia, c. 1997 or early 1998
 565 | 1h30 | shadow-force-1992-vhs-rip | SHADOW FORCE 1992 VHS RIP
-563 | 58m | red-account-2-1988edition-1080 | Red Account 2: Dirty Play in a Closed Room (Hotel Lady Murder Case) (1988)
 [LONG] 562 | 8h14 | 8-hours-of-primetime-cbs-woc-vhs-june-2007 | CBS (KGAN-TV) WOC VHS Recording (June 12-14, 2007)
-[SERIES] 557 | 2h32 | vid-20230527-095320 | Star Cops 1: An Instinct for Murder (1991 UK VHS)
-[LONG] 550 | 5h55 | ojtape95 | OJ Simpson Trial Coverage (1995)
+[SERIES] 559 | 2h32 | vid-20230527-095320 | Star Cops 1: An Instinct for Murder (1991 UK VHS)
+[LONG] 558 | 5h55 | ojtape95 | OJ Simpson Trial Coverage (1995)
 547 | 54m | 2003.11.04-techtv-screen-savers-court-tv-van-nuys-shooting-techtv | 2003.11.04 - TechTV - Screen Savers - Court TV - Van Nuys Shooting - TechTV
+[LONG] 545 | 8h06 | ktby-december-1996 | KTBY Fox 4 (December 1996)
 543 | 1h48 | cops-special-caught-in-the-act | Cops Special Caught In The Act
-[LONG] 541 | 8h06 | ktby-december-1996 | KTBY Fox 4 (December 1996)
+533 | 2h03 | law-and-order-woc | Law And Order WOC
 522 | 7m | dave-rear-ended-news-story-full | Dave's truck rear-ended news story
-521 | 2h03 | law-and-order-woc | Law And Order WOC
 [SERIES,LONG] 519 | 6h04 | dvd-6909-cold-case-2006-01-29 | DVD-6909 - Cold Case - January 29, 2006
 [LONG] 517 | 4h21 | cle-b06 | CLE-B06
+[LONG] 508 | 15h55 | wsvn-coverage-of-people-vs-simpson-and-tv | VHS Recordings TV Programs and WSVN Coverage Of People Vs Simpson 3-13 to 3-15
 501 | 52m | great-crimes-and-trials-of-the-twentieth-century | Great Crimes and Trials of the Twentieth Century (1993 TV Series, Granada Television)
 499 | 48m | history-channel-perfect-crimes-nickell-taylor | History Channel VHS Perfect Crimes? Episode Nickell-Taylor
-495 | 1h23 | unsolved-mysteries-commentary-kari-lynn-nixon | Unsolved Mysteries Commentary Kari Lynn Nixon
-[LONG] 495 | 15h55 | wsvn-coverage-of-people-vs-simpson-and-tv | VHS Recordings TV Programs and WSVN Coverage Of People Vs Simpson 3-13 to 3-15
+497 | 1h23 | unsolved-mysteries-commentary-kari-lynn-nixon | Unsolved Mysteries Commentary Kari Lynn Nixon
 490 | 37m | capture-a-4164 | 48 Hours (partial), 2/1/2001
 487 | 59m | dateline-nbc-12-november-1996 | Dateline: NBC (partial; 12 November 1996) KPNX Phoenix Broadcast
-[LONG] 472 | 5h41 | ojtapepart3 | OJ Simpson Trial Coverage Part III (1995)
-[SERIES] 466 | 37m | real-police-in-action-vol-1-drug-raids-and-busts-1996 | Real Police In Action Vol 1: Drug Raids And Busts (1996)
+[LONG] 487 | 5h41 | ojtapepart3 | OJ Simpson Trial Coverage Part III (1995)
+[SERIES] 469 | 37m | real-police-in-action-vol-1-drug-raids-and-busts-1996 | Real Police In Action Vol 1: Drug Raids And Busts (1996)
+463 | 1h31 | la-mataviejitas-2006-christian-gonzalez-version | La Mataviejitas ( 2006)
 461 | 4m | SBSDateline96 | SBS Dateline (Incomplete, 1996)
-453 | 1h31 | la-mataviejitas-2006-christian-gonzalez-version | La Mataviejitas ( 2006)
+453 | 20m | wtic-dec-10th-1994 | WTIC Fox 61 (December 10th 1994)
 449 | 22m | dateline-elvis-2002 | Dateline - Stone Phillips
-449 | 20m | wtic-dec-10th-1994 | WTIC Fox 61 (December 10th 1994)
 [LONG] 440 | 4h04 | nbc-4-hour-block-wkyc-akron-ohio-deceber-3-1993-nbc-nightly-news-a-current-affai | NBC 4 Hour Block WKYC Akron, Ohio ( Deceber 3, 1993) NBC Nightly News A Current Affair Ent
+[LONG] 435 | 5h59 | vhs-fb-market-box-1-tape-28-mtv-sexual-assault-victims-mtv-religion-and-cults-si | VHS Fb Market Box 1 Tape 28 MTV Sexual Assault Victims MTV Religion And Cults Singled Out 
 434 | 1h01 | dateline-nbc-october-13-1992 | Dateline NBC (October 13, 1992)
 [LONG] 433 | 7h46 | second-chance-cops-vs-killers-1992 | Second Chance: Cops Vs Killers (1992)
-[LONG] 429 | 5h59 | vhs-fb-market-box-1-tape-28-mtv-sexual-assault-victims-mtv-religion-and-cults-si | VHS Fb Market Box 1 Tape 28 MTV Sexual Assault Victims MTV Religion And Cults Singled Out 
+433 | 55m | the-best-of-real-stories-of-the-highway-patrol-vhs | The Best Of Real Stories Of The Highway Patrol VHS
 [SERIES] 427 | 2h03 | 1986.09.23-kgo-moonlighting-s3e01-1987.04.07-kron-hill-street-blues-19 | 1986.09.23 - KGO - Moonlighting S3E01 - 1987.04.07 - KRON Hill Street Blues - 1987.04.08 T
 427 | 47m | undersuspicionserialkillerpt.1episode2convertvideoonline.com | Under Suspicion- Serial Killer, Pt. 1 (Episode 2)
-414 | 55m | the-best-of-real-stories-of-the-highway-patrol-vhs | The Best Of Real Stories Of The Highway Patrol VHS
-413 | 1h01 | real-police-vhs | Real Police In Action VHS
-410 | 33m | nekro_1998 | Nekro (1998)
+415 | 1h01 | real-police-vhs | Real Police In Action VHS
+413 | 33m | nekro_1998 | Nekro (1998)
 [LONG] 404 | 5h58 | nbc-dateline-stargate-movie-september-20-1998 | NBC Dateline ~ Stargate Movie ( September 20, 1998)
+393 | 1h27 | youtube-0PxGF4rNuLA | The Freddie Mercury Tribute Concert! (48 hours only!)
 391 | 24m | capture-a-7998 | Real Stories of the Highway Patrol (most), 6/1/1998
-386 | 1h27 | youtube-0PxGF4rNuLA | The Freddie Mercury Tribute Concert! (48 hours only!)
 380 | 57m | dateline-nbc-facing-the-music-september-12-2007 | Dateline NBC Facing The Music September 12 2007
 372 | 1h02 | dead-silence_202602 | Dead Silence (1989)
+369 | 1h32 | night-killer | Night Killer ( 1990)
 366 | 10m | dateline-nbc-arkadelphia-tornado | Dateline NBC: Arkadelphia Tornado (March 1997)
 365 | 1h04 | fox-1998-worlds-wildest-police-videos | FOX 1998 World's Wildest Police Videos
-365 | 1h32 | night-killer | Night Killer ( 1990)
-[LONG] 360 | 4h41 | nbc-nfl-seattle-at-san-dieago-last-18-mins.-dateline-facing-the-inferno-paying-t | NBC NFL Seattle At San Dieago (last 18 Mins.) ~ Dateline Facing The Inferno Paying The Pri
-357 | 1h46 | serial-killer-1995-full-republic-screener-vhs | Serial Killer ( 1995) (Full Republic Pictures Screener VHS)
+[LONG] 362 | 4h41 | nbc-nfl-seattle-at-san-dieago-last-18-mins.-dateline-facing-the-inferno-paying-t | NBC NFL Seattle At San Dieago (last 18 Mins.) ~ Dateline Facing The Inferno Paying The Pri
+360 | 1h46 | serial-killer-1995-full-republic-screener-vhs | Serial Killer ( 1995) (Full Republic Pictures Screener VHS)
 354 | 32m | dateline-nbc-may-18-1997-partial | Dateline NBC- May 18, 1997 (partial)
 348 | 32m | dateline-nbc-may-1-1998-partial | Dateline NBC- May 1, 1998 (partial)
+[LONG] 342 | 5h51 | oj-stuff-full-tape | OJ Simpson Trial Verdict Programming
 341 | 2h57 | dateline-nbc-garth-brooks-1992 | Dateline - Stone Phillips, Jane Pauley
 340 | 2h02 | 48OrasGerrydeLeon | 48 Oras / 48 Hours
 338 | 1h48 | upn-32-wbay-jan-4th-2001-vhs | UPN 32 And WBAY Jan 4th 2001
-[LONG] 335 | 5h51 | oj-stuff-full-tape | OJ Simpson Trial Verdict Programming
 [SERIES] 327 | 50m | vintage-vhs-unsolved-mysteries-of-world-war-ii-tape-2 | [Vintage VHS] Unsolved Mysteries of World War II: Tape 2
-317 | 23m | usfest-broadcast-my-vhsrip | The Clash, Missing Persons, A Flock of Seagulls at the US Fest.
-313 | 15m | youtube-ozRaNlQJ4ak | The Ruthless Fall of The Mafia: How America Killed The Mob (Mini Documentary)
-311 | 37m | the-spookiest-paranormal-moments-of-unsolved-mysteries | The Spookiest Paranormal Moments Of Unsolved Mysteries
-309 | 58m | youtube-w0-Pl85Gyxc | NBC | Dateline NBC | January 12, 1993
-[LONG] 307 | 3h05 | nypd-blue-and-the-highwayman | Random TV Taping of NYPD Blue And The Highwayman
-305 | 59m | sbs-dateline-24-06-89 | Dateline (SBS, 24/06/89)
-303 | 2h07 | unsolved-mysteries-halloween-special-2024 | Unsolved Mysteries Halloween Special 2024
-[LONG] 301 | 4h45 | unsolved-mysteries-paranormal-mixtape_202506 | Unsolved Mysteries Paranormal Mixtape
+324 | 23m | usfest-broadcast-my-vhsrip | The Clash, Missing Persons, A Flock of Seagulls at the US Fest.
+317 | 15m | youtube-ozRaNlQJ4ak | The Ruthless Fall of The Mafia: How America Killed The Mob (Mini Documentary)
+312 | 37m | the-spookiest-paranormal-moments-of-unsolved-mysteries | The Spookiest Paranormal Moments Of Unsolved Mysteries
+311 | 58m | youtube-w0-Pl85Gyxc | NBC | Dateline NBC | January 12, 1993
+[LONG] 309 | 3h05 | nypd-blue-and-the-highwayman | Random TV Taping of NYPD Blue And The Highwayman
+309 | 2h03 | vintage-vhs-vietnam-war-with-walter-cronkite-4-dateline-saigon-fire-from-the-sky | [Vintage VHS] Vietnam War with Walter Cronkite: 4, Dateline Saigon; Fire From The Sky
+306 | 59m | sbs-dateline-24-06-89 | Dateline (SBS, 24/06/89)
+304 | 2h07 | unsolved-mysteries-halloween-special-2024 | Unsolved Mysteries Halloween Special 2024
+[LONG] 302 | 4h45 | unsolved-mysteries-paranormal-mixtape_202506 | Unsolved Mysteries Paranormal Mixtape
+301 | 22m | youtube-R0fT6nkvoP4 | How Heroin Smuggling Actually Works | How Crime Works | Insider
 299 | 41m | 40.-mermaid-forest-1991-video-version | The Horror of Babylon Episode 40 | Mermaid Forest (1991) [video version]
 299 | 58m | dateline-nbc-june-28-1994 | Dateline NBC June 28 1994
-298 | 2h03 | vintage-vhs-vietnam-war-with-walter-cronkite-4-dateline-saigon-fire-from-the-sky | [Vintage VHS] Vietnam War with Walter Cronkite: 4, Dateline Saigon; Fire From The Sky
-295 | 22m | youtube-R0fT6nkvoP4 | How Heroin Smuggling Actually Works | How Crime Works | Insider
 294 | 42m | bbc-crimewatch | BBC 1: Crimewatch Episode (Mostly Recorded)
 292 | 45m | capture-a-10274 | Dateline NBC (8/17/1998)
 [SERIES] 290 | 1h40 | vid-20230214-172943 | Survivors 5: Law and Order/The Future Hour (1994 UK VHS)
+[SERIES] 284 | 2h36 | vid-20230530-153157 | Star Cops 3: A Double Life (1991 UK VHS)
 282 | 47m | dateline-nbc-june-8-1993 | Dateline NBC (June 8, 1993)
-[SERIES] 280 | 2h36 | vid-20230530-153157 | Star Cops 3: A Double Life (1991 UK VHS)
+275 | 24m | real-police-cop-dogs-1996 | Real Police: Cop Dogs (1996)
 274 | 1h43 | blue_vengeance_1989 | Blue Vengeance (HD)
-273 | 24m | real-police-cop-dogs-1996 | Real Police: Cop Dogs (1996)
 272 | 30m | capture-a-3010 | Hollywood Heat episode, June 2004
 269 | 2h04 | 1986.11.00-kron-hill-street-blues-la-law-buffalo-bill-morning-stretch | November 1986 - KRON - Hill Street Blues, LA Law - Buffalo Bill - Morning Stretch
 [LONG] 268 | 5h18 | discovery-court-tv-e-history-msnbc-qvc-2001 | Discovery Court TV E! History MSNBC QVC 2001
+[LONG] 263 | 4h04 | vhs-fb-market-box-1-tape-14-part-1-telemundo-48-hours-98-justice-files-98-home-shopping-club-92 | VHS FB Market Box 1 Tape 14 Part 1 Telemundo 48 Hours 98 Justice Files 98 Home Shopping Cl
 262 | 42m | dateline-nbc-november-20-1998-most | Dateline NBC- November 20, 1998 (most)
-[LONG] 260 | 4h04 | vhs-fb-market-box-1-tape-14-part-1-telemundo-48-hours-98-justice-files-98-home-shopping-club-92 | VHS FB Market Box 1 Tape 14 Part 1 Telemundo 48 Hours 98 Justice Files 98 Home Shopping Cl
+[LONG] 260 | 18h21 | to-catch-a-predator-predator-raw-the-unseen-tapes | To Catch a Predator - Raw / Unseen Tapes Archive
 [LONG] 258 | 5h54 | 2024-09-17-11-48-24 | Videotape
-[LONG] 257 | 18h21 | to-catch-a-predator-predator-raw-the-unseen-tapes | To Catch a Predator - Raw / Unseen Tapes Archive
 256 | 41m | fire-ash-devastation-in-l.-a-full-broadcast-nbc-dateline | Fire & Ash： Devastation In L. A Full Broadcast NBC Dateline
-244 | 49m | youtube-SH2WSrNkbwk | China Rebellion: Live from Tiananmen Square - 48 Hours (CBS, May 18, 1989)
+246 | 49m | youtube-SH2WSrNkbwk | China Rebellion: Live from Tiananmen Square - 48 Hours (CBS, May 18, 1989)
 [LONG] 243 | 5h26 | 1985.01.19-50th-presidential-inaugural-gala-wics-nbc-news-news-wand-the-peoples-court | 50th Presidential Inaugural Gala WICS NBC News News WAND The People's Court
 242 | 1h04 | youtube-ajPN1qBnLus | Cold Case Crowdsource Investigation – The Strange Death of Peter Smith Part 3
+239 | 1h34 | sally-jess-1989 | Sally & Jess (1989)
 [SERIES] 239 | 38m | vintage-vhs-unsolved-mysteries-of-world-war-ii-tape-5 | [Vintage VHS] Unsolved Mysteries of World War II: Tape 5
-237 | 1h34 | sally-jess-1989 | Sally & Jess (1989)
 232 | 44m | 48-hours-davids-journey | 48 Hours - David's Journey
+228 | 1h28 | miami-beach-cops-1992 | Miami Beach Cops 1992
+[SERIES] 221 | 2h36 | vid-20230528-110517 | Star Cops 2: Trivial Games and Paranoid Pursuits (1991 UK VHS)
 220 | 9m | allstateburglarytipsvhs | Allstate Secure Your Peace Of Mind
 219 | 1h22 | henry-protrait-of-a-serial-killer-1986 | Henry Protrait Of A Serial Killer 1986
-218 | 1h28 | miami-beach-cops-1992 | Miami Beach Cops 1992
-[SERIES] 218 | 2h36 | vid-20230528-110517 | Star Cops 2: Trivial Games and Paranoid Pursuits (1991 UK VHS)
+[SERIES] 214 | 7m | opening-to-cops-and-robbertsons-vhs-1994-australian | Opening To Cops And Robbertsons VHS 1994 Australian
 213 | 15m | youtube-ED4wsN64occ | COPS: Funniest Moments
 212 | 1h33 | 1906darklightofdawn | Darklight of Dawn, Dateline-San Salvador, Ben Linder
-[SERIES] 212 | 7m | opening-to-cops-and-robbertsons-vhs-1994-australian | Opening To Cops And Robbertsons VHS 1994 Australian
 209 | 22m | dateline-nbc-monday-may-24th-1999 | Dateline NBC Monday May 24th 1999
+[LONG] 209 | 3h33 | ojsimpsontape2 | OJ Simpson Trial Coverage Part II (1995)
 208 | 26m | capture-a-8347 | Dateline NBC (partial), 7/27/1993
-205 | 30m | youtube-yp762hR8s5c | WREX Channel 13 [Rockford, IL] - Dateline 13 News at 5:30 (Complete Broadcast, 2/12/1980) 
-[LONG] 203 | 3h33 | ojsimpsontape2 | OJ Simpson Trial Coverage Part II (1995)
-202 | 1h39 | the-secret-life-of-jeffrey-dahmer-5ux-5-se-zgu-q | The Secret Life: Jeffrey Dahmer (1993)
+207 | 30m | youtube-yp762hR8s5c | WREX Channel 13 [Rockford, IL] - Dateline 13 News at 5:30 (Complete Broadcast, 2/12/1980) 
+206 | 1h39 | the-secret-life-of-jeffrey-dahmer-5ux-5-se-zgu-q | The Secret Life: Jeffrey Dahmer (1993)
 [SERIES] 201 | 1h04 | vintage-vhs-unsolved-mysteries-of-world-war-ii-tape-4 | [Vintage VHS] Unsolved Mysteries of World War II: Tape 4
 [SERIES] 191 | 50m | vintage-vhs-unsolved-mysteries-of-world-war-ii-tape-3 | [Vintage VHS] Unsolved Mysteries of World War II: Tape 3
 187 | 1h00 | capture-a-6446 | Trial Heat (partial), October 2002
 [LONG] 184 | 9h58 | andrea-gabier-babes-in-toyland-vhs-tapeover | Andrea Gabier Babes In Toyland VHS Tapeover
+[SERIES] 184 | 52m | the-hunt-for-the-red-ripper-1993-vhs | THE HUNT FOR THE RED RIPPER (1993, VHS)
 [LONG] 183 | 19h15 | crime-investigation-asia-documentary-collection | Crime & Investigation Asia TV Documentary Collection
-[SERIES] 182 | 52m | the-hunt-for-the-red-ripper-1993-vhs | THE HUNT FOR THE RED RIPPER (1993, VHS)
 179 | 9m | crimewatch-uk-daniel-morgan-murder-reconstruction-1987 | Daniel Morgan Murder Reconstruction on Crimewatch UK – Episode 29, Thursday, April 23, 198
-173 | 9m | youtube-JWe3XdORIf4 | "Judge Judy" Sheindlin on Late Night September 24, 1998
+174 | 9m | youtube-JWe3XdORIf4 | "Judge Judy" Sheindlin on Late Night September 24, 1998
 172 | 56m | 48-hours-crazy-about-elvis-nws-9-10-01-93 | 48 Hours: Crazy About Elvis (NWS-9, 10/01/93)
 171 | 52m | youtube-Hj3Bw8rA21U | Emperor Hirohito Funeral Coverage - 48 Hours (CBS, February 23, 1989)
 164 | 22m | capture-a-6447 | Court TV Both Sides (partial), October 2002
 [LONG] 158 | 4h47 | off-air-vhs-recording-wdiv-local-4-nbc-detroit-mi-september-10-2002 | Off Air VHS Recording — WDIV Local 4 ( NBC) — Detroit, MI — September 10, 2002
-[SERIES] 156 | 2h56 | tnsc-17-cd | (Bad Video Quality) A "TNSC" DVD Containing - Columbo + Penn & Teller Bullshit!
+[SERIES] 158 | 2h56 | tnsc-17-cd | (Bad Video Quality) A "TNSC" DVD Containing - Columbo + Penn & Teller Bullshit!
+156 | 50m | murder-by-numbers-2002-2004 | Murder by Numbers - IFC Documentary (2002 / 2004)
+[LONG] 156 | 5h51 | predator-raw-the-unseen-tapes | To Catch a Predator - Predator Raw: The Unseen Tapes

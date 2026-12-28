@@ -1,4 +1,4 @@
-# Ch 38 Foreign Movies (foreign): 625 tapes
+# Ch 38 Foreign Movies (foreign): 628 tapes
 # [flags] views | length | archive id | title
 346275 | 10m | Mommartz_Weg_zum_Nachbarn_1968 | 1968 Weg zum Nachbarn (Way to the Neighbour)
 137714 | 25m | FLUEGELSCHLAGEN | 1975 Flügelschlagen (wing flapping)
@@ -10,7 +10,7 @@
 51733 | 4m | Mommartz_Der_Finger_1967 | 1967 Der Finger (The Finger)
 50921 | 53m | PERIODICO | 1996 El Periodo Especial (Cuba 1993, Fidel Castro)
 50609 | 1h34 | 1933-SA-Mann-Brand | 1933 - SA-Mann Brand - Ein Lebensbild aus unseren Tagen (1h 34m, 640x480)
-48549 | 1h24 | y-2-mate.is-gungala-ii-a-pantera-nua-1968-7z-4-qta-hogq-y-480p-1639716215630 | Gungala La Pantera Nuda ( 1968)
+48932 | 1h24 | y-2-mate.is-gungala-ii-a-pantera-nua-1968-7z-4-qta-hogq-y-480p-1639716215630 | Gungala La Pantera Nuda ( 1968)
 43928 | 54m | 1933-Deutschland-erwacht | 1933 - Deutschland erwacht - Ein Dokument von der Wiedergeburt Deutschlands (54m 14s, 352x
 43843 | 1h12 | AssignmentOuterspace16x9 | Assignment Outerspace 16x9
 41718 | 1h26 | 2-or-3-things-i-know-about-her-1967 | 2 Or 3 Things I Know About Her ( 1967)
@@ -50,8 +50,8 @@
 19869 | 1h16 | 1937-Unternehmen-Michael | 1937 - Unternehmen Michael (1h 16m, 640x480)
 19268 | 42m | 1939-Der-Westwall-Ein-dokumentarischer-Film | 1939 - Der Westwall - Ein dokumentarischer Film (42m 16s, 352x288)
 19195 | 1h19 | 1941-Kopf-hoch-Johannes | 1941 - Kopf hoch Johannes (1h 18m, 352x288, eingeschraenkte Bildqualitaet)
+19134 | 1h43 | the_big_road | The Big Road (大路)
 19099 | 1h41 | 1942-Die-Entlassung | 1942 - Die Entlassung (1h 41m, 352x264)
-19047 | 1h43 | the_big_road | The Big Road (大路)
 18423 | 26m | 1989Essen2232636FilmklasseSelbstndig | 1989 Essen 223 (Community film)
 17879 | 1h26 | 1933-Die-Nuernberger-Reichsparteitage | 1933 - Die Nuernberger Reichsparteitage der NSDAP aus den Jahren 1927, 1929 und 1933 (1h 2
 17867 | 42m | 1937-Echo-der-Heimat-Ein-Tatsachenbericht-aus-Deutschland | 1937 - Echo der Heimat - Ein Tatsachenbericht aus Deutschland - Fuenfte Folge (42m 40s, 35
@@ -62,16 +62,16 @@
 16875 | 1h37 | 1944-Verraeter-vor-der-Volksgericht-2 | 1944 - Verraeter vor dem Volksgericht - 2. Teil (1h 37m, 336x256)
 16749 | 36m | 1977ImGlashausDerIllusionen3622RundeS8EckenFilmklasseSelbstndig | 1976 Im Glashaus der Illusionen (inside the glasshouse of the illusions)
 16428 | 11m | SozialePlastik_767 | 1969 Soziale Plastik (Social Sculpture)
-16229 | 4m | limace | Acadie 3504
-16205 | 1h28 | y-2-mate.is-the-merchant-of-four-seasons-original-title-handler-der-vier-jahresz | The Merchant Of Four Seasons (1972)
+16266 | 1h28 | y-2-mate.is-the-merchant-of-four-seasons-original-title-handler-der-vier-jahresz | The Merchant Of Four Seasons (1972)
+16254 | 4m | limace | Acadie 3504
 15837 | 47m | 1935-Haende-am-Werk | 1935 - Haende am Werk - Ein Lied von deutscher Arbeit (47m 50s, 352x272)
 15771 | 1h30 | final.-justice.-1984.1080p.-blu-ray.x-265-rarbg_202206 | Final Justice(1984) HD
-15457 | 9m | the-nest-david-cronenberg-2013 | The Nest David Cronenberg 2013 - sub Ita-Eng
+15567 | 9m | the-nest-david-cronenberg-2013 | The Nest David Cronenberg 2013 - sub Ita-Eng
 15182 | 33m | infamia_en_oaxaca | Infamia en Oaxaca
 15022 | 1h08 | 1939-Deutsches-Land-in-Afrika | 1939 - Deutsches Land in Afrika (1h 08m, 352x288)
 15020 | 1h29 | Tango_Short_Version | 1980 Tango durch Deutschland (tango through Germany)
 14598 | 10m | LJDD | Le Jardin des Délices
-14541 | 1h34 | spider-2002-david-cronenberg | Spider (2002)
+14566 | 1h34 | spider-2002-david-cronenberg | Spider (2002)
 14522 | 21m | abovethehorizon | Above the horizon.
 14440 | 15m | MEHR_ALS_ZWEI | 1978 Mehr als zwei (More than Two)
 14265 | 1h30 | 1941-Mein-Leben-fuer-Irland | 1941 - Mein Leben fuer Irland (1h 30m, 640x480)
@@ -90,15 +90,15 @@
 9944 | 5m | 2017TaxdeclarationLutzMommartz | 2017 Tax Declaration Lutz Mommartz
 9678 | 1h41 | morgiana.-1972 | Morgiana (1972)
 9642 | 13m | WilliamSheep | The Double Incarnation of William Sheep
-9415 | 1h28 | umberto-d-1952-colorized-movie-720p-hd | Umberto D. (restored, colorized, Eng sub) (1952, Dir: Vittorio De Sica, drama, imdb score:
-9324 | 1h20 | ldManHotabych1956 | Old man Hottabych
+9495 | 1h28 | umberto-d-1952-colorized-movie-720p-hd | Umberto D. (restored, colorized, Eng sub) (1952, Dir: Vittorio De Sica, drama, imdb score:
+9358 | 1h20 | ldManHotabych1956 | Old man Hottabych
 9201 | 30m | MargretsFilm | 2007 Margret’s Film (Margret’s movie)
 9147 | 58m | thelightfantastick | The Light Fantastick
 9118 | 22m | GERECHTE_KRIEG | 1975 Der Gerechte Krieg 1525 (the fair war 1525)
 8762 | 24m | FENSTER_HOF | 1996 Fenster zum Hof (window to the yard)
 8660 | 5h22 | JederMenschIsteinTisch | 1983 Jeder Mensch ist ein Tisch, nur, ich bin ein Stuhl (Every Human is a Table, only I am
+8605 | 1h41 | les-seins-de-glace_202309 | Les Seins de glace
 8526 | 16m | ATripToThePlanets-SilentWithAddedSound | A Trip To The Planets - silent with added sound
-8495 | 1h41 | les-seins-de-glace_202309 | Les Seins de glace
 8483 | 11m | Painting_ShortVersion | 1996 Painting
 8311 | 1h38 | Uncle_Vanya_1970 | Uncle_Vanya_1970
 8202 | 6m | Mommartz_Die_Treppe_1967 | 1967 Die Treppe (The Stairs)
@@ -106,9 +106,9 @@
 8062 | 13m | 1939-Wagen-Nr-1 | 1939 - Wagen Nr. 1 erkaempft sich seinen Weg - Ueber einen Arzt im Ausseneinsatz (13m 43s,
 7891 | 23m | 1936-Rassenpolitisches-Amt-der-NSDAP-Erbkrank | 1936 - Rassenpolitisches Amt der NSDAP - Erbkrank (23m 40s, 352x288, Stummfilm)
 7675 | 3h56 | 2018LaBelleHistoireDamour | 2018 La Belle Histoire D'amour
+7534 | 1h25 | la-poison | La Poison
 7475 | 5m | DAS_AGG_WASSER | 1971 Das Aggressive Braune Wasser in den Leitungent des Professors (the aggressive brown w
 7468 | 18m | Neuerburg_D_1996_new | Neuerburg (Germany 1996)
-7434 | 1h25 | la-poison | La Poison
 7376 | 1h55 | Dead-Ringers-1988 | Dead Ringers (1988)
 7053 | 5m | Livia-Senso1954 | Livia - Senso (1954)
 7012 | 4m | Mommartz_Haircut_1974 | 1974 Haircut
@@ -117,8 +117,8 @@
 6945 | 1h28 | videodrome-1983_202601 | Videodrome (1983)
 6903 | 7m | Mommartz_4_KLEINE_STUECKE_1988 | 1988 Vier kleine Stücke (Four little Pieces)
 6870 | 18m | 1943-Unsere-Jungen | 1943 - Unsere Jungen - Ein Film der Napola (18m 08s, 352x240)
+6856 | 45m | svenskRobinsonKruse | Robinson Kruse - svensk text
 6846 | 1h22 | cannibal-dvdrip | Cannibal (2006)
-6838 | 45m | svenskRobinsonKruse | Robinson Kruse - svensk text
 6799 | 15m | Mansour._A_Lyrical_Portrait_of_an_Artist | Mansour. A Lyrical Portrain of an Artist.
 6695 | 14m | SCHATTENKUR | 1979 Schattenkur (Cure for Darkness)
 6676 | 25m | Schattenwand | 1993 Schattenwand (Wall of Shadows)
@@ -130,24 +130,24 @@
 6294 | 25m | 1937-Rassenpolitisches-Amt-der-NSDAP | 1937 - Rassenpolitisches Amt der NSDAP - Alles Leben ist Kampf (25m 11s, 352x240, Stummfil
 6236 | 13m | 1937-Juden-ohne-Maske | 1937 - Juden ohne Maske (13m 02s, 448x336, ohne Ton)
 6087 | 1h45 | TheWhiteDevilderWeieTeufel1930 | "The White Devil" ["Der Weisse Teufel"] [1930]
-5992 | 1h35 | y-2-mate.is-ultimo-deseo-hd-1976-con-nadiuska-gd-0-ay-7k-2wx-e-720p-1628558015960 | Último deseo(1976)
+6033 | 1h35 | y-2-mate.is-ultimo-deseo-hd-1976-con-nadiuska-gd-0-ay-7k-2wx-e-720p-1628558015960 | Último deseo(1976)
 5917 | 6m | Mommartz_Selbstschusse_1967 | 1967 Selbstschüsse (Self Shots)
 5878 | 45m | NoReasonToExist_591 | No Reason to Exist by Adam Cooley
 5740 | 20m | 1937-Festliches-Nuernberg | 1937 - Festliches Nuernberg - Ein Film aus der Stadt der Reichsparteitage (20m 22s, 512x38
 5721 | 9m | 1970DasAtemdesSchafesSchottland | 1970 Das Atem des Schafes und Das Meer ist unendlich schön (the breath of the sheep and th
+5703 | 1h42 | threegirls | Three Girls - 丽人行
 5692 | 28m | 1933-Blut-und-Boden | 1933 - Blut und Boden - Grundlagen zum neuen Reich (28m 24s, 352x288)
-5668 | 1h42 | threegirls | Three Girls - 丽人行
+5621 | 1h00 | national-film-board-of-canada-incredible-animation-collection-volume-one-laser-disc-ia-copy | National Film Board Of Canada Incredible Animation Collection Volume One (Laser Disc)
 5462 | 56m | busterkeatonridesagain | Buster Keaton Rides Again
-5460 | 1h00 | national-film-board-of-canada-incredible-animation-collection-volume-one-laser-disc-ia-copy | National Film Board Of Canada Incredible Animation Collection Volume One (Laser Disc)
 5150 | 36m | UEBERFORDERT | 1969 Überfordert (Overstrained)
 5104 | 10m | HowToBuildAnIgloo | How To Build An Igloo
 5100 | 15m | almosteveryonedoes | Almost everyone does
 5085 | 7h01 | NationalFilmBoardofCanadaAnimations2019 | National Film Board of Canada Animations [English/French] 2019
 5058 | 15m | INSPEKTION | 1971 Inspektion (Inspection)
 5048 | 8m | 1943-Im-Wald-von-Katyn | 1943 - Im Wald von Katyn - Dokumentarische Bildstreifen (8m 24s, 720x544)
+5018 | 55m | theeyehearstheearsees | The Eye Hears, the Ear Sees
 5012 | 7h18 | Jeder_Mensch_Nachtrag | Jeder Mensch ist ein Tisch, nur ich bin ein Stuhl (Nachtrag)
-4989 | 55m | theeyehearstheearsees | The Eye Hears, the Ear Sees
-4958 | 58m | toasaferplace_201706 | To a Safer Place
+5011 | 58m | toasaferplace_201706 | To a Safer Place
 4929 | 1h00 | FESTEBILDS | 1992 Fensterbild (Window Picture)
 4880 | 11m | 1944-Panzer-im-Angriff | 1944 - Panzer im Angriff - Zerschlagen feindlicher Panzernahbekaempfer - Lehrfilm Nr. 454 
 4859 | 17m | theriseandfallofthegreatlakes | The Rise and fall of the Great Lakes.
@@ -155,11 +155,11 @@
 4802 | 12m | angkorthelostcity | Angkor, the lost city
 4788 | 49m | Barcelona5000MinDvVideo2009 | 2010 Barcelona
 4758 | 11m | Mommartz_Die_Windmuhle_und_Zweileinwandkino_1968 | 1968 Zweileinwandkino (Two Screen Cinema)
+4724 | 30m | thetriunebrain | The Triune Brain
 4717 | 9m | christmascracker_201705 | Christmas Cracker
-4702 | 30m | thetriunebrain | The Triune Brain
 4699 | 9m | 1936-Reichsparteitag-der-Ehre | 1936 - Reichsparteitag der Ehre (9m 03s, 640x480)
+4692 | 4h00 | peep-and-the-big-wide-world_202204 | Peep And The Big Wide World
 4685 | 6m | 1940-PSST-Feind-hoert-mit-1 | 1940 - PSST - Feind hoert mit - Vorsicht bei Gespraechen - Der Spion im Zug (6m 01s, 640x4
-4655 | 4h00 | peep-and-the-big-wide-world_202204 | Peep And The Big Wide World
 4628 | 16m | buddhism_film | The Great religions: Buddhism.
 4578 | 4m | bui | Bui le héro
 4538 | 6m | Mommartz_Markeneier_1967 | 1967 Markeneier (Trademark eggs)
@@ -173,14 +173,15 @@
 4330 | 26m | Mommartz_DIE_ITALIENISCHE_JAGD_1986 | 1985 Die Italienische Jagd (The italien hunt)
 4271 | 16m | 1939-Tag-der-Deutschen-Kunst | 1939 - Tag der Deutschen Kunst (16m 30s, 512x384, Farbfilm)
 4270 | 55m | 1940-1945-Eva-Braun-Private-Filmrollen-7-und-8 | 1940 - 1945 - Eva Braun - Private Filmrollen - 7 und 8 von 8 (55m 15s, 512x384, ohne Ton, 
-4239 | 1h01 | shatteredscherben1921 | "Shattered" ["Scherben"] [1921]
+4250 | 1h01 | shatteredscherben1921 | "Shattered" ["Scherben"] [1921]
 4210 | 47m | deathofalegend | Death of a Legend
 4178 | 23m | 1939-Reichsarbeitsdienst | 1939 - Reichsarbeitsdienst - 1. Teil (23m 41s, 512x384)
 4173 | 14m | 2017DEPHTINESSEnglischH.264 | 2017 DEPHTINESS (engl. subtitels)
 4153 | 29m | 1939-Sudeten-Deutschland | 1939 - Sudeten-Deutschland kehrt heim - Sonderdienst der Tobis-Wochenschau (29m 10s, 512x3
-4083 | 1h39 | queenie-in-love-2001 | Queenie In Love (2001) - Amos Kollek Film
+4121 | 1h39 | queenie-in-love-2001 | Queenie In Love (2001) - Amos Kollek Film
 4068 | 10m | 1936-Ewige-Wache | 1936 - Ewige Wache - Film ueber die Feldherrnhalle (10m 32s, 640x480)
 4063 | 4h11 | hard-boiled-and-the-killer-directors-cut-dvdrip- | Hard Boiled 辣手神探 & The Killer 喋血雙雄 [The Director's Cut] (Original English & Chinese Subtit
+4034 | 7m | spheres_201608 | Spheres
 4030 | 1h12 | 2015Uberfordert1964741.12H.26414.02.152 | 2015 Überfordert 1964 - 74 (Overstrained 1964-74)
 4010 | 2h56 | Intolerance-DavidGriffith1916SpanishSubtitles | Intolerance - David Griffith (1916) spanish subtitles.
 4008 | 8m | 1937-9.-Reichsparteitag-der-NSDAP | 1937 - 9. Reichsparteitag der NSDAP vom 6.-13. September (8m 27s, 688x512)
@@ -190,13 +191,13 @@
 3953 | 29m | Mommartz_Die_Schiller_1976 | 1975 Die Schiller
 3943 | 19m | aurich_1988_2010 | 1988 aurich
 3942 | 13m | pasdedeuxfilm | Pas de deux (Motion picture)
-3911 | 28m | paddle-to-the-sea | Paddle to the Sea (1966)
+3927 | 28m | paddle-to-the-sea | Paddle to the Sea (1966)
 3884 | 25m | 1943-Alfred-Rosenberg-erzaehlt-sein-Leben | 1943 - Alfred Rosenberg erzaehlt sein Leben (25m 15s, 320x240)
+3802 | 2h04 | the-killer-extended-version-1989-english-chinese-subtitles | The Killer 喋血双雄 (extended Version 1989 English & Chinese Subtitles)
 3769 | 27m | TheUniverseNationalFilmBoardOfCanada | The Universe - National Film Board Of Canada (1960) HD
 3756 | 8m | 1936-Berlin-Reichshauptstadt-Ein-farbiges-Staedtebild | 1936 - Der Fuehrer besichtigt die Leibstandarte - Auszug vom Reichsparteitag (5m 19s, 352x
 3753 | 11m | 1939-Fahrende-Stadt-Dresden | 1939 - Fahrende Stadt - Dresden (11m 18s, 352x288)
 3745 | 6m | Mommartz_Immatrikulation_1968 | 1968 Immatrikulation (Matriculation)
-3718 | 2h04 | the-killer-extended-version-1989-english-chinese-subtitles | The Killer 喋血双雄 (extended Version 1989 English & Chinese Subtitles)
 3631 | 1h25 | LieutenantKizheEnhanced | Lieutenant Kizhe Restored then Enhanced
 3625 | 47m | 1944-OKH-Lehrfilm-463 | 1944 - OKH - Lehrfilm Nr. 463 - Stosstrupp aus der HKL - Unternehmen Goetz (47m 56s, 352x2
 3617 | 24m | 2011NICHTS24Min169Auf34AufDVDAufBandAufPCTonNormal | 2011 Nichts (Nothing)
@@ -207,32 +208,32 @@
 3548 | 1h24 | 7-tableau-de-chasse.-1958 | Les Cinq Dernières Minutes - Tableau de chasse (1958)
 3528 | 3h07 | taxi-driver-film-with-analysis | Taxi Driver 1976 (Film & Analysis)
 3498 | 9h01 | champions-of-the-wild | Champions of the Wild
-3479 | 10m | thebigsnit_201705 | The Big Snit
+3493 | 10m | thebigsnit_201705 | The Big Snit
 3470 | 1h00 | flame-of-persia | Flame Of Persia
 3464 | 6m | 197075KompilationMietersolidaritat_20160719 | 1970 Mietersolidarität
 3417 | 5h03 | dipwad2_zoho_8101 | 810
 3393 | 1h37 | 8-un-sang-d-encre.-1958 | Les Cinq Dernières Minutes - Un sang d'encre (1958)
+3349 | 8m | thestoryofchristmas_20170601 | The Story of Christmas
 3324 | 34m | 1940-1945-Eva-Braun-Private-Filmrollen-2 | 1940 - 1945 - Eva Braun - Private Filmrollen - 2 von 8 (34m 27s, 512x384, ohne Ton, Farbe)
-3322 | 8m | thestoryofchristmas_20170601 | The Story of Christmas
+3280 | 12m | paranoidconditions | Paranoid Conditions
 3276 | 7m | Mommartz_Die_Angst_am_Rhein_1974 | 1974 Die Angst am Rhein (fear at the Rhein)
 3272 | 1h08 | Mommartz_Als_wars_von_Beckett_1976 | 1976 Als wär’s von Beckett (As if it was a Beckett)
 3271 | 2h18 | VORLAGE | 1997 Buckow
-3263 | 12m | paranoidconditions | Paranoid Conditions
 3260 | 1h21 | 3-les-cheveux-en-quatre | Les Cinq Dernières Minutes - Les Cheveux en quatre (1958)
 3166 | 23m | Mommartz_ANGST_UNTER_DEN_STERNEN_1989 | 1989 Angst unter den Sternen (Fear under the stars)
 3142 | 2h16 | TAUSEND_SCHERBEN | 1997 Tausend Scherben - Die Grosse Baustelle (Thousand shards - The large Construction sit
 3137 | 27m | 1941-Die-Frontschau-05-06 | 1941 - Die Frontschau Nr. 05-06 - Lehrfilm - Gebirgsjaeger im Kampf um eine Ortschaft (27m
+3129 | 1h27 | voyage.-to.-the.-end.-of.-the.-universe.-1963 | Voyage to the End of the Universe (1963)
 3107 | 1h17 | 5-l-habit-fait-le-moine | Les Cinq Dernières Minutes - L'habit fait le moine (1958)
 3106 | 52m | 1938-Echo-der-Heimat-Folge-7 | 1938-Echo-der-Heimat-Folge-7
 3097 | 1h46 | el-fantasma-de-la-opera-1925-sub-espanol | El Fantasma De La Ópera 1925 (sub Español)
 3097 | 1h27 | shivers-1975_202506 | Shivers 1975
 3070 | 20m | 1943-Unternehmen-Kreta | 1943 - Unternehmen Kreta - Fallschirmjaeger auf Kreta (20m 20s, 512x384)
-3059 | 1h27 | voyage.-to.-the.-end.-of.-the.-universe.-1963 | Voyage to the End of the Universe (1963)
+3068 | 1h36 | stateline-motel-lultima-chance | Stateline Motel, L'ultima Chance
 3046 | 14m | 1944-Fallschirmjaeger | 1944 - Fallschirmjaeger - Sturmsoldaten der Luft (14m 42s, 640x480)
 3027 | 10m | 1933-Bildbericht-der-NSDAP | 1933 - Bildbericht der NSDAP - Schutzhaftlager Rossplatzkaserne in Halle (10m 26s, 384x288
 3025 | 23m | 1939-Maedel-im-Landjahr | 1939 - Maedel im Landjahr - 1. Teil (23m 28s, 512x384)
 3019 | 9m | 1984NieWiederRimini945BruchstckTonbearbFilmklasseSelbsttndig | 1984 Nie Wieder Rimini (Filmklasse Selbständig)
-3012 | 1h36 | stateline-motel-lultima-chance | Stateline Motel, L'ultima Chance
 3004 | 34m | 1940-1945-Eva-Braun-Private-Filmrollen-3a | 1940 - 1945 - Eva Braun - Private Filmrollen - 3a von 8 (34m 34s, 512x384, ohne Ton, Farbe
 2997 | 1h30 | SingleSwimming | Single swimming
 2995 | 12m | 1937-Die-Schlacht-um-Miggershausen | 1937 - Die Schlacht um Miggershausen (12m 28s, 720 x 480)
@@ -240,44 +241,45 @@
 2987 | 7m | Mommartz_LANGSAMER_WALZER_1987 | 1987 Langsamer Walzer (slow waltz)
 2982 | 15m | 1941-Die-Frontschau-02 | 1941 - Die Frontschau Nr. 02 - Lehrfilm - Russischer Stellungsbau (15m 02s, 640x480)
 2967 | 1h10 | el-acorazado-potemkin | El acorazado Potemkin
+2955 | 1h41 | the.-adjuster.-1991.1080p.-blu-ray.-h-264.-aac-rarbg | The Adjuster (1991)
 2950 | 51m | 1940-1945-Eva-Braun-Private-Filmrollen-5 | 1940 - 1945 - Eva Braun - Private Filmrollen - 5 von 8 (51m 44s, 512x384, ohne Ton, Farbe)
 2935 | 18m | 1943-Asse-zur-See | 1943 - Asse zur See - Ein Filmbericht von unseren Schnellbooten (18m 02s, 512x384)
 2922 | 32m | 1936-Jugend-der-Welt | 1936 - Jugend der Welt - Bericht ueber die Winterolympiade 1936 in Garmisch-Partenkirchen 
-2913 | 1h41 | the.-adjuster.-1991.1080p.-blu-ray.-h-264.-aac-rarbg | The Adjuster (1991)
+2887 | 10h00 | wapos-bay-incomplete | Wapos Bay (Incomplete)
 2880 | 45m | 1975AlswarsvonBeckettOUT_201707 | 1975 Als wär´s von Beckett (No Subtitel)
 2862 | 3h08 | Enter-the-fat-dragon-1978-english-dub-and-subtitles | Enter The Fat Dragon (1978) (English Dub & Subtitles)
+2856 | 1h41 | scarletstreet_ST | Scarlet Street with subtitles
 2839 | 19m | Mommartz_AURICH_1988 | 1988 aurich
-2834 | 10h00 | wapos-bay-incomplete | Wapos Bay (Incomplete)
-2827 | 1h41 | scarletstreet_ST | Scarlet Street with subtitles
 2823 | 20m | 1937-Deutsche-Frauenkolonialschule-Rendsburg | 1937 - Deutsche Frauenkolonialschule Rendsburg (20m 29s, 512x384)
 2821 | 26m | 1940-1945-Eva-Braun-Private-Filmrollen-4 | 1940 - 1945 - Eva Braun - Private Filmrollen - 4 von 8 (26m 02s, 512x384, ohne Ton, Farbe)
 2810 | 11m | 1941-Flieger-am-Feind | 1941 - Flieger am Feind - Aufklaerer, Bomber und Jaeger gegen England (11m 57s, 640x480)
 2806 | 10m | 1941-Die-Frontschau-04 | 1941 - Die Frontschau Nr. 04 - Lehrfilm - Infanterie im Angriff (10m 44s, 640x480)
 2803 | 20m | existenz-decode-720p_202401 | eXistenZ 1999 decode (720p)
 2774 | 14m | 1969WahltADF.mov1450 | 1969 Wählt ADF (Vote for ADF)
+2726 | 23m | thepainteddoor | The Painted Door
 2725 | 19m | 1938-Der-Weg-in-die-Welt | 1938 - Der Weg in die Welt - Die Deutsche Jugend lernt (19m 52s, 512x384)
-2723 | 23m | thepainteddoor | The Painted Door
 2692 | 1h26 | 2013MafiaXuFilmakademieBeijing16.10.201312620Master | 2014 Mafia-Xu, ein trauriger Chinese (Mafia-Xu, a sad chinese man)
+2631 | 28m | youarenogood | You're No Good (1965)
 2629 | 16m | 1938-Der-Stoerenfried | 1938 - Der Stoerenfried (16m 07s, 352x288)
 2629 | 25m | 1940-1945-Eva-Braun-Private-Filmrollen-3b | 1940 - 1945 - Eva Braun - Private Filmrollen - 3b von 8 (25m 20s, 512x384, ohne Ton, Farbe
+2626 | 1h41 | the-trojan-horse-1961 | The Trojan Horse (1961)
 2623 | 20m | 1935-Die-Jahrhundertfeier-der-Deutschen-Eisenbahnen | 1935 - Die Jahrhundertfeier der Deutschen Eisenbahnen (20m 02s, 464x352)
-2618 | 28m | youarenogood | You're No Good (1965)
 2614 | 32m | 1942-Kreta-Ein-Heldenlied-unserer-Zeit | 1942 - Kreta - Ein Heldenlied unserer Zeit (32m 35s, 592x464)
 2614 | 1h13 | 9-le-grain-de-sable | Les Cinq Dernières Minutes - Le Grain de sable (1959)
 2607 | 27m | 1943-OKH-Lehrfilm-451 | 1943 - OKH - Lehrfilm Nr. 451 - Panzernahbekaempfung (DE und RU mit EN Untertitel, 27m 44s
 2580 | 6m | 1933-Parteitag-der-NSDAP-Sondersendung | 1933 - Parteitag der NSDAP - Sondersendung der FOX-Wochenschau (6m 16s, 640x480)
-2578 | 1h41 | the-trojan-horse-1961 | The Trojan Horse (1961)
 2576 | 22m | 1942-Sprung-in-den-Feind | 1942 - Sprung in den Feind - Gefechtsbericht eines Fallschirmjaeger-Bataillons (22m 10s, 7
+2562 | 3h02 | supercop-police-story-3--dubbed-subtitled-hong-kong | Supercop (Police Story 3) 警察故事３超級警察 (DUBBED EXPORT & SUBTITLED HONG KONG CUTS)
 2552 | 7m | 1979MhleMehr736mitStudenten | 1979 Mühle Mehr (With students)
 2537 | 14m | 1939-Fallschirmjaeger-Trainingsfilm | 1939 - Fallschirmjaeger - Trainingsfilm (14m 41s, 640x480)
 2530 | 1h13 | 400m_IFF_ShortVersion | 400m IFF Shortversion
+2503 | 1h58 | silent-the-three-musketeers | The Three Musketeers
 2499 | 3h06 | armour-of-god-and-operation-condor | The Asian Hawk Duology: Armour Of God龍兄虎弟 & Operation Condor飛鷹計劃
+2489 | 30m | wildgoosejackreel2 | Wild Goose Jack
 2484 | 36m | 1942-Dr-Todt | 1942 - Dr. Todt - Berufung und Werk (36m 27, 352x288, EN Untertitel)
-2483 | 1h58 | silent-the-three-musketeers | The Three Musketeers
-2482 | 30m | wildgoosejackreel2 | Wild Goose Jack
+2466 | 49m | mrsymbolman | Mr. Symbol Man
 2460 | 10m | 1982DreharbeitOUT | 1982 Dreharbeit (No Subtitel)
 2453 | 28m | 1992ZehnKleineStckeJoernHintzerMitFilmklasseAnl.SpektakelImAaltoTheaterEssen92mov | 1992 Zehn Kleine Stücke (10 little Pieces)
-2452 | 49m | mrsymbolman | Mr. Symbol Man
 2442 | 13m | Depthiness | Depthiness (No Subtitels)
 2438 | 59m | creehuntersofmistassini | Cree Hunters of Mistassini
 2437 | 5m | 1933-Der-Deutsche-Reichstag-zu-Nuernberg | 1933 - Der Deutsche Reichstag zu Nuernberg (5m 12s, 676x508)
@@ -294,107 +296,106 @@
 2327 | 21m | 1942-Die-Frontschau-11-12 | 1942 - Die Frontschau Nr. 11-12 - Lehrfilm - Gelaendeschwierigkeiten im Osten (21m 46s, 64
 2324 | 4m | Mommartz_DREHARBEIT_1982 | 1982 Dreharbeit (shooting operation)
 2323 | 14m | 1941-Die-Frontschau-03 | 1941 - Die Frontschau Nr. 03 - Lehrfilm - Vormarsch im besetzten Gebiet (14m 52s, 640x480)
-2316 | 3h02 | supercop-police-story-3--dubbed-subtitled-hong-kong | Supercop (Police Story 3) 警察故事３超級警察 (DUBBED EXPORT & SUBTITLED HONG KONG CUTS)
+2313 | 58m | thefarmingoffish | The Farming of Fish
 2304 | 2h20 | el-circulo-rojo-vose-sellada | EL CÍRCULO ROJO – (1970) [VOSE]
-2301 | 58m | thefarmingoffish | The Farming of Fish
 2295 | 14m | 1941-Die-Frontschau-07 | 1941 - Die Frontschau Nr. 07 - Lehrfilm - Angriff von Infanterie und Panzern gegen eine Or
 2293 | 11m | 1944-Heimkehr-ins-Reich | 1944 - Heimkehr ins Reich - Oesterreich, Sudetenland, Boehmen-Maehren, Memelland (11m 58s,
-2270 | 10m | scanners-current-archive | Scanners (1981) Opening to The First Original Video Release From 20th Century-Fox (1982)
+2284 | 10m | scanners-current-archive | Scanners (1981) Opening to The First Original Video Release From 20th Century-Fox (1982)
 2263 | 14m | 1939-Schicksalswende | 1939 - Schicksalswende - Bericht ueber den Wiederanschluss (14m 01s, 640x480)
-2249 | 4m | notesonatriangle | Notes on a Triangle
+2256 | 4m | notesonatriangle | Notes on a Triangle
+2211 | 2h01 | police-story-2-1988-subtitled | Police Story 2 警察故事續集 [1988] (subtitled)
 2204 | 10m | 1937-Damals-zu-Hause-Elbing | 1937 - Damals zu Hause - Elbing - Land an der Weichsel (10m 55s, 352x240)
 2201 | 9m | canon_201608 | Canon
 2174 | 27m | 1936-Echo-der-Heimat-Folge-3 | 1936 - Echo der Heimat - Folge 3 (27m 00s, 352x288)
 2169 | 8m | 1966OttoPienesAtelierfest | 1966 Otto Pienes Atelierfest
 2163 | 14m | 1941-Ernst-Udet | 1941 - Ernst Udet - Ein Fliegerleben - Ein Heldenleben (14m 39s, 512x384)
+2134 | 28m | summerhill_201701 | Summerhill
 2114 | 10m | 1935-Gaubildstelle-der-NSDAP-Halle | 1935 - Gaubildstelle der NSDAP-Halle - Ein Besuch im Jungvolklager bei Haym (10m 49s, 352x
 2107 | 24m | 1941-Ausser-Gefahr | 1941 - Ausser Gefahr (24m 37s, 640x480)
 2106 | 4h15 | hard-boiled-1992-subtitled-and-dubbed | Hard Boiled 辣手神探 [1992 Subtitled & Dubbed]
 2103 | 40m | la-coquille-et-le-clergyman-1928_202507 | The Seashell and the Clergyman (1928)
 2100 | 41m | the-pilgrim-1923-directed-by-charlie-chaplin | The Pilgrim (1923) Directed By Charlie Chaplin
-2093 | 28m | summerhill_201701 | Summerhill
 2090 | 7m | evolution_20170601 | Evolution
 2082 | 9m | 1942-Zeit-im-Bild-Soldaten-in-Eis-und-Schnee | 1942 - Zeit im Bild - Soldaten in Eis und Schnee (9m 35s, 512x384)
+2081 | 2h19 | the.-desert.-of.-the.-tartars.-1976 | The Desert Of The Tartars (1976)
 2063 | 21m | 1943-OKH-Lehrfilm-433 | 1943 - OKH - Lehrfilm Nr. 433 - Gesundheitsplege in den warmen Laendern (21m 15s, 592x448)
 2054 | 11m | 1939-Eine-Batterie-geht-in-Stellung | 1939 - Eine Batterie geht in Stellung (11m 41s, 512x384)
 2050 | 11m | AboutConceptionAndContraception1973 | About Conception And Contraception
+2047 | 29m | see-and-learn-numbers | See and Learn: The Complete Series (2009) - Numbers, What They Mean
 2040 | 16m | 1941-Die-Frontschau-08 | 1941 - Die Frontschau Nr. 08 - Lehrfilm - Der Abwehrkampf im Winter (16m 08s, 640x480)
 2038 | 5m | zea_20170223 | Zea
 2037 | 6m | Markeneier330MinShortVersion2010 | Markeneier (3:30 min Short version 2010)
-2035 | 29m | see-and-learn-numbers | See and Learn: The Complete Series (2009) - Numbers, What They Mean
-2035 | 2h19 | the.-desert.-of.-the.-tartars.-1976 | The Desert Of The Tartars (1976)
-2034 | 2h01 | police-story-2-1988-subtitled | Police Story 2 警察故事續集 [1988] (subtitled)
 2033 | 13m | 1935-Im-Lande-Widukinds | 1935 - Im Lande Widukinds (13m 39s, 352x288)
 2005 | 56m | captivemindshypnosisandbeyond | Captive Minds: Hypnosis and Beyond
 1999 | 4m | thelionandthemouse_201705 | The Lion and the Mouse / Le Lion Et La Souris
-1984 | 8m | pop_carts | Pop Carts
+1985 | 8m | pop_carts | Pop Carts
 1983 | 1h48 | cube-2021-1080p-blu-ray | Cube (2021)
+1983 | 28m | see-and-learn-shapes_202105 | See and Learn: The Complete Series (2009) - Shapes - Round, Square and in Between
 1978 | 46m | continuumthespecialtheoryofrelativity | Continuum: The Special Theory of Relativity
-1977 | 28m | see-and-learn-shapes_202105 | See and Learn: The Complete Series (2009) - Shapes - Round, Square and in Between
 1969 | 13m | 1933-Fuer-uns-Zum-Appell | 1933 - Fuer uns - Zum Appell (13m 26s, 352x288)
 1958 | 13m | 1943-Land-an-der-Weichsel | 1943 - Land an der Weichsel (13m 54s, 320x240, Farbe mit neuer Vertonung)
 1954 | 23m | 1941-Die-Frontschau-09-10 | 1941 - Die Frontschau Nr. 09-10 - Lehrfilm - Stellungs- und Unterkunftbau (23m 58s, 640x48
 1919 | 1h48 | the.day.of.the.owl.1968 | The Day of the Owl (1968)
 1917 | 27m | 1936-Ehre-der-Arbeit | 1936 - Ehre der Arbeit (27m 00s, 320x240, EN Untertitel)
+1914 | 2h01 | youtube-t42CfCaYEtU | The Apprenticeship of Duddy Kravitz | Feature Film
 1911 | 1h28 | dead-of-night-1974_202110 | Dead Of Night a.k.a. Death Dream (1974)
 1909 | 5m | 20060520_moscow041 | May 20, 2006 Cinemasports Moscow 041
 1907 | 10m | 1938-Der-Schwarzwald | 1938 - Der Schwarzwald (10m 11s, 304x224)
-1902 | 2h01 | youtube-t42CfCaYEtU | The Apprenticeship of Duddy Kravitz | Feature Film
 1896 | 59m | jean-marsh-international-animation-festival-evolution-nfbc | Jean Marsh International Animation Festival 1975-1976
 1892 | 13m | 1941-Leuchtendes-Hellas | 1941-Leuchtendes-Hellas
-1876 | 30m | see-and-learn-colors | See and Learn: The Complete Series (2009) - Colors - Green Grass and Blue Sky
-1871 | 9m | schizophreniasimpletypedeteriorated | Schizophrenia: Simple Type Deteriorated
+1883 | 9m | schizophreniasimpletypedeteriorated | Schizophrenia: Simple Type Deteriorated
+1880 | 30m | see-and-learn-colors | See and Learn: The Complete Series (2009) - Colors - Green Grass and Blue Sky
 1858 | 14m | 1942-Die-Frontschau-13 | 1942 - Die Frontschau Nr. 13 - Lehrfilm - Verkehr ueber Eisflaechen (14m 08s, 640x480)
 1817 | 19m | 1943-Einsatz-der-Jugend | 1943 - Einsatz der Jugend (19m 35s, 352x288)
+1799 | 1h38 | panique-colorized-movie-720p-hd | Panique (restored) (1946, France, crime, imdb score: 8)
 1798 | 3h55 | the-killer-1989-theatrical-and-extended-cut | The Killer 喋血雙雄 (1989 Theatrical & Extended Cut)
 1789 | 1h43 | antiviral.-2012.-dvdrip.-xvid-r | Antiviral
 1785 | 1h25 | hercules.-in.-the.-haunted.-world.-1961 | Hercules in the Haunted World (1961)
-1775 | 18m | youtube-J5KxDUsVXjw | Videodrome | Based on a True Story | Marshall McLuhan ▶️️
+1782 | 18m | youtube-J5KxDUsVXjw | Videodrome | Based on a True Story | Marshall McLuhan ▶️️
 1762 | 4m | 1943-Brandschutz-Richtiges-Verhalten | 1943 - Brandschutz - Richtiges Verhalten vor und nach Luftangriff (4m 00s, 704x576)
+1755 | 3h04 | the-saga-of-gosta-berling_1928 | The Saga of Gösta Berling
 1754 | 10m | thetendertaleofcinderellapenguin | The Tender Tale of Cinderella Penguin
 1750 | 57m | childofthefuture | Child of the Future
-1737 | 1h38 | panique-colorized-movie-720p-hd | Panique (restored) (1946, France, crime, imdb score: 8)
-1713 | 3h04 | the-saga-of-gosta-berling_1928 | The Saga of Gösta Berling
 1662 | 10m | TheHunter-Shekarchi2010 | The Hunter - Shekarchi (2010)
+1660 | 10m | stress_20170331 | Stress
 1655 | 1h39 | crash-1996_202507 | Crash (1996)
-1655 | 10m | stress_20170331 | Stress
 1650 | 21m | BlazeThePotSmokingDeerseries1 | blaze the pot smoking deer (series 1) by Adam Cooley & SeaMonster3D
 1632 | 32m | 1942-Gebirgsjaeger-Teil-1 | 1942 - Gebirgsjaeger Teil 1 - Biwak im Winter - Schneebauten (32m 22s, 512x384)
 1625 | 8m | cosmiczoom_201705 | Cosmic Zoom
 1624 | 29m | blackmotherblackdaughter | Black Mother, Black Daughter
-1601 | 1h28 | themasculinemystique | The Masculine Mystique
-1593 | 5m | mosaic_201608 | Mosaic
+1613 | 1h28 | themasculinemystique | The Masculine Mystique
+1601 | 5m | mosaic_201608 | Mosaic
+1593 | 20m | the-impossible-voyage-1904-directed-by-georges-melies | The Impossible Voyage (1904) Directed By Georges Méliès
 1590 | 14m | 0881_Land_For_Pioneers_04_43_50_00 | Land For Pioneers
 1582 | 4h06 | MaxellTape2005 | Blank VHS Tape: Heavy Metal, The Village, Days of Our Lives (2005)
 1562 | 28m | gulfstream | Gulf Stream
 1551 | 9m | McluhansWakeIntroduction | McLuhan's Wake: Introduction
-1513 | 4m | vhsvault_David_Cronenberg_on_Crash-HSW | David Cronenberg on Crash-HSW
+1526 | 1h47 | new-dragon-gate-inn-1992-subtitled | New Dragon Gate Inn 新龍門客棧 (1992 Subtitled)
+1518 | 4m | vhsvault_David_Cronenberg_on_Crash-HSW | David Cronenberg on Crash-HSW
 1509 | 1h47 | faust-1926_202505 | Faust (1926)
-1506 | 20m | the-impossible-voyage-1904-directed-by-georges-melies | The Impossible Voyage (1904) Directed By Georges Méliès
 1501 | 25m | 1936-Echo-der-Heimat-Folge-4 | 1936 - Echo der Heimat - Folge 4 (25m 13s, 704x576)
 1494 | 10m | balletadagio_201703 | Ballet Adagio
 1487 | 14m | 1937-Echo-der-Heimaz-VI.-Bericht | 1937 - Echo der Heimat - VI. Bericht (14m 20s, 640x480)
-1484 | 17m | theintertidalzone | The Intertidal Zone
+1486 | 17m | theintertidalzone | The Intertidal Zone
+1478 | 23h59 | masters-of-horror-mick-garris-2005-2007 | Masters of Horror ☆ Mick Garris ☆ V.O. ☆ 2005-2007
 1461 | 20m | eskimoartistkenojuak | Eskimo artist Kenojuak
-1448 | 1h47 | new-dragon-gate-inn-1992-subtitled | New Dragon Gate Inn 新龍門客棧 (1992 Subtitled)
-1437 | 23h59 | masters-of-horror-mick-garris-2005-2007 | Masters of Horror ☆ Mick Garris ☆ V.O. ☆ 2005-2007
 1436 | 16m | 1941-Maenner-im-Hintergrund | 1941 - Maenner im Hintergrund (16m 34s, 352x240)
 1409 | 6m | 1938-6.-Reichstagung-der-Auslandsdeutschen | 1938 - 6. Reichstagung der Auslandsdeutschen in Stuttgart vom 28. August bis 4. September 
+1409 | 6m | transfer.1966.1080p.bluray.x264-ghouls | transfer.1966.1080p.bluray.x264-ghouls
 1407 | 6h25 | 01-l-ami-felon | The House of Mystery (1923)
-1405 | 6m | transfer.1966.1080p.bluray.x264-ghouls | transfer.1966.1080p.bluray.x264-ghouls
+1379 | 6m | thebeadgame_201705 | The Bead Game
 1372 | 57m | healing_201508 | Healing
-1367 | 6m | thebeadgame_201705 | The Bead Game
 1365 | 1h35 | the-fly-1986_202605 | The Fly (1986)
 1350 | 7m | 1937-Gardetag-in-Duesseldorf | 1937 - Gardetag in Duesseldorf (7m 03s, 640x480)
+1331 | 52m | womenonthemarch | Women on the March
 1328 | 6m | bodytalking_20170601 | Body Talking
 1323 | 19m | 1937-Echo-der-Heimat-Folge-5 | 1937 - Echo der Heimat - Folge 5 (19m 52s, 640x480)
-1310 | 52m | womenonthemarch | Women on the March
 1303 | 6m | 1937-Kavalleristen-Tag-1937-in-Duesseldorf | 1937 - Kavalleristen-Tag 1937 in Duesseldorf (6m 03s, 640x480)
 1298 | 12m | from.the.drain.1967.1080p.bluray.x264-ghouls | from.the.drain.1967.1080p.bluray.x264-ghouls
+1285 | 1h30 | the-grey-fox-1982 | The Grey Fox (1982)
 1278 | 3h39 | die-dritte-macht-und-die-absetzbewegung | Die Dritte Macht Und Die Absetzbewegung
+1276 | 9m | whyme_201705 | Why Me?
 1268 | 2h54 | jackie-chans-police-force-aka-police-story-export-cut | Jackie Chan's Police Force (aka Police Story export cut) [DVDrip & VHSrip]
-1262 | 9m | whyme_201705 | Why Me?
-1249 | 1h30 | the-grey-fox-1982 | The Grey Fox (1982)
 1246 | 7m | afterlifeapreslavie | Afterlife (Apres la Vie)
 1246 | 10m | jukebar_20170601 | Juke Bar
 1237 | 37m | 1937-Echo-der-Heimat-V.-Bericht | 1937 - Echo der Heimat - V. Bericht 2. Folge (37m 22s, 640x480)
@@ -404,224 +405,226 @@
 1205 | 58m | courtshipandmarriage | Courtship and marriage motion picture
 1194 | 58m | daisythestoryofafacelift | Daisy: The Story of a Facelift
 1179 | 12m | NFBCanadaNewsreel | National Film Board Of Canada Newsreel Excerpts
+1170 | 28m | pathofthepaddlesolobasic | Path of the Paddle: Solo Basic
 1165 | 7m | thegreattoyrobbery | The Great Toy Robbery
 1160 | 5h04 | fantomas-trilogy | Fantomas Trilogy
 1160 | 4h56 | heroes-shed-no-tears-aka-sunset-warriors | Heroes Shed No Tears aka Sunset Warriors 英雄無淚 (Dubbed & Subtitled) [John Woo's Lone Wolf &
+1141 | 28m | samiherders | Sami Herders
 1138 | 20m | everybodysprejudiced | Everybody's prejudiced
-1136 | 28m | samiherders | Sami Herders
 1130 | 4m | SubduedMp4 | Subdued Rage Khab
 1129 | 27m | dayafterday_201512 | Day after Day (1962)
 1120 | 1h26 | george-orwell-1984-ganzer-film-deutsch-german_202302 | George Orwell ' 1984' Ganzer FILM [ Deutsch German]
-1115 | 7m | toys_201705 | Toys
+1119 | 7m | toys_201705 | Toys
 1111 | 1h31 | the.-executioner.-1963 | The Executioner (1963)
+1111 | 7m | theowlwhomarriedagoose | The Owl Who Married a Goose
+1100 | 28m | theinvisiblereef | The Invisible Reef
 1098 | 1h50 | hamlet-the-drama-of-vengeance-1921 | Hamlet: The Drama Of Vengeance (1921)
 1098 | 3h36 | high-risk-meltdown-dubbed-subtitled-with-analysis | Jet Li & Wong Jing's High Risk Meltdown (Dubbed, Subtitled, with Analysis)
-1091 | 28m | pathofthepaddlesolobasic | Path of the Paddle: Solo Basic
+1098 | 7m | mindscape_20170314 | Mindscape
+1091 | 1h27 | videodrome-1983-35mm-scan-theatrical-1.78-1080p-fx-265 | Videodrome (1983) 35mm Scan
 1090 | 26m | bearsandman_201705 | Bears and Man
-1089 | 28m | theinvisiblereef | The Invisible Reef
-1080 | 7m | theowlwhomarriedagoose | The Owl Who Married a Goose
-1067 | 7m | mindscape_20170314 | Mindscape
-1067 | 2h04 | the-fly_202408 | David Cronenberg's THE FLY
+1071 | 2h04 | the-fly_202408 | David Cronenberg's THE FLY
 1063 | 1h43 | 1940-der-untertan-eduard-von-winerstein-ernst-legal | 1951 Der Untertan ( Eduard Von Winerstein, Ernst Legal)
-1051 | 1h37 | youtube-Zy0Hd36TCJg | Jack & Ella | Feature Film, Romance
+1052 | 1h37 | youtube-Zy0Hd36TCJg | Jack & Ella | Feature Film, Romance
+1051 | 42m | stravinsky_20170531 | Stravinsky
 1049 | 4h22 | bruce-lee-the-man-the-myth-exit-the-dragon-exit-the-tiger | "Bruce Lee" The Man,The Myth李小龍傳奇 & Exit The Dragon Enter The Tiger天皇巨星 (GeekJuiceMedia)
-1048 | 42m | stravinsky_20170531 | Stravinsky
-1045 | 1h27 | videodrome-1983-35mm-scan-theatrical-1.78-1080p-fx-265 | Videodrome (1983) 35mm Scan
-1026 | 10h04 | top-of-the-food-chain-1999 | Invasion (1999)
+1048 | 3h41 | peepandthebigwideworld-season1 | Peep and the Big Wide World: Season 1
+1034 | 5h36 | project--howsitgoin-eh-hong-kong-and-export-cut | Project "eh" & Project "eh" 2 (Subtitled Hong Kong Cuts and Gweilo Export cut engllish dub
+1031 | 10h04 | top-of-the-food-chain-1999 | Invasion (1999)
+1025 | 28m | pathofthepaddledoublesbasic | Path of the Paddle: Doubles Basic
 1020 | 15m | 1987HimmelDerHeldenRob.BramkampSelbstndigOF | 1987 Himmel Der Helden (Robert Bramkamp Selbständig)
-1019 | 28m | pathofthepaddledoublesbasic | Path of the Paddle: Doubles Basic
-1003 | 3h41 | peepandthebigwideworld-season1 | Peep and the Big Wide World: Season 1
+997 | 29m | see-and-learn-letters | See and Learn: The Complete Series (2009) - Letters, Sounds & Words
+994 | 1h42 | pin-1988_202407 | Pin 1988
 991 | 18m | HarshMaskshortFilmhighQuality | HARSH MASK (short film) [high quality]
 985 | 6m | asenseoftouch_20170601 | A Sense of Touch
-985 | 1h42 | pin-1988_202407 | Pin 1988
 984 | 1h39 | 1996-crash-david-cronenberg | 1996 Crash
-982 | 29m | see-and-learn-letters | See and Learn: The Complete Series (2009) - Letters, Sounds & Words
-966 | 5h36 | project--howsitgoin-eh-hong-kong-and-export-cut | Project "eh" & Project "eh" 2 (Subtitled Hong Kong Cuts and Gweilo Export cut engllish dub
+968 | 8m | thedingles_20170601 | The Dingles
+967 | 1h31 | paperback-hero-1973 | Paperback Hero (1973)
 966 | 29m | thelastdaysoflivingpart1 | Last Days of Living. [Motion picture]
-960 | 8m | thedingles_20170601 | The Dingles
-957 | 1h31 | paperback-hero-1973 | Paperback Hero (1973)
+958 | 4m | symbolboy_20170314 | Symbol Boy
 955 | 24m | firststeps_201511 | First Steps (1976)
-950 | 4m | symbolboy_20170314 | Symbol Boy
 945 | 1h41 | yuen-woo-pings-iron-monkey | Yuen Woo Ping's Iron Monkey [Subtitled English 1993]
-929 | 24m | springtime-in-greenland | Springtime in Greenland (1981)
+940 | 24m | springtime-in-greenland | Springtime in Greenland (1981)
+926 | 3h26 | the-hand-of-death-directed-by-john-woo-dubbed | The Hand Of Death 少林門 [Directed By John Woo] (dubbed & Subtitled 1976)
 918 | 3h26 | fist-of-legend-1994-taiwanese-and-usa-cut | Fist Of Legend 1994 Taiwanese And USA Cut
-914 | 7m | specialdelivery_201705 | Special Delivery
+918 | 7m | specialdelivery_201705 | Special Delivery
+916 | 6m | ladyfishbournescompleteguidetobettertablemanners | Lady Fishbourne's Complete Guide to Better Table Manners
 907 | 53m | jacklondonstalesoftheklondikethescornofwomen | Jack London's Tales of the Klondike: The Scorn of Women
-903 | 6m | ladyfishbournescompleteguidetobettertablemanners | Lady Fishbourne's Complete Guide to Better Table Manners
+880 | 3h09 | mister-vampire-in-africa-aka-the-gods-must-be-crazy-3-aka-crazy-safari | Mister Vampire In Africa Aka The Gods Must Be Crazy 3 Aka Crazy Safari [subtitled]
+878 | 8h04 | the-street-fighter-trilogy | The Street Fighter Trilogy, The Street Fighter, Return of the Street Fighter, & The Street
+878 | 28m | wheremrswhalleylives | Where Mrs. Whalley Lives (1966)
 877 | 21m | cityofgold_20170531 | City of Gold
 872 | 1h39 | m-1951-restored-movie-720p-hd | M (restored, with intro and outro) (1951, film noir, imdb score: 6.7)
-872 | 28m | wheremrswhalleylives | Where Mrs. Whalley Lives (1966)
+872 | 28m | thenewalchemists | The New Alchemists
 868 | 25m | illfindaway | I'll Find a Way
-860 | 28m | thenewalchemists | The New Alchemists
-859 | 1h04 | trau-keinem-promi-tillmann-knechtel-was-steht-in-tora-und-talmud_202303 | Trau Keinem Promi Tillmann Knechtel Was Steht In Tora Und Talmud
-857 | 3h26 | the-hand-of-death-directed-by-john-woo-dubbed | The Hand Of Death 少林門 [Directed By John Woo] (dubbed & Subtitled 1976)
+866 | 1h04 | trau-keinem-promi-tillmann-knechtel-was-steht-in-tora-und-talmud_202303 | Trau Keinem Promi Tillmann Knechtel Was Steht In Tora Und Talmud
 853 | 18m | HarshMaskshortFilmlowerQuality_270 | HARSH MASK (short film) [low quality]
 852 | 1h59 | kanehsatake-270-years-of-resistance-1993 | Kanehsatake: 270 Years Of Resistance - 1993
 845 | 1h38 | three-colors_blue-1993 | Three Colors: Blue (1993)
 842 | 6m | angel_201705 | Angel
-829 | 3h09 | mister-vampire-in-africa-aka-the-gods-must-be-crazy-3-aka-crazy-safari | Mister Vampire In Africa Aka The Gods Must Be Crazy 3 Aka Crazy Safari [subtitled]
-825 | 27m | noactofgod_201702 | No Act of God
-815 | 25m | sananguagatinuitmasterworksof1000years | Sananguagat: Inuit Masterworks of 1,000 Years
+836 | 27m | noactofgod_201702 | No Act of God
+825 | 6m | wind_201609 | Wind
+820 | 25m | sananguagatinuitmasterworksof1000years | Sananguagat: Inuit Masterworks of 1,000 Years
 813 | 4m | die-deutsche-liebe-die-liebe-zum-volk-kurt-eggers | Die Deutsche Liebe Die Liebe Zum Volk ( Kurt Eggers)
-810 | 6m | wind_201609 | Wind
-803 | 26m | motionpicture0043 | If You Love This Planet, with Dr. Helen Caldicott
-798 | 1h29 | leaving-metropolis-2002 | Leaving Metropolis ( 2002)
+807 | 26m | motionpicture0043 | If You Love This Planet, with Dr. Helen Caldicott
+803 | 1h29 | leaving-metropolis-2002 | Leaving Metropolis ( 2002)
 796 | 19m | insidefightingchina | Inside Fighting China (1941)
-792 | 2h00 | youtube-Q-Qy9irOi6M | The Wars | REMASTERED | Feature Film
+795 | 1h43 | svtplay-8qbqmRN | Orfeu Negro (1959)
+794 | 2h00 | youtube-Q-Qy9irOi6M | The Wars | REMASTERED | Feature Film
 780 | 11m | depressivestatespart1 | Depressive States: Part 1
-768 | 8h04 | the-street-fighter-trilogy | The Street Fighter Trilogy, The Street Fighter, Return of the Street Fighter, & The Street
-764 | 28m | worldofthree_201612 | World of Three
+778 | 28m | worldofthree_201612 | World of Three
+767 | 3h20 | ninja-in-the-dragons-den-1982-dubbed-subtitled | Ninja In The Dragons Den 龍之忍者 [1982] (Dubbed & Subtitled)
 762 | 1h51 | der-grosse-konig-1942_202302 | Der Große König 1942
 760 | 1h33 | der-giftpilz | Der Giftpilz
-760 | 1h43 | svtplay-8qbqmRN | Orfeu Negro (1959)
-751 | 19m | momentum-nfb | Momentum
-743 | 1h35 | leonard-maltins-animation-favorites-from-the-national-film-board-of-canada-1994-ia-copy | Leonard Maltins Animation Favorites From The National Film Board Of Canada (1994)
-743 | 41m | songofthepaddle | Song of the Paddle
+752 | 1h35 | leonard-maltins-animation-favorites-from-the-national-film-board-of-canada-1994-ia-copy | Leonard Maltins Animation Favorites From The National Film Board Of Canada (1994)
+752 | 19m | momentum-nfb | Momentum
+751 | 41m | songofthepaddle | Song of the Paddle
 740 | 1h30 | between.-friends.-1973.-vhsrip.x-264-kg | Between Friends 1973 - VHSRip
 730 | 13m | folieadeux | Folie a Deux
 723 | 57m | highgrasscircus | High-Grass Circus
-715 | 1h36 | you-can-live-forever-2023 | You Can Live Forever 2022
+719 | 1h36 | you-can-live-forever-2023 | You Can Live Forever 2022
 709 | 1h27 | 1937-jetzt-schlagts-13-theo-lingen-hans-moser | 1951-Jetzt Schlägt`s 13( Theo Lingen, Hans Moser)
 704 | 57m | henryfordsamerica | Henry Ford's America
 703 | 1h38 | judex-1963-colorized-movie-720p-hd | Judex (restored, colorized, Eng sub) (1963, Dir: Georges Franju, crime, imdb score: 7.1)
-694 | 3h20 | ninja-in-the-dragons-den-1982-dubbed-subtitled | Ninja In The Dragons Den 龍之忍者 [1982] (Dubbed & Subtitled)
+702 | 1h13 | the-death-kiss-1932-colorized-movie-720p-hd | The Death Kiss (restored, colorized) (1932, pre-code crime, imdb score: 6.1)
+696 | 5h34 | winners-sinners-1983-dubbed-subtitled | Winners & Sinners [1983 Dubbed & Subtitled]
 693 | 1h48 | dragon-lord-Jackie-chan | DRAGON LORD 龍少爺
 692 | 1h18 | abbott-and-costello-meet-the-keystone-kops-1955 | Abbott and Costello Meet the Keystone Kops (1955)
+687 | 7h15 | the-iron-fisted-monk-dub-and-the-magnificent-butcher | THE IRON FISTED MONK ☯ THE MAGNIFICENT BUTCHER (English dubbed & Subtitled)
 686 | 3h32 | dirty-ho-directed-by-lau-kar-leung | Dirty Ho 爛頭何 Lan tou He [Directed By Lau Kar Leung] [Subtitled & Dubbed English] [1979]
-686 | 1h13 | the-death-kiss-1932-colorized-movie-720p-hd | The Death Kiss (restored, colorized) (1932, pre-code crime, imdb score: 6.1)
 685 | 5h21 | der-alte-fritz-teil-1-1928-ein-stummfilm-epos-mit-otto-gebuhr-regie-gerhard-lamprecht-2 | Der Alte Fritz Teil 1 1928 (ein Stummfilm Epos Mit Otto Gebühr) Regie Gerhard Lamprecht ( 
 670 | 28m | backintothesun_201702 | Back into the Sun
 667 | 30m | wherethebaybecomesthesea | Where the Bay Becomes the Sea
-661 | 5h34 | winners-sinners-1983-dubbed-subtitled | Winners & Sinners [1983 Dubbed & Subtitled]
-652 | 1h19 | ufo-das-3.-reich-schlaegt-zurueck-1989 | UFO Das 3. Reich Schlaegt Zurueck ( 1989)
+664 | 1h19 | ufo-das-3.-reich-schlaegt-zurueck-1989 | UFO Das 3. Reich Schlaegt Zurueck ( 1989)
+650 | 24m | rXj67MtAlpWOt7p58iJ0BT1lmrt47D | " THE TEENS " 1957 TEENAGER & EARLY ADULTHOOD BEHAVIOUR SOCIAL GUIDANCE FILM XD5245
 649 | 7m | thebearandthemouse | The Bear and the Mouse
-645 | 7h15 | the-iron-fisted-monk-dub-and-the-magnificent-butcher | THE IRON FISTED MONK ☯ THE MAGNIFICENT BUTCHER (English dubbed & Subtitled)
-640 | 10m | theballadofcrowfoot | The Ballad of Crowfoot
+644 | 10m | theballadofcrowfoot | The Ballad of Crowfoot
+639 | 2h58 | mismatched-couples-ching.fung.dik.sau-qing-feng-di-shou-1985 | Mismatched Couples (Ching.fung.dik.sau 情逢敵手 Qing Feng Di Shou,1985) Dubbed & Subtitled
+639 | 5h29 | the-prodigal-son-1981-original | The Prodigal Son 敗家仔 (1981) with Original Cantonese Audio, Mandarin Dub & English Dub (Eng
 636 | 3h18 | dreadnaught-1981-subtitled-dubbed | Dreadnaught (1981 Subtitled & Dubbed)
 630 | 30m | MotionPicture0030 | Sad Song of Yellow Skin
 621 | 1h21 | i-miss-you-hugs-and-kisses-1978_202601 | I Miss You, Hugs And Kisses 1978
 620 | 27m | karatekids2 | The Karate Kids in Goldtooth
 615 | 50m | atonement_201607 | Atonement
+615 | 32m | tomorrowsenergytoday | Tomorrow's Energy Today
 614 | 26m | jewish-ritual-murder-revisited-the-hidden-cult | Jewish Ritual Murder Revisited The Hidden Cult
-611 | 5h29 | the-prodigal-son-1981-original | The Prodigal Son 敗家仔 (1981) with Original Cantonese Audio, Mandarin Dub & English Dub (Eng
-610 | 32m | tomorrowsenergytoday | Tomorrow's Energy Today
+609 | 1h23 | zombio-2-with-subtitles | Zombio 2 - Chimarrão Zombies (Brasil, 2013, Petter Baiestorf)
 607 | 24m | fromtentotwelve | From Ten to Twelve
-607 | 24m | rXj67MtAlpWOt7p58iJ0BT1lmrt47D | " THE TEENS " 1957 TEENAGER & EARLY ADULTHOOD BEHAVIOUR SOCIAL GUIDANCE FILM XD5245
+601 | 58m | ufo-geheimnisse-des-3.-reichs | UFO Geheimnisse Des 3. Reichs
 596 | 36m | atthewinterseaicecamppart1 | At the Winter Sea Ice Camp: Part 1
-595 | 1h23 | zombio-2-with-subtitles | Zombio 2 - Chimarrão Zombies (Brasil, 2013, Petter Baiestorf)
-591 | 58m | ufo-geheimnisse-des-3.-reichs | UFO Geheimnisse Des 3. Reichs
+591 | 5m | tanztee-hans-fischerkoesen-1930-360p | Tanztee Hans Fischerkoesen ( 1930) 360p
 590 | 1h21 | 1932-tannenberg | 1932 Tannenberg
-582 | 7m | openingspeechmclaren | Opening Speech: McLaren
+587 | 7m | openingspeechmclaren | Opening Speech: McLaren
+580 | 13m | manicstate | Manic State
 576 | 2h03 | anna-boleyn-1920 | Anna Boleyn (1920)
 575 | 8h33 | duel-of-the-iron-fist-subtitled | Duel Of The Iron Fist (subtitled & Dubbed) & Duel Of The Iron Fist Pillage
 570 | 49m | donotfoldstaplespindleormutilatelaborrelations | Do Not Fold, Staple, Spindle, or Mutilate: Labor Relations
 570 | 3h07 | duel-to-the-death-subtitled-dubbed | Duel To The Death (Subtitled & Dubbed)
 567 | 1h01 | 10DaysInSeptember | 10 Days In September
-565 | 13m | manicstate | Manic State
+566 | 1h32 | top-of-the-food-chain-1999_202312 | Top Of The Food Chain (1999)
 562 | 10m | depressivestatespart2 | Depressive States: Part 2
-561 | 5m | tanztee-hans-fischerkoesen-1930-360p | Tanztee Hans Fischerkoesen ( 1930) 360p
+559 | 9m | neuschwabenland-antarctica-and-operation-highjump_202302 | Neuschwabenland, Antarctica And Operation Highjump
 557 | 37m | VaultingEpisode71 | Vaulting – Nightbreed
 556 | 1h09 | chocolate-cake_202207 | A 20th Century Chocolate Cake (1983)
-555 | 9m | neuschwabenland-antarctica-and-operation-highjump_202302 | Neuschwabenland, Antarctica And Operation Highjump
+552 | 21m | terribletwosandtrustingthrees | Terrible Twos and Trusting Threes
 551 | 9m | NikosGatsosCANADATv1964 | Nikos Gatsos CANADA Tv 1964
-544 | 21m | terribletwosandtrustingthrees | Terrible Twos and Trusting Threes
 542 | 10m | ADavidCronenbergInterview2002 | A David Cronenberg Interview (2002)
+541 | 1h44 | veronika-voss-deu | Veronika Voss (1982)
 537 | 20m | filmcollectief-00-098a | Cartografie in Australië (720x576)
-533 | 1h32 | top-of-the-food-chain-1999_202312 | Top Of The Food Chain (1999)
-532 | 29m | onedayspoison | One Day's Poison
+537 | 29m | onedayspoison | One Day's Poison
 524 | 47m | 1994-dinosaurs-piecing-it-all-together | Dinosaurs: Piecing It All Together
 524 | 17m | cornetatnight | Cornet at Night
 520 | 1h26 | rome-express-1932-colorized-movie-576p-sd | Rome Express (restored, colorized) (1932, crime, imdb score: 6.6)
 520 | 26m | steadyasshegoes_201704 | Steady as She Goes
-517 | 1h44 | veronika-voss-deu | Veronika Voss (1982)
+512 | 4h50 | tai-chi-master-aka-twin-warriors-dvdrip-and-vcdrip-dubbed-subtitled | Tai Chi Master aka Twin Warriors [DVDrip and VCDrip] Dubbed & Subtitled [with recent mini 
 511 | 2h16 | making_of_the_fly_1986 | The Fly (1986) | 'Fear of the Flesh' Documentary
 509 | 1h28 | 1938-du-bist-die-richtige-hans-holt-curd-jurgens | 1938 Du Bist Die Richtige ( Hans Holt, Curd Jürgens)
+509 | 1h35 | the-clown-murders-1976 | The Clown Murders (1976)
 503 | 5m | alcohol-and-its-victims-1902-directed-by-ferdinand-zecca | Alcohol And Its Victims (1902) Directed By Ferdinand Zecca
-503 | 1h35 | the-clown-murders-1976 | The Clown Murders (1976)
 500 | 21m | frustratingfoursandfascinatingfives | Frustrating Fours and Fascinating Fives
+500 | 27m | walkawhileinmyshoes | Walk Awhile ... In My Shoes
 498 | 2h39 | der-uberlebenskampf-des-nordischen-menschen-horbuch-chembuster-33 | Der Überlebenskampf Des Nordischen Menschen( Hörbuch Chembuster 33)
-496 | 27m | walkawhileinmyshoes | Walk Awhile ... In My Shoes
 495 | 1h38 | 20220117_20220117_0428 | International Tournee of Animation Collection
 485 | 2h59 | devil-hunters-1989-starring-moon-lee-and-sibelle-hu | Devil Hunters 獵魔群英 [1989] Starring Moon Lee And Sibelle Hu [dubbed & Subtitled]
+482 | 3h46 | last-hurrah-for-chivalry-1979-john-woo | John Woo's LAST HURRAH FOR CHIVALRY 豪俠 [1979 Dubbed & Subtitled]
+478 | 1h12 | la-casa-del-angel-1957 | La Casa Del Angel (1957)
+477 | 1h49 | twinkle-twinkle-lucky-stars-1985-subtitled | Twinkle, Twinkle Lucky Stars ( 1985 Subtitled)
 476 | 6h43 | Duel-of-the-iron-fist-vhsrip-dvdrip | Duel Of The Iron Fist ☯(VHSRIPs dubbed & DVDRIP subtitled) & Duel Of The Iron Fist Pillage
 470 | 2h57 | germany-reborn-deutschlands-wiedergeburt-by-hermann-goring-read-by-alex-linder | Germany Reborn( Deutschlands Wiedergeburt) By Hermann Göring Read By Alex Linder
+470 | 6h21 | sammo-hungs-eastern-condors-subtitled-and-then-dubbed | Sammo Hung's Eastern Condors (Subtitled & 2 Dubbed Versions) (GeekJuiceMedia) {extra Wakal
 466 | 1h10 | animation-greats-v-2 | Animation Greats!
-464 | 1h12 | la-casa-del-angel-1957 | La Casa Del Angel (1957)
-463 | 4h50 | tai-chi-master-aka-twin-warriors-dvdrip-and-vcdrip-dubbed-subtitled | Tai Chi Master aka Twin Warriors [DVDrip and VCDrip] Dubbed & Subtitled [with recent mini 
+460 | 3h28 | lucky-stars-go-places-1986-dubbed-subtitled | Lucky Stars Go Places [1986 Dubbed & Subtitled]
+455 | 30m | nowaynotme_201705 | No Way! Not Me
 452 | 49m | drittes-reich-unternehmen-ufo-russisches-staatsfernsehen-25.05.2006_202302 | Drittes Reich Unternehmen UFO ( Russisches Staatsfernsehen, 25.05.2006)
-449 | 30m | nowaynotme_201705 | No Way! Not Me
-448 | 3h46 | last-hurrah-for-chivalry-1979-john-woo | John Woo's LAST HURRAH FOR CHIVALRY 豪俠 [1979 Dubbed & Subtitled]
+450 | 16m | rat-life-and-diet | Rat Life and Diet in North America (1968)
 447 | 20m | karatekids-1 | Street Kids International presents Karate Kids
-445 | 16m | rat-life-and-diet | Rat Life and Diet in North America (1968)
+444 | 57m | roundandround_201607 | Round and 'Round
 442 | 30m | atthewinterseaicecamppart3 | At the Winter Sea Ice Camp: Part 3
 442 | 58m | fourteachers | Four Teachers
-437 | 1h55 | men-with-brooms-2002-vhs-rip | MEN WITH BROOMS 2002 VHS RIP
+442 | 1h55 | men-with-brooms-2002-vhs-rip | MEN WITH BROOMS 2002 VHS RIP
 435 | 54m | ballad-of-south-mountain | Ballad Of South Mountain
 435 | 7m | concertogrossomodo | Concerto Grosso Modo
-435 | 57m | roundandround_201607 | Round and 'Round
-434 | 3h28 | lucky-stars-go-places-1986-dubbed-subtitled | Lucky Stars Go Places [1986 Dubbed & Subtitled]
-434 | 1h49 | twinkle-twinkle-lucky-stars-1985-subtitled | Twinkle, Twinkle Lucky Stars ( 1985 Subtitled)
+434 | 1h09 | peep-and-the-big-wide-world-1988 | Peep and the Big Wide World (1988) (English + Français)
 433 | 6m | 1951penpointpercussionbynormanmclarennfb1080mp4 | 1951 Pen Point Percussion By Norman Mc Laren NFB , HD
-430 | 1h09 | peep-and-the-big-wide-world-1988 | Peep and the Big Wide World (1988) (English + Français)
-428 | 6h21 | sammo-hungs-eastern-condors-subtitled-and-then-dubbed | Sammo Hung's Eastern Condors (Subtitled & 2 Dubbed Versions) (GeekJuiceMedia) {extra Wakal
+432 | 17m | the-peep-show | The Peep Show (1962) (English + Français)
+429 | 29m | thegrievance_201702 | The Grievance
 427 | 28m | eternalearth | Eternal Earth
-423 | 17m | the-peep-show | The Peep Show (1962) (English + Français)
-419 | 29m | thegrievance_201702 | The Grievance
+414 | 3h49 | the-magnificent-butcher-dubbed-and-subtitled | The Magnificent Butcher 林世榮 (Dubbed & Subtitled) ☯
 413 | 38m | buildinganorganization | Building an Organization
 411 | 1h20 | demon-strike-english-subtitled-Beardy | Demon Strike (English Subtitled)
 411 | 1h22 | der-choral-von-leuthen-1933_202302 | Der Choral Von Leuthen ( 1933)
+408 | 1h35 | the-wild-hunt-2009 | The Wild Hunt
 407 | 12m | 1954-ostpreussen-mutter-ostpreussen | 1954 Ostpreußen Mutter Ostpreußen
+402 | 5h33 | magnificent-butcher-original-dub-new-dub-subtitled | The Magnificent Butcher 林世榮 (Original Dub, New Dub, & Subtitled)
+399 | 3h18 | the-iron-fisted-monk-dubbed-and-uncut-subtitled | THE IRON FISTED MONK 三德和尚与舂米六 (dubbed And Uncut Subtitled)☯
+398 | 28m | neverabackwardstep | Never a Backward Step
+397 | 3h07 | twin-warriors-aka-tai-chi-master-dubbed-subtitled | Twin Warriors aka Tai Chi Master [DVDrip and Laserdiscrip} Dubbed and Subtitled
 395 | 1h30 | ho-llensturm-offiziell-die-vernichtung-deutschlands | + HÖ LLENSTURM ( OFFIZIELL) Die Vernichtung Deutschlands +
 394 | 1h26 | deutschland-erwacht-teil-3-im-flugscheiben-wunderland | Deutschland Erwacht Teil 3 Im Flugscheiben Wunderland
+389 | 48m | youtube-KbPn5tFZK6E | On Screen! | S2 | Ep 06 - Roadkill | Documentary Series
 388 | 3h42 | deutschland-erwacht_202302 | Deutschland Erwacht
-387 | 48m | youtube-KbPn5tFZK6E | On Screen! | S2 | Ep 06 - Roadkill | Documentary Series
-386 | 28m | neverabackwardstep | Never a Backward Step
-384 | 3h49 | the-magnificent-butcher-dubbed-and-subtitled | The Magnificent Butcher 林世榮 (Dubbed & Subtitled) ☯
 380 | 1h06 | 1970-hippie-acid-canadian-film-ia-copy | 1970 Hippie Acid Canadian Film
-375 | 32m | youtube-kmh2QmSAduw | MCA Highlights June 1992 - Retailer Promotional Reel
-371 | 1h35 | the-wild-hunt-2009 | The Wild Hunt
+377 | 32m | youtube-kmh2QmSAduw | MCA Highlights June 1992 - Retailer Promotional Reel
+369 | 4h03 | my-young-auntie-aka-fangs-of-the-tigress | My Young Auntie aka Fangs Of The Tigress [Dubbed & Subtitled]
 367 | 41m | 1930-wir-ostpreussen | 1930 Wir Ostpreußen
-366 | 3h18 | the-iron-fisted-monk-dubbed-and-uncut-subtitled | THE IRON FISTED MONK 三德和尚与舂米六 (dubbed And Uncut Subtitled)☯
-365 | 3h07 | twin-warriors-aka-tai-chi-master-dubbed-subtitled | Twin Warriors aka Tai Chi Master [DVDrip and Laserdiscrip} Dubbed and Subtitled
-360 | 5h33 | magnificent-butcher-original-dub-new-dub-subtitled | The Magnificent Butcher 林世榮 (Original Dub, New Dub, & Subtitled)
-349 | 1h20 | sci-fi-the-day-the-sky-exploded-1958-paul-hubschmid-colorized-movie-subtitles | The Day The Sky Exploded
+355 | 1h20 | sci-fi-the-day-the-sky-exploded-1958-paul-hubschmid-colorized-movie-subtitles | The Day The Sky Exploded
+354 | 4h54 | tiger-on-the-beat-i-ii | Tiger On The Beat I & II (Subtitled & Dubbed Second)
+353 | 6h08 | shivers-1975_202608 | Four-Pack of David Cronenberg - Shivers ; Rabid ; The Brood ; eXistenZ
+351 | 28m | nellandfred | Nell and Fred
 347 | 1h35 | the-new-north-with-farley-mowat-1987-nfbc | THE NEW NORTH WITH FARLEY MOWAT 1987 NFBC
-344 | 28m | nellandfred | Nell and Fred
-344 | 27m | universe-1960-colourised | Universe (1960) [colourised]
+347 | 27m | universe-1960-colourised | Universe (1960) [colourised]
+343 | 47m | kurt-browning-life-on-the-edge-1993 | Kurt Browning Life On The Edge 1993
 341 | 18m | 85804-workers-on-the-land-mos | " WORKERS ON THE LAND " 1946 LIFE ON A FARM IN RURAL CANADA 85804
 340 | 31m | acontinuingresponsibility | A Continuing Responsibility
-338 | 47m | kurt-browning-life-on-the-edge-1993 | Kurt Browning Life On The Edge 1993
-337 | 48m | youtube-jc3OQKW5FO4 | On Screen! | S1 | Ep 06 | Tales from the Gimli Hospital | Documentary Series
+339 | 48m | youtube-jc3OQKW5FO4 | On Screen! | S1 | Ep 06 | Tales from the Gimli Hospital | Documentary Series
+336 | 4h05 | master-with-cracked-fingers-aka-snake-fist-fighter-dubbed-subtitled | Master With Cracked Fingers aka Snake Fist Fighter 刁手怪招 [subtitled & dubbed 1973] (VCD, DV
 335 | 3h34 | die-grosse-flucht-5von-5-komplett-doku | Die Grosse Flucht 5von 5 ( Komplett Doku)
-330 | 45m | malocchio-the-evil-eye | Mal'occhio: The Evil Eye (2010)
-329 | 4h03 | my-young-auntie-aka-fangs-of-the-tigress | My Young Auntie aka Fangs Of The Tigress [Dubbed & Subtitled]
+333 | 45m | malocchio-the-evil-eye | Mal'occhio: The Evil Eye (2010)
+327 | 5h02 | the-tattooed-dragon-dubbed-and-subbed | The Tattooed Dragon 龍虎金剛 [dubbed & Subtitled] {DVDrip & VHSrip}
+326 | 7h05 | legend-of-a-fighter-and-fearless-Huo-Yuanjia | Legend Of A Fighter & Fearless: Two Stories About Sifu Huo Yuanjia 霍元甲
 324 | 7m | historia-tragica-com-final-feliz | "Historia Trágica Com Final Feliz" (por: Regina Pessoa; Animação)
-324 | 6h08 | shivers-1975_202608 | Four-Pack of David Cronenberg - Shivers ; Rabid ; The Brood ; eXistenZ
+324 | 1h28 | national-film-board-of-canada-animation-festival-1992 | National Film Board Of Canada Animation Festival 1992
 321 | 26m | bliptv-20131031-021020-Cficafilm-AspectRatioJuly2011390 | Aspect Ratio - July 2011
-319 | 4h54 | tiger-on-the-beat-i-ii | Tiger On The Beat I & II (Subtitled & Dubbed Second)
-318 | 1h28 | national-film-board-of-canada-animation-festival-1992 | National Film Board Of Canada Animation Festival 1992
+320 | 31m | rassistisch-motivierte-polnische-verbrechen-an-deutschen-von-1681-bis-1939 | Rassistisch Motivierte Polnische Verbrechen An Deutschen Von 1681 Bis 1939
 314 | 3h14 | challenge-of-the-masters-directed-by-lau-kar-leung-dubbed-subtitled | Challenge Of The Masters 陸阿采與黃飛鴻 [Directed By Lau Kar Leung, Dubbed & Subtitled]
-313 | 7h05 | legend-of-a-fighter-and-fearless-Huo-Yuanjia | Legend Of A Fighter & Fearless: Two Stories About Sifu Huo Yuanjia 霍元甲
-310 | 31m | rassistisch-motivierte-polnische-verbrechen-an-deutschen-von-1681-bis-1939 | Rassistisch Motivierte Polnische Verbrechen An Deutschen Von 1681 Bis 1939
 308 | 5h16 | nwo-communism-by-the-backdoor-komplett-dennis-wise | NWO Communism By The Backdoor ( Komplett) Dennis Wise
 307 | 1h17 | 151-udo-walendy-wahrheit-fur-deutschland-2007 | 151 Udo Walendy Wahrheit Für Deutschland ( 2007)
-306 | 4h05 | master-with-cracked-fingers-aka-snake-fist-fighter-dubbed-subtitled | Master With Cracked Fingers aka Snake Fist Fighter 刁手怪招 [subtitled & dubbed 1973] (VCD, DV
 305 | 3h54 | high-risk-meltdown-jet-li-jacky-cheung-and-chingmy-yau-dubbed-extra-features-after-movie | High Risk/Meltdown (Jet Li, Jacky Cheung, and Chingmy Yau) (Dubbed & Subtitled) Extra Feat
 305 | 1h33 | honey.-bee.-2018.1080p.-amzn.-web-dl.-h-264.-ddp.-2.0-lst | Honey. Bee
-299 | 5h02 | the-tattooed-dragon-dubbed-and-subbed | The Tattooed Dragon 龍虎金剛 [dubbed & Subtitled] {DVDrip & VHSrip}
-297 | 1h40 | love-and-human-remains | Love And Human Remains (1993)
+305 | 1h40 | love-and-human-remains | Love And Human Remains (1993)
+296 | 3h24 | the-tattooed-dragon-dvdrip-vhsrip | The Tattooed Dragon 龍虎金剛 DVDrip & VHSrip (Dubbed & Subtitled)
 294 | 1h48 | bismarck-das-politische-schicksal-des-eisernen-kanzlers-1940 | Bismarck Das Politische Schicksal Des Eisernen Kanzlers ( 1940)
 293 | 1h44 | heilig-land-helgoland-heinrich-pudor | HeiligLand Helgoland Atlantis ( Heinrich Pudor)
 285 | 39m | cbc-nfb | VHS TV - DANCE DOC - CBC - NFB XMAS CARTOONS - FIRST CHOICE - WOC - 1980s
+284 | 3h01 | once-upon-a-chinese-hero-aka-kick-boxer | Once Upon A Chinese Hero aka Kick-Boxer [Dubbed & Subtitled]
 283 | 9m | alle-flugrouten-enden-am-sudpol | Alle Flugrouten Enden Am Südpol
 281 | 1h23 | 1933-rakocky-marsch-gustav-frohlich-camilla-horn-paul-wagner-tibor-von-hallmay-anton-pointer | 1933 Rakocky Marsch ( Gustav Fröhlich, Camilla Horn, Paul Wagner, Tibor Von Hallmay, Anton
-277 | 3h24 | the-tattooed-dragon-dvdrip-vhsrip | The Tattooed Dragon 龍虎金剛 DVDrip & VHSrip (Dubbed & Subtitled)
+273 | 1h40 | tail-lights-fade-1999-vhs-rip | TAIL LIGHTS FADE 1999 VHS RIP
 272 | 8m | cronenbergs-montauk-project | Cronenberg's Montauk Project
-271 | 3h01 | once-upon-a-chinese-hero-aka-kick-boxer | Once Upon A Chinese Hero aka Kick-Boxer [Dubbed & Subtitled]
-267 | 1h40 | tail-lights-fade-1999-vhs-rip | TAIL LIGHTS FADE 1999 VHS RIP
 263 | 8m | 8-geheime-wunderwaffen-entwicklung-vor-1945 | 8 Geheime Wunderwaffen Entwicklung Vor 1945!
 263 | 29m | bawisa1957d | Black And White In South Africa [1957 Documentary]
-262 | 9m | please-speak-continuously-and-describe-your-experiences-as-they-come-to-you-2019_202403 | Please Speak Continuously And Describe Your Experiences As They Come To You (2019)
+263 | 9m | please-speak-continuously-and-describe-your-experiences-as-they-come-to-you-2019_202403 | Please Speak Continuously And Describe Your Experiences As They Come To You (2019)
+261 | 26m | patriciasmovingpicture | Patricia's Moving Picture
 260 | 3h04 | bruce-lee-the-man-the-myth-cinemascope-ratio-and-fullscreen | Bruce Lee The Man, The Myth 李小龍傳奇 [starring Ho Chung-tao] [1976] (cinemascope Ratio & full
-260 | 26m | patriciasmovingpicture | Patricia's Moving Picture
-250 | 1h22 | um-das-menschenrecht-1934 | Um Das Menschenrecht ( 1934)
+255 | 1h22 | um-das-menschenrecht-1934 | Um Das Menschenrecht ( 1934)
+251 | 1h57 | montreal.-ma.-belle.-2025. | Montreal Ma Belle (2025)

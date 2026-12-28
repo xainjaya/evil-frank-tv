@@ -1,22 +1,22 @@
-# Ch 43 Documentary Films (docmov): 114 tapes
+# Ch 43 Documentary Films (docmov): 115 tapes
 # [flags] views | length | archive id | title
 249619 | 51m | HolyGhostPeople | The Holy Ghost People
 126837 | 27m | Andrew_Hill_at_the_Woodstock_Digital_Media_Festival | Andrew Hill at the Woodstock Digital Media Festival
 103186 | 1h38 | jimi-hendrix-live-at-woodstock-1969-08-18 | Jimi Hendrix Live At Woodstock 1969-08-18 [720p]
 89395 | 1h44 | TriumphOfTheWilltriumphDesWillen | Triumph Of The Will (Triumph Des Willen)
-77095 | 26m | nc101_hackers | Hackers
+77248 | 26m | nc101_hackers | Hackers
 75755 | 32m | STEAL_THIS_FILM | STEAL THIS FILM
 74224 | 22m | TheEruptionOfMtStHelens | The Eruption of Mt St Helens
 64955 | 2h25 | Lost_Lonely_and_Vicious_1958 | Lost, Lonely, and Vicious
 62086 | 1h12 | PrehistoricWomen_514 | Prehistoric Women
-61220 | 1h17 | nanookOfTheNorth1922 | "Nanook of the North" [1922]
+61557 | 1h17 | nanookOfTheNorth1922 | "Nanook of the North" [1922]
 60512 | 56m | howtohavecybersex | How To Have Cybersex On The Internet (1996)
 60424 | 1h29 | IDreamOfJeannieWithTheLightBrownHair | I Dream of Jeannie with the Light Brown Hair
-59804 | 58m | threesongsoflenin | Three Songs of Lenin
+59884 | 58m | threesongsoflenin | Three Songs of Lenin
 56356 | 24h11 | hopeconf2020 | HOPE 2020
 53814 | 2h44 | BrokenTrustWallStreetsDeadEndAnInterviewWithWhistleblowerRichard | Broken Trust: Wall Street's Dead End, an Interview with whistleblower Richard Grove
 52142 | 1h09 | Laddie_1940 | Laddie
-51768 | 1h36 | piratesofsiliconvalley_201908 | PIRATES OF SILICON VALLEY
+51952 | 1h36 | piratesofsiliconvalley_201908 | PIRATES OF SILICON VALLEY
 50439 | 1h16 | TheFatMan1951 | The Fat Man (1951)
 46125 | 1h19 | ColossusAndTheHeadhunters | Colossus And The Headhunters
 45715 | 9h57 | BBS.The.Documentary | BBS: The Documentary
@@ -27,9 +27,9 @@
 30615 | 1h44 | TriumphOfTheWillHQ | Triumph Of The Will HQ
 30069 | 4h52 | the-slap.com-archive-ver-1mp-4 | The Slap.com Videos Archive
 29725 | 32m | introduction-to-the-internet | Introduction To The Internet
-29448 | 5h42 | ken-burns-country-music-5-6 | Ken Burns Country Music
+29697 | 5h42 | ken-burns-country-music-5-6 | Ken Burns Country Music
 29403 | 5h15 | beatles-anthology-aus-broadcasts | The Beatles Anthology (1995 Australia Broadcasts)
-28239 | 24m | theSultansWife1917 | "The Sultan's Wife" [1917]
+28279 | 24m | theSultansWife1917 | "The Sultan's Wife" [1917]
 27443 | 18h57 | hope2024 | Hackers on Planet Earth (HOPE) 2024
 26208 | 43h08 | minoriteam-s-01-e-12-the-internet | Random [adult swim] recordings and lost media from here and myspleen , personal collection
 25458 | 2h11 | JournalOfRegardless | Journal of regardless
@@ -40,14 +40,14 @@
 24712 | 3h41 | DEFCON20Documentary | DEF CON: The Documentary
 24120 | 3h30 | woodstock-three-days-of-peace-love-music-1970-part-1 | Woodstock, Three Days Of Peace, Love & Music ( 1970) ( Part 1)
 24107 | 1h21 | 1940-Kampf-um-Norwegen | 1940 - Kampf um Norwegen - Feldzug 1940 (1h 21m, 704x512)
-23598 | 2h44 | middleton_family_at_the_worlds_fair | The Middleton Family at the New York World's Fair
+23668 | 2h44 | middleton_family_at_the_worlds_fair | The Middleton Family at the New York World's Fair
 23588 | 59m | Nerds_2.0.1_-_A_Brief_History_of_the_Internet_-_Part1 | Nerds 2.0.1 - A Brief History of the Internet - Part 1
 23401 | 51m | Hollywood_The_Fabulous_Era | Hollywood: The Fabulous Era (Henry Fonda TV Special)
 23379 | 1h36 | man-bites-dog | Man Bites Dog
 23361 | 1h31 | THESEVEREDARM | THE SEVERED ARM
 21988 | 26m | episode_1134 | The Internet
 20949 | 4h58 | bbsdocumentary | BBS: The Documentary
-20536 | 1h09 | naacp_south_carolina | A Study Of Educational Inequalities In South Carolina
+20614 | 1h09 | naacp_south_carolina | A Study Of Educational Inequalities In South Carolina
 20525 | 28m | IMB_The_Gorilla | A Flawed Family Flick - The Gorilla
 20098 | 2h01 | FreedomDowntime-TheStoryOfKevinMitnick | Freedom Downtime - The Story of Kevin Mitnick
 19722 | 1h02 | TheSeaLion | The Sea Lion
@@ -63,54 +63,55 @@
 13509 | 50m | africa_speaks_ipod | Africa Speaks iPod version
 13494 | 1h10 | BigFella | Big Fella
 13163 | 24h15 | h2k2video | HOPE - H2K Video
+12966 | 1h33 | public-domain-day-2025-in-person-event-at-internet-archive-headquarters | Public Domain Day 2025 - In-Person Event At Internet Archive Headquarters
 12964 | 1h26 | Hackers_95_Complete_360p | Hackers '95 (Documentary on Hacking) (1995)
 12944 | 1h04 | CharlesChauvelsinTheWakeOfTheBounty1933 | Charles Chauvel's "IN THE WAKE OF THE BOUNTY" 1933
-12889 | 1h33 | public-domain-day-2025-in-person-event-at-internet-archive-headquarters | Public Domain Day 2025 - In-Person Event At Internet Archive Headquarters
 12828 | 1h34 | 23-nichts-ist-so-wie-es-scheint-1998 | 23 Nichts Ist So Wie Es Scheint ( 1998)
 12823 | 1h44 | 1988-Medig-Dokumentation-Hitler-kommt | 1988 - Medig Dokumentation - Hitler Kommt (1h 44m, 720x480)
 12390 | 42m | Hackers.Are.People.Too-Documentary-Defcon-2007 | Hackers are People Too (Hacking Documentary) (2007)
 12295 | 1h08 | Congolaise | Congolaise
 12049 | 57m | Jacare_ipod | Jacare
-11953 | 1h54 | physical-donations-webinar | Physical Donations at the Internet Archive - Webinar
+11967 | 1h54 | physical-donations-webinar | Physical Donations at the Internet Archive - Webinar
 11877 | 37m | BeginnersGuideToInternet | Beginners Guide To The Internet Starring John Turturro
 11865 | 1h30 | cave-of-forgotten-dreams-2011-doc | Cave Of Forgotten Dreams 2011 Doc
 11796 | 58m | AnonymousDocumentaryHowAnonymousHackersChangedTheWorldFullDocumentaryFAECyLvSCHg | How Anonymous Hackers Changed The World (Documentary)
-11260 | 4h11 | youtube-opUb5hdzRRA | Undertale the Musical
+11523 | 1h04 | youtube-RlgMp7Ypx0o | Jamiroquai - Full Concert | Live at Woodstock ‘99
+11303 | 4h11 | youtube-opUb5hdzRRA | Undertale the Musical
 11247 | 3h44 | academictorrents_d666bf4b83066bcf7401e9c155fcd1b1c01cfb11 | Internet History, Technology, and Security by Charles Severance
 11209 | 25m | ar_cc143_internet | The Internet - Arabic
-11141 | 1h04 | youtube-RlgMp7Ypx0o | Jamiroquai - Full Concert | Live at Woodstock ‘99
 10752 | 1h00 | 20040106-bbs-veggie | BBS Documentary Interview: Deth Vegetable (cDc)
 10679 | 1h24 | Slowdown1985_2 | Slowdown in Silicon Valley #2
 10537 | 9h42 | EducationalDrugs | Educational Drug Research
 10493 | 1h07 | Religious_Racketeers_1938 | Religious Racketeers
-10394 | 3h43 | the-vast-blue-we-del-sol-quartet-at-the-internet-archive | The Vast Blue We: Del Sol Quartet at the Internet Archive
+10406 | 3h43 | the-vast-blue-we-del-sol-quartet-at-the-internet-archive | The Vast Blue We: Del Sol Quartet at the Internet Archive
+10059 | 1h17 | turksib_1929 | Turksib
 10053 | 1h18 | 16FathomsDeep | 16 Fathoms Deep
 9935 | 2h01 | FfreedomDowntime | Freedom Downtime
-9880 | 1h17 | turksib_1929 | Turksib
-9665 | 1h24 | youtube-tEkVEnsEUWA | Woodstock (Documentary Filmj 1970)
+9699 | 1h24 | youtube-tEkVEnsEUWA | Woodstock (Documentary Filmj 1970)
+9694 | 45m | youtube-v6uCBNfIfMM | DEF CON 26 CAR HACKING VILLAGE - KEVIN2600 - Grand Theft Auto Digital Key Hacking
 9632 | 49m | hackersoutlawsandangels | Hackers: Outlaws & Angels
 9624 | 23m | IMB_The_Boat | A Flawed Family Flick - The Boat
 9550 | 1h18 | Hackers_-_Freedom_Downtime_-_Kevin_Mitnick_Interview_ | Hackers - Freedom Downtime - Kevin Mitnick Interview (2003).avi
-9480 | 47m | youtube-S268jEi0ZkQ | Beyond Stuxnet: State of the Art in Cyberwarfare and Weapons
+9482 | 47m | youtube-S268jEi0ZkQ | Beyond Stuxnet: State of the Art in Cyberwarfare and Weapons
 9289 | 8h20 | the-life-of-mammals | The Life of Mammals
-9107 | 47m | youtube-sttm8Q9rOdQ | Cyberpunk Documentary PART 1 | Neuromancer, Blade Runner, Shadowrun, Akira
+9174 | 47m | youtube-sttm8Q9rOdQ | Cyberpunk Documentary PART 1 | Neuromancer, Blade Runner, Shadowrun, Akira
 8982 | 1h06 | TheLeopardMan1943 | The Leopard Man
 8877 | 41m | 20040130-bbs-mthreat | BBS Documentary Interview: Minor Threat
 8815 | 3h21 | 12120iadweb | DWeb SF Meetup; Decentralized Social Media - January 2020 - at The Internet Archive
 8707 | 1h24 | BloodSpell_NTSC_DVD | BloodSpell: Special Edition DVD (NTSC)
 8611 | 1h26 | Slowdown1985 | Slowdown in Silicon Valley #1
 8544 | 1h31 | van-halen-monsters-of-rock-1984-donington | Van Halen Monsters Of Rock 1984 - Donington - Full 90 Minute Concert Film - Remastered Aud
+8465 | 1h11 | strange-world-of-planet-x | The Strange World of Planet X (1958) colorized AKA Cosmic Monsters (Forrest Tucker)
 8459 | 1h57 | 20030524-bbs-nasstrom | BBS Documentary Interview: Mark Nasstrom
-8412 | 1h11 | strange-world-of-planet-x | The Strange World of Planet X (1958) colorized AKA Cosmic Monsters (Forrest Tucker)
 8401 | 1h00 | 20040126-bbs-kaplanbakerfrog1 | BBS Documentary Interview: Ben Baker, Ken Kaplan, That Old Frog (Ryugen Fisher) Part 1
 8373 | 2h37 | 1-buster-keaton-a-hard-act-to-follow | Buster Keaton: A Hard Act To Follow
 8007 | 1h04 | TheInternetShow | The Internet Show
 7739 | 2h03 | 1984.01.07-mtv-recording-of-h2o-we-got-it-made-s01e14-1984.01.13-the-n | 1984.01.07 - MTV - Recording of H2O - We Got it Made S01E14 - 1984.01.13 - The New Show S0
-7594 | 1h03 | the-inside-outtakes-bo-burnham-4k | THE INSIDE OUTTAKES - Bo Burnham (4K)
+7678 | 1h03 | the-inside-outtakes-bo-burnham-4k | THE INSIDE OUTTAKES - Bo Burnham (4K)
+7632 | 12h09 | nexpo-archive | Nexpo Archive
 7543 | 1h02 | Nerds_2.0.1_-_A_Brief_History_of_the_Internet_-_Part2 | Nerds 2.0.1 - A Brief History of the Internet - Part 2
 7536 | 57m | jecare | Jacare
+7506 | 34m | youtube-RQBf3x6SCu0 | DEF CON 26 CAR HACKING VILLAGE - Phil Lapczynski - Flash Bootloaders Exposing Automotive E
 7431 | 42m | 1993-bbs-tbbstape | BBS Documentary Video: Introduction to TBBS Tape
-7407 | 12h09 | nexpo-archive | Nexpo Archive
 7379 | 1h13 | caltiki-colorized | Caltiki, the Immortal Monster 1959 colorized
 7365 | 2h22 | 20020302-bbs-kaplan | BBS Documentary Interview: Philip J. Kaplan
-7280 | 2h42 | hundreds-of-books-thousands-of-stories | Hundreds Of Books, Thousands Of Stories: A Guide to the Internet Archive’s African Folktal

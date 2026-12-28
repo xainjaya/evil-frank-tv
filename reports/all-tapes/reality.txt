@@ -1,11 +1,12 @@
-# Ch 160 Reality & Awards Shows (reality): 256 tapes
+# Ch 160 Reality & Awards Shows (reality): 257 tapes
 # [flags] views | length | archive id | title
 [LONG] 214268 | 19h36 | big-brother-uk_202306 | Big Brother (UK)
 [LONG] 36971 | 7h11 | chips-1x-17-hitch-hicking-hitch | Chips 1x 17 ( Hitch Hicking Hitch)
 [LONG] 35072 | 9h05 | americas-most-wanted-misc-eps | America's Most Wanted (Misc)
 [LONG] 22480 | 5h55 | big-brother-video-collection-shit_number-two_boob_crap-vhs-iso-files | Big Brother Video Collection - Shit_Number Two_Boob_Crap (VHS) ISO files
 [LONG] 12596 | 16h44 | live-aid-mtv | LIVE AID on MTV Full Broadcast
-11456 | 1h21 | speedersdonttalktocops | Speeders Don't Talk to Cops on the 4th of July
+11472 | 1h21 | speedersdonttalktocops | Speeders Don't Talk to Cops on the 4th of July
+[SERIES,LONG] 9380 | 7h41 | star-cops-complete-series-1987 | Star Cops - Complete Series 1987
 9103 | 1h55 | 1985.07.13_LIVE_AID_30_Part_01_7am_9am_Est | MTV Live Aid 30th Anniversary (Part 1: 7am-9am EST) (July 13, 1985)
 8351 | 2h01 | 1985.07.13_LIVE_AID_30_Part_03_11am_1pm_Est | MTV Live Aid (Part 3: 11am-1pm EST) (July 13, 1985)
 7898 | 2h00 | 1985.07.13_LIVE_AID_30_Part_02_9am_11am_Est | MTV Live Aid (Part 2: 9am-11am EST) (July 13, 1985)
@@ -19,89 +20,89 @@
 5942 | 1h59 | 1985.07.13_LIVE_AID_30_Part_07_7pm_9pm_Est | LIVE AID 30 (Part 7) 7pm-9pm EST
 5875 | 1h57 | 1985.07.13_LIVE_AID_30_Part_05_3pm_5pm_Est | LIVE AID 30 (Part 5) 3pm-5pm EST
 5498 | 1h00 | best-of-the-survivor-series-1987-1997 | Best Of The Survivor Series 1987 1997
-[SERIES] 5379 | 1h05 | the-best-of-cops-vhs-uncensored-o-60-fps-1996 | COPS: Too Hot For TV (1996, 60 FPS, 720p)
+[SERIES] 5428 | 1h05 | the-best-of-cops-vhs-uncensored-o-60-fps-1996 | COPS: Too Hot For TV (1996, 60 FPS, 720p)
 [SERIES,LONG] 5185 | 3h29 | BlankVHSPhillyTVMarch2005 | Blank VHS Tape: Extreme Makeover- Home Edition, Desperate Housewives, Survivor, The Appren
-4839 | 52m | yt-5s.com-cops-too-hot-for-tv-deluxe-edition-95-vhs | COPS Too Hot For TV ( Deluxe Edition) ( 95 VHS)
+4894 | 52m | yt-5s.com-cops-too-hot-for-tv-deluxe-edition-95-vhs | COPS Too Hot For TV ( Deluxe Edition) ( 95 VHS)
 [SERIES] 4765 | 48m | big-brother-shit-full-vhs | Big Brother Shit [Full VHS]
 [SERIES] 3866 | 51m | cops-too-hot-for-tv-2-96-vhs | COPS Too Hot For TV 2 (1996 VHS)
 3400 | 2h16 | my-vhs-saga-part-60-jackass-the-movie | (My VHS Saga #60) Jackass The Movie: Special Edition With Official Soundtrack And Bonus DV
 3068 | 1h33 | back-to-the-streets-of-san-francisco-1992-mkv | Back to the Streets of San Francisco - 1992 - MKV
 [LONG] 2854 | 7h41 | jackassspecials | Jackass specials
 2434 | 1h31 | back-to-the-streets-of-san-francisco-1992-xvid-avi | Back to the Streets of San Francisco - 1992 - XviD AVI
-2384 | 27m | real-world-seattle-ep-17-1998 | Real World Seattle Ep 17 1998
+2397 | 27m | real-world-seattle-ep-17-1998 | Real World Seattle Ep 17 1998
+[LONG] 2264 | 5h14 | nbc-mtv-mad-about-you-seinfeld-the-real-world-fleetwood-mac-documentary-seinfeld-october-1994 | NBC MTV Mad About You ~ Seinfeld ~ The Real World ~ Fleetwood Mac Documentary ~ Seinfeld (
 [SERIES,LONG] 1996 | 6h04 | blank-vhs-tape-5 | Blank VHS Tape #5 Survivor: Borneo on CBS Episodes 1-6 (WOC) (May 31, 2000 - July 5, 2000)
 1917 | 44m | LIVEAIDIncompleteMTV1985 | LIVE AID (Incomplete MTV Recording)
-1857 | 28m | the-challenge-the-gauntlet-2003 | MTV RW/RR Challenge: The Gauntlet (2003) - “All or Nothing” WOC
+1875 | 28m | the-challenge-the-gauntlet-2003 | MTV RW/RR Challenge: The Gauntlet (2003) - “All or Nothing” WOC
 1831 | 1h47 | beta14quantumleapnewswwf | Beta #14: Quantum Leap, WKYC-TV 3 news, 1988 WWF Survivor Series
 1646 | 1h10 | sleepaway-camp-4 | Sleepaway Camp 4 - The Survivor
 1571 | 38m | bob-dylan-vhs-recordings-1997-2001 | Bob Dylan VHS recordings 1997-2001
 1535 | 2h18 | cops-too-hot-for-tv-2-s-vhs-transfer_202111 | COPS: Too Hot For TV ( S VHS Transfer)
-1418 | 1h04 | mtv-fear | MTV Fear "Camp Spirit Lake" (W.O.C.) 2000
+1430 | 1h04 | mtv-fear | MTV Fear "Camp Spirit Lake" (W.O.C.) 2000
 1378 | 1h04 | MatMen107 | Mat Men Ep. 107 - Survivor Series Queries
-1352 | 31m | winter-shenanigans-2002 | Jackass Kids in 2002 (VHS Home Video)
-[LONG] 1251 | 6h03 | lost-us-2001-reality-show | Lost (2001 US reality show) - all 6 episodes
+1378 | 31m | winter-shenanigans-2002 | Jackass Kids in 2002 (VHS Home Video)
+[LONG] 1253 | 6h03 | lost-us-2001-reality-show | Lost (2001 US reality show) - all 6 episodes
 [SERIES] 1222 | 48m | knight.-rider.-s-02-e-09.-blu-ray.-1080p.-ac-3.-h-265-d-3g | Knight Rider S02 E09 Soul Survivor
 [LONG] 1187 | 3h58 | cops-too-hot-for-tv-2-s-vhs-transfer | Cops Too Hot For TV 2 (S-VHS Transfer)
-1125 | 29m | mtv-the-real-world-paris-ep-24-woc | MTV RW Paris: "Episode 24" (2003) WOC
+1176 | 29m | mtv-the-real-world-paris-ep-24-woc | MTV RW Paris: "Episode 24" (2003) WOC
 [LONG] 1123 | 3h58 | graphics-oscars-letter-party | [View-Master Interactive Vision] Oscars Letter Party
+[LONG] 1066 | 6h07 | my-vhs-saga-part-20-woc | (My VHS Saga #20) FOX, ABC, NBC, CBS (WOC)
 1049 | 4m | SRAVickiPolinOprah | SRA Survivor Vicki Polin on Oprah
-[LONG] 1047 | 6h07 | my-vhs-saga-part-20-woc | (My VHS Saga #20) FOX, ABC, NBC, CBS (WOC)
-1043 | 44m | number-2 | Number Two
+1048 | 44m | number-2 | Number Two
 1042 | 1h26 | real-roseanne-show-the-2003 | The Real Roseanne (Reality) Show (2003)
-[LONG] 1037 | 3h03 | live-aid-hong-kong-broadcast-part-1 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 1)
+[LONG] 1041 | 3h03 | live-aid-hong-kong-broadcast-part-1 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 1)
 1035 | 44m | cops-too-hot-for-tv-s-vhs-transfer | Cops Too Hot For TV (S-VHS Transfer)
+[LONG] 1000 | 14h30 | real-gilligans-island | The Real Gilligan's Island
+996 | 17m | live-aid-july-13th-1985-madonnas-complete-setlist-live-at-jfk-stadium-philadelph | Live Aid (July 13th 1985) Madonna's Complete Setlist ( Live At JFK Stadium, Philadelphia, 
 [SERIES,LONG] 991 | 18h37 | dvd-6524-entertainment-tonight-january-9th-13th-16th-17th-2006 | DVD-6524 - Entertainment Tonight - January 9th - 13th, 16th & 17th, 2006
-989 | 17m | live-aid-july-13th-1985-madonnas-complete-setlist-live-at-jfk-stadium-philadelph | Live Aid (July 13th 1985) Madonna's Complete Setlist ( Live At JFK Stadium, Philadelphia, 
-[LONG] 983 | 14h30 | real-gilligans-island | The Real Gilligan's Island
-972 | 17m | live-aid-july-13th-1985-bryan-ferrys-complete-setlist-live-at-wembley-stadium-vhs-tape-bbc-broadcast | Live Aid (July 13th 1985) Bryan Ferry's Complete Setlist ( Live At Wembley Stadium) VHS Ta
+[LONG] 988 | 9h30 | wwf-survivor-series-1999-original-broadcast | WWF Survivor Series 1999 (Original Broadcast)
+977 | 17m | live-aid-july-13th-1985-bryan-ferrys-complete-setlist-live-at-wembley-stadium-vhs-tape-bbc-broadcast | Live Aid (July 13th 1985) Bryan Ferry's Complete Setlist ( Live At Wembley Stadium) VHS Ta
 [LONG] 958 | 6h15 | fox-47-tape-emmys-september-2007 | FOX 47 WOC VHS Recording (September 16-17, 2007)
-942 | 2h37 | wwe.-1992.6b.-survivor-series-1992-restored-2022-ch | Survivor Series 1992
-[LONG] 936 | 5h05 | live-aid-tape-1-abc-13-07-1985 | Live Aid (ABC, 13-07-1985)
+953 | 2h37 | wwe.-1992.6b.-survivor-series-1992-restored-2022-ch | Survivor Series 1992
+[LONG] 943 | 5h05 | live-aid-tape-1-abc-13-07-1985 | Live Aid (ABC, 13-07-1985)
 [SERIES,LONG] 932 | 4h37 | sleepaway-camp-dvd-rip | SLEEPAWAY CAMP COLLECTION — DVD RIP COLLECTION
 923 | 1h17 | hard-copy-cops-code-3-news-tvq-10-23-06-93 | Hard Copy, Cops, Code 3, TEN Eyewitness News (TVQ 10, 23/06/93)
 [LONG] 916 | 7h14 | 5x-01-1 | The Mole USA (season 5)
 [LONG] 907 | 3h05 | 1985.07.13-mtv-3-hours-of-live-aide-coverage-betamax-recording-july-13-1985 | 1985.07.13 - MTV 3 Hours of Live Aide Coverage - Betamax Recording - July 13, 1985
-[LONG] 897 | 9h30 | wwf-survivor-series-1999-original-broadcast | WWF Survivor Series 1999 (Original Broadcast)
 863 | 28m | TheVistaGroup-BlockbusterVideoSurvivorCBSSneakPeek | 2001 VHS • Blockbuster Video: Survivor CBS Sneak Peek 60 FPS
-[SERIES,LONG] 779 | 5h18 | vts-2008-1_202506 | TODO NATO (Bootleg) DVD Video Karaoke Collection
-[LONG] 772 | 3h03 | live-aid-hong-kong-broadcast-part-2 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 2)
+[SERIES,LONG] 801 | 5h18 | vts-2008-1_202506 | TODO NATO (Bootleg) DVD Video Karaoke Collection
+[LONG] 773 | 3h03 | live-aid-hong-kong-broadcast-part-2 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 2)
+773 | 1h29 | tarzan-71st-academy-awards-screener | Tarzan 71st Academy Awards Screener VHS
 768 | 56m | big-brother-crap-2001 | Big Brother-"Crap"-(2001)
-768 | 1h29 | tarzan-71st-academy-awards-screener | Tarzan 71st Academy Awards Screener VHS
 758 | 1h44 | Led_Zeppelin_French_TV_1969-03_MSG_NYC_1977-1-11_Live_Aid_1985-07-13 | Led Zeppelin French TV 1969 03 MSG NYC 1977 1 11 Live Aid 1985 07 13
 755 | 39m | capture-a-1131 | An Evening at the Academy Awards (most), 3/29/1989
-[LONG] 720 | 3h31 | survivor-tape-aka-blank-sony | [VHS Recording] Survivor Episodes and Super Bowl XXXVI Coverage
+[LONG] 724 | 3h31 | survivor-tape-aka-blank-sony | [VHS Recording] Survivor Episodes and Super Bowl XXXVI Coverage
 707 | 50m | channel-4-big-brother-2004-episode | Channel 4: Big Brother 2004 Episode
 683 | 21m | youtube-1821W2UDKCg | NBC Nightly News Broadcast (Full) - October 16th, 2020 | NBC Nightly News
 [SERIES] 675 | 16m | img-7699 | Opening to Jackass the Movie Special Edition 2003 VHS
 660 | 1h39 | big-brother-au-unknown-episodes-june-2005 | Big Brother AU - Day 51 (26-07-2005)
 643 | 2h32 | 20260210_20260210_2351 | 2006 MTV Video Music Awards (Full Show) (VIDEO)
-[LONG] 626 | 5h14 | nbc-mtv-mad-about-you-seinfeld-the-real-world-fleetwood-mac-documentary-seinfeld-october-1994 | NBC MTV Mad About You ~ Seinfeld ~ The Real World ~ Fleetwood Mac Documentary ~ Seinfeld (
 [LONG] 613 | 3h03 | live-aid-hong-kong-broadcast-part-3 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 3)
 605 | 28m | ebert-roeper-fred-willard | Ebert & Roeper w/ Fred Willard
 [SERIES] 601 | 8m | img-7701_202305 | Closing to Jackass the Movie Special Edition 2003 VHS
 600 | 13m | excerto-big-brother-tvi-1-23-11-2000 | Excerto Big Brother TVI 23 11 2000
-593 | 54m | youtube-jlMwxZPNpTM | The JFK Horsemen
+596 | 54m | youtube-jlMwxZPNpTM | The JFK Horsemen
+589 | 2h26 | live-aid-hong-kong-broadcast-part-4 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 4)
 587 | 2h50 | beta-live-aid-1985 | BETA Live Aid 1985
-583 | 2h26 | live-aid-hong-kong-broadcast-part-4 | LIVE AID Hong Kong Broadcast 07/13/85 (Part 4)
 565 | 59m | a-e-biography-stevie-wonder | A&E Biography (Stevie Wonder, 2009) VHS RECORDING
+545 | 2h28 | snippets-of-2004 | Snippets Of 2004 (VHS Tape)
 544 | 1h04 | academy-award-winners-animated-short-films | Academy Award Winners: Animated Short Films (1985)
-532 | 2h28 | snippets-of-2004 | Snippets Of 2004 (VHS Tape)
+531 | 2h03 | survivor-labelled-dragon-tales-memorex | [VHS Recording] Survivor Marquesas Episodes on WBZ 4
 524 | 1h26 | daytime-emmys-2000 | The 27th Annual Daytime Emmy Awards - May 19, 2000
-519 | 2h03 | survivor-labelled-dragon-tales-memorex | [VHS Recording] Survivor Marquesas Episodes on WBZ 4
-514 | 16m | live-aid-july-13th-1985-the-who-complete-setlist-live-at-wembley-stadium-vhs-tape-bbc-broadcast | Live Aid ( July 13th 1985) The Who Complete Setlist ( Live At Wembley Stadium) VHS Tape BB
+523 | 16m | live-aid-july-13th-1985-the-who-complete-setlist-live-at-wembley-stadium-vhs-tape-bbc-broadcast | Live Aid ( July 13th 1985) The Who Complete Setlist ( Live At Wembley Stadium) VHS Tape BB
 495 | 1h28 | city-cops | City Cops
-485 | 1h38 | the-survivor-1981-vhs-transfer | THE SURVIVOR 1981 VHS TRANSFER
+494 | 1h38 | the-survivor-1981-vhs-transfer | THE SURVIVOR 1981 VHS TRANSFER
 [LONG] 483 | 5h14 | cbs-5-hrs.-of-oct.-1994-march-1995-mad-about-you-seinfeld-and-two-big-brother-wi | CBS 5 Hr. Block (October 1994 and (March 1995 Mad About You Seinfeld And Two Big Brother W
 [SERIES,LONG] 477 | 6h05 | blank-vhs-tape-7 | Blank VHS Tape #7 Survivor: The Australian Outback on CBS, Grounded for Life & Boot Camp o
+[LONG] 470 | 3h14 | mtv-headbangers-ball-march-1986-cops | MTV Headbanger's Ball (March 1986) ~ COPS
 [SERIES,LONG] 469 | 6h00 | blank-vhs-tape-6 | Blank VHS Tape #6 Survivor: The Australian Outback & Big Apple on CBS (WOC) (March 14, 200
-[LONG] 468 | 3h14 | mtv-headbangers-ball-march-1986-cops | MTV Headbanger's Ball (March 1986) ~ COPS
-452 | 46m | youtube-139Th2fywQM | COPS Season 2 Episode 28 Las Vegas, Nevada Complete One-Hour Special Edition Original Broa
-450 | 50m | vhs-recording-charlie-chaplin-the-forgotten-years-2003 | VHS Recording: Charlie Chaplin, The Forgotten Years (2003)
+458 | 50m | vhs-recording-charlie-chaplin-the-forgotten-years-2003 | VHS Recording: Charlie Chaplin, The Forgotten Years (2003)
+454 | 46m | youtube-139Th2fywQM | COPS Season 2 Episode 28 Las Vegas, Nevada Complete One-Hour Special Edition Original Broa
+445 | 21m | shasta-mcnasty-s-01-e-13-the-crush | Shasta Mcnasty Season 1-Episode 11:Big Brother
 442 | 2h40 | 6-survivor-marquesas-er-judy-garland | Tape #6 Survivor Marquesas ER Judy Garland
-441 | 21m | shasta-mcnasty-s-01-e-13-the-crush | Shasta Mcnasty Season 1-Episode 11:Big Brother
+440 | 1h22 | mtvtherealworldvhs | MTV - The Real World + 5% of Beavis and Butthead - TV Recording 90's
 439 | 58m | TheVistaGroup-MTVsNowWhatAGuidetoJobsMoneyandtheRealWorld | 1996 VHS • MTV's Now What?! A Guide to Jobs, Money, and the Real World 60 FPS
-430 | 1h22 | mtvtherealworldvhs | MTV - The Real World + 5% of Beavis and Butthead - TV Recording 90's
-[SERIES] 428 | 1h07 | mtvs-real-world-reunion-seasons-1-3 | MTV's Real World Reunion: Inside Out (Seasons 1-3) VHS
+[SERIES] 436 | 1h07 | mtvs-real-world-reunion-seasons-1-3 | MTV's Real World Reunion: Inside Out (Seasons 1-3) VHS
 [SERIES,LONG] 421 | 8h22 | dvd-6804-american-idol-2006-02-08 | DVD-6804 - American Idol - February 8, 2006
 [SERIES,LONG] 415 | 6h03 | dvd-6805-american-idol-2006-02-21 | DVD-6805 - American Idol - February 21, 2006
 406 | 32m | big-brother-13-09-2000 | TVI - Diário Big Brother - 13-9-2000
@@ -109,39 +110,39 @@
 403 | 20m | access-hollywood-survivor-2001 | Access Hollywood - Nancy O'Dell, Pat O'Brien
 396 | 2h34 | big-brother-vip-2003-ganxsta-zolee-kozso-aszfaltbetyar-harsanyi-levente | Big Brother VIP 2003 - Ganxsta Zolee + Kozso + Aszfaltbetyár Harsányi Levente + mások
 390 | 16m | live-aid-july-13th-1985-the-beach-boys-complete-setlist-live-at-jfk-stadium-phil | Live Aid ( July 13th 1985) The Beach Boys Complete Setlist ( Live At JFK Stadium, Philadel
-[LONG] 372 | 5h57 | mtv-may-2002-trl-the-osbournes-tom-grwwn | MTV (May 2002) TRL The Osbournes Tom Grwwn
+[LONG] 375 | 5h57 | mtv-may-2002-trl-the-osbournes-tom-grwwn | MTV (May 2002) TRL The Osbournes Tom Grwwn
 [LONG] 357 | 6h00 | 3-boot-camp-er-judy-garland-abc-7-survivor-australia-cbs-2-nightcast-super-bowl-xxxv | Tape #3 Boot Camp ER Judy Garland ABC 7 Survivor Australia CBS 2 Nightcast Super Bowl XXXV
-353 | 51m | vintage-vhs-the-real-world-you-never-saw-hawaii | [Vintage VHS] The Real World You Never Saw: Hawaii
+356 | 51m | vintage-vhs-the-real-world-you-never-saw-hawaii | [Vintage VHS] The Real World You Never Saw: Hawaii
 348 | 1h25 | first-episode-and-a-half-of-starting-over | First Episode And A Half Of Starting Over [VHS Rip]
 347 | 21m | big-brother-brasil-1-xx-xx-2002-incompleto-globo | Big Brother Brasil 1 - xx/xx/2002 (incompleto) | Rede Globo
 [SERIES,LONG] 345 | 9h22 | the-real-world-1992-s-05-S10-240p.-vhs-rip | The Real World (1992) S05-S10 240p VHS Rip
+341 | 1h29 | mtv-video-music-awards-september-9-1999_202602 | MTV Video Music Awards September 9, 1999
 337 | 7m | global-survivor-africa-partial-woc-2001 | Global Survivor Africa (Partial) WOC 2001
 337 | 2h02 | iraqwarcbssync | CBS Survivor, Star search finale, and start of the Iraq war. March 19th 2003 [vhs recordin
-322 | 1h29 | mtv-video-music-awards-september-9-1999_202602 | MTV Video Music Awards September 9, 1999
 319 | 25m | aria-speaks-out-about-her-ritual-abuse-by-the-british-establishment | Aria Speaks Out About Her Ritual Abuse By The British Establishment
 [LONG] 318 | 6h50 | its_20251028 | Star Cops
 310 | 57m | aussie-cops-sas-7-25-11-93 | Aussie Cops (SAS-7, 25/11/93)
 304 | 27m | Alternatives_to_the_Growth_Economy_Examples_from_the_Real_World | Alternatives to the Growth Economy — Examples from the Real World
+304 | 28m | survivor-partial-win-october-2001 | Survivor (partial, WIN, October 2001)
 299 | 2h52 | big-brother-the-battle-das-finale-07-07-2003-rtl-2 | Big Brother the Battle - Das Finale (07.07.2003, RTL2)
+299 | 22m | youtube-8VhhyBCoXE4 | COPS Season 3 Episode 31 Houston, Harris County, Texas Part 1 Original Broadcast *PLEASE R
 [LONG] 298 | 3h04 | 110723-0422 | Live Aid ABC Rebroadcast 1985
-298 | 28m | survivor-partial-win-october-2001 | Survivor (partial, WIN, October 2001)
-294 | 22m | youtube-8VhhyBCoXE4 | COPS Season 3 Episode 31 Houston, Harris County, Texas Part 1 Original Broadcast *PLEASE R
+292 | 4m | sean-connery-oscars | Sean Connory and Chevy Chase hosting the Oscars: special visual effects award segment
 289 | 58m | hyphy-exposed_202509 | Hyphy Exposed
-289 | 4m | sean-connery-oscars | Sean Connory and Chevy Chase hosting the Oscars: special visual effects award segment
-284 | 1h08 | the-bloodstained-hands-of-big-brother-government | The Bloodstained Hands Of Big Brother Government
-280 | 29m | police-academy-the-animated-series-2x-35-big-top-cops-1989 | Police Academy The Animated Series 2x 35 Big Top Cops 1989
-275 | 6m | live-aid-july-13th-1985-paul-mc-cartneys-microphone-fails-vhs-tape-bbc-broadcast-unedited | Live Aid ( July 13th 1985) Paul Mc Cartney's Microphone Fails VHS Tape BBC Broadcast Unedi
-[LONG] 271 | 3h03 | oz-for-africa-partial-abc-13-07-1985 | Oz For Africa (partial, ABC, 13-07-1985)
+286 | 1h08 | the-bloodstained-hands-of-big-brother-government | The Bloodstained Hands Of Big Brother Government
+283 | 29m | police-academy-the-animated-series-2x-35-big-top-cops-1989 | Police Academy The Animated Series 2x 35 Big Top Cops 1989
+279 | 6m | live-aid-july-13th-1985-paul-mc-cartneys-microphone-fails-vhs-tape-bbc-broadcast-unedited | Live Aid ( July 13th 1985) Paul Mc Cartney's Microphone Fails VHS Tape BBC Broadcast Unedi
+[LONG] 278 | 3h03 | oz-for-africa-partial-abc-13-07-1985 | Oz For Africa (partial, ABC, 13-07-1985)
+272 | 12m | live-aid-july-13th-1985-simple-minds-live-at-jfk-stadium-philadelphia-vhs-tape-bbc-broadcast | Live Aid ( July 13th 1985) Simple Minds ( Live At JFK Stadium, Philadelphia) VHS Tape BBC 
 270 | 47m | youtube-F7Zj9S9bFTk | Why Israel Has No Future in the Middle East | Nakba Survivor Dr. Ghada Karmi
-266 | 12m | live-aid-july-13th-1985-simple-minds-live-at-jfk-stadium-philadelphia-vhs-tape-bbc-broadcast | Live Aid ( July 13th 1985) Simple Minds ( Live At JFK Stadium, Philadelphia) VHS Tape BBC 
-[LONG] 257 | 3h18 | mtv-heavy-metal-maina-december-21-1985-dee-snider-top-15-metal-video-erer-very-e | MTV Heavy Metal Maina (December 21, 1985) Dee Snider Top 15 Metal Video Erer ~ VERY Early 
-255 | 10m | shakira-medley-mtv-video-music-awards-2023 | Shakira - Medley (MTV Video Music Awards 2023)
+[LONG] 264 | 3h18 | mtv-heavy-metal-maina-december-21-1985-dee-snider-top-15-metal-video-erer-very-e | MTV Heavy Metal Maina (December 21, 1985) Dee Snider Top 15 Metal Video Erer ~ VERY Early 
+258 | 10m | shakira-medley-mtv-video-music-awards-2023 | Shakira - Medley (MTV Video Music Awards 2023)
+247 | 17m | live-aid-july-13th-1985-nik-kershaws-complete-setlist-live-at-wembley-stadium-vh | Live Aid ( July 13th 1985) Nik Kershaw's Complete Setlist ( Live At Wembley Stadium) VHS T
 [LONG] 246 | 7h06 | ch-06-tp-01-02 | VHS Recordings - RW/RR Battle of the Sexes
 243 | 59m | cops-atv-10-22-08-91 | COPS (ATV-10, 22/08/91)
 243 | 32m | excerto-big-brother-tvi-7-11-2000 | Excerto Big Brother TVI 7 11 2000
-243 | 17m | live-aid-july-13th-1985-nik-kershaws-complete-setlist-live-at-wembley-stadium-vh | Live Aid ( July 13th 1985) Nik Kershaw's Complete Setlist ( Live At Wembley Stadium) VHS T
+[LONG] 243 | 3h18 | oprah-winfrey-talks-to-michael-jackson-and-friends-ten-eyewitness-news-cops-inco | Oprah Talks To Michael Jackson & Friends, TEN Eyewitness News, COPS (incomplete, ADS-10, 1
 [SERIES] 242 | 1h19 | futv_20250913 | FUTV Vol 1: No Permission, No Apologies!
-[LONG] 239 | 3h18 | oprah-winfrey-talks-to-michael-jackson-and-friends-ten-eyewitness-news-cops-inco | Oprah Talks To Michael Jackson & Friends, TEN Eyewitness News, COPS (incomplete, ADS-10, 1
 238 | 37m | Awards_Show_Metallica | Awards Show Metallica
 237 | 1h31 | another-1985-live-aid-concert-recording | 1985 Live Aid Concert Recording
 [SERIES] 235 | 43m | cops-too-hot-for-tv-vol-1 | Cops: Too Hot for TV Vol. 1
@@ -151,42 +152,43 @@
 221 | 2h18 | TheVistaGroup-1986VHSTheDisneySundayMovieandKissyfurSpecials | 1986 VHS • The Disney Sunday Movie (Winnie the Pooh and the Honey Tree, Disney Goes to the
 219 | 51m | RSA_Replay_-_From_Persuasion_to_Usability_-_Design_Meets_the_Internet | RSA Replay: From Persuasion to Usability - Design Meets the Internet
 213 | 40m | channel-4-2004 | Channel 4: Big Brother 2004 Episode [Part Recorded], Adverts, Continuity
+208 | 11m | youtube-xjvJisrQfhw | The Man Does Not Realize His Whole Life Is A Reality Show
 200 | 2h03 | 1993-02-24_Grammys | 1993 02 24 Grammys
 [LONG] 200 | 4h53 | 1999-mtv-video-music-awards-grafted | 1999 Music TV Music Video Awards (Multi Source)
 [SERIES,LONG] 200 | 8h35 | dirty-sanchez_Series_1_ISOs | Dirty Sanchez Series 1 UK DVD ISOs
 [SERIES] 200 | 35m | thelfshow-Year_End_Review_Standing_Up_to_Big_Brother | Year End Review +Standing Up to Big Brother
-196 | 7m | youtube-DDNQ-m-7Qds | Barricaded man opens fire at Renton cops, sets home on fire
-196 | 11m | youtube-xjvJisrQfhw | The Man Does Not Realize His Whole Life Is A Reality Show
+198 | 7m | youtube-DDNQ-m-7Qds | Barricaded man opens fire at Renton cops, sets home on fire
 192 | 9m | claudia-show-tv-2-2002-renato-bb-evi-es-gabor | Claudia show (részlet) - Renato, BB Évi és Gábor (TV2, 2002)
 191 | 13m | Action_for_Age_-_designing_for_the_real_world | Action for Age: designing for the real world
-188 | 28m | the-fer-real-show | The Fer Real World
+189 | 28m | the-fer-real-show | The Fer Real World
 [SERIES] 186 | 2h45 | 5-survivor-australia-intro-judy-garland-abc-7-port-charles | Tape #5 Survivor Australia Intro Judy Garland ABC 7 Port Charles
 185 | 4m | KimKyleNordstromKimNordstromBroadcastShowreel | Kim Nordstrom Broadcast Showreel
-[LONG] 183 | 5h59 | oscars-2003 | Oscars 2003
+[LONG] 184 | 5h59 | oscars-2003 | Oscars 2003
 [LONG] 180 | 3h05 | live-aid-071385-kovr | Live Aid Concert ABC network special 7/13/85 KOVR-13 Sacramento
 178 | 4m | johnnyknoxvilleselfdefense | Johnny Knoxville (Jackass) - Self Defense [UNCUT VERSION - RARE]
+[LONG] 178 | 6h11 | king-of-the-hill-snoop-dogg-simpsons-nsync-duckman-full-metal-jackass-b-jonk-quiet | King Of The Hill Snoop Dogg Simpsons NSync Duckman Full Metal Jackass T.V. Recording Super
 172 | 26m | thelfshow-New_Justice_-_A_World_Beyond_Prisons | New Justice: A World Beyond Prisons
 171 | 55m | 1499AgeistheRageSept132000 | Big Brothers/Big Sisters & First Call for Help
 [LONG] 169 | 10h24 | classic-cops-episodes | Classic COPS Episodes
-167 | 12m | oakland-police-use-tear-gas-on-occupy-protesters | Oakland Police Use Tear Gas On Occupy Protesters (2011)
+168 | 12m | oakland-police-use-tear-gas-on-occupy-protesters | Oakland Police Use Tear Gas On Occupy Protesters (2011)
 156 | 16m | Mike_Marriner_-_On_the_Road_to_Making_Education_Relevant_to_the_Real_World | Mike Marriner: On the Road to Making Education Relevant to the Real World
-154 | 58m | youtube-yPkbURFj3Mk | COPS: Caught in the Act
+155 | 58m | youtube-yPkbURFj3Mk | COPS: Caught in the Act
 [LONG] 150 | 6h10 | globo-e-record-novelas-e-variados-2005-2006-e-2010-fita-vhs | Globo e Record - novelas e variados (2005, 2006 e 2010) - fita VHS
 148 | 37m | chadders-island-adventure | Chadder's Adventures: Chadder's Island Adventure Starring Chadder Chipmunk
 [LONG] 148 | 8h00 | joanne-collins-batch-01-vhs-tape-march-25-1994-afternoon | Joanne Collins Batch 01 VHS Tape March 25 1994 Afternoon
 147 | 39m | 1215film | The 12:15 Film
 147 | 4m | thelfshow-Digital_Security_101_-_How_To_Secure_Your_iPhone | Digital Security 101: How To Secure Your iPhone
+146 | 2h04 | vlc-record-2026-02-28-19h-13m-56s-gma-7 | GMA - PBB Celebrity Collab Edition 2.0: THE BIG NIGHT (full broadcast) (February 28, 2025)
 [LONG] 145 | 3h53 | 60-minutes-november-30-2006-online-poker-monica-brown-and-women-in-combat-and-mi | 60 Minutes ( November 30, 2006) Online Poker, Monica Brown And Women In Combat And Michael
 [SERIES] 144 | 43m | cops-s-6-e-1 | a classic case of nostalgia
 [SERIES] 144 | 2h16 | dvd-6570-the-tony-awards | ‌DVD-6570 - The Tony Awards
 144 | 55m | recording_2024-07-21_15-05-16.639 | GTV - Running Man Philippines, Season 2 broadcast [21-JUL-2024]
+140 | 26m | thelfshow-Domestic_Violence_Survivor_Homeless_Too_A_CA_Cohort_Shows_What_Can_Be_Done | Domestic Violence Survivor & Homeless Too? A CA Cohort Shows What Can Be Done
 139 | 24m | Computers.in.Control.S01E02 | Computers in Control S01E02 - Making Sense of the Real World
-139 | 2h04 | vlc-record-2026-02-28-19h-13m-56s-gma-7 | GMA - PBB Celebrity Collab Edition 2.0: THE BIG NIGHT (full broadcast) (February 28, 2025)
-138 | 26m | thelfshow-Domestic_Violence_Survivor_Homeless_Too_A_CA_Cohort_Shows_What_Can_Be_Done | Domestic Violence Survivor & Homeless Too? A CA Cohort Shows What Can Be Done
 137 | 39m | Design_-_Now_More_Than_Ever_Carrie_Bishop_RSA_Replay | Design: Now, More Than Ever - Carrie Bishop - RSA Replay
+[SERIES] 136 | 1h23 | psycho-cop-dirty-cops-movie-hd-chieko-kochi-720p | PSYCHO COP - 1989
 136 | 47m | youtube-QC72UNAE4VA | COPS: In Hot Pursuit
 [SERIES] 134 | 2h35 | dvd-6569-the-tony-awards | DVD-6569 - The Tony Awards
-[SERIES] 133 | 1h23 | psycho-cop-dirty-cops-movie-hd-chieko-kochi-720p | PSYCHO COP - 1989
 132 | 14m | capture-a-8663 | Ebert & Roeper: If We Picked the Oscars (partial), 3/11/2001
 131 | 4m | Digital_Security_101_-_How_To_Secure_Your_Android | Digital Security 101: How To Secure Your Android
 [SERIES] 130 | 2h27 | dvd-6571-the-tony-awards | DVD-6571 - The Tony Awards
@@ -196,63 +198,62 @@
 128 | 35m | big-brother-01-12-2000 | TVI - Big Brother 01 12 2000
 123 | 17m | cops-in-alientown-1993 | COPS in Allentown (1993)
 [LONG] 122 | 6h09 | cbs-nbc-fox-vhs-rip-90-s | Cbs Nbc Fox Vhs Rip 90s
+121 | 28m | youtube-FGRkN6l953c | Veronica Big Brother en reclame (okt 2000)
 120 | 59m | Wheelies | How to Pull Wheelies & Influence People Part 1 (VHS)
 120 | 48m | big-brother-around-the-world | Big Brother - Around The World
-120 | 28m | youtube-FGRkN6l953c | Veronica Big Brother en reclame (okt 2000)
+[LONG] 118 | 8h50 | the-real-world-philadelphia | The Real World: Philadelphia (Season 15, 2004)
 [SERIES] 114 | 1h51 | dvd-6568-the-tony-awards | DVD-6568 - The Tony Awards
-[LONG] 114 | 8h50 | the-real-world-philadelphia | The Real World: Philadelphia (Season 15, 2004)
-111 | 36m | youtube-DJVLWPyXXvk | Was The Village The First 15 Minute City? | The Prisoner Puzzle
+112 | 36m | youtube-DJVLWPyXXvk | Was The Village The First 15 Minute City? | The Prisoner Puzzle
 [LONG] 108 | 16h50 | MDLiveAid | Mark DeVol's MTV Live Aid Recording
 106 | 2h36 | beta-grammys-1983 | BETA Grammys 1983
 [LONG] 105 | 3h01 | 1995-mtv-video-music-awards_202610 | 1995 MTV Video Music Awards (September 7, 1995)
-104 | 13m | youtube-9AqMEUJqh3c | Roof Fall Entrapment: Survivors' Accounts - Donzil Cutlip
+105 | 13m | youtube-9AqMEUJqh3c | Roof Fall Entrapment: Survivors' Accounts - Donzil Cutlip
 103 | 2h28 | another-1985-live-aid-concert-recording_202502 | Another 1985 Live Aid Concert Recording
 103 | 37m | thelfshow-Full_Conversation-_Domestic_Violence_Survivor_Homeless_Too_A_CA_Cohort_Shows_What_Can_Be_D | Full Conversation- Domestic Violence Survivor & Homeless Too? A CA Cohort Shows What Can B
+102 | 58m | youtube-zYgdQidtruk | The Hour Of The Time ! 9 11 Broadcast Part 1
 100 | 12m | youtube-sFG5hxGaCus | Cops HARASS Veteran For Negative Posts About ISRAEL! w/ James Corbett
-100 | 58m | youtube-zYgdQidtruk | The Hour Of The Time ! 9 11 Broadcast Part 1
 99 | 13m | mubd1234ama-LgNJ_v2lL9A | Willesee (Cops of the Cross - Sydney Heroin Epidemic) - 1985 Australian News Segment
 98 | 2h38 | 62nd-academy-awards-2 | 62nd Academy Awards
+97 | 44m | madonna-girl-dale-last-dance-in-brooklyn-park | Madonna Girl Dale: Last Dance In Brooklyn Park
 97 | 1h57 | spike-vgas | Spike TV Video Game Awards 2004
-[LONG] 96 | 6h11 | king-of-the-hill-snoop-dogg-simpsons-nsync-duckman-full-metal-jackass-b-jonk-quiet | King Of The Hill Snoop Dogg Simpsons NSync Duckman Full Metal Jackass T.V. Recording Super
+97 | 14m | youtube-Vq3Oqyw4nLE | Roof Fall Entrapment: Survivors' Accounts - Larry Clevinger
 [SERIES] 96 | 7m | recording_2025-01-27_23-57-01.103 | GTV - aircheck during 24 Oras [27-JAN-2025]
-96 | 14m | youtube-Vq3Oqyw4nLE | Roof Fall Entrapment: Survivors' Accounts - Larry Clevinger
 95 | 1h01 | Pathways_Dialogue_in_Ending_Mass_Incarceration | Pathways Dialogue in Ending Mass Incarceration
 95 | 50m | intsq-Is_It_Time_to_End_Qualified_Immunity_for_Cops | Is It Time to End Qualified Immunity for Cops?
 94 | 2h03 | Awards_Show_With_Michael_Douglas_and_Other_Stars | Awards Show With Michael Douglas and Other Stars
-94 | 44m | madonna-girl-dale-last-dance-in-brooklyn-park | Madonna Girl Dale: Last Dance In Brooklyn Park
-92 | 4m | ryan-gosling-ft.-mark-ronson-slash-im-just-ken-oscars-2024 | Ryan Gosling Ft. Mark Ronson & Slash - I'm Just KEN (Oscars 2024)
+93 | 4m | ryan-gosling-ft.-mark-ronson-slash-im-just-ken-oscars-2024 | Ryan Gosling Ft. Mark Ronson & Slash - I'm Just KEN (Oscars 2024)
 90 | 1h05 | theaspen-From_Digital_Hate_to_Real_World_Violence | From Digital Hate to Real World Violence
 89 | 16m | youtube-V9zQVGPRT0w | Qanon July 11 - Welcome to the Real World
 87 | 43m | youtube-Qv-fg3zbEQQ | The Man With Another Mans Arms | Our Life
+86 | 15m | youtube-DEjnu2EjGmE | Parental Control Is MTV's Weirdest Dating Show
 85 | 1h27 | 1995-mtv-video-music-awards-opening | 1995 MTV Video Music Awards Opening Act (Pre-Show)
+[SERIES] 83 | 58m | vts-07-1_20260425 | TDK D60 Blank Cassette Tape (Scandal and Survivor) Mixtape from Mid 1980s
 [LONG] 82 | 4h02 | 24-30th-academy-of-country-music-awards-may-10-1995 | 30th Academy of Country Music Awards (May 10, 1995)
+82 | 5m | lwvtx-On_The_Line_-_City_Of_Lewisville | On The Line - City Of Lewisville
 82 | 51m | mwf-340-survivor-theatre | Good Friday Procession, Mermaid Parade, Circus Amok
 82 | 6m | stltvmo-Finishing_Touch_-_A_Survivor_s_Journey_Regina_Latrice | "Finishing Touch: A Survivor's Journey", Regina Latrice
-[SERIES] 82 | 58m | vts-07-1_20260425 | TDK D60 Blank Cassette Tape (Scandal and Survivor) Mixtape from Mid 1980s
 81 | 43m | The_Great_Invisible_Post-Screening_Discussion | The Great Invisible (Post-Screening Discussion)
 [LONG] 81 | 5h37 | ch-03-tp-01 | VHS Recording - RW/RR Challenge 2000
+81 | 1h18 | runningmanphilippinesseason2fromgma7 | Running Man Philippines Season 2 [GMA]
 79 | 4m | NYC_Police_Commissioner_Ray_Kelly_on_Stop_and_Frisk | NYC Police Commissioner Ray Kelly on Stop and Frisk
 [SERIES] 79 | 50m | doblajes-rafaela-vision-kung-fury-oficial | 🍿Doblajes RafaelaVision - "Kung Fury" (Programa 04) 🍿
-79 | 15m | youtube-DEjnu2EjGmE | Parental Control Is MTV's Weirdest Dating Show
-78 | 5m | lwvtx-On_The_Line_-_City_Of_Lewisville | On The Line - City Of Lewisville
 [SERIES,LONG] 77 | 5h04 | golden_globes_1999_hevc_nvenc | Found VHS Tape - CBS 4 Denver - 1999 - NYPD Blue + Psi Factor + Bob Vila's Home Again + Wi
 77 | 16m | youtube-8fyjCygRaPc | 4 thieves rob a bank -- but they're all undercover cops. | I Bet You're Wondering How I Go
+76 | 29m | theaspen-When_Cops_Are_Coaches | When Cops Are Coaches
 75 | 55m | Seizing_the_Moment_in_Ending_Mass_Incarceration | Seizing the Moment in Ending Mass Incarceration
-74 | 29m | theaspen-When_Cops_Are_Coaches | When Cops Are Coaches
 [SERIES] 73 | 58m | Matter_of_Debate_-_Should_Pot_Be_Legal_Full_Session | Matter of Debate: Should Pot Be Legal? (Full Session)
 73 | 49m | juliet-bravo-s-01-e-01-shot-gun | Juliet Bravo S 01 E 01 Shot Gun
 71 | 58m | Law_and_Order_-_How_will_the_Lynch_Justice_Department_Confront_the_Terror_Threat | Law and Order: How will the Lynch Justice Department Confront the Terror Threat?
-71 | 1h18 | runningmanphilippinesseason2fromgma7 | Running Man Philippines Season 2 [GMA]
-69 | 20m | live-aid-1985-queen-set-bbc-broadcast-betamax | Live Aid 1985 Queen Set BBC Broadcast Betamax
+70 | 20m | live-aid-1985-queen-set-bbc-broadcast-betamax | Live Aid 1985 Queen Set BBC Broadcast Betamax
 69 | 1h00 | managing-bipolar-disorder-in-the-real-world | Complex Chronic Care: Managing Bipolar Disorder in the Real World [Module 1: Mood] (2005) 
 69 | 59m | youtube-ZeP_oMtxDoo | RTL II 04.03.2004 Big Brother (Staffel 5, Tag 2) [18+]
 67 | 1h00 | 9111JML022118 | Jack Morris Live: 2-21-18
+65 | 7m | uncommon-ephemera-vhs-V2108-1 | TV Land "Sunday Best" Break During "Maude": VH1, Revlon, Visa Tony Awards, Uno Attack, "Th
 62 | 13m | youtube-JFPj_OQNZ3Y | ICN 8/1/11 Norway Shooting; Government Job Security; Video Cops...Go To Jail
 61 | 50m | Aspen_Challenge_-_Youth_Driven_Solutions_to_Real_World_Problems | Aspen Challenge: Youth Driven Solutions to Real World Problems
+[LONG] 60 | 3h48 | the-real-world-seattle-SH | The Real World: Seattle [Second Half]
+60 | 11m | youtube-NjHDUhWA6Lo | Stay in the Cab and Keep It On! A Survivor's Story
 56 | 4m | cuig_000075 | Real World; Spelling; Capital
 53 | 1h07 | Aspen_Security_Forum_2010_-_Maritime_Security | Aspen Security Forum 2010: Maritime Security
 53 | 1h00 | Aspen_Security_Forum_2010_-_Mass_Transit_Security | Aspen Security Forum 2010: Mass Transit Security
 53 | 15m | Policing_the_Perimeters_-_Andrea_Richie_on_Police_Misconduct_against_the_LGBT_Community | Policing the Perimeters: Andrea Richie on Police Misconduct against the LGBT Community
-[LONG] 53 | 3h48 | the-real-world-seattle-SH | The Real World: Seattle [Second Half]
-51 | 27m | youtube--h4EUoyZO1I | Survivor Speaks Out!
-51 | 11m | youtube-NjHDUhWA6Lo | Stay in the Cab and Keep It On! A Survivor's Story
